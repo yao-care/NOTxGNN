@@ -1,18 +1,8 @@
 {
-  "fetched_at": "2026-11-28T15:59:33.634331+00:00",
+  "fetched_at": "2026-11-28T22:27:24.168096+00:00",
   "source": "Google News Health RSS",
-  "count": 20,
+  "count": 22,
   "articles": [
-    {
-      "id": "ff3d6f1ac13e",
-      "title": "Hadde ikke tid til å vurdere dyre medisiner: – Handler om liv og død - NRK",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcVJuTm4ydzBVS0ZweFloN0RMY0RULXVKT1ZYY3V2TDAtSHh1ckdPNVpOLVl1Wk4xVXBoZlhDaE8ybG5rNTdORDcyTkNFXzZadGFUV05DNkNTdXhlSHlid1ByUlM5UngzRDlpZ2hzRlJDUmZuMzlpRkctRmRsUGlEYnZwcmpsdmhQVWJzbTd5amN0eVI5cThGWlZQQ0o5QmhhQUVF?oc=5",
-      "published": "2026-11-13T08:00:00+00:00",
-      "source": {
-        "name": "NRK",
-        "url": "https://www.nrk.no"
-      }
-    },
     {
       "id": "998f6f0f391f",
       "title": "Kvalitet ved istandgjøring, utdeling og utlevering av legemidler - Helsedirektoratet",
@@ -114,16 +104,6 @@
       }
     },
     {
-      "id": "9a816f56a278",
-      "title": "– En pille med samme helsegevinst som trening, ville vært verdens mest solgte legemiddel - Rådet for psykisk helse",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZjkwcGZUTVRwWk15Yms3VHNEOWNjaHAzank5d0xhc3VSSkViN2RBNDZGZDBXMTdIQ1ZIWGE1WC0ycjgwREpnNHFVNlRyRV9ia2VPX0lFdGhkaFQ1RDZqY2V5TzlQMXNxbXRpZGdKUGRneXFCQUVyaXRpNkFKaFFrWTJ5ZDBjeU9JSzJ0aXBQVGZyY3BxNFRONmtCdS1PVnZtRlFv?oc=5",
-      "published": "2023-10-10T07:00:00+00:00",
-      "source": {
-        "name": "Rådet for psykisk helse",
-        "url": "https://psykiskhelse.no"
-      }
-    },
-    {
       "id": "6bae80839252",
       "title": "Er alternativ medisin nøkkelen til å oppnå globale helsemål? - FN-sambandet",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTVczVVJ2WXoyZTNjaTlPUUdDMWhhOTFCVHlEVkJFTzNlYVJJV3pnR1NtSXNjX1VlVk8wRGQtbEFxWFdENHlwN1RsN0tPb0xCX0VJMnB3VUNoNEdpcUtHMDNuVVJOWW5HMzZ5WFZtdWd3OC1iTGtqZ2xhbFp1UnNSMGc1LTRxRmFyT0NUbU9R?oc=5",
@@ -131,6 +111,16 @@
       "source": {
         "name": "FN-sambandet",
         "url": "https://fn.no"
+      }
+    },
+    {
+      "id": "9a816f56a278",
+      "title": "– En pille med samme helsegevinst som trening, ville vært verdens mest solgte legemiddel - Rådet for psykisk helse",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZjkwcGZUTVRwWk15Yms3VHNEOWNjaHAzank5d0xhc3VSSkViN2RBNDZGZDBXMTdIQ1ZIWGE1WC0ycjgwREpnNHFVNlRyRV9ia2VPX0lFdGhkaFQ1RDZqY2V5TzlQMXNxbXRpZGdKUGRneXFCQUVyaXRpNkFKaFFrWTJ5ZDBjeU9JSzJ0aXBQVGZyY3BxNFRONmtCdS1PVnZtRlFv?oc=5",
+      "published": "2023-10-10T07:00:00+00:00",
+      "source": {
+        "name": "Rådet for psykisk helse",
+        "url": "https://psykiskhelse.no"
       }
     },
     {
@@ -164,6 +154,16 @@
       }
     },
     {
+      "id": "368cb9fe2183",
+      "title": "Gjennomslag for flere studieplasser i medisin | Legeforeningen - NTB Kommunikasjon",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMUhndTQwQ042dnhlaHBFZ0lHVFl3cGs0RWNCMHQ2ZkdvVVlFd1Fta1lZUVZSdlJMNVN6eFNWUXJqSUJkUFJiRTNqU25NU3N3U0hGY192cU1ITXB3VTc0ZEFJUTh2ZWpxSFJSRlJTZVpjRXJiT28ybnVnQm82bVB0Sml1ckNhUnVfbXlqUXk5WUQya0Vybng1ZHpnemRhMzdsWmZRbXBwZHpBR1p0LUVRRU1zbGx4UnBtV195U1NZaDY3SVY0?oc=5",
+      "published": "2026-11-26T14:15:05+00:00",
+      "source": {
+        "name": "NTB Kommunikasjon",
+        "url": "https://kommunikasjon.ntb.no"
+      }
+    },
+    {
       "id": "d5b00741f05f",
       "title": "Farmasøyter kan bidra til bedre pasientoppfølging i sykehjem og til å sikre riktig bruk av legemidler - Folkehelseinstituttet - FHI",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdDl0M3pSbzZOTlBjLVNBUk5WRVJxUU5GU1kwLVFLS3pLd1QzZ2pseFJPMkNqTDFXR2Z2cllDcGRqb0xPY3o1cUhnbl9BeDhDcXlYdTVzLXZwYWM1TU9YMFZ0MXgzakkzMU5KeTVpc0lvQm90VzFaOGhVQzdYV1k5ZzczSTVkQ0s0Ul9WalJsVUd3eHNZY09jemIwMDFYLVpwQTJfNWF3QU4tZGFsNE00ZEIxZmlUNjE5X0RqcllXWE4yQ0EzTjlJSFZEYw?oc=5",
@@ -174,13 +174,13 @@
       }
     },
     {
-      "id": "e14634d5ee7c",
-      "title": "Skapte revolusjon: Denne pillen kan gi et lengre og bedre liv - Nettavisen",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTjlsc3lGNFNobmlMdk5oZS1EeVhHQS1VcGdidnN1YThZbE1qVi1hRW0yTG55djhpOW5NX3BYRUJiUi1MeFZyOUprVW9HRmx0NmU3dm93d3F6Mmtubmk0Nks4TndiOGxQWmJDckRTdGpRQ3BrUVVjei12dlFFVDAxVnV6QVA4QTVBTFloZ2lzWHRjaHJEYkdVekE0eUttSV80QVdxOXpRdkdwUExicEZ4WEpRbkZWZEtENzRyRXFmaTRxY2Y2NHdYNjR0ZU1WZw?oc=5",
-      "published": "2026-08-22T07:00:00+00:00",
+      "id": "444545c264bb",
+      "title": "Riksrevisoren om kommunenes manglende forberedelser: – Veldig overraskende og sjokkerende - Dagens Medisin",
+      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQemZlTWR1MS0tRVptaE9PQi1OdWVPVDFEMm5TQnQwTHlHVUVOODVBUGZIWjFUYkxadVo2ekRRcGtLSjdhb2JoZVRuTzJneDhKbmdmemV4bFgxeEMzSXhyMG1aLWJBUkgwS0s4R0NhdDFsNDRuSDNIR2ZZNnVIMENBRER3LWFRN2VqLUhGektSb3VneklLTDluc3hvZTJpYVM2YjhwakhBVVUyZ1FpMnMxRGdVYWltTWtfSE5lTi1uOUU4M0ZCaXJwWk9JREtpQTY1NDVtZkptQVItV1hRUWxOZmROZXQ2Y2xQNkd0X3RWTFZkdDhTZGd4U1lMeFFoT2lxYzhSWC1sb0R6X01kSDNfczVHdUZ1Wlg1?oc=5",
+      "published": "2026-11-26T08:44:13+00:00",
       "source": {
-        "name": "Nettavisen",
-        "url": "https://www.nettavisen.no"
+        "name": "Dagens Medisin",
+        "url": "https://www.dagensmedisin.no"
       }
     },
     {
@@ -201,6 +201,26 @@
       "source": {
         "name": "Regjeringen.no",
         "url": "https://www.regjeringen.no"
+      }
+    },
+    {
+      "id": "e14634d5ee7c",
+      "title": "Skapte revolusjon: Denne pillen kan gi et lengre og bedre liv - Nettavisen",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTjlsc3lGNFNobmlMdk5oZS1EeVhHQS1VcGdidnN1YThZbE1qVi1hRW0yTG55djhpOW5NX3BYRUJiUi1MeFZyOUprVW9HRmx0NmU3dm93d3F6Mmtubmk0Nks4TndiOGxQWmJDckRTdGpRQ3BrUVVjei12dlFFVDAxVnV6QVA4QTVBTFloZ2lzWHRjaHJEYkdVekE0eUttSV80QVdxOXpRdkdwUExicEZ4WEpRbkZWZEtENzRyRXFmaTRxY2Y2NHdYNjR0ZU1WZw?oc=5",
+      "published": "2026-08-22T07:00:00+00:00",
+      "source": {
+        "name": "Nettavisen",
+        "url": "https://www.nettavisen.no"
+      }
+    },
+    {
+      "id": "e63d1f984466",
+      "title": "Forskrivning av avhengighetsskapende legemidler til eldre (avsluttet) - UiO Det medisinske fakultet",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeExnWDdNZU1nNUVZaU51d21vcVpoaFQ4NFJnWUVGNFVpNm9PdmVobzRxVUNZSTVRbUktMDhtYnVzcHRISFlzampRd1phSlV0amhJcVlFbmJneHFMVjVIZ3MxSjIyYi1NOVUwaGxsN05MaWxicEU4NllVc0FnZEFEdzItejVpNFF0bU9FREZydWhjQTg?oc=5",
+      "published": "2011-05-10T07:00:00+00:00",
+      "source": {
+        "name": "UiO Det medisinske fakultet",
+        "url": "https://www.med.uio.no"
       }
     }
   ]
