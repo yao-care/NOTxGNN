@@ -66,6 +66,10 @@ jobs:
           if ! git diff --staged --quiet; then
             git commit -m "Update evidence cache [skip ci]"
             # Pull with rebase to handle concurrent changes
-            git pull --rebase origin main || true
-            git push || echo "Cache update skipped due to conflicts"
+            for i in 1 2 3; do
+              if git pull --rebase origin main && git push; then break; fi
+              git rebase --abort 2>/dev/null || true
+              if [ $i = 3 ]; then echo "::error::evidence cache push failed after 3 attempts"; exit 1; fi
+              sleep 20
+            done
           fi
