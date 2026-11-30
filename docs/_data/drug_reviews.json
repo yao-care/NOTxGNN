@@ -25371,22 +25371,51 @@
    "claim": "Den eneste norske godkjenningen er dessuten kansellert, og sikkerhetsdata fra preparatomtalen mangler (blokkerende datamangel).",
    "replacement": "Sikkerhetsdata fra preparatomtalen mangler dessuten (blokkerende datamangel).",
    "summary": "Rettet: «Den eneste norske godkjenningen er dessuten kansellert, og sikkerhetsdata fra preparatomtalen mangler (blokkerende datamangel).» → «Sikkerhetsdata fra preparatomtalen mangler dessuten (blokkerende datamangel).»",
-   "note": "Rettet: opplysningen om at godkjenningen(e) er kansellert, er tatt ut fordi den ikke stemte med EMAs data om sentrale EU-godkjenninger (2026-11-12), der godkjenningene står som gyldige (Authorised); resten av setningen er uendret. Oppdaterte antall og statuser for godkjenningene står i hurtigoversikten og i lisenstabellen under markedsinformasjonen.",
-   "finding": "11 月 AI 重產時證據包 local_regulatory 把全部許可標成 Cancelled only（狀態對應壞掉），正文照著寫「kansellert」；同一 Release（data-20261112-163044）的 bundle（tfda.records＝EMA 集中許可）為 Authorised、快照事實層有效 1／總數 1、註銷 0",
+   "note": "Rettet 2026-11-24: opplysningen om at godkjenningen er kansellert, ble tatt ut fordi den da ikke stemte med EMAs data (2026-11-12: Xyrem gyldig). Ifølge EMAs data (2026-11-30) er den sentrale godkjenningen for Xyrem (EMEA/H/C/000593) senere trukket tilbake (21.09.2026). Nasjonale markedsføringstillatelser (DMP) finnes ikke i disse dataene; oppdatert status står i hurtigoversikten og i lisenstabellen under markedsinformasjonen.",
+   "finding": "11 月 AI 重產時證據包 local_regulatory 把全部許可標成 Cancelled only（狀態對應壞掉），正文照著寫「kansellert」；同一 Release（data-20261112-163044）的 bundle（tfda.records＝EMA 集中許可）為 Authorised、快照事實層有效 1／總數 1、註銷 0；2026-11-30 EMA 改 Xyrem Withdrawn（2026-09-21），說明同 id 重發",
    "sources": [
-    {
-     "title": "EMA – Medicines output: medicines report",
-     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
-     "accessed": "2026-11-12"
-    },
     {
      "title": "European Medicines Agency",
      "url": "https://www.ema.europa.eu/",
      "accessed": "2026-11-12"
+    },
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-11-30"
     }
    ],
-   "checked": "2026-11-24",
-   "method": "2026-11-24 第二輪人工查核（正文與概覽表的「kansellert」逐句對照證據包 EMA 原始狀態與快照事實層；用戶 2026-11-24 決定）"
+   "checked": "2026-11-30",
+   "method": "2026-11-24 第二輪人工查核（正文與概覽表的「kansellert」逐句對照證據包 EMA 原始狀態與快照事實層；用戶 2026-11-24 決定）",
+   "history": [
+    {
+     "id": "no-lic-20261124b-sodium_oxybate-1",
+     "drug": "sodium_oxybate",
+     "file": "sodium_oxybate.md",
+     "action": "correct",
+     "claim": "Den eneste norske godkjenningen er dessuten kansellert, og sikkerhetsdata fra preparatomtalen mangler (blokkerende datamangel).",
+     "replacement": "Sikkerhetsdata fra preparatomtalen mangler dessuten (blokkerende datamangel).",
+     "summary": "Rettet: «Den eneste norske godkjenningen er dessuten kansellert, og sikkerhetsdata fra preparatomtalen mangler (blokkerende datamangel).» → «Sikkerhetsdata fra preparatomtalen mangler dessuten (blokkerende datamangel).»",
+     "note": "Rettet: opplysningen om at godkjenningen(e) er kansellert, er tatt ut fordi den ikke stemte med EMAs data om sentrale EU-godkjenninger (2026-11-12), der godkjenningene står som gyldige (Authorised); resten av setningen er uendret. Oppdaterte antall og statuser for godkjenningene står i hurtigoversikten og i lisenstabellen under markedsinformasjonen.",
+     "finding": "11 月 AI 重產時證據包 local_regulatory 把全部許可標成 Cancelled only（狀態對應壞掉），正文照著寫「kansellert」；同一 Release（data-20261112-163044）的 bundle（tfda.records＝EMA 集中許可）為 Authorised、快照事實層有效 1／總數 1、註銷 0",
+     "sources": [
+      {
+       "title": "EMA – Medicines output: medicines report",
+       "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+       "accessed": "2026-11-12"
+      },
+      {
+       "title": "European Medicines Agency",
+       "url": "https://www.ema.europa.eu/",
+       "accessed": "2026-11-12"
+      }
+     ],
+     "checked": "2026-11-24",
+     "method": "2026-11-24 第二輪人工查核（正文與概覽表的「kansellert」逐句對照證據包 EMA 原始狀態與快照事實層；用戶 2026-11-24 決定）",
+     "retired": "2026-11-30",
+     "reason": "EMA Medicines output 2026-11-30 版 Xyrem EMEA/H/C/000593 改為 Withdrawn（撤回日 2026-09-21），前版說明「刪除的說法不符 EMA 資料」已跟現況不一致；同 id 重發只改說明、正文不動（國家許可 Fimea／DMP 不在資料內，不還原「本國沒有有效許可」），2026-11-30 用戶決定"
+    }
+   ]
   },
   {
    "id": "no-lic-20261124b-sodium_oxybate-2",
@@ -25396,22 +25425,51 @@
    "claim": "- Avklare regulatorisk status i Norge, siden eneste godkjenning er kansellert",
    "replacement": "- Avklare regulatorisk status i Norge",
    "summary": "Rettet: «Avklare regulatorisk status i Norge, siden eneste godkjenning er kansellert» → «Avklare regulatorisk status i Norge»",
-   "note": "Rettet: begrunnelsen om at godkjenningen(e) er kansellert, er tatt ut fordi den ikke stemte med EMAs data om sentrale EU-godkjenninger (2026-11-12), der godkjenningene står som gyldige (Authorised); selve oppfølgingspunktet er beholdt. Oppdaterte antall og statuser for godkjenningene står i hurtigoversikten og i lisenstabellen under markedsinformasjonen.",
-   "finding": "11 月 AI 重產時證據包 local_regulatory 把全部許可標成 Cancelled only（狀態對應壞掉），正文照著寫「kansellert」；同一 Release（data-20261112-163044）的 bundle（tfda.records＝EMA 集中許可）為 Authorised、快照事實層有效 1／總數 1、註銷 0",
+   "note": "Rettet 2026-11-24: begrunnelsen om at godkjenningen er kansellert, ble tatt ut fordi den da ikke stemte med EMAs data (2026-11-12: Xyrem gyldig); selve oppfølgingspunktet er beholdt. Ifølge EMAs data (2026-11-30) er den sentrale godkjenningen for Xyrem (EMEA/H/C/000593) senere trukket tilbake (21.09.2026). Nasjonale markedsføringstillatelser (DMP) finnes ikke i disse dataene; oppdatert status står i hurtigoversikten og i lisenstabellen.",
+   "finding": "11 月 AI 重產時證據包 local_regulatory 把全部許可標成 Cancelled only（狀態對應壞掉），正文照著寫「kansellert」；同一 Release（data-20261112-163044）的 bundle（tfda.records＝EMA 集中許可）為 Authorised、快照事實層有效 1／總數 1、註銷 0；2026-11-30 EMA 改 Xyrem Withdrawn（2026-09-21），說明同 id 重發",
    "sources": [
-    {
-     "title": "EMA – Medicines output: medicines report",
-     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
-     "accessed": "2026-11-12"
-    },
     {
      "title": "European Medicines Agency",
      "url": "https://www.ema.europa.eu/",
      "accessed": "2026-11-12"
+    },
+    {
+     "title": "EMA – Medicines output (European public assessment reports)",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-11-30"
     }
    ],
-   "checked": "2026-11-24",
-   "method": "2026-11-24 第二輪人工查核（正文與概覽表的「kansellert」逐句對照證據包 EMA 原始狀態與快照事實層；用戶 2026-11-24 決定）"
+   "checked": "2026-11-30",
+   "method": "2026-11-24 第二輪人工查核（正文與概覽表的「kansellert」逐句對照證據包 EMA 原始狀態與快照事實層；用戶 2026-11-24 決定）",
+   "history": [
+    {
+     "id": "no-lic-20261124b-sodium_oxybate-2",
+     "drug": "sodium_oxybate",
+     "file": "sodium_oxybate.md",
+     "action": "correct",
+     "claim": "- Avklare regulatorisk status i Norge, siden eneste godkjenning er kansellert",
+     "replacement": "- Avklare regulatorisk status i Norge",
+     "summary": "Rettet: «Avklare regulatorisk status i Norge, siden eneste godkjenning er kansellert» → «Avklare regulatorisk status i Norge»",
+     "note": "Rettet: begrunnelsen om at godkjenningen(e) er kansellert, er tatt ut fordi den ikke stemte med EMAs data om sentrale EU-godkjenninger (2026-11-12), der godkjenningene står som gyldige (Authorised); selve oppfølgingspunktet er beholdt. Oppdaterte antall og statuser for godkjenningene står i hurtigoversikten og i lisenstabellen under markedsinformasjonen.",
+     "finding": "11 月 AI 重產時證據包 local_regulatory 把全部許可標成 Cancelled only（狀態對應壞掉），正文照著寫「kansellert」；同一 Release（data-20261112-163044）的 bundle（tfda.records＝EMA 集中許可）為 Authorised、快照事實層有效 1／總數 1、註銷 0",
+     "sources": [
+      {
+       "title": "EMA – Medicines output: medicines report",
+       "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+       "accessed": "2026-11-12"
+      },
+      {
+       "title": "European Medicines Agency",
+       "url": "https://www.ema.europa.eu/",
+       "accessed": "2026-11-12"
+      }
+     ],
+     "checked": "2026-11-24",
+     "method": "2026-11-24 第二輪人工查核（正文與概覽表的「kansellert」逐句對照證據包 EMA 原始狀態與快照事實層；用戶 2026-11-24 決定）",
+     "retired": "2026-11-30",
+     "reason": "EMA Medicines output 2026-11-30 版 Xyrem EMEA/H/C/000593 改為 Withdrawn（撤回日 2026-09-21），前版說明「刪除的說法不符 EMA 資料」已跟現況不一致；同 id 重發只改說明、正文不動（國家許可 Fimea／DMP 不在資料內，不還原「本國沒有有效許可」），2026-11-30 用戶決定"
+    }
+   ]
   },
   {
    "id": "no-lic-20261124b-sotatercept-1",

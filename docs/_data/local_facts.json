@@ -231,6 +231,12 @@
  },
  "recent_reviews": [
   {
+   "t": "Sodium Oxybate",
+   "u": "/drugs/sodium-oxybate/",
+   "s": "Rettet: «Avklare regulatorisk status i Norge, siden eneste godkjenning er kansellert» → «Avklare regulatorisk…",
+   "d": "2026-11-30"
+  },
+  {
    "t": "Insulin Lispro",
    "u": "/drugs/insulin-lispro/",
    "s": "Rettet: «fire gyldige godkjenninger» → uten antall",
@@ -367,15 +373,15 @@
    "u": "/drugs/tacrolimus/",
    "s": "Rettet: «Evidensen for seboreisk dermatitt er imidlertid begrenset til to studier med moderat størrelse, og…",
    "d": "2026-11-24"
-  },
-  {
-   "t": "Sunitinib",
-   "u": "/drugs/sunitinib/",
-   "s": "Rettet: «Avklare tilgjengelighet og regulatorisk status i Norge, siden begge godkjenninger er kansellert» →…",
-   "d": "2026-11-24"
   }
  ],
  "recent_licence_reviews": [
+  {
+   "t": "Sodium Oxybate",
+   "u": "/drugs/sodium-oxybate/",
+   "s": "Rettet: «Avklare regulatorisk status i Norge, siden eneste godkjenning er kansellert» → «Avklare regulatorisk…",
+   "d": "2026-11-30"
+  },
   {
    "t": "Insulin Lispro",
    "u": "/drugs/insulin-lispro/",
@@ -416,12 +422,6 @@
    "t": "Velpatasvir",
    "u": "/drugs/velpatasvir/",
    "s": "Rettet: «Avklaring av markedsstatus i Norge etter kansellering av autorisasjonene.» → «Avklaring av…",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Varenicline",
-   "u": "/drugs/varenicline/",
-   "s": "Rettet: «En avklaring av regulatorisk status og tilgjengelige administrasjonsveier, siden tillatelsen i Norge…",
    "d": "2026-11-24"
   }
  ],
