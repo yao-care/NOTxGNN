@@ -5,7 +5,7 @@ parent: Høy evidens (L1-L2)
 nav_order: 387
 evidence_level: L2
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-11-30
 description: "Sodium Oxybate: predikert ny indikasjon Insomni (evidensnivå L2). Opprinnelig indikasjon: Katapleksi"
 monitor_inn: "SODIUM OXYBATE"
 predicted_indications: ["insomnia (disease)", "obsolete neurogenic bladder (disease)", "sleep disorder, initiating and maintaining sleep", "cauda equina syndrome", "Wernicke-Korsakoff syndrome", "restless legs syndrome"]
@@ -50,8 +50,8 @@ Natriumoksybat (GHB) brukes opprinnelig mot **katapleksi og narkolepsi**. TxGNN-
 | Predikert ny indikasjon | Insomni |
 | TxGNN-prediksjonsscore | 1,0000 |
 | Evidensnivå | L2 |
-| Markedsstatus i Norge | Markedsført (gyldige tillatelser: 1 av 1) |
-| Antall godkjenninger | 1 (gyldige: 1) |
+| Markedsstatus i Norge | Sentral EU-godkjenning (EMA) avregistrert (1 av 1) – nasjonale markedsføringstillatelser (DMP) finnes ikke i dataene som er brukt her |
+| Antall godkjenninger | 1 (gyldige: 0) |
 | Anbefalt beslutning | Hold |
 
 ---
@@ -99,7 +99,7 @@ Det finnes imidlertid tungtveiende motforestillinger: misbrukspotensial, risiko 
 
 | Godkjenningsnummer | Preparatnavn (EMA) | Virkestoff(er) (EMA, engelsk) | Terapeutisk område (EMA, engelsk) | Status |
 |------|------|------|------|------|
-| EMEA/H/C/000593 | Xyrem | sodium oxybate | Cataplexy; Narcolepsy | Gyldig |
+| EMEA/H/C/000593 | Xyrem | sodium oxybate | Cataplexy; Narcolepsy | Trukket tilbake |
 
 Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); preparatnavn, virkestoffer og terapeutisk område er gjengitt i engelsk original. Nasjonale markedsføringstillatelser (DMP) og veterinærpreparater er ikke med i disse dataene.
 

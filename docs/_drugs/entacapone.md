@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 152
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-11-30
 description: "Entacapone: predikert ny indikasjon PLA2G6-assosiert nevrodegenerasjon (evidensnivå L5). Opprinnelig indikasjon: Parkinsons sykdom"
 monitor_inn: "ENTACAPONE"
 predicted_indications: ["PLA2G6-associated neurodegeneration", "Rasmussen subacute encephalitis", "myelitis", "paralysis agitans, juvenile, of Hunt", "transaldolase deficiency", "lethal infantile mitochondrial myopathy", "Lewy body dementia", "fructose-1,6-bisphosphatase deficiency", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "progressive supranuclear palsy-corticobasal syndrome"]
@@ -53,8 +53,8 @@ Prediksjonen er derfor kun modellbasert.
 | Predikert ny indikasjon | PLA2G6-assosiert nevrodegenerasjon |
 | TxGNN-prediksjonsscore | 0,9976 |
 | Evidensnivå | L5 |
-| Markedsstatus i Norge | Markedsført (gyldige tillatelser: 7 av 7) |
-| Antall godkjenninger | 7 (gyldige: 7) |
+| Markedsstatus i Norge | Markedsført (gyldige tillatelser: 5 av 7) |
+| Antall godkjenninger | 7 (gyldige: 5) |
 | Anbefalt beslutning | Hold |
 
 ---
@@ -125,13 +125,13 @@ Dosisform er ikke oppgitt i dataene.
 
 | Godkjenningsnummer | Preparatnavn (EMA) | Virkestoff(er) (EMA, engelsk) | Terapeutisk område (EMA, engelsk) | Status |
 |------|------|------|------|------|
-| EMEA/H/C/000170 | Comtess | entacapone | Parkinson Disease | Gyldig |
 | EMEA/H/C/000171 | Comtan | entacapone | Parkinson Disease | Gyldig |
 | EMEA/H/C/000511 | Stalevo | levodopa; carbidopa; entacapone | Parkinson Disease | Gyldig |
 | EMEA/H/C/002075 | Entacapone Teva | entacapone | Parkinson Disease | Gyldig |
-| EMEA/H/C/002440 | Entacapone Orion | entacapone | Parkinson Disease | Gyldig |
 | EMEA/H/C/002441 | Levodopa/Carbidopa/Entacapone Orion | levodopa; carbidopa; entacapone | Parkinson Disease | Gyldig |
 | EMEA/H/C/002785 | Corbilta (previously Levodopa/Carbidopa/Entacapone Sandoz) | levodopa; carbidopa; entacapone | Parkinson Disease | Gyldig |
+| EMEA/H/C/000170 | Comtess | entacapone | Parkinson Disease | Trukket tilbake |
+| EMEA/H/C/002440 | Entacapone Orion | entacapone | Parkinson Disease | Trukket tilbake |
 
 Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); preparatnavn, virkestoffer og terapeutisk område er gjengitt i engelsk original. Nasjonale markedsføringstillatelser (DMP) og veterinærpreparater er ikke med i disse dataene.
 
@@ -153,7 +153,7 @@ Se preparatomtalen for fullstendig informasjon om advarsler og kontraindikasjone
 **Beslutning: Hold**
 
 **Begrunnelse:**
-Den fremste prediksjonen er basert utelukkende på en modellscore uten støtte fra kliniske studier eller litteratur (evidensnivå L5). I tillegg er entakapon markedsført i Norge, med 7 gyldige godkjenninger av 7. Ingen av de ti predikerte indikasjonene har klinisk evidens for entakapon; Lewy body-demens og PSP–kortikobasalt syndrom (L4) er best egnet som forskningsspørsmål.
+Den fremste prediksjonen er basert utelukkende på en modellscore uten støtte fra kliniske studier eller litteratur (evidensnivå L5). I tillegg er entakapon markedsført i Norge, med 5 gyldige godkjenninger av 7. Ingen av de ti predikerte indikasjonene har klinisk evidens for entakapon; Lewy body-demens og PSP–kortikobasalt syndrom (L4) er best egnet som forskningsspørsmål.
 
 **For å gå videre kreves følgende:**
 - Data om virkningsmekanisme (MOA) fra DrugBank
