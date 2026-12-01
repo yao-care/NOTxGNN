@@ -60,7 +60,7 @@ men det finnes **ingen kliniske studier** og **ingen publikasjoner** i de innsam
 
 ## Hvorfor kan prediksjonen være rimelig?
 
-Ifølge avsnittet «Mechanism of Action» i preparatomtalen som er godkjent av amerikanske FDA (Prescribing Information), for Riluzole (uoffisiell oversettelse): «Mekanismen som riluzol utøver sine terapeutiske effekter gjennom hos pasienter med ALS, er ukjent.» Engelsk originaltekst: "The mechanism by which riluzole exerts its therapeutic effects in patients with ALS is unknown." ([DailyMed: Tiglutik (riluzole) prescribing information, EDW PHARMA, INC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=75d68f19-4208-109e-e053-2991aa0ac857), versjon av 2026-07-27; hentet 2026-11-19). Det som er kjent, er at riluzol modulerer glutamatergisk signaloverføring, og at effekten er etablert for den godkjente bruken.
+Ifølge ChEMBL (EMBL-EBI) er den registrerte virkningsmekanismen for Riluzole (uoffisiell oversettelse): «Blokker av natriumkanalens alfa-subenhet». Engelsk originaltekst: "Sodium channel alpha subunit blocker" ([ChEMBL CHEMBL744 (riluzole): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL744), CC BY-SA 3.0; hentet 2026-12-01). Det som er kjent, er at riluzol modulerer glutamatergisk signaloverføring, og at effekten er etablert for den godkjente bruken.
 
 Polymikrogyri er en kortikal misdannelse med utviklingsmessig opprinnelse. En kobling mellom glutamatmodulering og denne tilstanden er spekulativ. Prediksjonen bygger utelukkende på mønstre i en grafbasert modell, og det er ikke funnet støtte i kliniske data eller litteratur. Likhet med den opprinnelige indikasjonen er ikke vurdert.
 
@@ -126,11 +126,11 @@ Prediksjonen har høy modellscore, men ingen kliniske studier eller publikasjone
 
 ## Kontrollogg
 
-Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen (med uoffisiell oversettelse).
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
-| 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Tiglutik (riluzole) prescribing information, EDW PHARMA, INC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=75d68f19-4208-109e-e053-2991aa0ac857) |
+| 2026-12-01 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra databasen ChEMBL | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde (revidert 2026-12-01; tidligere versjon er lagret i posten) | [ChEMBL CHEMBL744 (riluzole): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL744) |
 | 2026-12-01 | «markedsført, N av N gyldig» → fjernet (tabellen står rett over) | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
