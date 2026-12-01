@@ -7,8 +7,8 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "methionine"
 predicted_indications: ["acne (disease)", "severe nonproliferative diabetic retinopathy", "craniostenosis cataract", "mature cataract", "diabetes mellitus type 2 associated cataract", "nuclear senile cataract", "cortical cataract", "tetanic cataract", "immature cataract", "diabetic cataract"]
-last_modified_at: 2026-11-24
-description: "Methionine: predikert ny indikasjon Akne (evidensnivå L5). Opprinnelig indikasjon: Lønnesirupsykdom (Maple Syrup Urine Disease)"
+last_modified_at: 2026-12-01
+description: "Methionine: predikert ny indikasjon Akne (evidensnivå L5). Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)"
 ---
 
 # Methionine
@@ -41,19 +41,31 @@ Evidensnivå: **L5** | Predikerte indikasjoner: **10** stk.
 Metionin er en essensiell aminosyre som i Norge/EØS er godkjent for behandling av lønnesirupsykdom (Maple Syrup Urine Disease), under handelsnavnet Maapliv.
 TxGNN-modellen forutsier at legemidlet kan være virksomt mot **akne**, men det finnes **ingen kliniske studier** og bare **2 publikasjoner** med svært indirekte tilknytning. Beviset er derfor i praksis begrenset til modellprediksjonen.
 
+<!-- review:begin no-lic-20261201y-methionine-3 -->
+
+> **Kontrollmerknad (2026-12-01)**: Den opprinnelige indikasjonen som nevnes her, gjelder et flerkomponentpreparat (Maapliv) der Methionine bare er én komponent, og er ikke en godkjent indikasjon for virkestoffet selv (se hurtigoversikten). Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201y-methionine-3 -->
+
 ---
 
 ## Hurtigoversikt
 
 | Punkt | Innhold |
 |------|------|
-| Opprinnelig indikasjon | Lønnesirupsykdom (Maple Syrup Urine Disease) |
+| Opprinnelig indikasjon | Ikke registrert i de lokale dataene |
 | Predikert ny indikasjon | Akne |
 | TxGNN-prediksjonsscore | 1,0000 |
 | Evidensnivå | L5 |
 | Markedsstatus i Norge | Markedsført (gyldige tillatelser: 1 av 1) |
 | Antall godkjenninger | 1 (gyldige: 1) |
 | Anbefalt beslutning | Hold |
+
+<!-- review:begin no-lic-20261201y-methionine-1 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Opprinnelig indikasjon / Lønnesirupsykdom (Maple Syrup Urine Disease)» Den tidligere teksten var indikasjonen for et flerkomponentpreparat (Maapliv) der Methionine bare er én av komponentene; de lokale dataene har ikke et eget preparat av dette virkestoffet med indikasjonstekst. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201y-methionine-1 -->
 
 ---
 
@@ -124,6 +136,21 @@ Prediksjonen for akne bygger kun på modellscore. Ingen kliniske studier eller l
 - Vurdering av homocysteinrisiko ved eventuelt tilskudd
 
 **Merknad om andre predikerte indikasjoner:** Diabetisk katarakt er den predikerte indikasjonen med mest relevant indirekte evidens (metioninsulfoksidreduktase B1 beskytter linseepitelceller mot oksidativ skade), men også denne er preklinisk og vurderes som et forskningsspørsmål, ikke en kandidat for klinisk bruk.
+
+<!-- review:begin log -->
+
+## Kontrollogg
+
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om.
+
+| Kontrolldato | Punkt | Tiltak | Kilde |
+|------|------|------|------|
+| 2026-12-01 | Opprinnelig indikasjon: «Lønnesirupsykdom (Maple Syrup Urine Dise» → «Ikke registrert i de lokale dataene» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | description: «Lønnesirupsykdom (Maple Syrup Urine Dise» → «Ikke registrert i de lokale dataene» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | note: Metionin er en essensiell aminosyre som | Merknad lagt til | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+
+<!-- review:end log -->
+
 ## Ansvarsfraskrivelse
 
 Dette innholdet er kun til forskningsformål og utgjør ikke medisinsk rådgivning.

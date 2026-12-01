@@ -6,7 +6,7 @@ nav_order: 200
 evidence_level: L5
 indication_count: 2
 last_modified_at: 2026-12-01
-description: "Histidine: predikert ny indikasjon Gastroparese (evidensnivå L5). Opprinnelig indikasjon: Lønnesirupsykdom (Maple Syrup Urine Disease)"
+description: "Histidine: predikert ny indikasjon Gastroparese (evidensnivå L5). Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)"
 monitor_inn: "histidine"
 predicted_indications: ["gastroparesis (disease)", "sclerosing cholangitis"]
 ---
@@ -48,13 +48,19 @@ Prediksjonen bygger i hovedsak på modellen alene (evidensnivå L5).
 
 <!-- review:end no-lic-20261201s-histidine-1 -->
 
+<!-- review:begin no-lic-20261201y-histidine-3 -->
+
+> **Kontrollmerknad (2026-12-01)**: Den opprinnelige indikasjonen som nevnes her, gjelder et flerkomponentpreparat (Maapliv) der Histidine bare er én komponent, og er ikke en godkjent indikasjon for virkestoffet selv (se hurtigoversikten). Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201y-histidine-3 -->
+
 ---
 
 ## Hurtigoversikt
 
 | Punkt | Innhold |
 |------|------|
-| Opprinnelig indikasjon | Lønnesirupsykdom (Maple Syrup Urine Disease) |
+| Opprinnelig indikasjon | Ikke registrert i de lokale dataene |
 | Predikert ny indikasjon | Gastroparese |
 | TxGNN-prediksjonsscore | 0,9955 |
 | Evidensnivå | L5 |
@@ -62,6 +68,12 @@ Prediksjonen bygger i hovedsak på modellen alene (evidensnivå L5).
 | Antall godkjenninger | 1 (gyldige: 1) |
 | Antall autorisasjoner | 1 (gyldige: 1) |
 | Anbefalt beslutning | Hold |
+
+<!-- review:begin no-lic-20261201y-histidine-1 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Opprinnelig indikasjon / Lønnesirupsykdom (Maple Syrup Urine Disease)» Den tidligere teksten var indikasjonen for et flerkomponentpreparat (Maapliv) der Histidine bare er én av komponentene; de lokale dataene har ikke et eget preparat av dette virkestoffet med indikasjonstekst. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201y-histidine-1 -->
 
 ---
 
@@ -144,6 +156,9 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-12-01 | «markedsført som Maapliv» → inngår i Maapliv | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | Opprinnelig indikasjon: «Lønnesirupsykdom (Maple Syrup Urine Dise» → «Ikke registrert i de lokale dataene» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | description: «Lønnesirupsykdom (Maple Syrup Urine Dise» → «Ikke registrert i de lokale dataene» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | note: Histidin er en aminosyre som inngår i Ma | Merknad lagt til | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

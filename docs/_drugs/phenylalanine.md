@@ -5,8 +5,8 @@ parent: Moderat evidens (L3-L4)
 nav_order: 324
 evidence_level: L4
 indication_count: 2
-last_modified_at: 2026-11-24
-description: "Phenylalanine: predikert ny indikasjon Skleroserende kolangitt (evidensnivå L4). Opprinnelig indikasjon: Maple Syrup Urine Disease (lønnesirupsykdom)"
+last_modified_at: 2026-12-01
+description: "Phenylalanine: predikert ny indikasjon Skleroserende kolangitt (evidensnivå L4). Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)"
 monitor_inn: "phenylalanine"
 predicted_indications: ["sclerosing cholangitis", "congenital prothrombin deficiency"]
 ---
@@ -41,19 +41,31 @@ Evidensnivå: **L4** | Predikerte indikasjoner: **2** stk.
 Fenylalanin (handelsnavn Maapliv) var opprinnelig godkjent for behandling av lønnesirupsykdom (Maple Syrup Urine Disease).
 TxGNN-modellen forutsier at det kan ha effekt ved **skleroserende kolangitt**, men støtten er svak: **ingen kliniske studier** og **3 publikasjoner** som kun er indirekte relevante (observasjonelle og metabolske funn).
 
+<!-- review:begin no-lic-20261201y-phenylalanine-3 -->
+
+> **Kontrollmerknad (2026-12-01)**: Den opprinnelige indikasjonen som nevnes her, gjelder et flerkomponentpreparat (Maapliv) der Phenylalanine bare er én komponent, og er ikke en godkjent indikasjon for virkestoffet selv (se hurtigoversikten). Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201y-phenylalanine-3 -->
+
 ---
 
 ## Hurtigoversikt
 
 | Punkt | Innhold |
 |------|------|
-| Opprinnelig indikasjon | Maple Syrup Urine Disease (lønnesirupsykdom) |
+| Opprinnelig indikasjon | Ikke registrert i de lokale dataene |
 | Predikert ny indikasjon | Skleroserende kolangitt |
 | TxGNN-prediksjonsscore | 0,9943 |
 | Evidensnivå | L4 |
 | Markedsstatus i Norge | Markedsført (gyldige tillatelser: 1 av 1) |
 | Antall godkjenninger | 1 (gyldige: 1) |
 | Anbefalt beslutning | Hold |
+
+<!-- review:begin no-lic-20261201y-phenylalanine-1 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Opprinnelig indikasjon / Maple Syrup Urine Disease (lønnesirupsykdom)» Den tidligere teksten var indikasjonen for et flerkomponentpreparat (Maapliv) der Phenylalanine bare er én av komponentene; de lokale dataene har ikke et eget preparat av dette virkestoffet med indikasjonstekst. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201y-phenylalanine-1 -->
 
 ---
 
@@ -150,6 +162,9 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-06 | Fjernet: «Denne godkjenningen er registrert som avsluttet/tilbakekalt» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-24 | Rettet: «inngår i et produkt som tidligere var godkjent ved lønnesirupsykdom» → «inngår i et produkt som er godkjent ved lønnesirupsykdom» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
+| 2026-12-01 | Opprinnelig indikasjon: «Maple Syrup Urine Disease (lønnesirupsyk» → «Ikke registrert i de lokale dataene» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | description: «Maple Syrup Urine Disease (lønnesirupsyk» → «Ikke registrert i de lokale dataene» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | note: Fenylalanin (handelsnavn Maapliv) var op | Merknad lagt til | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

@@ -452,8 +452,8 @@
     "i": "restless legs syndrome",
     "lt": 1,
     "lv": 1,
-    "r": 3,
-    "rs": "«markedsført (1 av 1), men sikkerhetshistorikken …» → bare sikkerhetshistorikken",
+    "r": 6,
+    "rs": "note: Preparatet Maapliv var godkjent for beha",
     "x": 0
    },
    {
@@ -595,8 +595,8 @@
     "i": "postmenopausal osteoporosis",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "«…, og markedsført med én av én» → bare evidensen",
+    "r": 5,
+    "rs": "note: Glutaminsyre (handelsnavn Maapliv) var o",
     "x": 0
    },
    {
@@ -650,8 +650,8 @@
     "i": "sclerosing cholangitis",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "Rettet: «inngår i et produkt som tidligere var godkjent ved lønnesirupsykdom» → «inngår i et produkt som er…",
+    "r": 5,
+    "rs": "note: Fenylalanin (handelsnavn Maapliv) var op",
     "x": 0
    },
    {
@@ -766,7 +766,7 @@
   "with_current": 364,
   "none_current": 4,
   "without_data": 1,
-  "with_reviews": 363,
+  "with_reviews": 364,
   "rows": [
    {
     "t": "Denosumab",
@@ -2216,8 +2216,8 @@
     "i": "gastroparesis (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Fjernet: «I tillegg er produktet avregistrert i Norge, og s»",
+    "r": 4,
+    "rs": "note: Alanin er en aminosyre som i produktet M",
     "x": 0
    },
    {
@@ -2348,8 +2348,8 @@
     "i": "renal tubular acidosis",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "«markedsført som Maapliv» → del av Maapliv i EMAs data",
+    "r": 5,
+    "rs": "note: Asparaginsyre (i EMAs data del av Maapli",
     "x": 0
    },
    {
@@ -3184,8 +3184,8 @@
     "i": "Sykdom i nesehulen",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "«markedsført i Norge, N gyldige av N» → fjernet",
+    "r": 5,
+    "rs": "note: Glycin (Maapliv) var opprinnelig godkjen",
     "x": 0
    },
    {
@@ -3217,8 +3217,8 @@
     "i": "gastroparesis (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "«markedsført som Maapliv» → inngår i Maapliv",
+    "r": 4,
+    "rs": "note: Histidin er en aminosyre som inngår i Ma",
     "x": 0
    },
    {
@@ -3602,8 +3602,8 @@
     "i": "acne (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 3,
+    "rs": "note: Metionin er en essensiell aminosyre som",
     "x": 0
    },
    {
@@ -4262,8 +4262,8 @@
     "i": "familial visceral myopathy",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "«…, selv om markedsført (1 av 1)» → sikkerhetsdata mangler",
+    "r": 5,
+    "rs": "note: Serin er en aminosyre som i EU er godkje",
     "x": 0
    },
    {
@@ -4449,8 +4449,8 @@
     "i": "gastroparesis (disease)",
     "lt": 1,
     "lv": 1,
-    "r": 1,
-    "rs": "Rettet: «I tillegg er den eneste norske godkjenningen kansellert, og sikkerhetsdata fra preparatomtalen…",
+    "r": 4,
+    "rs": "note: Treonin er en essensiell aminosyre som e",
     "x": 0
    },
    {
@@ -4625,8 +4625,8 @@
     "i": "cauda equina syndrome",
     "lt": 1,
     "lv": 1,
-    "r": 2,
-    "rs": "«markedsført i Norge, N gyldige av N» → fjernet",
+    "r": 5,
+    "rs": "note: Tyrosin (handelsnavn Maapliv) er registr",
     "x": 0
    },
    {

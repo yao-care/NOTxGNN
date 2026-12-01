@@ -5,8 +5,8 @@ parent: Moderat evidens (L3-L4)
 nav_order: 437
 evidence_level: L3
 indication_count: 8
-last_modified_at: 2026-11-24
-description: "Tryptophan: predikert ny indikasjon Restless legs-syndrom (evidensnivå L3). Opprinnelig indikasjon: Lønnesirupsyke (Maple Syrup Urine Disease)"
+last_modified_at: 2026-12-01
+description: "Tryptophan: predikert ny indikasjon Restless legs-syndrom (evidensnivå L3). Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)"
 monitor_inn: "tryptophan"
 predicted_indications: ["restless legs syndrome", "primary hereditary glaucoma", "open-angle glaucoma", "insomnia (disease)", "methemoglobinemia", "methemoglobinemia, alpha type", "methemoglobin reductase deficiency", "congenital prothrombin deficiency"]
 ---
@@ -40,19 +40,31 @@ Evidensnivå: **L3** | Predikerte indikasjoner: **8** stk.
 
 Tryptofan er en essensiell aminosyre og forstadium til serotonin og melatonin. Preparatet Maapliv var godkjent for behandling av lønnesirupsyke (Maple Syrup Urine Disease). TxGNN-modellen forutsier at tryptofan kan ha effekt ved **rastløse bens syndrom (RLS)**, men støtten er svak: **ingen kliniske studier** er registrert, og det finnes **6 publikasjoner**, hvorav bare to er små, eldre kliniske studier fra 1986–1987.
 
+<!-- review:begin no-lic-20261201y-tryptophan-3 -->
+
+> **Kontrollmerknad (2026-12-01)**: Den opprinnelige indikasjonen som nevnes her, gjelder et flerkomponentpreparat (Maapliv) der Tryptophan bare er én komponent, og er ikke en godkjent indikasjon for virkestoffet selv (se hurtigoversikten). Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201y-tryptophan-3 -->
+
 ---
 
 ## Hurtigoversikt
 
 | Punkt | Innhold |
 |------|------|
-| Opprinnelig indikasjon | Lønnesirupsyke (Maple Syrup Urine Disease) |
+| Opprinnelig indikasjon | Ikke registrert i de lokale dataene |
 | Foreslått ny indikasjon | Rastløse bens syndrom |
 | TxGNN-prediksjonsscore | 0,9972 |
 | Evidensnivå | L3 |
 | Markedsstatus i Norge | Markedsført (gyldige tillatelser: 1 av 1) |
 | Antall godkjenninger | 1 (gyldige: 1) |
 | Anbefalt beslutning | Hold |
+
+<!-- review:begin no-lic-20261201y-tryptophan-1 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Opprinnelig indikasjon / Lønnesirupsyke (Maple Syrup Urine Disease)» Den tidligere teksten var indikasjonen for et flerkomponentpreparat (Maapliv) der Tryptophan bare er én av komponentene; de lokale dataene har ikke et eget preparat av dette virkestoffet med indikasjonstekst. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201y-tryptophan-1 -->
 
 ---
 
@@ -163,6 +175,9 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-10-31 | Fjernet: «**Sikkerhetshistorikk:** Utbruddet av eosinofili-myalgi-syndrom i 1989, knyttet til forurenset L-tryptofan, er relevant for all videre utvik» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-06 | Fjernet: «Denne godkjenningen er avregistrert (status: cancelled)» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-12-01 | «markedsført (1 av 1), men sikkerhetshistorikken …» → bare sikkerhetshistorikken | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | Opprinnelig indikasjon: «Lønnesirupsyke (Maple Syrup Urine Diseas» → «Ikke registrert i de lokale dataene» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | description: «Lønnesirupsyke (Maple Syrup Urine Diseas» → «Ikke registrert i de lokale dataene» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | note: Preparatet Maapliv var godkjent for beha | Merknad lagt til | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

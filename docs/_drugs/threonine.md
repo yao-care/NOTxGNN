@@ -5,8 +5,8 @@ parent: Kun modellprediksjon (L5)
 nav_order: 415
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
-description: "Threonine: predikert ny indikasjon Gastroparese (evidensnivå L5). Opprinnelig indikasjon: Maple Syrup Urine Disease (lønnesirupsykdom)"
+last_modified_at: 2026-12-01
+description: "Threonine: predikert ny indikasjon Gastroparese (evidensnivå L5). Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)"
 monitor_inn: "threonine"
 predicted_indications: ["gastroparesis (disease)"]
 ---
@@ -41,19 +41,31 @@ Evidensnivå: **L5** | Predikerte indikasjoner: **1** stk.
 Treonin er en essensiell aminosyre som er godkjent (Maapliv) for behandling av lønnesirupsykdom (Maple Syrup Urine Disease).
 TxGNN-modellen predikerer at den kan ha effekt ved **gastroparese**, men for øyeblikket finnes **ingen kliniske studier** og **ingen publikasjoner** i de innhentede dataene som støtter denne retningen. Prediksjonen er kun modellbasert.
 
+<!-- review:begin no-lic-20261201y-threonine-3 -->
+
+> **Kontrollmerknad (2026-12-01)**: Den opprinnelige indikasjonen som nevnes her, gjelder et flerkomponentpreparat (Maapliv) der Threonine bare er én komponent, og er ikke en godkjent indikasjon for virkestoffet selv (se hurtigoversikten). Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201y-threonine-3 -->
+
 ---
 
 ## Hurtigoversikt
 
 | Punkt | Innhold |
 |------|------|
-| Opprinnelig indikasjon | Maple Syrup Urine Disease (lønnesirupsykdom) |
+| Opprinnelig indikasjon | Ikke registrert i de lokale dataene |
 | Predikert ny indikasjon | Gastroparese |
 | TxGNN-prediksjonsskår | 0,9932 |
 | Evidensnivå | L5 |
 | Markedsstatus i Norge | Markedsført (gyldige tillatelser: 1 av 1) |
 | Antall godkjenninger | 1 (gyldige: 1) |
 | Anbefalt beslutning | Hold |
+
+<!-- review:begin no-lic-20261201y-threonine-1 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Opprinnelig indikasjon / Maple Syrup Urine Disease (lønnesirupsykdom)» Den tidligere teksten var indikasjonen for et flerkomponentpreparat (Maapliv) der Threonine bare er én av komponentene; de lokale dataene har ikke et eget preparat av dette virkestoffet med indikasjonstekst. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201y-threonine-1 -->
 
 ---
 
@@ -128,6 +140,9 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-24 | Rettet: «I tillegg er den eneste norske godkjenningen kansellert, og sikkerhetsdata fra preparatomtalen mangler.» → «I tillegg mangler sikkerhetsdata fra preparatomtalen.» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
+| 2026-12-01 | Opprinnelig indikasjon: «Maple Syrup Urine Disease (lønnesirupsyk» → «Ikke registrert i de lokale dataene» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | description: «Maple Syrup Urine Disease (lønnesirupsyk» → «Ikke registrert i de lokale dataene» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | note: Treonin er en essensiell aminosyre som e | Merknad lagt til | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

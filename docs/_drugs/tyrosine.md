@@ -6,7 +6,7 @@ nav_order: 440
 evidence_level: L5
 indication_count: 10
 last_modified_at: 2026-12-01
-description: "Tyrosine: predikert ny indikasjon Cauda equina-syndrom (evidensnivå L5). Opprinnelig indikasjon: Lønnesirupsykdom (Maple Syrup Urine Disease)"
+description: "Tyrosine: predikert ny indikasjon Cauda equina-syndrom (evidensnivå L5). Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)"
 monitor_inn: "tyrosine"
 predicted_indications: ["cauda equina syndrome", "obsolete neurogenic bladder (disease)", "angle-closure glaucoma", "hyperthyroidism", "postural orthostatic tachycardia syndrome", "hyperthyroxinemia", "resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta", "traumatic glaucoma", "aqueous misdirection", "neovascular glaucoma"]
 ---
@@ -41,13 +41,19 @@ Evidensnivå: **L5** | Predikerte indikasjoner: **10** stk.
 Tyrosin (handelsnavn Maapliv) er registrert for behandling av lønnesirupsykdom (Maple Syrup Urine Disease).
 TxGNN-modellen predikerer at det kan være virksomt ved **cauda equina-syndrom**, men det finnes **ingen kliniske studier og ingen publikasjoner** som støtter denne retningen. Prediksjonen er rent beregningsbasert.
 
+<!-- review:begin no-lic-20261201y-tyrosine-3 -->
+
+> **Kontrollmerknad (2026-12-01)**: Den opprinnelige indikasjonen som nevnes her, gjelder et flerkomponentpreparat (Maapliv) der Tyrosine bare er én komponent, og er ikke en godkjent indikasjon for virkestoffet selv (se hurtigoversikten). Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201y-tyrosine-3 -->
+
 ---
 
 ## Hurtigoversikt
 
 | Punkt | Innhold |
 |------|------|
-| Opprinnelig indikasjon | Lønnesirupsykdom (Maple Syrup Urine Disease) |
+| Opprinnelig indikasjon | Ikke registrert i de lokale dataene |
 | Predikert ny indikasjon | Cauda equina-syndrom |
 | TxGNN-prediksjonsscore | 0,9977 |
 | Evidensnivå | L5 |
@@ -55,6 +61,12 @@ TxGNN-modellen predikerer at det kan være virksomt ved **cauda equina-syndrom**
 | Antall godkjenninger | 1 (gyldige: 1) |
 | Antall tillatelser | 1 (gyldige: 1) |
 | Anbefalt beslutning | Hold |
+
+<!-- review:begin no-lic-20261201y-tyrosine-1 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Opprinnelig indikasjon / Lønnesirupsykdom (Maple Syrup Urine Disease)» Den tidligere teksten var indikasjonen for et flerkomponentpreparat (Maapliv) der Tyrosine bare er én av komponentene; de lokale dataene har ikke et eget preparat av dette virkestoffet med indikasjonstekst. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201y-tyrosine-1 -->
 
 ---
 
@@ -163,6 +175,9 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-06 | Fjernet: «Tillatelsen er avregistrert» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-12-01 | «markedsført i Norge, N gyldige av N» → fjernet | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | Opprinnelig indikasjon: «Lønnesirupsykdom (Maple Syrup Urine Dise» → «Ikke registrert i de lokale dataene» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | description: «Lønnesirupsykdom (Maple Syrup Urine Dise» → «Ikke registrert i de lokale dataene» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | note: Tyrosin (handelsnavn Maapliv) er registr | Merknad lagt til | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

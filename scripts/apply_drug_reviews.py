@@ -167,6 +167,18 @@ def block_end(text, pos):
     return m.start() if m else len(text)
 
 
+_LOCAL_TAILS = None
+
+
+def _local_tails():
+    """description 在地化紀錄（docs/_data/description_local_log.json 的 pages：頁→{tail, original}）；沒有檔就是空"""
+    global _LOCAL_TAILS
+    if _LOCAL_TAILS is None:
+        p = DOCS / "_data" / "description_local_log.json"
+        _LOCAL_TAILS = json.loads(p.read_text(encoding="utf-8")).get("pages", {}) if p.exists() else {}
+    return _LOCAL_TAILS
+
+
 def apply_record(text, rec, problems):
     rid = rec["id"]
     text = strip_block(text, rid)
@@ -185,6 +197,23 @@ def apply_record(text, rec, problems):
         elif find_outside(text, rec["replacement"]) < 0:
             problems.append(f"{rid}：頁面上找不到「作用機轉資料不可得」原句或附出處的作用機轉（頁面可能被改寫，需人工重查）")
         return text
+    if act == "correct" and rec.get("field") == "description":
+        # 2026-12-01（比照 CHTxGNN）：front matter description 的字樣更正（同 description_level：只改 description 那一行、不插查核框，只列在查核紀錄表）
+        m = re.match(r"---\n.*?\n---\n", text, re.S)
+        fm = m.group(0) if m else ""
+        dm = re.search(r"^description:.*$", fm, re.M)
+        if not dm:
+            problems.append(f"{rid}：front matter 沒有 description")
+            return text
+        line = dm.group(0)
+        tail = (_local_tails().get(Path(rec["file"]).stem) or {}).get("tail")
+        if rec["claim"] in line:
+            line = line.replace(rec["claim"], rec["replacement"], 1)
+        elif rec["replacement"] not in line and not (tail and tail in line):
+            problems.append(f"{rid}：description 裡找不到「{rec['claim'][:50]}…」（頁面可能被改寫，需人工重查）")
+            return text
+        fm2 = fm[:dm.start()] + line + fm[dm.end():]
+        return fm2 + text[len(fm):]
     if act == "correct":
         olds = [rec["claim"]] + [h["replacement"] for h in rec.get("history") or []
                                  if h.get("replacement") and h["replacement"] != rec["replacement"]

@@ -6,7 +6,7 @@ nav_order: 194
 evidence_level: L4
 indication_count: 4
 last_modified_at: 2026-12-01
-description: "Glutamic Acid: predikert ny indikasjon Postmenopausal osteoporose (evidensnivå L4). Opprinnelig indikasjon: Ahornsirupsykdom (Maple Syrup Urine Disease)"
+description: "Glutamic Acid: predikert ny indikasjon Postmenopausal osteoporose (evidensnivå L4). Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)"
 monitor_inn: "glutamic acid"
 predicted_indications: ["postmenopausal osteoporosis", "pregnancy associated osteoporosis", "primary hereditary glaucoma", "gastroparesis (disease)"]
 ---
@@ -41,13 +41,19 @@ Evidensnivå: **L4** | Predikerte indikasjoner: **4** stk.
 Glutaminsyre (handelsnavn Maapliv) var opprinnelig godkjent for behandling av ahornsirupsykdom (Maple Syrup Urine Disease).
 TxGNN-modellen forutsier at legemidlet kan ha effekt ved **postmenopausal osteoporose**, men det finnes **ingen kliniske studier** og **ingen direkte kliniske data** for glutaminsyre ved denne tilstanden. Evidensen er i hovedsak indirekte eller forskning på dyr, og den høye prediksjonsscoren er kun en beregningsmessig prediksjon.
 
+<!-- review:begin no-lic-20261201y-glutamic_acid-3 -->
+
+> **Kontrollmerknad (2026-12-01)**: Den opprinnelige indikasjonen som nevnes her, gjelder et flerkomponentpreparat (Maapliv) der Glutamic Acid bare er én komponent, og er ikke en godkjent indikasjon for virkestoffet selv (se hurtigoversikten). Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201y-glutamic_acid-3 -->
+
 ---
 
 ## Hurtigoversikt
 
 | Punkt | Innhold |
 |------|------|
-| Opprinnelig indikasjon | Ahornsirupsykdom (Maple Syrup Urine Disease) |
+| Opprinnelig indikasjon | Ikke registrert i de lokale dataene |
 | Predikert ny indikasjon | Postmenopausal osteoporose |
 | TxGNN-prediksjonsscore | 0,9934 |
 | Evidensnivå | L4 |
@@ -55,6 +61,12 @@ TxGNN-modellen forutsier at legemidlet kan ha effekt ved **postmenopausal osteop
 | Antall godkjenninger | 1 (gyldige: 1) |
 | Antall tillatelser | 1 (gyldige: 1) |
 | Anbefalt beslutning | Hold |
+
+<!-- review:begin no-lic-20261201y-glutamic_acid-1 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Opprinnelig indikasjon / Ahornsirupsykdom (Maple Syrup Urine Disease)» Den tidligere teksten var indikasjonen for et flerkomponentpreparat (Maapliv) der Glutamic Acid bare er én av komponentene; de lokale dataene har ikke et eget preparat av dette virkestoffet med indikasjonstekst. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201y-glutamic_acid-1 -->
 
 ---
 
@@ -148,6 +160,9 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-06 | Fjernet: «siden den eneste tillatelsen er avregistrert» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-12-01 | «…, og markedsført med én av én» → bare evidensen | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | Opprinnelig indikasjon: «Ahornsirupsykdom (Maple Syrup Urine Dise» → «Ikke registrert i de lokale dataene» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | description: «Ahornsirupsykdom (Maple Syrup Urine Dise» → «Ikke registrert i de lokale dataene» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | note: Glutaminsyre (handelsnavn Maapliv) var o | Merknad lagt til | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

@@ -31204,6 +31204,666 @@
    ],
    "checked": "2026-12-01",
    "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "drug": "threonine",
+   "file": "threonine.md",
+   "sources": [
+    {
+     "title": "EMA – Medicines output: medicines report",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 Maapliv（本藥只是成分之一）",
+   "id": "no-lic-20261201y-threonine-1",
+   "action": "correct",
+   "claim": "| Opprinnelig indikasjon | Maple Syrup Urine Disease (lønnesirupsykdom) |",
+   "replacement": "| Opprinnelig indikasjon | Ikke registrert i de lokale dataene |",
+   "summary": "Opprinnelig indikasjon: «Maple Syrup Urine Disease (lønnesirupsyk» → «Ikke registrert i de lokale dataene»",
+   "note": "Den tidligere teksten var indikasjonen for et flerkomponentpreparat (Maapliv) der Threonine bare er én av komponentene; de lokale dataene har ikke et eget preparat av dette virkestoffet med indikasjonstekst."
+  },
+  {
+   "drug": "threonine",
+   "file": "threonine.md",
+   "sources": [
+    {
+     "title": "EMA – Medicines output: medicines report",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 Maapliv（本藥只是成分之一）",
+   "id": "no-lic-20261201y-threonine-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "Maple Syrup Urine Disease (lønnesirupsykdom)",
+   "replacement": "Ikke registrert i de lokale dataene",
+   "summary": "description: «Maple Syrup Urine Disease (lønnesirupsyk» → «Ikke registrert i de lokale dataene»",
+   "note": "Den tidligere teksten var indikasjonen for et flerkomponentpreparat (Maapliv) der Threonine bare er én av komponentene; de lokale dataene har ikke et eget preparat av dette virkestoffet med indikasjonstekst."
+  },
+  {
+   "drug": "threonine",
+   "file": "threonine.md",
+   "sources": [
+    {
+     "title": "EMA – Medicines output: medicines report",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "正文推論以多成分配方的適應症當本藥原適應症；原文不改，只加註",
+   "id": "no-lic-20261201y-threonine-3",
+   "action": "annotate",
+   "claim": "Treonin er en essensiell aminosyre som er godkjent (Maapliv) for behandling av lønnesirupsykdom (Maple Syrup Urine Disease).",
+   "summary": "note: Treonin er en essensiell aminosyre som e",
+   "note": "Den opprinnelige indikasjonen som nevnes her, gjelder et flerkomponentpreparat (Maapliv) der Threonine bare er én komponent, og er ikke en godkjent indikasjon for virkestoffet selv (se hurtigoversikten)."
+  },
+  {
+   "drug": "methionine",
+   "file": "methionine.md",
+   "sources": [
+    {
+     "title": "EMA – Medicines output: medicines report",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 Maapliv（本藥只是成分之一）",
+   "id": "no-lic-20261201y-methionine-1",
+   "action": "correct",
+   "claim": "| Opprinnelig indikasjon | Lønnesirupsykdom (Maple Syrup Urine Disease) |",
+   "replacement": "| Opprinnelig indikasjon | Ikke registrert i de lokale dataene |",
+   "summary": "Opprinnelig indikasjon: «Lønnesirupsykdom (Maple Syrup Urine Dise» → «Ikke registrert i de lokale dataene»",
+   "note": "Den tidligere teksten var indikasjonen for et flerkomponentpreparat (Maapliv) der Methionine bare er én av komponentene; de lokale dataene har ikke et eget preparat av dette virkestoffet med indikasjonstekst."
+  },
+  {
+   "drug": "methionine",
+   "file": "methionine.md",
+   "sources": [
+    {
+     "title": "EMA – Medicines output: medicines report",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 Maapliv（本藥只是成分之一）",
+   "id": "no-lic-20261201y-methionine-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "Lønnesirupsykdom (Maple Syrup Urine Disease)",
+   "replacement": "Ikke registrert i de lokale dataene",
+   "summary": "description: «Lønnesirupsykdom (Maple Syrup Urine Dise» → «Ikke registrert i de lokale dataene»",
+   "note": "Den tidligere teksten var indikasjonen for et flerkomponentpreparat (Maapliv) der Methionine bare er én av komponentene; de lokale dataene har ikke et eget preparat av dette virkestoffet med indikasjonstekst."
+  },
+  {
+   "drug": "methionine",
+   "file": "methionine.md",
+   "sources": [
+    {
+     "title": "EMA – Medicines output: medicines report",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "正文推論以多成分配方的適應症當本藥原適應症；原文不改，只加註",
+   "id": "no-lic-20261201y-methionine-3",
+   "action": "annotate",
+   "claim": "Metionin er en essensiell aminosyre som i Norge/EØS er godkjent for behandling av lønnesirupsykdom (Maple Syrup Urine Disease), under handelsnavnet Maapliv.",
+   "summary": "note: Metionin er en essensiell aminosyre som ",
+   "note": "Den opprinnelige indikasjonen som nevnes her, gjelder et flerkomponentpreparat (Maapliv) der Methionine bare er én komponent, og er ikke en godkjent indikasjon for virkestoffet selv (se hurtigoversikten)."
+  },
+  {
+   "drug": "glutamic_acid",
+   "file": "glutamic_acid.md",
+   "sources": [
+    {
+     "title": "EMA – Medicines output: medicines report",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 Maapliv（本藥只是成分之一）",
+   "id": "no-lic-20261201y-glutamic_acid-1",
+   "action": "correct",
+   "claim": "| Opprinnelig indikasjon | Ahornsirupsykdom (Maple Syrup Urine Disease) |",
+   "replacement": "| Opprinnelig indikasjon | Ikke registrert i de lokale dataene |",
+   "summary": "Opprinnelig indikasjon: «Ahornsirupsykdom (Maple Syrup Urine Dise» → «Ikke registrert i de lokale dataene»",
+   "note": "Den tidligere teksten var indikasjonen for et flerkomponentpreparat (Maapliv) der Glutamic Acid bare er én av komponentene; de lokale dataene har ikke et eget preparat av dette virkestoffet med indikasjonstekst."
+  },
+  {
+   "drug": "glutamic_acid",
+   "file": "glutamic_acid.md",
+   "sources": [
+    {
+     "title": "EMA – Medicines output: medicines report",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 Maapliv（本藥只是成分之一）",
+   "id": "no-lic-20261201y-glutamic_acid-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "Ahornsirupsykdom (Maple Syrup Urine Disease)",
+   "replacement": "Ikke registrert i de lokale dataene",
+   "summary": "description: «Ahornsirupsykdom (Maple Syrup Urine Dise» → «Ikke registrert i de lokale dataene»",
+   "note": "Den tidligere teksten var indikasjonen for et flerkomponentpreparat (Maapliv) der Glutamic Acid bare er én av komponentene; de lokale dataene har ikke et eget preparat av dette virkestoffet med indikasjonstekst."
+  },
+  {
+   "drug": "glutamic_acid",
+   "file": "glutamic_acid.md",
+   "sources": [
+    {
+     "title": "EMA – Medicines output: medicines report",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "正文推論以多成分配方的適應症當本藥原適應症；原文不改，只加註",
+   "id": "no-lic-20261201y-glutamic_acid-3",
+   "action": "annotate",
+   "claim": "Glutaminsyre (handelsnavn Maapliv) var opprinnelig godkjent for behandling av ahornsirupsykdom (Maple Syrup Urine Disease).",
+   "summary": "note: Glutaminsyre (handelsnavn Maapliv) var o",
+   "note": "Den opprinnelige indikasjonen som nevnes her, gjelder et flerkomponentpreparat (Maapliv) der Glutamic Acid bare er én komponent, og er ikke en godkjent indikasjon for virkestoffet selv (se hurtigoversikten)."
+  },
+  {
+   "drug": "aspartic_acid",
+   "file": "aspartic_acid.md",
+   "sources": [
+    {
+     "title": "EMA – Medicines output: medicines report",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 Maapliv（本藥只是成分之一）",
+   "id": "no-lic-20261201y-aspartic_acid-1",
+   "action": "correct",
+   "claim": "| Opprinnelig indikasjon | Ahornsirupsykdom (Maple Syrup Urine Disease) |",
+   "replacement": "| Opprinnelig indikasjon | Ikke registrert i de lokale dataene |",
+   "summary": "Opprinnelig indikasjon: «Ahornsirupsykdom (Maple Syrup Urine Dise» → «Ikke registrert i de lokale dataene»",
+   "note": "Den tidligere teksten var indikasjonen for et flerkomponentpreparat (Maapliv) der Aspartic Acid bare er én av komponentene; de lokale dataene har ikke et eget preparat av dette virkestoffet med indikasjonstekst."
+  },
+  {
+   "drug": "aspartic_acid",
+   "file": "aspartic_acid.md",
+   "sources": [
+    {
+     "title": "EMA – Medicines output: medicines report",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 Maapliv（本藥只是成分之一）",
+   "id": "no-lic-20261201y-aspartic_acid-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "Ahornsirupsykdom (Maple Syrup Urine Disease)",
+   "replacement": "Ikke registrert i de lokale dataene",
+   "summary": "description: «Ahornsirupsykdom (Maple Syrup Urine Dise» → «Ikke registrert i de lokale dataene»",
+   "note": "Den tidligere teksten var indikasjonen for et flerkomponentpreparat (Maapliv) der Aspartic Acid bare er én av komponentene; de lokale dataene har ikke et eget preparat av dette virkestoffet med indikasjonstekst."
+  },
+  {
+   "drug": "aspartic_acid",
+   "file": "aspartic_acid.md",
+   "sources": [
+    {
+     "title": "EMA – Medicines output: medicines report",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "正文推論以多成分配方的適應症當本藥原適應症；原文不改，只加註",
+   "id": "no-lic-20261201y-aspartic_acid-3",
+   "action": "annotate",
+   "claim": "Asparaginsyre (i EMAs data del av Maapliv) var opprinnelig godkjent til behandling av **ahornsirupsykdom (Maple Syrup Urine Disease)**.",
+   "summary": "note: Asparaginsyre (i EMAs data del av Maapli",
+   "note": "Den opprinnelige indikasjonen som nevnes her, gjelder et flerkomponentpreparat (Maapliv) der Aspartic Acid bare er én komponent, og er ikke en godkjent indikasjon for virkestoffet selv (se hurtigoversikten)."
+  },
+  {
+   "drug": "glycine",
+   "file": "glycine.md",
+   "sources": [
+    {
+     "title": "EMA – Medicines output: medicines report",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 Maapliv（本藥只是成分之一）",
+   "id": "no-lic-20261201y-glycine-1",
+   "action": "correct",
+   "claim": "| Opprinnelig indikasjon | Lønnesirupsykdom (Maple Syrup Urine Disease) |",
+   "replacement": "| Opprinnelig indikasjon | Ikke registrert i de lokale dataene |",
+   "summary": "Opprinnelig indikasjon: «Lønnesirupsykdom (Maple Syrup Urine Dise» → «Ikke registrert i de lokale dataene»",
+   "note": "Den tidligere teksten var indikasjonen for et flerkomponentpreparat (Maapliv) der Glycine bare er én av komponentene; de lokale dataene har ikke et eget preparat av dette virkestoffet med indikasjonstekst."
+  },
+  {
+   "drug": "glycine",
+   "file": "glycine.md",
+   "sources": [
+    {
+     "title": "EMA – Medicines output: medicines report",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 Maapliv（本藥只是成分之一）",
+   "id": "no-lic-20261201y-glycine-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "Lønnesirupsykdom (Maple Syrup Urine Disease)",
+   "replacement": "Ikke registrert i de lokale dataene",
+   "summary": "description: «Lønnesirupsykdom (Maple Syrup Urine Dise» → «Ikke registrert i de lokale dataene»",
+   "note": "Den tidligere teksten var indikasjonen for et flerkomponentpreparat (Maapliv) der Glycine bare er én av komponentene; de lokale dataene har ikke et eget preparat av dette virkestoffet med indikasjonstekst."
+  },
+  {
+   "drug": "glycine",
+   "file": "glycine.md",
+   "sources": [
+    {
+     "title": "EMA – Medicines output: medicines report",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "正文推論以多成分配方的適應症當本藥原適應症；原文不改，只加註",
+   "id": "no-lic-20261201y-glycine-3",
+   "action": "annotate",
+   "claim": "Glycin (Maapliv) var opprinnelig godkjent i Europa for behandling av lønnesirupsykdom (Maple Syrup Urine Disease, MSUD).",
+   "summary": "note: Glycin (Maapliv) var opprinnelig godkjen",
+   "note": "Den opprinnelige indikasjonen som nevnes her, gjelder et flerkomponentpreparat (Maapliv) der Glycine bare er én komponent, og er ikke en godkjent indikasjon for virkestoffet selv (se hurtigoversikten)."
+  },
+  {
+   "drug": "alanine",
+   "file": "alanine.md",
+   "sources": [
+    {
+     "title": "EMA – Medicines output: medicines report",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 Maapliv（本藥只是成分之一）",
+   "id": "no-lic-20261201y-alanine-1",
+   "action": "correct",
+   "claim": "| Opprinnelig indikasjon | Lønnesirupsykdom (Maple Syrup Urine Disease) |",
+   "replacement": "| Opprinnelig indikasjon | Ikke registrert i de lokale dataene |",
+   "summary": "Opprinnelig indikasjon: «Lønnesirupsykdom (Maple Syrup Urine Dise» → «Ikke registrert i de lokale dataene»",
+   "note": "Den tidligere teksten var indikasjonen for et flerkomponentpreparat (Maapliv) der Alanine bare er én av komponentene; de lokale dataene har ikke et eget preparat av dette virkestoffet med indikasjonstekst."
+  },
+  {
+   "drug": "alanine",
+   "file": "alanine.md",
+   "sources": [
+    {
+     "title": "EMA – Medicines output: medicines report",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 Maapliv（本藥只是成分之一）",
+   "id": "no-lic-20261201y-alanine-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "Lønnesirupsykdom (Maple Syrup Urine Disease)",
+   "replacement": "Ikke registrert i de lokale dataene",
+   "summary": "description: «Lønnesirupsykdom (Maple Syrup Urine Dise» → «Ikke registrert i de lokale dataene»",
+   "note": "Den tidligere teksten var indikasjonen for et flerkomponentpreparat (Maapliv) der Alanine bare er én av komponentene; de lokale dataene har ikke et eget preparat av dette virkestoffet med indikasjonstekst."
+  },
+  {
+   "drug": "alanine",
+   "file": "alanine.md",
+   "sources": [
+    {
+     "title": "EMA – Medicines output: medicines report",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "正文推論以多成分配方的適應症當本藥原適應症；原文不改，只加註",
+   "id": "no-lic-20261201y-alanine-3",
+   "action": "annotate",
+   "claim": "Alanin er en aminosyre som i produktet Maapliv er godkjent for behandling av lønnesirupsykdom (Maple Syrup Urine Disease).",
+   "summary": "note: Alanin er en aminosyre som i produktet M",
+   "note": "Den opprinnelige indikasjonen som nevnes her, gjelder et flerkomponentpreparat (Maapliv) der Alanine bare er én komponent, og er ikke en godkjent indikasjon for virkestoffet selv (se hurtigoversikten)."
+  },
+  {
+   "drug": "serine",
+   "file": "serine.md",
+   "sources": [
+    {
+     "title": "EMA – Medicines output: medicines report",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 Maapliv（本藥只是成分之一）",
+   "id": "no-lic-20261201y-serine-1",
+   "action": "correct",
+   "claim": "| Opprinnelig indikasjon | Lønnesirupsyke (Maple Syrup Urine Disease) |",
+   "replacement": "| Opprinnelig indikasjon | Ikke registrert i de lokale dataene |",
+   "summary": "Opprinnelig indikasjon: «Lønnesirupsyke (Maple Syrup Urine Diseas» → «Ikke registrert i de lokale dataene»",
+   "note": "Den tidligere teksten var indikasjonen for et flerkomponentpreparat (Maapliv) der Serine bare er én av komponentene; de lokale dataene har ikke et eget preparat av dette virkestoffet med indikasjonstekst."
+  },
+  {
+   "drug": "serine",
+   "file": "serine.md",
+   "sources": [
+    {
+     "title": "EMA – Medicines output: medicines report",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 Maapliv（本藥只是成分之一）",
+   "id": "no-lic-20261201y-serine-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "Lønnesirupsyke (Maple Syrup Urine Disease)",
+   "replacement": "Ikke registrert i de lokale dataene",
+   "summary": "description: «Lønnesirupsyke (Maple Syrup Urine Diseas» → «Ikke registrert i de lokale dataene»",
+   "note": "Den tidligere teksten var indikasjonen for et flerkomponentpreparat (Maapliv) der Serine bare er én av komponentene; de lokale dataene har ikke et eget preparat av dette virkestoffet med indikasjonstekst."
+  },
+  {
+   "drug": "serine",
+   "file": "serine.md",
+   "sources": [
+    {
+     "title": "EMA – Medicines output: medicines report",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "正文推論以多成分配方的適應症當本藥原適應症；原文不改，只加註",
+   "id": "no-lic-20261201y-serine-3",
+   "action": "annotate",
+   "claim": "Serin er en aminosyre som i EU er godkjent under handelsnavnet Maapliv, opprinnelig for behandling av **lønnesirupsyke** (Maple Syrup Urine Disease).",
+   "summary": "note: Serin er en aminosyre som i EU er godkje",
+   "note": "Den opprinnelige indikasjonen som nevnes her, gjelder et flerkomponentpreparat (Maapliv) der Serine bare er én komponent, og er ikke en godkjent indikasjon for virkestoffet selv (se hurtigoversikten)."
+  },
+  {
+   "drug": "tryptophan",
+   "file": "tryptophan.md",
+   "sources": [
+    {
+     "title": "EMA – Medicines output: medicines report",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 Maapliv（本藥只是成分之一）",
+   "id": "no-lic-20261201y-tryptophan-1",
+   "action": "correct",
+   "claim": "| Opprinnelig indikasjon | Lønnesirupsyke (Maple Syrup Urine Disease) |",
+   "replacement": "| Opprinnelig indikasjon | Ikke registrert i de lokale dataene |",
+   "summary": "Opprinnelig indikasjon: «Lønnesirupsyke (Maple Syrup Urine Diseas» → «Ikke registrert i de lokale dataene»",
+   "note": "Den tidligere teksten var indikasjonen for et flerkomponentpreparat (Maapliv) der Tryptophan bare er én av komponentene; de lokale dataene har ikke et eget preparat av dette virkestoffet med indikasjonstekst."
+  },
+  {
+   "drug": "tryptophan",
+   "file": "tryptophan.md",
+   "sources": [
+    {
+     "title": "EMA – Medicines output: medicines report",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 Maapliv（本藥只是成分之一）",
+   "id": "no-lic-20261201y-tryptophan-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "Lønnesirupsyke (Maple Syrup Urine Disease)",
+   "replacement": "Ikke registrert i de lokale dataene",
+   "summary": "description: «Lønnesirupsyke (Maple Syrup Urine Diseas» → «Ikke registrert i de lokale dataene»",
+   "note": "Den tidligere teksten var indikasjonen for et flerkomponentpreparat (Maapliv) der Tryptophan bare er én av komponentene; de lokale dataene har ikke et eget preparat av dette virkestoffet med indikasjonstekst."
+  },
+  {
+   "drug": "tryptophan",
+   "file": "tryptophan.md",
+   "sources": [
+    {
+     "title": "EMA – Medicines output: medicines report",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "正文推論以多成分配方的適應症當本藥原適應症；原文不改，只加註",
+   "id": "no-lic-20261201y-tryptophan-3",
+   "action": "annotate",
+   "claim": "Preparatet Maapliv var godkjent for behandling av lønnesirupsyke (Maple Syrup Urine Disease).",
+   "summary": "note: Preparatet Maapliv var godkjent for beha",
+   "note": "Den opprinnelige indikasjonen som nevnes her, gjelder et flerkomponentpreparat (Maapliv) der Tryptophan bare er én komponent, og er ikke en godkjent indikasjon for virkestoffet selv (se hurtigoversikten)."
+  },
+  {
+   "drug": "phenylalanine",
+   "file": "phenylalanine.md",
+   "sources": [
+    {
+     "title": "EMA – Medicines output: medicines report",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 Maapliv（本藥只是成分之一）",
+   "id": "no-lic-20261201y-phenylalanine-1",
+   "action": "correct",
+   "claim": "| Opprinnelig indikasjon | Maple Syrup Urine Disease (lønnesirupsykdom) |",
+   "replacement": "| Opprinnelig indikasjon | Ikke registrert i de lokale dataene |",
+   "summary": "Opprinnelig indikasjon: «Maple Syrup Urine Disease (lønnesirupsyk» → «Ikke registrert i de lokale dataene»",
+   "note": "Den tidligere teksten var indikasjonen for et flerkomponentpreparat (Maapliv) der Phenylalanine bare er én av komponentene; de lokale dataene har ikke et eget preparat av dette virkestoffet med indikasjonstekst."
+  },
+  {
+   "drug": "phenylalanine",
+   "file": "phenylalanine.md",
+   "sources": [
+    {
+     "title": "EMA – Medicines output: medicines report",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 Maapliv（本藥只是成分之一）",
+   "id": "no-lic-20261201y-phenylalanine-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "Maple Syrup Urine Disease (lønnesirupsykdom)",
+   "replacement": "Ikke registrert i de lokale dataene",
+   "summary": "description: «Maple Syrup Urine Disease (lønnesirupsyk» → «Ikke registrert i de lokale dataene»",
+   "note": "Den tidligere teksten var indikasjonen for et flerkomponentpreparat (Maapliv) der Phenylalanine bare er én av komponentene; de lokale dataene har ikke et eget preparat av dette virkestoffet med indikasjonstekst."
+  },
+  {
+   "drug": "phenylalanine",
+   "file": "phenylalanine.md",
+   "sources": [
+    {
+     "title": "EMA – Medicines output: medicines report",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "正文推論以多成分配方的適應症當本藥原適應症；原文不改，只加註",
+   "id": "no-lic-20261201y-phenylalanine-3",
+   "action": "annotate",
+   "claim": "Fenylalanin (handelsnavn Maapliv) var opprinnelig godkjent for behandling av lønnesirupsykdom (Maple Syrup Urine Disease).",
+   "summary": "note: Fenylalanin (handelsnavn Maapliv) var op",
+   "note": "Den opprinnelige indikasjonen som nevnes her, gjelder et flerkomponentpreparat (Maapliv) der Phenylalanine bare er én komponent, og er ikke en godkjent indikasjon for virkestoffet selv (se hurtigoversikten)."
+  },
+  {
+   "drug": "histidine",
+   "file": "histidine.md",
+   "sources": [
+    {
+     "title": "EMA – Medicines output: medicines report",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 Maapliv（本藥只是成分之一）",
+   "id": "no-lic-20261201y-histidine-1",
+   "action": "correct",
+   "claim": "| Opprinnelig indikasjon | Lønnesirupsykdom (Maple Syrup Urine Disease) |",
+   "replacement": "| Opprinnelig indikasjon | Ikke registrert i de lokale dataene |",
+   "summary": "Opprinnelig indikasjon: «Lønnesirupsykdom (Maple Syrup Urine Dise» → «Ikke registrert i de lokale dataene»",
+   "note": "Den tidligere teksten var indikasjonen for et flerkomponentpreparat (Maapliv) der Histidine bare er én av komponentene; de lokale dataene har ikke et eget preparat av dette virkestoffet med indikasjonstekst."
+  },
+  {
+   "drug": "histidine",
+   "file": "histidine.md",
+   "sources": [
+    {
+     "title": "EMA – Medicines output: medicines report",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 Maapliv（本藥只是成分之一）",
+   "id": "no-lic-20261201y-histidine-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "Lønnesirupsykdom (Maple Syrup Urine Disease)",
+   "replacement": "Ikke registrert i de lokale dataene",
+   "summary": "description: «Lønnesirupsykdom (Maple Syrup Urine Dise» → «Ikke registrert i de lokale dataene»",
+   "note": "Den tidligere teksten var indikasjonen for et flerkomponentpreparat (Maapliv) der Histidine bare er én av komponentene; de lokale dataene har ikke et eget preparat av dette virkestoffet med indikasjonstekst."
+  },
+  {
+   "drug": "histidine",
+   "file": "histidine.md",
+   "sources": [
+    {
+     "title": "EMA – Medicines output: medicines report",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "正文推論以多成分配方的適應症當本藥原適應症；原文不改，只加註",
+   "id": "no-lic-20261201y-histidine-3",
+   "action": "annotate",
+   "claim": "Histidin er en aminosyre som inngår i Maapliv (EMAs data) og opprinnelig ble brukt ved lønnesirupsykdom (Maple Syrup Urine Disease).",
+   "summary": "note: Histidin er en aminosyre som inngår i Ma",
+   "note": "Den opprinnelige indikasjonen som nevnes her, gjelder et flerkomponentpreparat (Maapliv) der Histidine bare er én komponent, og er ikke en godkjent indikasjon for virkestoffet selv (se hurtigoversikten)."
+  },
+  {
+   "drug": "tyrosine",
+   "file": "tyrosine.md",
+   "sources": [
+    {
+     "title": "EMA – Medicines output: medicines report",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 Maapliv（本藥只是成分之一）",
+   "id": "no-lic-20261201y-tyrosine-1",
+   "action": "correct",
+   "claim": "| Opprinnelig indikasjon | Lønnesirupsykdom (Maple Syrup Urine Disease) |",
+   "replacement": "| Opprinnelig indikasjon | Ikke registrert i de lokale dataene |",
+   "summary": "Opprinnelig indikasjon: «Lønnesirupsykdom (Maple Syrup Urine Dise» → «Ikke registrert i de lokale dataene»",
+   "note": "Den tidligere teksten var indikasjonen for et flerkomponentpreparat (Maapliv) der Tyrosine bare er én av komponentene; de lokale dataene har ikke et eget preparat av dette virkestoffet med indikasjonstekst."
+  },
+  {
+   "drug": "tyrosine",
+   "file": "tyrosine.md",
+   "sources": [
+    {
+     "title": "EMA – Medicines output: medicines report",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "原適應症取自多成分配方 Maapliv（本藥只是成分之一）",
+   "id": "no-lic-20261201y-tyrosine-2",
+   "action": "correct",
+   "field": "description",
+   "claim": "Lønnesirupsykdom (Maple Syrup Urine Disease)",
+   "replacement": "Ikke registrert i de lokale dataene",
+   "summary": "description: «Lønnesirupsykdom (Maple Syrup Urine Dise» → «Ikke registrert i de lokale dataene»",
+   "note": "Den tidligere teksten var indikasjonen for et flerkomponentpreparat (Maapliv) der Tyrosine bare er én av komponentene; de lokale dataene har ikke et eget preparat av dette virkestoffet med indikasjonstekst."
+  },
+  {
+   "drug": "tyrosine",
+   "file": "tyrosine.md",
+   "sources": [
+    {
+     "title": "EMA – Medicines output: medicines report",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01（用戶決定「只改確實錯的那類」）：原適應症取自多成分配方（本藥只是成分之一）的頁，逐頁對照證據包全部品項更正；本藥另有自己品項的改成該品項原文，沒有的改成本站「本地資料未記載」寫法；推論句只加註",
+   "finding": "正文推論以多成分配方的適應症當本藥原適應症；原文不改，只加註",
+   "id": "no-lic-20261201y-tyrosine-3",
+   "action": "annotate",
+   "claim": "Tyrosin (handelsnavn Maapliv) er registrert for behandling av lønnesirupsykdom (Maple Syrup Urine Disease).",
+   "summary": "note: Tyrosin (handelsnavn Maapliv) er registr",
+   "note": "Den opprinnelige indikasjonen som nevnes her, gjelder et flerkomponentpreparat (Maapliv) der Tyrosine bare er én komponent, og er ikke en godkjent indikasjon for virkestoffet selv (se hurtigoversikten)."
   }
  ]
 }

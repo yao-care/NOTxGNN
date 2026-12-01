@@ -5,8 +5,8 @@ parent: Kun modellprediksjon (L5)
 nav_order: 41
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
-description: "Aspartic Acid: predikert ny indikasjon Renal tubulær acidose (evidensnivå L5). Opprinnelig indikasjon: Ahornsirupsykdom (Maple Syrup Urine Disease)"
+last_modified_at: 2026-12-01
+description: "Aspartic Acid: predikert ny indikasjon Renal tubulær acidose (evidensnivå L5). Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)"
 monitor_inn: "aspartic acid"
 predicted_indications: ["renal tubular acidosis"]
 ---
@@ -46,19 +46,31 @@ Asparaginsyre (i EMAs data del av Maapliv) var opprinnelig godkjent til behandli
 
 <!-- review:end no-lic-20261201s-aspartic_acid-1 -->
 
+<!-- review:begin no-lic-20261201y-aspartic_acid-3 -->
+
+> **Kontrollmerknad (2026-12-01)**: Den opprinnelige indikasjonen som nevnes her, gjelder et flerkomponentpreparat (Maapliv) der Aspartic Acid bare er én komponent, og er ikke en godkjent indikasjon for virkestoffet selv (se hurtigoversikten). Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201y-aspartic_acid-3 -->
+
 ---
 
 ## Hurtigoversikt
 
 | Punkt | Innhold |
 |------|------|
-| Opprinnelig indikasjon | Ahornsirupsykdom (Maple Syrup Urine Disease) |
+| Opprinnelig indikasjon | Ikke registrert i de lokale dataene |
 | Predikert ny indikasjon | Renal tubulær acidose |
 | TxGNN-prediksjonsscore | 0,9947 |
 | Evidensnivå | L5 |
 | Markedsstatus i Norge | Markedsført (gyldige tillatelser: 1 av 1) |
 | Antall godkjenninger | 1 (gyldige: 1) |
 | Anbefalt beslutning | Hold |
+
+<!-- review:begin no-lic-20261201y-aspartic_acid-1 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Opprinnelig indikasjon / Ahornsirupsykdom (Maple Syrup Urine Disease)» Den tidligere teksten var indikasjonen for et flerkomponentpreparat (Maapliv) der Aspartic Acid bare er én av komponentene; de lokale dataene har ikke et eget preparat av dette virkestoffet med indikasjonstekst. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201y-aspartic_acid-1 -->
 
 ---
 
@@ -156,6 +168,9 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-24 | Rettet: «I tillegg er den eneste norske godkjenningen kansellert, og sikkerhetsdata fra preparatomtalen mangler.» → «I tillegg mangler sikkerhetsdata fra preparatomtalen.» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-12-01 | «markedsført som Maapliv» → del av Maapliv i EMAs data | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | Opprinnelig indikasjon: «Ahornsirupsykdom (Maple Syrup Urine Dise» → «Ikke registrert i de lokale dataene» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | description: «Ahornsirupsykdom (Maple Syrup Urine Dise» → «Ikke registrert i de lokale dataene» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | note: Asparaginsyre (i EMAs data del av Maapli | Merknad lagt til | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

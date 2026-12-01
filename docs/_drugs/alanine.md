@@ -6,7 +6,7 @@ nav_order: 21
 evidence_level: L5
 indication_count: 1
 last_modified_at: 2026-12-01
-description: "Alanine: predikert ny indikasjon Gastroparese (evidensnivå L5). Opprinnelig indikasjon: Lønnesirupsykdom (Maple Syrup Urine Disease)"
+description: "Alanine: predikert ny indikasjon Gastroparese (evidensnivå L5). Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)"
 monitor_inn: "alanine"
 predicted_indications: ["gastroparesis (disease)"]
 ---
@@ -40,13 +40,19 @@ Evidensnivå: **L5** | Predikerte indikasjoner: **1** stk.
 
 Alanin er en aminosyre som i produktet Maapliv er godkjent for behandling av lønnesirupsykdom (Maple Syrup Urine Disease). TxGNN-modellen forutsier at den kan være aktuell for **gastroparese**, men det finnes **ingen registrerte kliniske studier** og bare **3 publikasjoner** med svak tilknytning til denne retningen. Forutsigelsen bygger i praksis kun på en datamodell.
 
+<!-- review:begin no-lic-20261201y-alanine-3 -->
+
+> **Kontrollmerknad (2026-12-01)**: Den opprinnelige indikasjonen som nevnes her, gjelder et flerkomponentpreparat (Maapliv) der Alanine bare er én komponent, og er ikke en godkjent indikasjon for virkestoffet selv (se hurtigoversikten). Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201y-alanine-3 -->
+
 ---
 
 ## Hurtigoversikt
 
 | Punkt | Innhold |
 |------|------|
-| Opprinnelig indikasjon | Lønnesirupsykdom (Maple Syrup Urine Disease) |
+| Opprinnelig indikasjon | Ikke registrert i de lokale dataene |
 | Foreslått ny indikasjon | Gastroparese |
 | TxGNN-prediksjonsscore | 0,9937 |
 | Evidensnivå | L5 |
@@ -54,6 +60,12 @@ Alanin er en aminosyre som i produktet Maapliv er godkjent for behandling av lø
 | Antall godkjenninger | 1 (gyldige: 1) |
 | Antall tillatelser | 1 (gyldige: 1) |
 | Anbefalt beslutning | Hold |
+
+<!-- review:begin no-lic-20261201y-alanine-1 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Opprinnelig indikasjon / Lønnesirupsykdom (Maple Syrup Urine Disease)» Den tidligere teksten var indikasjonen for et flerkomponentpreparat (Maapliv) der Alanine bare er én av komponentene; de lokale dataene har ikke et eget preparat av dette virkestoffet med indikasjonstekst. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201y-alanine-1 -->
 
 ---
 
@@ -142,6 +154,9 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-06 | Fjernet: «I tillegg er produktet avregistrert i Norge, og s» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
+| 2026-12-01 | Opprinnelig indikasjon: «Lønnesirupsykdom (Maple Syrup Urine Dise» → «Ikke registrert i de lokale dataene» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | description: «Lønnesirupsykdom (Maple Syrup Urine Dise» → «Ikke registrert i de lokale dataene» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | note: Alanin er en aminosyre som i produktet M | Merknad lagt til | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

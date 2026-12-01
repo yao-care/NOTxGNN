@@ -6,6 +6,16 @@
       "original": "Opprinnelig indikasjon: Ikke registrert i de lokale dataene",
       "date": "2026-11-19"
     },
+    "alanine": {
+      "tail": "Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)",
+      "original": "Opprinnelig indikasjon: Ikke registrert i de lokale dataene",
+      "date": "2026-12-01"
+    },
+    "aspartic_acid": {
+      "tail": "Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)",
+      "original": "Opprinnelig indikasjon: Ikke registrert i de lokale dataene",
+      "date": "2026-12-01"
+    },
     "cytarabine": {
       "tail": "Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)",
       "original": "Opprinnelig indikasjon: Ikke registrert i de lokale dataene",
@@ -26,20 +36,45 @@
       "original": "Opprinnelig indikasjon: Ikke registrert i de lokale dataene",
       "date": "2026-11-19"
     },
+    "glutamic_acid": {
+      "tail": "Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)",
+      "original": "Opprinnelig indikasjon: Ikke registrert i de lokale dataene",
+      "date": "2026-12-01"
+    },
+    "glycine": {
+      "tail": "Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)",
+      "original": "Opprinnelig indikasjon: Ikke registrert i de lokale dataene",
+      "date": "2026-12-01"
+    },
     "grazoprevir": {
       "tail": "Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)",
       "original": "Opprinnelig indikasjon: Ikke registrert i de lokale dataene",
       "date": "2026-11-19"
+    },
+    "histidine": {
+      "tail": "Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)",
+      "original": "Opprinnelig indikasjon: Ikke registrert i de lokale dataene",
+      "date": "2026-12-01"
     },
     "meropenem": {
       "tail": "Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)",
       "original": "Opprinnelig indikasjon: Ikke registrert i de lokale dataene",
       "date": "2026-11-19"
     },
+    "methionine": {
+      "tail": "Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)",
+      "original": "Opprinnelig indikasjon: Ikke registrert i de lokale dataene",
+      "date": "2026-12-01"
+    },
     "oteracil": {
       "tail": "Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)",
       "original": "Opprinnelig indikasjon: Ikke registrert i de lokale dataene",
       "date": "2026-11-19"
+    },
+    "phenylalanine": {
+      "tail": "Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)",
+      "original": "Opprinnelig indikasjon: Ikke registrert i de lokale dataene",
+      "date": "2026-12-01"
     },
     "sacubitril": {
       "tail": "Sentrale EU-godkjenninger (EMA): 2 (gyldige: 2)",
@@ -51,15 +86,35 @@
       "original": "Opprinnelig indikasjon: Ikke registrert i de lokale dataene",
       "date": "2026-11-19"
     },
+    "serine": {
+      "tail": "Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)",
+      "original": "Opprinnelig indikasjon: Ikke registrert i de lokale dataene",
+      "date": "2026-12-01"
+    },
     "tegafur": {
       "tail": "Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)",
       "original": "Opprinnelig indikasjon: Ikke registrert i de lokale dataene",
       "date": "2026-11-19"
     },
+    "threonine": {
+      "tail": "Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)",
+      "original": "Opprinnelig indikasjon: Ikke registrert i de lokale dataene",
+      "date": "2026-12-01"
+    },
     "tipiracil": {
       "tail": "Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)",
       "original": "Opprinnelig indikasjon: Ikke registrert i de lokale dataene",
       "date": "2026-11-19"
+    },
+    "tryptophan": {
+      "tail": "Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)",
+      "original": "Opprinnelig indikasjon: Ikke registrert i de lokale dataene",
+      "date": "2026-12-01"
+    },
+    "tyrosine": {
+      "tail": "Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)",
+      "original": "Opprinnelig indikasjon: Ikke registrert i de lokale dataene",
+      "date": "2026-12-01"
     }
   },
   "entries": [
@@ -145,6 +200,83 @@
       "date": "2026-11-19",
       "from": "\"Tipiracil: predikert ny indikasjon Cecum villøst adenom (cecum villous adenoma) (evidensnivå L5). Opprinnelig indikasjon: Ikke registrert i de lokale dataene\"",
       "to": "\"Tipiracil: predikert ny indikasjon Cecum villøst adenom (cecum villous adenoma) (evidensnivå L5). Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/alanine.md",
+      "date": "2026-12-01",
+      "from": "\"Alanine: predikert ny indikasjon Gastroparese (evidensnivå L5). Opprinnelig indikasjon: Ikke registrert i de lokale dataene\"",
+      "to": "\"Alanine: predikert ny indikasjon Gastroparese (evidensnivå L5). Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/aspartic_acid.md",
+      "date": "2026-12-01",
+      "from": "\"Aspartic Acid: predikert ny indikasjon Renal tubulær acidose (evidensnivå L5). Opprinnelig indikasjon: Ikke registrert i de lokale dataene\"",
+      "to": "\"Aspartic Acid: predikert ny indikasjon Renal tubulær acidose (evidensnivå L5). Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/glutamic_acid.md",
+      "date": "2026-12-01",
+      "from": "\"Glutamic Acid: predikert ny indikasjon Postmenopausal osteoporose (evidensnivå L4). Opprinnelig indikasjon: Ikke registrert i de lokale dataene\"",
+      "to": "\"Glutamic Acid: predikert ny indikasjon Postmenopausal osteoporose (evidensnivå L4). Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/glycine.md",
+      "date": "2026-12-01",
+      "from": "\"Glycine: predikert ny indikasjon Sykdom i nesehulen (nasal cavity disease) (evidensnivå L5). Opprinnelig indikasjon: Ikke registrert i de lokale dataene\"",
+      "to": "\"Glycine: predikert ny indikasjon Sykdom i nesehulen (nasal cavity disease) (evidensnivå L5). Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/histidine.md",
+      "date": "2026-12-01",
+      "from": "\"Histidine: predikert ny indikasjon Gastroparese (evidensnivå L5). Opprinnelig indikasjon: Ikke registrert i de lokale dataene\"",
+      "to": "\"Histidine: predikert ny indikasjon Gastroparese (evidensnivå L5). Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/methionine.md",
+      "date": "2026-12-01",
+      "from": "\"Methionine: predikert ny indikasjon Akne (evidensnivå L5). Opprinnelig indikasjon: Ikke registrert i de lokale dataene\"",
+      "to": "\"Methionine: predikert ny indikasjon Akne (evidensnivå L5). Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/phenylalanine.md",
+      "date": "2026-12-01",
+      "from": "\"Phenylalanine: predikert ny indikasjon Skleroserende kolangitt (evidensnivå L4). Opprinnelig indikasjon: Ikke registrert i de lokale dataene\"",
+      "to": "\"Phenylalanine: predikert ny indikasjon Skleroserende kolangitt (evidensnivå L4). Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/serine.md",
+      "date": "2026-12-01",
+      "from": "\"Serine: predikert ny indikasjon Familiær visceral myopati (evidensnivå L5). Opprinnelig indikasjon: Ikke registrert i de lokale dataene\"",
+      "to": "\"Serine: predikert ny indikasjon Familiær visceral myopati (evidensnivå L5). Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/threonine.md",
+      "date": "2026-12-01",
+      "from": "\"Threonine: predikert ny indikasjon Gastroparese (evidensnivå L5). Opprinnelig indikasjon: Ikke registrert i de lokale dataene\"",
+      "to": "\"Threonine: predikert ny indikasjon Gastroparese (evidensnivå L5). Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/tryptophan.md",
+      "date": "2026-12-01",
+      "from": "\"Tryptophan: predikert ny indikasjon Restless legs-syndrom (evidensnivå L3). Opprinnelig indikasjon: Ikke registrert i de lokale dataene\"",
+      "to": "\"Tryptophan: predikert ny indikasjon Restless legs-syndrom (evidensnivå L3). Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/tyrosine.md",
+      "date": "2026-12-01",
+      "from": "\"Tyrosine: predikert ny indikasjon Cauda equina-syndrom (evidensnivå L5). Opprinnelig indikasjon: Ikke registrert i de lokale dataene\"",
+      "to": "\"Tyrosine: predikert ny indikasjon Cauda equina-syndrom (evidensnivå L5). Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)\"",
       "tool": ".claude/drug_meta_description.py --apply"
     }
   ]

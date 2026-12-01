@@ -21,11 +21,12 @@
   "items_current": 955
  },
  "reviews": {
-  "records": 983,
-  "pages": 429,
-  "public_pages_with_records": 428,
+  "records": 1016,
+  "pages": 430,
+  "public_pages_with_records": 429,
   "by_action": {
-   "correct": 593,
+   "annotate": 11,
+   "correct": 615,
    "mechanism": 390
   }
  },
@@ -166,6 +167,42 @@
  "no_current_more": 0,
  "most_reviewed": [
   {
+   "t": "Tryptophan",
+   "u": "/drugs/tryptophan/",
+   "l": "L3",
+   "lt": 1,
+   "lv": 1,
+   "r": 6,
+   "i": "restless legs syndrome"
+  },
+  {
+   "t": "Aspartic Acid",
+   "u": "/drugs/aspartic-acid/",
+   "l": "L5",
+   "lt": 1,
+   "lv": 1,
+   "r": 5,
+   "i": "renal tubular acidosis"
+  },
+  {
+   "t": "Glutamic Acid",
+   "u": "/drugs/glutamic-acid/",
+   "l": "L4",
+   "lt": 1,
+   "lv": 1,
+   "r": 5,
+   "i": "postmenopausal osteoporosis"
+  },
+  {
+   "t": "Glycine",
+   "u": "/drugs/glycine/",
+   "l": "L5",
+   "lt": 1,
+   "lv": 1,
+   "r": 5,
+   "i": "Sykdom i nesehulen"
+  },
+  {
    "t": "Ivosidenib",
    "u": "/drugs/ivosidenib/",
    "l": "L5",
@@ -182,42 +219,6 @@
    "lv": 2,
    "r": 5,
    "i": "bronchitis"
-  },
-  {
-   "t": "Paliperidone",
-   "u": "/drugs/paliperidone/",
-   "l": "L5",
-   "lt": 1,
-   "lv": 1,
-   "r": 5,
-   "i": "retinal dystrophy with or without extraocular anomalies"
-  },
-  {
-   "t": "Panitumumab",
-   "u": "/drugs/panitumumab/",
-   "l": "L5",
-   "lt": 1,
-   "lv": 1,
-   "r": 5,
-   "i": "drug-induced osteoporosis"
-  },
-  {
-   "t": "Ritonavir",
-   "u": "/drugs/ritonavir/",
-   "l": "L5",
-   "lt": 5,
-   "lv": 5,
-   "r": 5,
-   "i": "feline acquired immunodeficiency syndrome"
-  },
-  {
-   "t": "Alectinib",
-   "u": "/drugs/alectinib/",
-   "l": "L5",
-   "lt": 1,
-   "lv": 1,
-   "r": 4,
-   "i": "fibromatosis, gingival"
   }
  ],
  "example": {
@@ -230,6 +231,72 @@
   "i": "Seboreisk dermatitt"
  },
  "recent_reviews": [
+  {
+   "t": "Tyrosine",
+   "u": "/drugs/tyrosine/",
+   "s": "note: Tyrosin (handelsnavn Maapliv) er registr",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Tryptophan",
+   "u": "/drugs/tryptophan/",
+   "s": "note: Preparatet Maapliv var godkjent for beha",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Threonine",
+   "u": "/drugs/threonine/",
+   "s": "note: Treonin er en essensiell aminosyre som e",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Serine",
+   "u": "/drugs/serine/",
+   "s": "note: Serin er en aminosyre som i EU er godkje",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Phenylalanine",
+   "u": "/drugs/phenylalanine/",
+   "s": "note: Fenylalanin (handelsnavn Maapliv) var op",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Methionine",
+   "u": "/drugs/methionine/",
+   "s": "note: Metionin er en essensiell aminosyre som",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Histidine",
+   "u": "/drugs/histidine/",
+   "s": "note: Histidin er en aminosyre som inngår i Ma",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Glycine",
+   "u": "/drugs/glycine/",
+   "s": "note: Glycin (Maapliv) var opprinnelig godkjen",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Glutamic Acid",
+   "u": "/drugs/glutamic-acid/",
+   "s": "note: Glutaminsyre (handelsnavn Maapliv) var o",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Aspartic Acid",
+   "u": "/drugs/aspartic-acid/",
+   "s": "note: Asparaginsyre (i EMAs data del av Maapli",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Alanine",
+   "u": "/drugs/alanine/",
+   "s": "note: Alanin er en aminosyre som i produktet M",
+   "d": "2026-12-01"
+  },
   {
    "t": "Zonisamide",
    "u": "/drugs/zonisamide/",
@@ -279,21 +346,9 @@
    "d": "2026-12-01"
   },
   {
-   "t": "Tyrosine",
-   "u": "/drugs/tyrosine/",
-   "s": "«markedsført i Norge, N gyldige av N» → fjernet",
-   "d": "2026-12-01"
-  },
-  {
    "t": "Turoctocog Alfa Pegol",
    "u": "/drugs/turoctocog-alfa-pegol/",
    "s": "«ikke lenger gyldig autorisert» → fjernet",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Tryptophan",
-   "u": "/drugs/tryptophan/",
-   "s": "«markedsført (1 av 1), men sikkerhetshistorikken …» → bare sikkerhetshistorikken",
    "d": "2026-12-01"
   },
   {
@@ -319,109 +374,55 @@
    "u": "/drugs/thyrotropin-alfa/",
    "s": "«markedsført i Norge, N gyldige av N» → fjernet",
    "d": "2026-12-01"
-  },
-  {
-   "t": "Tezacaftor",
-   "u": "/drugs/tezacaftor/",
-   "s": "«markedsført, N av N gyldig» → fjernet (tabellen står rett over)",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Teprotumumab",
-   "u": "/drugs/teprotumumab/",
-   "s": "«markedsført (1 av 1), og IGF-1-hemming …» → bare IGF-1-hemming",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Temoporfin",
-   "u": "/drugs/temoporfin/",
-   "s": "«markedsført, N av N gyldig» → fjernet (tabellen står rett over)",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Tecovirimat",
-   "u": "/drugs/tecovirimat/",
-   "s": "«gyldig, 1 av 1» → fjernet",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Tasonermin",
-   "u": "/drugs/tasonermin/",
-   "s": "«markedsført (1 av 1); toksisitet begrenser» → toksisitet begrenser",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Talimogene Laherparepvec",
-   "u": "/drugs/talimogene-laherparepvec/",
-   "s": "«markedsført for melanom» → godkjent for melanom",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Tagraxofusp",
-   "u": "/drugs/tagraxofusp/",
-   "s": "«markedsført, N av N gyldig» → fjernet (tabellen står rett over)",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Sunitinib",
-   "u": "/drugs/sunitinib/",
-   "s": "«markedsført, begge (2 av 2) gyldige» → fjernet; sikkerhetsdata mangler",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Spironolactone",
-   "u": "/drugs/spironolactone/",
-   "s": "«markedsført, N av N gyldig» → fjernet (tabellen står rett over)",
-   "d": "2026-12-01"
   }
  ],
  "recent_licence_reviews": [
   {
-   "t": "Zonisamide",
-   "u": "/drugs/zonisamide/",
-   "s": "«sikkerhetsrisiko for tics, og markedsført 2 av 2» → bare tics-risikoen",
+   "t": "Tyrosine",
+   "u": "/drugs/tyrosine/",
+   "s": "note: Tyrosin (handelsnavn Maapliv) er registr",
    "d": "2026-12-01"
   },
   {
-   "t": "Zanamivir",
-   "u": "/drugs/zanamivir/",
-   "s": "«markedsført, N av N gyldig» → fjernet (tabellen står rett over)",
+   "t": "Tryptophan",
+   "u": "/drugs/tryptophan/",
+   "s": "note: Preparatet Maapliv var godkjent for beha",
    "d": "2026-12-01"
   },
   {
-   "t": "Voxilaprevir",
-   "u": "/drugs/voxilaprevir/",
-   "s": "«markedsført i Norge, N gyldige av N» → fjernet",
+   "t": "Threonine",
+   "u": "/drugs/threonine/",
+   "s": "note: Treonin er en essensiell aminosyre som e",
    "d": "2026-12-01"
   },
   {
-   "t": "Vismodegib",
-   "u": "/drugs/vismodegib/",
-   "s": "«…, siden markedsført og 1 av 1 gyldig» → bare avklaringen",
+   "t": "Serine",
+   "u": "/drugs/serine/",
+   "s": "note: Serin er en aminosyre som i EU er godkje",
    "d": "2026-12-01"
   },
   {
-   "t": "Verteporfin",
-   "u": "/drugs/verteporfin/",
-   "s": "«… gyldig …, markedsført» → fjernet (tabellen står rett over)",
+   "t": "Phenylalanine",
+   "u": "/drugs/phenylalanine/",
+   "s": "note: Fenylalanin (handelsnavn Maapliv) var op",
    "d": "2026-12-01"
   },
   {
-   "t": "Vernakalant",
-   "u": "/drugs/vernakalant/",
-   "s": "«markedsført, N av N gyldig» → fjernet (tabellen står rett over)",
+   "t": "Methionine",
+   "u": "/drugs/methionine/",
+   "s": "note: Metionin er en essensiell aminosyre som",
    "d": "2026-12-01"
   },
   {
-   "t": "Varenicline",
-   "u": "/drugs/varenicline/",
-   "s": "«… gyldig …, markedsført» → fjernet (tabellen står rett over)",
+   "t": "Histidine",
+   "u": "/drugs/histidine/",
+   "s": "note: Histidin er en aminosyre som inngår i Ma",
    "d": "2026-12-01"
   },
   {
-   "t": "Upadacitinib",
-   "u": "/drugs/upadacitinib/",
-   "s": "«markedsført, N av N gyldig» → fjernet (tabellen står rett over)",
+   "t": "Glycine",
+   "u": "/drugs/glycine/",
+   "s": "note: Glycin (Maapliv) var opprinnelig godkjen",
    "d": "2026-12-01"
   }
  ],
