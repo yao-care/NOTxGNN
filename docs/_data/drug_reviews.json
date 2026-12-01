@@ -18663,7 +18663,8 @@
      "set_id": "f0ba651e-3d8a-11df-8fbe-119855d89593",
      "translation": "Virkningsmekanismen til pentosanpolysulfatnatrium ved interstitiell cystitt er ikke kjent.",
      "translation_lang": "no",
-     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative",
+     "weak_kept": "US label excerpt has no drug-specific mechanism content; ChEMBL has no concrete mechanism either (checked 2026-12-01: no approved ChEMBL molecule named 'pentosan polysulfate')"
     }
    ],
    "checked": "2026-11-19",
@@ -18830,7 +18831,8 @@
      "set_id": "2e8c3537-36d7-4de5-9b5c-7a624b9a9e6e",
      "translation": "Virkningsmekanismen til pirfenidon ved behandling av IPF er ikke fastslått.",
      "translation_lang": "no",
-     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative"
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-11-19); the English original quoted on the page is authoritative",
+     "weak_kept": "US label excerpt has no drug-specific mechanism content; ChEMBL has no concrete mechanism either (checked 2026-12-01: Unknown)"
     }
    ],
    "checked": "2026-11-19",
