@@ -5,23 +5,27 @@
    "source": "Original Indication 交叉驗證（scripts/check_original_indications.py）",
    "drug": "midazolam",
    "file": "midazolam.md",
-   "status": "open",
+   "status": "resolved",
    "claim": "Epilepsi",
    "foreign_phrases": [
     "epilepsi"
    ],
-   "note": "原適應症列的詞組多半只出現在其他藥的許可證／仿單適應症，待人工對照仿單"
+   "note": "原適應症列的詞組多半只出現在其他藥的許可證／仿單適應症，待人工對照仿單",
+   "resolved": "2026-12-01",
+   "resolution": "正確：本站資料範圍是 EMA 集中許可；midazolam 唯一的集中許可 EMEA/H/C/002267（Buccolam）的治療領域是「Epilepsy」，格照譯為 Epilepsi"
   },
   {
    "source": "Original Indication 交叉驗證（scripts/check_original_indications.py）",
    "drug": "ponatinib",
    "file": "ponatinib.md",
-   "status": "open",
+   "status": "resolved",
    "claim": "Myeloid leukemi; lymfatisk leukemi",
    "foreign_phrases": [
     "myeloid leukemi"
    ],
-   "note": "原適應症列的詞組多半只出現在其他藥的許可證／仿單適應症，待人工對照仿單"
+   "note": "原適應症列的詞組多半只出現在其他藥的許可證／仿單適應症，待人工對照仿單",
+   "resolved": "2026-12-01",
+   "resolution": "正確：EMA 集中許可 EMEA/H/C/002695（Iclusig）的治療領域是「Leukemia, Myeloid; Leukemia, Lymphoid」，格照譯為 Myeloid leukemi; lymfatisk leukemi"
   },
   {
    "file": "aspartic_acid.md",
