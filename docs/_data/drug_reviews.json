@@ -31177,6 +31177,33 @@
    ],
    "checked": "2026-12-01",
    "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "no-moa-20261201-ethinylestradiol-1",
+   "drug": "ethinylestradiol",
+   "file": "ethinylestradiol.md",
+   "action": "mechanism",
+   "claim": "Detaljerte data om virkningsmekanisme er foreløpig ikke tilgjengelige i de samlede dataene.",
+   "replacement": "Ifølge avsnittet «Mechanism of Action» i preparatomtalen som er godkjent av amerikanske FDA (Prescribing Information), for norgestimate and ethinyl estradiol (kombinasjonspreparat med Ethinylestradiol) (uoffisiell oversettelse): «Selv om kombinasjonen av etinyløstradiol og norgestimat øker kjønnshormonbindende globulin (SHBG) og reduserer fritt testosteron, er sammenhengen mellom disse endringene og en reduksjon i alvorlighetsgraden av akne i ansiktet hos ellers friske kvinner med denne hudlidelsen ikke fastslått.» Engelsk originaltekst: \"While the combination of ethinyl estradiol and norgestimate increases sex hormone-binding globulin (SHBG) and decreases free testosterone, the relationship between these changes and a decrease in the severity of facial acne in otherwise healthy women with this skin condition has not been established.\" ([DailyMed: Tri-Sprintec (norgestimate and ethinyl estradiol) prescribing information, Preferred Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1f8b9aad-f31f-4cda-861d-c08a977fc923), versjon av 2026-10-12; hentet 2026-12-01).",
+   "summary": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 美國 FDA 仿單 12.1 Mechanism of Action 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "DailyMed: Tri-Sprintec (norgestimate and ethinyl estradiol) prescribing information, Preferred Pharmaceuticals Inc.",
+     "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1f8b9aad-f31f-4cda-861d-c08a977fc923",
+     "accessed": "2026-12-01",
+     "excerpt": "While the combination of ethinyl estradiol and norgestimate increases sex hormone-binding globulin (SHBG) and decreases free testosterone, the relationship between these changes and a decrease in the severity of facial acne in otherwise healthy women with this skin condition has not been established.",
+     "label_version": "2026-10-12",
+     "section": "12.1 Mechanism of Action",
+     "via": "openFDA drug label API (https://open.fda.gov/apis/drug/label/)",
+     "set_id": "1f8b9aad-f31f-4cda-861d-c08a977fc923",
+     "translation": "Selv om kombinasjonen av etinyløstradiol og norgestimat øker kjønnshormonbindende globulin (SHBG) og reduserer fritt testosteron, er sammenhengen mellom disse endringene og en reduksjon i alvorlighetsgraden av akne i ansiktet hos ellers friske kvinner med denne hudlidelsen ikke fastslått.",
+     "translation_lang": "no",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
   }
  ]
 }

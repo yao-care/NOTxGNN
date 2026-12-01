@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "Ethinylestradiol"
 predicted_indications: ["zinc, elevated plasma"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Ethinylestradiol: predikert ny indikasjon Forhøyet sinkkonsentrasjon i plasma (zinc, elevated plasma) (evidensnivå L5). Opprinnelig indikasjon: Contraception"
 ---
 
@@ -58,7 +58,7 @@ Etinylestradiol er et syntetisk østrogen som virker på østrogenreseptorer. Tx
 
 ## Hvorfor kan denne prediksjonen være rimelig?
 
-Detaljerte data om virkningsmekanisme er foreløpig ikke tilgjengelige i de samlede dataene. Etinylestradiol er kjent som en agonist på østrogenreseptor α (ESR1) og østrogenreseptor β (ESR2), og dataene viser også en interaksjon med den protonkoblede aminosyretransportøren 1 (SLC36A1).
+Ifølge avsnittet «Mechanism of Action» i preparatomtalen som er godkjent av amerikanske FDA (Prescribing Information), for norgestimate and ethinyl estradiol (kombinasjonspreparat med Ethinylestradiol) (uoffisiell oversettelse): «Selv om kombinasjonen av etinyløstradiol og norgestimat øker kjønnshormonbindende globulin (SHBG) og reduserer fritt testosteron, er sammenhengen mellom disse endringene og en reduksjon i alvorlighetsgraden av akne i ansiktet hos ellers friske kvinner med denne hudlidelsen ikke fastslått.» Engelsk originaltekst: "While the combination of ethinyl estradiol and norgestimate increases sex hormone-binding globulin (SHBG) and decreases free testosterone, the relationship between these changes and a decrease in the severity of facial acne in otherwise healthy women with this skin condition has not been established." ([DailyMed: Tri-Sprintec (norgestimate and ethinyl estradiol) prescribing information, Preferred Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1f8b9aad-f31f-4cda-861d-c08a977fc923), versjon av 2026-10-12; hentet 2026-12-01). Etinylestradiol er kjent som en agonist på østrogenreseptor α (ESR1) og østrogenreseptor β (ESR2), og dataene viser også en interaksjon med den protonkoblede aminosyretransportøren 1 (SLC36A1).
 
 Østrogeneksponering er i litteraturen beskrevet å kunne endre nivåer av sporstoffer i blodet, for eksempel gjennom effekter på bindingsproteiner som albumin og ceruloplasmin og gjennom levermetabolisme. Dette er en plausibel, men ubekreftet hypotese.
 
@@ -113,6 +113,19 @@ Prediksjonen bygger kun på en beregningsmodell (evidensnivå L5) uten kliniske 
 - Systematisk litteratursøk på østrogen/etinylestradiol og plasmasink
 - Avklaring av om forhøyet plasmasink er en klinisk relevant behandlingsindikasjon
 - Vurdering av administrasjonsvei og formuleringskompatibilitet
+
+<!-- review:begin log -->
+
+## Kontrollogg
+
+Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+
+| Kontrolldato | Punkt | Tiltak | Kilde |
+|------|------|------|------|
+| 2026-12-01 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Tri-Sprintec (norgestimate and ethinyl estradiol) prescribing information, Preferred Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1f8b9aad-f31f-4cda-861d-c08a977fc923) |
+
+<!-- review:end log -->
+
 ## Ansvarsfraskrivelse
 
 Dette innholdet er kun til forskningsformål og utgjør ikke medisinsk rådgivning.

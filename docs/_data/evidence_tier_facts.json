@@ -766,7 +766,7 @@
   "with_current": 364,
   "none_current": 4,
   "without_data": 1,
-  "with_reviews": 362,
+  "with_reviews": 363,
   "rows": [
    {
     "t": "Denosumab",
@@ -2986,8 +2986,8 @@
     "i": "Forhøyet sinkkonsentrasjon i plasma",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
     "x": 0
    },
    {
