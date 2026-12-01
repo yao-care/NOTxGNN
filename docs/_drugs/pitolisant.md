@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 329
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Pitolisant: predikert ny indikasjon Insomni (evidensnivå L5). Opprinnelig indikasjon: Obstruktiv søvnapné (Ozawade)"
 monitor_inn: "PITOLISANT"
 predicted_indications: ["insomnia (disease)", "attention deficit-hyperactivity disorder", "faciodigitogenital syndrome"]
@@ -54,7 +54,7 @@ Det finnes **ingen registrerte kliniske studier** og **ingen publikasjoner som d
 | Evidensnivå | L5 |
 | Markedsstatus i Norge | Markedsført (gyldige tillatelser: 2 av 2) |
 | Antall godkjenninger | 2 (gyldige: 2) |
-| Antall tillatelser | 2 (begge avregistrert) |
+| Antall tillatelser | 2 (gyldige: 2) |
 | Anbefalt beslutning | Hold |
 
 ---

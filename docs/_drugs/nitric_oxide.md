@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 288
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Nitric Oxide: predikert ny indikasjon Misdannelsessyndrom med odontal og/eller periodontal komponent (evidensnivå L5). Opprinnelig indikasjon: Pulmonal hypertensjon"
 monitor_inn: "NITRIC OXIDE"
 predicted_indications: ["malformation syndrome with odontal and/or periodontal component", "hypertrichosis (disease)", "Ambras type hypertrichosis universalis congenita", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "pulmonary arteriovenous malformation (disease)", "pulmonary arterial hypertension associated with congenital heart disease", "pulmonary arterial hypertension associated with connective tissue disease", "pulmonary arterial hypertension associated with chronic hemolytic anemia"]
@@ -54,7 +54,7 @@ Prediksjonen støttes likevel **ikke av noen kliniske studier** og **ikke av noe
 | Evidensnivå | L5 |
 | Markedsstatus i Norge | Markedsført (gyldige tillatelser: 1 av 1) |
 | Antall godkjenninger | 1 (gyldige: 1) |
-| Antall tillatelser | 1 (avregistrert) |
+| Antall tillatelser | 1 (gyldige: 1) |
 | Anbefalt beslutning | Hold |
 
 ---

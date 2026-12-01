@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 200
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Histidine: predikert ny indikasjon Gastroparese (evidensnivå L5). Opprinnelig indikasjon: Lønnesirupsykdom (Maple Syrup Urine Disease)"
 monitor_inn: "histidine"
 predicted_indications: ["gastroparesis (disease)", "sclerosing cholangitis"]
@@ -60,7 +60,7 @@ Prediksjonen bygger i hovedsak på modellen alene (evidensnivå L5).
 | Evidensnivå | L5 |
 | Markedsstatus i Norge | Markedsført (gyldige tillatelser: 1 av 1) |
 | Antall godkjenninger | 1 (gyldige: 1) |
-| Antall autorisasjoner | 1 (opphevet) |
+| Antall autorisasjoner | 1 (gyldige: 1) |
 | Anbefalt beslutning | Hold |
 
 ---

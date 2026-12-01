@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 302
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Oxybutynin: predikert ny indikasjon Restless legs-syndrom (evidensnivå L5). Opprinnelig indikasjon: Urge-inkontinens (Urinary Incontinence, Urge)"
 monitor_inn: "OXYBUTYNIN"
 predicted_indications: ["restless legs syndrome", "gastroduodenitis", "peptic ulcer disease"]
@@ -54,7 +54,7 @@ Prediksjonen er kun modellbasert (evidensnivå L5).
 | Evidensnivå | L5 |
 | Markedsstatus i Norge | Markedsført (gyldige tillatelser: 1 av 1) |
 | Antall godkjenninger | 1 (gyldige: 1) |
-| Antall tillatelser | 1 (trukket tilbake) |
+| Antall tillatelser | 1 (gyldige: 1) |
 | Anbefalt beslutning | Hold |
 
 ---

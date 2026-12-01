@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 305
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-01
 monitor_inn: "PALBOCICLIB"
 predicted_indications: ["hyperthyroidism", "rheumatoid arthritis", "thrombotic disease", "resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta"]
 description: "Palbociclib: predikert ny indikasjon Hyperthyroidism (evidensnivå L5). Opprinnelig indikasjon: Breast Neoplasms"
@@ -53,7 +53,7 @@ TxGNN-modellen predikerer at legemidlet kan være effektivt mot **revmatoid artr
 | Evidensnivå | L5 |
 | Markedsstatus i Norge | Markedsført (gyldige tillatelser: 2 av 2) |
 | Antall godkjenninger | 2 (gyldige: 2) |
-| Antall tillatelser | 1 (avregistrert) |
+| Antall tillatelser | 2 (gyldige: 2) |
 | Anbefalt beslutning | Hold (formuler forskningsspørsmål før videre klinisk utvikling) |
 
 **Merknad om valg av indikasjon:** Den høyest rangerte prediksjonen er hypertyreose (score 0,9944), men den har verken kliniske studier, litteratur eller et støttet mekanistisk bindeledd (evidensnivå L5). Revmatoid artritt er derfor valgt som hovedfokus, siden den har mest relevant biologisk og klinisk støtte. De øvrige prediksjonene omtales kort nedenfor.

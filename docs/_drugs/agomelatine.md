@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 20
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Agomelatine: predikert ny indikasjon Benign paroksysmal torticollis hos spedbarn (evidensnivå L5). Opprinnelig indikasjon: Alvorlig depressiv lidelse (Depressive Disorder, Major)"
 monitor_inn: "AGOMELATINE"
 predicted_indications: ["benign paroxysmal torticollis of infancy", "agoraphobia", "neurotic disorder", "Ohdo syndrome and variants", "ligneous conjunctivitis", "blepharophimosis - intellectual disability syndrome, Ohdo type", "Keppen-Lubinsky syndrome"]
@@ -52,7 +52,7 @@ Agomelatin er et antidepressivum som opprinnelig ble godkjent for behandling av 
 | Evidensnivå | L5 |
 | Markedsstatus i Norge | Markedsført (gyldige tillatelser: 1 av 1) |
 | Antall godkjenninger | 1 (gyldige: 1) |
-| Antall markedsføringstillatelser | 1 |
+| Antall markedsføringstillatelser | 1 (gyldige: 1) |
 | Anbefalt beslutning | Hold (avvent) |
 
 ## Hvorfor er denne prediksjonen (ikke) rimelig?

@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 223
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Ipilimumab: predikert ny indikasjon Choroideremi (evidensnivå L5). Opprinnelig indikasjon: Melanom, nyrecellekarsinom, ikke-småcellet lungekreft…"
 monitor_inn: "IPILIMUMAB"
 predicted_indications: ["choroideremia"]
@@ -52,7 +52,7 @@ Ipilimumab er et antistoff mot CTLA-4 som brukes i kreftbehandling, blant annet 
 | Evidensnivå | L5 |
 | Markedsstatus i Norge | Markedsført (gyldige tillatelser: 1 av 1) |
 | Antall godkjenninger | 1 (gyldige: 1) |
-| Antall tillatelser | 1 (0 gyldige, 1 avregistrert) |
+| Antall tillatelser | 1 (gyldige: 1) |
 | Anbefalt beslutning | Hold (avvent) |
 
 ---

@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 371
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "RUFINAMIDE"
 predicted_indications: ["perioral myoclonia with absences"]
 description: "Rufinamide: predikert ny indikasjon Perioral myoclonia with absences (evidensnivå L5). Opprinnelig indikasjon: Epilepsy"
@@ -54,7 +54,7 @@ Det finnes foreløpig **ingen kliniske studier** og **ingen publikasjoner** i de
 | Evidensnivå | L5 |
 | Markedsstatus i Norge | Markedsført (gyldige tillatelser: 1 av 1) |
 | Antall godkjenninger | 1 (gyldige: 1) |
-| Antall tillatelser | 1 (0 gyldige, 1 avregistrert) |
+| Antall tillatelser | 1 (gyldige: 1) |
 | Anbefalt beslutning | Hold |
 
 ---

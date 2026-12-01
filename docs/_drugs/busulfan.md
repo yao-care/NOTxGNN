@@ -5,7 +5,7 @@ parent: Høy evidens (L1-L2)
 nav_order: 73
 evidence_level: L2
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Busulfan: predikert ny indikasjon Myelodysplastisk syndrom (evidensnivå L2). Opprinnelig indikasjon: Hematopoetisk stamcelletransplantasjon"
 monitor_inn: "BUSULFAN"
 predicted_indications: ["myelodysplastic syndrome", "refractory cytopenia of childhood", "unclassified myelodysplastic syndrome", "partial deletion of the long arm of chromosome 5", "aregenerative anemia", "severe congenital hypochromic anemia with ringed sideroblasts", "HIV infectious disease", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "seborrheic keratosis", "feline acquired immunodeficiency syndrome"]
@@ -52,7 +52,7 @@ Busulfan er et alkylerende cellegiftmiddel som opprinnelig brukes som kondisjone
 | Evidensnivå | L2 |
 | Markedsstatus i Norge | Markedsført (gyldige tillatelser: 1 av 1) |
 | Antall godkjenninger | 1 (gyldige: 1) |
-| Antall tillatelser | 1 (trukket tilbake) |
+| Antall tillatelser | 1 (gyldige: 1) |
 | Anbefalt beslutning | Proceed with Guardrails (fortsett med forbehold) |
 
 ---

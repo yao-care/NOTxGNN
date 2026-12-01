@@ -5,7 +5,7 @@ layout: default
 title: Cannabidiol
 parent: Kun kjente bruksområder (ingen nye prediksjoner)
 nav_order: 82
-last_modified_at: 2026-11-07
+last_modified_at: 2026-12-01
 predicted_indications: []
 indication_count: 0
 evidence_level: N/A
@@ -44,7 +44,7 @@ Evidensnivå: **N/A** | Predikerte indikasjoner: **0** stk.
 | Markedsstatus i Norge | Markedsført (gyldige tillatelser: 1 av 1) |
 | Antall godkjenninger | 1 (gyldige: 1) |
 | Bevisnivå | N/A — ingen prediksjoner generert |
-| Antall godkjennelser | 0 |
+| Antall godkjennelser | 1 (gyldige: 1) |
 
 ---
 

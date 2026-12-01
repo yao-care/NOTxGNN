@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 195
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Glycine: predikert ny indikasjon Sykdom i nesehulen (nasal cavity disease) (evidensnivå L5). Opprinnelig indikasjon: Lønnesirupsykdom (Maple Syrup Urine Disease)"
 monitor_inn: "glycine"
 predicted_indications: ["nasal cavity disease"]
@@ -52,7 +52,7 @@ Glycin (Maapliv) var opprinnelig godkjent i Europa for behandling av lønnesirup
 | Evidensnivå | L5 |
 | Markedsstatus i Norge | Markedsført (gyldige tillatelser: 1 av 1) |
 | Antall godkjenninger | 1 (gyldige: 1) |
-| Antall markedsføringstillatelser | 1 (avregistrert) |
+| Antall markedsføringstillatelser | 1 (gyldige: 1) |
 | Anbefalt beslutning | Hold |
 
 ---

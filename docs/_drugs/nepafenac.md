@@ -5,7 +5,7 @@ parent: Høy evidens (L1-L2)
 nav_order: 280
 evidence_level: L1
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Nepafenac: predikert ny indikasjon Øyesykdom (eye disease) (evidensnivå L1). Opprinnelig indikasjon: Postoperativ smerte"
 monitor_inn: "NEPAFENAC"
 predicted_indications: ["eye disease", "optic papillitis", "hypotrichosis simplex of the scalp", "seborrheic keratosis", "von Hippel anomaly", "congenital hypotrichosis milia", "mcpherson robertson cammarano syndrome", "lagophthalmos", "vulvar inverted follicular keratosis", "vitreous detachment"]
@@ -54,7 +54,7 @@ Foreløpig støttes denne retningen av **40 kliniske studier** og **20 publikasj
 | Evidensnivå | L1 |
 | Markedsstatus i Norge | Markedsført (gyldige tillatelser: 1 av 1) |
 | Antall godkjenninger | 1 (gyldige: 1) |
-| Antall tillatelser | 1 (trukket tilbake) |
+| Antall tillatelser | 1 (gyldige: 1) |
 | Anbefalt beslutning | Proceed with Guardrails (fortsett med forbehold) |
 
 ---

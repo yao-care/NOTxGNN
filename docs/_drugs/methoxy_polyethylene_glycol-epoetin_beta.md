@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 268
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Methoxy Polyethylene Glycol-Epoetin Beta: predikert ny indikasjon Primær frigjøringsforstyrrelse i blodplater (evidensnivå L5). Opprinnelig indikasjon: Anemi"
 monitor_inn: "METHOXY POLYETHYLENE GLYCOL-EPOETIN BETA"
 predicted_indications: ["primary release disorder of platelets", "Glanzmann thrombasthenia", "pseudo-von Willebrand disease", "severe nonproliferative diabetic retinopathy", "heparin cofactor 2 deficiency", "antithrombin deficiency type 2", "factor 5 excess with spontaneous thrombosis"]
@@ -53,7 +53,7 @@ TxGNN-modellen predikerer at det kan være effektivt mot **primær frigjøringsf
 | Evidensnivå | L5 |
 | Markedsstatus i Norge | Markedsført (gyldige tillatelser: 1 av 1) |
 | Antall godkjenninger | 1 (gyldige: 1) |
-| Antall autorisasjoner | 1 |
+| Antall autorisasjoner | 1 (gyldige: 1) |
 | Anbefalt beslutning | Hold |
 
 ---

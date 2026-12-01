@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 409
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "TENOFOVIR ALAFENAMIDE"
 predicted_indications: ["feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
 description: "Tenofovir Alafenamide: predikert ny indikasjon Felint ervervet immunsviktsyndrom (feline acquired immunodeficiency syndrome) (evidensnivå L5). Opprinnelig indikasjon: Hepatitis B"
@@ -54,7 +54,7 @@ For den nærliggende indikasjonen **infeksjon med simian immunsviktvirus (SIV)**
 | Evidensnivå | L5 |
 | Markedsstatus i Norge | Markedsført (gyldige tillatelser: 8 av 8) |
 | Antall godkjenninger | 8 (gyldige: 8) |
-| Antall tillatelser | 8 (alle avregistrert) |
+| Antall tillatelser | 8 (gyldige: 8) |
 | Anbefalt beslutning | Hold |
 
 *Merk: Evidensnivået gjelder den høyest rangerte prediksjonen (FIV). For SIV-infeksjon (rangert som nr. 2) er evidensnivået L4, med anbefalingen «forskningsspørsmål».*

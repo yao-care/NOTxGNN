@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 458
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Zanubrutinib: predikert ny indikasjon Myeloid leukemi (evidensnivå L5). Opprinnelig indikasjon: Waldenströms makroglobulinemi"
 monitor_inn: "ZANUBRUTINIB"
 predicted_indications: ["myeloid leukemia", "vertebral anomalies and variable endocrine and T-cell dysfunction", "ganglioneuroblastoma (disease)", "retroperitoneal neoplasm", "Ewing sarcoma", "neuroblastoma"]
@@ -53,7 +53,7 @@ TxGNN-modellen predikerer at legemidlet kan være effektivt ved **myeloid leukem
 | Evidensnivå | L5 |
 | Markedsstatus i Norge | Markedsført (gyldige tillatelser: 1 av 1) |
 | Antall godkjenninger | 1 (gyldige: 1) |
-| Antall autorisasjoner | 1 (opphevet) |
+| Antall autorisasjoner | 1 (gyldige: 1) |
 | Anbefalt beslutning | Hold |
 
 ---

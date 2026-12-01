@@ -5,7 +5,7 @@ parent: Høy evidens (L1-L2)
 nav_order: 310
 evidence_level: L2
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Panobinostat: predikert ny indikasjon Myeloid leukemi (evidensnivå L2). Opprinnelig indikasjon: Multippelt myelom"
 monitor_inn: "panobinostat"
 predicted_indications: ["myeloid leukemia"]
@@ -54,7 +54,7 @@ og i dag finnes det **16 kliniske studier** og **20 publikasjoner** i datagrunnl
 | Evidensnivå | L2 |
 | Markedsstatus i Norge | Markedsført (gyldige tillatelser: 1 av 1) |
 | Antall godkjenninger | 1 (gyldige: 1) |
-| Antall markedsføringstillatelser | 1 (avregistrert) |
+| Antall markedsføringstillatelser | 1 (gyldige: 1) |
 | Anbefalt beslutning | Hold |
 
 ---

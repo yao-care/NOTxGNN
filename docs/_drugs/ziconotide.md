@@ -5,7 +5,7 @@ parent: Moderat evidens (L3-L4)
 nav_order: 459
 evidence_level: L4
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Ziconotide: predikert ny indikasjon Migrene (migraine disorder) (evidensnivå L4). Opprinnelig indikasjon: Injeksjon i ryggmargskanalen"
 monitor_inn: "ZICONOTIDE"
 drugbank_id: DB06283
@@ -55,7 +55,7 @@ men evidensen er svak: **ingen kliniske studier** og **én kasuistikk** direkte 
 | Evidensnivå | L4 |
 | Markedsstatus i Norge | Markedsført (gyldige tillatelser: 1 av 1) |
 | Antall godkjenninger | 1 (gyldige: 1) |
-| Antall tillatelser | 1 (0 gyldige, 1 avregistrert) |
+| Antall tillatelser | 1 (gyldige: 1) |
 | Anbefalt beslutning | Hold |
 
 ---

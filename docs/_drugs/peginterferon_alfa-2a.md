@@ -5,7 +5,7 @@ parent: Høy evidens (L1-L2)
 nav_order: 316
 evidence_level: L1
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "PEGINTERFERON ALFA-2A"
 predicted_indications: ["hepatitis E virus infection", "hepatitis A virus infection", "hepatitis, viral, animal", "Omsk hemorrhagic fever", "Kyasanur forest disease", "heart conduction disease", "heart neoplasm", "heart valve disease", "congenital anomaly of ventricular septum"]
 description: "Peginterferon Alfa-2A: predikert ny indikasjon Hepatitis E virus infection (evidensnivå L1). Opprinnelig indikasjon: Hepatitis C, Chronic"
@@ -54,7 +54,7 @@ Merk at hepatitt B allerede står blant de godkjente indikasjonene, så dette er
 | Evidensnivå | L1 |
 | Markedsstatus i Norge | Markedsført (gyldige tillatelser: 1 av 1) |
 | Antall godkjenninger | 1 (gyldige: 1) |
-| Antall autorisasjoner | 1 |
+| Antall autorisasjoner | 1 (gyldige: 1) |
 | Anbefalt beslutning | Proceed with Guardrails (Fortsett med sikkerhetstiltak) |
 
 ---

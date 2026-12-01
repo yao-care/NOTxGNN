@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 148
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Empagliflozin: predikert ny indikasjon Fokalt stiff-limb-syndrom (focal stiff limb syndrome) (evidensnivå L5). Opprinnelig indikasjon: Diabetes mellitus type 2"
 monitor_inn: "EMPAGLIFLOZIN"
 predicted_indications: ["focal stiff limb syndrome", "classic stiff person syndrome", "opsismodysplasia"]
@@ -53,7 +53,7 @@ TxGNN-modellen forutsier at legemidlet kan ha effekt ved **fokalt stiff-limb-syn
 | Evidensnivå | L5 |
 | Markedsstatus i Norge | Markedsført (gyldige tillatelser: 3 av 3) |
 | Antall godkjenninger | 3 (gyldige: 3) |
-| Antall tillatelser | 3 (alle avregistrert/trukket) |
+| Antall tillatelser | 3 (gyldige: 3) |
 | Anbefalt beslutning | Hold |
 
 ---

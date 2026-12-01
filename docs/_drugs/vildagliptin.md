@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 452
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "VILDAGLIPTIN"
 predicted_indications: ["classic stiff person syndrome", "focal stiff limb syndrome", "thiamine-responsive dysfunction syndrome", "opsismodysplasia", "drug-induced localized lipodystrophy", "centrifugal lipodystrophy", "pressure-induced localized lipoatrophy", "idiopathic localized lipodystrophy", "pancreatic agenesis"]
 description: "Vildagliptin: predikert ny indikasjon Classic stiff person syndrome (evidensnivå L5). Opprinnelig indikasjon: Diabetes Mellitus, Type 2"
@@ -54,7 +54,7 @@ Prediksjonen er derfor ren modellberegning uten klinisk støtte.
 | Evidensnivå | L5 |
 | Markedsstatus i Norge | Markedsført (gyldige tillatelser: 7 av 7) |
 | Antall godkjenninger | 7 (gyldige: 7) |
-| Antall tillatelser | 7 (alle trukket tilbake) |
+| Antall tillatelser | 7 (gyldige: 7) |
 | Anbefalt beslutning | Hold |
 
 ---

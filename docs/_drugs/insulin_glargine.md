@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 218
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-01
 description: "Insulin Glargine: predikert ny indikasjon Autoimmun ooforitt (evidensnivå L5). Opprinnelig indikasjon: Diabetes mellitus"
 monitor_inn: "INSULIN GLARGINE"
 predicted_indications: ["autoimmune oophoritis", "thiamine-responsive dysfunction syndrome", "classic stiff person syndrome", "focal stiff limb syndrome", "opsismodysplasia", "pancreatic agenesis", "drug-induced localized lipodystrophy", "centrifugal lipodystrophy", "pressure-induced localized lipoatrophy", "idiopathic localized lipodystrophy"]
@@ -54,7 +54,7 @@ Ingen av de 10 prediksjonene har kliniske studier, og for pankreasagenesi finnes
 | Evidensnivå | L5 (kun modellprediksjon) |
 | Markedsstatus i Norge | Markedsført (gyldige tillatelser: 6 av 6) |
 | Antall godkjenninger | 6 (gyldige: 6) |
-| Antall tillatelser | 5 (alle avregistrert) |
+| Antall tillatelser | 6 (gyldige: 6) |
 | Anbefalt beslutning | Hold (avvent) |
 
 Merk: Blant alle prediksjonene er pankreasagenesi (score 0,9943, evidensnivå L4) den eneste med litteratur og vurderes som «forskningsspørsmål».

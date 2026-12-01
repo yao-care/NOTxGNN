@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 432
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Trastuzumab Deruxtecan: predikert ny indikasjon Legemiddelindusert osteoporose (evidensnivå L5). Opprinnelig indikasjon: Brystneoplasmer (brystkreft)"
 monitor_inn: "TRASTUZUMAB DERUXTECAN"
 predicted_indications: ["drug-induced osteoporosis"]
@@ -52,7 +52,7 @@ Trastuzumab deruksetekan er et HER2-rettet antistoff-legemiddelkonjugat som oppr
 | Evidensnivå | L5 |
 | Markedsstatus i Norge | Markedsført (gyldige tillatelser: 1 av 1) |
 | Antall godkjenninger | 1 (gyldige: 1) |
-| Antall markedsføringstillatelser | 1 |
+| Antall markedsføringstillatelser | 1 (gyldige: 1) |
 | Anbefalt beslutning | Hold |
 
 ---

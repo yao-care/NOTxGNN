@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 50
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Azathioprine: predikert ny indikasjon Colobomatous microphthalmia-rhizomelic dysplasia syndrome (rangert nr… (evidensnivå L5). Opprinnelig indikasjon: Avstøtning av transplantat (graft rejection)"
 monitor_inn: "AZATHIOPRINE"
 predicted_indications: ["colobomatous microphthalmia-rhizomelic dysplasia syndrome", "brachydactyly-syndactyly syndrome", "WHIM syndrome", "granulomatous disease, chronic, autosomal recessive, 5", "osteoarthritis", "granulomatous disease with defect in neutrophil chemotaxis", "acromesomelic dysplasia, Hunter-Thompson type"]
@@ -53,7 +53,7 @@ TxGNN-modellen rangerer flere nye indikasjoner høyt. Den best underbygde er **i
 | Evidensnivå | L5 for rangert nr. 1. For IBD og ulcerøs kolitt: L1 |
 | Markedsstatus i Norge | Markedsført (gyldige tillatelser: 1 av 1) |
 | Antall godkjenninger | 1 (gyldige: 1) |
-| Antall autorisasjoner | 1 (avregistrert) |
+| Antall autorisasjoner | 1 (gyldige: 1) |
 | Anbefalt beslutning | Hold for rangert nr. 1. Proceed with Guardrails for IBD / ulcerøs kolitt |
 
 **Merknad:** Den høyest rangerte prediksjonen (score 1,0000) er et sjeldent utviklingssyndrom uten studier, litteratur eller plausibel mekanisme.

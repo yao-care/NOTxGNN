@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 29
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Amifampridine: predikert ny indikasjon Glaukom (evidensnivå L5). Opprinnelig indikasjon: Lambert-Eaton myasteniske syndrom"
 monitor_inn: "AMIFAMPRIDINE"
 predicted_indications: ["glaucoma", "acute intermittent porphyria"]
@@ -52,7 +52,7 @@ Amifampridin (3,4-diaminopyridin) brukes opprinnelig til behandling av Lambert-E
 | Evidensnivå | L5 |
 | Markedsstatus i Norge | Markedsført (gyldige tillatelser: 2 av 2) |
 | Antall godkjenninger | 2 (gyldige: 2) |
-| Antall tillatelser | 2 (begge trukket) |
+| Antall tillatelser | 2 (gyldige: 2) |
 | Anbefalt beslutning | Hold |
 
 ---

@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 284
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 monitor_inn: "NILOTINIB"
 predicted_indications: ["dermatofibrosarcoma protuberans"]
 description: "Nilotinib: predikert ny indikasjon Dermatofibrosarcoma protuberans (evidensnivå L5). Opprinnelig indikasjon: Leukemia, Myelogenous, Chronic, BCR-ABL Positive"
@@ -54,7 +54,7 @@ Evidensen er foreløpig svak: **ingen registrerte kliniske studier** og **1 publ
 | Evidensnivå | L5 |
 | Markedsstatus i Norge | Markedsført (gyldige tillatelser: 2 av 2) |
 | Antall godkjenninger | 2 (gyldige: 2) |
-| Antall tillatelser | 2 (begge avregistrert) |
+| Antall tillatelser | 2 (gyldige: 2) |
 | Anbefalt beslutning | Hold |
 
 ---

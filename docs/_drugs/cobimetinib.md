@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 104
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Cobimetinib: predikert ny indikasjon Amyotrofisk lateral sklerose (evidensnivå L5). Opprinnelig indikasjon: Melanom"
 monitor_inn: "cobimetinib"
 predicted_indications: ["amyotrophic lateral sclerosis", "bilateral parasagittal parieto-occipital polymicrogyria", "axial spondylometaphyseal dysplasia", "Mills syndrome", "lower motor neuron syndrome with late-adult onset", "trichomegaly-retina pigmentary degeneration-dwarfism syndrome", "lethal arthrogryposis-anterior horn cell disease syndrome", "amyotrohpic lateral sclerosis type 22", "monomelic amyotrophy"]
@@ -54,7 +54,7 @@ men for øyeblikket finnes **ingen kliniske studier** og **ingen publikasjoner**
 | Evidensnivå | L5 |
 | Markedsstatus i Norge | Markedsført (gyldige tillatelser: 1 av 1) |
 | Antall godkjenninger | 1 (gyldige: 1) |
-| Antall autorisasjoner | 1 |
+| Antall autorisasjoner | 1 (gyldige: 1) |
 | Anbefalt beslutning | Hold |
 
 ---

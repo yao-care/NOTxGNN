@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 370
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Roxadustat: predikert ny indikasjon Tørrøyesyndrom (dry eye syndrome) (evidensnivå L5). Opprinnelig indikasjon: Anemi"
 monitor_inn: "ROXADUSTAT"
 predicted_indications: ["dry eye syndrome", "bone Paget disease", "dentinogenesis imperfecta", "squamous cell carcinoma"]
@@ -54,7 +54,7 @@ men det finnes foreløpig **ingen registrerte kliniske studier** og **ingen publ
 | Evidensnivå | L5 |
 | Markedsstatus i Norge | Markedsført (gyldige tillatelser: 1 av 1) |
 | Antall godkjenninger | 1 (gyldige: 1) |
-| Antall autorisasjoner | 1 |
+| Antall autorisasjoner | 1 (gyldige: 1) |
 | Anbefalt beslutning | Hold |
 
 ---

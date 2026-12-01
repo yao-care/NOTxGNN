@@ -5,7 +5,7 @@ parent: Moderat evidens (L3-L4)
 nav_order: 262
 evidence_level: L4
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Mepolizumab: predikert ny indikasjon Thrombocytopenia due to immune destruction (immunmediert trombocytope… (evidensnivå L4). Opprinnelig indikasjon: Astma"
 monitor_inn: "MEPOLIZUMAB"
 predicted_indications: ["thrombocytopenia due to immune destruction", "primary release disorder of platelets", "pseudo-von Willebrand disease", "autoimmune thrombocytopenic", "Glanzmann thrombasthenia"]
@@ -54,7 +54,7 @@ men foreløpig støttes dette kun av **én kasuistikk** og **ingen kliniske stud
 | Evidensnivå | L4 |
 | Markedsstatus i Norge | Markedsført (gyldige tillatelser: 1 av 1) |
 | Antall godkjenninger | 1 (gyldige: 1) |
-| Antall tillatelser | 1 (avregistrert) |
+| Antall tillatelser | 1 (gyldige: 1) |
 | Anbefalt beslutning | Hold |
 
 ---

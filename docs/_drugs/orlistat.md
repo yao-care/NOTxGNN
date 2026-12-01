@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 300
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Orlistat: predikert ny indikasjon Hypervitaminose (evidensnivå L5). Opprinnelig indikasjon: Fedme"
 monitor_inn: "ORLISTAT"
 predicted_indications: ["hypervitaminosis"]
@@ -54,7 +54,7 @@ men for øyeblikket finnes **0 kliniske studier** og **0 publikasjoner** i de sa
 | Evidensnivå | L5 |
 | Markedsstatus i Norge | Markedsført (gyldige tillatelser: 2 av 2) |
 | Antall godkjenninger | 2 (gyldige: 2) |
-| Antall tillatelser | 2 (begge trukket tilbake) |
+| Antall tillatelser | 2 (gyldige: 2) |
 | Anbefalt beslutning | Hold |
 
 ---

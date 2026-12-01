@@ -5,7 +5,7 @@ parent: Moderat evidens (L3-L4)
 nav_order: 194
 evidence_level: L4
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-01
 description: "Glutamic Acid: predikert ny indikasjon Postmenopausal osteoporose (evidensnivå L4). Opprinnelig indikasjon: Ahornsirupsykdom (Maple Syrup Urine Disease)"
 monitor_inn: "glutamic acid"
 predicted_indications: ["postmenopausal osteoporosis", "pregnancy associated osteoporosis", "primary hereditary glaucoma", "gastroparesis (disease)"]
@@ -53,7 +53,7 @@ TxGNN-modellen forutsier at legemidlet kan ha effekt ved **postmenopausal osteop
 | Evidensnivå | L4 |
 | Markedsstatus i Norge | Markedsført (gyldige tillatelser: 1 av 1) |
 | Antall godkjenninger | 1 (gyldige: 1) |
-| Antall tillatelser | 1 (avregistrert) |
+| Antall tillatelser | 1 (gyldige: 1) |
 | Anbefalt beslutning | Hold |
 
 ---

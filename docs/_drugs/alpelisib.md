@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 27
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-01
 description: "Alpelisib: predikert ny indikasjon Pulmonal hypertensjon (evidensnivå L5). Opprinnelig indikasjon: Brystkreft (Breast Neoplasms)"
 monitor_inn: "ALPELISIB"
 predicted_indications: ["pulmonary hypertension"]
@@ -53,7 +53,7 @@ TxGNN-modellen forutsier at legemidlet kan ha effekt ved **pulmonal hypertensjon
 | Evidensnivå | L5 |
 | Markedsstatus i Norge | Markedsført (gyldige tillatelser: 2 av 2) |
 | Antall godkjenninger | 2 (gyldige: 2) |
-| Antall autorisasjoner | 1 (0 gyldige, 1 opphevet) |
+| Antall autorisasjoner | 2 (gyldige: 2) |
 | Anbefalt beslutning | Hold |
 
 ---
