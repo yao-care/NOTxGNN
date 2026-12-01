@@ -205,7 +205,7 @@
     "i": "myeloid leukemia",
     "lt": 1,
     "lv": 1,
-    "r": 2,
+    "r": 3,
     "rs": "Fjernet: «siden Farydak er avregistrert»",
     "x": 0
    },
@@ -766,7 +766,7 @@
   "with_current": 364,
   "none_current": 4,
   "without_data": 1,
-  "with_reviews": 364,
+  "with_reviews": 366,
   "rows": [
    {
     "t": "Denosumab",
@@ -962,7 +962,7 @@
     "i": "nephrogenic syndrome of inappropriate antidiuresis",
     "lt": 10,
     "lv": 8,
-    "r": 2,
+    "r": 3,
     "rs": "Fjernet: «(10 gyldige godkjenninger av 10)»",
     "x": 0
    },
@@ -1699,8 +1699,8 @@
     "i": "Ureter-tuberkulose",
     "lt": 2,
     "lv": 2,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra databasen ChEMBL",
     "x": 0
    },
    {
@@ -2612,8 +2612,8 @@
     "i": "Gonokokk-uretritt",
     "lt": 1,
     "lv": 1,
-    "r": 0,
-    "rs": "",
+    "r": 1,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra databasen ChEMBL",
     "x": 0
    },
    {
@@ -3404,7 +3404,7 @@
     "i": "leishmaniasis, diffuse cutaneous",
     "lt": 1,
     "lv": 1,
-    "r": 2,
+    "r": 3,
     "rs": "«… gyldig …, markedsført» → fjernet (tabellen står rett over)",
     "x": 0
    },
@@ -3976,7 +3976,7 @@
     "i": "Sykdom i nesehulen",
     "lt": 1,
     "lv": 1,
-    "r": 2,
+    "r": 3,
     "rs": "Rettet: «Avklaring av den regulatoriske statusen og årsaken til kanselleringen» → «Avklaring av den…",
     "x": 0
    },
@@ -4669,7 +4669,7 @@
     "i": "Hjerneslag",
     "lt": 1,
     "lv": 1,
-    "r": 2,
+    "r": 3,
     "rs": "«markedsført, N av N gyldig» → fjernet (tabellen står rett over)",
     "x": 0
    },

@@ -59,7 +59,7 @@ TxGNN-modellen forutsier at det kan ha effekt mot **diffus kutan leishmaniasis**
 
 ## Hvorfor er denne prediksjonen (ikke) rimelig?
 
-Detaljerte data om virkningsmekanisme er foreløpig ikke tilgjengelige i de innsamlede dataene. Det som er kjent, er at lefamulin er et pleuromutilin-antibiotikum som hemmer bakteriell proteinsyntese ved å binde seg til peptidyltransferasesenteret i den bakterielle 50S-ribosomale underenheten.
+Ifølge ChEMBL (EMBL-EBI) er den registrerte virkningsmekanismen for Lefamulin (uoffisiell oversettelse): «Hemmer av det bakterielle 70S-ribosomet». Engelsk originaltekst: "Bacterial 70S ribosome inhibitor" ([ChEMBL CHEMBL3545309 (lefamulin acetate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3545309), CC BY-SA 3.0; hentet 2026-12-01). Det som er kjent, er at lefamulin er et pleuromutilin-antibiotikum som hemmer bakteriell proteinsyntese ved å binde seg til peptidyltransferasesenteret i den bakterielle 50S-ribosomale underenheten.
 
 Leishmania er en eukaryot protozo, og den bakterielle ribosommekanismen har ingen etablert kobling til parasitten. En mulig effekt på parasittens mitokondrielle ribosomer er spekulativ og støttes ikke av data. Standardbehandlingene for sykdommen (f.eks. antimonpreparater, amfotericin B og miltefosin) virker via andre mekanismer.
 
@@ -145,12 +145,13 @@ Prediksjonen bygger kun på en modellscore (L5) uten kliniske studier, litteratu
 
 ## Kontrollogg
 
-Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-06 | Fjernet: «I tillegg er produktet avregistrert i det norske markedet» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-12-01 | «… gyldig …, markedsført» → fjernet (tabellen står rett over) | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra databasen ChEMBL | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [ChEMBL CHEMBL3545309 (lefamulin acetate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3545309) |
 
 <!-- review:end log -->
 

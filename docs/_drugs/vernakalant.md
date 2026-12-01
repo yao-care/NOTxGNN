@@ -59,7 +59,7 @@ TxGNN-modellen forutsier at det kan ha effekt ved **hjerneslag (stroke disorder)
 
 ## Hvorfor er denne prediksjonen rimelig?
 
-Detaljerte data om virkningsmekanisme (MOA) er for tiden ikke tilgjengelige i de innsamlede dataene. Ut fra kjent informasjon er vernakalant et atrieselektivt antiarytmikum som blokkerer flere ionekanaler: tidlig aktiverte kaliumstrømmer (som IKur og IKACh) og natriumkanaler på en frekvensavhengig måte. Det brukes til farmakologisk konvertering av nyoppstått atrieflimmer til sinusrytme.
+Ifølge ChEMBL (EMBL-EBI) er den registrerte virkningsmekanismen for Vernakalant (uoffisiell oversettelse): «Kir3.1/Kir3.4-blokker; blokker av den spenningsstyrte kaliumkanalsubenheten Kv1.5; HERG-blokker; blokker av den spenningsstyrte kaliumkanalsubenheten Kv4.3». Engelsk originaltekst: "Kir3.1/Kir3.4 blocker; Voltage-gated potassium channel subunit Kv1.5 blocker; HERG blocker; Voltage-gated potassium channel subunit Kv4.3 blocker" ([ChEMBL CHEMBL2107383 (vernakalant hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107383), CC BY-SA 3.0; hentet 2026-12-01). Ut fra kjent informasjon er vernakalant et atrieselektivt antiarytmikum som blokkerer flere ionekanaler: tidlig aktiverte kaliumstrømmer (som IKur og IKACh) og natriumkanaler på en frekvensavhengig måte. Det brukes til farmakologisk konvertering av nyoppstått atrieflimmer til sinusrytme.
 
 Koblingen til hjerneslag er indirekte. Atrieflimmer er en viktig risikofaktor for kardioemboliske slag, så gjenoppretting av sinusrytme kan teoretisk redusere emboliskrisikoen. Samtidig medfører selve kardioversjonen en tromboembolisk risiko, og ingen av publikasjonene i datagrunnlaget viser at vernakalant reduserer forekomsten av hjerneslag.
 
@@ -147,12 +147,13 @@ Prediksjonen for hjerneslag kommer fra TxGNN-modellen (deep learning) og kan gje
 
 ## Kontrollogg
 
-Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-24 | Rettet: «Avklaring av hvorfor godkjenningen ble kansellert, og om legemidlet i praksis er tilgjengelig i Norge» → «Avklaring av om legemidlet i praksis er tilgjengelig i Norge» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-12-01 | «markedsført, N av N gyldig» → fjernet (tabellen står rett over) | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra databasen ChEMBL | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [ChEMBL CHEMBL2107383 (vernakalant hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107383) |
 
 <!-- review:end log -->
 

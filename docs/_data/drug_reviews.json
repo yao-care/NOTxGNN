@@ -32010,6 +32010,188 @@
    "claim": "Tyrosin (handelsnavn Maapliv) er registrert for behandling av lønnesirupsykdom (Maple Syrup Urine Disease).",
    "summary": "note: Tyrosin (handelsnavn Maapliv) er registr",
    "note": "Den opprinnelige indikasjonen som nevnes her, gjelder et flerkomponentpreparat (Maapliv) der Tyrosine bare er én komponent, og er ikke en godkjent indikasjon for virkestoffet selv (se hurtigoversikten)."
+  },
+  {
+   "id": "no-moa-20261201-avibactam-1",
+   "drug": "avibactam",
+   "file": "avibactam.md",
+   "action": "mechanism",
+   "claim": "Detaljerte mekanismedata (MOA) fra legemiddeldatabasen er ikke tilgjengelige i de sammenstilte dataene.",
+   "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerte virkningsmekanismen for Avibactam (uoffisiell oversettelse): «Hemmer av bakteriell beta-laktamase TEM». Engelsk originaltekst: \"Bacterial beta-lactamase TEM inhibitor\" ([ChEMBL CHEMBL2107817 (avibactam sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107817), CC BY-SA 3.0; hentet 2026-12-01).",
+   "summary": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra databasen ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL2107817 (avibactam sodium): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107817",
+     "accessed": "2026-12-01",
+     "excerpt": "Bacterial beta-lactamase TEM inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL2107817",
+     "note": "ChEMBL records this mechanism under the salt form (avibactam sodium) of the same active substance",
+     "translation": "Hemmer av bakteriell beta-laktamase TEM",
+     "translation_lang": "no",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "no-moa-20261201-ceftolozane-1",
+   "drug": "ceftolozane",
+   "file": "ceftolozane.md",
+   "action": "mechanism",
+   "claim": "Detaljerte data om virkningsmekanisme er foreløpig ikke tilgjengelige.",
+   "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerte virkningsmekanismen for Ceftolozane (uoffisiell oversettelse): «Hemmer av bakterielt penicillinbindende protein». Engelsk originaltekst: \"Bacterial penicillin-binding protein inhibitor\" ([ChEMBL CHEMBL1213250 (ceftolozane sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1213250), CC BY-SA 3.0; hentet 2026-12-01).",
+   "summary": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra databasen ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1213250 (ceftolozane sulfate): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1213250",
+     "accessed": "2026-12-01",
+     "excerpt": "Bacterial penicillin-binding protein inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1213250",
+     "note": "ChEMBL records this mechanism under the salt form (ceftolozane sulfate) of the same active substance",
+     "translation": "Hemmer av bakterielt penicillinbindende protein",
+     "translation_lang": "no",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "no-moa-20261201-indacaterol-1",
+   "drug": "indacaterol",
+   "file": "indacaterol.md",
+   "action": "mechanism",
+   "claim": "Detaljerte data om virkningsmekanisme er foreløpig ikke tilgjengelige.",
+   "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerte virkningsmekanismen for Indacaterol (uoffisiell oversettelse): «Beta-2-adrenerg reseptoragonist». Engelsk originaltekst: \"Beta-2 adrenergic receptor agonist\" ([ChEMBL CHEMBL1789842 (indacaterol maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1789842), CC BY-SA 3.0; hentet 2026-12-01).",
+   "summary": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra databasen ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1789842 (indacaterol maleate): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1789842",
+     "accessed": "2026-12-01",
+     "excerpt": "Beta-2 adrenergic receptor agonist",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1789842",
+     "note": "ChEMBL records this mechanism under the salt form (indacaterol maleate) of the same active substance",
+     "translation": "Beta-2-adrenerg reseptoragonist",
+     "translation_lang": "no",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "no-moa-20261201-lefamulin-1",
+   "drug": "lefamulin",
+   "file": "lefamulin.md",
+   "action": "mechanism",
+   "claim": "Detaljerte data om virkningsmekanisme er foreløpig ikke tilgjengelige i de innsamlede dataene.",
+   "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerte virkningsmekanismen for Lefamulin (uoffisiell oversettelse): «Hemmer av det bakterielle 70S-ribosomet». Engelsk originaltekst: \"Bacterial 70S ribosome inhibitor\" ([ChEMBL CHEMBL3545309 (lefamulin acetate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3545309), CC BY-SA 3.0; hentet 2026-12-01).",
+   "summary": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra databasen ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL3545309 (lefamulin acetate): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3545309",
+     "accessed": "2026-12-01",
+     "excerpt": "Bacterial 70S ribosome inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL3545309",
+     "note": "ChEMBL records this mechanism under the salt form (lefamulin acetate) of the same active substance",
+     "translation": "Hemmer av det bakterielle 70S-ribosomet",
+     "translation_lang": "no",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "no-moa-20261201-panobinostat-1",
+   "drug": "panobinostat",
+   "file": "panobinostat.md",
+   "action": "mechanism",
+   "claim": "Detaljerte data om virkningsmekanisme (MOA) er for tiden ikke tilgjengelige i datagrunnlaget.",
+   "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerte virkningsmekanismen for Panobinostat (uoffisiell oversettelse): «Histondeacetylasehemmer». Engelsk originaltekst: \"Histone deacetylase inhibitor\" ([ChEMBL CHEMBL3545368 (panobinostat lactate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3545368), CC BY-SA 3.0; hentet 2026-12-01).",
+   "summary": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra databasen ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL3545368 (panobinostat lactate): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3545368",
+     "accessed": "2026-12-01",
+     "excerpt": "Histone deacetylase inhibitor",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL3545368",
+     "note": "ChEMBL records this mechanism under the salt form (panobinostat lactate) of the same active substance",
+     "translation": "Histondeacetylasehemmer",
+     "translation_lang": "no",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "no-moa-20261201-pseudoephedrine-1",
+   "drug": "pseudoephedrine",
+   "file": "pseudoephedrine.md",
+   "action": "mechanism",
+   "claim": "Data om virkningsmekanisme er ikke tilgjengelig i de innsamlede dataene.",
+   "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerte virkningsmekanismen for Pseudoephedrine (uoffisiell oversettelse): «Frigjørende middel via noradrenalintransportøren». Engelsk originaltekst: \"Norepinephrine transporter releasing agent\" ([ChEMBL CHEMBL1201483 (pseudoephedrine polistirex): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201483), CC BY-SA 3.0; hentet 2026-12-01).",
+   "summary": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra databasen ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL1201483 (pseudoephedrine polistirex): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201483",
+     "accessed": "2026-12-01",
+     "excerpt": "Norepinephrine transporter releasing agent",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL1201483",
+     "note": "ChEMBL records this mechanism under the salt form (pseudoephedrine polistirex) of the same active substance",
+     "translation": "Frigjørende middel via noradrenalintransportøren",
+     "translation_lang": "no",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
+  },
+  {
+   "id": "no-moa-20261201-vernakalant-1",
+   "drug": "vernakalant",
+   "file": "vernakalant.md",
+   "action": "mechanism",
+   "claim": "Detaljerte data om virkningsmekanisme (MOA) er for tiden ikke tilgjengelige i de innsamlede dataene.",
+   "replacement": "Ifølge ChEMBL (EMBL-EBI) er den registrerte virkningsmekanismen for Vernakalant (uoffisiell oversettelse): «Kir3.1/Kir3.4-blokker; blokker av den spenningsstyrte kaliumkanalsubenheten Kv1.5; HERG-blokker; blokker av den spenningsstyrte kaliumkanalsubenheten Kv4.3». Engelsk originaltekst: \"Kir3.1/Kir3.4 blocker; Voltage-gated potassium channel subunit Kv1.5 blocker; HERG blocker; Voltage-gated potassium channel subunit Kv4.3 blocker\" ([ChEMBL CHEMBL2107383 (vernakalant hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107383), CC BY-SA 3.0; hentet 2026-12-01).",
+   "summary": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra databasen ChEMBL",
+   "finding": "頁面寫作用機轉資料不可得（證據包 drugbank.source＝vocab_only）；作用機轉是藥物本身的藥理事實，依 ChEMBL drug mechanism 表 原文節錄補上（附非官方翻譯，英文原文為準），模型預測與其他正文不動。",
+   "sources": [
+    {
+     "title": "ChEMBL CHEMBL2107383 (vernakalant hydrochloride): drug mechanism",
+     "url": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107383",
+     "accessed": "2026-12-01",
+     "excerpt": "Kir3.1/Kir3.4 blocker; Voltage-gated potassium channel subunit Kv1.5 blocker; HERG blocker; Voltage-gated potassium channel subunit Kv4.3 blocker",
+     "via": "ChEMBL web services (https://www.ebi.ac.uk/chembl/api/data/docs), CC BY-SA 3.0",
+     "chembl_id": "CHEMBL2107383",
+     "note": "ChEMBL records this mechanism under the salt form (vernakalant hydrochloride) of the same active substance",
+     "translation": "Kir3.1/Kir3.4-blokker; blokker av den spenningsstyrte kaliumkanalsubenheten Kv1.5; HERG-blokker; blokker av den spenningsstyrte kaliumkanalsubenheten Kv4.3",
+     "translation_lang": "no",
+     "translation_note": "unofficial translation of the English excerpt (machine-assisted, 2026-12-01); the English original quoted on the page is authoritative"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "scripts/build_mechanism_reviews.py（2026-11-19 建）"
   }
  ]
 }

@@ -61,7 +61,7 @@ og i dag finnes det **16 kliniske studier** og **20 publikasjoner** i datagrunnl
 
 ## Hvorfor er denne prediksjonen rimelig?
 
-Detaljerte data om virkningsmekanisme (MOA) er for tiden ikke tilgjengelige i datagrunnlaget. Basert på kjent kunnskap er panobinostat en pan-HDAC-hemmer. Effekten ved multippelt myelom er dokumentert, og mekanistisk kan den være anvendbar ved myeloid leukemi.
+Ifølge ChEMBL (EMBL-EBI) er den registrerte virkningsmekanismen for Panobinostat (uoffisiell oversettelse): «Histondeacetylasehemmer». Engelsk originaltekst: "Histone deacetylase inhibitor" ([ChEMBL CHEMBL3545368 (panobinostat lactate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3545368), CC BY-SA 3.0; hentet 2026-12-01). Basert på kjent kunnskap er panobinostat en pan-HDAC-hemmer. Effekten ved multippelt myelom er dokumentert, og mekanistisk kan den være anvendbar ved myeloid leukemi.
 
 Ved myeloid leukemi (særlig akutt myeloid leukemi, AML) bidrar avvikende epigenetisk regulering og HDAC-aktivitet til at gener stenges av og at modning av celler blokkeres. HDAC-hemming kan gjenopprette uttrykk av nedregulerte tumorsuppressorgener, indusere differensiering og apoptose, og potensielt gjøre cellene mer følsomme for hypometylerende midler (f.eks. azacitidin) og cytostatika.
 
@@ -177,12 +177,13 @@ Den høye TxGNN-scoren og flere fase 1/2-studier (blant annet med azacitidin) gi
 
 ## Kontrollogg
 
-Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-06 | Fjernet: «Produktet er avregistrert i Norge, og data om advarsler og kontraindikasjoner mangler, noe som hindrer sikkerhetsscreening» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-06 | Fjernet: «siden Farydak er avregistrert» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
+| 2026-12-01 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra databasen ChEMBL | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [ChEMBL CHEMBL3545368 (panobinostat lactate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3545368) |
 
 <!-- review:end log -->
 

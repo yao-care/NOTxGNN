@@ -60,7 +60,7 @@ Det finnes foreløpig **ingen kliniske studier og ingen publikasjoner** som stø
 
 ## Hvorfor er denne prediksjonen (ikke) rimelig?
 
-Detaljerte data om virkningsmekanisme er foreløpig ikke tilgjengelige. Indakaterol er en ultralangtidsvirkende beta2-agonist. Den slapper av glatt muskulatur i luftveiene ved å aktivere beta2-adrenerge reseptorer og øke cAMP. Effekten er godt dokumentert ved KOLS og astma.
+Ifølge ChEMBL (EMBL-EBI) er den registrerte virkningsmekanismen for Indacaterol (uoffisiell oversettelse): «Beta-2-adrenerg reseptoragonist». Engelsk originaltekst: "Beta-2 adrenergic receptor agonist" ([ChEMBL CHEMBL1789842 (indacaterol maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1789842), CC BY-SA 3.0; hentet 2026-12-01). Indakaterol er en ultralangtidsvirkende beta2-agonist. Den slapper av glatt muskulatur i luftveiene ved å aktivere beta2-adrenerge reseptorer og øke cAMP. Effekten er godt dokumentert ved KOLS og astma.
 
 Nefrogent syndrom med uhensiktsmessig antidiurese skyldes en aktiverende (gain-of-function) mutasjon i V2-reseptoren for vasopressin. Dataene som er sammenstilt for denne rapporten viser ingen plausibel mekanistisk kobling mellom beta2-agonisme og denne mekanismen. Den opprinnelige indikasjonen (lungesykdom) og den predikerte indikasjonen (en sjelden nyresykdom/væskebalanseforstyrrelse) har heller ingen åpenbar likhet.
 
@@ -153,12 +153,13 @@ Prediksjonen bygger kun på modellscore, uten kliniske studier, litteratur eller
 
 ## Kontrollogg
 
-Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-06 | Fjernet: «med 10 gyldige godkjenninger av 10» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-06 | Fjernet: «(10 gyldige godkjenninger av 10)» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
+| 2026-12-01 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra databasen ChEMBL | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [ChEMBL CHEMBL1789842 (indacaterol maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1789842) |
 
 <!-- review:end log -->
 

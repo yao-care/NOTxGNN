@@ -21,13 +21,13 @@
   "items_current": 955
  },
  "reviews": {
-  "records": 1016,
-  "pages": 430,
-  "public_pages_with_records": 429,
+  "records": 1023,
+  "pages": 432,
+  "public_pages_with_records": 431,
   "by_action": {
    "annotate": 11,
    "correct": 615,
-   "mechanism": 390
+   "mechanism": 397
   }
  },
  "fhir": {

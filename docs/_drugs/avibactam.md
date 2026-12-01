@@ -54,7 +54,7 @@ Avibaktam er en beta-laktamasehemmer som brukes sammen med et beta-laktam-antibi
 
 ## Hvorfor er denne prediksjonen rimelig?
 
-Avibaktam er en beta-laktamasehemmer uten egen antibakteriell aktivitet. Den beskytter partnerantibiotika, for eksempel ceftazidim, mot nedbryting av beta-laktamaser i klasse A, C og enkelte i klasse D. Detaljerte mekanismedata (MOA) fra legemiddeldatabasen er ikke tilgjengelige i de sammenstilte dataene.
+Avibaktam er en beta-laktamasehemmer uten egen antibakteriell aktivitet. Den beskytter partnerantibiotika, for eksempel ceftazidim, mot nedbryting av beta-laktamaser i klasse A, C og enkelte i klasse D. Ifølge ChEMBL (EMBL-EBI) er den registrerte virkningsmekanismen for Avibactam (uoffisiell oversettelse): «Hemmer av bakteriell beta-laktamase TEM». Engelsk originaltekst: "Bacterial beta-lactamase TEM inhibitor" ([ChEMBL CHEMBL2107817 (avibactam sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107817), CC BY-SA 3.0; hentet 2026-12-01).
 
 *Mycobacterium tuberculosis* produserer en kromosomal klasse A beta-laktamase (BlaC), som avibaktam kan hemme in vitro. Det finnes derfor noe prekliniske interesse for kombinasjoner av beta-laktam og hemmer ved tuberkulose. Urinveiene er også et plausibelt virkested, siden avibaktam skilles ut via nyrene.
 
@@ -97,6 +97,19 @@ Prediksjonen bygger kun på en beregningsmodell. Det finnes ingen kliniske studi
 - Detaljerte mekanismedata (MOA)
 - Sikkerhetsdata fra pakningsvedlegg, inkludert advarsler og kontraindikasjoner
 - Vurdering av klinisk relevans og behandlingsrasjonale i forhold til gjeldende tuberkulosebehandling
+
+<!-- review:begin log -->
+
+## Kontrollogg
+
+Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+
+| Kontrolldato | Punkt | Tiltak | Kilde |
+|------|------|------|------|
+| 2026-12-01 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra databasen ChEMBL | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [ChEMBL CHEMBL2107817 (avibactam sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107817) |
+
+<!-- review:end log -->
+
 ## Ansvarsfraskrivelse
 
 Dette innholdet er kun til forskningsformål og utgjør ikke medisinsk rådgivning.

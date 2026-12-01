@@ -60,7 +60,7 @@ Støtten er imidlertid svak: **ingen registrerte kliniske studier** og **7 publi
 
 ## Hvorfor er denne prediksjonen rimelig?
 
-Data om virkningsmekanisme er ikke tilgjengelig i de innsamlede dataene. Basert på kjent farmakologi er pseudoefedrin et sympatomimetikum som virker på alfa-adrenerge reseptorer, delvis direkte og delvis indirekte via frigjøring av noradrenalin. Dette gir vasokonstriksjon i nesens slimhinne og dermed avsvelling.
+Ifølge ChEMBL (EMBL-EBI) er den registrerte virkningsmekanismen for Pseudoephedrine (uoffisiell oversettelse): «Frigjørende middel via noradrenalintransportøren». Engelsk originaltekst: "Norepinephrine transporter releasing agent" ([ChEMBL CHEMBL1201483 (pseudoephedrine polistirex): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201483), CC BY-SA 3.0; hentet 2026-12-01). Basert på kjent farmakologi er pseudoefedrin et sympatomimetikum som virker på alfa-adrenerge reseptorer, delvis direkte og delvis indirekte via frigjøring av noradrenalin. Dette gir vasokonstriksjon i nesens slimhinne og dermed avsvelling.
 
 Sesongbetinnet allergisk rhinitt og sykdommer i nesehulen har felles hovedsymptom: tett nese. Mekanismen er derfor direkte relevant, for eksempel ved ikke-allergisk rhinitt. Den svært høye TxGNN-scoren (0,9975) henger sannsynligvis sammen med at den predikerte indikasjonen ligger tett opptil den eksisterende bruken. Den representerer dermed i hovedsak et nærliggende bruksområde og ikke et reelt nytt repurposing-signal.
 
@@ -148,12 +148,13 @@ Den høye TxGNN-scoren gjenspeiler i hovedsak nærhet til den eksisterende indik
 
 ## Kontrollogg
 
-Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-24 | Rettet: «Evidensen for sykdom i nesehulen er preklinisk (L4), uten kliniske studier, og den eneste godkjenningen i Norge er kansellert.» → «Evidensen for sykdom i nesehulen er preklinisk (L4), uten kliniske studier.» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-24 | Rettet: «Avklaring av den regulatoriske statusen og årsaken til kanselleringen» → «Avklaring av den regulatoriske statusen» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
+| 2026-12-01 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra databasen ChEMBL | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [ChEMBL CHEMBL1201483 (pseudoephedrine polistirex): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201483) |
 
 <!-- review:end log -->
 

@@ -56,7 +56,7 @@ men det finnes **ingen kliniske studier** og **ingen publikasjoner** som direkte
 
 ## Hvorfor er denne prediksjonen rimelig?
 
-Detaljerte data om virkningsmekanisme er foreløpig ikke tilgjengelige. Ceftolozane er et cefalosporin, og slike legemidler hemmer vanligvis oppbyggingen av bakteriens cellevegg. Ceftolozane har særlig aktivitet mot gramnegative bakterier, og gonokokk-uretritt er en bakteriell infeksjon. Dermed finnes en generell antibakteriell begrunnelse på klassenivå.
+Ifølge ChEMBL (EMBL-EBI) er den registrerte virkningsmekanismen for Ceftolozane (uoffisiell oversettelse): «Hemmer av bakterielt penicillinbindende protein». Engelsk originaltekst: "Bacterial penicillin-binding protein inhibitor" ([ChEMBL CHEMBL1213250 (ceftolozane sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1213250), CC BY-SA 3.0; hentet 2026-12-01). Ceftolozane er et cefalosporin, og slike legemidler hemmer vanligvis oppbyggingen av bakteriens cellevegg. Ceftolozane har særlig aktivitet mot gramnegative bakterier, og gonokokk-uretritt er en bakteriell infeksjon. Dermed finnes en generell antibakteriell begrunnelse på klassenivå.
 
 Begrunnelsen er likevel svak. Ceftolozane er ikke et etablert middel mot *Neisseria gonorrhoeae*, og andre cefalosporiner, for eksempel ceftriaxon, er standardvalget. Den svært høye scoren (0,9989) er en ren modellprediksjon og er ikke bekreftet av noen studier.
 
@@ -101,6 +101,19 @@ Prediksjonen bygger kun på modellscore uten kliniske studier eller litteratur s
 - *In vitro*-følsomhetsdata for ceftolozane mot *N. gonorrhoeae*
 - Preparatomtale med advarsler og kontraindikasjoner
 - Prekliniske eller kliniske studier som direkte undersøker gonokokk-uretritt
+
+<!-- review:begin log -->
+
+## Kontrollogg
+
+Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+
+| Kontrolldato | Punkt | Tiltak | Kilde |
+|------|------|------|------|
+| 2026-12-01 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra databasen ChEMBL | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [ChEMBL CHEMBL1213250 (ceftolozane sulfate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1213250) |
+
+<!-- review:end log -->
+
 ## Ansvarsfraskrivelse
 
 Dette innholdet er kun til forskningsformål og utgjør ikke medisinsk rådgivning.
