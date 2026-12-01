@@ -150,7 +150,13 @@ Prasugrel har en blødningsrisiko som er særlig relevant ved samtidig bruk av a
 **Beslutning: Hold**
 
 **Begrunnelse:**
-For pulmonal hypertensjon er prediksjonen utelukkende modellbasert (L5), uten kliniske studier eller direkte litteratur. I tillegg er prasugrel markedsført i Norge (1 gyldig tillatelse av 1), men viktige sikkerhetsdata mangler. Migrene (PFO-assosiert) er den mest lovende sekundære retningen (L3), men evidensen er hypotesegenererende og de registrerte studiene tester ikke prasugrel.
+For pulmonal hypertensjon er prediksjonen utelukkende modellbasert (L5), uten kliniske studier eller direkte litteratur. I tillegg mangler viktige sikkerhetsdata. Migrene (PFO-assosiert) er den mest lovende sekundære retningen (L3), men evidensen er hypotesegenererende og de registrerte studiene tester ikke prasugrel.
+
+<!-- review:begin no-lic-20261201s-prasugrel-1 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «I tillegg er prasugrel markedsført i Norge (1 gyldig tillatelse av 1), men viktige sikkerhetsdata mangler.» Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201s-prasugrel-1 -->
 
 **For å gå videre kreves følgende:**
 - Innhenting og gjennomgang av pakningsvedlegg (advarsler og kontraindikasjoner), som er en blokkerende datamangel
@@ -177,6 +183,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-06 | Fjernet: «Merk: Den eneste registrerte tillatelsen (Efient, EMEA/H/C/000984) er en sentral europeisk tillatelse og er markert som trukket tilbake» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-06 | Fjernet: «siden den eneste tillatelsen er trukket tilbake» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Effient (prasugrel hydrochloride) prescribing information, Cosette Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=69ea2d58-5353-4222-b61f-cab976fa7e5e) |
+| 2026-12-01 | «markedsført (1 av 1), sikkerhetsdata mangler» → sikkerhetsdata mangler | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

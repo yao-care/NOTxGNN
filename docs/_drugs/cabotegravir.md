@@ -100,7 +100,11 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
-Begge godkjenningene er gyldige, og legemidlet er markedsført i Norge.
+<!-- review:begin no-lic-20261201s-cabotegravir-1 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Begge godkjenningene er gyldige, og legemidlet er markedsført i Norge.» Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201s-cabotegravir-1 -->
 
 ---
 
@@ -125,7 +129,13 @@ Se preparatomtalen for sikkerhetsinformasjon om advarsler og kontraindikasjoner,
 **Beslutning: Hold**
 
 **Begrunnelse:**
-Prediksjonen for revmatoid artritt bygger utelukkende på en modellscore uten kliniske studier, litteratur eller kjent mekanistisk sammenheng (evidensnivå L5). Legemidlet er markedsført i Norge, med 2 gyldige markedsføringstillatelser av 2.
+Prediksjonen for revmatoid artritt bygger utelukkende på en modellscore uten kliniske studier, litteratur eller kjent mekanistisk sammenheng (evidensnivå L5).
+
+<!-- review:begin no-lic-20261201s-cabotegravir-2 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Legemidlet er markedsført i Norge, med 2 gyldige markedsføringstillatelser av 2.» Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201s-cabotegravir-2 -->
 
 **For å gå videre kreves følgende:**
 - Data om virkningsmekanisme (MOA) for å kunne vurdere en mulig mekanistisk kobling til autoimmun betennelse
@@ -150,6 +160,8 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-06 | Fjernet: «siden begge godkjenningene er avregistrert» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Vocabria (cabotegravir sodium) prescribing information, ViiV Healthcare Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=66d450fb-cca4-476c-b0c7-c0730e3e4cf3) |
+| 2026-12-01 | «markedsført, N av N gyldig» → fjernet (tabellen står rett over) | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | «markedsført i Norge, N gyldige av N» → fjernet | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

@@ -91,7 +91,11 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
-Legemidlet er markedsført i Norge, med 1 gyldig godkjenning av 1.
+<!-- review:begin no-lic-20261201s-teprotumumab-1 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Legemidlet er markedsført i Norge, med 1 gyldig godkjenning av 1.» Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201s-teprotumumab-1 -->
 
 ---
 
@@ -116,7 +120,13 @@ For øvrig sikkerhetsinformasjon (advarsler og kontraindikasjoner), se preparato
 **Beslutning: Hold**
 
 **Begrunnelse:**
-Prediksjonene er rent beregningsbaserte (L5) uten kliniske studier eller litteratur, og ingen plausibel mekanisme støtter IGF-1R-hemming ved monosomi X. Legemidlet er markedsført i Norge (1 gyldig godkjenning av 1), og IGF-1-hemming kan stå i motsetning til etablert behandling av Turners syndrom.
+Prediksjonene er rent beregningsbaserte (L5) uten kliniske studier eller litteratur, og ingen plausibel mekanisme støtter IGF-1R-hemming ved monosomi X. IGF-1-hemming kan dessuten stå i motsetning til etablert behandling av Turners syndrom.
+
+<!-- review:begin no-lic-20261201s-teprotumumab-2 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Legemidlet er markedsført i Norge (1 gyldig godkjenning av 1), og IGF-1-hemming kan stå i motsetning til etablert behandling av Turners syndrom.» Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201s-teprotumumab-2 -->
 
 **For å gå videre kreves følgende:**
 - Detaljerte data om virkningsmekanisme (MOA)
@@ -124,6 +134,20 @@ Prediksjonene er rent beregningsbaserte (L5) uten kliniske studier eller littera
 - Prekliniske eller mekanistiske studier som viser en biologisk kobling mellom IGF-1R-hemming og monosomi X
 - Gjennomgang av litteratur og studieregistre for å bekrefte at det ikke finnes uregistrert evidens
 - Vurdering av om en ny norsk markedsføringstillatelse er aktuell
+
+<!-- review:begin log -->
+
+## Kontrollogg
+
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om.
+
+| Kontrolldato | Punkt | Tiltak | Kilde |
+|------|------|------|------|
+| 2026-12-01 | «markedsført, N av N gyldig» → fjernet (tabellen står rett over) | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | «markedsført (1 av 1), og IGF-1-hemming …» → bare IGF-1-hemming | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+
+<!-- review:end log -->
+
 ## Ansvarsfraskrivelse
 
 Dette innholdet er kun til forskningsformål og utgjør ikke medisinsk rådgivning.

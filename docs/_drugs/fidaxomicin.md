@@ -118,7 +118,13 @@ Se preparatomtalen for sikkerhetsinformasjon om advarsler og kontraindikasjoner.
 **Beslutning: Hold**
 
 **Begrunnelse:**
-Prediksjonen bygger kun på modellscoren fra TxGNN-modellen (dyp læring) (evidensnivå L5), uten kliniske studier eller støttende litteratur. Fidaxomicin absorberes minimalt systemisk, noe som gjør effektive konsentrasjoner i hud, blod eller lunge usannsynlig, og det finnes godt etablerte alternativer. Legemidlet er markedsført i Norge, med 1 gyldig markedsføringstillatelse av 1.
+Prediksjonen bygger kun på modellscoren fra TxGNN-modellen (dyp læring) (evidensnivå L5), uten kliniske studier eller støttende litteratur. Fidaxomicin absorberes minimalt systemisk, noe som gjør effektive konsentrasjoner i hud, blod eller lunge usannsynlig, og det finnes godt etablerte alternativer.
+
+<!-- review:begin no-lic-20261201s-fidaxomicin-1 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Legemidlet er markedsført i Norge, med 1 gyldig markedsføringstillatelse av 1.» Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201s-fidaxomicin-1 -->
 
 **For å gå videre kreves følgende:**
 - Data om virkningsmekanisme (MOA), f.eks. fra DrugBank
@@ -143,6 +149,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-06 | Fjernet: «siden den eneste tillatelsen er avregistrert» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Dificid (fidaxomicin) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dd966338-c820-4270-b704-09ef75fa3ceb) |
+| 2026-12-01 | «markedsført i Norge, N gyldige av N» → fjernet | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

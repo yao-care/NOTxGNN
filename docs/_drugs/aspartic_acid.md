@@ -38,7 +38,13 @@ Evidensnivå: **L5** | Predikerte indikasjoner: **1** stk.
 
 ## Oppsummering i én setning
 
-Asparaginsyre (markedsført som Maapliv) var opprinnelig godkjent til behandling av **ahornsirupsykdom (Maple Syrup Urine Disease)**. TxGNN-modellen forutsier at legemidlet kan ha effekt ved **renal tubulær acidose**, men denne prediksjonen støttes foreløpig av **0 kliniske studier** og **4 publikasjoner** som ikke vurderer asparaginsyre som behandling. Evidensen er i praksis begrenset til modellprediksjonen.
+Asparaginsyre (i EMAs data del av Maapliv) var opprinnelig godkjent til behandling av **ahornsirupsykdom (Maple Syrup Urine Disease)**. TxGNN-modellen forutsier at legemidlet kan ha effekt ved **renal tubulær acidose**, men denne prediksjonen støttes foreløpig av **0 kliniske studier** og **4 publikasjoner** som ikke vurderer asparaginsyre som behandling. Evidensen er i praksis begrenset til modellprediksjonen.
+
+<!-- review:begin no-lic-20261201s-aspartic_acid-1 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Asparaginsyre (markedsført som Maapliv)» Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201s-aspartic_acid-1 -->
 
 ---
 
@@ -149,6 +155,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-24 | Rettet: «I tillegg er den eneste norske godkjenningen kansellert, og sikkerhetsdata fra preparatomtalen mangler.» → «I tillegg mangler sikkerhetsdata fra preparatomtalen.» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
+| 2026-12-01 | «markedsført som Maapliv» → del av Maapliv i EMAs data | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

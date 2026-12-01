@@ -38,9 +38,15 @@ Evidensnivå: **L5** | Predikerte indikasjoner: **2** stk.
 
 ## Ettsetningssammendrag
 
-Histidin er en aminosyre som er markedsført som Maapliv og opprinnelig ble brukt ved lønnesirupsykdom (Maple Syrup Urine Disease).
+Histidin er en aminosyre som inngår i Maapliv (EMAs data) og opprinnelig ble brukt ved lønnesirupsykdom (Maple Syrup Urine Disease).
 TxGNN-modellen forutsier at den kan være effektiv mot **gastroparese**, men det finnes **ingen kliniske studier** og bare **1 publikasjon** med svært indirekte relevans.
 Prediksjonen bygger i hovedsak på modellen alene (evidensnivå L5).
+
+<!-- review:begin no-lic-20261201s-histidine-1 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Histidin er en aminosyre som er markedsført som Maapliv og opprinnelig ble brukt ved lønnesirupsykdom (Maple Syrup Urine Disease).» Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201s-histidine-1 -->
 
 ---
 
@@ -128,6 +134,19 @@ Prediksjonsscoren er høy, men det finnes ingen kliniske studier, og den eneste 
 Den nest høyest rangerte prediksjonen, **sklerosende kolangitt** (score 0,9927, evidensnivå L4), har indirekte prekliniske data. Mastcelleavledet histamin fremmer gallegangsproliferasjon og fibrose via H1/H2-reseptorer (PMID 27351144, 35799467). Mus uten histidindekarboksylase (HDC) får mindre gallegangsskade og fibrose (PMID 32054995), og blokkering av H1/H2-reseptorer gir tilsvarende effekt (PMID 29601088).
 
 Siden histidin er substrat for histaminsyntesen, kan tilskudd tenkes å forverre i stedet for å hjelpe. Retningen på effekten er derfor ugunstig eller usikker. Det finnes ingen kliniske studier, og anbefalingen er å behandle dette som et **forskningsspørsmål**.
+
+<!-- review:begin log -->
+
+## Kontrollogg
+
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om.
+
+| Kontrolldato | Punkt | Tiltak | Kilde |
+|------|------|------|------|
+| 2026-12-01 | «markedsført som Maapliv» → inngår i Maapliv | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+
+<!-- review:end log -->
+
 ## Ansvarsfraskrivelse
 
 Dette innholdet er kun til forskningsformål og utgjør ikke medisinsk rådgivning.

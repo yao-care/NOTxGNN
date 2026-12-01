@@ -38,7 +38,13 @@ Evidensnivå: **L5** | Predikerte indikasjoner: **5** stk.
 
 ## Oppsummering
 
-Cemiplimab er et antistoff som blokkerer PD-1, og det er markedsført i Norge under navnet Libtayo. TxGNN-modellen forutsier at legemidlet kan ha effekt ved **galleblæreadenoskvamøst karsinom (gallbladder adenosquamous carcinoma)**. Dette er en ren modellprediksjon: det er **ingen kliniske studier** og **ingen publikasjoner** i dataene som er samlet inn for denne rapporten.
+Cemiplimab er et antistoff som blokkerer PD-1; i EMAs data om sentrale EU-godkjenninger står det under navnet Libtayo. TxGNN-modellen forutsier at legemidlet kan ha effekt ved **galleblæreadenoskvamøst karsinom (gallbladder adenosquamous carcinoma)**. Dette er en ren modellprediksjon: det er **ingen kliniske studier** og **ingen publikasjoner** i dataene som er samlet inn for denne rapporten.
+
+<!-- review:begin no-lic-20261201s-cemiplimab-1 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Cemiplimab er et antistoff som blokkerer PD-1, og det er markedsført i Norge under navnet Libtayo.» Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201s-cemiplimab-1 -->
 
 ## Hurtigoversikt
 
@@ -124,11 +130,12 @@ Prediksjonen støttes bare av modellscoren (evidensnivå L5). Det finnes ingen k
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Libtayo (cemiplimab-rwlc) prescribing information, Regeneron Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4347ae1f-d397-4f18-8b70-03897e1c054a) |
+| 2026-12-01 | «markedsført i Norge som Libtayo» → står i EMAs data som Libtayo | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

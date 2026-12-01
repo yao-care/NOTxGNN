@@ -138,8 +138,14 @@ Til sammenligning har andre prediksjoner for vismodegib bedre støtte i datagrun
 - Systematisk gjennomgang av litteratur og pågående studier om SHH-medulloblastom, inkludert undertypen med utbredt nodularitet
 - Molekylær karakterisering av tumorene (SMO-, PTCH1- og SUFU-status) for å identifisere hvilke pasienter som kan respondere
 - Plan for sikkerhetsovervåking hos barn, særlig vekstsoner og vekst
-- Avklaring av tilgjengelighet i Norge, siden legemidlet er markedsført og 1 av 1 godkjenning er gyldig
+- Avklaring av tilgjengelighet i Norge
 - Fullstendig gjennomgang av pakningsvedlegget (advarsler, kontraindikasjoner) og detaljerte mekanismedata
+
+<!-- review:begin no-lic-20261201s-vismodegib-1 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Avklaring av tilgjengelighet i Norge, siden legemidlet er markedsført og 1 av 1 godkjenning er gyldig» Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201s-vismodegib-1 -->
 
 <!-- review:begin log -->
 
@@ -152,6 +158,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-10-31 | Fjernet: «I tillegg avhenger responsen av mutasjonsnivå i signalveien, bruk hos barn gir sikkerhetsbekymringer, og legemidlet har kun avregistrerte go» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-12 | Tabell: Erivedge (EMEA/H/C/002602) er godkjent, ikke avregistrert | Erstattet av den programgenererte lisenstabellen (tidligere: Rettet) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-20 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Erivedge (vismodegib) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=eb368bb6-80e3-4df9-8a85-91df0a2ada6a) |
+| 2026-12-01 | «…, siden markedsført og 1 av 1 gyldig» → bare avklaringen | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

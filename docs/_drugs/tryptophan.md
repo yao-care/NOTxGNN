@@ -127,7 +127,13 @@ Opplysninger om advarsler og kontraindikasjoner fra preparatomtalen mangler. Se 
 **Beslutning: Hold**
 
 **Begrunnelse:**
-Prediksjonsscoren er høy, men evidensen for RLS består kun av to små, gamle kliniske studier og indirekte litteratur, uten registrerte kliniske studier. Legemidlet er markedsført i Norge (1 gyldig markedsføringstillatelse av 1), men sikkerhetshistorikken (eosinofili-myalgi-syndrom) og de mange alvorlige interaksjonene krever forsiktighet.
+Prediksjonsscoren er høy, men evidensen for RLS består kun av to små, gamle kliniske studier og indirekte litteratur, uten registrerte kliniske studier. Sikkerhetshistorikken (eosinofili-myalgi-syndrom) og de mange alvorlige interaksjonene krever imidlertid forsiktighet.
+
+<!-- review:begin no-lic-20261201s-tryptophan-1 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Legemidlet er markedsført i Norge (1 gyldig markedsføringstillatelse av 1), men sikkerhetshistorikken (eosinofili-myalgi-syndrom) og de mange alvorlige interaksjonene krever forsiktighet.» Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201s-tryptophan-1 -->
 
 **For å gå videre kreves følgende:**
 - Sikkerhetsdata fra preparatomtalen (advarsler og kontraindikasjoner), som for øyeblikket blokkerer sikkerhetsscreeningen
@@ -156,6 +162,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-10-31 | Fjernet: «**Sikkerhetshistorikk:** Utbruddet av eosinofili-myalgi-syndrom i 1989, knyttet til forurenset L-tryptofan, er relevant for all videre utvik» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-06 | Fjernet: «Denne godkjenningen er avregistrert (status: cancelled)» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
+| 2026-12-01 | «markedsført (1 av 1), men sikkerhetshistorikken …» → bare sikkerhetshistorikken | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

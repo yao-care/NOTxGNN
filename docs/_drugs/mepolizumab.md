@@ -106,7 +106,11 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
-Legemidlet er markedsført i Norge, og 1 av 1 tillatelser er gyldig.
+<!-- review:begin no-lic-20261201s-mepolizumab-1 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Legemidlet er markedsført i Norge, og 1 av 1 tillatelser er gyldig.» Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201s-mepolizumab-1 -->
 
 ---
 
@@ -121,7 +125,13 @@ Se preparatomtalen (pakningsvedlegget) for sikkerhetsinformasjon. Det ble ikke f
 **Beslutning: Hold**
 
 **Begrunnelse:**
-Evidensen for den nye indikasjonen er svak: én kasuistikk med forstyrrende samtidig behandling, ingen kliniske studier og ingen direkte mekanistisk kobling til immun trombocytopeni. Den høye TxGNN-scoren er ikke tilstrekkelig alene, og produktet har én gyldig norsk tillatelse.
+Evidensen for den nye indikasjonen er svak: én kasuistikk med forstyrrende samtidig behandling, ingen kliniske studier og ingen direkte mekanistisk kobling til immun trombocytopeni. Den høye TxGNN-scoren er ikke tilstrekkelig alene.
+
+<!-- review:begin no-lic-20261201s-mepolizumab-2 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Den høye TxGNN-scoren er ikke tilstrekkelig alene, og produktet har én gyldig norsk tillatelse.» Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201s-mepolizumab-2 -->
 
 **For å gå videre trengs følgende:**
 - Detaljerte data om virkningsmekanisme (MOA), f.eks. fra DrugBank
@@ -134,11 +144,13 @@ Evidensen for den nye indikasjonen er svak: én kasuistikk med forstyrrende samt
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Nucala (mepolizumab) prescribing information, GlaxoSmithKline LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fefb887c-e4ac-431e-8893-e9d1a5a63fea) |
+| 2026-12-01 | «markedsført, N av N gyldig» → fjernet (tabellen står rett over) | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | «én gyldig norsk tillatelse» → fjernet | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

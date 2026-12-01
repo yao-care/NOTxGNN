@@ -38,7 +38,13 @@ Evidensnivå: **L5** | Predikerte indikasjoner: **4** stk.
 
 ## Oppsummering i én setning
 
-Talimogene laherparepvec er et onkolytisk virusbasert legemiddel som er markedsført for melanom. TxGNN-modellen forutsier at det kan ha effekt ved **plateepitelkarsinom i glottis (glottis squamous cell carcinoma)**, men for denne indikasjonen finnes det foreløpig **0 kliniske studier** og **0 publikasjoner** som støtter prediksjonen. Den bygger utelukkende på modellprediksjon.
+Talimogene laherparepvec er et onkolytisk virusbasert legemiddel som ble godkjent for melanom. TxGNN-modellen forutsier at det kan ha effekt ved **plateepitelkarsinom i glottis (glottis squamous cell carcinoma)**, men for denne indikasjonen finnes det foreløpig **0 kliniske studier** og **0 publikasjoner** som støtter prediksjonen. Den bygger utelukkende på modellprediksjon.
+
+<!-- review:begin no-lic-20261201s-talimogene_laherparepvec-1 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Talimogene laherparepvec er et onkolytisk virusbasert legemiddel som er markedsført for melanom.» Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201s-talimogene_laherparepvec-1 -->
 
 ---
 
@@ -126,11 +132,12 @@ Prediksjonen for plateepitelkarsinom i glottis støttes ikke av noen kliniske st
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Imlygic (talimogene laherparepvec) prescribing information, Amgen, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=64ffb680-ea8c-42fc-9649-9e8c0eb77ddb) |
+| 2026-12-01 | «markedsført for melanom» → godkjent for melanom | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

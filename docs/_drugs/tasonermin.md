@@ -126,7 +126,13 @@ Se pakningsvedlegget for sikkerhetsinformasjon. Det er ikke funnet registrerte l
 **Beslutning: Hold**
 
 **Begrunnelse:**
-Prediksjonen bygger kun på en score fra TxGNN-modellen (dyp læring) (evidensnivå L5), uten kliniske studier, litteratur eller en identifiserbar mekanistisk kobling. Scoren kan gjenspeile likheter modellen har lært mellom beslektede sykdommer, ikke biologisk evidens. Legemidlet er markedsført i Norge (1 av 1 lisens er gyldig), men systemisk toksisitet begrenser anvendelsen. Det samme gjelder alle de ti predikerte indikasjonene.
+Prediksjonen bygger kun på en score fra TxGNN-modellen (dyp læring) (evidensnivå L5), uten kliniske studier, litteratur eller en identifiserbar mekanistisk kobling. Scoren kan gjenspeile likheter modellen har lært mellom beslektede sykdommer, ikke biologisk evidens. Systemisk toksisitet begrenser imidlertid anvendelsen. Det samme gjelder alle de ti predikerte indikasjonene.
+
+<!-- review:begin no-lic-20261201s-tasonermin-1 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Legemidlet er markedsført i Norge (1 av 1 lisens er gyldig), men systemisk toksisitet begrenser anvendelsen.» Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201s-tasonermin-1 -->
 
 **For å gå videre kreves følgende:**
 - Innhenting og analyse av pakningsvedlegget med advarsler og kontraindikasjoner (blokkerende datamangel for sikkerhetsscreening)
@@ -152,6 +158,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-06 | Fjernet: «Godkjenningen er avregistrert (innehaver: Belpharma s.a.)» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-06 | Fjernet: «siden eneste godkjenning er avregistrert» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde (revidert 2026-11-20; tidligere versjon er lagret i posten) | [ChEMBL CHEMBL2107891 (tasonermin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107891) |
+| 2026-12-01 | «markedsført (1 av 1); toksisitet begrenser» → toksisitet begrenser | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

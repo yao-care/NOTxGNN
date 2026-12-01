@@ -121,7 +121,13 @@ For advarsler og kontraindikasjoner, se preparatomtalen (SPC), da disse dataene 
 **Beslutning: Hold (avvent)**
 
 **Begrunnelse:**
-Den eneste fullførte RCT-en (fase 2, atopisk dermatitt) viste begrenset effekt, og IL-23-blokade er mekanistisk dårlig tilpasset Th2-drevet sykdom. Dermatitt omfatter dessuten mange undertyper, og eksem er samtidig rapportert som en paradoksal bivirkning. Evidensnivået er L2, og risankizumab er markedsført i Norge med 1 gyldig godkjenning (av 1).
+Den eneste fullførte RCT-en (fase 2, atopisk dermatitt) viste begrenset effekt, og IL-23-blokade er mekanistisk dårlig tilpasset Th2-drevet sykdom. Dermatitt omfatter dessuten mange undertyper, og eksem er samtidig rapportert som en paradoksal bivirkning. Evidensnivået er L2.
+
+<!-- review:begin no-lic-20261201s-risankizumab-1 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Evidensnivået er L2, og risankizumab er markedsført i Norge med 1 gyldig godkjenning (av 1).» Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201s-risankizumab-1 -->
 
 **For å gå videre kreves følgende:**
 - Detaljerte data om virkningsmekanisme (MOA)
@@ -146,6 +152,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-06 | Fjernet: «(godkjenningen er annullert)» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Skyrizi (risankizumab-rzaa) prescribing information, AbbVie Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7148c8eb-b39e-e20a-6494-a6df82392858) |
+| 2026-12-01 | «L2, og markedsført med 1 av 1» → L2 | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

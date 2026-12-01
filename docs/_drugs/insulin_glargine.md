@@ -100,11 +100,11 @@ Ingen av publikasjonene er en kontrollert studie av insulin glargin ved pankreas
 
 ## Markedsinformasjon for Norge
 
-Tillatelsene i dataene er gyldige, og legemidlet er markedsført i Norge.
+Oppdaterte antall og statuser for godkjenningene står i hurtigoversikten og i lisenstabellen nedenfor.
 
 <!-- review:begin no-lic-20261125-insulin_glargine-1 -->
 
-> **Kontrollrettelse (2026-11-25)**: Opprinnelig sto det: «Alle fem tillatelser er gyldige (5 av 5), og legemidlet er markedsført i Norge.» Rettet: ifølge EMAs data om sentrale EU-godkjenninger (2026-11-25) er også Ondibta (EMEA/H/C/006136) godkjent, så antallet fem stemmer ikke lenger. Oppdaterte antall og statuser for godkjenningene står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Alle fem tillatelser er gyldige (5 av 5), og legemidlet er markedsført i Norge.» Rettet: ifølge EMAs data om sentrale EU-godkjenninger (2026-11-25) er også Ondibta (EMEA/H/C/006136) godkjent, så antallet fem stemmer ikke lenger. Oppdaterte antall og statuser for godkjenningene står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Oppdatert 2026-12-01: faste antall og statuser for godkjenningene er fjernet; oppdatert status står i hurtigoversikten og i lisenstabellen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
 
 <!-- review:end no-lic-20261125-insulin_glargine-1 -->
 
@@ -144,12 +144,12 @@ For øvrig sikkerhetsinformasjon, se preparatomtalen (pakningsvedlegget).
 **Beslutning: Hold (avvent)**
 
 **Begrunnelse:**
-- Alle prediksjonene er på evidensnivå L5, bortsett fra pankreasagenesi (L4), og ingen har kliniske studier. Høye modellscorer ser i hovedsak ut til å gjenspeile samforekomst med diabetes eller autoimmunitet, eller et bivirkningsforhold (lipodystrofi), ikke en terapeutisk effekt. Tillatelsene i dataene er gyldige.
+- Alle prediksjonene er på evidensnivå L5, bortsett fra pankreasagenesi (L4), og ingen har kliniske studier. Høye modellscorer ser i hovedsak ut til å gjenspeile samforekomst med diabetes eller autoimmunitet, eller et bivirkningsforhold (lipodystrofi), ikke en terapeutisk effekt.
 - Pankreasagenesi bør følges opp som et forskningsspørsmål, siden insulinerstatning er fysiologisk hensiktsmessig. Det er i praksis en forlengelse av den eksisterende diabetesindikasjonen, ikke ekte reposisjonering.
 
 <!-- review:begin no-lic-20261125-insulin_glargine-2 -->
 
-> **Kontrollrettelse (2026-11-25)**: Opprinnelig sto det: «Alle fem norske tillatelser er gyldige.» Rettet: ifølge EMAs data om sentrale EU-godkjenninger (2026-11-25) er også Ondibta (EMEA/H/C/006136) godkjent, så antallet fem stemmer ikke lenger. Oppdaterte antall og statuser for godkjenningene står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Alle fem norske tillatelser er gyldige.» Rettet: ifølge EMAs data om sentrale EU-godkjenninger (2026-11-25) er også Ondibta (EMEA/H/C/006136) godkjent, så antallet fem stemmer ikke lenger. Oppdaterte antall og statuser for godkjenningene står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Oppdatert 2026-12-01: faste antall og statuser for godkjenningene er fjernet; oppdatert status står i hurtigoversikten og i lisenstabellen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
 
 <!-- review:end no-lic-20261125-insulin_glargine-2 -->
 
@@ -169,8 +169,8 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Langlara (insulin glargine-aldy) prescribing information, Lanexa Biologics, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5328761e-59d3-ca7a-e063-6394a90ae810) |
-| 2026-11-25 | Rettet: «Alle fem tillatelser … (5 av 5)» → uten antall | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
-| 2026-11-25 | Rettet: «Alle fem norske tillatelser» → uten antall | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | Rettet: «Alle fem tillatelser … (5 av 5)» → uten antall | Rettet (revidert 2026-12-01; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | Rettet: «Alle fem norske tillatelser» → uten antall | Rettet (revidert 2026-12-01; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

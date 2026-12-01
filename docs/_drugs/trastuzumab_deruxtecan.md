@@ -91,7 +91,11 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
-Merknad: Denne tillatelsen er registrert som gyldig. Legemidlet er markedsført, med 1 gyldig tillatelse av 1.
+<!-- review:begin no-lic-20261201s-trastuzumab_deruxtecan-1 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Merknad: Denne tillatelsen er registrert som gyldig. Legemidlet er markedsført, med 1 gyldig tillatelse av 1.» Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201s-trastuzumab_deruxtecan-1 -->
 
 ---
 
@@ -131,7 +135,13 @@ Flere er klassifisert som **moderate**, blant annet palifermin, strontiumklorid 
 **Beslutning: Hold**
 
 **Begrunnelse:**
-Prediksjonen bygger kun på TxGNN-modellen (deep learning) (evidensnivå L5), uten kliniske studier, litteratur eller plausibel mekanistisk kobling. I tillegg er legemidlet markedsført i Norge med 1 gyldig tillatelse av 1, og det har en cytotoksisk nyttelast, noe som gjør bruk ved osteoporose lite rimelig.
+Prediksjonen bygger kun på TxGNN-modellen (deep learning) (evidensnivå L5), uten kliniske studier, litteratur eller plausibel mekanistisk kobling. I tillegg har legemidlet en cytotoksisk nyttelast, noe som gjør bruk ved osteoporose lite rimelig.
+
+<!-- review:begin no-lic-20261201s-trastuzumab_deruxtecan-2 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «I tillegg er legemidlet markedsført i Norge med 1 gyldig tillatelse av 1, og det har en cytotoksisk nyttelast, noe som gjør bruk ved osteoporose lite rimelig.» Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201s-trastuzumab_deruxtecan-2 -->
 
 **For å gå videre kreves følgende:**
 - Pakningsvedleggets advarsler og kontraindikasjoner (blokkerende datamangel som må løses før sikkerhetsscreening)
@@ -155,6 +165,8 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-06 | Fjernet: «siden tillatelsen er avregistrert» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
+| 2026-12-01 | «… gyldig …, markedsført» → fjernet (tabellen står rett over) | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | «markedsført 1 av 1, og cytotoksisk nyttelast» → bare nyttelasten | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

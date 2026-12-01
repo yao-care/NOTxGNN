@@ -145,7 +145,13 @@ Kombinasjon med QT-forlengende legemidler (f.eks. dolasetron) krever særlig opp
 
 **Begrunnelse:**
 - Evidensen for liposarkom er begrenset til to små fase 2-studier i blandede sarkompopulasjoner, to oversikter, en kasuistikk og en fase 2-publikasjon. Observert nytte er hovedsakelig sykdomsstabilisering, og liposarkomandelen er trolig liten. Evidensnivået er L2, men studiene er ikke spesifikke for liposarkom.
-- Legemidlet er markedsført i Norge, og begge de to markedsføringstillatelsene (2 av 2) er gyldige. Pakningsvedleggets sikkerhetsdata mangler. Dette hindrer videre sikkerhetsvurdering.
+- Pakningsvedleggets sikkerhetsdata mangler. Dette hindrer videre sikkerhetsvurdering.
+
+<!-- review:begin no-lic-20261201s-sunitinib-1 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Legemidlet er markedsført i Norge, og begge de to markedsføringstillatelsene (2 av 2) er gyldige. Pakningsvedleggets sikkerhetsdata mangler.» Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201s-sunitinib-1 -->
 
 **For å gå videre kreves følgende:**
 - Hente og analysere pakningsvedlegg/preparatomtale (advarsler og kontraindikasjoner), noe som er en blokkerende datamangel
@@ -183,6 +189,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Sutent (sunitinib malate) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=43a4d7f8-48ae-4a63-9108-2fa8e3ea9d9c) |
 | 2026-11-24 | Fjernet: «Begge godkjenningene har status «kansellert».» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-24 | Rettet: «Avklare tilgjengelighet og regulatorisk status i Norge, siden begge godkjenninger er kansellert» → «Avklare tilgjengelighet og regulatorisk status i Norge» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
+| 2026-12-01 | «markedsført, begge (2 av 2) gyldige» → fjernet; sikkerhetsdata mangler | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

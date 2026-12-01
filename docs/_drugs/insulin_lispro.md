@@ -98,11 +98,9 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
-Godkjenningene i dataene er gyldige, og legemidlet er markedsført.
-
 <!-- review:begin no-lic-20261125-insulin_lispro-1 -->
 
-> **Kontrollrettelse (2026-11-25)**: Opprinnelig sto det: «Alle fire godkjenningene er gyldige, og legemidlet er markedsført.» Rettet: ifølge EMAs data om sentrale EU-godkjenninger (2026-11-25) er også Bysumlog (EMEA/H/C/006158) godkjent, så antallet fire stemmer ikke lenger. Oppdaterte antall og statuser for godkjenningene står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Alle fire godkjenningene er gyldige, og legemidlet er markedsført.» Rettet: ifølge EMAs data om sentrale EU-godkjenninger (2026-11-25) er også Bysumlog (EMEA/H/C/006158) godkjent, så antallet fire stemmer ikke lenger. Oppdaterte antall og statuser for godkjenningene står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Oppdatert 2026-12-01: faste antall og statuser for godkjenningene er fjernet; oppdatert status står i hurtigoversikten og i lisenstabellen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
 
 <!-- review:end no-lic-20261125-insulin_lispro-1 -->
 
@@ -150,7 +148,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Admelog (insulin lispro) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=12ec9e3f-e2ac-43a1-b334-8b6538cf2bb0) |
-| 2026-11-25 | Rettet: «Alle fire godkjenningene» → uten antall | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | Rettet: «Alle fire godkjenningene» → uten antall | Rettet (revidert 2026-12-01; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-25 | Rettet: «fire gyldige godkjenninger» → uten antall | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->

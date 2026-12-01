@@ -92,7 +92,11 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
-Det finnes 1 gyldig godkjenning av 1 for serin i Norge, og legemidlet er markedsført.
+<!-- review:begin no-lic-20261201s-serine-1 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Det finnes 1 gyldig godkjenning av 1 for serin i Norge, og legemidlet er markedsført.» Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201s-serine-1 -->
 
 ---
 
@@ -117,7 +121,13 @@ For øvrig henvises det til preparatomtalen for sikkerhetsinformasjon.
 **Beslutning: Hold (avvent)**
 
 **Begrunnelse:**
-Prediksjonen er utelukkende modellbasert (evidensnivå L5) uten kliniske studier, uten relevant litteratur og uten kjent mekanistisk kobling. I tillegg mangler viktige sikkerhetsdata, selv om legemidlet er markedsført i Norge (1 gyldig godkjenning av 1).
+Prediksjonen er utelukkende modellbasert (evidensnivå L5) uten kliniske studier, uten relevant litteratur og uten kjent mekanistisk kobling. I tillegg mangler viktige sikkerhetsdata.
+
+<!-- review:begin no-lic-20261201s-serine-2 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «I tillegg mangler viktige sikkerhetsdata, selv om legemidlet er markedsført i Norge (1 gyldig godkjenning av 1).» Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201s-serine-2 -->
 
 **For å gå videre kreves følgende:**
 - Data om virkningsmekanisme (MOA) fra DrugBank
@@ -126,6 +136,20 @@ Prediksjonen er utelukkende modellbasert (evidensnivå L5) uten kliniske studier
 - Manuell gjennomgang av litteratur for å skille serin som aminosyre fra serinproteaser og -kinaser
 - Avklaring av vurderingen av kontraindikasjonene fra kunnskapsgrafen
 - Avklaring av administrasjonsvei og tilgjengelige formuleringer
+
+<!-- review:begin log -->
+
+## Kontrollogg
+
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om.
+
+| Kontrolldato | Punkt | Tiltak | Kilde |
+|------|------|------|------|
+| 2026-12-01 | «markedsført, N av N gyldig» → fjernet (tabellen står rett over) | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | «…, selv om markedsført (1 av 1)» → sikkerhetsdata mangler | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+
+<!-- review:end log -->
+
 ## Ansvarsfraskrivelse
 
 Dette innholdet er kun til forskningsformål og utgjør ikke medisinsk rådgivning.

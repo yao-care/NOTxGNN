@@ -64,7 +64,13 @@ Ifølge avsnittet «Mechanism of Action» i preparatomtalen som er godkjent av a
 
 En mulig hypotese, som **ikke** støttes av de innsamlede dataene, er at EPA kan dempe betennelse, oksidativt stress og avvik i røde blodcellers membran. Dette er relevant ved hemoglobinopatier som sigdcellesykdom. Hypotesen må testes i egne studier.
 
-Den høye prediksjonsscoren (0,9909) bør tolkes som et modellsignal fra TxGNN-modellen (deep learning), ikke som klinisk bevis. Legemidlet er markedsført i dette markedet, med 1 gyldig lisens av 1.
+Den høye prediksjonsscoren (0,9909) bør tolkes som et modellsignal fra TxGNN-modellen (deep learning), ikke som klinisk bevis.
+
+<!-- review:begin no-lic-20261201s-icosapent_ethyl-1 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Legemidlet er markedsført i dette markedet, med 1 gyldig lisens av 1.» Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201s-icosapent_ethyl-1 -->
 
 ---
 
@@ -138,6 +144,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-10-31 | Fjernet: «Avklare om det finnes et tilgjengelig produkt og en egnet administrasjonsvei, siden markedsstatusen er «kun avregistrert»» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-06 | Fjernet: «og den eneste godkjenningen er avregistrert» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Icosapent (icosapent ethyl) prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cc28828d-beab-45cc-a3b6-151c5fee3924) |
+| 2026-12-01 | «markedsført i Norge, N gyldige av N» → fjernet | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

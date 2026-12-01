@@ -102,7 +102,11 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
-Denne godkjenningen er gyldig. Det finnes 1 gyldig godkjenning av 1 i Norge.
+<!-- review:begin no-lic-20261201s-tecovirimat-2 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Denne godkjenningen er gyldig. Det finnes 1 gyldig godkjenning av 1 i Norge.» Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201s-tecovirimat-2 -->
 
 ---
 
@@ -117,7 +121,13 @@ Se preparatomtalen for sikkerhetsinformasjon. Data om advarsler og kontraindikas
 **Beslutning: Hold**
 
 **Begrunnelse:**
-Den toppredikerte indikasjonen (hordeolum) og de øvrige bakterielle og ikke-ortopoxvirale prediksjonene mangler både mekanistisk grunnlag og klinisk evidens, og er mest sannsynlig modellartefakter. Preparatet er markedsført i Norge, med 1 gyldig markedsføringstillatelse av 1.
+Den toppredikerte indikasjonen (hordeolum) og de øvrige bakterielle og ikke-ortopoxvirale prediksjonene mangler både mekanistisk grunnlag og klinisk evidens, og er mest sannsynlig modellartefakter.
+
+<!-- review:begin no-lic-20261201s-tecovirimat-1 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Preparatet er markedsført i Norge, med 1 gyldig markedsføringstillatelse av 1.» Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201s-tecovirimat-1 -->
 
 **For å gå videre kreves følgende:**
 - Hente og analysere sikkerhetsinformasjon (advarsler, kontraindikasjoner) fra preparatomtalen, som er en blokkerende datamangel
@@ -141,6 +151,8 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-06 | Fjernet: «siden den eneste godkjenningen er avregistrert» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde (revidert 2026-11-20; tidligere versjon er lagret i posten) | [ChEMBL CHEMBL1257073 (tecovirimat): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1257073) |
+| 2026-12-01 | «markedsført i Norge, N gyldige av N» → fjernet | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | «gyldig, 1 av 1» → fjernet | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

@@ -92,7 +92,11 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
-Merk: Denne godkjenningen er gyldig. Det finnes 1 gyldig godkjenning av 1.
+<!-- review:begin no-lic-20261201s-selinexor-2 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Merk: Denne godkjenningen er gyldig. Det finnes 1 gyldig godkjenning av 1.» Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201s-selinexor-2 -->
 
 ---
 
@@ -130,7 +134,13 @@ Se preparatomtalen for øvrig sikkerhetsinformasjon (advarsler og kontraindikasj
 **Beslutning: Hold**
 
 **Begrunnelse:**
-Den eneste støtten for prediksjonen er en høy TxGNN-score uten klinisk validering, og det finnes verken kliniske studier eller litteratur. Medikamentet er markedsført i Norge med 1 gyldig markedsføringstillatelse av 1, men kritiske sikkerhetsdata mangler.
+Den eneste støtten for prediksjonen er en høy TxGNN-score uten klinisk validering, og det finnes verken kliniske studier eller litteratur. Kritiske sikkerhetsdata mangler imidlertid.
+
+<!-- review:begin no-lic-20261201s-selinexor-1 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Medikamentet er markedsført i Norge med 1 gyldig markedsføringstillatelse av 1, men kritiske sikkerhetsdata mangler.» Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201s-selinexor-1 -->
 
 **For å gå videre kreves følgende:**
 - Hente og analysere preparatomtalen (advarsler og kontraindikasjoner), som er en blokkerende datamangel for sikkerhetsscreening
@@ -156,6 +166,8 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-06 | Fjernet: «siden den eneste godkjenningen er avregistrert» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Xpovio (selinexor) prescribing information, Karyopharm Therapeutics Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f6dd2682-75a6-4863-90a8-a3197f6f78a8) |
+| 2026-12-01 | «markedsført 1 av 1; sikkerhetsdata mangler» → sikkerhetsdata mangler | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | «gyldig, 1 av 1» → fjernet | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

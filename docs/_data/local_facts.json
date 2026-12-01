@@ -21,11 +21,11 @@
   "items_current": 955
  },
  "reviews": {
-  "records": 769,
-  "pages": 418,
-  "public_pages_with_records": 417,
+  "records": 981,
+  "pages": 428,
+  "public_pages_with_records": 427,
   "by_action": {
-   "correct": 380,
+   "correct": 592,
    "mechanism": 389
   }
  },
@@ -85,7 +85,7 @@
    "l": "L5",
    "lt": 13,
    "lv": 13,
-   "r": 3,
+   "r": 4,
    "i": "severe nonproliferative diabetic retinopathy"
   },
   {
@@ -141,7 +141,7 @@
    "l": "L4",
    "lt": 1,
    "lv": 0,
-   "r": 2,
+   "r": 3,
    "i": "Migrene"
   },
   {
@@ -150,7 +150,7 @@
    "l": "L5",
    "lt": 1,
    "lv": 0,
-   "r": 2,
+   "r": 3,
    "i": "congenital coronary artery anomaly"
   },
   {
@@ -166,6 +166,15 @@
  "no_current_more": 0,
  "most_reviewed": [
   {
+   "t": "Ivosidenib",
+   "u": "/drugs/ivosidenib/",
+   "l": "L5",
+   "lt": 1,
+   "lv": 1,
+   "r": 5,
+   "i": "bulbar polio"
+  },
+  {
    "t": "Natalizumab",
    "u": "/drugs/natalizumab/",
    "l": "L5",
@@ -173,6 +182,15 @@
    "lv": 2,
    "r": 5,
    "i": "bronchitis"
+  },
+  {
+   "t": "Paliperidone",
+   "u": "/drugs/paliperidone/",
+   "l": "L5",
+   "lt": 1,
+   "lv": 1,
+   "r": 5,
+   "i": "retinal dystrophy with or without extraocular anomalies"
   },
   {
    "t": "Panitumumab",
@@ -200,24 +218,6 @@
    "lv": 1,
    "r": 4,
    "i": "fibromatosis, gingival"
-  },
-  {
-   "t": "Asfotase Alfa",
-   "u": "/drugs/asfotase-alfa/",
-   "l": "L5",
-   "lt": 1,
-   "lv": 1,
-   "r": 4,
-   "i": "mitochondrial oxidative phosphorylation disorder due to nuclear DNA anomalies"
-  },
-  {
-   "t": "Buprenorphine",
-   "u": "/drugs/buprenorphine/",
-   "l": "L4",
-   "lt": 4,
-   "lv": 3,
-   "r": 4,
-   "i": "acute intermittent porphyria"
   }
  ],
  "example": {
@@ -231,198 +231,198 @@
  },
  "recent_reviews": [
   {
-   "t": "Sodium Oxybate",
-   "u": "/drugs/sodium-oxybate/",
-   "s": "Rettet: «Avklare regulatorisk status i Norge, siden eneste godkjenning er kansellert» → «Avklare regulatorisk…",
-   "d": "2026-11-30"
-  },
-  {
-   "t": "Insulin Lispro",
-   "u": "/drugs/insulin-lispro/",
-   "s": "Rettet: «fire gyldige godkjenninger» → uten antall",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Insulin Glargine",
-   "u": "/drugs/insulin-glargine/",
-   "s": "Rettet: «Alle fem norske tillatelser» → uten antall",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Ranibizumab",
-   "u": "/drugs/ranibizumab/",
-   "s": "Rettet: «registrert som opphørt» → «gyldige» (uten antall)",
-   "d": "2026-11-25"
-  },
-  {
    "t": "Zonisamide",
    "u": "/drugs/zonisamide/",
-   "s": "Rettet: «Avklaring av regulatorisk vei, siden begge godkjenningene er kansellert.» → «Avklaring av…",
-   "d": "2026-11-24"
+   "s": "«sikkerhetsrisiko for tics, og markedsført 2 av 2» → bare tics-risikoen",
+   "d": "2026-12-01"
   },
   {
    "t": "Zanamivir",
    "u": "/drugs/zanamivir/",
-   "s": "Fjernet: «I tillegg er den eneste norske/europeiske godkjenningen kansellert.»",
-   "d": "2026-11-24"
+   "s": "«markedsført, N av N gyldig» → fjernet (tabellen står rett over)",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Voxilaprevir",
+   "u": "/drugs/voxilaprevir/",
+   "s": "«markedsført i Norge, N gyldige av N» → fjernet",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Vismodegib",
+   "u": "/drugs/vismodegib/",
+   "s": "«…, siden markedsført og 1 av 1 gyldig» → bare avklaringen",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Verteporfin",
+   "u": "/drugs/verteporfin/",
+   "s": "«… gyldig …, markedsført» → fjernet (tabellen står rett over)",
+   "d": "2026-12-01"
   },
   {
    "t": "Vernakalant",
    "u": "/drugs/vernakalant/",
-   "s": "Rettet: «Avklaring av hvorfor godkjenningen ble kansellert, og om legemidlet i praksis er tilgjengelig i…",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Velpatasvir",
-   "u": "/drugs/velpatasvir/",
-   "s": "Rettet: «Avklaring av markedsstatus i Norge etter kansellering av autorisasjonene.» → «Avklaring av…",
-   "d": "2026-11-24"
+   "s": "«markedsført, N av N gyldig» → fjernet (tabellen står rett over)",
+   "d": "2026-12-01"
   },
   {
    "t": "Varenicline",
    "u": "/drugs/varenicline/",
-   "s": "Rettet: «En avklaring av regulatorisk status og tilgjengelige administrasjonsveier, siden tillatelsen i Norge…",
-   "d": "2026-11-24"
+   "s": "«… gyldig …, markedsført» → fjernet (tabellen står rett over)",
+   "d": "2026-12-01"
   },
   {
-   "t": "Ustekinumab",
-   "u": "/drugs/ustekinumab/",
-   "s": "Rettet: «Det mekanistiske grunnlaget er bare delvis, siden sykdommen primært er Th2-drevet, og alle norske…",
-   "d": "2026-11-24"
+   "t": "Upadacitinib",
+   "u": "/drugs/upadacitinib/",
+   "s": "«markedsført, N av N gyldig» → fjernet (tabellen står rett over)",
+   "d": "2026-12-01"
   },
   {
-   "t": "Turoctocog Alfa",
-   "u": "/drugs/turoctocog-alfa/",
-   "s": "Rettet: «Avklaring av forholdet til gjeldende markedsstatus (kansellert godkjenning) og tilgjengelige…",
-   "d": "2026-11-24"
+   "t": "Tyrosine",
+   "u": "/drugs/tyrosine/",
+   "s": "«markedsført i Norge, N gyldige av N» → fjernet",
+   "d": "2026-12-01"
   },
   {
-   "t": "Treprostinil",
-   "u": "/drugs/treprostinil/",
-   "s": "Rettet: «Avklare markedsstatus i Norge (kansellert godkjenning) og tilgjengelige administrasjonsveier» →…",
-   "d": "2026-11-24"
+   "t": "Turoctocog Alfa Pegol",
+   "u": "/drugs/turoctocog-alfa-pegol/",
+   "s": "«ikke lenger gyldig autorisert» → fjernet",
+   "d": "2026-12-01"
   },
   {
-   "t": "Trametinib",
-   "u": "/drugs/trametinib/",
-   "s": "Rettet: «Avklaring av markedsstatus i Norge, siden den eneste godkjenningen er kansellert» → «Avklaring av…",
-   "d": "2026-11-24"
+   "t": "Tryptophan",
+   "u": "/drugs/tryptophan/",
+   "s": "«markedsført (1 av 1), men sikkerhetshistorikken …» → bare sikkerhetshistorikken",
+   "d": "2026-12-01"
   },
   {
-   "t": "Trabectedin",
-   "u": "/drugs/trabectedin/",
-   "s": "Rettet: «Vurdering av tilgjengelighet i Norge, siden begge godkjenningene er kansellert, og av hvilken…",
-   "d": "2026-11-24"
+   "t": "Treosulfan",
+   "u": "/drugs/treosulfan/",
+   "s": "«markedsført i Norge, N gyldige av N» → fjernet",
+   "d": "2026-12-01"
   },
   {
-   "t": "Topotecan",
-   "u": "/drugs/topotecan/",
-   "s": "Rettet: «Avklaring av tilgjengelighet i Norge, siden alle tillatelser er kansellert» → «Avklaring av…",
-   "d": "2026-11-24"
+   "t": "Travoprost",
+   "u": "/drugs/travoprost/",
+   "s": "«markedsført, N av N gyldig» → fjernet (tabellen står rett over)",
+   "d": "2026-12-01"
   },
   {
-   "t": "Tolvaptan",
-   "u": "/drugs/tolvaptan/",
-   "s": "Rettet: «Avklaring av markedssituasjonen i Norge, siden alle tre godkjenninger er kansellert» → «Avklaring av…",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Tivozanib",
-   "u": "/drugs/tivozanib/",
-   "s": "Rettet: «Avklaring av markedsstatus i Norge, siden godkjenningen er kansellert» → «Avklaring av markedsstatus…",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Tildrakizumab",
-   "u": "/drugs/tildrakizumab/",
-   "s": "Rettet: «Den mekanistiske koblingen er spekulativ, og legemidlet har dessuten kun en kansellert godkjenning i…",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Ticagrelor",
-   "u": "/drugs/ticagrelor/",
-   "s": "Rettet: «Avklaring av regulatorisk status, siden den norske godkjenningen er kansellert» → «Avklaring av…",
-   "d": "2026-11-24"
+   "t": "Trastuzumab Deruxtecan",
+   "u": "/drugs/trastuzumab-deruxtecan/",
+   "s": "«markedsført 1 av 1, og cytotoksisk nyttelast» → bare nyttelasten",
+   "d": "2026-12-01"
   },
   {
    "t": "Thyrotropin Alfa",
    "u": "/drugs/thyrotropin-alfa/",
-   "s": "Rettet: «Avklaring av den kansellerte markedsstatusen i Norge og eventuell tilgjengelighet av produktet» →…",
-   "d": "2026-11-24"
-  },
-  {
-   "t": "Threonine",
-   "u": "/drugs/threonine/",
-   "s": "Rettet: «I tillegg er den eneste norske godkjenningen kansellert, og sikkerhetsdata fra preparatomtalen…",
-   "d": "2026-11-24"
+   "s": "«markedsført i Norge, N gyldige av N» → fjernet",
+   "d": "2026-12-01"
   },
   {
    "t": "Tezacaftor",
    "u": "/drugs/tezacaftor/",
-   "s": "Fjernet: «I tillegg er alle norske/europeiske godkjenninger i datagrunnlaget registrert som kansellert.»",
-   "d": "2026-11-24"
+   "s": "«markedsført, N av N gyldig» → fjernet (tabellen står rett over)",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Teprotumumab",
+   "u": "/drugs/teprotumumab/",
+   "s": "«markedsført (1 av 1), og IGF-1-hemming …» → bare IGF-1-hemming",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Temoporfin",
+   "u": "/drugs/temoporfin/",
+   "s": "«markedsført, N av N gyldig» → fjernet (tabellen står rett over)",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Tecovirimat",
+   "u": "/drugs/tecovirimat/",
+   "s": "«gyldig, 1 av 1» → fjernet",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Tasonermin",
+   "u": "/drugs/tasonermin/",
+   "s": "«markedsført (1 av 1); toksisitet begrenser» → toksisitet begrenser",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Talimogene Laherparepvec",
+   "u": "/drugs/talimogene-laherparepvec/",
+   "s": "«markedsført for melanom» → godkjent for melanom",
+   "d": "2026-12-01"
   },
   {
    "t": "Tagraxofusp",
    "u": "/drugs/tagraxofusp/",
-   "s": "Rettet: «I tillegg er den eneste norske godkjenningen kansellert, og legemidlets kjente toksisitet gir en…",
-   "d": "2026-11-24"
+   "s": "«markedsført, N av N gyldig» → fjernet (tabellen står rett over)",
+   "d": "2026-12-01"
   },
   {
-   "t": "Tacrolimus",
-   "u": "/drugs/tacrolimus/",
-   "s": "Rettet: «Evidensen for seboreisk dermatitt er imidlertid begrenset til to studier med moderat størrelse, og…",
-   "d": "2026-11-24"
+   "t": "Sunitinib",
+   "u": "/drugs/sunitinib/",
+   "s": "«markedsført, begge (2 av 2) gyldige» → fjernet; sikkerhetsdata mangler",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Spironolactone",
+   "u": "/drugs/spironolactone/",
+   "s": "«markedsført, N av N gyldig» → fjernet (tabellen står rett over)",
+   "d": "2026-12-01"
   }
  ],
  "recent_licence_reviews": [
   {
-   "t": "Sodium Oxybate",
-   "u": "/drugs/sodium-oxybate/",
-   "s": "Rettet: «Avklare regulatorisk status i Norge, siden eneste godkjenning er kansellert» → «Avklare regulatorisk…",
-   "d": "2026-11-30"
-  },
-  {
-   "t": "Insulin Lispro",
-   "u": "/drugs/insulin-lispro/",
-   "s": "Rettet: «fire gyldige godkjenninger» → uten antall",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Insulin Glargine",
-   "u": "/drugs/insulin-glargine/",
-   "s": "Rettet: «Alle fem norske tillatelser» → uten antall",
-   "d": "2026-11-25"
-  },
-  {
-   "t": "Ranibizumab",
-   "u": "/drugs/ranibizumab/",
-   "s": "Rettet: «registrert som opphørt» → «gyldige» (uten antall)",
-   "d": "2026-11-25"
-  },
-  {
    "t": "Zonisamide",
    "u": "/drugs/zonisamide/",
-   "s": "Rettet: «Avklaring av regulatorisk vei, siden begge godkjenningene er kansellert.» → «Avklaring av…",
-   "d": "2026-11-24"
+   "s": "«sikkerhetsrisiko for tics, og markedsført 2 av 2» → bare tics-risikoen",
+   "d": "2026-12-01"
   },
   {
    "t": "Zanamivir",
    "u": "/drugs/zanamivir/",
-   "s": "Fjernet: «I tillegg er den eneste norske/europeiske godkjenningen kansellert.»",
-   "d": "2026-11-24"
+   "s": "«markedsført, N av N gyldig» → fjernet (tabellen står rett over)",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Voxilaprevir",
+   "u": "/drugs/voxilaprevir/",
+   "s": "«markedsført i Norge, N gyldige av N» → fjernet",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Vismodegib",
+   "u": "/drugs/vismodegib/",
+   "s": "«…, siden markedsført og 1 av 1 gyldig» → bare avklaringen",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Verteporfin",
+   "u": "/drugs/verteporfin/",
+   "s": "«… gyldig …, markedsført» → fjernet (tabellen står rett over)",
+   "d": "2026-12-01"
   },
   {
    "t": "Vernakalant",
    "u": "/drugs/vernakalant/",
-   "s": "Rettet: «Avklaring av hvorfor godkjenningen ble kansellert, og om legemidlet i praksis er tilgjengelig i…",
-   "d": "2026-11-24"
+   "s": "«markedsført, N av N gyldig» → fjernet (tabellen står rett over)",
+   "d": "2026-12-01"
   },
   {
-   "t": "Velpatasvir",
-   "u": "/drugs/velpatasvir/",
-   "s": "Rettet: «Avklaring av markedsstatus i Norge etter kansellering av autorisasjonene.» → «Avklaring av…",
-   "d": "2026-11-24"
+   "t": "Varenicline",
+   "u": "/drugs/varenicline/",
+   "s": "«… gyldig …, markedsført» → fjernet (tabellen står rett over)",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Upadacitinib",
+   "u": "/drugs/upadacitinib/",
+   "s": "«markedsført, N av N gyldig» → fjernet (tabellen står rett over)",
+   "d": "2026-12-01"
   }
  ],
  "files": {

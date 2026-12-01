@@ -110,11 +110,11 @@ For øvrig sikkerhetsinformasjon (advarsler og kontraindikasjoner), se preparato
 **Beslutning: Hold**
 
 **Begrunnelse:**
-Den predikerte indikasjonen er en undertype av den allerede godkjente indikasjonen, og det finnes verken kliniske studier eller direkte litteratur. Den høye scoren er trolig et resultat av ontologinærhet. Den sentrale EU-godkjenningen (EMA) er dessuten avregistrert; nasjonale markedsføringstillatelser (DMP) finnes ikke i dataene som er brukt her.
+Den predikerte indikasjonen er en undertype av den allerede godkjente indikasjonen, og det finnes verken kliniske studier eller direkte litteratur. Den høye scoren er trolig et resultat av ontologinærhet.Den sentrale EU-godkjenningen for Rapilysin (EMEA/H/C/000105) er dessuten trukket tilbake; nasjonale markedsføringstillatelser (DMP) finnes ikke i dataene som er brukt her.
 
 <!-- review:begin no-lic-20261031-reteplase-1 -->
 
-> **Kontrollrettelse (2026-10-31)**: Opprinnelig sto det: «Produktet er dessuten ikke lenger markedsført i Norge.» Fjernet: opplysningen stemte ikke med EMAs godkjenningsdata (2026-10-31). Oppdaterte antall og statuser for godkjenningene står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/).
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Produktet er dessuten ikke lenger markedsført i Norge.» Fjernet: opplysningen stemte ikke med EMAs godkjenningsdata (2026-10-31). Oppdaterte antall og statuser for godkjenningene står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Oppdatert 2026-12-01: faste antall og statuser for godkjenningene er fjernet; oppdatert status står i hurtigoversikten og i lisenstabellen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/).
 
 <!-- review:end no-lic-20261031-reteplase-1 -->
 
@@ -122,8 +122,14 @@ Den predikerte indikasjonen er en undertype av den allerede godkjente indikasjon
 - Preparatomtale med advarsler og kontraindikasjoner (blokkerende datamangel for sikkerhetsscreening)
 - Data om virkningsmekanisme (MOA) fra DrugBank
 - Direkte kliniske data for den aktuelle undertypen, eller en avklaring av at den allerede dekkes av den opprinnelige indikasjonen
-- Avklaring av kommersiell tilgjengelighet, siden den eneste godkjenningen er kansellert
+- Avklaring av kommersiell tilgjengelighet, siden godkjenningen for Rapilysin (EMEA/H/C/000105) er trukket tilbake
 - Eventuelt fokus på koronarstenose (L4) som et mulig forskningsspørsmål, med forbehold om at facilitert PCI generelt ikke har vist klar nytte
+
+<!-- review:begin no-lic-20261201s-reteplase-1 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Avklaring av kommersiell tilgjengelighet, siden den eneste godkjenningen er kansellert» Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201s-reteplase-1 -->
 
 <!-- review:begin log -->
 
@@ -133,8 +139,9 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
-| 2026-10-31 | Fjernet: «P u t t kk nger N g» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
+| 2026-12-01 | Fjernet: «P u t t kk nger N g» | Rettet (revidert 2026-12-01; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde (revidert 2026-11-20; tidligere versjon er lagret i posten) | [ChEMBL CHEMBL2107885 (reteplase): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107885) |
+| 2026-12-01 | «den eneste godkjenningen er kansellert» → Rapilysin er trukket tilbake | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

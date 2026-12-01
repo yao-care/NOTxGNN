@@ -122,7 +122,13 @@ Det er ikke registrert kontraindikasjoner fra kunnskapsgrafen. Immunmodulerende 
 **Beslutning: Hold**
 
 **Begrunnelse:**
-Prediksjonen bygger kun på en modellscore (evidensnivå L5), uten kliniske studier eller litteratur. Mekanismekoblingen er hypotetisk, og legemidlet er markedsført i Norge med 1 gyldig markedsføringstillatelse av 1.
+Prediksjonen bygger kun på en modellscore (evidensnivå L5), uten kliniske studier eller litteratur. Mekanismekoblingen er hypotetisk.
+
+<!-- review:begin no-lic-20261201s-diroximel_fumarate-1 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Mekanismekoblingen er hypotetisk, og legemidlet er markedsført i Norge med 1 gyldig markedsføringstillatelse av 1.» Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201s-diroximel_fumarate-1 -->
 
 **For å gå videre kreves følgende:**
 - Data om virkningsmekanisme (MOA) fra DrugBank
@@ -141,6 +147,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-06 | Fjernet: «Tillatelsen er registrert som avregistrert (innehaver: Biogen Netherlands B.V.)» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Vumerity (diroximel fumarate) prescribing information, Biogen Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2d74414f-6b83-4ea2-9a95-3cecabbce774) |
+| 2026-12-01 | «hypotetisk, markedsført 1 av 1» → hypotetisk | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

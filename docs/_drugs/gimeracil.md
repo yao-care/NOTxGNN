@@ -78,7 +78,13 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
-Én lisens er registrert, og den er gyldig. Teysuno er et kombinasjonspreparat. Lisensen sier derfor ikke noe om hvordan gimeracil som enkeltstoff er godkjent.
+Teysuno er et kombinasjonspreparat, og EMAs data sier derfor ikke noe om hvordan gimeracil som enkeltstoff er godkjent.
+
+<!-- review:begin no-lic-20261201s-gimeracil-1 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Én lisens er registrert, og den er gyldig. Teysuno er et kombinasjonspreparat. Lisensen sier derfor ikke noe om hvordan gimeracil som enkeltstoff er godkjent.» Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201s-gimeracil-1 -->
 
 ## Cytotoksisitet
 
@@ -106,6 +112,18 @@ Prediksjonen bygger kun på en høy modellscore (0,9982), uten kliniske studier 
 - Prekliniske eller kliniske data som direkte undersøker villøst adenom i cøkum
 - Sikkerhetsinformasjon fra pakningsvedlegget, inkludert advarsler og kontraindikasjoner
 - En vurdering av om systemisk behandling kan ha nytteverdi sammenlignet med endoskopisk eller kirurgisk behandling av godartede lesjoner
+
+<!-- review:begin log -->
+
+## Kontrollogg
+
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om.
+
+| Kontrolldato | Punkt | Tiltak | Kilde |
+|------|------|------|------|
+| 2026-12-01 | «én lisens, gyldig» → Teysuno er kombinasjonspreparat | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+
+<!-- review:end log -->
 
 ## Ansvarsfraskrivelse
 

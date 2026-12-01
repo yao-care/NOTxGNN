@@ -144,7 +144,13 @@ For advarsler og kontraindikasjoner fra preparatomtalen, se preparatomtalen.
 **Beslutning: Hold**
 
 **Begrunnelse:**
-Evidensen for brystkreft er på nivå L4: det finnes en plausibel mekanistisk kobling på klasseniveau og mange prekliniske data, men ingen bekreftende kliniske studier i datagrunnlaget. Cabazitaxel er dessuten markedsført i Norge med 2 gyldige markedsføringstillatelser av 2, og preparatomtalens sikkerhetsdata mangler.
+Evidensen for brystkreft er på nivå L4: det finnes en plausibel mekanistisk kobling på klasseniveau og mange prekliniske data, men ingen bekreftende kliniske studier i datagrunnlaget. Preparatomtalens sikkerhetsdata mangler dessuten.
+
+<!-- review:begin no-lic-20261201s-cabazitaxel-1 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Cabazitaxel er dessuten markedsført i Norge med 2 gyldige markedsføringstillatelser av 2, og preparatomtalens sikkerhetsdata mangler.» Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201s-cabazitaxel-1 -->
 
 **For å gå videre kreves følgende:**
 - Hente og analysere preparatomtalens advarsler og kontraindikasjoner (blokkerende datamangel for sikkerhetsscreening)
@@ -159,11 +165,12 @@ Evidensen for brystkreft er på nivå L4: det finnes en plausibel mekanistisk ko
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Jevtana (cabazitaxel) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de3d9c26-572b-4ea4-9b2d-dd58a2b3e8fa) |
+| 2026-12-01 | «markedsført, 2 av 2 gyldige; sikkerhetsdata mangler» → sikkerhetsdata mangler | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

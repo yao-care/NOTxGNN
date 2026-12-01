@@ -126,7 +126,13 @@ Offisielle advarsler og kontraindikasjoner fra preparatomtalen mangler i de samm
 **Beslutning: Hold**
 
 **Begrunnelse:**
-Evidensen for HIV-infeksjon er begrenset til én preklinisk mekanistisk studie og én indirekte retrovirusanalyse, uten kliniske studier. Fulvestrant er dessuten markedsført i Norge med 2 gyldige markedsføringstillatelser av 2, og preparatomtalens sikkerhetsdata mangler, noe som hindrer videre sikkerhetsscreening.
+Evidensen for HIV-infeksjon er begrenset til én preklinisk mekanistisk studie og én indirekte retrovirusanalyse, uten kliniske studier. Preparatomtalens sikkerhetsdata mangler dessuten, noe som hindrer videre sikkerhetsscreening.
+
+<!-- review:begin no-lic-20261201s-fulvestrant-1 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Fulvestrant er dessuten markedsført i Norge med 2 gyldige markedsføringstillatelser av 2, og preparatomtalens sikkerhetsdata mangler, noe som hindrer videre sikkerhetsscreening.» Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201s-fulvestrant-1 -->
 
 **For å gå videre kreves følgende:**
 - Hente og analysere preparatomtalen (advarsler og kontraindikasjoner), som er en blokkerende datamangel
@@ -155,6 +161,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Cligavyx (fulvestrant) prescribing information, AVYXA Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e20d8ca3-8837-4003-8b01-1ebec342062a) |
 | 2026-11-24 | Rettet: «Avklare regulatorisk status og tilgjengelighet i Norge, siden begge godkjenninger er kansellert» → «Avklare regulatorisk status og tilgjengelighet i Norge» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
+| 2026-12-01 | «markedsført, 2 av 2; sikkerhetsdata mangler» → sikkerhetsdata mangler | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

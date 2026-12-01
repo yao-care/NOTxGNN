@@ -103,7 +103,13 @@ Merk at gallesyrebindere kan binde CDCA og redusere opptaket, og at kombinasjon 
 **Beslutning: Hold**
 
 **Begrunnelse:**
-Det finnes ingen kliniske studier eller direkte litteratur som støtter bruk ved HoFH, og CDCA kan tvert imot øke LDL-kolesterol. Den høye prediksjonsscoren kommer fra TxGNN-modellen (deep learning) og kan gjenspeile likheter modellen har lært mellom beslektede sykdommer, ikke biologisk evidens. I tillegg er legemidlet markedsført i Norge, og den eneste godkjenningen (1 av 1) er gyldig.
+Det finnes ingen kliniske studier eller direkte litteratur som støtter bruk ved HoFH, og CDCA kan tvert imot øke LDL-kolesterol. Den høye prediksjonsscoren kommer fra TxGNN-modellen (deep learning) og kan gjenspeile likheter modellen har lært mellom beslektede sykdommer, ikke biologisk evidens.
+
+<!-- review:begin no-lic-20261201s-chenodeoxycholic_acid-1 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «I tillegg er legemidlet markedsført i Norge, og den eneste godkjenningen (1 av 1) er gyldig.» Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201s-chenodeoxycholic_acid-1 -->
 
 **For å komme videre trengs følgende:**
 - Pakningsvedlegg med advarsler og kontraindikasjoner (blokkerende datamangel for sikkerhetsscreening)
@@ -111,6 +117,19 @@ Det finnes ingen kliniske studier eller direkte litteratur som støtter bruk ved
 - Prekliniske eller kliniske data som viser effekt og sikkerhet på LDL-kolesterol hos HoFH-pasienter
 - Vurdering av udekket behov i forhold til eksisterende HoFH-behandlinger
 - Avklaring av doseringsform og administrasjonsvei
+
+<!-- review:begin log -->
+
+## Kontrollogg
+
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om.
+
+| Kontrolldato | Punkt | Tiltak | Kilde |
+|------|------|------|------|
+| 2026-12-01 | «markedsført i Norge, N gyldige av N» → fjernet | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+
+<!-- review:end log -->
+
 ## Ansvarsfraskrivelse
 
 Dette innholdet er kun til forskningsformål og utgjør ikke medisinsk rådgivning.

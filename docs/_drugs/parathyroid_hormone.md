@@ -117,7 +117,13 @@ For øvrig sikkerhetsinformasjon henvises det til preparatomtalen.
 **Beslutning: Hold**
 
 **Begrunnelse:**
-Prediksjonen bygger på en høy modellscore og én indirekte genetisk studie. Ingen kliniske studier har testet PTH ved migrene, og den eneste norske tillatelsen er avregistrert.
+Prediksjonen bygger på en høy modellscore og én indirekte genetisk studie. Ingen kliniske studier har testet PTH ved migrene, og godkjenningen for Natpar (EMEA/H/C/003861) er trukket tilbake.
+
+<!-- review:begin no-lic-20261201s-parathyroid_hormone-1 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Ingen kliniske studier har testet PTH ved migrene, og den eneste norske tillatelsen er avregistrert.» Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201s-parathyroid_hormone-1 -->
 
 **For å gå videre kreves følgende:**
 - Data om virkningsmekanisme (MOA)
@@ -136,6 +142,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-12 | Tabell: Natpar (EMEA/H/C/003861) er trukket tilbake, ikke godkjent | Erstattet av den programgenererte lisenstabellen (tidligere: Rettet) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde (revidert 2026-11-20; tidligere versjon er lagret i posten) | [ChEMBL CHEMBL2108078 (parathyroid hormone): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2108078) |
+| 2026-12-01 | «den eneste norske tillatelsen er avregistrert» → Natpar-godkjenningen er trukket tilbake | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

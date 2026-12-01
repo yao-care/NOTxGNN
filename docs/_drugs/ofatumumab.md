@@ -64,7 +64,13 @@ Data om virkningsmekanisme er ikke registrert i den opprinnelige legemiddelinfor
 
 Ved MS utnyttes B-celledeplesjon til å dempe sykdomsaktiviteten. Follikulært lymfom er en CD20-positiv B-cellekreft, så målmolekylet uttrykkes direkte på de maligne cellene. Den samme farmakologiske virkningen kan dermed utnyttes i begge sykdommene.
 
-Det er viktig å merke seg at dosering og administrasjonsvei i kreftbehandling (intravenøs, betydelig høyere doser) skiller seg klart fra det subkutane MS-regimet. Intravenøs ofatumumab er dessuten allerede markedsført for kronisk lymfatisk leukemi (KLL). Dette er derfor en utvidelse som avhenger av dose og administrasjonsvei, ikke en ren repurposing av MS-formuleringen.
+Det er viktig å merke seg at dosering og administrasjonsvei i kreftbehandling (intravenøs, betydelig høyere doser) skiller seg klart fra det subkutane MS-regimet. Intravenøs ofatumumab har dessuten vært brukt ved kronisk lymfatisk leukemi (KLL). Dette er derfor en utvidelse som avhenger av dose og administrasjonsvei, ikke en ren repurposing av MS-formuleringen.
+
+<!-- review:begin no-lic-20261201s-ofatumumab-1 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Intravenøs ofatumumab er dessuten allerede markedsført for kronisk lymfatisk leukemi (KLL).» Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201s-ofatumumab-1 -->
 
 ---
 
@@ -150,6 +156,19 @@ Flere fullførte fase 2-studier, blant dem en randomisert studie (CALGB 50904) o
 - Avklaring av dose og administrasjonsvei for onkologisk bruk, ettersom MS-regimet (subkutant) ikke kan overføres direkte
 - Sikkerhetsdata fra preparatomtalen (advarsler og kontraindikasjoner) og en plan for overvåking av infeksjoner og immunsuppresjon
 - Detaljerte data om virkningsmekanisme fra legemiddeldatabaser
+
+<!-- review:begin log -->
+
+## Kontrollogg
+
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om.
+
+| Kontrolldato | Punkt | Tiltak | Kilde |
+|------|------|------|------|
+| 2026-12-01 | «allerede markedsført for KLL» → har vært brukt ved KLL | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+
+<!-- review:end log -->
+
 ## Ansvarsfraskrivelse
 
 Dette innholdet er kun til forskningsformål og utgjør ikke medisinsk rådgivning.

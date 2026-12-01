@@ -143,7 +143,13 @@ For øvrig sikkerhetsinformasjon (advarsler og kontraindikasjoner), se pakningsv
 **Beslutning: Hold**
 
 **Begrunnelse:**
-Den høye TxGNN-scoren (0,9983) kommer fra TxGNN-modellen (deep learning) og kan gjenspeile likheter modellen har lært mellom beslektede sykdommer, ikke biologisk evidens. Den støttes bare av én pågående fase 2-studie og én fase 1-studie. Begge gjelder bløtvevssarkom generelt og kombinasjonsbehandling, ikke liposarkom spesifikt. Legemidlet er markedsført i Norge, og 2 av 2 godkjenninger er gyldige.
+Den høye TxGNN-scoren (0,9983) kommer fra TxGNN-modellen (deep learning) og kan gjenspeile likheter modellen har lært mellom beslektede sykdommer, ikke biologisk evidens. Den støttes bare av én pågående fase 2-studie og én fase 1-studie. Begge gjelder bløtvevssarkom generelt og kombinasjonsbehandling, ikke liposarkom spesifikt.
+
+<!-- review:begin no-lic-20261201s-cabozantinib-1 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Legemidlet er markedsført i Norge, og 2 av 2 godkjenninger er gyldige.» Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201s-cabozantinib-1 -->
 
 **For å gå videre trengs følgende:**
 - Resultater fra NCT05836571, med subgruppeanalyse for liposarkom
@@ -162,6 +168,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-06 | Fjernet: «Begge godkjenningene er registrert som avregistrert» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-20 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Cabometyx (cabozantinib) prescribing information, Exelixis, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3850cce2-6137-42e5-a792-d318c4a4b3b5) |
+| 2026-12-01 | «markedsført i Norge, N gyldige av N» → fjernet | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

@@ -126,7 +126,13 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 **Beslutning: Hold**
 
 **Begrunnelse:**
-Evidensen for HIV består i hovedsak av kasuistikker, oversikter og en preklinisk screening, og den eneste kliniske studien er avsluttet og har ikke bekreftet HIV-populasjon. Den reelle nytten ser ut til å ligge i behandling av HIV-assosierte cytopenier, ikke i antiviral effekt. I tillegg er legemidlet markedsført i Norge med 1 gyldig godkjenning av 1, men sikkerhetsdata fra preparatomtalen mangler.
+Evidensen for HIV består i hovedsak av kasuistikker, oversikter og en preklinisk screening, og den eneste kliniske studien er avsluttet og har ikke bekreftet HIV-populasjon. Den reelle nytten ser ut til å ligge i behandling av HIV-assosierte cytopenier, ikke i antiviral effekt. Sikkerhetsdata fra preparatomtalen mangler i tillegg.
+
+<!-- review:begin no-lic-20261201s-eltrombopag-1 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «I tillegg er legemidlet markedsført i Norge med 1 gyldig godkjenning av 1, men sikkerhetsdata fra preparatomtalen mangler.» Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201s-eltrombopag-1 -->
 
 **For å gå videre kreves følgende:**
 - Verifisere populasjon og årsak til avslutning for NCT00678587
@@ -152,6 +158,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Eltrombopag Olamine (eltrombopag) prescribing information, AvKARE](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4af8f855-f710-e96f-e063-6294a90abb46) |
 | 2026-11-24 | Rettet: «Avklare regulatorisk status i Norge, siden den eneste registrerte godkjenningen er kansellert» → «Avklare regulatorisk status i Norge» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
+| 2026-12-01 | «markedsført med 1 av 1; sikkerhetsdata mangler» → sikkerhetsdata mangler | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

@@ -112,7 +112,13 @@ Se preparatomtalen for advarsler og kontraindikasjoner fra produsenten.
 
 **Begrunnelse:**
 - De fleste predikerte sykdommene mangler både kliniske studier og litteratur, og saknar plausibel mekanistisk kobling; scoren er kun en grafbasert prediksjon.
-- For ankyloserende spondylitt finnes bare én gammel, liten diflunisal-studie (1986). Legemidlet er markedsført i Norge med én gyldig markedsføringstillatelse (1 av 1), og konkurrerer med bedre studerte NSAID og biologiske legemidler.
+- For ankyloserende spondylitt finnes bare én gammel, liten diflunisal-studie (1986). Legemidlet konkurrerer dessuten med bedre studerte NSAID og biologiske legemidler.
+
+<!-- review:begin no-lic-20261201s-diflunisal-1 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Legemidlet er markedsført i Norge med én gyldig markedsføringstillatelse (1 av 1), og konkurrerer med bedre studerte NSAID og biologiske legemidler.» Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201s-diflunisal-1 -->
 
 **For å gå videre kreves følgende:**
 - Innhenting og analyse av preparatomtale (advarsler og kontraindikasjoner), da sikkerhetsscreening ikke kan gjennomføres uten dette
@@ -137,6 +143,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-06 | Fjernet: «siden den eneste tillatelsen er avregistrert» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Dolobid (diflunisal) prescribing information, INA Pharmaceutics Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=725234b2-0e23-45c3-a42d-eb4e62273f9b) |
+| 2026-12-01 | «markedsført, 1 av 1; konkurrerer …» → bare konkurranse | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

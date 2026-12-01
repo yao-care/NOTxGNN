@@ -97,7 +97,13 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
-Dataene viser én gyldig godkjenning for enkeltstoffet (produsent: AstraZeneca AB).
+Imfinzi er et enkeltstoffpreparat.
+
+<!-- review:begin no-lic-20261201s-durvalumab-1 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Dataene viser én gyldig godkjenning for enkeltstoffet (produsent: AstraZeneca AB).» Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201s-durvalumab-1 -->
 
 ## Cytotoksisitet
 
@@ -131,6 +137,19 @@ Prediksjonen for rang 1 og de fleste øvrige kandidatene mangler enhver støtten
 - Data om virkningsmekanisme (MOA) og analyse av mekanistisk kobling
 - Gjennomgang av pakningsvedleggets advarsler og kontraindikasjoner (mangler i de samlede dataene og er et blokkerende datagap)
 - Vurdering av administrasjonsvei og sykdomsspesifikk sikkerhetsplan
+
+<!-- review:begin log -->
+
+## Kontrollogg
+
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om.
+
+| Kontrolldato | Punkt | Tiltak | Kilde |
+|------|------|------|------|
+| 2026-12-01 | «én gyldig godkjenning for enkeltstoffet» → Imfinzi er enkeltstoffpreparat | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+
+<!-- review:end log -->
+
 ## Ansvarsfraskrivelse
 
 Dette innholdet er kun til forskningsformål og utgjør ikke medisinsk rådgivning.

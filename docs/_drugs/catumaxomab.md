@@ -94,7 +94,13 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
-Godkjenningen er registrert som gyldig (1 av 1 gyldige godkjenninger), produsent: Atnahs Pharma Netherlands B.V. Merk at farmakologikilden opplyser at EMA trakk den tidligere godkjenningen (Removab) i 2017 av kommersielle årsaker, og at full godkjenning for malign ascites ble gitt på nytt tidlig i 2025.
+<!-- review:begin no-lic-20261201s-catumaxomab-2 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Godkjenningen er registrert som gyldig (1 av 1 gyldige godkjenninger), produsent: Atnahs Pharma Netherlands B.V.» Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201s-catumaxomab-2 -->
+
+Merk at farmakologikilden opplyser at EMA trakk den tidligere godkjenningen (Removab) i 2017 av kommersielle årsaker, og at full godkjenning for malign ascites ble gitt på nytt tidlig i 2025.
 
 ---
 
@@ -124,7 +130,13 @@ For øvrig sikkerhetsinformasjon, se preparatomtalen.
 **Beslutning: Hold**
 
 **Begrunnelse:**
-Prediksjonen bygger kun på modellscore (evidensnivå L5), uten kliniske studier, litteratur eller plausibel mekanistisk kobling. Legemidlet er markedsført i Norge med 1 gyldig markedsføringstillatelse (av 1), men sikkerhetsdata fra preparatomtale mangler.
+Prediksjonen bygger kun på modellscore (evidensnivå L5), uten kliniske studier, litteratur eller plausibel mekanistisk kobling. Sikkerhetsdata fra preparatomtale mangler.
+
+<!-- review:begin no-lic-20261201s-catumaxomab-1 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Legemidlet er markedsført i Norge med 1 gyldig markedsføringstillatelse (av 1), men sikkerhetsdata fra preparatomtale mangler.» Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201s-catumaxomab-1 -->
 
 **For å gå videre kreves følgende:**
 - Preparatomtale med advarsler og kontraindikasjoner (blokkerende datamangel for sikkerhetsscreening)
@@ -137,11 +149,13 @@ Prediksjonen bygger kun på modellscore (evidensnivå L5), uten kliniske studier
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde (revidert 2026-11-20; tidligere versjon er lagret i posten) | [ChEMBL CHEMBL2108581 (catumaxomab): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2108581) |
+| 2026-12-01 | «markedsført med 1 av 1; sikkerhetsdata mangler» → sikkerhetsdata mangler | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | «registrert som gyldig (1 av 1)» → fjernet | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

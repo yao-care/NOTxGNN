@@ -119,7 +119,13 @@ Se preparatomtalen for fullstendig sikkerhetsinformasjon, siden omtalen med adva
 **Beslutning: Hold**
 
 **Begrunnelse:**
-- Prediksjonen for nesehulesykdom bygger kun på modellscore (L5). Det finnes ingen kliniske studier, og litteraturen viser ingen terapeutisk effekt. Koffein er markedsført i Norge, med 2 gyldige markedsføringstillatelser av 2.
+- Prediksjonen for nesehulesykdom bygger kun på modellscore (L5). Det finnes ingen kliniske studier, og litteraturen viser ingen terapeutisk effekt.
+
+<!-- review:begin no-lic-20261201s-caffeine-1 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Koffein er markedsført i Norge, med 2 gyldige markedsføringstillatelser av 2.» Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201s-caffeine-1 -->
 
 **For å gå videre kreves:**
 - Hent og gjennomgå preparatomtale (advarsler og kontraindikasjoner), som er en blokkerende datamangel for sikkerhetsscreening
@@ -133,11 +139,12 @@ Se preparatomtalen for fullstendig sikkerhetsinformasjon, siden omtalen med adva
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: caffeine citrate prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5f38c395-0093-4afd-89ec-f96e5dc0934a) |
+| 2026-12-01 | «markedsført i Norge, N gyldige av N» → fjernet | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

@@ -56,7 +56,13 @@ men det finnes **ingen kliniske studier** og **ingen publikasjoner** i dataene s
 | Antall godkjenninger | 13 (gyldige: 13) |
 | Anbefalt beslutning | Hold |
 
-Merk: Godkjenningene i dataene er europeiske sentrale godkjenninger (EMEA/H/C), og legemidlet er markedsført. Alle 13 godkjenninger er gyldige.
+Merk: Godkjenningene i dataene er europeiske sentrale godkjenninger (EMEA/H/C); oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen.
+
+<!-- review:begin no-lic-20261201s-pegfilgrastim-1 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Merk: Godkjenningene i dataene er europeiske sentrale godkjenninger (EMEA/H/C), og legemidlet er markedsført. Alle 13 godkjenninger er gyldige.» Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201s-pegfilgrastim-1 -->
 
 ---
 
@@ -169,6 +175,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Armlupeg (pegfilgrastim-unne) prescribing information, Lupin Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c48fe1a7-63d7-4dce-bb53-a913cb0ade83) |
 | 2026-11-24 | Fjernet: «Alle 11 godkjenninger er kansellert.» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-24 | Fjernet: «Dessuten er alle europeiske godkjenninger i dataene kansellert.» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
+| 2026-12-01 | «markedsført; alle 13 gyldige» → sentrale godkjenninger, henvisning | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

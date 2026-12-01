@@ -107,7 +107,13 @@ Detaljerte opplysninger om advarsler, kontraindikasjoner og legemiddelinteraksjo
 **Beslutning: Hold**
 
 **Begrunnelse:**
-Prediksjonen bygger kun på modellen (evidensnivå L5). Det finnes verken kliniske studier eller litteratur for familiær generalisert lentiginose, og det mekanistiske grunnlaget er spekulativt. I tillegg mangler Norge en gyldig markedsføringstillatelse for legemidlet.
+Prediksjonen bygger kun på modellen (evidensnivå L5). Det finnes verken kliniske studier eller litteratur for familiær generalisert lentiginose, og det mekanistiske grunnlaget er spekulativt.
+
+<!-- review:begin no-lic-20261201s-selumetinib-1 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «I tillegg mangler Norge en gyldig markedsføringstillatelse for legemidlet.» Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201s-selumetinib-1 -->
 
 **For å gå videre kreves følgende:**
 - Preklinisk eller mekanistisk dokumentasjon på MAPK-/MEK-involvering ved denne tilstanden
@@ -128,6 +134,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Koselugo (selumetinib) prescribing information, AstraZeneca Pharmaceuticals LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7d042c61-f28f-4ab5-ab10-d7558c0d49ff) |
 | 2026-11-24 | Fjernet: «&#124; Antall tillatelser &#124; 1 (kansellert) &#124;» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
+| 2026-12-01 | «Norge mangler gyldig tillatelse» → fjernet | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

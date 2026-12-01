@@ -91,7 +91,11 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
-Denne godkjenningen er gyldig (1 av 1 gyldige godkjenninger), og legemidlet er markedsført.
+<!-- review:begin no-lic-20261201s-darolutamide-1 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Denne godkjenningen er gyldig (1 av 1 gyldige godkjenninger), og legemidlet er markedsført.» Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201s-darolutamide-1 -->
 
 ---
 
@@ -127,7 +131,13 @@ For øvrig sikkerhetsinformasjon (advarsler og kontraindikasjoner), se pakningsv
 **Beslutning: Hold**
 
 **Begrunnelse:**
-Prediksjonen bygger kun på modellscore uten kliniske studier, litteratur eller en plausibel mekanistisk kobling. I tillegg er den norske godkjenningen ikke lenger gyldig, og viktig sikkerhetsinformasjon mangler.
+Prediksjonen bygger kun på modellscore uten kliniske studier, litteratur eller en plausibel mekanistisk kobling. I tillegg mangler viktig sikkerhetsinformasjon.
+
+<!-- review:begin no-lic-20261201s-darolutamide-2 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «I tillegg er den norske godkjenningen ikke lenger gyldig, og viktig sikkerhetsinformasjon mangler.» Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201s-darolutamide-2 -->
 
 **For å gå videre kreves følgende:**
 - Hente og analysere pakningsvedlegget (advarsler og kontraindikasjoner), som i dag er en blokkerende datamangel
@@ -151,11 +161,13 @@ For multippel endokrin neoplasi er to studier registrert (NCT07795177 og NCT0387
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Nubeqa (darolutamide) prescribing information, Bayer HealthCare Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1a7cb212-56e4-4b9d-a73d-bfee7fe4735e) |
+| 2026-12-01 | «markedsført, N av N gyldig» → fjernet (tabellen står rett over) | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | «godkjenningen ikke lenger gyldig» → fjernet; sikkerhetsinformasjon mangler | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

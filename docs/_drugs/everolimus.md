@@ -157,7 +157,12 @@ Data fra pakningsvedlegget (advarsler og kontraindikasjoner) mangler i de innsam
 **Begrunnelse:**
 - For liposarkom finnes bare én pågående Phase 2-studie med kombinasjonsdesign (ribociklib + everolimus), og everolimus' individuelle bidrag kan ikke vurderes. Evidensnivået L2 hviler på en studie som ikke er avsluttet.
 - Blant de øvrige prediksjonene har uklassifisert nyrecellekarsinom den sterkeste støtten (flere Phase 2-studier, inkludert randomiserte), og kan vurderes som *Proceed with Guardrails*. Everolimus var imidlertid ikke bedre enn sunitinib i ASPEN. Rabdomyosarkom har kun Phase 1 og Phase 1/2-data, og de øvrige subtypene har bare modellprediksjon (L5, Hold).
-- Everolimus er markedsført i Norge, og 2 av 2 godkjenninger er gyldige.
+
+<!-- review:begin no-lic-20261201s-everolimus-1 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Everolimus er markedsført i Norge, og 2 av 2 godkjenninger er gyldige.» Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201s-everolimus-1 -->
 
 **For å gå videre kreves følgende:**
 - Resultater fra NCT03114527 og publisert effektdata for dedifferensiert liposarkom
@@ -182,6 +187,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-06 | Fjernet: «etter avregistreringene» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Zortress (everolimus) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e082a024-7850-400b-a5c2-2a140612562a) |
+| 2026-12-01 | «markedsført, 2 av 2 gyldige» → fjernet | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

@@ -125,7 +125,13 @@ Preparatomtalens advarsler og kontraindikasjoner er ikke tilgjengelige. Se prepa
 **Beslutning: Hold**
 
 **Begrunnelse:**
-Den farmakologiske mekanismen er plausibel for nesehulen, men det finnes ingen registrerte kliniske studier og kun indirekte litteratur. Omidria er markedsført i Norge med 1 gyldig tillatelse av 1, men viktige sikkerhetsdata mangler.
+Den farmakologiske mekanismen er plausibel for nesehulen, men det finnes ingen registrerte kliniske studier og kun indirekte litteratur. Viktige sikkerhetsdata mangler imidlertid.
+
+<!-- review:begin no-lic-20261201s-phenylephrine-1 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Omidria er markedsført i Norge med 1 gyldig tillatelse av 1, men viktige sikkerhetsdata mangler.» Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201s-phenylephrine-1 -->
 
 **For å gå videre kreves følgende:**
 - Preparatomtale med advarsler og kontraindikasjoner (blokkerende datagap for sikkerhetsscreening)
@@ -138,11 +144,12 @@ Den farmakologiske mekanismen er plausibel for nesehulen, men det finnes ingen r
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Biorphen (phenylephrine hydrochloride) prescribing information, Dr. Reddy's Laboratories Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2f715e4e-b269-b935-d2c9-003cb29770be) |
+| 2026-12-01 | «Omidria markedsført 1 av 1; sikkerhetsdata mangler» → sikkerhetsdata mangler | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

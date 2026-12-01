@@ -117,7 +117,13 @@ For øvrig sikkerhetsinformasjon, se preparatomtalen.
 **Beslutning: Hold (avvent)**
 
 **Begrunnelse:**
-Prediksjonen om primær arvelig glaukom er kun modellbasert (L5), uten kliniske studier eller litteratur, og uten et støttet mekanistisk grunnlag. Atosiban er dessuten markedsført i Norge, med 2 gyldige godkjenninger av 2.
+Prediksjonen om primær arvelig glaukom er kun modellbasert (L5), uten kliniske studier eller litteratur, og uten et støttet mekanistisk grunnlag.
+
+<!-- review:begin no-lic-20261201s-atosiban-1 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Atosiban er dessuten markedsført i Norge, med 2 gyldige godkjenninger av 2.» Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201s-atosiban-1 -->
 
 **For å gå videre kreves følgende:**
 - Data om virkningsmekanisme (MOA) og en undersøkelse av om oksytocin-/vasopressinreseptorer har en rolle i øyets trykkregulering
@@ -134,6 +140,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-06 | Fjernet: «Begge godkjenningene har status avregistrert» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
+| 2026-12-01 | «markedsført i Norge, N gyldige av N» → fjernet | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

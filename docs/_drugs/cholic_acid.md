@@ -38,7 +38,13 @@ Evidensnivå: **L4** | Predikerte indikasjoner: **10** stk.
 
 ## Oppsummering
 
-Kolsyre (cholic acid) er en gallesyre som brukes til å behandle sjeldne forstyrrelser i gallesyresyntesen. Legemidlet er markedsført i Europa under navnet Orphacol. TxGNN-modellen forutsier at det kan ha effekt mot **HIV-infeksjon**, men det finnes **ingen kliniske studier** og bare **5 publikasjoner**. Disse er hovedsakelig prekliniske eller indirekte, og én av dem peker i motsatt retning.
+Kolsyre (cholic acid) er en gallesyre som brukes til å behandle sjeldne forstyrrelser i gallesyresyntesen. I EMAs data om sentrale EU-godkjenninger står legemidlet under navnet Orphacol. TxGNN-modellen forutsier at det kan ha effekt mot **HIV-infeksjon**, men det finnes **ingen kliniske studier** og bare **5 publikasjoner**. Disse er hovedsakelig prekliniske eller indirekte, og én av dem peker i motsatt retning.
+
+<!-- review:begin no-lic-20261201s-cholic_acid-1 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Legemidlet er markedsført i Europa under navnet Orphacol.» Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201s-cholic_acid-1 -->
 
 ---
 
@@ -145,6 +151,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-06 | Fjernet: «Orphacol er i tillegg avregistrert i Norge» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Cholbam (cholic acid) prescribing information, Mirum Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5c6e4c9d-b85e-493f-9420-ab2fd0ff3723) |
+| 2026-12-01 | «markedsført i Europa som Orphacol» → står i EMAs data som Orphacol | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

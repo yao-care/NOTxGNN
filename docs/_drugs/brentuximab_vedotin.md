@@ -108,7 +108,11 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
-Legemidlet er markedsført i Norge, og 1 av 1 tillatelse er gyldig.
+<!-- review:begin no-lic-20261201s-brentuximab_vedotin-1 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Legemidlet er markedsført i Norge, og 1 av 1 tillatelse er gyldig.» Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201s-brentuximab_vedotin-1 -->
 
 ---
 
@@ -139,7 +143,13 @@ For øvrig sikkerhetsinformasjon (advarsler og kontraindikasjoner), se preparato
 **Beslutning: Hold**
 
 **Begrunnelse:**
-Evidensen for follikulært lymfom er svak: den eneste direkte relevante studien (NCT04587687) rekrutterer fortsatt og har ingen resultater, tre studier er trukket tilbake uten pasienter, og follikulært lymfom er vanligvis CD30-negativt. Legemidlet er markedsført i Norge, og 1 av 1 tillatelse er gyldig. Prediksjonen bør betraktes som et forskningsspørsmål.
+Evidensen for follikulært lymfom er svak: den eneste direkte relevante studien (NCT04587687) rekrutterer fortsatt og har ingen resultater, tre studier er trukket tilbake uten pasienter, og follikulært lymfom er vanligvis CD30-negativt. Prediksjonen bør betraktes som et forskningsspørsmål.
+
+<!-- review:begin no-lic-20261201s-brentuximab_vedotin-2 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «CD30-negativt. Legemidlet er markedsført i Norge, og 1 av 1 tillatelse er gyldig.» Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201s-brentuximab_vedotin-2 -->
 
 **For å gå videre trengs følgende:**
 - Resultater fra NCT04587687 (brentuksimab vedotin + bendamustin ved residivert/refraktært follikulært lymfom)
@@ -153,11 +163,13 @@ Evidensen for follikulært lymfom er svak: den eneste direkte relevante studien 
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Adcetris (brentuximab vedotin) prescribing information, SEAGEN INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3904f8dd-1aef-3490-e48f-bd55f32ed67f) |
+| 2026-12-01 | «markedsført, 1 av 1 gyldig» → fjernet | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | «markedsført, 1 av 1 gyldig» → fjernet | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

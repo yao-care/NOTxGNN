@@ -68,7 +68,13 @@ Foreløpig er ingen relatert litteratur tilgjengelig.
 
 ## Markedsinformasjon for Norge
 
-Deksametason er markedsført i Norge, og begge registrerte godkjenninger er gyldige.
+Oppdaterte antall og statuser for godkjenningene står i hurtigoversikten og i lisenstabellen nedenfor.
+
+<!-- review:begin no-lic-20261201s-dexamethasone-1 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Deksametason er markedsført i Norge, og begge registrerte godkjenninger er gyldige.» Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201s-dexamethasone-1 -->
 
 <!-- licenses:begin -->
 
@@ -103,6 +109,18 @@ Prediksjonsscoren er svært høy, men ingen kliniske studier eller publikasjoner
 - Data om virkningsmekanisme for å kunne analysere den mekanistiske koblingen.
 - Advarsler og kontraindikasjoner fra preparatomtalen for å kunne gjennomføre sikkerhetsscreening.
 - Avklaring av administrasjonsvei og legemiddelform som passer for en hudrelatert indikasjon, siden de godkjente produktene har andre bruksområder.
+
+<!-- review:begin log -->
+
+## Kontrollogg
+
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om.
+
+| Kontrolldato | Punkt | Tiltak | Kilde |
+|------|------|------|------|
+| 2026-12-01 | «alle/begge gyldige, markedsført» → henvisning til hurtigoversikt og tabell | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+
+<!-- review:end log -->
 
 ## Ansvarsfraskrivelse
 

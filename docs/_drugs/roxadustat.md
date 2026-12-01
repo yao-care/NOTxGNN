@@ -101,7 +101,11 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
-Autorisasjonen (innehaver: Astellas Pharma Europe B.V.) har status **gyldig**. Preparatet er markedsført, og 1 av 1 autorisasjoner er gyldig.
+<!-- review:begin no-lic-20261201s-roxadustat-1 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Autorisasjonen (innehaver: Astellas Pharma Europe B.V.) har status **gyldig**. Preparatet er markedsført, og 1 av 1 autorisasjoner er gyldig.» Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201s-roxadustat-1 -->
 
 ---
 
@@ -119,7 +123,13 @@ Se preparatomtalen (SPC) for fullstendig sikkerhetsinformasjon om advarsler og k
 **Beslutning: Hold**
 
 **Begrunnelse:**
-Prediksjonen for tørrøyesyndrom bygger utelukkende på modellscore (evidensnivå L5), uten kliniske studier eller publikasjoner. Mekanismedata mangler, og preparatet er markedsført i Norge med 1 gyldig markedsføringstillatelse. Sikkerhetsdata fra preparatomtalen mangler også, noe som hindrer videre sikkerhetsscreening.
+Prediksjonen for tørrøyesyndrom bygger utelukkende på modellscore (evidensnivå L5), uten kliniske studier eller publikasjoner. Mekanismedata mangler. Sikkerhetsdata fra preparatomtalen mangler også, noe som hindrer videre sikkerhetsscreening.
+
+<!-- review:begin no-lic-20261201s-roxadustat-2 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Mekanismedata mangler, og preparatet er markedsført i Norge med 1 gyldig markedsføringstillatelse.» Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201s-roxadustat-2 -->
 
 **For å gå videre kreves følgende:**
 - Hente og analysere preparatomtalen (advarsler og kontraindikasjoner) fra regulatoriske kilder
@@ -143,6 +153,8 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-12 | Fjernet: «Avklaring av markedsstatus og tilgjengelighet i Norge, siden eneste autorisasjon er trukket» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde (revidert 2026-11-20; tidligere versjon er lagret i posten) | [ChEMBL CHEMBL2338329 (roxadustat): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2338329) |
+| 2026-12-01 | «… gyldig …, markedsført» → fjernet (tabellen står rett over) | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | «mekanismedata mangler, og markedsført med 1» → mekanismedata mangler | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

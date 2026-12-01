@@ -38,9 +38,15 @@ Evidensnivå: **L5** | Predikerte indikasjoner: **10** stk.
 
 ## Oppsummering
 
-Turoctocog alfa pegol er et PEGylert rekombinant koagulasjonsfaktor VIII-preparat (markedsført som Esperoct), opprinnelig brukt til behandling av **hemofili A**.
+Turoctocog alfa pegol er et PEGylert rekombinant koagulasjonsfaktor VIII-preparat (i EMAs data som Esperoct), opprinnelig brukt til behandling av **hemofili A**.
 TxGNN-modellen forutsier at legemidlet kan ha effekt ved **primær frigjøringsforstyrrelse i blodplater** (primary release disorder of platelets), men det finnes **ingen kliniske studier** og **ingen publikasjoner** som støtter denne retningen.
 Prediksjonen er derfor kun en modellberegning (evidensnivå L5).
+
+<!-- review:begin no-lic-20261201s-turoctocog_alfa_pegol-1 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «(markedsført som Esperoct)» Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201s-turoctocog_alfa_pegol-1 -->
 
 ---
 
@@ -107,7 +113,11 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
-Legemidlet er markedsført, og 1 av 1 autorisasjoner er gyldig (produsent: Novo Nordisk A/S).
+<!-- review:begin no-lic-20261201s-turoctocog_alfa_pegol-2 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Legemidlet er markedsført, og 1 av 1 autorisasjoner er gyldig (produsent: Novo Nordisk A/S).» Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201s-turoctocog_alfa_pegol-2 -->
 
 ---
 
@@ -122,7 +132,13 @@ Se pakningsvedlegget for sikkerhetsinformasjon.
 **Beslutning: Hold**
 
 **Begrunnelse:**
-Prediksjonene bygger kun på modellberegning (L5) uten kliniske studier eller litteratur, og for de fleste tilstandene mangler en plausibel mekanisme fordi sykdommene skyldes blodplatedefekter og ikke FVIII-mangel. I tillegg er produktet ikke lenger gyldig autorisert på markedet.
+Prediksjonene bygger kun på modellberegning (L5) uten kliniske studier eller litteratur, og for de fleste tilstandene mangler en plausibel mekanisme fordi sykdommene skyldes blodplatedefekter og ikke FVIII-mangel.
+
+<!-- review:begin no-lic-20261201s-turoctocog_alfa_pegol-3 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «I tillegg er produktet ikke lenger gyldig autorisert på markedet.» Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201s-turoctocog_alfa_pegol-3 -->
 
 **For å gå videre kreves følgende:**
 - Data om virkningsmekanisme (MOA) fra DrugBank
@@ -130,6 +146,21 @@ Prediksjonene bygger kun på modellberegning (L5) uten kliniske studier eller li
 - Verifisering av sykdomsnavn som «flood factor deficiency» mot en sykdomsdatabase
 - Systematisk litteratur- og studiesøk for den mest sammenhengende kandidaten (ervervet koagulasjonsfaktormangel, f.eks. ervervet hemofili A)
 - Avklaring av markedsstatus og tilgjengelighet i Norge dersom videre utredning er aktuelt
+
+<!-- review:begin log -->
+
+## Kontrollogg
+
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om.
+
+| Kontrolldato | Punkt | Tiltak | Kilde |
+|------|------|------|------|
+| 2026-12-01 | «markedsført som Esperoct» → i EMAs data som Esperoct | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | «markedsført, N av N gyldig» → fjernet (tabellen står rett over) | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | «ikke lenger gyldig autorisert» → fjernet | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+
+<!-- review:end log -->
+
 ## Ansvarsfraskrivelse
 
 Dette innholdet er kun til forskningsformål og utgjør ikke medisinsk rådgivning.

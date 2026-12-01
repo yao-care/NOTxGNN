@@ -11,6 +11,12 @@ monitor_inn: "ANAKINRA"
 predicted_indications: ["extracutaneous mastocytoma", "hepatic infarction", "aggressive systemic mastocytosis", "hepatic veno-occlusive disease", "peliosis hepatis", "oligoarticular juvenile idiopathic arthritis without anti-nuclear antibodies", "oligoarticular juvenile idiopathic arthritis with anti-nuclear antibodies", "pyogenic autoinflammatory syndrome", "unclassified autoinflammatory syndrome"]
 ---
 
+<!-- review:begin no-lic-20261201s-anakinra-2 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «, selv om legemidlet er markedsført i Norge med 1 gyldig markedsføringstillatelse av 1.» Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201s-anakinra-2 -->
+
 # Anakinra
 {: .fs-9 }
 
@@ -131,7 +137,13 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
-Legemidlet er markedsført i Norge, og 1 av 1 godkjenning er **gyldig**. Innehaver er Swedish Orphan Biovitrum AB (publ).
+<!-- review:begin no-lic-20261201s-anakinra-1 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Legemidlet er markedsført i Norge, og 1 av 1 godkjenning er **gyldig**.» Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201s-anakinra-1 -->
+
+Innehaver er Swedish Orphan Biovitrum AB (publ).
 
 ---
 
@@ -152,7 +164,7 @@ Informasjon om advarsler og kontraindikasjoner er ikke tilgjengelig i datagrunnl
 **Beslutning: Hold (utsett)** for den primære indikasjonen, ekstrakutan mastocytom.
 
 **Begrunnelse:**
-- Den høyest rangerte prediksjonen er kun modellbasert (L5) uten kliniske studier eller litteratur, selv om legemidlet er markedsført i Norge med 1 gyldig markedsføringstillatelse av 1. Autoinflammatoriske sykdommer (FMF, PAPA-spekteret) fremstår som mer lovende forskningsspørsmål (L3–L4), men støttes foreløpig kun av oversikter, kasusrapporter og observasjonsdata.
+- Den høyest rangerte prediksjonen er kun modellbasert (L5) uten kliniske studier eller litteratur. Autoinflammatoriske sykdommer (FMF, PAPA-spekteret) fremstår som mer lovende forskningsspørsmål (L3–L4), men støttes foreløpig kun av oversikter, kasusrapporter og observasjonsdata.
 
 **For å gå videre kreves følgende:**
 - Hente og analysere preparatomtale (advarsler og kontraindikasjoner), siden sikkerhetsscreening ikke kan gjennomføres uten dette
@@ -177,6 +189,8 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-06 | Fjernet: «(avregistrert lisens)» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Kineret (anakinra) prescribing information, Swedish Orphan Biovitrum AB (publ)](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d9d74915-6606-4570-9c52-c4001d3177de) |
+| 2026-12-01 | «markedsført, 1 av 1 gyldig» → fjernet | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-01 | «selv om markedsført … 1 av 1» → fjernet | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

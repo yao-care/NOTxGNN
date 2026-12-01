@@ -127,7 +127,13 @@ Data om advarsler og kontraindikasjoner fra pakningsvedlegget er ikke tilgjengel
 **Beslutning: Hold**
 
 **Begrunnelse:**
-Prediksjonen er basert utelukkende på modellscore (evidensnivå L5), uten kliniske studier, litteratur eller plausibel mekanistisk kobling til gingival fibromatose. I tillegg er ceritinib markedsført i Norge, med 1 gyldig godkjenning av 1.
+Prediksjonen er basert utelukkende på modellscore (evidensnivå L5), uten kliniske studier, litteratur eller plausibel mekanistisk kobling til gingival fibromatose.
+
+<!-- review:begin no-lic-20261201s-ceritinib-1 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «I tillegg er ceritinib markedsført i Norge, med 1 gyldig godkjenning av 1.» Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201s-ceritinib-1 -->
 
 **For å gå videre kreves følgende:**
 - Data om virkningsmekanisme (MOA) fra DrugBank, og en vurdering av om ALK/IGF-1R/ROS1-hemming har biologisk relevans for fibrotisk overvekst av tannkjøtt
@@ -152,6 +158,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-06 | Fjernet: «siden den eneste norske/europeiske godkjenningen er avregistrert» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Zykadia (ceritinib) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fff5d805-4ffd-4e8e-8e63-6f129697563e) |
+| 2026-12-01 | «markedsført i Norge, N gyldige av N» → fjernet | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

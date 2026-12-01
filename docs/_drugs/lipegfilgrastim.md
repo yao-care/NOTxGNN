@@ -125,7 +125,13 @@ Prediksjonen bygger utelukkende på en modellscore (evidensnivå L5), uten klini
 - Data om virkningsmekanisme (MOA), f.eks. fra DrugBank
 - Opplysninger om opprinnelig godkjent indikasjon og doseringsform
 - Prekliniske eller mekanistiske studier som kan underbygge en kobling mellom G-CSF-signalering og blodplatefunksjon
-- Vurdering av administrasjonsvei og tilgjengelighet i Norge, siden det ikke finnes noen gyldig tillatelse
+- Vurdering av administrasjonsvei og tilgjengelighet i Norge
+
+<!-- review:begin no-lic-20261201s-lipegfilgrastim-1 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Vurdering av administrasjonsvei og tilgjengelighet i Norge, siden det ikke finnes noen gyldig tillatelse» Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201s-lipegfilgrastim-1 -->
 
 <!-- review:begin log -->
 
@@ -137,6 +143,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-06 | Fjernet: «I tillegg er den eneste kjente tillatelsen avregistrert, og sikkerhetsdata mangler» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde (revidert 2026-11-20; tidligere versjon er lagret i posten) | [ChEMBL CHEMBL4594230 (lipegfilgrastim): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4594230) |
+| 2026-12-01 | «siden det ikke finnes noen gyldig tillatelse» → fjernet | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 

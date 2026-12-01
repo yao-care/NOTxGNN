@@ -87,7 +87,13 @@ Det finnes foreløpig ingen relatert litteratur.
 
 ## Informasjon om det norske markedet
 
-Alle fem tillatelsene er sentrale EU-tillatelser (EMEA/H/C) og er gyldige. Duloksetin er markedsført, med 5 gyldige tillatelser av 5 i den kompilerte oversikten.
+Tillatelsene i lisenstabellen nedenfor er sentrale EU-tillatelser (EMEA/H/C); oppdaterte antall og statuser står i hurtigoversikten og i tabellen.
+
+<!-- review:begin no-lic-20261201s-duloxetine-1 -->
+
+> **Kontrollrettelse (2026-12-01)**: Opprinnelig sto det: «Alle fem tillatelsene er sentrale EU-tillatelser (EMEA/H/C) og er gyldige. Duloksetin er markedsført, med 5 gyldige tillatelser av 5 i den kompilerte oversikten.» Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen. Kilde: [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx).
+
+<!-- review:end no-lic-20261201s-duloxetine-1 -->
 
 <!-- licenses:begin -->
 
@@ -148,6 +154,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Duloxetine Delayed-Release (duloxetine hydrochloride) prescribing information, Golden State Medical Supply, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=00628e5e-4c5b-2573-e063-6294a90a0e3b) |
 | 2026-11-24 | Fjernet: «&#124; Antall tillatelser &#124; 5 (alle kansellert) &#124;» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
+| 2026-12-01 | «alle fem gyldige, 5 av 5» → sentrale EU-tillatelser, henvisning til tabellen | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 
 <!-- review:end log -->
 
