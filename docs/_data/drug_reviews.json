@@ -31156,6 +31156,27 @@
    ],
    "checked": "2026-12-01",
    "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
+  },
+  {
+   "id": "no-lic-20261201p-denosumab-1",
+   "drug": "denosumab",
+   "file": "denosumab.md",
+   "action": "correct",
+   "claim": "\n| Antall tillatelser | 20 (alle opphevet) |",
+   "replacement": "",
+   "anchor": "| Antall godkjenninger |",
+   "summary": "Fjernet: «| Antall tillatelser | 20 (alle opphevet) |»",
+   "note": "Faste antall og statuser for godkjenningene er fjernet (gjennomgang 2026-12-01) fordi de endrer seg med EMAs ukentlige data om sentrale EU-godkjenninger; oppdaterte antall og statuser står i hurtigoversikten og i lisenstabellen under markedsinformasjonen.",
+   "finding": "AI-rad i hurtigoversikten: «alle opphevet» stemmer ikke (EMA: gyldige godkjenninger); fast antall og status; programmets rad «Antall godkjenninger» står like over. Samme håndtering som no-lic-20261124b-duloxetine-1 m.fl.",
+   "sources": [
+    {
+     "title": "EMA – Medicines output: medicines report",
+     "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx",
+     "accessed": "2026-12-01"
+    }
+   ],
+   "checked": "2026-12-01",
+   "method": "2026-12-01 寫死狀態句改寫（用戶 2026-12-01 決定：DE、ES 試點後照同做法做其他站）：模擬「每頁許可證狀態變一張」時 checker 會擋、而 count_prose 改不掉的寫死狀態／張數句（母目錄 .claude/status_claim_sim.py），加獨立寬掃；逐句改成不寫死狀態，指向概覽表與程式表"
   }
  ]
 }
