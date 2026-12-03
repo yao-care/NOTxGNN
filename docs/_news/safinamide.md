@@ -1,0 +1,16 @@
+---
+layout: id_redirect
+permalink: /news/safinamide/
+sitemap: false
+search_exclude: true
+nav_exclude: true
+---
+<!DOCTYPE html>
+<html>
+<meta charset="utf-8">
+<title>Redirecting&hellip;</title>
+<link rel="canonical" href="{{ site.url }}/drugs/safinamide/">
+<meta http-equiv="refresh" content="0; url=/drugs/safinamide/">
+<script>location="/drugs/safinamide/"</script>
+<a href="/drugs/safinamide/">/drugs/safinamide/</a>
+</html>

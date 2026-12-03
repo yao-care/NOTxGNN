@@ -1,7 +1,7 @@
 {
-  "fetched_at": "2026-12-02T01:31:57.970185+00:00",
+  "fetched_at": "2026-12-02T23:59:10.206759+00:00",
   "source": "Google News Health RSS",
-  "count": 20,
+  "count": 24,
   "articles": [
     {
       "id": "c39dd6ee39f8",
@@ -14,13 +14,13 @@
       }
     },
     {
-      "id": "617ca18d0f4d",
-      "title": "Helsedirektoratet bekymret for unges bruk av smertestillende - Nettavisen",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdUtXc2d5UXlLdkt5YXlNZjdCZkVlb1NxN0hOWEtvNkpCU3JYVzNkUnk3ZWxOX2RiWXN2clRSeEJtX0ZkZW04WlJ1cl9XLVVYZ3FSV2FIRGp5bXdocnNlZHFFLS1qNmZFLVVDbWhPT2JQek5XMUptWUZJeXg3NFZNQUNDQ2dmenhIS0Uxd3NkaTUycWdtU2R2WThWajExU3ktWnpYMzVhYk1LWVYyYlE?oc=5",
-      "published": "2026-12-01T08:20:11+00:00",
+      "id": "9f3e0c69afd7",
+      "title": "(+) Disse 14 metodene skal vurderes av Beslutningsforum i årets siste møte - Dagens Medisin",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYlJuVVZoMEZXX3ZsVkJSWTlmV21oZENsY29UVXI2R3lmQmxTYnV5d0dKZWg4Y1dLWkFVUmRadlJXVEhkUHNsQ195TWdnNnJfR3E5cGJkR3lCQ3hpN0s2NXNrMjhZcEFVZnpTeWlscEp4OG9RX2VuanNNd24yU29EY0Q4TTVubExjTzlpaXF3bGtTNXRvNnpTQ0dYREtCR3Y2TkNwQ0VZWkVLOFpIRFY0S2FoS2JuQm9hNTVyLXFjbkpwcTZOc1JnVHc2dmhHZEtMSllHNUJMU3VCRXVXQ2tWdw?oc=5",
+      "published": "2026-12-02T02:55:00+00:00",
       "source": {
-        "name": "Nettavisen",
-        "url": "https://www.nettavisen.no"
+        "name": "Dagens Medisin",
+        "url": "https://www.dagensmedisin.no"
       }
     },
     {
@@ -31,6 +31,36 @@
       "source": {
         "name": "Helsedirektoratet",
         "url": "https://www.helsedirektoratet.no"
+      }
+    },
+    {
+      "id": "29d9d790befa",
+      "title": "Legion Health henter 17 millioner dollar i Series A-finansiering for å teste AI-fornyelse av resepter - Unite.AI",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQndidDNxOWNEX2RvZlR2eGkyZ2ZLM0RXLW4wdjVXdEg1Y1UtNFRadXhKOGJDRkFwamxMOHQzWVVFM0IzTGxkNE1YaGRCR2FHLWdES1NaTmZMZll5amZDeHJPVTFVZGw2ZnNQeXlNeTBxYUhoeWFIMVZ6b1NNQ1Q1blBrM0VTYVZlcmxQc19QSklTR3VydXlZ?oc=5",
+      "published": "2026-12-02T17:40:03+00:00",
+      "source": {
+        "name": "Unite.AI",
+        "url": "https://www.unite.ai"
+      }
+    },
+    {
+      "id": "d2cd26d8bd7e",
+      "title": "Helsedirektoratet bekymra for bruken av smertestillande blant unge - Firdaposten",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc2Iwd0NlaXdEZ3hxY0pRYklrV3RobGFGYVBxTjNzR3VYSENScWVXYU5vRWtYUjBGckZrRmhQd1RvT0tjZW5uMUc2QmhUQkV3SHdEa1p3NFU1YkMyRl9Va0VLT1NEVlA1b09maHppRUVQRVQzSV9YSF82VnlSRnpJc2pNU2ZKQ0VEUVl5RzdQVEYyNWRlVlFlR2FXZE1OaUFTWjZWcU9wdUQxejg?oc=5",
+      "published": "2026-12-01T09:12:21+00:00",
+      "source": {
+        "name": "Firdaposten",
+        "url": "https://www.firdaposten.no"
+      }
+    },
+    {
+      "id": "617ca18d0f4d",
+      "title": "Helsedirektoratet bekymret for unges bruk av smertestillende - Nettavisen",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdUtXc2d5UXlLdkt5YXlNZjdCZkVlb1NxN0hOWEtvNkpCU3JYVzNkUnk3ZWxOX2RiWXN2clRSeEJtX0ZkZW04WlJ1cl9XLVVYZ3FSV2FIRGp5bXdocnNlZHFFLS1qNmZFLVVDbWhPT2JQek5XMUptWUZJeXg3NFZNQUNDQ2dmenhIS0Uxd3NkaTUycWdtU2R2WThWajExU3ktWnpYMzVhYk1LWVYyYlE?oc=5",
+      "published": "2026-12-01T08:20:11+00:00",
+      "source": {
+        "name": "Nettavisen",
+        "url": "https://www.nettavisen.no"
       }
     },
     {
@@ -124,43 +154,23 @@
       }
     },
     {
-      "id": "90921fcbbc80",
-      "title": "medisin og helse, legemiddel | Byttet ut pasientenes sovemedisin - en person siktet i saken - Fremover",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcU5TcXpfSWVkaFpSaFIzVDBVdThIalFaNGRweU83a3lfYVBaU0ZTR0t6NW54S001YVpxRVFwYW1wblNqS1ZDUWFIX3dCd21sdEh6d0JLcEoxYXp5VldHcExsb2RLeHdaT1l2T1dySUdyU3EzS3hpdzhENVNYamFodGRWSWQ0X3EzQ1hlZkgyTWFTb3lLNno1SERBT3h4T2hXVTBIX1FkMlExc3FMTWJrbmZ3bTFFMDZMc0ZqdUZWcmVERk1NWk9Qb2tfSQ?oc=5",
-      "published": "2018-10-05T07:00:00+00:00",
+      "id": "b6d3158c73bb",
+      "title": "DNB Health Care | Fond | Sparing fra A til Å - DNB",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqNE8zNmN4eWVkRUF1dUp6ZXo3TFZDU2JXMS1nb0NpblJWc0VaNjJZQ1R2Q1dGOUtMZlJsVGc1aTVvSS1nTGJkc0JDM080bWJvYktCUmplekhHbUk?oc=5",
+      "published": "2021-10-09T13:07:57+00:00",
       "source": {
-        "name": "Fremover",
-        "url": "https://www.fremover.no"
+        "name": "DNB",
+        "url": "https://www.dnb.no"
       }
     },
     {
-      "id": "d2c2e78c09fc",
-      "title": "Nasjonal fagkonferanse – trening som medisin 2025 - Rådet for psykisk helse",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OTjl4ZElwMVlSSXVGdEo2SXNwc1JYeGJBUkkwLU9iQ0hET0doTDZsUjhtWlBhWkVlTTZIczZxU0RaMG5kSlNTWmUxUnplZjRpb2p4T2RKOVdPTWI0dXp4anI2VkJnRWs4T05kVw?oc=5",
-      "published": "2025-04-25T07:00:00+00:00",
+      "id": "437d2961d030",
+      "title": "Legemiddelområdet - KS",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1CcDBsMDlwVmVvUGpEM25ZdHBUVU9LUXd2d0tfNkFISURKTmNKUjRUbGVrUUFSQ0NHYWk1TW41cnk4S0pzTF9NTUdOejVZbUY3UnZkUjlhcE9RTnJJeDd4M0pOZDZ1Z0JMNlJVQkZlX1FfajR6RFlhbWxB?oc=5",
+      "published": "2022-03-24T07:00:00+00:00",
       "source": {
-        "name": "Rådet for psykisk helse",
-        "url": "https://psykiskhelse.no"
-      }
-    },
-    {
-      "id": "a305842cda9e",
-      "title": "Meld. St. 28 (2014–2015) - Regjeringen.no",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZVRfS3c1TDkyNEFXWmVJUUFUX2Y0dXY0QzdJSTViUEJiYTlyODAtbEZnZkNYakFSTTRDWmtiNml0OU51SFVWNEZVU3lpNFZ0VWVFMVZsVVhqcWlDZ3QtNnhSRWFQVG1PMkZ1RGhheVI1bGtFN1VhbEVFY3hBXzNERW9meXU?oc=5",
-      "published": "2015-06-15T16:17:39+00:00",
-      "source": {
-        "name": "Regjeringen.no",
-        "url": "https://www.regjeringen.no"
-      }
-    },
-    {
-      "id": "d5b00741f05f",
-      "title": "Farmasøyter kan bidra til bedre pasientoppfølging i sykehjem og til å sikre riktig bruk av legemidler - Folkehelseinstituttet - FHI",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdDl0M3pSbzZOTlBjLVNBUk5WRVJxUU5GU1kwLVFLS3pLd1QzZ2pseFJPMkNqTDFXR2Z2cllDcGRqb0xPY3o1cUhnbl9BeDhDcXlYdTVzLXZwYWM1TU9YMFZ0MXgzakkzMU5KeTVpc0lvQm90VzFaOGhVQzdYV1k5ZzczSTVkQ0s0Ul9WalJsVUd3eHNZY09jemIwMDFYLVpwQTJfNWF3QU4tZGFsNE00ZEIxZmlUNjE5X0RqcllXWE4yQ0EzTjlJSFZEYw?oc=5",
-      "published": "2025-08-14T07:00:00+00:00",
-      "source": {
-        "name": "Folkehelseinstituttet - FHI",
-        "url": "https://www.fhi.no"
+        "name": "KS",
+        "url": "https://www.ks.no"
       }
     },
     {
@@ -174,13 +184,13 @@
       }
     },
     {
-      "id": "e63d1f984466",
-      "title": "Forskrivning av avhengighetsskapende legemidler til eldre (avsluttet) - UiO Det medisinske fakultet",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeExnWDdNZU1nNUVZaU51d21vcVpoaFQ4NFJnWUVGNFVpNm9PdmVobzRxVUNZSTVRbUktMDhtYnVzcHRISFlzampRd1phSlV0amhJcVlFbmJneHFMVjVIZ3MxSjIyYi1NOVUwaGxsN05MaWxicEU4NllVc0FnZEFEdzItejVpNFF0bU9FREZydWhjQTg?oc=5",
-      "published": "2011-05-10T07:00:00+00:00",
+      "id": "d5b00741f05f",
+      "title": "Farmasøyter kan bidra til bedre pasientoppfølging i sykehjem og til å sikre riktig bruk av legemidler - Folkehelseinstituttet - FHI",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdDl0M3pSbzZOTlBjLVNBUk5WRVJxUU5GU1kwLVFLS3pLd1QzZ2pseFJPMkNqTDFXR2Z2cllDcGRqb0xPY3o1cUhnbl9BeDhDcXlYdTVzLXZwYWM1TU9YMFZ0MXgzakkzMU5KeTVpc0lvQm90VzFaOGhVQzdYV1k5ZzczSTVkQ0s0Ul9WalJsVUd3eHNZY09jemIwMDFYLVpwQTJfNWF3QU4tZGFsNE00ZEIxZmlUNjE5X0RqcllXWE4yQ0EzTjlJSFZEYw?oc=5",
+      "published": "2025-08-14T07:00:00+00:00",
       "source": {
-        "name": "UiO Det medisinske fakultet",
-        "url": "https://www.med.uio.no"
+        "name": "Folkehelseinstituttet - FHI",
+        "url": "https://www.fhi.no"
       }
     },
     {
@@ -191,6 +201,36 @@
       "source": {
         "name": "Folkehelseinstituttet - FHI",
         "url": "https://www.fhi.no"
+      }
+    },
+    {
+      "id": "a305842cda9e",
+      "title": "Meld. St. 28 (2014–2015) - Regjeringen.no",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZVRfS3c1TDkyNEFXWmVJUUFUX2Y0dXY0QzdJSTViUEJiYTlyODAtbEZnZkNYakFSTTRDWmtiNml0OU51SFVWNEZVU3lpNFZ0VWVFMVZsVVhqcWlDZ3QtNnhSRWFQVG1PMkZ1RGhheVI1bGtFN1VhbEVFY3hBXzNERW9meXU?oc=5",
+      "published": "2015-06-15T16:17:39+00:00",
+      "source": {
+        "name": "Regjeringen.no",
+        "url": "https://www.regjeringen.no"
+      }
+    },
+    {
+      "id": "cabe2008cfb4",
+      "title": "Meld. St. 28 (2014–2015) - Regjeringen.no",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcjEyX1huWDJkMzBnV1ZKa1g2dkFLbk5qUXF5enZjQmtEV3BvbjJoOTdTNzkxMy00a3k1Y1dkQ0s2STRFVFJmRm0tZFY5NE1qYVBIejdfd3VfTGZxQ0dGZkhtNEt1VVNZU2xySXZiWGIxV0czR0dNaEFjVENyYnJZekZhZy0?oc=5",
+      "published": "2015-06-17T17:27:26+00:00",
+      "source": {
+        "name": "Regjeringen.no",
+        "url": "https://www.regjeringen.no"
+      }
+    },
+    {
+      "id": "e63d1f984466",
+      "title": "Forskrivning av avhengighetsskapende legemidler til eldre (avsluttet) - UiO Det medisinske fakultet",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeExnWDdNZU1nNUVZaU51d21vcVpoaFQ4NFJnWUVGNFVpNm9PdmVobzRxVUNZSTVRbUktMDhtYnVzcHRISFlzampRd1phSlV0amhJcVlFbmJneHFMVjVIZ3MxSjIyYi1NOVUwaGxsN05MaWxicEU4NllVc0FnZEFEdzItejVpNFF0bU9FREZydWhjQTg?oc=5",
+      "published": "2011-05-10T07:00:00+00:00",
+      "source": {
+        "name": "UiO Det medisinske fakultet",
+        "url": "https://www.med.uio.no"
       }
     },
     {

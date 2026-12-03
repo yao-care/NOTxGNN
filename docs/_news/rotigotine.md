@@ -1,0 +1,16 @@
+---
+layout: id_redirect
+permalink: /news/rotigotine/
+sitemap: false
+search_exclude: true
+nav_exclude: true
+---
+<!DOCTYPE html>
+<html>
+<meta charset="utf-8">
+<title>Redirecting&hellip;</title>
+<link rel="canonical" href="{{ site.url }}/drugs/rotigotine/">
+<meta http-equiv="refresh" content="0; url=/drugs/rotigotine/">
+<script>location="/drugs/rotigotine/"</script>
+<a href="/drugs/rotigotine/">/drugs/rotigotine/</a>
+</html>

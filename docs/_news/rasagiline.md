@@ -1,0 +1,16 @@
+---
+layout: id_redirect
+permalink: /news/rasagiline/
+sitemap: false
+search_exclude: true
+nav_exclude: true
+---
+<!DOCTYPE html>
+<html>
+<meta charset="utf-8">
+<title>Redirecting&hellip;</title>
+<link rel="canonical" href="{{ site.url }}/drugs/rasagiline/">
+<meta http-equiv="refresh" content="0; url=/drugs/rasagiline/">
+<script>location="/drugs/rasagiline/"</script>
+<a href="/drugs/rasagiline/">/drugs/rasagiline/</a>
+</html>

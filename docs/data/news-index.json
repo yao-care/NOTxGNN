@@ -1,5 +1,61 @@
 {
-  "generated": "2026-12-02T01:31:58.040836+00:00",
-  "count": 0,
-  "news": []
+  "generated": "2026-12-03T00:00:01.988462+00:00",
+  "count": 2,
+  "news": [
+    {
+      "id": "f6f403853fbd",
+      "title": "Mange tror de er i overgangsalderen eller har vitaminmangel, men nevrobiologen ser ofte en helt annen årsak",
+      "published": "2026-12-02T21:30:00+00:00",
+      "sources": [
+        {
+          "name": "kk.no",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPai12ZjAyYUFnZGxhb0ZIRHIxdmxPUlB1SXl4SDd2TDM3SU5XUWpwVmNLUkJpMUdMTGNUNlgxMWJUYXJzSHVsbFpCckpabEZXZlhaQUhYVms1V2ZqSldmSHdELWdOVEwzeDEzOHJlaWh2XzlHakhPMm40RllIZlRuZ002WnRzT0p0bDVQTFRBSDBMY0Vzb3pVdFpadXYxbTctc09GOU15UGxWcHdNMFVQTG9HMFgzencxT3p3QjlhdmMxMlByVjA1d1U5aEtmSENYNFhWenFn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "vitamin deficiency disorder",
+          "keyword": "vitaminmangel",
+          "related_drugs": [
+            {
+              "slug": "brodalumab",
+              "name": "Brodalumab",
+              "url": "/drugs/brodalumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e86f72522306",
+      "title": "Bihulebetennelse i kaldt vær: Prisen for egenbehandlingsvaner.",
+      "published": "2026-11-27T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZjFYaXU1MEZiM3FJa1RaT3E0SGFyZUpKM0VFTHpoNFlLYU1vdkY4VGNKTExiOVF2R0l3eHNUTzNaUDBIUlZRX3ZPYUhuRHo0ckRzdjBNUml3ZmVxYi1yQXpZaEQ3VWlBQ1FkbFpLd2NHT1JzMjZmVEJtRlNxRlVDakxXZDJmZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "sinusitis",
+          "keyword": "bihulebetennelse",
+          "related_drugs": [
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }

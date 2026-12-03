@@ -1,0 +1,16 @@
+---
+layout: id_redirect
+permalink: /news/trametinib/
+sitemap: false
+search_exclude: true
+nav_exclude: true
+---
+<!DOCTYPE html>
+<html>
+<meta charset="utf-8">
+<title>Redirecting&hellip;</title>
+<link rel="canonical" href="{{ site.url }}/drugs/trametinib/">
+<meta http-equiv="refresh" content="0; url=/drugs/trametinib/">
+<script>location="/drugs/trametinib/"</script>
+<a href="/drugs/trametinib/">/drugs/trametinib/</a>
+</html>

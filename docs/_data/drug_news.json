@@ -1,1 +1,38 @@
-{}
+{
+  "/drugs/brodalumab/": [
+    {
+      "url": "/news/brodalumab/",
+      "title": "Nyheter om Brodalumab",
+      "count": 1
+    },
+    {
+      "url": "/news/vitamin-deficiency-disorder/",
+      "title": "Nyheter om vitaminmangel (vitamin deficiency disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/cilastatin/": [
+    {
+      "url": "/news/cilastatin/",
+      "title": "Nyheter om Cilastatin",
+      "count": 1
+    },
+    {
+      "url": "/news/sinusitis/",
+      "title": "Nyheter om bihulebetennelse (sinusitis)",
+      "count": 1
+    }
+  ],
+  "/drugs/imipenem/": [
+    {
+      "url": "/news/imipenem/",
+      "title": "Nyheter om Imipenem",
+      "count": 1
+    },
+    {
+      "url": "/news/sinusitis/",
+      "title": "Nyheter om bihulebetennelse (sinusitis)",
+      "count": 1
+    }
+  ]
+}
