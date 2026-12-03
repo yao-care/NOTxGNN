@@ -2,11 +2,26 @@
 """Google News RSS Fetcher - Norway"""
 
 import json
+import time
 import hashlib
 from datetime import datetime, timezone
 from pathlib import Path
 
 import feedparser
+
+
+def parse_with_retry(url, tries: int = 3, wait: int = 20):
+    """2026-12-03：Google News 偶爾整次回空或錯誤頁（feedparser 不丟例外），空的就等一下重試，最多 tries 次。"""
+    feed = None
+    for i in range(tries):
+        feed = feedparser.parse(url)
+        status = feed.get("status")
+        if feed.entries and not (status and status >= 400):
+            return feed
+        print(f"  ✗ 第 {i + 1} 次沒有取得新聞（status {status}，{feed.get('bozo_exception', '')}）")
+        if i + 1 < tries:
+            time.sleep(wait)
+    return feed
 
 PROJECT_ROOT = Path(__file__).parent.parent.parent
 DATA_DIR = PROJECT_ROOT / "data" / "news"
@@ -32,7 +47,7 @@ def parse_source(entry) -> dict:
 
 def fetch_google_news() -> list:
     print(f"Fetching: {GOOGLE_NEWS_HEALTH_RSS}")
-    feed = feedparser.parse(GOOGLE_NEWS_HEALTH_RSS)
+    feed = parse_with_retry(GOOGLE_NEWS_HEALTH_RSS)
     articles = []
     for entry in feed.entries:
         pub_date = ""
