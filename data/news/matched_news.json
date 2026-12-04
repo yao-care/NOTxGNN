@@ -1,20 +1,209 @@
 {
-  "last_updated": "2026-12-04T13:43:01.543977+00:00",
-  "total_count": 21,
-  "matched_count": 12,
+  "last_updated": "2026-12-04T21:57:49.168863+00:00",
+  "total_count": 45,
+  "matched_count": 24,
   "news": [
     {
-      "id": "6ba84ea20cf8",
-      "title": "(+) Ingen åpenhet om industrisamarbeid og honorarer: – For dårlig - Dagens Medisin",
-      "published": "2026-12-04T03:00:00+00:00",
+      "id": "4f6e691e8b03",
+      "title": "Politi-rektor vil opne for studentar med ADHD - Framsida | Framtida",
+      "published": "2026-12-04T13:46:43+00:00",
+      "summary": "Politi-rektor vil opne for studentar med ADHD&nbsp;&nbsp;Framsida | Framtida",
+      "sources": [
+        {
+          "name": "Framsida | Framtida",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPS1YwNlBKTDJnRTVpbkh5NkdDUVhPeXN1VXN0TkdHOWR1WnQ4bGpaaXpydG1YRkZOc0JyWjlzNVBQbDJaNk9SMXRwWEhaMEdfOVdBY1ppS2lidjZscmlKUHVoeU9SWWhJZVZwVnZJSERFRHpiQ3M5VFdoZ01pTHU4S193?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD"
+        }
+      ]
+    },
+    {
+      "id": "b883c0f3ce1e",
+      "title": "Studenter bringer kunnskap om ADHD nærmere unge mennesker.",
+      "published": "2026-12-04T11:53:52+00:00",
+      "summary": "Studenter bringer kunnskap om ADHD nærmere unge mennesker.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWUFkWGlMZmE0UUJPSG5oYjIxRzVMaEJHb0NMUHd6Z0dlLVNwVjF4NDRrV1VnclE2dGtEODVjZ01Qaml5bGpCUkJXRGJ3Z1FxckhvWHNYYXRoYzU0LUZSLWJxblAzQ3RhakJIZE8td1ZnbW5oOFlacUp1bWF0bGF5Mw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD"
+        }
+      ]
+    },
+    {
+      "id": "5b04da73cf22",
+      "title": "Folk med ADHD kan få grønt lys til blålys",
+      "published": "2026-12-04T10:36:34+00:00",
+      "summary": "Folk med ADHD kan få grønt lys til blålys&nbsp;&nbsp;VG",
+      "sources": [
+        {
+          "name": "VG",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1UcUY1VnMzV1lEXzVZRXNFOGpfMXR5ZHQxcEpEVnFhbDRGcTlQekNyMWtJUXRlUGZrQThRaE9ZVnY1NThFUVU2N2F1SVpta0tVTzVXeHFnTVVxSi1HR25rb1dZeXYzd3BTRHZaNUNfdXdXdkFxR0stNjVB?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD"
+        }
+      ]
+    },
+    {
+      "id": "257406555469",
+      "title": "Vurderer å gi fastlege medisinnekt: – Vi ser alvorlig på slike saker - Avisa Nordland",
+      "published": "2026-12-04T10:20:34+00:00",
       "summary": "",
       "sources": [
         {
-          "name": "Dagens Medisin",
-          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQXF1RndncFMyOUhPbUtyYURVX1RreGdJdlZzLW9ycEQzWVllM181NXdhOW1mRllhY3NTTWJadUd5d2ZpWGtvOW1qWGhCa3MyUVVsTTZuRTAtSjF6bHloVUpGd3EyRWpHckNFTkhMZTB5YkxaRHIyeWhub0RCNHpnSFZZUWg5ZGwxRjBDem9aelkxbHo5dF9HV0FUOVcwTmxuOWNyUWpYUW5vTHNmRVp3V0NkS2ctZ3ZZRWQ1Q3ZKS1c5Y1VoSzA1Z1dvWjVteFZaNW8zMWswcGx3cUNJZERELUFNTnJvTGc?oc=5"
+          "name": "Avisa Nordland",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbTVTZk1TVjl5TjBWR29uN0k0dko2LTh6ZDdKVjNab0I0bXZUanJheVFLNjlKMHI4TUJBMGpKbDdPY3g5M1IwU3JGbFI5dmZscWdDanFvdU1kUU02ZmhZSzdEVVZ2bTRva01jSkdTOG9sZ0E0U0ZpczIxVUJUbGJUM01KSUxMTVFFOU01T1doTWpZMVZmdHdHbU8yMmw?oc=5"
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "f4924072db94",
+      "title": "Vil åpne for studenter med ADHD",
+      "published": "2026-12-04T08:25:36+00:00",
+      "summary": "Vil åpne for studenter med ADHD&nbsp;&nbsp;Politiforum.no",
+      "sources": [
+        {
+          "name": "Politiforum.no",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbjZYNG9BSFpXc2tCRlMzcHpOaU5TbG5UenJvRVprM1ZPNWpaR0tTdVUwVnpfSVlrLU5qUEw5OWM1VVotZnp6QVZ5dFJfYUtZNng1M0RxSUktOUl6RGY1QUlSdGxLNG1EUHNPQ0QzeUZkay1Sa2h5aWRYRmtXYTJldTk3SXBUMG9fcThLU0tBaXJoblRlX2YzYUNiMmhVdlRfOEsxNUtyQQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD"
+        }
+      ]
+    },
+    {
+      "id": "43e498b0932d",
+      "title": "Politi-rektor vil åpne for studenter med ADHD",
+      "published": "2026-12-04T08:23:12+00:00",
+      "summary": "Politi-rektor vil åpne for studenter med ADHD&nbsp;&nbsp;adressa.no",
+      "sources": [
+        {
+          "name": "adressa.no",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRjE1aWFqQ3JPcFpIRGdHQVJ1R0dja2lEeXMxdEFxOXBNSWNOV24tMjRzSGFETDM3dmYtVjdMS1dRWTRxTHJ3akFVVUEzNk9EVTFGbjR4S1pJQjA2NXZtVjZsM2hvSjdjU3BZeTBfLUF1eXhiTllGemxIZjdtWmt4dFR1MlBlZm9aVmxLc2ZvSzM4UnJScExWS01vcEU?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD"
+        }
+      ]
+    },
+    {
+      "id": "c5014f41b584",
+      "title": "Foreslår at personer med ADHD skal kunne bli politi",
+      "published": "2026-12-04T05:57:00+00:00",
+      "summary": "Foreslår at personer med ADHD skal kunne bli politi&nbsp;&nbsp;Khrono",
+      "sources": [
+        {
+          "name": "Khrono",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZ2wyaWxIa19tTmdTd2JYSU5RbnJoSWlIdDJ3YVRmR2JUTW5KdVlPTWN3c244UjBSRXJXeG1fWkRXYnZ1SjFYbmFtSnllckZxNWl2VjdIejhvd3o2aTRidWRUZXlQb1RReThRLUR5NElKVm1yMWd4a1lpR0dTWFhDR2pjZTlfNElD?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD"
+        }
+      ]
+    },
+    {
+      "id": "83edc24851f4",
+      "title": "Jenter med et annet morsmål hjemme fikk ADHD-diagnose langt senere",
+      "published": "2026-12-03T12:18:21+00:00",
+      "summary": "Jenter med et annet morsmål hjemme fikk ADHD-diagnose langt senere&nbsp;&nbsp;Utrop",
+      "sources": [
+        {
+          "name": "Utrop",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5PV0NWRGVOWHhLSlpaUFl0NGpLRXY2aElpYzZCbXZMdndKdXRmYlhIOXctOEVDRE5fV2xhQzU5RGQxVTc0bVN0NW1ueU1ZV3ZzNDZN?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD"
+        }
+      ]
+    },
+    {
+      "id": "35cd0af9ee41",
+      "title": "Verdien av ansatte med ADHD og autisme - Dagens Perspektiv",
+      "published": "2026-12-03T12:02:19+00:00",
+      "summary": "Verdien av ansatte med ADHD og autisme&nbsp;&nbsp;Dagens Perspektiv",
+      "sources": [
+        {
+          "name": "Dagens Perspektiv",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOHJoakl6bk1ianphWTZNLV9PRDIzdmRsaFFaRElieUt5RjhoejNNMURlZkk2eXdxckJJOFZ2eE53N2x1SG5pbUlYWEVpY0ZkQ2VHc3FSQ3RTNzRHT0pFSWpPVmhZc1RwMVY3UVNRbUJ1amlFMVRkSUpPRzRuOEhlRE1tdHZNNDhZSXNnRmNhcw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD"
+        }
+      ]
+    },
+    {
+      "id": "1a536cd36a1d",
+      "title": "Carina Bergfeldt i krangel med SVT",
+      "published": "2026-12-03T11:28:08+00:00",
+      "summary": "Carina Bergfeldt i krangel med SVT&nbsp;&nbsp;VG",
+      "sources": [
+        {
+          "name": "VG",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9OMkx5MndJUG9oSExIM2xmVEhiVlUtUjF6REN1MjdZLXI3MGh2bHpVdlJLZFAxUnB3Uk9WNXlua3ZIR1VVTWxGcGVFM25IZVd2a01MTVZFV1pRcXUwanRIc3RBSTc5WWxxaW9OYVlmNnIxQkJOSk5Ldg?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "5161fba49c44",
+      "title": "Spedalskhet har ikke «forsvunnet» helt og forveksles lett med dermatitt.",
+      "published": "2026-12-03T09:43:15+00:00",
+      "summary": "Spedalskhet har ikke «forsvunnet» helt og forveksles lett med dermatitt.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOLUNsVGZlYlRFM1otSnJTSy1UdTRjMDJwblp2WTR2NVpqd3VIQnNMaGxtV2JadUZCcFNuTVNITHFTeDlvbTBpVFJaMm9uM2hLTWtwSFlvSXVZUkkyM01jVFVNT0tuZ2VaYWV0UVJyaDl3TEkzMVNXdDdubWVQMWF5SjJ4R2p0aDg?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "spedalskhet"
+        },
+        {
+          "type": "indication",
+          "name": "dermatitis",
+          "keyword": "Dermatitt"
+        }
+      ]
     },
     {
       "id": "6312b5317c13",
@@ -25,6 +214,19 @@
         {
           "name": "MEDWATCH.no",
           "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE84dlpScy0yMGF0NTBZRjVQOHlucWpTRC1BOEtteUVobHhHV1lxY0VGNFJNdUowc1dTUnpkZHNheWZNcVQ2T25qbFFSVnpYQ3pvQkI2bllPZDNQQUtEc3NWdF8wNWk2eGVmNW05WUxoX1RnUmtvRnc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "f7f75b61d048",
+      "title": "Ansiktspeeling best i test 2026: jevnere og klarere hud",
+      "published": "2026-12-03T08:00:00+00:00",
+      "summary": "Ansiktspeeling best i test 2026: jevnere og klarere hud&nbsp;&nbsp;testix.no",
+      "sources": [
+        {
+          "name": "testix.no",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBudEN2TTI5WGMxdk91Ri01WFdfU0NES29mc0tlUlU2QzRWbHhMZVFPaE1rbFFackJFSkZZNzVzdkpSVkR0UzVtSkJlOGhGQQ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -43,27 +245,111 @@
       "matched_keywords": []
     },
     {
-      "id": "b4eec6b2fb60",
-      "title": "Fikk skrekkbeskjed fra legen: – De to mest skremmende ordene",
-      "published": "2026-12-01T12:27:38+00:00",
-      "summary": "Fikk skrekkbeskjed fra legen: – De to mest skremmende ordene&nbsp;&nbsp;Nettavisen",
+      "id": "740431e12c4a",
+      "title": "Geografiske forskjeller i ADHD-tilbudet - Tidsskrift for Den norske legeforening",
+      "published": "2026-12-02T14:15:35+00:00",
+      "summary": "Geografiske forskjeller i ADHD-tilbudet&nbsp;&nbsp;Tidsskrift for Den norske legeforening",
       "sources": [
         {
-          "name": "Nettavisen",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTkpoNjNNdFdJWm5obXp2UFczZkc1NG90Z0lyM2c1N04zSElEMmpZdnFwZkxMdkxEWUt6UzNPcXJzNG1CU21MZzl4UVdNOFVseGw5ZHR1X1AwUmxSM3JVYnBzUXQ1empKdlNnTklvQUlNeTRnX3Uzb29fZVJKOGNJYkVtajludzhyenZUazU1NGFXX19YRXppYk84a2x4UmRhcDh1TzRwano1ZkNpNlFfd1E5UlpNZTdXeTJyS3ZRYXdjUGFWY0RRZi1lY25EQ3ctNGR5Y1BKYmM?oc=5"
+          "name": "Tidsskrift for Den norske legeforening",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONm80cFpjSVFETlkzS285dnJTUndVeTF5bEtyWVhsOXpTbHh6NmhRclFTMnJuY0cycm5ZbGhxOVBLcUo4R2h1aldGYmZnN0NRQTViVlRBTTVnUWstbVp6YjExb0dwY2J2ZUwtc2JOdFdzNTMwNWJONzRCR3lkTUhvU1pRUDU?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD"
+        }
+      ]
+    },
+    {
+      "id": "a548015cf722",
+      "title": "Oppdag nye vekstfaktorer fra kunstig intelligens.",
+      "published": "2026-12-02T07:37:52+00:00",
+      "summary": "Oppdag nye vekstfaktorer fra kunstig intelligens.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Sa0JuUk4zTmh3U0c4OUE4Mm1uWFc5VTNBWXBCeHRSOElqdjlpWnRLcnlnMUhaRzZ6V3FocUJpclNGMnE1OEVjTHItWDV1UVBEckV1aFhMZmg0cDdJUHB3bHhWRnRENDU5UHBmRV83MjA0VmQxV2RsMEdXMFMyb1k?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "8eee452ea6b6",
-      "title": "Fikk sjokkbeskjed fra legen",
-      "published": "2026-12-01T11:16:38+00:00",
-      "summary": "Fikk sjokkbeskjed fra legen&nbsp;&nbsp;Seoghør.no",
+      "id": "211165b78fe0",
+      "title": "Små riper etter å ha vadet i en dam kan føre til farlige infeksjoner.",
+      "published": "2026-12-01T11:03:02+00:00",
+      "summary": "Små riper etter å ha vadet i en dam kan føre til farlige infeksjoner.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Seoghør.no",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5QenljeWRUemM3U2d1UnR3Vzhqd3NtQ3NIbDdtODZVNEhvN1IwMUl4UE03ZG5tdzlvdjhRMGVYWUl6ZVBWOVBHaHV5VzY1ZXY2ZnlCZFdleEFqenBNaEVQMzZsUTVEUjE0YlVadE55RndVcE0?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPLVJ4czFRblk4cFpnak92ZXI5NGlNNVZfN25WM0N4OWp6MzZfU09aWHhpeVVBMW9Zb0NVcFN6VUJQcVVBQnNUajhfaV9IMEdyRHZPaEZSVFM5eEFKa2NzWG1vYkFUYnB6VVJIWE56aUQwaS1kWVZTeUpjMlRjNzBNV2FUNGV1QQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "009af2476dd8",
+      "title": "Helsedepartementet gjennomgår den kontroversielle metoden for beregning av profesjonelle insentivtillegg.",
+      "published": "2026-12-01T10:49:04+00:00",
+      "summary": "Helsedepartementet gjennomgår den kontroversielle metoden for beregning av profesjonelle insentivtillegg.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMDZFVkY2QXVhWHBtRUh4ajZWMVg1X2FqZWx5bndJNDRhdUZSenhrYjFmZEktb0R1NEJJaEdpNjBMVWVjX2pGNndZUmxFeEdRTFhuLUltbXBrVjhTcDJlUXhJb3JZZTdLSHlVT25EbDVCTzFQbVRrOFFmc3ZJdTZGQjY1ZWl5SVI2MHJ1dl94VmRpSXZ5LUE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "7b7bfa7893a7",
+      "title": "Hai Phong er pioner innen sporbarhet av matvarer i hele byen.",
+      "published": "2026-12-01T10:49:04+00:00",
+      "summary": "Hai Phong er pioner innen sporbarhet av matvarer i hele byen.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaDZybG1fZzkzbmNDZjY5bFhPdlBsMmVHbEVvQ0w5c2JueTZlX2dzblV4RXdtOERvM05kSHdzUU9KdmRJVHRFZllmLVZXcTRjckxxLUl6aDZvbEpfdGVSRnVMdmlFWWkxUjg1XzNHS0tCUnpDN1BZbVNJT2Uyb1lKamlRMk1zTkdxUGJqZVNoeDUyandYYjlFWDJEWFc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "2249c6787f1d",
+      "title": "Techcom Insurance samarbeider med Vietnam Youth Blood Donation Movement Association.",
+      "published": "2026-12-01T10:49:03+00:00",
+      "summary": "Techcom Insurance samarbeider med Vietnam Youth Blood Donation Movement Association.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaGN1U2xiZTczU3hIUVUyNllBa1VTZ2VyMGxiWTk0Tm5tRzQyMGF0MXpMU1BxYzlMS1V3NzhxTnNZZ2tzUXcwTnVBM1U4MDktWUhMdGg3cmpqcXVfektjWldYOE1DWm9ZSWtZZGk1X1pIc1JGbFBTM0J5Q09jMTZVSFZ3RkVWalE1Qk9xQWFlcWEzYXk3SllXSg?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "ba21907c1e52",
+      "title": "Vitamin A-tilskuddsplan for desember: Hvilke barn kan ta det, og hva bør foreldre være oppmerksomme på?",
+      "published": "2026-12-01T10:41:07+00:00",
+      "summary": "Vitamin A-tilskuddsplan for desember: Hvilke barn kan ta det, og hva bør foreldre være oppmerksomme på?&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQV3dLa0JGT0NHdDZFSlJoVmF2dDdscDFSZm9kNmw3cng0aEVRLVpqbS1TbmItN0pxOVR2eVpWX0xDclhwaXY2MUE0aTFTSUVabXBNTm13ZmdwY0JfZUo2ZFNSODYyN29mS0pmR0JuZTdxaFhYeW4wdUlSYWwzeVotZnhicG9DOXhZck1jU09yNDA4Y0M5XzFKQkhEVGREMUU?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "e70930097f84",
+      "title": "Sikring av mattrygghet på APEC 2027-arrangementer.",
+      "published": "2026-12-01T10:06:22+00:00",
+      "summary": "Sikring av mattrygghet på APEC 2027-arrangementer.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOa3FPOG8yYzAyV25CRGV6OHBQcUdNb2hNQmdobUlyVTk2R2VKYmlwYjhlX19wTGVRTmdhUWN4SEY2NFhkQ243cTg5bHJEZ1ZwVy1DQjFLc2NXdi05bmk5ZDVUOTVnSWlFZVVZWnVUdW9uNkhkODlxQXFjajNuTnRKZmRCSQ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -86,27 +372,143 @@
       "matched_keywords": []
     },
     {
-      "id": "868fbcaf8d25",
-      "title": "Skjulte farer fra veps",
-      "published": "2026-11-30T04:44:59+00:00",
-      "summary": "Skjulte farer fra veps&nbsp;&nbsp;Vietnam.vn",
+      "id": "b0c62f6b6d4c",
+      "title": "Helsedepartementet svarer på kommentaren om at «overføring av pasienter til andre behandlingsinstitusjoner fortsatt er tidkrevende og upraktisk».",
+      "published": "2026-12-01T04:34:47+00:00",
+      "summary": "Helsedepartementet svarer på kommentaren om at «overføring av pasienter til andre behandlingsinstitusjoner fortsatt er tidkrevende og upraktisk».&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBXUkxVZTVIYWRidGlLa25wVEFFeTF0Z1BfNHZ0bVVWUVZUUTF3WlphSWNiSnJaQzI4YUFUb2dyY2E2UU5TLXRvTlNBVFpYQXRlZnkwWDZDSnA?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaEMzc3Y0YWpONnl4Mm1SLWlWWTFxcEljQW9QZ1RIeHJ0TGZYUXNBVFItaF9hbnN3RnpremMyMEtHX256WUxCeUhERVhURDhCZUs2TDJuWDNiUGx3RURhZGZTQk5PX19yQlVCenJsWG9SR2NFLTFLREJsdXFCblNvSjN2X0c1NFlUX1hyRXFkTEswNFRib0FZODEwd3dpanY1cEhrQw?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "244ca4fd5032",
-      "title": "Psykisk helse, Nyhet | Synne tok TV-seerne med storm - nå skal hun prøve seg som skuespiller - Østlandets Blad",
-      "published": "2026-11-29T12:00:47+00:00",
-      "summary": "Psykisk helse, Nyhet | Synne tok TV-seerne med storm - nå skal hun prøve seg som skuespiller&nbsp;&nbsp;Østlandets Blad",
+      "id": "e55d1c6421b9",
+      "title": "La oss jobbe sammen for å få slutt på AIDS.",
+      "published": "2026-12-01T04:34:46+00:00",
+      "summary": "La oss jobbe sammen for å få slutt på AIDS.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Østlandets Blad",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPU0R5QzdaaGVMRm1uZWE0SEpNS18tQ0NBWHlHYXpxbjJOV3l4Sm5fZHZxaGpfcnpORlZLVk92bGVQMHRQMDYzTmNLMUdKdlI2UG04YTM5RmwtYXlxWnNnSjB2VUpzdGtTbFVvRWplRXAyUFJubllTQ3FHMkg5UTNwV0RrX0xIODl5R005dWxEVVpnMHNjb1FrWE9neXBoc1NUV1h1Rg?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTUJjNDRpZmxRRFZrT3I2Q2Y0NFZ5SUVJcWJLeWlsbkZKcUJwRVRIN21lSENYOE5FLUVmRXVCRFNLTi1QVmRkSC1EWHRSbTZpR1hhM1hDZ2owYml1T2FDSF9ydVZoOUVDYnptQmNjT1JvdjJ5dDhPc1poY3lJZnJoMGlR?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "1a9ed315eea0",
+      "title": "En 56 år gammel kvinne oppdaget at hun hadde tre typer kreft samtidig, basert på symptomer mange overser.",
+      "published": "2026-12-01T04:34:44+00:00",
+      "summary": "En 56 år gammel kvinne oppdaget at hun hadde tre typer kreft samtidig, basert på symptomer mange overser.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ0N4YmxHYXRXeENqVkFqTXlaWXlFMXhKT1RLTDhEWXpEcmYwT1FPSVMybHBhUjI0cFpQbDlMRGhwZWVfWlItMW00SG4xUUxyRzZoVVNvakZmOFlQNDFvT0xhUC12aHV2UWRpekNhY2lSNnVoM3ktenJDZ2R6UzZrQWRFYk9PU2xUcHFMRnNJczZZNlR2RC1ObnFqeS00dkNFYUZBdmdwa2dfbU9vSm05bXFvOWZvdTg?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kreft"
+        }
+      ]
+    },
+    {
+      "id": "ff2f5ca11fb1",
+      "title": "V-Medical og deres 20 år lange reise med å utvikle høyteknologisk kosmetisk dermatologi.",
+      "published": "2026-12-01T01:54:04+00:00",
+      "summary": "V-Medical og deres 20 år lange reise med å utvikle høyteknologisk kosmetisk dermatologi.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRXpKVjVOYl9SSVlKYUF6RHlob1NZSXJYazFaWWkwY2Fia0R6Um94NFhkWGN4OFBOM1FGMjNpajFBUDVHTHo4cVktd1VrbmhHM1MxM2gzMzUwMDNqdFlWVnNqdU1faE9lMEcwZTVDeE5scmxOeHl1Nk90WHZYbUFIZ0NTS284blM2YTlmTzFsRVdPWmJ2U3hYUGlydkF5Zw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "ef57b07e823e",
+      "title": "– De skjønner meg og jeg skjønner dem - Norsk Rikstoto",
+      "published": "2026-11-30T08:00:00+00:00",
+      "summary": "– De skjønner meg og jeg skjønner dem&nbsp;&nbsp;Norsk Rikstoto",
+      "sources": [
+        {
+          "name": "Norsk Rikstoto",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBOdWdIaThCd3o2VDkyVkw2RmtNbzdGeFdXSWJxNmNzR2NMNFJmVC1PaWVOVXlkSzVFeTlWdk1PY0dndGRnVDNfM3pVUV9fRzhPT1NuX05LUW9oNGNDVE90S19Qck40OFRMMVZxVzFSQTdsUE91VkFIUmFEdw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "eb5ce6e362b9",
+      "title": "Ny plakat: Når skal man sette adrenalin ved anafylaksi?",
+      "published": "2026-11-30T05:03:01+00:00",
+      "summary": "Ny plakat: Når skal man sette adrenalin ved anafylaksi?&nbsp;&nbsp;Sykepleien",
+      "sources": [
+        {
+          "name": "Sykepleien",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNHhCajVGSTdBWHhZdzZQdDhrNDk5NzgxMVUtZjdudHVqMnhlRW0tWlJReTIzejhIbXlPOVMtNlNfd1d5RTQxQUI4UEFUWTBfNl9uWEpCYm5PT0liZ1ozaHVVMlJ4RWNsZE9UM1A1OTV6X2U1dWZqU21HNkZGbjRtdA?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "Anafylaksi"
+        }
+      ]
+    },
+    {
+      "id": "1775cd443365",
+      "title": "Ny forskning: Eldre kan trenge lavere doser av antipsykotiske legemidler - Rådet for psykisk helse",
+      "published": "2026-11-24T13:55:03+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Rådet for psykisk helse",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZkhzSjlZdzVkakVoTUgtNWt6cWJPQ1l0ZnMzSW5zbEZKUGdCUS1HX1JZa1NhMVdialkxQmJhajJJYXJ6bWRsa191dk9tRGFsM3FVTXlrVVVZQmJlQy13RlpGbE5KSkdMUmRyN2xGQmpHcDhkbXVnLU9EU2FpUHN1R0JXYzJzOFNPYXJtUHduS2d2Ymo5WFp2WTdZTW4?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "79910d53ff5f",
+      "title": "Mangel på reseptbelagt medisin hele vinteren - Oppland Arbeiderblad",
+      "published": "2026-11-20T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Oppland Arbeiderblad",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYTE3RW5UQ0FkRlpwZHpzdUY2UkVWRVhUVXQwR0N2VFpfenAtdmZUenJadUdJS21lVVo4TkVMamR1ZlZ6blFKVFNOSG5HNlVzNlBxclBIYTMwNnFqVldvZ2JDQU9iMHRicWxuQjVfV2pZa0thQ0dfdl8zb28yMmNGYUJ3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "7b3f5e7d0972",
+      "title": "Drangedøler bruker mye angstdempende medisiner – slik jobber kommunen med saken",
+      "published": "2026-11-17T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Drangedalsposten",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONDNaZ1BlYUItaDJOSDU2QV82a1JvUFZCMkhrOWF1UENKRnBRbzZBdFgtUnlVSmxOaExMLWd3bDNJY191ZTBIbDdwNGtJWENzcW9BQ3NPMWZpUWo3SkY2Snl0OThMM3JoTm0zWlkwaVBTLTdRN3BMclVMZVNzS2tOWWpHek9jenZUeTJvTG8zVGtqNC1mMkI3bFNuWC1Kd1VISk9lRlA5NXFTLWVBS2ZoVldJeGxKbFdLOGlkT25rcko?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "9b068a8f5bb9",
+      "title": "Genterapi mot epilepsi",
+      "published": "2026-11-16T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "NHI.no",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1IQXV3b0dJOE9NT2hISzlBV2xoNGV1WURkVm53RTUwVVEzdF91bGRta2FVSjl4dkxGdmttSW9rbW1FRWExSWlVZkc2R0V5TUxnZ25GQjExVU5uVDgyWWJocmZRa0Fuc3ZMU09CV19IdkNTbHR1NGJocG5zcDI?oc=5"
         }
       ],
       "matched_keywords": []
@@ -129,19 +531,6 @@
           "keyword": "demens"
         }
       ]
-    },
-    {
-      "id": "a7c93d80fa05",
-      "title": "En 22 år gammel kvinne fikk septisk sjokk etter å ha tatt glutation for å bleke huden.",
-      "published": "2026-11-28T16:46:50+00:00",
-      "summary": "En 22 år gammel kvinne fikk septisk sjokk etter å ha tatt glutation for å bleke huden.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWTUycmFoOEtYRlJYY2FWbWlfc2QtUnJhMVhzaTA3R1Z5a1NVbE9zM1FwNGx3bzMtWURsN08zQ21objZUZDdjM1VUbkdaV0ZnYXlNNkhoU1hJcjNzUGpwUGxkQlhhaHQ2eE13Q0VZMTU2cVFySHJKNWNsQ3VyZ19tSVRMWURDT2NEblB0eVhoQmFDVURtbHc?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "c79aef0707b0",

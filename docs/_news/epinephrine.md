@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Epinephrine?">
-<strong>Epinephrine</strong> har for tiden <strong>2 nyhetssaker</strong> og 3 predikerte indikasjoner.
+<strong>Epinephrine</strong> har for tiden <strong>3 nyhetssaker</strong> og 3 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Epinephrine med de sis
 <p><a href="{{ '/drugs/epinephrine/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (2)
+## Relaterte nyheter (3)
 
 ### [Farlige komplikasjoner for personer med kronisk obstruktiv lungesykdom.](https://news.google.com/rss/articles/CBMimAFBVV95cUxPbnhBU3NnUEJPX1pSRGprZDY2cDBfOE1YSXYxUm9zTm10dzJ1QkstNEVlNkJtMkxRLUNvbEZpWi01ZnY5dmtxU0ZrVXJuRGxhdTdCQXMzNzBRM29XYmFXLWR0NzI3SFpTWmlEWTg5LU4xcVFYd2xUYUgzeWw5YmVCa3JYUkpzMHBIdzJuZzctNDExUkI0UnM2Yg?oc=5)
 
@@ -54,6 +54,16 @@ Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxPbnhBU3N
 <span class="news-basis">Sammenheng: “Obstruktiv lungesykdom” → predikert indikasjon «Obstruktiv lungesykdom (obstructive lung disease)» (L5)</span>
 
 Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZVJnYzZaVXJHM0xVMG12UE9HR0lzb1BTZ0Z3YUxCb1p4UU5MUVEzMzdneE96WW9HRkxlMDV1SVZ3MHVjdi1SZWFsVUpsc3FoV0lOSEVqTjBITHhyc2x6UTVMcUlEb0cwU3dERmlxdmgycXd6WUdncElvMmtmYXpmQTBSeVRDZVZRUnZqZmpRQ2tRbklDYnhvRXJoQXVDT19iVS0yR2ZzTl9PZXlmZk01NU0xMVdELTlRaHJ3RHdhYXN6MkxzajB1QlFyeldKd29QWE1kc0xsYnlQb0dEN0Vj?oc=5)
+
+---
+
+### [Ny plakat: Når skal man sette adrenalin ved anafylaksi?](https://news.google.com/rss/articles/CBMigAFBVV95cUxPNHhCajVGSTdBWHhZdzZQdDhrNDk5NzgxMVUtZjdudHVqMnhlRW0tWlJReTIzejhIbXlPOVMtNlNfd1d5RTQxQUI4UEFUWTBfNl9uWEpCYm5PT0liZ1ozaHVVMlJ4RWNsZE9UM1A1OTV6X2U1dWZqU21HNkZGbjRtdA?oc=5)
+
+2026-11-30 <span class="news-indication-tag">Anafylaksi</span>
+
+<span class="news-basis">Sammenheng: “Anafylaksi” → opprinnelig indikasjon</span>
+
+Kilde: [Sykepleien](https://news.google.com/rss/articles/CBMigAFBVV95cUxPNHhCajVGSTdBWHhZdzZQdDhrNDk5NzgxMVUtZjdudHVqMnhlRW0tWlJReTIzejhIbXlPOVMtNlNfd1d5RTQxQUI4UEFUWTBfNl9uWEpCYm5PT0liZ1ozaHVVMlJ4RWNsZE9UM1A1OTV6X2U1dWZqU21HNkZGbjRtdA?oc=5)
 
 ---
 

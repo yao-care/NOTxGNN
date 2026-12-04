@@ -1,4 +1,28 @@
 {
+  "/drugs/aprepitant/": [
+    {
+      "url": "/news/aprepitant/",
+      "title": "Nyheter om Aprepitant",
+      "count": 1
+    },
+    {
+      "url": "/news/leprosy/",
+      "title": "Nyheter om spedalskhet (leprosy)",
+      "count": 1
+    }
+  ],
+  "/drugs/benralizumab/": [
+    {
+      "url": "/news/benralizumab/",
+      "title": "Nyheter om Benralizumab",
+      "count": 1
+    },
+    {
+      "url": "/news/dermatitis/",
+      "title": "Nyheter om Dermatitt (dermatitis)",
+      "count": 1
+    }
+  ],
   "/drugs/brodalumab/": [
     {
       "url": "/news/brodalumab/",
@@ -9,6 +33,18 @@
       "url": "/news/vitamin-deficiency-disorder/",
       "title": "Nyheter om vitaminmangel (vitamin deficiency disorder)",
       "count": 1
+    }
+  ],
+  "/drugs/bupropion/": [
+    {
+      "url": "/news/bupropion/",
+      "title": "Nyheter om Bupropion",
+      "count": 9
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
+      "count": 9
     }
   ],
   "/drugs/cilastatin/": [
@@ -27,71 +63,83 @@
     {
       "url": "/news/clofarabine/",
       "title": "Nyheter om Clofarabine",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/cytarabine/": [
     {
       "url": "/news/cytarabine/",
       "title": "Nyheter om Cytarabine",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/dasatinib/": [
     {
       "url": "/news/dasatinib/",
       "title": "Nyheter om Dasatinib",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/daunorubicin/": [
     {
       "url": "/news/daunorubicin/",
       "title": "Nyheter om Daunorubicin",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/docetaxel/": [
     {
       "url": "/news/docetaxel/",
       "title": "Nyheter om Docetaxel",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/doxorubicin/": [
     {
       "url": "/news/doxorubicin/",
       "title": "Nyheter om Doxorubicin",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
+      "count": 2
+    }
+  ],
+  "/drugs/dupilumab/": [
+    {
+      "url": "/news/dupilumab/",
+      "title": "Nyheter om Dupilumab",
+      "count": 1
+    },
+    {
+      "url": "/news/dermatitis/",
+      "title": "Nyheter om Dermatitt (dermatitis)",
       "count": 1
     }
   ],
@@ -111,23 +159,40 @@
     {
       "url": "/news/epinephrine/",
       "title": "Nyheter om Epinephrine",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/obstructive-lung-disease/",
       "title": "Nyheter om Obstruktiv lungesykdom (obstructive lung disease)",
       "count": 2
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "Nyheter om Anafylaksi (anaphylaxis)",
+      "count": 1
     }
   ],
   "/drugs/everolimus/": [
     {
       "url": "/news/everolimus/",
       "title": "Nyheter om Everolimus",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
+      "count": 2
+    }
+  ],
+  "/drugs/fosaprepitant/": [
+    {
+      "url": "/news/fosaprepitant/",
+      "title": "Nyheter om Fosaprepitant",
+      "count": 1
+    },
+    {
+      "url": "/news/leprosy/",
+      "title": "Nyheter om spedalskhet (leprosy)",
       "count": 1
     }
   ],
@@ -135,24 +200,24 @@
     {
       "url": "/news/idelalisib/",
       "title": "Nyheter om Idelalisib",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/imatinib/": [
     {
       "url": "/news/imatinib/",
       "title": "Nyheter om Imatinib",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/imipenem/": [
@@ -171,35 +236,64 @@
     {
       "url": "/news/indacaterol/",
       "title": "Nyheter om Indacaterol",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/obstructive-lung-disease/",
       "title": "Nyheter om Obstruktiv lungesykdom (obstructive lung disease)",
       "count": 2
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "Nyheter om Anafylaksi (anaphylaxis)",
+      "count": 1
     }
   ],
   "/drugs/lenalidomide/": [
     {
       "url": "/news/lenalidomide/",
       "title": "Nyheter om Lenalidomide",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/lenvatinib/": [
     {
       "url": "/news/lenvatinib/",
       "title": "Nyheter om Lenvatinib",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
+      "count": 2
+    }
+  ],
+  "/drugs/lonafarnib/": [
+    {
+      "url": "/news/lonafarnib/",
+      "title": "Nyheter om Lonafarnib",
+      "count": 1
+    },
+    {
+      "url": "/news/leprosy/",
+      "title": "Nyheter om spedalskhet (leprosy)",
+      "count": 1
+    }
+  ],
+  "/drugs/lumacaftor/": [
+    {
+      "url": "/news/lumacaftor/",
+      "title": "Nyheter om Lumacaftor",
+      "count": 1
+    },
+    {
+      "url": "/news/leprosy/",
+      "title": "Nyheter om spedalskhet (leprosy)",
       "count": 1
     }
   ],
@@ -219,23 +313,47 @@
     {
       "url": "/news/mercaptopurine/",
       "title": "Nyheter om Mercaptopurine",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
-      "count": 1
+      "count": 2
+    }
+  ],
+  "/drugs/methylphenidate/": [
+    {
+      "url": "/news/methylphenidate/",
+      "title": "Nyheter om Methylphenidate",
+      "count": 9
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
+      "count": 9
     }
   ],
   "/drugs/ofatumumab/": [
     {
       "url": "/news/ofatumumab/",
       "title": "Nyheter om Ofatumumab",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
+      "count": 2
+    }
+  ],
+  "/drugs/omalizumab/": [
+    {
+      "url": "/news/omalizumab/",
+      "title": "Nyheter om Omalizumab",
+      "count": 1
+    },
+    {
+      "url": "/news/dermatitis/",
+      "title": "Nyheter om Dermatitt (dermatitis)",
       "count": 1
     }
   ],
@@ -243,35 +361,71 @@
     {
       "url": "/news/panobinostat/",
       "title": "Nyheter om Panobinostat",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/pazopanib/": [
     {
       "url": "/news/pazopanib/",
       "title": "Nyheter om Pazopanib",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/pegaspargase/": [
     {
       "url": "/news/pegaspargase/",
       "title": "Nyheter om Pegaspargase",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
+      "count": 2
+    }
+  ],
+  "/drugs/pitolisant/": [
+    {
+      "url": "/news/pitolisant/",
+      "title": "Nyheter om Pitolisant",
+      "count": 9
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
+      "count": 9
+    }
+  ],
+  "/drugs/prasugrel/": [
+    {
+      "url": "/news/prasugrel/",
+      "title": "Nyheter om Prasugrel",
+      "count": 1
+    },
+    {
+      "url": "/news/leprosy/",
+      "title": "Nyheter om spedalskhet (leprosy)",
+      "count": 1
+    }
+  ],
+  "/drugs/pretomanid/": [
+    {
+      "url": "/news/pretomanid/",
+      "title": "Nyheter om Pretomanid",
+      "count": 1
+    },
+    {
+      "url": "/news/leprosy/",
+      "title": "Nyheter om spedalskhet (leprosy)",
       "count": 1
     }
   ],
@@ -287,15 +441,39 @@
       "count": 6
     }
   ],
+  "/drugs/regadenoson/": [
+    {
+      "url": "/news/regadenoson/",
+      "title": "Nyheter om Regadenoson",
+      "count": 1
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "Nyheter om Anafylaksi (anaphylaxis)",
+      "count": 1
+    }
+  ],
   "/drugs/regorafenib/": [
     {
       "url": "/news/regorafenib/",
       "title": "Nyheter om Regorafenib",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
+      "count": 2
+    }
+  ],
+  "/drugs/risankizumab/": [
+    {
+      "url": "/news/risankizumab/",
+      "title": "Nyheter om Risankizumab",
+      "count": 1
+    },
+    {
+      "url": "/news/dermatitis/",
+      "title": "Nyheter om Dermatitt (dermatitis)",
       "count": 1
     }
   ],
@@ -311,6 +489,18 @@
       "count": 1
     }
   ],
+  "/drugs/rotigotine/": [
+    {
+      "url": "/news/rotigotine/",
+      "title": "Nyheter om Rotigotine",
+      "count": 9
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
+      "count": 9
+    }
+  ],
   "/drugs/safinamide/": [
     {
       "url": "/news/safinamide/",
@@ -323,15 +513,51 @@
       "count": 6
     }
   ],
+  "/drugs/solriamfetol/": [
+    {
+      "url": "/news/solriamfetol/",
+      "title": "Nyheter om Solriamfetol",
+      "count": 9
+    },
+    {
+      "url": "/news/attention-deficit-hyperactivity-disorder/",
+      "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
+      "count": 9
+    }
+  ],
   "/drugs/sunitinib/": [
     {
       "url": "/news/sunitinib/",
       "title": "Nyheter om Sunitinib",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
+      "count": 2
+    }
+  ],
+  "/drugs/tacrolimus/": [
+    {
+      "url": "/news/tacrolimus/",
+      "title": "Nyheter om Tacrolimus",
+      "count": 1
+    },
+    {
+      "url": "/news/dermatitis/",
+      "title": "Nyheter om Dermatitt (dermatitis)",
+      "count": 1
+    }
+  ],
+  "/drugs/tezacaftor/": [
+    {
+      "url": "/news/tezacaftor/",
+      "title": "Nyheter om Tezacaftor",
+      "count": 1
+    },
+    {
+      "url": "/news/leprosy/",
+      "title": "Nyheter om spedalskhet (leprosy)",
       "count": 1
     }
   ],
@@ -347,16 +573,28 @@
       "count": 6
     }
   ],
+  "/drugs/ustekinumab/": [
+    {
+      "url": "/news/ustekinumab/",
+      "title": "Nyheter om Ustekinumab",
+      "count": 1
+    },
+    {
+      "url": "/news/dermatitis/",
+      "title": "Nyheter om Dermatitt (dermatitis)",
+      "count": 1
+    }
+  ],
   "/drugs/vandetanib/": [
     {
       "url": "/news/vandetanib/",
       "title": "Nyheter om Vandetanib",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
-      "count": 1
+      "count": 2
     }
   ]
 }
