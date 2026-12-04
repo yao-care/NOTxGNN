@@ -1,16 +1,100 @@
 ---
-layout: id_redirect
-permalink: /news/dasatinib/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Nyheter om Dasatinib"
+parent: Helsenyheter
 nav_exclude: true
+description: "Helsenyheter om Dasatinib. 9 predikerte indikasjoner."
+permalink: /news/dasatinib/
+last_modified_at: 2026-12-04
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/dasatinib/">
-<meta http-equiv="refresh" content="0; url=/drugs/dasatinib/">
-<script>location="/drugs/dasatinib/"</script>
-<a href="/drugs/dasatinib/">/drugs/dasatinib/</a>
-</html>
+
+# Nyheter om Dasatinib
+
+[← Tilbake til nyhetsoversikten]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Hvilke nyheter finnes om Dasatinib?">
+<strong>Dasatinib</strong> har for tiden <strong>1 nyhetssaker</strong> og 9 predikerte indikasjoner.
+</p>
+
+<div class="key-takeaway">
+Denne siden kombinerer de AI-predikerte indikasjonene for Dasatinib med de siste helsenyhetene. Indikasjoner merket med oransje har vært omtalt i nyhetene nylig.
+</div>
+
+<div class="drug-info-card">
+<strong>Legemiddelinformasjon</strong>
+<ul>
+<li><strong>Evidensnivå</strong>: L2</li>
+<li><strong>Predikerte indikasjoner (9)</strong>:<ul>
+<li>Ewing-sarkom (Ewing sarcoma)</li>
+<li>Liposarkom (liposarcoma)</li>
+<li>Gingival fibromatose (fibromatosis, gingival)</li>
+<li>dermatofibrosarcoma protuberans</li>
+<li>ovarian myxoid liposarcoma</li>
+<li>ganglioneuroblastoma (disease)</li>
+<li>vertebral anomalies and variable endocrine and T-cell dysfunction</li>
+<li>inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia</li>
+<li>hamartoma of lung</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/dasatinib/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
+</div>
+
+## Relaterte nyheter (1)
+
+### [Å avkode immunforsvarets aldring åpner nye veier i kampen mot kreft.](https://news.google.com/rss/articles/CBMihAFBVV95cUxOZFMzNXhBZUNPRVR1Qzh4c2hWVmZobU5JOXM4dVRGMTlTdVlkaDBHUlZuak1UcE9HdkFfd0hjR2NsTTBDdUNxd1pWdVlWVDVCZ25mX0dHV0xyVzRXY0N3VHJ1dk5nRVB6UndaUnFzc0tISjJFTHFvWlVzQ0FwdjIyOFdRVk8?oc=5)
+
+2026-11-27 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Ewing-sarkom (Ewing sarcoma)» (L2)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxOZFMzNXhBZUNPRVR1Qzh4c2hWVmZobU5JOXM4dVRGMTlTdVlkaDBHUlZuak1UcE9HdkFfd0hjR2NsTTBDdUNxd1pWdVlWVDVCZ25mX0dHV0xyVzRXY0N3VHJ1dk5nRVB6UndaUnFzc0tISjJFTHFvWlVzQ0FwdjIyOFdRVk8?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Ansvarsfraskrivelse</strong>: Nyhetene på denne siden samles inn automatisk og er kun ment som forskningsreferanse; de utgjør ikke medisinsk rådgivning.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

@@ -1,16 +1,99 @@
 ---
-layout: id_redirect
-permalink: /news/doxorubicin/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Nyheter om Doxorubicin"
+parent: Helsenyheter
 nav_exclude: true
+description: "Helsenyheter om Doxorubicin. 8 predikerte indikasjoner."
+permalink: /news/doxorubicin/
+last_modified_at: 2026-12-04
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/doxorubicin/">
-<meta http-equiv="refresh" content="0; url=/drugs/doxorubicin/">
-<script>location="/drugs/doxorubicin/"</script>
-<a href="/drugs/doxorubicin/">/drugs/doxorubicin/</a>
-</html>
+
+# Nyheter om Doxorubicin
+
+[← Tilbake til nyhetsoversikten]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Hvilke nyheter finnes om Doxorubicin?">
+<strong>Doxorubicin</strong> har for tiden <strong>1 nyhetssaker</strong> og 8 predikerte indikasjoner.
+</p>
+
+<div class="key-takeaway">
+Denne siden kombinerer de AI-predikerte indikasjonene for Doxorubicin med de siste helsenyhetene. Indikasjoner merket med oransje har vært omtalt i nyhetene nylig.
+</div>
+
+<div class="drug-info-card">
+<strong>Legemiddelinformasjon</strong>
+<ul>
+<li><strong>Evidensnivå</strong>: L1</li>
+<li><strong>Predikerte indikasjoner (8)</strong>:<ul>
+<li>Ewing-sarkom (Ewing sarcoma)</li>
+<li>well-differentiated fetal adenocarcinoma of the lung</li>
+<li>primary pulmonary lymphoma</li>
+<li>Lungeblastom (pulmonary blastoma)</li>
+<li>monocytic leukemia</li>
+<li>botryoid-type embryonal rhabdomyosarcoma of the vagina</li>
+<li>parameningeal embryonal rabdomyosarkom (parameningeal embryonal rhabdomyosarcoma)</li>
+<li>rhabdomyosarcoma (disease)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/doxorubicin/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
+</div>
+
+## Relaterte nyheter (1)
+
+### [Å avkode immunforsvarets aldring åpner nye veier i kampen mot kreft.](https://news.google.com/rss/articles/CBMihAFBVV95cUxOZFMzNXhBZUNPRVR1Qzh4c2hWVmZobU5JOXM4dVRGMTlTdVlkaDBHUlZuak1UcE9HdkFfd0hjR2NsTTBDdUNxd1pWdVlWVDVCZ25mX0dHV0xyVzRXY0N3VHJ1dk5nRVB6UndaUnFzc0tISjJFTHFvWlVzQ0FwdjIyOFdRVk8?oc=5)
+
+2026-11-27 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Ewing-sarkom (Ewing sarcoma)» (L1)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxOZFMzNXhBZUNPRVR1Qzh4c2hWVmZobU5JOXM4dVRGMTlTdVlkaDBHUlZuak1UcE9HdkFfd0hjR2NsTTBDdUNxd1pWdVlWVDVCZ25mX0dHV0xyVzRXY0N3VHJ1dk5nRVB6UndaUnFzc0tISjJFTHFvWlVzQ0FwdjIyOFdRVk8?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Ansvarsfraskrivelse</strong>: Nyhetene på denne siden samles inn automatisk og er kun ment som forskningsreferanse; de utgjør ikke medisinsk rådgivning.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

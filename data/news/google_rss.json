@@ -1,8 +1,18 @@
 {
-  "fetched_at": "2026-12-02T23:59:10.206759+00:00",
+  "fetched_at": "2026-12-04T00:02:04.439357+00:00",
   "source": "Google News Health RSS",
-  "count": 24,
+  "count": 19,
   "articles": [
+    {
+      "id": "6312b5317c13",
+      "title": "Beslutningsforum får flere legemidler tilbake med ny pris - MEDWATCH.no",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE84dlpScy0yMGF0NTBZRjVQOHlucWpTRC1BOEtteUVobHhHV1lxY0VGNFJNdUowc1dTUnpkZHNheWZNcVQ2T25qbFFSVnpYQ3pvQkI2bllPZDNQQUtEc3NWdF8wNWk2eGVmNW05WUxoX1RnUmtvRnc?oc=5",
+      "published": "2026-12-03T09:17:26+00:00",
+      "source": {
+        "name": "MEDWATCH.no",
+        "url": "https://medwatch.no"
+      }
+    },
     {
       "id": "c39dd6ee39f8",
       "title": "Digital portal for meir rettferdig tilgang til legemiddel - Helse Bergen",
@@ -11,16 +21,6 @@
       "source": {
         "name": "Helse Bergen",
         "url": "https://www.helse-bergen.no"
-      }
-    },
-    {
-      "id": "9f3e0c69afd7",
-      "title": "(+) Disse 14 metodene skal vurderes av Beslutningsforum i årets siste møte - Dagens Medisin",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYlJuVVZoMEZXX3ZsVkJSWTlmV21oZENsY29UVXI2R3lmQmxTYnV5d0dKZWg4Y1dLWkFVUmRadlJXVEhkUHNsQ195TWdnNnJfR3E5cGJkR3lCQ3hpN0s2NXNrMjhZcEFVZnpTeWlscEp4OG9RX2VuanNNd24yU29EY0Q4TTVubExjTzlpaXF3bGtTNXRvNnpTQ0dYREtCR3Y2TkNwQ0VZWkVLOFpIRFY0S2FoS2JuQm9hNTVyLXFjbkpwcTZOc1JnVHc2dmhHZEtMSllHNUJMU3VCRXVXQ2tWdw?oc=5",
-      "published": "2026-12-02T02:55:00+00:00",
-      "source": {
-        "name": "Dagens Medisin",
-        "url": "https://www.dagensmedisin.no"
       }
     },
     {
@@ -34,13 +34,23 @@
       }
     },
     {
-      "id": "29d9d790befa",
-      "title": "Legion Health henter 17 millioner dollar i Series A-finansiering for å teste AI-fornyelse av resepter - Unite.AI",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQndidDNxOWNEX2RvZlR2eGkyZ2ZLM0RXLW4wdjVXdEg1Y1UtNFRadXhKOGJDRkFwamxMOHQzWVVFM0IzTGxkNE1YaGRCR2FHLWdES1NaTmZMZll5amZDeHJPVTFVZGw2ZnNQeXlNeTBxYUhoeWFIMVZ6b1NNQ1Q1blBrM0VTYVZlcmxQc19QSklTR3VydXlZ?oc=5",
-      "published": "2026-12-02T17:40:03+00:00",
+      "id": "05073e8c2afd",
+      "title": "Ny USA-seier for Novo Nordisk - Finansavisen",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWnc0bFRyVHlNZmxsd3JCV1ZhdjVacGRxVGZucnFINDhoNy1ka21tLWFIOEJYYXZBVU9DakpxQW1CcC1RdkUzYjlSNFVaZ3NaM1lmREJhMl8zNzRsT2Jod2VSSDJyRHo2eFgtTDhfbFFNTm9nNXlfTjFOanBkcmllQnNtaDVNX2M0Smc?oc=5",
+      "published": "2026-12-03T06:30:51+00:00",
       "source": {
-        "name": "Unite.AI",
-        "url": "https://www.unite.ai"
+        "name": "Finansavisen",
+        "url": "https://www.finansavisen.no"
+      }
+    },
+    {
+      "id": "9f3e0c69afd7",
+      "title": "(+) Disse 14 metodene skal vurderes av Beslutningsforum i årets siste møte - Dagens Medisin",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYlJuVVZoMEZXX3ZsVkJSWTlmV21oZENsY29UVXI2R3lmQmxTYnV5d0dKZWg4Y1dLWkFVUmRadlJXVEhkUHNsQ195TWdnNnJfR3E5cGJkR3lCQ3hpN0s2NXNrMjhZcEFVZnpTeWlscEp4OG9RX2VuanNNd24yU29EY0Q4TTVubExjTzlpaXF3bGtTNXRvNnpTQ0dYREtCR3Y2TkNwQ0VZWkVLOFpIRFY0S2FoS2JuQm9hNTVyLXFjbkpwcTZOc1JnVHc2dmhHZEtMSllHNUJMU3VCRXVXQ2tWdw?oc=5",
+      "published": "2026-12-02T02:55:00+00:00",
+      "source": {
+        "name": "Dagens Medisin",
+        "url": "https://www.dagensmedisin.no"
       }
     },
     {
@@ -51,16 +61,6 @@
       "source": {
         "name": "Firdaposten",
         "url": "https://www.firdaposten.no"
-      }
-    },
-    {
-      "id": "617ca18d0f4d",
-      "title": "Helsedirektoratet bekymret for unges bruk av smertestillende - Nettavisen",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdUtXc2d5UXlLdkt5YXlNZjdCZkVlb1NxN0hOWEtvNkpCU3JYVzNkUnk3ZWxOX2RiWXN2clRSeEJtX0ZkZW04WlJ1cl9XLVVYZ3FSV2FIRGp5bXdocnNlZHFFLS1qNmZFLVVDbWhPT2JQek5XMUptWUZJeXg3NFZNQUNDQ2dmenhIS0Uxd3NkaTUycWdtU2R2WThWajExU3ktWnpYMzVhYk1LWVYyYlE?oc=5",
-      "published": "2026-12-01T08:20:11+00:00",
-      "source": {
-        "name": "Nettavisen",
-        "url": "https://www.nettavisen.no"
       }
     },
     {
@@ -124,16 +124,6 @@
       }
     },
     {
-      "id": "25180b752ec4",
-      "title": "Meld. St. 21 (2024–2025) - Regjeringen.no",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRk9GVDc2Tl9jRnBSS0tFNjgzVVJWdzZyTEstck45M05wUEVnUk5hYnA2MnpWS0JRQmxsMGl2RUx1ejRjeWI1X09IaWdiZjBQZUNiOE52NWJDQThCQjdjU182Sl9reFNYYkdyMFVPNnQxSHRmb1RkQTNudzR6eUJsYlRKSl8?oc=5",
-      "published": "2025-04-10T12:27:34+00:00",
-      "source": {
-        "name": "Regjeringen.no",
-        "url": "https://www.regjeringen.no"
-      }
-    },
-    {
       "id": "9a816f56a278",
       "title": "– En pille med samme helsegevinst som trening, ville vært verdens mest solgte legemiddel - Rådet for psykisk helse",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZjkwcGZUTVRwWk15Yms3VHNEOWNjaHAzank5d0xhc3VSSkViN2RBNDZGZDBXMTdIQ1ZIWGE1WC0ycjgwREpnNHFVNlRyRV9ia2VPX0lFdGhkaFQ1RDZqY2V5TzlQMXNxbXRpZGdKUGRneXFCQUVyaXRpNkFKaFFrWTJ5ZDBjeU9JSzJ0aXBQVGZyY3BxNFRONmtCdS1PVnZtRlFv?oc=5",
@@ -164,13 +154,13 @@
       }
     },
     {
-      "id": "437d2961d030",
-      "title": "Legemiddelområdet - KS",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1CcDBsMDlwVmVvUGpEM25ZdHBUVU9LUXd2d0tfNkFISURKTmNKUjRUbGVrUUFSQ0NHYWk1TW41cnk4S0pzTF9NTUdOejVZbUY3UnZkUjlhcE9RTnJJeDd4M0pOZDZ1Z0JMNlJVQkZlX1FfajR6RFlhbWxB?oc=5",
-      "published": "2022-03-24T07:00:00+00:00",
+      "id": "a305842cda9e",
+      "title": "Meld. St. 28 (2014–2015) - Regjeringen.no",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZVRfS3c1TDkyNEFXWmVJUUFUX2Y0dXY0QzdJSTViUEJiYTlyODAtbEZnZkNYakFSTTRDWmtiNml0OU51SFVWNEZVU3lpNFZ0VWVFMVZsVVhqcWlDZ3QtNnhSRWFQVG1PMkZ1RGhheVI1bGtFN1VhbEVFY3hBXzNERW9meXU?oc=5",
+      "published": "2015-06-15T16:17:39+00:00",
       "source": {
-        "name": "KS",
-        "url": "https://www.ks.no"
+        "name": "Regjeringen.no",
+        "url": "https://www.regjeringen.no"
       }
     },
     {
@@ -194,36 +184,6 @@
       }
     },
     {
-      "id": "61ab98edf322",
-      "title": "Én av to over 70 år bruker kolesterolsenkende legemidler - Folkehelseinstituttet - FHI",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMjRyd3R6VHN5R2t0V2NzNkJZeVl0OGN4YUpvVzlPMkFkZ0F0aGY3R21oSHdQc2JYOTlhSy12aUt4cmd2ZVN6UVJCemY0YWR5UjRhYVNzRDlKaDRQOWxESE9YSFcwTmF0X2NWXzhpRW83alExU3VvOS1IT3dldHo1RU9lQy1vTDdKaWhyMVNkbHZRWEE?oc=5",
-      "published": "2026-03-03T08:00:00+00:00",
-      "source": {
-        "name": "Folkehelseinstituttet - FHI",
-        "url": "https://www.fhi.no"
-      }
-    },
-    {
-      "id": "a305842cda9e",
-      "title": "Meld. St. 28 (2014–2015) - Regjeringen.no",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZVRfS3c1TDkyNEFXWmVJUUFUX2Y0dXY0QzdJSTViUEJiYTlyODAtbEZnZkNYakFSTTRDWmtiNml0OU51SFVWNEZVU3lpNFZ0VWVFMVZsVVhqcWlDZ3QtNnhSRWFQVG1PMkZ1RGhheVI1bGtFN1VhbEVFY3hBXzNERW9meXU?oc=5",
-      "published": "2015-06-15T16:17:39+00:00",
-      "source": {
-        "name": "Regjeringen.no",
-        "url": "https://www.regjeringen.no"
-      }
-    },
-    {
-      "id": "cabe2008cfb4",
-      "title": "Meld. St. 28 (2014–2015) - Regjeringen.no",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcjEyX1huWDJkMzBnV1ZKa1g2dkFLbk5qUXF5enZjQmtEV3BvbjJoOTdTNzkxMy00a3k1Y1dkQ0s2STRFVFJmRm0tZFY5NE1qYVBIejdfd3VfTGZxQ0dGZkhtNEt1VVNZU2xySXZiWGIxV0czR0dNaEFjVENyYnJZekZhZy0?oc=5",
-      "published": "2015-06-17T17:27:26+00:00",
-      "source": {
-        "name": "Regjeringen.no",
-        "url": "https://www.regjeringen.no"
-      }
-    },
-    {
       "id": "e63d1f984466",
       "title": "Forskrivning av avhengighetsskapende legemidler til eldre (avsluttet) - UiO Det medisinske fakultet",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeExnWDdNZU1nNUVZaU51d21vcVpoaFQ4NFJnWUVGNFVpNm9PdmVobzRxVUNZSTVRbUktMDhtYnVzcHRISFlzampRd1phSlV0amhJcVlFbmJneHFMVjVIZ3MxSjIyYi1NOVUwaGxsN05MaWxicEU4NllVc0FnZEFEdzItejVpNFF0bU9FREZydWhjQTg?oc=5",
@@ -231,16 +191,6 @@
       "source": {
         "name": "UiO Det medisinske fakultet",
         "url": "https://www.med.uio.no"
-      }
-    },
-    {
-      "id": "e14634d5ee7c",
-      "title": "Skapte revolusjon: Denne pillen kan gi et lengre og bedre liv - Nettavisen",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOTjlsc3lGNFNobmlMdk5oZS1EeVhHQS1VcGdidnN1YThZbE1qVi1hRW0yTG55djhpOW5NX3BYRUJiUi1MeFZyOUprVW9HRmx0NmU3dm93d3F6Mmtubmk0Nks4TndiOGxQWmJDckRTdGpRQ3BrUVVjei12dlFFVDAxVnV6QVA4QTVBTFloZ2lzWHRjaHJEYkdVekE0eUttSV80QVdxOXpRdkdwUExicEZ4WEpRbkZWZEtENzRyRXFmaTRxY2Y2NHdYNjR0ZU1WZw?oc=5",
-      "published": "2026-08-22T07:00:00+00:00",
-      "source": {
-        "name": "Nettavisen",
-        "url": "https://www.nettavisen.no"
       }
     }
   ]

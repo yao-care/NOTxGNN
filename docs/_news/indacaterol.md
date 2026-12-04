@@ -1,16 +1,111 @@
 ---
-layout: id_redirect
-permalink: /news/indacaterol/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Nyheter om Indacaterol"
+parent: Helsenyheter
 nav_exclude: true
+description: "Helsenyheter om Indacaterol. 10 predikerte indikasjoner."
+permalink: /news/indacaterol/
+last_modified_at: 2026-12-04
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/indacaterol/">
-<meta http-equiv="refresh" content="0; url=/drugs/indacaterol/">
-<script>location="/drugs/indacaterol/"</script>
-<a href="/drugs/indacaterol/">/drugs/indacaterol/</a>
-</html>
+
+# Nyheter om Indacaterol
+
+[← Tilbake til nyhetsoversikten]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Hvilke nyheter finnes om Indacaterol?">
+<strong>Indacaterol</strong> har for tiden <strong>2 nyhetssaker</strong> og 10 predikerte indikasjoner.
+</p>
+
+<div class="key-takeaway">
+Denne siden kombinerer de AI-predikerte indikasjonene for Indacaterol med de siste helsenyhetene. Indikasjoner merket med oransje har vært omtalt i nyhetene nylig.
+</div>
+
+<div class="drug-info-card">
+<strong>Legemiddelinformasjon</strong>
+<ul>
+<li><strong>Evidensnivå</strong>: L5</li>
+<li><strong>Predikerte indikasjoner (10)</strong>:<ul>
+<li>Nefrogent syndrom med uhensiktsmessig antidiurese (nephrogenic syndrome of inappropriate antidiuresis)</li>
+<li>hodepinelidelse (headache disorder)</li>
+<li>trigeminal autonomic cephalalgia</li>
+<li>paratenonitis</li>
+<li>calcific tendinitis</li>
+<li>Hypertrikose (hypertrichosis (disease))</li>
+<li>bronchial disease</li>
+<li>myositis</li>
+<li>Anafylaksi (anaphylaxis)</li>
+<li>Ambras type hypertrichosis universalis congenita</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/indacaterol/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
+</div>
+
+## Relaterte nyheter (2)
+
+### [Farlige komplikasjoner for personer med kronisk obstruktiv lungesykdom.](https://news.google.com/rss/articles/CBMimAFBVV95cUxPbnhBU3NnUEJPX1pSRGprZDY2cDBfOE1YSXYxUm9zTm10dzJ1QkstNEVlNkJtMkxRLUNvbEZpWi01ZnY5dmtxU0ZrVXJuRGxhdTdCQXMzNzBRM29XYmFXLWR0NzI3SFpTWmlEWTg5LU4xcVFYd2xUYUgzeWw5YmVCa3JYUkpzMHBIdzJuZzctNDExUkI0UnM2Yg?oc=5)
+
+2026-12-01 <span class="news-indication-tag">Obstruktiv lungesykdom</span>
+
+<span class="news-basis">Sammenheng: “Obstruktiv lungesykdom” → opprinnelig indikasjon</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxPbnhBU3NnUEJPX1pSRGprZDY2cDBfOE1YSXYxUm9zTm10dzJ1QkstNEVlNkJtMkxRLUNvbEZpWi01ZnY5dmtxU0ZrVXJuRGxhdTdCQXMzNzBRM29XYmFXLWR0NzI3SFpTWmlEWTg5LU4xcVFYd2xUYUgzeWw5YmVCa3JYUkpzMHBIdzJuZzctNDExUkI0UnM2Yg?oc=5)
+
+---
+
+### [UIT-studenter publiserer en AI-modell som støtter screening for kronisk obstruktiv lungesykdom (KOLS) med 92,2 % nøyaktighet i et SCIE Q1-tidsskrift.](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZVJnYzZaVXJHM0xVMG12UE9HR0lzb1BTZ0Z3YUxCb1p4UU5MUVEzMzdneE96WW9HRkxlMDV1SVZ3MHVjdi1SZWFsVUpsc3FoV0lOSEVqTjBITHhyc2x6UTVMcUlEb0cwU3dERmlxdmgycXd6WUdncElvMmtmYXpmQTBSeVRDZVZRUnZqZmpRQ2tRbklDYnhvRXJoQXVDT19iVS0yR2ZzTl9PZXlmZk01NU0xMVdELTlRaHJ3RHdhYXN6MkxzajB1QlFyeldKd29QWE1kc0xsYnlQb0dEN0Vj?oc=5)
+
+2026-11-30 <span class="news-indication-tag">Obstruktiv lungesykdom</span>
+
+<span class="news-basis">Sammenheng: “Obstruktiv lungesykdom” → opprinnelig indikasjon</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZVJnYzZaVXJHM0xVMG12UE9HR0lzb1BTZ0Z3YUxCb1p4UU5MUVEzMzdneE96WW9HRkxlMDV1SVZ3MHVjdi1SZWFsVUpsc3FoV0lOSEVqTjBITHhyc2x6UTVMcUlEb0cwU3dERmlxdmgycXd6WUdncElvMmtmYXpmQTBSeVRDZVZRUnZqZmpRQ2tRbklDYnhvRXJoQXVDT19iVS0yR2ZzTl9PZXlmZk01NU0xMVdELTlRaHJ3RHdhYXN6MkxzajB1QlFyeldKd29QWE1kc0xsYnlQb0dEN0Vj?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Ansvarsfraskrivelse</strong>: Nyhetene på denne siden samles inn automatisk og er kun ment som forskningsreferanse; de utgjør ikke medisinsk rådgivning.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

@@ -23,6 +23,138 @@
       "count": 1
     }
   ],
+  "/drugs/clofarabine/": [
+    {
+      "url": "/news/clofarabine/",
+      "title": "Nyheter om Clofarabine",
+      "count": 1
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nyheter om kreft (cancer)",
+      "count": 1
+    }
+  ],
+  "/drugs/cytarabine/": [
+    {
+      "url": "/news/cytarabine/",
+      "title": "Nyheter om Cytarabine",
+      "count": 1
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nyheter om kreft (cancer)",
+      "count": 1
+    }
+  ],
+  "/drugs/dasatinib/": [
+    {
+      "url": "/news/dasatinib/",
+      "title": "Nyheter om Dasatinib",
+      "count": 1
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nyheter om kreft (cancer)",
+      "count": 1
+    }
+  ],
+  "/drugs/daunorubicin/": [
+    {
+      "url": "/news/daunorubicin/",
+      "title": "Nyheter om Daunorubicin",
+      "count": 1
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nyheter om kreft (cancer)",
+      "count": 1
+    }
+  ],
+  "/drugs/docetaxel/": [
+    {
+      "url": "/news/docetaxel/",
+      "title": "Nyheter om Docetaxel",
+      "count": 1
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nyheter om kreft (cancer)",
+      "count": 1
+    }
+  ],
+  "/drugs/doxorubicin/": [
+    {
+      "url": "/news/doxorubicin/",
+      "title": "Nyheter om Doxorubicin",
+      "count": 1
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nyheter om kreft (cancer)",
+      "count": 1
+    }
+  ],
+  "/drugs/entacapone/": [
+    {
+      "url": "/news/entacapone/",
+      "title": "Nyheter om Entacapone",
+      "count": 5
+    },
+    {
+      "url": "/news/pla2g6-associated-neurodegeneration/",
+      "title": "Nyheter om PLAN (pla2g6-associated neurodegeneration)",
+      "count": 5
+    }
+  ],
+  "/drugs/epinephrine/": [
+    {
+      "url": "/news/epinephrine/",
+      "title": "Nyheter om Epinephrine",
+      "count": 2
+    },
+    {
+      "url": "/news/obstructive-lung-disease/",
+      "title": "Nyheter om Obstruktiv lungesykdom (obstructive lung disease)",
+      "count": 2
+    }
+  ],
+  "/drugs/everolimus/": [
+    {
+      "url": "/news/everolimus/",
+      "title": "Nyheter om Everolimus",
+      "count": 1
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nyheter om kreft (cancer)",
+      "count": 1
+    }
+  ],
+  "/drugs/idelalisib/": [
+    {
+      "url": "/news/idelalisib/",
+      "title": "Nyheter om Idelalisib",
+      "count": 1
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nyheter om kreft (cancer)",
+      "count": 1
+    }
+  ],
+  "/drugs/imatinib/": [
+    {
+      "url": "/news/imatinib/",
+      "title": "Nyheter om Imatinib",
+      "count": 1
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nyheter om kreft (cancer)",
+      "count": 1
+    }
+  ],
   "/drugs/imipenem/": [
     {
       "url": "/news/imipenem/",
@@ -32,6 +164,198 @@
     {
       "url": "/news/sinusitis/",
       "title": "Nyheter om bihulebetennelse (sinusitis)",
+      "count": 1
+    }
+  ],
+  "/drugs/indacaterol/": [
+    {
+      "url": "/news/indacaterol/",
+      "title": "Nyheter om Indacaterol",
+      "count": 2
+    },
+    {
+      "url": "/news/obstructive-lung-disease/",
+      "title": "Nyheter om Obstruktiv lungesykdom (obstructive lung disease)",
+      "count": 2
+    }
+  ],
+  "/drugs/lenalidomide/": [
+    {
+      "url": "/news/lenalidomide/",
+      "title": "Nyheter om Lenalidomide",
+      "count": 1
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nyheter om kreft (cancer)",
+      "count": 1
+    }
+  ],
+  "/drugs/lenvatinib/": [
+    {
+      "url": "/news/lenvatinib/",
+      "title": "Nyheter om Lenvatinib",
+      "count": 1
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nyheter om kreft (cancer)",
+      "count": 1
+    }
+  ],
+  "/drugs/memantine/": [
+    {
+      "url": "/news/memantine/",
+      "title": "Nyheter om Memantine",
+      "count": 1
+    },
+    {
+      "url": "/news/alzheimer-disease/",
+      "title": "Nyheter om demens (alzheimer disease)",
+      "count": 1
+    }
+  ],
+  "/drugs/mercaptopurine/": [
+    {
+      "url": "/news/mercaptopurine/",
+      "title": "Nyheter om Mercaptopurine",
+      "count": 1
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nyheter om kreft (cancer)",
+      "count": 1
+    }
+  ],
+  "/drugs/ofatumumab/": [
+    {
+      "url": "/news/ofatumumab/",
+      "title": "Nyheter om Ofatumumab",
+      "count": 1
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nyheter om kreft (cancer)",
+      "count": 1
+    }
+  ],
+  "/drugs/panobinostat/": [
+    {
+      "url": "/news/panobinostat/",
+      "title": "Nyheter om Panobinostat",
+      "count": 1
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nyheter om kreft (cancer)",
+      "count": 1
+    }
+  ],
+  "/drugs/pazopanib/": [
+    {
+      "url": "/news/pazopanib/",
+      "title": "Nyheter om Pazopanib",
+      "count": 1
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nyheter om kreft (cancer)",
+      "count": 1
+    }
+  ],
+  "/drugs/pegaspargase/": [
+    {
+      "url": "/news/pegaspargase/",
+      "title": "Nyheter om Pegaspargase",
+      "count": 1
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nyheter om kreft (cancer)",
+      "count": 1
+    }
+  ],
+  "/drugs/rasagiline/": [
+    {
+      "url": "/news/rasagiline/",
+      "title": "Nyheter om Rasagiline",
+      "count": 5
+    },
+    {
+      "url": "/news/pla2g6-associated-neurodegeneration/",
+      "title": "Nyheter om PLAN (pla2g6-associated neurodegeneration)",
+      "count": 5
+    }
+  ],
+  "/drugs/regorafenib/": [
+    {
+      "url": "/news/regorafenib/",
+      "title": "Nyheter om Regorafenib",
+      "count": 1
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nyheter om kreft (cancer)",
+      "count": 1
+    }
+  ],
+  "/drugs/rivastigmine/": [
+    {
+      "url": "/news/rivastigmine/",
+      "title": "Nyheter om Rivastigmine",
+      "count": 1
+    },
+    {
+      "url": "/news/alzheimer-disease/",
+      "title": "Nyheter om demens (alzheimer disease)",
+      "count": 1
+    }
+  ],
+  "/drugs/safinamide/": [
+    {
+      "url": "/news/safinamide/",
+      "title": "Nyheter om Safinamide",
+      "count": 5
+    },
+    {
+      "url": "/news/pla2g6-associated-neurodegeneration/",
+      "title": "Nyheter om PLAN (pla2g6-associated neurodegeneration)",
+      "count": 5
+    }
+  ],
+  "/drugs/sunitinib/": [
+    {
+      "url": "/news/sunitinib/",
+      "title": "Nyheter om Sunitinib",
+      "count": 1
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nyheter om kreft (cancer)",
+      "count": 1
+    }
+  ],
+  "/drugs/tolcapone/": [
+    {
+      "url": "/news/tolcapone/",
+      "title": "Nyheter om Tolcapone",
+      "count": 5
+    },
+    {
+      "url": "/news/pla2g6-associated-neurodegeneration/",
+      "title": "Nyheter om PLAN (pla2g6-associated neurodegeneration)",
+      "count": 5
+    }
+  ],
+  "/drugs/vandetanib/": [
+    {
+      "url": "/news/vandetanib/",
+      "title": "Nyheter om Vandetanib",
+      "count": 1
+    },
+    {
+      "url": "/news/cancer/",
+      "title": "Nyheter om kreft (cancer)",
       "count": 1
     }
   ]

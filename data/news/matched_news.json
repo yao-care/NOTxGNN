@@ -1,8 +1,452 @@
 {
-  "last_updated": "2026-12-03T00:00:01.952331+00:00",
-  "total_count": 14,
-  "matched_count": 2,
+  "last_updated": "2026-12-04T00:02:52.419876+00:00",
+  "total_count": 32,
+  "matched_count": 11,
   "news": [
+    {
+      "id": "146f01d03bf6",
+      "title": "Hotell på Rådhus­plassen: – En dårlig idé for alle andre enn utbygger - Stavanger Aftenblad",
+      "published": "2026-12-03T18:33:42+00:00",
+      "summary": "Hotell på Rådhus­plassen: – En dårlig idé for alle andre enn utbygger&nbsp;&nbsp;Stavanger Aftenblad",
+      "sources": [
+        {
+          "name": "Stavanger Aftenblad",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcXFpcE9wOUI1ZjdDQUU2ZW45M0k2WUNTWFctU0FtbnkzeG9INGE2WGRFMlpVT2RENFN0R012eEwyYlFBMHZxbmFtZVFqNG9BSkFBUUNDdE9GOXc0ejlxbzNrMEwxdm9pOGRMa01qaXlyWENwdFZpZWhtNGl3b3U1RGRleUhWdmR4bU05WXlCQQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "cad76bc90ed4",
+      "title": "Flertall på Stortinget for datasenter-forlik",
+      "published": "2026-12-03T15:39:35+00:00",
+      "summary": "Flertall på Stortinget for datasenter-forlik&nbsp;&nbsp;Nettavisen",
+      "sources": [
+        {
+          "name": "Nettavisen",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMG5uX2tQb2IxeGtLdHlZckNKUDFzRFNnSDNZMmFWU0pUeVFTM3Jfd0wyTEVhQ196S0dZYjRuaXdfVnplVlRQYjRYeS1ReUZCT1FmVEVxcTRWMzkxTXNiLXJMUkk1OHQteHREUEZuWmsyaGVPWmZiMWlkLUVqQnBndi1OSUoyZUhxWDNwNDhHZGstT3dBWm5Ibg?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "d8b0abcb6a17",
+      "title": "Gourmetsalong, hesteveddeløp, DJ og aktiviteter for hele familien – gratis invitasjoner - Sortir à Paris",
+      "published": "2026-12-03T14:47:29+00:00",
+      "summary": "Gourmetsalong, hesteveddeløp, DJ og aktiviteter for hele familien – gratis invitasjoner&nbsp;&nbsp;Sortir à Paris",
+      "sources": [
+        {
+          "name": "Sortir à Paris",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbEFidExWSVg0SGZqZjhtWlBJQ0dia3VSaHJrWjZQSkNkY2diV0kyRjNBbTdLdmduUktpOTBYVnJseWpwSkFIRXlQNEdxaXRMWmN3MlRNeHZ0WXYxajZYYTdXazBxY1RCNTNUd0hMOEhtY2Y5RGpxZVRoWG5DcVRPMUozN1Z3YTdlSXk4eXVPQUtGdGpaNXdFZTZrTHZOZjBHRGZodnM4eUl1c0NEQm5JdWR1N3NzR0JtaHJodnZwWHp0ZEhmRkpsTQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "1aedd8a586b3",
+      "title": "Medisinsk innovasjon som stammer fra Vietnams uløste utfordringer.",
+      "published": "2026-12-03T13:18:34+00:00",
+      "summary": "Medisinsk innovasjon som stammer fra Vietnams uløste utfordringer.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVS1RM1lGTlI1Yzd3UmFqcDRrcG1USERsNE1fZ09MQ2dtZEJGQnJkQ243VTRvNW9qejR5TFRtR01aZW5YbWtMSDkzR0w1akVBUlJtN2UyQ3JISnIwNnIzUzFaYlcxMno4N3JyR29xMG5nWG9WcEdVdE1aN0NxblhXRUtEaHdaMmFiMXNJdnJ3ZWQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "c79aef0707b0",
+      "title": "Lam Dong-provinsen utvikler en plan for å fremme og markedsføre turisme i utenlandske markeder.",
+      "published": "2026-12-03T12:02:16+00:00",
+      "summary": "Lam Dong-provinsen utvikler en plan for å fremme og markedsføre turisme i utenlandske markeder.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeTFCRUl4VURCMW9hZDZHZDUxS3JkSTk1SGlORXNOYTBURWxuY0I4WXkwNW91X2RUeXo0YVBOTkVGdm42OFg4Rmc3VTBYSVF0Xy02R2U0TWpfdG5pM19IRGU3NDdLMEwwTWFyWGJwVV9DbkViWEZrUFVPRXVUcnVXaGJiSWx6QTI1dElCNzMydkpHcDdzTTA4ZlZEaHBnV1oyR3EzeEtsOA?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN"
+        }
+      ]
+    },
+    {
+      "id": "0fe561cbc443",
+      "title": "Varsel om oppstart av detaljregulering for Myrlund og høring av forslag til planprogram - Porsanger kommune",
+      "published": "2026-12-03T12:00:42+00:00",
+      "summary": "Varsel om oppstart av detaljregulering for Myrlund og høring av forslag til planprogram&nbsp;&nbsp;Porsanger kommune",
+      "sources": [
+        {
+          "name": "Porsanger kommune",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNVRXaDBuNV9yRW1jdHF3SnIzOVBqd0VGTFA3Y1JmbHY4OTNVWW11anJTUTREVERneWRjUThDdXRIdTBqY3JGanNOdmUxN1pYLUp6TXc2RlBrTWkyTWVRSG9vTzU3bS1Sb2xEVVk5QUt0WU9RRzdLNmh4ZjUtYm51VHlCaE1QaEQ0RVZiZG85TDY2dUZDOVJxVTJvM1podGEta1l6MmFfM3IzQ3RyR290UUR3LVR2aXVUc09uOWhHbUJYNldMN1JrRWRmTmFDT01kdDREbXRB?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "524cb4e76f3b",
+      "title": "Implementer en omfattende gjennomgangsplan av luftfartssikkerhetsforholdene på flyplasser over hele landet.",
+      "published": "2026-12-03T11:47:56+00:00",
+      "summary": "Implementer en omfattende gjennomgangsplan av luftfartssikkerhetsforholdene på flyplasser over hele landet.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPc0lDWWtQZDRNWDVzR0JkX0NTZ2ZUT2ttRjJZempFdXNsYldzVVR0NGhmLUdJclNxR01FYTFCS1htYWdGRHlISWR2dng0RVZucVdkeW5tLVYwSkxVRmVGcVExOWNzVklXN094U29WaUdNTVp2ajlGQzZ1Qy1sN0dIZktXUE5PVjhpdVJDYVdXclotQ0paRFpNNDNrcmIta1pTR09MUmFqQ1NicGpXLXk2MmhXRkUyVjNhcUM1S2FyVXFzdm04ZTNkbVkzVnlpV0htejlZRDlB?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "c33c7b84ecbc",
+      "title": "Verdens beste manager har en plan, men først skal Champions League vinnes igjen",
+      "published": "2026-12-03T11:44:27+00:00",
+      "summary": "Verdens beste manager har en plan, men først skal Champions League vinnes igjen&nbsp;&nbsp;Sporten.com",
+      "sources": [
+        {
+          "name": "Sporten.com",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeUFYMDQwTzhHQ0RnU00tN3NiTkVxSktZMFBaSDRsQVRSSVNwR0tKQnB2bUVxaGdWLXBkZmEtaDNBYjEzdE1wcjhMUHlkQjhxb3FxSXZ1VDlZbmRQR3E3MGZMRXQyLVh1TUFhTHZxaF80S204dnJ5ZlFKbnp0QmExV3NkVzFKeWM3cjZWSVlwdExWbTNvejBVUVdXMGVySno0?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN"
+        }
+      ]
+    },
+    {
+      "id": "8293679f3ca8",
+      "title": "(+) Sopra Steria innrømmer KI-feil: Ga ansatte Claude-tilgang uten en plan",
+      "published": "2026-12-03T10:32:30+00:00",
+      "summary": "(+) Sopra Steria innrømmer KI-feil: Ga ansatte Claude-tilgang uten en plan&nbsp;&nbsp;digi.no",
+      "sources": [
+        {
+          "name": "digi.no",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYVNkZmNVenVTTHhObTlyaHVDejd0WVJFVG9XYkFSeGxEd0ZFZzdJZG5xMGpNWmxYRkhKMDJRNzg4dkF1UkJGTVZhLUk5ZkhZc3ZCSUtscFhpRTlZcEwyTUhoZm04ajRUc3FoNm43U0RESm8ybWhqQUhKUkZzb1l5QWJwaHFmb3V6MHVPclhwa1c3ZjZvS1VzckJVSl8tZFBpd2RmcFdtYTFLczAwR1NPU2pGTVhZZFNR?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN"
+        }
+      ]
+    },
+    {
+      "id": "6312b5317c13",
+      "title": "Beslutningsforum får flere legemidler tilbake med ny pris",
+      "published": "2026-12-03T09:17:26+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "MEDWATCH.no",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE84dlpScy0yMGF0NTBZRjVQOHlucWpTRC1BOEtteUVobHhHV1lxY0VGNFJNdUowc1dTUnpkZHNheWZNcVQ2T25qbFFSVnpYQ3pvQkI2bllPZDNQQUtEc3NWdF8wNWk2eGVmNW05WUxoX1RnUmtvRnc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "8b6d16057320",
+      "title": "Barnehage, Sunnfjord | Åtvarar mot ny plan: – Heilt uakseptabelt",
+      "published": "2026-12-03T09:07:42+00:00",
+      "summary": "Barnehage, Sunnfjord | Åtvarar mot ny plan: – Heilt uakseptabelt&nbsp;&nbsp;Firda",
+      "sources": [
+        {
+          "name": "Firda",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5xdXlIbVdWWTFRbU9lNzhGWHFsR1piREF6d3BvSkRVX1dWWmdiUExzdURTNWhyaXlLZERWc0hzSTlMY1hMaGk4Y0pVVzZWbE93OElzcXc2REJ5Z2pHdENyaUZKc0FwTVNTcVVmX2V6MWpjcUVRVlF6YU9EVkFfQQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN"
+        }
+      ]
+    },
+    {
+      "id": "90cdaeade915",
+      "title": "Joikens hjem – En plan for handling- vårt høringssvar…",
+      "published": "2026-12-03T07:15:43+00:00",
+      "summary": "Joikens hjem – En plan for handling- vårt høringssvar…&nbsp;&nbsp;Ságat",
+      "sources": [
+        {
+          "name": "Ságat",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOc1pSQm85VE5yTVFMSzBLWkVUM0Z1a1lOU2IxWDdXYnJfTHg0c0ZPMVVXeS00QTloblk0R2R6Y29nOGZnc05HU0hEWXBXTExnS0hfZ3U3UEFVOGVaRkhzdXA1eGlCa19QQm5KOHluc0RBV0lxc1c4aG1mOUdHNlJ4LTdvWVQ1V0U?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN"
+        }
+      ]
+    },
+    {
+      "id": "05073e8c2afd",
+      "title": "Ny USA-seier for Novo Nordisk",
+      "published": "2026-12-03T06:30:51+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Finansavisen",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWnc0bFRyVHlNZmxsd3JCV1ZhdjVacGRxVGZucnFINDhoNy1ka21tLWFIOEJYYXZBVU9DakpxQW1CcC1RdkUzYjlSNFVaZ3NaM1lmREJhMl8zNzRsT2Jod2VSSDJyRHo2eFgtTDhfbFFNTm9nNXlfTjFOanBkcmllQnNtaDVNX2M0Smc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "ecbc10e7a43f",
+      "title": "Med høye konsentrasjoner av fint støv råder myndighetene i Hanoi innbyggerne til å proaktivt beskytte helsen sin.",
+      "published": "2026-12-03T04:58:09+00:00",
+      "summary": "Med høye konsentrasjoner av fint støv råder myndighetene i Hanoi innbyggerne til å proaktivt beskytte helsen sin.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTDdmcnNmanFKaGZjNVB6WjNPdkV0Mno5aFZ5elRTX3loeTN5eDRMdnM5dzRJZFFpM3M2VjlLNHhiNGp2T2J0VE9ZQXhpS0hXRmZyRFFHN0NtNVVIMTlDQXU0YWZZbEw4bExhQk9tZ21IMWQ4b0M2V2NjcHg5Yk80Zy1ESlJPZlBHQ2dTamVjRlhPVXFtUkhzOQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "423ba3a8cb20",
+      "title": "Perkutan endoskopisk fjerning av gallestein hos KOLS-pasienter | HTV Midday News, 2. desember 2026",
+      "published": "2026-12-02T11:42:50+00:00",
+      "summary": "Perkutan endoskopisk fjerning av gallestein hos KOLS-pasienter | HTV Midday News, 2. desember 2026&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQS1RwcmwtcVdJTmxGQ3hIYlFzbjhycHQtNXhvVFVXQi1OWkJNeDl6RmxPeHJWNll3ZER3dERxemdOUGNiV09fNm1QbGNmR1dnTFFyYUVKdmptREliM0pPWlFxMzE0d21kMDhzVW9yNFFyUHBqYjV0OWZ6bTZKbnJndHQtaHpGM2ozR3ZkQkNESndzR2FSZHRadS04dklLMkF2dTdOZGlka3dxQjFHOGc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "7cd57121f316",
+      "title": "Forslag om å utvide listen over sjeldne legemidler for behandling av flere kreftformer.",
+      "published": "2026-12-02T08:03:39+00:00",
+      "summary": "Forslag om å utvide listen over sjeldne legemidler for behandling av flere kreftformer.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbmJ1ZG5saGRBV0twWDcwaWhoQ2VKOHZWSGNrLS02dU5TaWFDZ0hiRW9YTXozVUJQYU9LeC0tMlpQeTFobDFyd0F3THB4RHhHNlg4VE5WQ0huNUR2ajA2cERod2RFVzVWWHdWRmkwOWV2MWFHaTdQNEd1ZVdOQjJya2tIVEdEd2tMWVdCSHFmbmlSNzQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "edeb6c24ff91",
+      "title": "15 år gammel jente overvinner sjelden akutt leukemi.",
+      "published": "2026-12-02T07:55:29+00:00",
+      "summary": "15 år gammel jente overvinner sjelden akutt leukemi.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdUdfWEpiNi1SYm9Ca1FhcVNKNUU4dWhPZEl0UGVaczVhNlVBSHdLTDE3dXhQdlA0djBxbDFWWU5PYXJyUXcyb2o3YmpNTnp4WXVNc2xxQjcwY0xvS1c0REFsUHZpakhDVjc1YlE5UDAxaFdrZlJCR3pwV0JWZXlPOTJJMnAwdmNSbHl6MGRFSlVzQQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "9f3e0c69afd7",
+      "title": "(+) Disse 14 metodene skal vurderes av Beslutningsforum i årets siste møte - Dagens Medisin",
+      "published": "2026-12-02T02:55:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Dagens Medisin",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOYlJuVVZoMEZXX3ZsVkJSWTlmV21oZENsY29UVXI2R3lmQmxTYnV5d0dKZWg4Y1dLWkFVUmRadlJXVEhkUHNsQ195TWdnNnJfR3E5cGJkR3lCQ3hpN0s2NXNrMjhZcEFVZnpTeWlscEp4OG9RX2VuanNNd24yU29EY0Q4TTVubExjTzlpaXF3bGtTNXRvNnpTQ0dYREtCR3Y2TkNwQ0VZWkVLOFpIRFY0S2FoS2JuQm9hNTVyLXFjbkpwcTZOc1JnVHc2dmhHZEtMSllHNUJMU3VCRXVXQ2tWdw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "65c44208e3bd",
+      "title": "Gjennomgå regelverket for betaling for screening og behandling av kroniske sykdommer.",
+      "published": "2026-12-02T01:58:55+00:00",
+      "summary": "Gjennomgå regelverket for betaling for screening og behandling av kroniske sykdommer.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUEFFNDI1cWVOZzdKX2xsbWY5WkdDZ2R1QU9wanoxWEJ2NVUwSmtNMWlLd1hYako1YzdXS0hKUW02OG9yd0VXaDBuWkliUnFvYzlNQWx3MXMwOEVzVUUxV0otUGNWNEtMYTVhQlpSRThmTThuc2tzMlhtUjJsUXBxalJjeklDYm03VlJ2ODBR?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "e0c03f329753",
+      "title": "Vietnamesiske studenter publiserer forskning på AI-applikasjon for screening av lungesykdommer med 92,2 % nøyaktighet.",
+      "published": "2026-12-01T10:41:04+00:00",
+      "summary": "Vietnamesiske studenter publiserer forskning på AI-applikasjon for screening av lungesykdommer med 92,2 % nøyaktighet.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPanBGOTQxbUJDV2pWQS11bU0teEdKY0RGRHJDVEZSeXVHaWItV3RUY1lKWGQzRmppdGtQVlQ1REh6dUxhZzBTcUtETkZPek9uUG0tVnZLeVItWldlT2tjbl9KTmNkYWxTemxYWGNSMkdGMHltbzkxRVd0aUU4bW1GTVIzRzBUSVdpWEtNRkFvVUpRRG50VHRlaldEQy1aUFRjMDZQR3M0U2gtYl9vSnc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "4e51c464326d",
+      "title": "Farlige komplikasjoner for personer med kronisk obstruktiv lungesykdom.",
+      "published": "2026-12-01T10:06:40+00:00",
+      "summary": "Farlige komplikasjoner for personer med kronisk obstruktiv lungesykdom.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbnhBU3NnUEJPX1pSRGprZDY2cDBfOE1YSXYxUm9zTm10dzJ1QkstNEVlNkJtMkxRLUNvbEZpWi01ZnY5dmtxU0ZrVXJuRGxhdTdCQXMzNzBRM29XYmFXLWR0NzI3SFpTWmlEWTg5LU4xcVFYd2xUYUgzeWw5YmVCa3JYUkpzMHBIdzJuZzctNDExUkI0UnM2Yg?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "Obstruktiv lungesykdom"
+        }
+      ]
+    },
+    {
+      "id": "d2cd26d8bd7e",
+      "title": "Helsedirektoratet bekymra for bruken av smertestillande blant unge",
+      "published": "2026-12-01T09:12:21+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Firdaposten",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc2Iwd0NlaXdEZ3hxY0pRYklrV3RobGFGYVBxTjNzR3VYSENScWVXYU5vRWtYUjBGckZrRmhQd1RvT0tjZW5uMUc2QmhUQkV3SHdEa1p3NFU1YkMyRl9Va0VLT1NEVlA1b09maHppRUVQRVQzSV9YSF82VnlSRnpJc2pNU2ZKQ0VEUVl5RzdQVEYyNWRlVlFlR2FXZE1OaUFTWjZWcU9wdUQxejg?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "234ebeffcc9c",
+      "title": "UIT-studenter publiserer en AI-modell som støtter screening for kronisk obstruktiv lungesykdom (KOLS) med 92,2 % nøyaktighet i et SCIE Q1-tidsskrift.",
+      "published": "2026-11-30T09:12:03+00:00",
+      "summary": "UIT-studenter publiserer en AI-modell som støtter screening for kronisk obstruktiv lungesykdom (KOLS) med 92,2 % nøyaktighet i et SCIE Q1-tidsskrift.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZVJnYzZaVXJHM0xVMG12UE9HR0lzb1BTZ0Z3YUxCb1p4UU5MUVEzMzdneE96WW9HRkxlMDV1SVZ3MHVjdi1SZWFsVUpsc3FoV0lOSEVqTjBITHhyc2x6UTVMcUlEb0cwU3dERmlxdmgycXd6WUdncElvMmtmYXpmQTBSeVRDZVZRUnZqZmpRQ2tRbklDYnhvRXJoQXVDT19iVS0yR2ZzTl9PZXlmZk01NU0xMVdELTlRaHJ3RHdhYXN6MkxzajB1QlFyeldKd29QWE1kc0xsYnlQb0dEN0Vj?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "Obstruktiv lungesykdom"
+        }
+      ]
+    },
+    {
+      "id": "cb0f9992f5e8",
+      "title": "UIT-studenter forsker på kunstig intelligens for å gjenskape posisjonen og bevegelsesbanen til fotballspillere fra video på CSoNet 2026.",
+      "published": "2026-11-30T02:46:41+00:00",
+      "summary": "UIT-studenter forsker på kunstig intelligens for å gjenskape posisjonen og bevegelsesbanen til fotballspillere fra video på CSoNet 2026.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWmN3V1hkQThVZW9pYk9UU2ZsaXp3VGZCRF9acmd2a18xZk5Sb1Z0elR4WllSU2xZZG5zbUtkSFlvUFd4UVNudjdpZC0zR2YxMHZFUC1LU3g3ci00Qlk2UWtfclRHeXpReXU1NzhoYmlFSllLdkNyZ1h6SEt6bmZxR2tBX2VranRpMW5GUGFYNGZYMXpqenA0TUEwa2VjTVFMcTZuQlcyalBncDlkM1Znb3paU3hKSW9jTkZwcm1PRzNKS2h4MGxxaTNn?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b32d288d5e4e",
+      "title": "Bella Hadid åpner seg om presset ved å være modell og helseproblemene sine etter forsidefotograferingen sin for Harper's Bazaar.",
+      "published": "2026-11-29T09:55:08+00:00",
+      "summary": "Bella Hadid åpner seg om presset ved å være modell og helseproblemene sine etter forsidefotograferingen sin for Harper's Bazaar.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRzd1OUpaYVlsT0dXR21xeF81eTdCZXpXZmc3NTBtQTZoWFplZmxlN2VLTzBoWmVja0pxeUpPbFhjTEhBa3czOU5yNC1FT09WLXZhTUJ3Z3pXYTgxRENidnZtMTNGUjRVWU1xT1FvbHJpUFU5TkxZV2JHbm1VNlZTS191RS14VEZlS3dYOTZkdDVvQ25PRWFBNjBrUUwtOUdyMG5PQ1EzNGZDc0hBeEZGQ2dpVXI5NXRMamc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "3f64d48cdb6f",
+      "title": "Alkohol-demens: De første tegnene",
+      "published": "2026-11-29T08:40:07+00:00",
+      "summary": "Alkohol-demens: De første tegnene&nbsp;&nbsp;Dagbladet",
+      "sources": [
+        {
+          "name": "Dagbladet",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBENXg3UWRYekdpZlI4RHhWSmp6dk13b0cwdkQ5UDZRODZDZTk5WWRMNmI0UE9oS0trcFpaU1NZTWRZRmpIU1lub2ltT0VpRDFXNWs5eDNrMW0tckRuMHIxRkdpOG5oUm9obzA2R09fWHhhQkRGbnlIUGxuUQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "demens"
+        }
+      ]
+    },
+    {
+      "id": "faa90fbde3b2",
+      "title": "Å avkode immunforsvarets aldring åpner nye veier i kampen mot kreft.",
+      "published": "2026-11-27T14:25:44+00:00",
+      "summary": "Å avkode immunforsvarets aldring åpner nye veier i kampen mot kreft.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZFMzNXhBZUNPRVR1Qzh4c2hWVmZobU5JOXM4dVRGMTlTdVlkaDBHUlZuak1UcE9HdkFfd0hjR2NsTTBDdUNxd1pWdVlWVDVCZ25mX0dHV0xyVzRXY0N3VHJ1dk5nRVB6UndaUnFzc0tISjJFTHFvWlVzQ0FwdjIyOFdRVk8?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kreft"
+        }
+      ]
+    },
+    {
+      "id": "a45ca60e4531",
+      "title": "Norse-konkursen: Dette har du (ikke) krav på",
+      "published": "2026-11-27T14:16:08+00:00",
+      "summary": "Norse-konkursen: Dette har du (ikke) krav på&nbsp;&nbsp;rbnett.no",
+      "sources": [
+        {
+          "name": "rbnett.no",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxON0xOYU11XzZsTE1FVWhiU3VGc3gybFVKYkZtZGZUWHVnb0dVdDVSeFFZcU9pTUpPVi1WNlpCUVpld0tDLXRBNDJJMEIwWlp6QVJWaExaMFhua1lhTjhNMEhhQjRUVHlORmJvYnR6N0c2dVlydWxvMHF3WjYydzZBdW02R25fVjg0?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "ba6b0b58c51c",
+      "title": "Ansatte i Norse fortviler: – En tung dag",
+      "published": "2026-11-27T13:02:13+00:00",
+      "summary": "Ansatte i Norse fortviler: – En tung dag&nbsp;&nbsp;rbnett.no",
+      "sources": [
+        {
+          "name": "rbnett.no",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5xTDlLSjFtUTN0bWFLNWt4ZldLT1d0a2hZT3NqczRhVmQ0c2ltMWdDRnlOU1dZQzE2aF9fbVJheGdCbWNUR0Zib2o4Q2M2YU41em1YT0l2dVlOd2pQZWtqNFdPcWZIMFFiTU1kU1AtNW51by1pajJ5MzJXeHNhZw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "36c079159b96",
+      "title": "Redding av spedbarn med fullstendig atrioventrikulær blokk mens de fortsatt er i livmoren.",
+      "published": "2026-11-27T10:18:37+00:00",
+      "summary": "Redding av spedbarn med fullstendig atrioventrikulær blokk mens de fortsatt er i livmoren.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbTZVMjFFZWpPYjM4ZHFQYzlaUDAwQ1c1bFZaQ0tyUUVaRGZWYXRJMjFUNjdaZmlnNjVjSFVOUzFQLXNZQ1dhdkRQdDNhZmFFOWlqUk44OGJQOEtOZ29MVi1GaEJWV3NlRjFHOGxxX1ItTHRuNWQwcFZvaktiMm90NDZLdXRnZw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
     {
       "id": "f6f403853fbd",
       "title": "Mange tror de er i overgangsalderen eller har vitaminmangel, men nevrobiologen ser ofte en helt annen årsak",
@@ -23,136 +467,6 @@
       ]
     },
     {
-      "id": "d22a5d656526",
-      "title": "Razika: – Vi hadde ingen forbilder, så vi lagde dem selv",
-      "published": "2026-12-02T14:16:54+00:00",
-      "summary": "Razika: – Vi hadde ingen forbilder, så vi lagde dem selv&nbsp;&nbsp;Studvest",
-      "sources": [
-        {
-          "name": "Studvest",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLTZNYkFjNmRiZEl2TUxIT25WbXRNMU5KdzJ0VFh1Mi1LMXhDeTNzLUJtbWc5M3dUYW5iYkdpSUJQeTZZSk1JeU1BQXZZdkRET3JkcDB5c3NkdjFJNi1wMktIdkR6T1J2bjFVUWlzQ3lwS0d5RnJVMWFDWUdfWTA1a3paSnlQSlA3SDVvMWJZN3oxM2dxd3ZqeVIwQzdSQWx4cGJNbmRXdW5lVVE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "53ad4c307912",
-      "title": "Støre ville brukt de siste 100 kronene på to øl",
-      "published": "2026-12-02T09:30:13+00:00",
-      "summary": "Støre ville brukt de siste 100 kronene på to øl&nbsp;&nbsp;Studvest",
-      "sources": [
-        {
-          "name": "Studvest",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1nWjQ4N2ZIWTBheUU3RWRDZUQ5NmlIQVdRRDhqaC1mNlpZMGFZbHc3Rnd4ek44dFA1UFFFUm1rSXJ4ZWdjVzFsTjhBbEU5N0FYYlNreV8zeVR3dDVLV2UzNFlMN3ZYc053VHJpOXJIdUV4Y25RSmlj?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "05e5b607bdcf",
-      "title": "Tvangstanken er ikke problemet. Det er hvordan du møter den",
-      "published": "2026-12-02T05:00:00+00:00",
-      "summary": "Tvangstanken er ikke problemet. Det er hvordan du møter den&nbsp;&nbsp;Psykologisk.no",
-      "sources": [
-        {
-          "name": "Psykologisk.no",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTzU3TVJSaVA0TFNoSWJtNUFjY1FzeXRrU3BiSjJ0TlJIRWgyTDJlU000TEpCb3c0NkNWQkhfa2pPQ0RGcnNScEcxZlVkVGpHMUhOaC1zRTI0X2l5bkpZTnNVczQ4WjN4UFV0NGdublQ2MDhMMjJlbFNMVzZnZm9razV3UzFFOHZkbFo3cEVpUlRPYk80SmQxV0x5X09zTEEtLXc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "9731d6905833",
-      "title": "Susanne Sundfør i cowboyboots: Magisk, men ujevnt",
-      "published": "2026-12-01T12:24:03+00:00",
-      "summary": "Susanne Sundfør i cowboyboots: Magisk, men ujevnt&nbsp;&nbsp;Studvest",
-      "sources": [
-        {
-          "name": "Studvest",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE11bzNRLUVsMHJ4LURaSlpqV0NKOWxaelJLQ3VfSXllNWFIbzBkTm1lczhDUW9vMzhGenpER0FfQTljSDJKTDQwNnpWcFlNSk5SXzYtMDI1Y3RjbzVHdm9QS0c2ZnBlQQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "ba21907c1e52",
-      "title": "Vitamin A-tilskuddsplan for desember: Hvilke barn kan ta det, og hva bør foreldre være oppmerksomme på?",
-      "published": "2026-12-01T10:41:07+00:00",
-      "summary": "Vitamin A-tilskuddsplan for desember: Hvilke barn kan ta det, og hva bør foreldre være oppmerksomme på?&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQV3dLa0JGT0NHdDZFSlJoVmF2dDdscDFSZm9kNmw3cng0aEVRLVpqbS1TbmItN0pxOVR2eVpWX0xDclhwaXY2MUE0aTFTSUVabXBNTm13ZmdwY0JfZUo2ZFNSODYyN29mS0pmR0JuZTdxaFhYeW4wdUlSYWwzeVotZnhicG9DOXhZck1jU09yNDA4Y0M5XzFKQkhEVGREMUU?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "4c6f9387016e",
-      "title": "Islandsk godtepose — techno, pengesluk og pysjamas",
-      "published": "2026-11-30T15:21:04+00:00",
-      "summary": "Islandsk godtepose — techno, pengesluk og pysjamas&nbsp;&nbsp;Studvest",
-      "sources": [
-        {
-          "name": "Studvest",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORjFNTmdnXzZkZmJYWW9hU3ZIOU9Pd2t2UDFScllBdXpWclowQzRaa0YtZXVvTV9jblZMZ1RRb3d2Q1B6QVlkTkhnU2o1b3dOS2RkcUpLbk90OS1LdzhDMHRmVjhXMFEyS3pvVG41dzZYYTFabk9STHFNelJpQVNSTnBfRW9OVEJnZVJNSmdB?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "3532858cf988",
-      "title": "Bergen-studenter vil ha billig cava og søndagsstemning",
-      "published": "2026-11-30T10:03:54+00:00",
-      "summary": "Bergen-studenter vil ha billig cava og søndagsstemning&nbsp;&nbsp;Studvest",
-      "sources": [
-        {
-          "name": "Studvest",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBYZlhrckZ5cWlfNU5jei15cGVhUFVPR3N2U3dPZ3JSR3ByNkMxcjV3RFk1b2E2SGVMTVA4dlg5MUMyNWpyY2I4bHRIN1d5UEdNcWd0YzM4clBrekZJVHZ3cy1aLWpqV1NVczl2bg?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "38bd9d33e006",
-      "title": "Hele døgnet i sofaen",
-      "published": "2026-11-30T09:23:20+00:00",
-      "summary": "Hele døgnet i sofaen&nbsp;&nbsp;VG",
-      "sources": [
-        {
-          "name": "VG",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVGNBQlR0WWRQeUZ3RUNSZmJ6Sjc3Zm9fdnlVWU1MeVJUYy1uQm9SbTlzaURZajIyN1RsR1VrZFAwejRaVEJCUV9rVFRIOEdSNk1QLW9QeDFNQUhZX2psNUp1RWxqbzEwdUZOcEFXenc0N2I5cHBzSm1Wal9ZbmhkT2VybmVMOWRQTDhpbGsyUThfRmFWRm13cEt3?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "e4abf03b505b",
-      "title": "Kilder til begeistring: 16. Vedstabler - NRK TV",
-      "published": "2026-11-30T05:00:00+00:00",
-      "summary": "Kilder til begeistring: 16. Vedstabler&nbsp;&nbsp;NRK TV",
-      "sources": [
-        {
-          "name": "NRK TV",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdlhSdW40Snc2LW1tbTBXeVBJclhmU1JhTmhDYjlYeUwwLUZYQkw2aFlGTERJMUx4Z1dacWg4aW1vQS1VRnZ4YU52dHRVQXhWRVNfV2RpZmd5bmpoN29BSkpUc2JfVFlsQVN5YkpoVDQwZ1BIWk4zLS1EOGtVd3F1LWJn?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "0d111f6909a3",
-      "title": "An Giang obstetrikk- og pediatrisykehus utførte vellykket intervensjonell hjertekateterisering på to pediatriske pasienter.",
-      "published": "2026-11-29T11:29:53+00:00",
-      "summary": "An Giang obstetrikk- og pediatrisykehus utførte vellykket intervensjonell hjertekateterisering på to pediatriske pasienter.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTXVWZy1aRGVyWHE0eEtjelppZnprMU1PU0RkXzJMcHRMdDRtRXZLclAzTnc4VUk0b18xcllyUnV0NjJYUzRjREVMUW1Gal85NU01UTRYa1padnR3TTJyZWtBaE05cnEtcXZlN3BlSkk4Tk5JSnI0OHJ3Yi1VSkRhX19fZ2ZTMnVsSHZiTEV4LWNmLXlHOUtJdXc3UEljcGc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "e86f72522306",
       "title": "Bihulebetennelse i kaldt vær: Prisen for egenbehandlingsvaner.",
       "published": "2026-11-27T08:00:00+00:00",
@@ -170,32 +484,6 @@
           "keyword": "bihulebetennelse"
         }
       ]
-    },
-    {
-      "id": "a53b64edbf58",
-      "title": "Hunger Games er tilbake – og tårene sitter løst",
-      "published": "2026-11-26T12:26:36+00:00",
-      "summary": "Hunger Games er tilbake – og tårene sitter løst&nbsp;&nbsp;Studvest",
-      "sources": [
-        {
-          "name": "Studvest",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE42OGNiQ0dpdjFmTGlUWHNnb3llaDRvc1RLODZDTXkyWW5POXlzSEtxY2VVam4yU2NLem1UVDdBZ0dCUXBxb0NDN2tJS0F1SElJS3l5dDc1aWNaUi1xMXE2REZNblpHMVFJREYxb3hTZFpNTFh6Zl9V?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "32d4db425618",
-      "title": "(+) Stadig flere tåler usikkerhet dårlig",
-      "published": "2026-11-26T05:00:00+00:00",
-      "summary": "(+) Stadig flere tåler usikkerhet dårlig&nbsp;&nbsp;Psykologisk.no",
-      "sources": [
-        {
-          "name": "Psykologisk.no",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPakFzYjc0WngwaFRxTkduN1JWUk9sLVBTYnkxMFBOM1JJUGhPVXJJQlVMT3dpV2N0bXo1WVlOZlNtTlhlUm5qNzREdGszVnVzd1BQTjZMTEZXRUtzT250ZjBMVVZoM2dBMUp6bmtiMUlIWTdHN3NrX085bi13MDVreUY1U1U?oc=5"
-        }
-      ],
-      "matched_keywords": []
     }
   ]
 }
