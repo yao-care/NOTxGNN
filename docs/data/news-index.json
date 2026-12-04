@@ -1,7 +1,26 @@
 {
-  "generated": "2026-12-04T00:55:25.401489+00:00",
+  "generated": "2026-12-04T13:43:01.622130+00:00",
   "count": 12,
   "news": [
+    {
+      "id": "3f64d48cdb6f",
+      "title": "Alkohol-demens: De første tegnene",
+      "published": "2026-11-29T08:40:07+00:00",
+      "sources": [
+        {
+          "name": "Dagbladet",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBENXg3UWRYekdpZlI4RHhWSmp6dk13b0cwdkQ5UDZRODZDZTk5WWRMNmI0UE9oS0trcFpaU1NZTWRZRmpIU1lub2ltT0VpRDFXNWs5eDNrMW0tckRuMHIxRkdpOG5oUm9obzA2R09fWHhhQkRGbnlIUGxuUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "demens",
+          "related_drugs": []
+        }
+      ]
+    },
     {
       "id": "c79aef0707b0",
       "title": "Lam Dong-provinsen utvikler en plan for å fremme og markedsføre turisme i utenlandske markeder.",
@@ -289,25 +308,6 @@
               "url": "/drugs/epinephrine/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "3f64d48cdb6f",
-      "title": "Alkohol-demens: De første tegnene",
-      "published": "2026-11-29T08:40:07+00:00",
-      "sources": [
-        {
-          "name": "Dagbladet",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBENXg3UWRYekdpZlI4RHhWSmp6dk13b0cwdkQ5UDZRODZDZTk5WWRMNmI0UE9oS0trcFpaU1NZTWRZRmpIU1lub2ltT0VpRDFXNWs5eDNrMW0tckRuMHIxRkdpOG5oUm9obzA2R09fWHhhQkRGbnlIUGxuUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alzheimer disease",
-          "keyword": "demens",
-          "related_drugs": []
         }
       ]
     },

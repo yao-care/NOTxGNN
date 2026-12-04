@@ -1,71 +1,84 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-04T00:54:39.082221+00:00",
-  "count": 26,
+  "fetched_at": "2026-12-04T13:42:14.650688+00:00",
+  "count": 6,
   "queries": [
-    "Hypoalfalipoproteinemi",
-    "Hypotrichosis simplex i hodebunnen",
-    "INAD",
-    "Intrakraniell arteriosklerose",
-    "K-vitaminmangelblødning",
-    "Kaliummangelsykdom",
-    "Kolobomatøs mikroftalmi-rhizomelisk dysplasi-syndrom",
-    "Korsakoffs syndrom",
-    "Kostmanns syndrom",
-    "Krabbe sykdom",
-    "Krabbes sykdom",
-    "Kronisk hepatitt C-virusinfeksjon",
-    "LAL-mangel",
-    "Langerhans celle histiocytose",
-    "Laubry-Pezzi syndrom",
-    "Legemiddelindusert osteoporose",
-    "Lepra",
-    "Lesch-Nyhan syndrom",
-    "Lesch-Nyhans syndrom",
-    "Leverinfarkt",
-    "Leverporfyri",
-    "Lewy body demens",
-    "Liposarkom",
-    "Luftveismisdannelse",
-    "Lungeblastom",
-    "Lyme borreliose",
-    "Lysosomal lagringssykdom med skjelettaffeksjon",
-    "MALS",
-    "MEN1",
-    "MEN2",
-    "MGUS",
-    "MPS III",
-    "MRSA",
-    "Makrotrombocytopeni med mitralklaffinsuffisiens",
-    "Malans syndrom",
-    "Malign hypertensiv nyresykdom",
-    "Mantelcellelymfom",
-    "May-Thurner syndrom",
-    "May-Thurners syndrom",
-    "Medulloblastom med utbredt nodularitet",
-    "Migrene med hjernestammeaura",
-    "Monosomi X",
-    "Multippel endokrin neoplasi",
-    "Myelodysplastisk syndrom",
-    "Myeloid leukemi",
-    "Mönckebergs sklerose",
-    "Nasofaryngealt teratom",
-    "Nefrogent syndrom med uhensiktsmessig antidiurese",
-    "Nevrotisk lidelse",
-    "Non-syndromisk esofagusmisdannelse",
-    "Obstruktiv lungesykdom",
-    "Ohdo syndrom",
-    "Opsismodysplasi",
-    "PLA2G6-assosiert nevrodegenerasjon",
-    "PLAN",
-    "PLEVA",
-    "POTS",
-    "PPHN",
-    "Paget sykdom",
-    "Paget-Schroetters syndrom"
+    "Tay-Sachs",
+    "Tay-Sachs sykdom",
+    "Tett granula-sykdom",
+    "Tourette",
+    "Tourettes syndrom",
+    "Turner syndrom",
+    "Turners syndrom",
+    "Tørrøyesyndrom",
+    "Uklassifisert myelodysplastisk syndrom",
+    "Ureter-tuberkulose",
+    "Urinveisinfeksjon",
+    "Visceral kalsifylaksi",
+    "Voksen polyglukosanlegemesykdom",
+    "Vulvær inversert follikulær keratose",
+    "WHIM-syndrom",
+    "Wernicke-Korsakoffs syndrom",
+    "Wernickes encefalopati",
+    "Willis-Ekboms sykdom",
+    "X-bundet iktyose",
+    "abdominalt svangerskap",
+    "abstinensdelirium",
+    "acne keloidalis",
+    "adenosarkom",
+    "adenosindeaminasemangel",
+    "aggressiv systemisk mastocytose",
+    "aksial spondylometafysær dysplasi",
+    "akutt cor pulmonale",
+    "akutt glaukom",
+    "akutt hepatisk porfyri",
+    "akutt kvinnelig bekkenperitonitt",
+    "akutt monocyttleukemi",
+    "aldersbetinget grå stær",
+    "alderspletter",
+    "aldersrelatert katarakt",
+    "aldersvorter",
+    "allergisk astma",
+    "allergisk elveblest",
+    "allergisk urticaria",
+    "alopesi",
+    "alvorlig medfødt nøytropeni",
+    "anafylaktisk reaksjon",
+    "anafylaktisk sjokk",
+    "aneurisme i hjernen",
+    "angiodysplasi",
+    "angiolipom",
+    "angioødem",
+    "anstrengelsesutløst anafylaksi",
+    "antisyntetasesyndrom",
+    "arbeidsrelatert eksem",
+    "argininemi",
+    "arvelig angioødem",
+    "arvelig blodproppfare",
+    "arvelig hemokromatose",
+    "arvelig håravfall",
+    "arvelig trombocytopeni med normale blodplater",
+    "attakkvis MS",
+    "autosomal recessiv familiær Middelhavsfeber",
+    "autosomalt ikthyosesyndrom med dødelig sykdomsforløp",
+    "badeører",
+    "barnelupus"
   ],
   "failed": 3,
   "news": [
+    {
+      "id": "244ca4fd5032",
+      "title": "Psykisk helse, Nyhet | Synne tok TV-seerne med storm - nå skal hun prøve seg som skuespiller - Østlandets Blad",
+      "published": "2026-11-29T12:00:47+00:00",
+      "summary": "Psykisk helse, Nyhet | Synne tok TV-seerne med storm - nå skal hun prøve seg som skuespiller&nbsp;&nbsp;Østlandets Blad",
+      "sources": [
+        {
+          "name": "Østlandets Blad",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPU0R5QzdaaGVMRm1uZWE0SEpNS18tQ0NBWHlHYXpxbjJOV3l4Sm5fZHZxaGpfcnpORlZLVk92bGVQMHRQMDYzTmNLMUdKdlI2UG04YTM5RmwtYXlxWnNnSjB2VUpzdGtTbFVvRWplRXAyUFJubllTQ3FHMkg5UTNwV0RrX0xIODl5R005dWxEVVpnMHNjb1FrWE9neXBoc1NUV1h1Rg?oc=5"
+        }
+      ],
+      "query": "Tourettes syndrom"
+    },
     {
       "id": "3f64d48cdb6f",
       "title": "Alkohol-demens: De første tegnene - Dagbladet",
@@ -77,332 +90,59 @@
           "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBENXg3UWRYekdpZlI4RHhWSmp6dk13b0cwdkQ5UDZRODZDZTk5WWRMNmI0UE9oS0trcFpaU1NZTWRZRmpIU1lub2ltT0VpRDFXNWs5eDNrMW0tckRuMHIxRkdpOG5oUm9obzA2R09fWHhhQkRGbnlIUGxuUQ?oc=5"
         }
       ],
-      "query": "Korsakoffs syndrom"
+      "query": "Wernickes encefalopati"
     },
     {
-      "id": "a45ca60e4531",
-      "title": "Norse-konkursen: Dette har du (ikke) krav på - rbnett.no",
-      "published": "2026-11-27T14:16:08+00:00",
-      "summary": "Norse-konkursen: Dette har du (ikke) krav på&nbsp;&nbsp;rbnett.no",
-      "sources": [
-        {
-          "name": "rbnett.no",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxON0xOYU11XzZsTE1FVWhiU3VGc3gybFVKYkZtZGZUWHVnb0dVdDVSeFFZcU9pTUpPVi1WNlpCUVpld0tDLXRBNDJJMEIwWlp6QVJWaExaMFhua1lhTjhNMEhhQjRUVHlORmJvYnR6N0c2dVlydWxvMHF3WjYydzZBdW02R25fVjg0?oc=5"
-        }
-      ],
-      "query": "Lyme borreliose"
-    },
-    {
-      "id": "ba6b0b58c51c",
-      "title": "Ansatte i Norse fortviler: – En tung dag - rbnett.no",
-      "published": "2026-11-27T13:02:13+00:00",
-      "summary": "Ansatte i Norse fortviler: – En tung dag&nbsp;&nbsp;rbnett.no",
-      "sources": [
-        {
-          "name": "rbnett.no",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5xTDlLSjFtUTN0bWFLNWt4ZldLT1d0a2hZT3NqczRhVmQ0c2ltMWdDRnlOU1dZQzE2aF9fbVJheGdCbWNUR0Zib2o4Q2M2YU41em1YT0l2dVlOd2pQZWtqNFdPcWZIMFFiTU1kU1AtNW51by1pajJ5MzJXeHNhZw?oc=5"
-        }
-      ],
-      "query": "Lyme borreliose"
-    },
-    {
-      "id": "7cd57121f316",
-      "title": "Forslag om å utvide listen over sjeldne legemidler for behandling av flere kreftformer. - Vietnam.vn",
-      "published": "2026-12-02T08:03:39+00:00",
-      "summary": "Forslag om å utvide listen over sjeldne legemidler for behandling av flere kreftformer.&nbsp;&nbsp;Vietnam.vn",
+      "id": "868fbcaf8d25",
+      "title": "Skjulte farer fra veps - Vietnam.vn",
+      "published": "2026-11-30T04:44:59+00:00",
+      "summary": "Skjulte farer fra veps&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbmJ1ZG5saGRBV0twWDcwaWhoQ2VKOHZWSGNrLS02dU5TaWFDZ0hiRW9YTXozVUJQYU9LeC0tMlpQeTFobDFyd0F3THB4RHhHNlg4VE5WQ0huNUR2ajA2cERod2RFVzVWWHdWRmkwOWV2MWFHaTdQNEd1ZVdOQjJya2tIVEdEd2tMWVdCSHFmbmlSNzQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBXUkxVZTVIYWRidGlLa25wVEFFeTF0Z1BfNHZ0bVVWUVZUUTF3WlphSWNiSnJaQzI4YUFUb2dyY2E2UU5TLXRvTlNBVFpYQXRlZnkwWDZDSnA?oc=5"
         }
       ],
-      "query": "Mantelcellelymfom"
+      "query": "anafylaktisk sjokk"
     },
     {
-      "id": "edeb6c24ff91",
-      "title": "15 år gammel jente overvinner sjelden akutt leukemi. - Vietnam.vn",
-      "published": "2026-12-02T07:55:29+00:00",
-      "summary": "15 år gammel jente overvinner sjelden akutt leukemi.&nbsp;&nbsp;Vietnam.vn",
+      "id": "a7c93d80fa05",
+      "title": "En 22 år gammel kvinne fikk septisk sjokk etter å ha tatt glutation for å bleke huden. - Vietnam.vn",
+      "published": "2026-11-28T16:46:50+00:00",
+      "summary": "En 22 år gammel kvinne fikk septisk sjokk etter å ha tatt glutation for å bleke huden.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdUdfWEpiNi1SYm9Ca1FhcVNKNUU4dWhPZEl0UGVaczVhNlVBSHdLTDE3dXhQdlA0djBxbDFWWU5PYXJyUXcyb2o3YmpNTnp4WXVNc2xxQjcwY0xvS1c0REFsUHZpakhDVjc1YlE5UDAxaFdrZlJCR3pwV0JWZXlPOTJJMnAwdmNSbHl6MGRFSlVzQQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWTUycmFoOEtYRlJYY2FWbWlfc2QtUnJhMVhzaTA3R1Z5a1NVbE9zM1FwNGx3bzMtWURsN08zQ21objZUZDdjM1VUbkdaV0ZnYXlNNkhoU1hJcjNzUGpwUGxkQlhhaHQ2eE13Q0VZMTU2cVFySHJKNWNsQ3VyZ19tSVRMWURDT2NEblB0eVhoQmFDVURtbHc?oc=5"
         }
       ],
-      "query": "Myeloid leukemi"
+      "query": "anafylaktisk sjokk"
     },
     {
-      "id": "1aedd8a586b3",
-      "title": "Medisinsk innovasjon som stammer fra Vietnams uløste utfordringer. - Vietnam.vn",
-      "published": "2026-12-03T13:18:34+00:00",
-      "summary": "Medisinsk innovasjon som stammer fra Vietnams uløste utfordringer.&nbsp;&nbsp;Vietnam.vn",
+      "id": "b4eec6b2fb60",
+      "title": "Fikk skrekkbeskjed fra legen: – De to mest skremmende ordene - Nettavisen",
+      "published": "2026-12-01T12:27:38+00:00",
+      "summary": "Fikk skrekkbeskjed fra legen: – De to mest skremmende ordene&nbsp;&nbsp;Nettavisen",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVS1RM1lGTlI1Yzd3UmFqcDRrcG1USERsNE1fZ09MQ2dtZEJGQnJkQ243VTRvNW9qejR5TFRtR01aZW5YbWtMSDkzR0w1akVBUlJtN2UyQ3JISnIwNnIzUzFaYlcxMno4N3JyR29xMG5nWG9WcEdVdE1aN0NxblhXRUtEaHdaMmFiMXNJdnJ3ZWQ?oc=5"
+          "name": "Nettavisen",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTkpoNjNNdFdJWm5obXp2UFczZkc1NG90Z0lyM2c1N04zSElEMmpZdnFwZkxMdkxEWUt6UzNPcXJzNG1CU21MZzl4UVdNOFVseGw5ZHR1X1AwUmxSM3JVYnBzUXQ1empKdlNnTklvQUlNeTRnX3Uzb29fZVJKOGNJYkVtajludzhyenZUazU1NGFXX19YRXppYk84a2x4UmRhcDh1TzRwano1ZkNpNlFfd1E5UlpNZTdXeTJyS3ZRYXdjUGFWY0RRZi1lY25EQ3ctNGR5Y1BKYmM?oc=5"
         }
       ],
-      "query": "Obstruktiv lungesykdom"
+      "query": "aneurisme i hjernen"
     },
     {
-      "id": "ecbc10e7a43f",
-      "title": "Med høye konsentrasjoner av fint støv råder myndighetene i Hanoi innbyggerne til å proaktivt beskytte helsen sin. - Vietnam.vn",
-      "published": "2026-12-03T04:58:09+00:00",
-      "summary": "Med høye konsentrasjoner av fint støv råder myndighetene i Hanoi innbyggerne til å proaktivt beskytte helsen sin.&nbsp;&nbsp;Vietnam.vn",
+      "id": "8eee452ea6b6",
+      "title": "Fikk sjokkbeskjed fra legen - Seoghør.no",
+      "published": "2026-12-01T11:16:38+00:00",
+      "summary": "Fikk sjokkbeskjed fra legen&nbsp;&nbsp;Seoghør.no",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTDdmcnNmanFKaGZjNVB6WjNPdkV0Mno5aFZ5elRTX3loeTN5eDRMdnM5dzRJZFFpM3M2VjlLNHhiNGp2T2J0VE9ZQXhpS0hXRmZyRFFHN0NtNVVIMTlDQXU0YWZZbEw4bExhQk9tZ21IMWQ4b0M2V2NjcHg5Yk80Zy1ESlJPZlBHQ2dTamVjRlhPVXFtUkhzOQ?oc=5"
+          "name": "Seoghør.no",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5QenljeWRUemM3U2d1UnR3Vzhqd3NtQ3NIbDdtODZVNEhvN1IwMUl4UE03ZG5tdzlvdjhRMGVYWUl6ZVBWOVBHaHV5VzY1ZXY2ZnlCZFdleEFqenBNaEVQMzZsUTVEUjE0YlVadE55RndVcE0?oc=5"
         }
       ],
-      "query": "Obstruktiv lungesykdom"
-    },
-    {
-      "id": "423ba3a8cb20",
-      "title": "Perkutan endoskopisk fjerning av gallestein hos KOLS-pasienter | HTV Midday News, 2. desember 2026 - Vietnam.vn",
-      "published": "2026-12-02T11:42:50+00:00",
-      "summary": "Perkutan endoskopisk fjerning av gallestein hos KOLS-pasienter | HTV Midday News, 2. desember 2026&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQS1RwcmwtcVdJTmxGQ3hIYlFzbjhycHQtNXhvVFVXQi1OWkJNeDl6RmxPeHJWNll3ZER3dERxemdOUGNiV09fNm1QbGNmR1dnTFFyYUVKdmptREliM0pPWlFxMzE0d21kMDhzVW9yNFFyUHBqYjV0OWZ6bTZKbnJndHQtaHpGM2ozR3ZkQkNESndzR2FSZHRadS04dklLMkF2dTdOZGlka3dxQjFHOGc?oc=5"
-        }
-      ],
-      "query": "Obstruktiv lungesykdom"
-    },
-    {
-      "id": "65c44208e3bd",
-      "title": "Gjennomgå regelverket for betaling for screening og behandling av kroniske sykdommer. - Vietnam.vn",
-      "published": "2026-12-02T01:58:55+00:00",
-      "summary": "Gjennomgå regelverket for betaling for screening og behandling av kroniske sykdommer.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUEFFNDI1cWVOZzdKX2xsbWY5WkdDZ2R1QU9wanoxWEJ2NVUwSmtNMWlLd1hYako1YzdXS0hKUW02OG9yd0VXaDBuWkliUnFvYzlNQWx3MXMwOEVzVUUxV0otUGNWNEtMYTVhQlpSRThmTThuc2tzMlhtUjJsUXBxalJjeklDYm03VlJ2ODBR?oc=5"
-        }
-      ],
-      "query": "Obstruktiv lungesykdom"
-    },
-    {
-      "id": "e0c03f329753",
-      "title": "Vietnamesiske studenter publiserer forskning på AI-applikasjon for screening av lungesykdommer med 92,2 % nøyaktighet. - Vietnam.vn",
-      "published": "2026-12-01T10:41:04+00:00",
-      "summary": "Vietnamesiske studenter publiserer forskning på AI-applikasjon for screening av lungesykdommer med 92,2 % nøyaktighet.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPanBGOTQxbUJDV2pWQS11bU0teEdKY0RGRHJDVEZSeXVHaWItV3RUY1lKWGQzRmppdGtQVlQ1REh6dUxhZzBTcUtETkZPek9uUG0tVnZLeVItWldlT2tjbl9KTmNkYWxTemxYWGNSMkdGMHltbzkxRVd0aUU4bW1GTVIzRzBUSVdpWEtNRkFvVUpRRG50VHRlaldEQy1aUFRjMDZQR3M0U2gtYl9vSnc?oc=5"
-        }
-      ],
-      "query": "Obstruktiv lungesykdom"
-    },
-    {
-      "id": "4e51c464326d",
-      "title": "Farlige komplikasjoner for personer med kronisk obstruktiv lungesykdom. - Vietnam.vn",
-      "published": "2026-12-01T10:06:40+00:00",
-      "summary": "Farlige komplikasjoner for personer med kronisk obstruktiv lungesykdom.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbnhBU3NnUEJPX1pSRGprZDY2cDBfOE1YSXYxUm9zTm10dzJ1QkstNEVlNkJtMkxRLUNvbEZpWi01ZnY5dmtxU0ZrVXJuRGxhdTdCQXMzNzBRM29XYmFXLWR0NzI3SFpTWmlEWTg5LU4xcVFYd2xUYUgzeWw5YmVCa3JYUkpzMHBIdzJuZzctNDExUkI0UnM2Yg?oc=5"
-        }
-      ],
-      "query": "Obstruktiv lungesykdom"
-    },
-    {
-      "id": "234ebeffcc9c",
-      "title": "UIT-studenter publiserer en AI-modell som støtter screening for kronisk obstruktiv lungesykdom (KOLS) med 92,2 % nøyaktighet i et SCIE Q1-tidsskrift. - Vietnam.vn",
-      "published": "2026-11-30T09:12:03+00:00",
-      "summary": "UIT-studenter publiserer en AI-modell som støtter screening for kronisk obstruktiv lungesykdom (KOLS) med 92,2 % nøyaktighet i et SCIE Q1-tidsskrift.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZVJnYzZaVXJHM0xVMG12UE9HR0lzb1BTZ0Z3YUxCb1p4UU5MUVEzMzdneE96WW9HRkxlMDV1SVZ3MHVjdi1SZWFsVUpsc3FoV0lOSEVqTjBITHhyc2x6UTVMcUlEb0cwU3dERmlxdmgycXd6WUdncElvMmtmYXpmQTBSeVRDZVZRUnZqZmpRQ2tRbklDYnhvRXJoQXVDT19iVS0yR2ZzTl9PZXlmZk01NU0xMVdELTlRaHJ3RHdhYXN6MkxzajB1QlFyeldKd29QWE1kc0xsYnlQb0dEN0Vj?oc=5"
-        }
-      ],
-      "query": "Obstruktiv lungesykdom"
-    },
-    {
-      "id": "cb0f9992f5e8",
-      "title": "UIT-studenter forsker på kunstig intelligens for å gjenskape posisjonen og bevegelsesbanen til fotballspillere fra video på CSoNet 2026. - Vietnam.vn",
-      "published": "2026-11-30T02:46:41+00:00",
-      "summary": "UIT-studenter forsker på kunstig intelligens for å gjenskape posisjonen og bevegelsesbanen til fotballspillere fra video på CSoNet 2026.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWmN3V1hkQThVZW9pYk9UU2ZsaXp3VGZCRF9acmd2a18xZk5Sb1Z0elR4WllSU2xZZG5zbUtkSFlvUFd4UVNudjdpZC0zR2YxMHZFUC1LU3g3ci00Qlk2UWtfclRHeXpReXU1NzhoYmlFSllLdkNyZ1h6SEt6bmZxR2tBX2VranRpMW5GUGFYNGZYMXpqenA0TUEwa2VjTVFMcTZuQlcyalBncDlkM1Znb3paU3hKSW9jTkZwcm1PRzNKS2h4MGxxaTNn?oc=5"
-        }
-      ],
-      "query": "Obstruktiv lungesykdom"
-    },
-    {
-      "id": "faa90fbde3b2",
-      "title": "Å avkode immunforsvarets aldring åpner nye veier i kampen mot kreft. - Vietnam.vn",
-      "published": "2026-11-27T14:25:44+00:00",
-      "summary": "Å avkode immunforsvarets aldring åpner nye veier i kampen mot kreft.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZFMzNXhBZUNPRVR1Qzh4c2hWVmZobU5JOXM4dVRGMTlTdVlkaDBHUlZuak1UcE9HdkFfd0hjR2NsTTBDdUNxd1pWdVlWVDVCZ25mX0dHV0xyVzRXY0N3VHJ1dk5nRVB6UndaUnFzc0tISjJFTHFvWlVzQ0FwdjIyOFdRVk8?oc=5"
-        }
-      ],
-      "query": "Obstruktiv lungesykdom"
-    },
-    {
-      "id": "36c079159b96",
-      "title": "Redding av spedbarn med fullstendig atrioventrikulær blokk mens de fortsatt er i livmoren. - Vietnam.vn",
-      "published": "2026-11-27T10:18:37+00:00",
-      "summary": "Redding av spedbarn med fullstendig atrioventrikulær blokk mens de fortsatt er i livmoren.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbTZVMjFFZWpPYjM4ZHFQYzlaUDAwQ1c1bFZaQ0tyUUVaRGZWYXRJMjFUNjdaZmlnNjVjSFVOUzFQLXNZQ1dhdkRQdDNhZmFFOWlqUk44OGJQOEtOZ29MVi1GaEJWV3NlRjFHOGxxX1ItTHRuNWQwcFZvaktiMm90NDZLdXRnZw?oc=5"
-        }
-      ],
-      "query": "Obstruktiv lungesykdom"
-    },
-    {
-      "id": "146f01d03bf6",
-      "title": "Hotell på Rådhus­plassen: – En dårlig idé for alle andre enn utbygger - Stavanger Aftenblad",
-      "published": "2026-12-03T18:33:42+00:00",
-      "summary": "Hotell på Rådhus­plassen: – En dårlig idé for alle andre enn utbygger&nbsp;&nbsp;Stavanger Aftenblad",
-      "sources": [
-        {
-          "name": "Stavanger Aftenblad",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcXFpcE9wOUI1ZjdDQUU2ZW45M0k2WUNTWFctU0FtbnkzeG9INGE2WGRFMlpVT2RENFN0R012eEwyYlFBMHZxbmFtZVFqNG9BSkFBUUNDdE9GOXc0ejlxbzNrMEwxdm9pOGRMa01qaXlyWENwdFZpZWhtNGl3b3U1RGRleUhWdmR4bU05WXlCQQ?oc=5"
-        }
-      ],
-      "query": "PLAN"
-    },
-    {
-      "id": "d8b0abcb6a17",
-      "title": "Gourmetsalong, hesteveddeløp, DJ og aktiviteter for hele familien – gratis invitasjoner - Sortir à Paris",
-      "published": "2026-12-03T14:47:29+00:00",
-      "summary": "Gourmetsalong, hesteveddeløp, DJ og aktiviteter for hele familien – gratis invitasjoner&nbsp;&nbsp;Sortir à Paris",
-      "sources": [
-        {
-          "name": "Sortir à Paris",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbEFidExWSVg0SGZqZjhtWlBJQ0dia3VSaHJrWjZQSkNkY2diV0kyRjNBbTdLdmduUktpOTBYVnJseWpwSkFIRXlQNEdxaXRMWmN3MlRNeHZ0WXYxajZYYTdXazBxY1RCNTNUd0hMOEhtY2Y5RGpxZVRoWG5DcVRPMUozN1Z3YTdlSXk4eXVPQUtGdGpaNXdFZTZrTHZOZjBHRGZodnM4eUl1c0NEQm5JdWR1N3NzR0JtaHJodnZwWHp0ZEhmRkpsTQ?oc=5"
-        }
-      ],
-      "query": "PLAN"
-    },
-    {
-      "id": "c79aef0707b0",
-      "title": "Lam Dong-provinsen utvikler en plan for å fremme og markedsføre turisme i utenlandske markeder. - Vietnam.vn",
-      "published": "2026-12-03T12:02:16+00:00",
-      "summary": "Lam Dong-provinsen utvikler en plan for å fremme og markedsføre turisme i utenlandske markeder.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeTFCRUl4VURCMW9hZDZHZDUxS3JkSTk1SGlORXNOYTBURWxuY0I4WXkwNW91X2RUeXo0YVBOTkVGdm42OFg4Rmc3VTBYSVF0Xy02R2U0TWpfdG5pM19IRGU3NDdLMEwwTWFyWGJwVV9DbkViWEZrUFVPRXVUcnVXaGJiSWx6QTI1dElCNzMydkpHcDdzTTA4ZlZEaHBnV1oyR3EzeEtsOA?oc=5"
-        }
-      ],
-      "query": "PLAN"
-    },
-    {
-      "id": "0fe561cbc443",
-      "title": "Varsel om oppstart av detaljregulering for Myrlund og høring av forslag til planprogram - Porsanger kommune",
-      "published": "2026-12-03T12:00:42+00:00",
-      "summary": "Varsel om oppstart av detaljregulering for Myrlund og høring av forslag til planprogram&nbsp;&nbsp;Porsanger kommune",
-      "sources": [
-        {
-          "name": "Porsanger kommune",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNVRXaDBuNV9yRW1jdHF3SnIzOVBqd0VGTFA3Y1JmbHY4OTNVWW11anJTUTREVERneWRjUThDdXRIdTBqY3JGanNOdmUxN1pYLUp6TXc2RlBrTWkyTWVRSG9vTzU3bS1Sb2xEVVk5QUt0WU9RRzdLNmh4ZjUtYm51VHlCaE1QaEQ0RVZiZG85TDY2dUZDOVJxVTJvM1podGEta1l6MmFfM3IzQ3RyR290UUR3LVR2aXVUc09uOWhHbUJYNldMN1JrRWRmTmFDT01kdDREbXRB?oc=5"
-        }
-      ],
-      "query": "PLAN"
-    },
-    {
-      "id": "c33c7b84ecbc",
-      "title": "Verdens beste manager har en plan, men først skal Champions League vinnes igjen - Sporten.com",
-      "published": "2026-12-03T11:44:27+00:00",
-      "summary": "Verdens beste manager har en plan, men først skal Champions League vinnes igjen&nbsp;&nbsp;Sporten.com",
-      "sources": [
-        {
-          "name": "Sporten.com",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeUFYMDQwTzhHQ0RnU00tN3NiTkVxSktZMFBaSDRsQVRSSVNwR0tKQnB2bUVxaGdWLXBkZmEtaDNBYjEzdE1wcjhMUHlkQjhxb3FxSXZ1VDlZbmRQR3E3MGZMRXQyLVh1TUFhTHZxaF80S204dnJ5ZlFKbnp0QmExV3NkVzFKeWM3cjZWSVlwdExWbTNvejBVUVdXMGVySno0?oc=5"
-        }
-      ],
-      "query": "PLAN"
-    },
-    {
-      "id": "8293679f3ca8",
-      "title": "(+) Sopra Steria innrømmer KI-feil: Ga ansatte Claude-tilgang uten en plan - digi.no",
-      "published": "2026-12-03T10:32:30+00:00",
-      "summary": "(+) Sopra Steria innrømmer KI-feil: Ga ansatte Claude-tilgang uten en plan&nbsp;&nbsp;digi.no",
-      "sources": [
-        {
-          "name": "digi.no",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYVNkZmNVenVTTHhObTlyaHVDejd0WVJFVG9XYkFSeGxEd0ZFZzdJZG5xMGpNWmxYRkhKMDJRNzg4dkF1UkJGTVZhLUk5ZkhZc3ZCSUtscFhpRTlZcEwyTUhoZm04ajRUc3FoNm43U0RESm8ybWhqQUhKUkZzb1l5QWJwaHFmb3V6MHVPclhwa1c3ZjZvS1VzckJVSl8tZFBpd2RmcFdtYTFLczAwR1NPU2pGTVhZZFNR?oc=5"
-        }
-      ],
-      "query": "PLAN"
-    },
-    {
-      "id": "8b6d16057320",
-      "title": "Barnehage, Sunnfjord | Åtvarar mot ny plan: – Heilt uakseptabelt - Firda",
-      "published": "2026-12-03T09:07:42+00:00",
-      "summary": "Barnehage, Sunnfjord | Åtvarar mot ny plan: – Heilt uakseptabelt&nbsp;&nbsp;Firda",
-      "sources": [
-        {
-          "name": "Firda",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5xdXlIbVdWWTFRbU9lNzhGWHFsR1piREF6d3BvSkRVX1dWWmdiUExzdURTNWhyaXlLZERWc0hzSTlMY1hMaGk4Y0pVVzZWbE93OElzcXc2REJ5Z2pHdENyaUZKc0FwTVNTcVVmX2V6MWpjcUVRVlF6YU9EVkFfQQ?oc=5"
-        }
-      ],
-      "query": "PLAN"
-    },
-    {
-      "id": "90cdaeade915",
-      "title": "Joikens hjem – En plan for handling- vårt høringssvar… - Ságat",
-      "published": "2026-12-03T07:15:43+00:00",
-      "summary": "Joikens hjem – En plan for handling- vårt høringssvar…&nbsp;&nbsp;Ságat",
-      "sources": [
-        {
-          "name": "Ságat",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOc1pSQm85VE5yTVFMSzBLWkVUM0Z1a1lOU2IxWDdXYnJfTHg0c0ZPMVVXeS00QTloblk0R2R6Y29nOGZnc05HU0hEWXBXTExnS0hfZ3U3UEFVOGVaRkhzdXA1eGlCa19QQm5KOHluc0RBV0lxc1c4aG1mOUdHNlJ4LTdvWVQ1V0U?oc=5"
-        }
-      ],
-      "query": "PLAN"
-    },
-    {
-      "id": "071e8f9f54a7",
-      "title": "Offentlig ettersyn: småbåthavn på Verkstomten, Straumsneset - Askøy kommune",
-      "published": "2026-12-02T23:02:44+00:00",
-      "summary": "Offentlig ettersyn: småbåthavn på Verkstomten, Straumsneset&nbsp;&nbsp;Askøy kommune",
-      "sources": [
-        {
-          "name": "Askøy kommune",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbkI3TlZJZWlRLVlXVWJISWhEWWZnLWVWeDFENGFqb0RHc1J4SmFxX1hoR01vbm9NdnpUaTNuMVJfNVF1X0tKb19vbWR1SE9mZVlyemJVZXJhdmE1Vjh4WFI1RjRGQWFlMUgtbHJMcmxrZzF1UUhPdThTZVE3LWFoeVRkUkxIaDl1ZlRNTEFSX0UzVUtZRWJiWDN0X2RSWW8?oc=5"
-        }
-      ],
-      "query": "PLAN"
-    },
-    {
-      "id": "447cf9187157",
-      "title": "Lekket USA-plan for Arktis – tre allierte får klar beskjed - ABC Nyheter",
-      "published": "2026-12-02T19:57:13+00:00",
-      "summary": "Lekket USA-plan for Arktis – tre allierte får klar beskjed&nbsp;&nbsp;ABC Nyheter",
-      "sources": [
-        {
-          "name": "ABC Nyheter",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeGMyR2piQnBFX2pkcEdUcFB2SVFJREEyb05FZENtcnZleWplMWgwOW1CVnNKQ2hSUlFoWnRVQlFVU3RGNXh0Z3hONVJNR1dKOWJacHVQbUJVRjREdDRXM21kWlctWFh6bXl1N2FZQVkwZ0l2X2tBeklrT1Y4bVpjYkljbTdlb1V4VVVFcFNHTDFGRmFZZFI1SnJCOGJRYVU?oc=5"
-        }
-      ],
-      "query": "PLAN"
-    },
-    {
-      "id": "b32d288d5e4e",
-      "title": "Bella Hadid åpner seg om presset ved å være modell og helseproblemene sine etter forsidefotograferingen sin for Harper's Bazaar. - Vietnam.vn",
-      "published": "2026-11-29T09:55:08+00:00",
-      "summary": "Bella Hadid åpner seg om presset ved å være modell og helseproblemene sine etter forsidefotograferingen sin for Harper's Bazaar.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRzd1OUpaYVlsT0dXR21xeF81eTdCZXpXZmc3NTBtQTZoWFplZmxlN2VLTzBoWmVja0pxeUpPbFhjTEhBa3czOU5yNC1FT09WLXZhTUJ3Z3pXYTgxRENidnZtMTNGUjRVWU1xT1FvbHJpUFU5TkxZV2JHbm1VNlZTS191RS14VEZlS3dYOTZkdDVvQ25PRWFBNjBrUUwtOUdyMG5PQ1EzNGZDc0hBeEZGQ2dpVXI5NXRMamc?oc=5"
-        }
-      ],
-      "query": "POTS"
+      "query": "aneurisme i hjernen"
     }
   ]
 }
