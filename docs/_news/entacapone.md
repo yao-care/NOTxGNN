@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Entacapone?">
-<strong>Entacapone</strong> har for tiden <strong>5 nyhetssaker</strong> og 10 predikerte indikasjoner.
+<strong>Entacapone</strong> har for tiden <strong>6 nyhetssaker</strong> og 10 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Entacapone med de sist
 <p><a href="{{ '/drugs/entacapone/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (5)
+## Relaterte nyheter (6)
 
 ### [Lam Dong-provinsen utvikler en plan for å fremme og markedsføre turisme i utenlandske markeder.](https://news.google.com/rss/articles/CBMipwFBVV95cUxOeTFCRUl4VURCMW9hZDZHZDUxS3JkSTk1SGlORXNOYTBURWxuY0I4WXkwNW91X2RUeXo0YVBOTkVGdm42OFg4Rmc3VTBYSVF0Xy02R2U0TWpfdG5pM19IRGU3NDdLMEwwTWFyWGJwVV9DbkViWEZrUFVPRXVUcnVXaGJiSWx6QTI1dElCNzMydkpHcDdzTTA4ZlZEaHBnV1oyR3EzeEtsOA?oc=5)
 
@@ -91,6 +91,16 @@ Kilde: [Firda](https://news.google.com/rss/articles/CBMifkFVX3lxTE5xdXlIbVdWWTFR
 <span class="news-basis">Sammenheng: “PLAN” → predikert indikasjon «PLA2G6-assosiert nevrodegenerasjon (PLA2G6-associated neurodegeneration)» (L5)</span>
 
 Kilde: [Ságat](https://news.google.com/rss/articles/CBMihwFBVV95cUxOc1pSQm85VE5yTVFMSzBLWkVUM0Z1a1lOU2IxWDdXYnJfTHg0c0ZPMVVXeS00QTloblk0R2R6Y29nOGZnc05HU0hEWXBXTExnS0hfZ3U3UEFVOGVaRkhzdXA1eGlCa19QQm5KOHluc0RBV0lxc1c4aG1mOUdHNlJ4LTdvWVQ1V0U?oc=5)
+
+---
+
+### [Lekket USA-plan for Arktis – tre allierte får klar beskjed - ABC Nyheter](https://news.google.com/rss/articles/CBMinwFBVV95cUxQeGMyR2piQnBFX2pkcEdUcFB2SVFJREEyb05FZENtcnZleWplMWgwOW1CVnNKQ2hSUlFoWnRVQlFVU3RGNXh0Z3hONVJNR1dKOWJacHVQbUJVRjREdDRXM21kWlctWFh6bXl1N2FZQVkwZ0l2X2tBeklrT1Y4bVpjYkljbTdlb1V4VVVFcFNHTDFGRmFZZFI1SnJCOGJRYVU?oc=5)
+
+2026-12-02 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Sammenheng: “PLAN” → predikert indikasjon «PLA2G6-assosiert nevrodegenerasjon (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Kilde: [ABC Nyheter](https://news.google.com/rss/articles/CBMinwFBVV95cUxQeGMyR2piQnBFX2pkcEdUcFB2SVFJREEyb05FZENtcnZleWplMWgwOW1CVnNKQ2hSUlFoWnRVQlFVU3RGNXh0Z3hONVJNR1dKOWJacHVQbUJVRjREdDRXM21kWlctWFh6bXl1N2FZQVkwZ0l2X2tBeklrT1Y4bVpjYkljbTdlb1V4VVVFcFNHTDFGRmFZZFI1SnJCOGJRYVU?oc=5)
 
 ---
 

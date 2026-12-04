@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-04T00:02:52.480534+00:00",
-  "count": 11,
+  "generated": "2026-12-04T00:55:25.401489+00:00",
+  "count": 12,
   "news": [
     {
       "id": "c79aef0707b0",
@@ -170,6 +170,46 @@
         {
           "name": "Ságat",
           "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOc1pSQm85VE5yTVFMSzBLWkVUM0Z1a1lOU2IxWDdXYnJfTHg0c0ZPMVVXeS00QTloblk0R2R6Y29nOGZnc05HU0hEWXBXTExnS0hfZ3U3UEFVOGVaRkhzdXA1eGlCa19QQm5KOHluc0RBV0lxc1c4aG1mOUdHNlJ4LTdvWVQ1V0U?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "447cf9187157",
+      "title": "Lekket USA-plan for Arktis – tre allierte får klar beskjed - ABC Nyheter",
+      "published": "2026-12-02T19:57:13+00:00",
+      "sources": [
+        {
+          "name": "ABC Nyheter",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeGMyR2piQnBFX2pkcEdUcFB2SVFJREEyb05FZENtcnZleWplMWgwOW1CVnNKQ2hSUlFoWnRVQlFVU3RGNXh0Z3hONVJNR1dKOWJacHVQbUJVRjREdDRXM21kWlctWFh6bXl1N2FZQVkwZ0l2X2tBeklrT1Y4bVpjYkljbTdlb1V4VVVFcFNHTDFGRmFZZFI1SnJCOGJRYVU?oc=5"
         }
       ],
       "keywords": [

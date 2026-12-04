@@ -1,6 +1,6 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-04T00:02:08.104800+00:00",
+  "fetched_at": "2026-12-04T00:54:39.082221+00:00",
   "count": 26,
   "queries": [
     "Hypoalfalipoproteinemi",
@@ -64,7 +64,7 @@
     "Paget sykdom",
     "Paget-Schroetters syndrom"
   ],
-  "failed": 14,
+  "failed": 3,
   "news": [
     {
       "id": "3f64d48cdb6f",
@@ -275,19 +275,6 @@
       "query": "PLAN"
     },
     {
-      "id": "cad76bc90ed4",
-      "title": "Flertall på Stortinget for datasenter-forlik - Nettavisen",
-      "published": "2026-12-03T15:39:35+00:00",
-      "summary": "Flertall på Stortinget for datasenter-forlik&nbsp;&nbsp;Nettavisen",
-      "sources": [
-        {
-          "name": "Nettavisen",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMG5uX2tQb2IxeGtLdHlZckNKUDFzRFNnSDNZMmFWU0pUeVFTM3Jfd0wyTEVhQ196S0dZYjRuaXdfVnplVlRQYjRYeS1ReUZCT1FmVEVxcTRWMzkxTXNiLXJMUkk1OHQteHREUEZuWmsyaGVPWmZiMWlkLUVqQnBndi1OSUoyZUhxWDNwNDhHZGstT3dBWm5Ibg?oc=5"
-        }
-      ],
-      "query": "PLAN"
-    },
-    {
       "id": "d8b0abcb6a17",
       "title": "Gourmetsalong, hesteveddeløp, DJ og aktiviteter for hele familien – gratis invitasjoner - Sortir à Paris",
       "published": "2026-12-03T14:47:29+00:00",
@@ -322,19 +309,6 @@
         {
           "name": "Porsanger kommune",
           "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPNVRXaDBuNV9yRW1jdHF3SnIzOVBqd0VGTFA3Y1JmbHY4OTNVWW11anJTUTREVERneWRjUThDdXRIdTBqY3JGanNOdmUxN1pYLUp6TXc2RlBrTWkyTWVRSG9vTzU3bS1Sb2xEVVk5QUt0WU9RRzdLNmh4ZjUtYm51VHlCaE1QaEQ0RVZiZG85TDY2dUZDOVJxVTJvM1podGEta1l6MmFfM3IzQ3RyR290UUR3LVR2aXVUc09uOWhHbUJYNldMN1JrRWRmTmFDT01kdDREbXRB?oc=5"
-        }
-      ],
-      "query": "PLAN"
-    },
-    {
-      "id": "524cb4e76f3b",
-      "title": "Implementer en omfattende gjennomgangsplan av luftfartssikkerhetsforholdene på flyplasser over hele landet. - Vietnam.vn",
-      "published": "2026-12-03T11:47:56+00:00",
-      "summary": "Implementer en omfattende gjennomgangsplan av luftfartssikkerhetsforholdene på flyplasser over hele landet.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPc0lDWWtQZDRNWDVzR0JkX0NTZ2ZUT2ttRjJZempFdXNsYldzVVR0NGhmLUdJclNxR01FYTFCS1htYWdGRHlISWR2dng0RVZucVdkeW5tLVYwSkxVRmVGcVExOWNzVklXN094U29WaUdNTVp2ajlGQzZ1Qy1sN0dIZktXUE5PVjhpdVJDYVdXclotQ0paRFpNNDNrcmIta1pTR09MUmFqQ1NicGpXLXk2MmhXRkUyVjNhcUM1S2FyVXFzdm04ZTNkbVkzVnlpV0htejlZRDlB?oc=5"
         }
       ],
       "query": "PLAN"
@@ -387,6 +361,32 @@
         {
           "name": "Ságat",
           "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOc1pSQm85VE5yTVFMSzBLWkVUM0Z1a1lOU2IxWDdXYnJfTHg0c0ZPMVVXeS00QTloblk0R2R6Y29nOGZnc05HU0hEWXBXTExnS0hfZ3U3UEFVOGVaRkhzdXA1eGlCa19QQm5KOHluc0RBV0lxc1c4aG1mOUdHNlJ4LTdvWVQ1V0U?oc=5"
+        }
+      ],
+      "query": "PLAN"
+    },
+    {
+      "id": "071e8f9f54a7",
+      "title": "Offentlig ettersyn: småbåthavn på Verkstomten, Straumsneset - Askøy kommune",
+      "published": "2026-12-02T23:02:44+00:00",
+      "summary": "Offentlig ettersyn: småbåthavn på Verkstomten, Straumsneset&nbsp;&nbsp;Askøy kommune",
+      "sources": [
+        {
+          "name": "Askøy kommune",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbkI3TlZJZWlRLVlXVWJISWhEWWZnLWVWeDFENGFqb0RHc1J4SmFxX1hoR01vbm9NdnpUaTNuMVJfNVF1X0tKb19vbWR1SE9mZVlyemJVZXJhdmE1Vjh4WFI1RjRGQWFlMUgtbHJMcmxrZzF1UUhPdThTZVE3LWFoeVRkUkxIaDl1ZlRNTEFSX0UzVUtZRWJiWDN0X2RSWW8?oc=5"
+        }
+      ],
+      "query": "PLAN"
+    },
+    {
+      "id": "447cf9187157",
+      "title": "Lekket USA-plan for Arktis – tre allierte får klar beskjed - ABC Nyheter",
+      "published": "2026-12-02T19:57:13+00:00",
+      "summary": "Lekket USA-plan for Arktis – tre allierte får klar beskjed&nbsp;&nbsp;ABC Nyheter",
+      "sources": [
+        {
+          "name": "ABC Nyheter",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeGMyR2piQnBFX2pkcEdUcFB2SVFJREEyb05FZENtcnZleWplMWgwOW1CVnNKQ2hSUlFoWnRVQlFVU3RGNXh0Z3hONVJNR1dKOWJacHVQbUJVRjREdDRXM21kWlctWFh6bXl1N2FZQVkwZ0l2X2tBeklrT1Y4bVpjYkljbTdlb1V4VVVFcFNHTDFGRmFZZFI1SnJCOGJRYVU?oc=5"
         }
       ],
       "query": "PLAN"
