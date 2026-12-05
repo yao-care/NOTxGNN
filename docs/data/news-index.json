@@ -1,7 +1,122 @@
 {
-  "generated": "2026-12-05T03:35:22.813752+00:00",
-  "count": 30,
+  "generated": "2026-12-05T13:14:14.965387+00:00",
+  "count": 34,
   "news": [
+    {
+      "id": "ffdbea8a710b",
+      "title": "Fibromyalgi er en reell diagnose, ikke «bare plager» - Dagens Medisin",
+      "published": "2026-12-04T05:07:00+00:00",
+      "sources": [
+        {
+          "name": "Dagens Medisin",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTnh5STdsNHA5aGYzb1FhZHJ0UVNMS1FrZEU1S2JsOWxLdGVvWm9yVDhDdEVLTEhhQUxhYjNEU21JeHJ1RTd2bjJWX3Y0QUZJTmdVckhIVjlud1ZMZU9lVXIwOVBIVUlMUENkS1NGcnNuY3dzY3BiSmNJY1VnOHUxdWpwQkFnTGNSWU5ZUVlIc2lMSTlBMm1Kc01IUEt5eEcwTW1lbHFHSllvMzdOSFRzc1loN1V0LWwwZHQ0VnlSVjlsWDY2YUFtNDc2Tlp4dw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromyalgi",
+          "related_drugs": [
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ceda2fbe3ce3",
+      "title": "FHI bekymret for rask spredning av multiresistente bakterier",
+      "published": "2026-12-01T06:28:57+00:00",
+      "sources": [
+        {
+          "name": "Sykepleien",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1DU0RNaXk5cFZ4UVBNX05kVmpCQjluWkhPVVpMYjR5QVBUWkdoTDNSak4yZjlfTndLclB4a3B4cVJtZ1Qzb3BKNnNLdWMxTWxKTzROMTdlSDU5cWZSR1RkUkpuSUl5TklaZmVTUld4VGxTdDVheENaOWk4RWFiYVU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "metastatic neoplasm",
+          "keyword": "spredning",
+          "related_drugs": [
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "873f9694ee8a",
+      "title": "Behandling mot fibromyalgi: - Kan redusere smerte og bedre søvn betydelig",
+      "published": "2026-11-30T21:30:00+00:00",
+      "sources": [
+        {
+          "name": "kk.no",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd255MmZSSFExLUYxSURuV2h0TlhzeTVtalJSQkN1akVkMlBXd1pZd01GVnBIaVQyNXNRQ2ZhUHJMdzdKcUpPWXVlQ3JWNFRzVUotWFJ6SFFyWmlsZm8wLXV6c3VMVHdlTVYxUkpfMGNQZllTN3FGaGcyRmVucWpzdEwwMzFCRlY0UzhlR3o1SDlSM2lMZnIyS0Y3ak5nbHhsYWxkVEdR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "fibromyalgia",
+          "keyword": "fibromyalgi",
+          "related_drugs": [
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "39af808daaf2",
+      "title": "Etter å ha hatt svart avføring, ble en 18 år gammel mann overrasket over å oppdage et blødende duodenalsår.",
+      "published": "2026-11-29T15:30:24+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOb3dvQU1pUThhRnUzbmtwR2EweEdEcmwtRFJuc082UHluRWhnQUo3UENyNDlEeGdLRXNHZzF1VTFhd21Xd0IyanhqSXNBeEtwZWMwZzhEZEhPSlc5UG81d255b2V0STM5NWxGaVQ2UjNrUHVVbGZGclBnWTBraW14WDk5MGpBeENpdUpkSmVyT3lFODF6SnpDTThLWTc3TUo2bF9mc2lGMmxyQTF2Q2Zv?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "duodenal ulcer",
+          "keyword": "duodenalsår",
+          "related_drugs": [
+            {
+              "slug": "prucalopride",
+              "name": "Prucalopride",
+              "url": "/drugs/prucalopride/"
+            },
+            {
+              "slug": "raloxifene",
+              "name": "Raloxifene",
+              "url": "/drugs/raloxifene/"
+            },
+            {
+              "slug": "teriparatide",
+              "name": "Teriparatide",
+              "url": "/drugs/teriparatide/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "6fb34b6fe8df",
       "title": "Vanskeligheter med å gå, urinveisdysfunksjon: Farlig karsykdom i ryggmargen påvist.",

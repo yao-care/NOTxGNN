@@ -469,12 +469,17 @@
     {
       "url": "/news/ofatumumab/",
       "title": "Nyheter om Ofatumumab",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
       "count": 2
+    },
+    {
+      "url": "/news/metastatic-neoplasm/",
+      "title": "Nyheter om spredning (metastatic neoplasm)",
+      "count": 1
     }
   ],
   "/drugs/olanzapine/": [
@@ -594,6 +599,30 @@
     {
       "url": "/news/leprosy/",
       "title": "Nyheter om spedalskhet (leprosy)",
+      "count": 1
+    }
+  ],
+  "/drugs/prucalopride/": [
+    {
+      "url": "/news/prucalopride/",
+      "title": "Nyheter om Prucalopride",
+      "count": 1
+    },
+    {
+      "url": "/news/duodenal-ulcer/",
+      "title": "Nyheter om duodenalsår (duodenal ulcer)",
+      "count": 1
+    }
+  ],
+  "/drugs/raloxifene/": [
+    {
+      "url": "/news/raloxifene/",
+      "title": "Nyheter om Raloxifene",
+      "count": 1
+    },
+    {
+      "url": "/news/duodenal-ulcer/",
+      "title": "Nyheter om duodenalsår (duodenal ulcer)",
       "count": 1
     }
   ],
@@ -734,6 +763,18 @@
       "count": 1
     }
   ],
+  "/drugs/teriparatide/": [
+    {
+      "url": "/news/teriparatide/",
+      "title": "Nyheter om Teriparatide",
+      "count": 1
+    },
+    {
+      "url": "/news/duodenal-ulcer/",
+      "title": "Nyheter om duodenalsår (duodenal ulcer)",
+      "count": 1
+    }
+  ],
   "/drugs/tezacaftor/": [
     {
       "url": "/news/tezacaftor/",
@@ -818,6 +859,18 @@
       "count": 2
     }
   ],
+  "/drugs/venetoclax/": [
+    {
+      "url": "/news/venetoclax/",
+      "title": "Nyheter om Venetoclax",
+      "count": 1
+    },
+    {
+      "url": "/news/metastatic-neoplasm/",
+      "title": "Nyheter om spredning (metastatic neoplasm)",
+      "count": 1
+    }
+  ],
   "/drugs/vildagliptin/": [
     {
       "url": "/news/vildagliptin/",
@@ -828,6 +881,18 @@
       "url": "/news/diabetes-mellitus/",
       "title": "Nyheter om diabetes (diabetes mellitus)",
       "count": 1
+    }
+  ],
+  "/drugs/zonisamide/": [
+    {
+      "url": "/news/zonisamide/",
+      "title": "Nyheter om Zonisamide",
+      "count": 2
+    },
+    {
+      "url": "/news/fibromyalgia/",
+      "title": "Nyheter om fibromyalgi (fibromyalgia)",
+      "count": 2
     }
   ]
 }
