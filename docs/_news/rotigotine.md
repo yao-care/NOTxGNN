@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Rotigotine. 10 predikerte indikasjoner."
 permalink: /news/rotigotine/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-05
 ---
 
 # Nyheter om Rotigotine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Rotigotine?">
-<strong>Rotigotine</strong> har for tiden <strong>9 nyhetssaker</strong> og 10 predikerte indikasjoner.
+<strong>Rotigotine</strong> har for tiden <strong>10 nyhetssaker</strong> og 10 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -28,7 +28,7 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Rotigotine med de sist
 <li><strong>Evidensnivå</strong>: L5</li>
 <li><strong>Predikerte indikasjoner (10)</strong>:<ul>
 <li>ADHD (attention deficit-hyperactivity disorder)</li>
-<li>schizophrenia</li>
+<li class="indication-matched">schizophrenia<span class="indication-tag">📰 schizofreni</span></li>
 <li>polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis</li>
 <li>Aarskog-Scott-syndrom (faciodigitogenital syndrome)</li>
 <li>congenital disorder of glycosylation with defective fucosylation</li>
@@ -42,7 +42,7 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Rotigotine med de sist
 <p><a href="{{ '/drugs/rotigotine/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (9)
+## Relaterte nyheter (10)
 
 ### [Politi-rektor vil opne for studentar med ADHD - Framsida | Framtida](https://news.google.com/rss/articles/CBMiggFBVV95cUxPS1YwNlBKTDJnRTVpbkh5NkdDUVhPeXN1VXN0TkdHOWR1WnQ4bGpaaXpydG1YRkZOc0JyWjlzNVBQbDJaNk9SMXRwWEhaMEdfOVdBY1ppS2lidjZscmlKUHVoeU9SWWhJZVZwVnZJSERFRHpiQ3M5VFdoZ01pTHU4S193?oc=5)
 
@@ -131,6 +131,16 @@ Kilde: [Dagens Perspektiv](https://news.google.com/rss/articles/CBMijwFBVV95cUxN
 <span class="news-basis">Sammenheng: “ADHD” → predikert indikasjon «ADHD (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Kilde: [Tidsskrift for Den norske legeforening](https://news.google.com/rss/articles/CBMihAFBVV95cUxONm80cFpjSVFETlkzS285dnJTUndVeTF5bEtyWVhsOXpTbHh6NmhRclFTMnJuY0cycm5ZbGhxOVBLcUo4R2h1aldGYmZnN0NRQTViVlRBTTVnUWstbVp6YjExb0dwY2J2ZUwtc2JOdFdzNTMwNWJONzRCR3lkTUhvU1pRUDU?oc=5)
+
+---
+
+### [Mange med schizofreni kan ha uoppdaget hjertesykdom](https://news.google.com/rss/articles/CBMifkFVX3lxTFBpanJFb0M3WFBMREdiZVlLWnk0VFZJOVlZRVhjM1Rpc19ZeXQ5Sm52REJqbUx2cFlLRmRGb05vamRCRXVBd2tFWkdqbEprdzVmOUdLd29EeW91NF9nQ1YzbVZMMDlOeTVPTjRPbVVIVDM3aWxfSmI1TFZxVlh4dw?oc=5)
+
+2026-12-02 <span class="news-indication-tag">hjertesykdom</span> <span class="news-indication-tag">schizofreni</span>
+
+<span class="news-basis">Sammenheng: “schizofreni” → predikert indikasjon «schizophrenia» (L5)</span>
+
+Kilde: [Sykepleien](https://news.google.com/rss/articles/CBMifkFVX3lxTFBpanJFb0M3WFBMREdiZVlLWnk0VFZJOVlZRVhjM1Rpc19ZeXQ5Sm52REJqbUx2cFlLRmRGb05vamRCRXVBd2tFWkdqbEprdzVmOUdLd29EeW91NF9nQ1YzbVZMMDlOeTVPTjRPbVVIVDM3aWxfSmI1TFZxVlh4dw?oc=5)
 
 ---
 

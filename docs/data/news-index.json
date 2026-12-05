@@ -1,7 +1,185 @@
 {
-  "generated": "2026-12-04T21:57:49.247822+00:00",
-  "count": 24,
+  "generated": "2026-12-05T03:35:22.813752+00:00",
+  "count": 30,
   "news": [
+    {
+      "id": "6fb34b6fe8df",
+      "title": "Vanskeligheter med å gå, urinveisdysfunksjon: Farlig karsykdom i ryggmargen påvist.",
+      "published": "2026-12-03T12:28:23+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb2E4TGRxZGNlOUlDMW1tTVNyZ1RiVFNXTElRVjRoUzViZktpamlPVUhrUkRLTTluMUE2d0pjbnJuVG1DNENOQjBPbmlJbmdpTVpwTThTbU9VREVCbWtEWm12amZzcmFtN3o0LTc4WDJ3dUFCREU4Yi1TcW9DRFFfOUhnWGxXaWdBYktJRmFTSHptR3lDSGo0RmZhc1BLT2I5YUl6ZTlR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "vascular disease",
+          "keyword": "karsykdom",
+          "related_drugs": [
+            {
+              "slug": "atosiban",
+              "name": "Atosiban",
+              "url": "/drugs/atosiban/"
+            },
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6b61271723f0",
+      "title": "An Giang-provinsen gjennomfører opplæring i forebygging av hjerte- og karsykdommer hos eldre.",
+      "published": "2026-12-03T09:58:06+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcHEtRWxjNjhWc2RhcHFRS3plTV9ta0ZhQXl0V1BLNHdkMkdhb2lMYkt4WFo2TkdQdW9aX25DOEdPU2xidzl1OElHR1ZYN0dBYlZqUTloUW5UY21Tc1NPMWoxSkRTSmdQZk9aN190OE1DQk55aVFISjVMOG53Ymg3N2dDc1Z6N055My1ueE05WFdjQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "vascular disease",
+          "keyword": "karsykdommer",
+          "related_drugs": [
+            {
+              "slug": "atosiban",
+              "name": "Atosiban",
+              "url": "/drugs/atosiban/"
+            },
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "389bcd14cf14",
+      "title": "Kroppsformen kan avsløre om du er utsatt for hjertesykdom og diabetes, viser ny studie - Illustrert Vitenskap",
+      "published": "2026-12-02T04:00:23+00:00",
+      "sources": [
+        {
+          "name": "Illustrert Vitenskap",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdEt5VmxwZ1JhM21XN04tT2FHekVGM0Rmc1FSNFhFc3EtWXRHRW5mMldhMkNIaThZQVVHSUc4c0JlZGZKdXM1RG5BMlUzYXpuT2Z5b2tUQjhiWkZNQTRrTzhTQmdiQmt0LUtnSU1QYk5jZXNVNkV5aGY2WUlJeDRQN053a1R3M21NNTN3c2JadFZHUEI1R3J4ZUFWMF81STdrRVJXN2ZndkpqSDRFS2c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "hjertesykdom",
+          "related_drugs": [
+            {
+              "slug": "valsartan",
+              "name": "Valsartan",
+              "url": "/drugs/valsartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "34322865bbdd",
+      "title": "Mange med schizofreni kan ha uoppdaget hjertesykdom",
+      "published": "2026-12-02T02:02:00+00:00",
+      "sources": [
+        {
+          "name": "Sykepleien",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBpanJFb0M3WFBMREdiZVlLWnk0VFZJOVlZRVhjM1Rpc19ZeXQ5Sm52REJqbUx2cFlLRmRGb05vamRCRXVBd2tFWkdqbEprdzVmOUdLd29EeW91NF9nQ1YzbVZMMDlOeTVPTjRPbVVIVDM3aWxfSmI1TFZxVlh4dw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "hjertesykdom",
+          "related_drugs": [
+            {
+              "slug": "valsartan",
+              "name": "Valsartan",
+              "url": "/drugs/valsartan/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizofreni",
+          "related_drugs": [
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e6b1564300df",
+      "title": "Ny studie: Ett tidlig faresignal kan varsle om alvorlig hjertesykdom opptil 30 år før du rammes - Illustrert Vitenskap",
+      "published": "2026-11-30T19:30:09+00:00",
+      "sources": [
+        {
+          "name": "Illustrert Vitenskap",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQ21GVzFaY2tVTHlKVUVGRWEtZDdFX3F5Z1prXy0xSzR6cVZVb2JkSkhoV3ZkUXYtR2lIRE5udDF3UXB0TndabTh3N1Y4cWEyMXNsNHBSUXg4RTViWkM1OG14a1FfaXdPRy00dVFZaGUteFVjTUdGYkdJTjdfSWc1ZzdyaTN6S3RCbl9kVjB6SnV0LXNRRkxKTG82NldtdXRuQW1rZ1dRYVRpNDZQR09mUmxKVXlrZVhQVVE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "hjertesykdom",
+          "related_drugs": [
+            {
+              "slug": "valsartan",
+              "name": "Valsartan",
+              "url": "/drugs/valsartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a57e34da363c",
+      "title": "Motstandskraft etter hjerneslag",
+      "published": "2026-11-30T05:05:04+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9QUTBVRlNwdEZ2STVoa00tWE9NdGhJM0tJQ2ZMeUxsX1hsSEJVandZODFrNzNEa2VCcGtUcllFcDNDeG1XYWlxeWFaTWE3d1E2eFRUSGZLaXR1Vk5BUWw0T2dUNA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "hjerneslag",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "4f6e691e8b03",
       "title": "Politi-rektor vil opne for studentar med ADHD - Framsida | Framtida",

@@ -1,16 +1,117 @@
 ---
-layout: id_redirect
-permalink: /news/valsartan/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Nyheter om Valsartan"
+parent: Helsenyheter
 nav_exclude: true
+description: "Helsenyheter om Valsartan. 6 predikerte indikasjoner."
+permalink: /news/valsartan/
+last_modified_at: 2026-12-05
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/valsartan/">
-<meta http-equiv="refresh" content="0; url=/drugs/valsartan/">
-<script>location="/drugs/valsartan/"</script>
-<a href="/drugs/valsartan/">/drugs/valsartan/</a>
-</html>
+
+# Nyheter om Valsartan
+
+[← Tilbake til nyhetsoversikten]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Hvilke nyheter finnes om Valsartan?">
+<strong>Valsartan</strong> har for tiden <strong>3 nyhetssaker</strong> og 6 predikerte indikasjoner.
+</p>
+
+<div class="key-takeaway">
+Denne siden kombinerer de AI-predikerte indikasjonene for Valsartan med de siste helsenyhetene. Indikasjoner merket med oransje har vært omtalt i nyhetene nylig.
+</div>
+
+<div class="drug-info-card">
+<strong>Legemiddelinformasjon</strong>
+<ul>
+<li><strong>Evidensnivå</strong>: L4</li>
+<li><strong>Predikerte indikasjoner (6)</strong>:<ul>
+<li>Malign hypertensiv nyresykdom (malignant hypertensive renal disease)</li>
+<li>pulmonary hypertension with unclear multifactorial mechanism</li>
+<li>pulmonal hypertensjon som følge av lungesykdom og/eller hypoksi (pulmonary hypertension owing to lung disease and/or hypoxia)</li>
+<li>Braddock syndrome</li>
+<li>chronic pulmonary heart disease</li>
+<li>Prinzmetal angina</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/valsartan/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
+</div>
+
+## Relaterte nyheter (3)
+
+### [Kroppsformen kan avsløre om du er utsatt for hjertesykdom og diabetes, viser ny studie - Illustrert Vitenskap](https://news.google.com/rss/articles/CBMirgFBVV95cUxNdEt5VmxwZ1JhM21XN04tT2FHekVGM0Rmc1FSNFhFc3EtWXRHRW5mMldhMkNIaThZQVVHSUc4c0JlZGZKdXM1RG5BMlUzYXpuT2Z5b2tUQjhiWkZNQTRrTzhTQmdiQmt0LUtnSU1QYk5jZXNVNkV5aGY2WUlJeDRQN053a1R3M21NNTN3c2JadFZHUEI1R3J4ZUFWMF81STdrRVJXN2ZndkpqSDRFS2c?oc=5)
+
+2026-12-02 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hjertesykdom</span>
+
+<span class="news-basis">Sammenheng: “hjertesykdom” → predikert indikasjon «chronic pulmonary heart disease» (L4)</span>
+
+Kilde: [Illustrert Vitenskap](https://news.google.com/rss/articles/CBMirgFBVV95cUxNdEt5VmxwZ1JhM21XN04tT2FHekVGM0Rmc1FSNFhFc3EtWXRHRW5mMldhMkNIaThZQVVHSUc4c0JlZGZKdXM1RG5BMlUzYXpuT2Z5b2tUQjhiWkZNQTRrTzhTQmdiQmt0LUtnSU1QYk5jZXNVNkV5aGY2WUlJeDRQN053a1R3M21NNTN3c2JadFZHUEI1R3J4ZUFWMF81STdrRVJXN2ZndkpqSDRFS2c?oc=5)
+
+---
+
+### [Mange med schizofreni kan ha uoppdaget hjertesykdom](https://news.google.com/rss/articles/CBMifkFVX3lxTFBpanJFb0M3WFBMREdiZVlLWnk0VFZJOVlZRVhjM1Rpc19ZeXQ5Sm52REJqbUx2cFlLRmRGb05vamRCRXVBd2tFWkdqbEprdzVmOUdLd29EeW91NF9nQ1YzbVZMMDlOeTVPTjRPbVVIVDM3aWxfSmI1TFZxVlh4dw?oc=5)
+
+2026-12-02 <span class="news-indication-tag">hjertesykdom</span> <span class="news-indication-tag">schizofreni</span>
+
+<span class="news-basis">Sammenheng: “hjertesykdom” → predikert indikasjon «chronic pulmonary heart disease» (L4)</span>
+
+Kilde: [Sykepleien](https://news.google.com/rss/articles/CBMifkFVX3lxTFBpanJFb0M3WFBMREdiZVlLWnk0VFZJOVlZRVhjM1Rpc19ZeXQ5Sm52REJqbUx2cFlLRmRGb05vamRCRXVBd2tFWkdqbEprdzVmOUdLd29EeW91NF9nQ1YzbVZMMDlOeTVPTjRPbVVIVDM3aWxfSmI1TFZxVlh4dw?oc=5)
+
+---
+
+### [Ny studie: Ett tidlig faresignal kan varsle om alvorlig hjertesykdom opptil 30 år før du rammes - Illustrert Vitenskap](https://news.google.com/rss/articles/CBMiugFBVV95cUxPQ21GVzFaY2tVTHlKVUVGRWEtZDdFX3F5Z1prXy0xSzR6cVZVb2JkSkhoV3ZkUXYtR2lIRE5udDF3UXB0TndabTh3N1Y4cWEyMXNsNHBSUXg4RTViWkM1OG14a1FfaXdPRy00dVFZaGUteFVjTUdGYkdJTjdfSWc1ZzdyaTN6S3RCbl9kVjB6SnV0LXNRRkxKTG82NldtdXRuQW1rZ1dRYVRpNDZQR09mUmxKVXlrZVhQVVE?oc=5)
+
+2026-11-30 <span class="news-indication-tag">hjertesykdom</span>
+
+<span class="news-basis">Sammenheng: “hjertesykdom” → predikert indikasjon «chronic pulmonary heart disease» (L4)</span>
+
+Kilde: [Illustrert Vitenskap](https://news.google.com/rss/articles/CBMiugFBVV95cUxPQ21GVzFaY2tVTHlKVUVGRWEtZDdFX3F5Z1prXy0xSzR6cVZVb2JkSkhoV3ZkUXYtR2lIRE5udDF3UXB0TndabTh3N1Y4cWEyMXNsNHBSUXg4RTViWkM1OG14a1FfaXdPRy00dVFZaGUteFVjTUdGYkdJTjdfSWc1ZzdyaTN6S3RCbl9kVjB6SnV0LXNRRkxKTG82NldtdXRuQW1rZ1dRYVRpNDZQR09mUmxKVXlrZVhQVVE?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Ansvarsfraskrivelse</strong>: Nyhetene på denne siden samles inn automatisk og er kun ment som forskningsreferanse; de utgjør ikke medisinsk rådgivning.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

@@ -1,4 +1,16 @@
 {
+  "/drugs/aflibercept/": [
+    {
+      "url": "/news/aflibercept/",
+      "title": "Nyheter om Aflibercept",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetes-mellitus/",
+      "title": "Nyheter om diabetes (diabetes mellitus)",
+      "count": 1
+    }
+  ],
   "/drugs/aprepitant/": [
     {
       "url": "/news/aprepitant/",
@@ -9,6 +21,30 @@
       "url": "/news/leprosy/",
       "title": "Nyheter om spedalskhet (leprosy)",
       "count": 1
+    }
+  ],
+  "/drugs/aripiprazole/": [
+    {
+      "url": "/news/aripiprazole/",
+      "title": "Nyheter om Aripiprazole",
+      "count": 1
+    },
+    {
+      "url": "/news/schizophrenia/",
+      "title": "Nyheter om schizofreni (schizophrenia)",
+      "count": 1
+    }
+  ],
+  "/drugs/atosiban/": [
+    {
+      "url": "/news/atosiban/",
+      "title": "Nyheter om Atosiban",
+      "count": 2
+    },
+    {
+      "url": "/news/vascular-disease/",
+      "title": "Nyheter om karsykdom (vascular disease)",
+      "count": 2
     }
   ],
   "/drugs/benralizumab/": [
@@ -68,6 +104,18 @@
     {
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
+      "count": 2
+    }
+  ],
+  "/drugs/clopidogrel/": [
+    {
+      "url": "/news/clopidogrel/",
+      "title": "Nyheter om Clopidogrel",
+      "count": 2
+    },
+    {
+      "url": "/news/vascular-disease/",
+      "title": "Nyheter om karsykdom (vascular disease)",
       "count": 2
     }
   ],
@@ -131,6 +179,18 @@
       "count": 2
     }
   ],
+  "/drugs/dronedarone/": [
+    {
+      "url": "/news/dronedarone/",
+      "title": "Nyheter om Dronedarone",
+      "count": 1
+    },
+    {
+      "url": "/news/stroke/",
+      "title": "Nyheter om hjerneslag (stroke)",
+      "count": 1
+    }
+  ],
   "/drugs/dupilumab/": [
     {
       "url": "/news/dupilumab/",
@@ -140,6 +200,18 @@
     {
       "url": "/news/dermatitis/",
       "title": "Nyheter om Dermatitt (dermatitis)",
+      "count": 1
+    }
+  ],
+  "/drugs/empagliflozin/": [
+    {
+      "url": "/news/empagliflozin/",
+      "title": "Nyheter om Empagliflozin",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetes-mellitus/",
+      "title": "Nyheter om diabetes (diabetes mellitus)",
       "count": 1
     }
   ],
@@ -193,6 +265,30 @@
     {
       "url": "/news/leprosy/",
       "title": "Nyheter om spedalskhet (leprosy)",
+      "count": 1
+    }
+  ],
+  "/drugs/glimepiride/": [
+    {
+      "url": "/news/glimepiride/",
+      "title": "Nyheter om Glimepiride",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetes-mellitus/",
+      "title": "Nyheter om diabetes (diabetes mellitus)",
+      "count": 1
+    }
+  ],
+  "/drugs/glucagon/": [
+    {
+      "url": "/news/glucagon/",
+      "title": "Nyheter om Glucagon",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetes-mellitus/",
+      "title": "Nyheter om diabetes (diabetes mellitus)",
       "count": 1
     }
   ],
@@ -285,6 +381,18 @@
       "count": 1
     }
   ],
+  "/drugs/loxapine/": [
+    {
+      "url": "/news/loxapine/",
+      "title": "Nyheter om Loxapine",
+      "count": 1
+    },
+    {
+      "url": "/news/schizophrenia/",
+      "title": "Nyheter om schizofreni (schizophrenia)",
+      "count": 1
+    }
+  ],
   "/drugs/lumacaftor/": [
     {
       "url": "/news/lumacaftor/",
@@ -294,6 +402,18 @@
     {
       "url": "/news/leprosy/",
       "title": "Nyheter om spedalskhet (leprosy)",
+      "count": 1
+    }
+  ],
+  "/drugs/lurasidone/": [
+    {
+      "url": "/news/lurasidone/",
+      "title": "Nyheter om Lurasidone",
+      "count": 1
+    },
+    {
+      "url": "/news/schizophrenia/",
+      "title": "Nyheter om schizofreni (schizophrenia)",
       "count": 1
     }
   ],
@@ -321,6 +441,18 @@
       "count": 2
     }
   ],
+  "/drugs/metformin/": [
+    {
+      "url": "/news/metformin/",
+      "title": "Nyheter om Metformin",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetes-mellitus/",
+      "title": "Nyheter om diabetes (diabetes mellitus)",
+      "count": 1
+    }
+  ],
   "/drugs/methylphenidate/": [
     {
       "url": "/news/methylphenidate/",
@@ -345,6 +477,18 @@
       "count": 2
     }
   ],
+  "/drugs/olanzapine/": [
+    {
+      "url": "/news/olanzapine/",
+      "title": "Nyheter om Olanzapine",
+      "count": 1
+    },
+    {
+      "url": "/news/schizophrenia/",
+      "title": "Nyheter om schizofreni (schizophrenia)",
+      "count": 1
+    }
+  ],
   "/drugs/omalizumab/": [
     {
       "url": "/news/omalizumab/",
@@ -354,6 +498,18 @@
     {
       "url": "/news/dermatitis/",
       "title": "Nyheter om Dermatitt (dermatitis)",
+      "count": 1
+    }
+  ],
+  "/drugs/paliperidone/": [
+    {
+      "url": "/news/paliperidone/",
+      "title": "Nyheter om Paliperidone",
+      "count": 1
+    },
+    {
+      "url": "/news/schizophrenia/",
+      "title": "Nyheter om schizofreni (schizophrenia)",
       "count": 1
     }
   ],
@@ -391,6 +547,18 @@
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
       "count": 2
+    }
+  ],
+  "/drugs/pioglitazone/": [
+    {
+      "url": "/news/pioglitazone/",
+      "title": "Nyheter om Pioglitazone",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetes-mellitus/",
+      "title": "Nyheter om diabetes (diabetes mellitus)",
+      "count": 1
     }
   ],
   "/drugs/pitolisant/": [
@@ -477,6 +645,18 @@
       "count": 1
     }
   ],
+  "/drugs/risperidone/": [
+    {
+      "url": "/news/risperidone/",
+      "title": "Nyheter om Risperidone",
+      "count": 1
+    },
+    {
+      "url": "/news/schizophrenia/",
+      "title": "Nyheter om schizofreni (schizophrenia)",
+      "count": 1
+    }
+  ],
   "/drugs/rivastigmine/": [
     {
       "url": "/news/rivastigmine/",
@@ -493,12 +673,17 @@
     {
       "url": "/news/rotigotine/",
       "title": "Nyheter om Rotigotine",
-      "count": 9
+      "count": 10
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
       "count": 9
+    },
+    {
+      "url": "/news/schizophrenia/",
+      "title": "Nyheter om schizofreni (schizophrenia)",
+      "count": 1
     }
   ],
   "/drugs/safinamide/": [
@@ -561,6 +746,18 @@
       "count": 1
     }
   ],
+  "/drugs/ticagrelor/": [
+    {
+      "url": "/news/ticagrelor/",
+      "title": "Nyheter om Ticagrelor",
+      "count": 2
+    },
+    {
+      "url": "/news/vascular-disease/",
+      "title": "Nyheter om karsykdom (vascular disease)",
+      "count": 2
+    }
+  ],
   "/drugs/tolcapone/": [
     {
       "url": "/news/tolcapone/",
@@ -571,6 +768,18 @@
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Nyheter om PLAN (pla2g6-associated neurodegeneration)",
       "count": 6
+    }
+  ],
+  "/drugs/travoprost/": [
+    {
+      "url": "/news/travoprost/",
+      "title": "Nyheter om Travoprost",
+      "count": 2
+    },
+    {
+      "url": "/news/vascular-disease/",
+      "title": "Nyheter om karsykdom (vascular disease)",
+      "count": 2
     }
   ],
   "/drugs/ustekinumab/": [
@@ -585,6 +794,18 @@
       "count": 1
     }
   ],
+  "/drugs/valsartan/": [
+    {
+      "url": "/news/valsartan/",
+      "title": "Nyheter om Valsartan",
+      "count": 3
+    },
+    {
+      "url": "/news/heart-disease/",
+      "title": "Nyheter om hjertesykdom (heart disease)",
+      "count": 3
+    }
+  ],
   "/drugs/vandetanib/": [
     {
       "url": "/news/vandetanib/",
@@ -595,6 +816,18 @@
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
       "count": 2
+    }
+  ],
+  "/drugs/vildagliptin/": [
+    {
+      "url": "/news/vildagliptin/",
+      "title": "Nyheter om Vildagliptin",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetes-mellitus/",
+      "title": "Nyheter om diabetes (diabetes mellitus)",
+      "count": 1
     }
   ]
 }
