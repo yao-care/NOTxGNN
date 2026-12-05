@@ -1,7 +1,451 @@
 {
-  "generated": "2026-12-05T13:14:14.965387+00:00",
-  "count": 34,
+  "generated": "2026-12-05T21:52:45.572610+00:00",
+  "count": 44,
   "news": [
+    {
+      "id": "c96d3eb19a29",
+      "title": "Feil rammer Intel CPU-er – selskapet uten plan",
+      "published": "2026-12-05T10:50:34+00:00",
+      "sources": [
+        {
+          "name": "ITavisen",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWGpjbUFRbXpCcm9WWl9tT1ZaVkVGTGlHbHUzZGJNb29USU1TVm9EbmFXdUtiaTRoM1BBTGp6czNacXdRRTAtekd2MU0yMVFXUEY5RFlsaENYWHgtMV9QYl96RDUyY2U1WnQ1NzBHc0tRM0lGSWhZMFJtTWJTc2hrTVZn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4d40cb9bb42b",
+      "title": "VietCredit (TIN) implementerer en plan for å øke sin charterkapital til over 1 760 milliarder VND gjennom bonusaksjer og ESOP.",
+      "published": "2026-12-05T10:28:41+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNUREOUhJVjNXVWNhYm9jaU53eWRIN1lMVnQtZ1VXS25CT1BPN0tTdXViOEhudmR3M2VhSElSYVBEZGk4ZmxEOVJxVU9jUTNxRDlMY3FQd0w2WDlteU1BaThRajR1RHlSa1pIRzJ5TFBORi1JOFlfWW1jRGItb004eThqbjg3RGxGWTVwMnNWRnJtaFEwbXNEVHVkMkNTVVhYQUdIal9wZjNzVVV4Z29ObjNkcTl1YmstdkZpcUN1M0JYMm8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "34236fc3525a",
+      "title": "Anbefaler Flørenes-plan",
+      "published": "2026-12-05T10:15:00+00:00",
+      "sources": [
+        {
+          "name": "lp.no",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE01SE0wTG1fN1A5Z1hZVGNuWnNEOEl6eGtBRkVWRWZFOHZnR0MtRVk4dDFhV3czeFFfNzJmM3ZsVklhaWNYSkVTS1J6anhKdDBPLWFsVnR2OThJMkRES28wc0ZMNmU4UkFlX2Fn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "73fd3ca9b4da",
+      "title": "Utvikle en plan for å tiltrekke seg investeringer i prosjekter for resirkulering av byggematerialer.",
+      "published": "2026-12-05T08:21:52+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPN2RDUUZjdVUwa2tjRnU1dzIwNHliMVA3RnhTODhFODVTSEN3cW5WcnhJSE55YXVVN085b3JHbG5vWW5TQVMyNGdFbzZfLUdaclZES29pdG5sSmdiSExTU0NweHhGWjljZkFReWVObGt1Q1huNmUyai05d3NIU0RjUFVEcTdFWnFzSTlJMmIzWE9zSXRHS0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04efc97eeadd",
+      "title": "Hammerfest, Økonomi og næringsliv | Tok over uten en plan da faren døde – nå er hun direktør i næringsforeningen",
+      "published": "2026-12-05T03:01:00+00:00",
+      "sources": [
+        {
+          "name": "iFinnmark",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZ0M2ZVFrb2tLQnJ3MFd0VHlmYkhfOFVYeEdFNmEyM2lLWlozaDVkamlvV3NPS1hsYnZQbXhSSnFQb21QeEZlcnFPWFFOWFNHWHdidzVjR1liMXFwcDVQWUczUFVGeU5FV25JZWVaanhITkJIT1pVNzlXQmo3eXpVYmc5NTcwTDJaYkNmQVg2ZDdyNHQ0bDNKX19FeHNxOGxmZU1pMVJ6OF9nVWxuUURyOG0tYw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7c58ddb8e638",
+      "title": "Det er ventet at den amerikanske sentralbanken (Fed) vil heve renten neste uke, og en ny plan for 2027 er under utvikling.",
+      "published": "2026-12-05T00:55:02+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSk9HMFhqSnBudVdZRXdIU0EtanNHbUpvZFdwaTFwbkNKc3N4b3ljdXoxajhpMjZQTDRJMmN2SklTU1JjMmszV3N2NHJjcnVlRVQybXF4cXRQVDB1NUVhUTFlQmd3RGxxb3E3RFdISXpCSDJIYXBzWHZZVVdSYTZfbTB4VXRCYlpfaTlrRWR6S3g4RDg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cf7829ef2744",
+      "title": "Kongsberg, Politikk | Ny plan for helse, omsorg og mestring fram mot 2036",
+      "published": "2026-12-04T19:11:22+00:00",
+      "sources": [
+        {
+          "name": "Laagendalsposten",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQc0VaRkQyUHJ4bVA5VFVTRl9hSjN4eW5sTnQ1Wmh1cXViTHZXSktRXzRyMzVXcG9PV216LXFDbjRLNHQ3dkdmS3pCTHUyM2Z2NmFUQjhFVmI3UUJRWTNIaDVJU0dKTlNOb2o4cHRJMW5MNUlQUlUwRTk2ZE9MQjNLNW9Ba2M0R3F6aUNQYzJYNTA5QlpPd05fMEI5Zkw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d7bdff63817a",
+      "title": "Tay Ninh velger prioriterte bransjekjeder for å implementere sin «store plan».",
+      "published": "2026-12-04T18:19:24+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYWQzbEJkdURmdlNCOGlJMlFWdldXR0h5eXBtT3kxVGtjNTliUGpnSVBMMWhqTWxXM29uRFdKM1l1UkhBVHFWUDFqdm1yM3FDRmNjY29LaXpWdFk0WWQ5WDZwZzhRb29pY0dmdEJtLUNSNDF6dHNGOWZ6S0I4VHBjNk1PR000bXJPaG52Y25sNVlzaGFCb3dmS1dVWQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "425c020ff857",
+      "title": "NFF om Lysekloster: – Vi har ein plan B",
+      "published": "2026-12-04T18:00:49+00:00",
+      "sources": [
+        {
+          "name": "Midtsiden",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1DRDJzZlZNZkxmbWRXWGZya3V1M3RKVnVwdVYxWUlMZ1JMTGtSSU1qdU1kQVdSUnROM0VWYWN1UERwaFhvZWZWYi1sYXRaRnNPYnB5bnFzSHRIeHVTa28xdmhVd0xlLW1JM1VnbUVOY2Y3NVJWT2RfeHRB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "46bb10638beb",
+      "title": "Hotell, Gjøvik | To hotellinvestorer med hver sin plan for Gjøvik: – Det er den beste som vinner - Oppland Arbeiderblad",
+      "published": "2026-12-04T16:38:43+00:00",
+      "sources": [
+        {
+          "name": "Oppland Arbeiderblad",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRDI3YXJ5di1ycnpvOW1FaUNqTE9PdXpxZk50QS0tdnJhOHd0djFPT3k0eWJUM0FqOTEwNVFvSkRGSUxxMXdwZkFJWG5mY19qZ0QweENfWnFFVE41dWFycE5XV2tJZU5VaG9hVHNzQlctb01aTWtsVnQ0Q0R3bnZkcnJ0M2N5cU41ejdITm0xc0NZZWNNSHJ3ZURoYncyRFkwd3dUN282cTEtT3c4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "234ebeffcc9c",
+      "title": "UIT-studenter publiserer en AI-modell som støtter screening for kronisk obstruktiv lungesykdom (KOLS) med 92,2 % nøyaktighet i et SCIE Q1-tidsskrift.",
+      "published": "2026-11-30T09:12:03+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZVJnYzZaVXJHM0xVMG12UE9HR0lzb1BTZ0Z3YUxCb1p4UU5MUVEzMzdneE96WW9HRkxlMDV1SVZ3MHVjdi1SZWFsVUpsc3FoV0lOSEVqTjBITHhyc2x6UTVMcUlEb0cwU3dERmlxdmgycXd6WUdncElvMmtmYXpmQTBSeVRDZVZRUnZqZmpRQ2tRbklDYnhvRXJoQXVDT19iVS0yR2ZzTl9PZXlmZk01NU0xMVdELTlRaHJ3RHdhYXN6MkxzajB1QlFyeldKd29QWE1kc0xsYnlQb0dEN0Vj?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "Obstruktiv lungesykdom",
+          "related_drugs": [
+            {
+              "slug": "epinephrine",
+              "name": "Epinephrine",
+              "url": "/drugs/epinephrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3f64d48cdb6f",
+      "title": "Alkohol-demens: De første tegnene",
+      "published": "2026-11-29T08:40:07+00:00",
+      "sources": [
+        {
+          "name": "Dagbladet",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBENXg3UWRYekdpZlI4RHhWSmp6dk13b0cwdkQ5UDZRODZDZTk5WWRMNmI0UE9oS0trcFpaU1NZTWRZRmpIU1lub2ltT0VpRDFXNWs5eDNrMW0tckRuMHIxRkdpOG5oUm9obzA2R09fWHhhQkRGbnlIUGxuUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alzheimer disease",
+          "keyword": "demens",
+          "related_drugs": []
+        }
+      ]
+    },
     {
       "id": "ffdbea8a710b",
       "title": "Fibromyalgi er en reell diagnose, ikke «bare plager» - Dagens Medisin",
@@ -883,25 +1327,6 @@
       ]
     },
     {
-      "id": "3f64d48cdb6f",
-      "title": "Alkohol-demens: De første tegnene",
-      "published": "2026-11-29T08:40:07+00:00",
-      "sources": [
-        {
-          "name": "Dagbladet",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBENXg3UWRYekdpZlI4RHhWSmp6dk13b0cwdkQ5UDZRODZDZTk5WWRMNmI0UE9oS0trcFpaU1NZTWRZRmpIU1lub2ltT0VpRDFXNWs5eDNrMW0tckRuMHIxRkdpOG5oUm9obzA2R09fWHhhQkRGbnlIUGxuUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alzheimer disease",
-          "keyword": "demens",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
       "id": "c79aef0707b0",
       "title": "Lam Dong-provinsen utvikler en plan for å fremme og markedsføre turisme i utenlandske markeder.",
       "published": "2026-12-03T12:02:16+00:00",
@@ -1149,31 +1574,6 @@
         {
           "name": "Vietnam.vn",
           "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbnhBU3NnUEJPX1pSRGprZDY2cDBfOE1YSXYxUm9zTm10dzJ1QkstNEVlNkJtMkxRLUNvbEZpWi01ZnY5dmtxU0ZrVXJuRGxhdTdCQXMzNzBRM29XYmFXLWR0NzI3SFpTWmlEWTg5LU4xcVFYd2xUYUgzeWw5YmVCa3JYUkpzMHBIdzJuZzctNDExUkI0UnM2Yg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obstructive lung disease",
-          "keyword": "Obstruktiv lungesykdom",
-          "related_drugs": [
-            {
-              "slug": "epinephrine",
-              "name": "Epinephrine",
-              "url": "/drugs/epinephrine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "234ebeffcc9c",
-      "title": "UIT-studenter publiserer en AI-modell som støtter screening for kronisk obstruktiv lungesykdom (KOLS) med 92,2 % nøyaktighet i et SCIE Q1-tidsskrift.",
-      "published": "2026-11-30T09:12:03+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZVJnYzZaVXJHM0xVMG12UE9HR0lzb1BTZ0Z3YUxCb1p4UU5MUVEzMzdneE96WW9HRkxlMDV1SVZ3MHVjdi1SZWFsVUpsc3FoV0lOSEVqTjBITHhyc2x6UTVMcUlEb0cwU3dERmlxdmgycXd6WUdncElvMmtmYXpmQTBSeVRDZVZRUnZqZmpRQ2tRbklDYnhvRXJoQXVDT19iVS0yR2ZzTl9PZXlmZk01NU0xMVdELTlRaHJ3RHdhYXN6MkxzajB1QlFyeldKd29QWE1kc0xsYnlQb0dEN0Vj?oc=5"
         }
       ],
       "keywords": [

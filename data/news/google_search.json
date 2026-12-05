@@ -1,161 +1,408 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-05T13:13:24.331016+00:00",
-  "count": 7,
+  "fetched_at": "2026-12-05T21:51:57.692506+00:00",
+  "count": 26,
   "queries": [
-    "central core-myopati",
-    "cerebrovaskulær sykdom",
-    "cor pulmonale",
-    "cystinose",
-    "cytomegalovirus",
-    "cøkal villøst adenom",
-    "delirium tremens",
-    "demens med lewylegemer",
-    "dermatofibrosarkom",
-    "diabetesretinopati",
-    "diabetisk nyresykdom",
-    "diffus systemisk sklerose",
-    "duodenalobstruksjon",
-    "duodenalsår",
-    "dystymi",
-    "eggledersvangerskap",
-    "ekinokokkose",
-    "eksem",
-    "eksokrin pankreasinsuffisiens",
-    "eksposisjonskeratitt",
-    "ekstrauterin graviditet",
-    "endogen depresjon",
-    "endometriepolypp",
-    "eosinofili-myalgi-syndrom",
-    "epidemisk keratokonjunktivitt",
-    "epiglottitt",
-    "erythroblastosis fetalis",
-    "faktor V-mangel",
-    "faktor XI-mangel",
-    "faktor XIII-mangel",
-    "falciparummalaria",
-    "falsk krupp",
-    "familiær horisontal blikkparese med progressiv skoliose",
-    "familiær middelhavsfeber",
-    "felint ervervet immunsviktsyndrom",
-    "fibroepitelial polypp",
-    "fibromyalgi",
-    "flassende hodebunn",
-    "flekkskallethet",
-    "flekkvis hårtap",
-    "flåttbåren borreliose",
-    "fokal stiv-lem-syndrom",
-    "forhøyet sinkkonsentrasjon i plasma",
-    "forsnevring i kransårene",
-    "forstadier til kreft",
-    "fototoksisk dermatitt",
-    "fototoksisk reaksjon",
-    "føflekkreft",
-    "galaktosemi",
-    "galleblæreadenoskvamøst karsinom",
-    "gallerefluks",
-    "glasslegemeavløsning",
-    "glasslegemeløsning",
-    "glossodyni",
-    "glykogenlagringssykdom",
-    "glykogenose",
-    "glykogenose type 1",
-    "godartet svulst i tungen",
-    "gonokokk-uretritt",
-    "gonoré"
+    "Hypoalfalipoproteinemi",
+    "Hypotrichosis simplex i hodebunnen",
+    "INAD",
+    "Intrakraniell arteriosklerose",
+    "K-vitaminmangelblødning",
+    "Kaliummangelsykdom",
+    "Kolobomatøs mikroftalmi-rhizomelisk dysplasi-syndrom",
+    "Korsakoffs syndrom",
+    "Kostmanns syndrom",
+    "Krabbe sykdom",
+    "Krabbes sykdom",
+    "Kronisk hepatitt C-virusinfeksjon",
+    "LAL-mangel",
+    "Langerhans celle histiocytose",
+    "Laubry-Pezzi syndrom",
+    "Legemiddelindusert osteoporose",
+    "Lepra",
+    "Lesch-Nyhan syndrom",
+    "Lesch-Nyhans syndrom",
+    "Leverinfarkt",
+    "Leverporfyri",
+    "Lewy body demens",
+    "Liposarkom",
+    "Luftveismisdannelse",
+    "Lungeblastom",
+    "Lyme borreliose",
+    "Lysosomal lagringssykdom med skjelettaffeksjon",
+    "MALS",
+    "MEN1",
+    "MEN2",
+    "MGUS",
+    "MPS III",
+    "MRSA",
+    "Makrotrombocytopeni med mitralklaffinsuffisiens",
+    "Malans syndrom",
+    "Malign hypertensiv nyresykdom",
+    "Mantelcellelymfom",
+    "May-Thurner syndrom",
+    "May-Thurners syndrom",
+    "Medulloblastom med utbredt nodularitet",
+    "Migrene med hjernestammeaura",
+    "Monosomi X",
+    "Multippel endokrin neoplasi",
+    "Myelodysplastisk syndrom",
+    "Myeloid leukemi",
+    "Mönckebergs sklerose",
+    "Nasofaryngealt teratom",
+    "Nefrogent syndrom med uhensiktsmessig antidiurese",
+    "Nevrotisk lidelse",
+    "Non-syndromisk esofagusmisdannelse",
+    "Obstruktiv lungesykdom",
+    "Ohdo syndrom",
+    "Opsismodysplasi",
+    "PLA2G6-assosiert nevrodegenerasjon",
+    "PLAN",
+    "PLEVA",
+    "POTS",
+    "PPHN",
+    "Paget sykdom",
+    "Paget-Schroetters syndrom"
   ],
   "failed": 0,
   "news": [
     {
-      "id": "3be3a0a45eb4",
-      "title": "Overlege: Disse tegnene bør du ta på alvor - ABC Nyheter",
-      "published": "2026-12-03T18:21:39+00:00",
-      "summary": "Overlege: Disse tegnene bør du ta på alvor&nbsp;&nbsp;ABC Nyheter",
+      "id": "3f64d48cdb6f",
+      "title": "Alkohol-demens: De første tegnene - Dagbladet",
+      "published": "2026-11-29T08:40:07+00:00",
+      "summary": "Alkohol-demens: De første tegnene&nbsp;&nbsp;Dagbladet",
       "sources": [
         {
-          "name": "ABC Nyheter",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZDN6TEI4MzhaOGlzY3JmQV9wWTVsZXV5V1FFUFB3YUl1QXhweHZLemtqeUw1TE9nTUd0SGx4QU9YajVCZVp5Y0IyRm5aWGswNDJoWnBScWVaTE8xY2R5aU83S3YxekdrS0FIWEJlU0JDMjRaY3g3aXRrZ2pBQl9Jc05GQ0JnQUg5Z1A0WnN3aTkxNnpvYll1MDliRi01NjZ0?oc=5"
+          "name": "Dagbladet",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBENXg3UWRYekdpZlI4RHhWSmp6dk13b0cwdkQ5UDZRODZDZTk5WWRMNmI0UE9oS0trcFpaU1NZTWRZRmpIU1lub2ltT0VpRDFXNWs5eDNrMW0tckRuMHIxRkdpOG5oUm9obzA2R09fWHhhQkRGbnlIUGxuUQ?oc=5"
         }
       ],
-      "query": "demens med lewylegemer"
+      "query": "Korsakoffs syndrom"
     },
     {
-      "id": "39af808daaf2",
-      "title": "Etter å ha hatt svart avføring, ble en 18 år gammel mann overrasket over å oppdage et blødende duodenalsår. - Vietnam.vn",
-      "published": "2026-11-29T15:30:24+00:00",
-      "summary": "Etter å ha hatt svart avføring, ble en 18 år gammel mann overrasket over å oppdage et blødende duodenalsår.&nbsp;&nbsp;Vietnam.vn",
+      "id": "5c081e9be846",
+      "title": "Slår alarm om superbakterie - Dagbladet",
+      "published": "2026-12-03T13:56:14+00:00",
+      "summary": "Slår alarm om superbakterie&nbsp;&nbsp;Dagbladet",
+      "sources": [
+        {
+          "name": "Dagbladet",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9Cc2ZOQzdVXzdrWUNpWGRNei00ZkN6Z01XMFBHRjhQbWVFZmRHNV9ZUUIxTFVzV2ZqX2pFMjVjU3N0Z2tBcmU5X2hzdXdWUWdxQkpVczNHSkQ4TWc0MENBN25KU2VGR3AwR2l4MGdiMkxWNU5nNmlNVw?oc=5"
+        }
+      ],
+      "query": "MRSA"
+    },
+    {
+      "id": "7cd57121f316",
+      "title": "Forslag om å utvide listen over sjeldne legemidler for behandling av flere kreftformer. - Vietnam.vn",
+      "published": "2026-12-02T08:03:39+00:00",
+      "summary": "Forslag om å utvide listen over sjeldne legemidler for behandling av flere kreftformer.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOb3dvQU1pUThhRnUzbmtwR2EweEdEcmwtRFJuc082UHluRWhnQUo3UENyNDlEeGdLRXNHZzF1VTFhd21Xd0IyanhqSXNBeEtwZWMwZzhEZEhPSlc5UG81d255b2V0STM5NWxGaVQ2UjNrUHVVbGZGclBnWTBraW14WDk5MGpBeENpdUpkSmVyT3lFODF6SnpDTThLWTc3TUo2bF9mc2lGMmxyQTF2Q2Zv?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbmJ1ZG5saGRBV0twWDcwaWhoQ2VKOHZWSGNrLS02dU5TaWFDZ0hiRW9YTXozVUJQYU9LeC0tMlpQeTFobDFyd0F3THB4RHhHNlg4VE5WQ0huNUR2ajA2cERod2RFVzVWWHdWRmkwOWV2MWFHaTdQNEd1ZVdOQjJya2tIVEdEd2tMWVdCSHFmbmlSNzQ?oc=5"
         }
       ],
-      "query": "duodenalsår"
+      "query": "Mantelcellelymfom"
     },
     {
-      "id": "7589c1cf9b90",
-      "title": "Badeskum best i test 2026: test av skumbad hjemme - testix.no",
-      "published": "2026-12-03T19:07:51+00:00",
-      "summary": "Badeskum best i test 2026: test av skumbad hjemme&nbsp;&nbsp;testix.no",
+      "id": "4a7b350a17c1",
+      "title": "Pasient uten påvisbart hiv seks år etter stamcelletransplantasjon - Oslo Universitetssykehus",
+      "published": "2026-12-02T08:00:00+00:00",
+      "summary": "Pasient uten påvisbart hiv seks år etter stamcelletransplantasjon&nbsp;&nbsp;Oslo Universitetssykehus",
+      "sources": [
+        {
+          "name": "Oslo Universitetssykehus",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZXI4WTB1MkN3djhZa2RSWjBicVhScVNhWExYMWNaWEdNeGhXVkppNXVEYzZjbzdFa09fQzRyWXdGZHdkWnJBdnlHYzlYOHJDZVRXR2NjZGtHUTZLbko3ZDJKejFUNUwwSkgwbW92TzZtUFhUN2ZiTHJsNFJQNENoWkhkTXZYc05xd0c0N2p6ZHVwRmdfZVd4YVlPQ0xNY1NYQmJsVGFqS2RMM0VTNEJ0dXpmWUNsbVVELWlrdQ?oc=5"
+        }
+      ],
+      "query": "Myelodysplastisk syndrom"
+    },
+    {
+      "id": "edeb6c24ff91",
+      "title": "15 år gammel jente overvinner sjelden akutt leukemi. - Vietnam.vn",
+      "published": "2026-12-02T07:55:29+00:00",
+      "summary": "15 år gammel jente overvinner sjelden akutt leukemi.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdUdfWEpiNi1SYm9Ca1FhcVNKNUU4dWhPZEl0UGVaczVhNlVBSHdLTDE3dXhQdlA0djBxbDFWWU5PYXJyUXcyb2o3YmpNTnp4WXVNc2xxQjcwY0xvS1c0REFsUHZpakhDVjc1YlE5UDAxaFdrZlJCR3pwV0JWZXlPOTJJMnAwdmNSbHl6MGRFSlVzQQ?oc=5"
+        }
+      ],
+      "query": "Myeloid leukemi"
+    },
+    {
+      "id": "9dfbf8ce0589",
+      "title": "Ta proaktive tiltak for å forhindre sykdom i dager med luftforurensning. - Vietnam.vn",
+      "published": "2026-12-05T06:09:28+00:00",
+      "summary": "Ta proaktive tiltak for å forhindre sykdom i dager med luftforurensning.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMjFYa29wcVNJMW40dXpaTkZTXzVOdkt1aTJmT29pN0hjTXNxWmNfYWVnT1M0NVRDR2pRVUpJajZaX1NpU2JLbGxFMXJSUS1jSnhZM0dfUDJDZUszbHJNNDdHVGE1TG56NkdWekI4Y1JBVjlBQkJZNnpKd3V4TGVuU3RYdk50NlE?oc=5"
+        }
+      ],
+      "query": "Obstruktiv lungesykdom"
+    },
+    {
+      "id": "b8f259b6440b",
+      "title": "Luftforurensning i Hanoi: Økt antall sykehusinnleggelser på grunn av luftveissykdommer. - Vietnam.vn",
+      "published": "2026-12-05T01:52:47+00:00",
+      "summary": "Luftforurensning i Hanoi: Økt antall sykehusinnleggelser på grunn av luftveissykdommer.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNX1BMNGdPdVVpZnkzZEpRY1VOaXg1SUVLd0dXX3lPQnlpeEFkUVIxZTUwaEl0V0lLRlpTV3hPbzdlLURFMDByVkhKQU9EWmZxZndjOTBfVGFaV0ZaQTFxTk1JQWtGRHNPbl9PNEVvOUM3UzljOEkzYkFibndLX09Lb0ZjVm04aUNROU5tdEV3TWpqNnR6WHRfSnFuR24wQ0k?oc=5"
+        }
+      ],
+      "query": "Obstruktiv lungesykdom"
+    },
+    {
+      "id": "1aedd8a586b3",
+      "title": "Medisinsk innovasjon som stammer fra Vietnams uløste utfordringer. - Vietnam.vn",
+      "published": "2026-12-03T13:18:34+00:00",
+      "summary": "Medisinsk innovasjon som stammer fra Vietnams uløste utfordringer.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVS1RM1lGTlI1Yzd3UmFqcDRrcG1USERsNE1fZ09MQ2dtZEJGQnJkQ243VTRvNW9qejR5TFRtR01aZW5YbWtMSDkzR0w1akVBUlJtN2UyQ3JISnIwNnIzUzFaYlcxMno4N3JyR29xMG5nWG9WcEdVdE1aN0NxblhXRUtEaHdaMmFiMXNJdnJ3ZWQ?oc=5"
+        }
+      ],
+      "query": "Obstruktiv lungesykdom"
+    },
+    {
+      "id": "ecbc10e7a43f",
+      "title": "Med høye konsentrasjoner av fint støv råder myndighetene i Hanoi innbyggerne til å proaktivt beskytte helsen sin. - Vietnam.vn",
+      "published": "2026-12-03T04:58:09+00:00",
+      "summary": "Med høye konsentrasjoner av fint støv råder myndighetene i Hanoi innbyggerne til å proaktivt beskytte helsen sin.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTDdmcnNmanFKaGZjNVB6WjNPdkV0Mno5aFZ5elRTX3loeTN5eDRMdnM5dzRJZFFpM3M2VjlLNHhiNGp2T2J0VE9ZQXhpS0hXRmZyRFFHN0NtNVVIMTlDQXU0YWZZbEw4bExhQk9tZ21IMWQ4b0M2V2NjcHg5Yk80Zy1ESlJPZlBHQ2dTamVjRlhPVXFtUkhzOQ?oc=5"
+        }
+      ],
+      "query": "Obstruktiv lungesykdom"
+    },
+    {
+      "id": "423ba3a8cb20",
+      "title": "Perkutan endoskopisk fjerning av gallestein hos KOLS-pasienter | HTV Midday News, 2. desember 2026 - Vietnam.vn",
+      "published": "2026-12-02T11:42:50+00:00",
+      "summary": "Perkutan endoskopisk fjerning av gallestein hos KOLS-pasienter | HTV Midday News, 2. desember 2026&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQS1RwcmwtcVdJTmxGQ3hIYlFzbjhycHQtNXhvVFVXQi1OWkJNeDl6RmxPeHJWNll3ZER3dERxemdOUGNiV09fNm1QbGNmR1dnTFFyYUVKdmptREliM0pPWlFxMzE0d21kMDhzVW9yNFFyUHBqYjV0OWZ6bTZKbnJndHQtaHpGM2ozR3ZkQkNESndzR2FSZHRadS04dklLMkF2dTdOZGlka3dxQjFHOGc?oc=5"
+        }
+      ],
+      "query": "Obstruktiv lungesykdom"
+    },
+    {
+      "id": "65c44208e3bd",
+      "title": "Gjennomgå regelverket for betaling for screening og behandling av kroniske sykdommer. - Vietnam.vn",
+      "published": "2026-12-02T01:58:55+00:00",
+      "summary": "Gjennomgå regelverket for betaling for screening og behandling av kroniske sykdommer.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUEFFNDI1cWVOZzdKX2xsbWY5WkdDZ2R1QU9wanoxWEJ2NVUwSmtNMWlLd1hYako1YzdXS0hKUW02OG9yd0VXaDBuWkliUnFvYzlNQWx3MXMwOEVzVUUxV0otUGNWNEtMYTVhQlpSRThmTThuc2tzMlhtUjJsUXBxalJjeklDYm03VlJ2ODBR?oc=5"
+        }
+      ],
+      "query": "Obstruktiv lungesykdom"
+    },
+    {
+      "id": "b9bd1b6c8ddc",
+      "title": "Med sin uavhengige stamcelleteknologi skaper Vinmec gjennombrudd i behandlingen av mange alvorlige sykdommer. - Vietnam.vn",
+      "published": "2026-12-01T19:01:30+00:00",
+      "summary": "Med sin uavhengige stamcelleteknologi skaper Vinmec gjennombrudd i behandlingen av mange alvorlige sykdommer.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMndjTWlBMW9DeHl1U1FVdDVtWkhrOFdFYjFTLTFBY1R5c2RTQkx1cjJ4MGU1STNXcDZUYTh2b1Rob05TZ013Y2JyTk5NSmJKMHFma0w0NjZaTVA1YWFlNEFWcFNhZGE3UElsV3hOc0oxOHRCZEc5V0E0NWplTUZPTHp5MWwwZFhxbDRGRU90a053SHhHLWJ0UjZTdHVPZHVEbDhlVVFVODF0YWFjNXc?oc=5"
+        }
+      ],
+      "query": "Obstruktiv lungesykdom"
+    },
+    {
+      "id": "234ebeffcc9c",
+      "title": "UIT-studenter publiserer en AI-modell som støtter screening for kronisk obstruktiv lungesykdom (KOLS) med 92,2 % nøyaktighet i et SCIE Q1-tidsskrift. - Vietnam.vn",
+      "published": "2026-11-30T09:12:03+00:00",
+      "summary": "UIT-studenter publiserer en AI-modell som støtter screening for kronisk obstruktiv lungesykdom (KOLS) med 92,2 % nøyaktighet i et SCIE Q1-tidsskrift.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZVJnYzZaVXJHM0xVMG12UE9HR0lzb1BTZ0Z3YUxCb1p4UU5MUVEzMzdneE96WW9HRkxlMDV1SVZ3MHVjdi1SZWFsVUpsc3FoV0lOSEVqTjBITHhyc2x6UTVMcUlEb0cwU3dERmlxdmgycXd6WUdncElvMmtmYXpmQTBSeVRDZVZRUnZqZmpRQ2tRbklDYnhvRXJoQXVDT19iVS0yR2ZzTl9PZXlmZk01NU0xMVdELTlRaHJ3RHdhYXN6MkxzajB1QlFyeldKd29QWE1kc0xsYnlQb0dEN0Vj?oc=5"
+        }
+      ],
+      "query": "Obstruktiv lungesykdom"
+    },
+    {
+      "id": "cb0f9992f5e8",
+      "title": "UIT-studenter forsker på kunstig intelligens for å gjenskape posisjonen og bevegelsesbanen til fotballspillere fra video på CSoNet 2026. - Vietnam.vn",
+      "published": "2026-11-30T02:46:41+00:00",
+      "summary": "UIT-studenter forsker på kunstig intelligens for å gjenskape posisjonen og bevegelsesbanen til fotballspillere fra video på CSoNet 2026.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWmN3V1hkQThVZW9pYk9UU2ZsaXp3VGZCRF9acmd2a18xZk5Sb1Z0elR4WllSU2xZZG5zbUtkSFlvUFd4UVNudjdpZC0zR2YxMHZFUC1LU3g3ci00Qlk2UWtfclRHeXpReXU1NzhoYmlFSllLdkNyZ1h6SEt6bmZxR2tBX2VranRpMW5GUGFYNGZYMXpqenA0TUEwa2VjTVFMcTZuQlcyalBncDlkM1Znb3paU3hKSW9jTkZwcm1PRzNKS2h4MGxxaTNn?oc=5"
+        }
+      ],
+      "query": "Obstruktiv lungesykdom"
+    },
+    {
+      "id": "c3c9dd8b3d33",
+      "title": "Norge sier nei til medisin på grunn av prisen: – En skam - ABC Nyheter",
+      "published": "2026-11-29T06:32:10+00:00",
+      "summary": "Norge sier nei til medisin på grunn av prisen: – En skam&nbsp;&nbsp;ABC Nyheter",
+      "sources": [
+        {
+          "name": "ABC Nyheter",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOG42RG5oUDFTNDIydlEtSk1BRU54SWhXN0luQnV6dEpIZ2txY2thR0k2aElOTDFUc1otRC1XX3BoT3UxQVVlSmVDM0tLOVE1MUJ1a3ZNNEE2QURrMDEta3dtUHBuR25WUkp2WXBhQjBEc1ZIUmEteDRCcDlEbGhKXzJIWUVDUzVLS0NhLUdoQlh6RkxaUHBWM2w3QQ?oc=5"
+        }
+      ],
+      "query": "Obstruktiv lungesykdom"
+    },
+    {
+      "id": "c96d3eb19a29",
+      "title": "Feil rammer Intel CPU-er – selskapet uten plan - ITavisen",
+      "published": "2026-12-05T10:50:34+00:00",
+      "summary": "Feil rammer Intel CPU-er – selskapet uten plan&nbsp;&nbsp;ITavisen",
+      "sources": [
+        {
+          "name": "ITavisen",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWGpjbUFRbXpCcm9WWl9tT1ZaVkVGTGlHbHUzZGJNb29USU1TVm9EbmFXdUtiaTRoM1BBTGp6czNacXdRRTAtekd2MU0yMVFXUEY5RFlsaENYWHgtMV9QYl96RDUyY2U1WnQ1NzBHc0tRM0lGSWhZMFJtTWJTc2hrTVZn?oc=5"
+        }
+      ],
+      "query": "PLAN"
+    },
+    {
+      "id": "4d40cb9bb42b",
+      "title": "VietCredit (TIN) implementerer en plan for å øke sin charterkapital til over 1 760 milliarder VND gjennom bonusaksjer og ESOP. - Vietnam.vn",
+      "published": "2026-12-05T10:28:41+00:00",
+      "summary": "VietCredit (TIN) implementerer en plan for å øke sin charterkapital til over 1 760 milliarder VND gjennom bonusaksjer og ESOP.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNUREOUhJVjNXVWNhYm9jaU53eWRIN1lMVnQtZ1VXS25CT1BPN0tTdXViOEhudmR3M2VhSElSYVBEZGk4ZmxEOVJxVU9jUTNxRDlMY3FQd0w2WDlteU1BaThRajR1RHlSa1pIRzJ5TFBORi1JOFlfWW1jRGItb004eThqbjg3RGxGWTVwMnNWRnJtaFEwbXNEVHVkMkNTVVhYQUdIal9wZjNzVVV4Z29ObjNkcTl1YmstdkZpcUN1M0JYMm8?oc=5"
+        }
+      ],
+      "query": "PLAN"
+    },
+    {
+      "id": "34236fc3525a",
+      "title": "Anbefaler Flørenes-plan - lp.no",
+      "published": "2026-12-05T10:15:00+00:00",
+      "summary": "Anbefaler Flørenes-plan&nbsp;&nbsp;lp.no",
+      "sources": [
+        {
+          "name": "lp.no",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE01SE0wTG1fN1A5Z1hZVGNuWnNEOEl6eGtBRkVWRWZFOHZnR0MtRVk4dDFhV3czeFFfNzJmM3ZsVklhaWNYSkVTS1J6anhKdDBPLWFsVnR2OThJMkRES28wc0ZMNmU4UkFlX2Fn?oc=5"
+        }
+      ],
+      "query": "PLAN"
+    },
+    {
+      "id": "73fd3ca9b4da",
+      "title": "Utvikle en plan for å tiltrekke seg investeringer i prosjekter for resirkulering av byggematerialer. - Vietnam.vn",
+      "published": "2026-12-05T08:21:52+00:00",
+      "summary": "Utvikle en plan for å tiltrekke seg investeringer i prosjekter for resirkulering av byggematerialer.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPN2RDUUZjdVUwa2tjRnU1dzIwNHliMVA3RnhTODhFODVTSEN3cW5WcnhJSE55YXVVN085b3JHbG5vWW5TQVMyNGdFbzZfLUdaclZES29pdG5sSmdiSExTU0NweHhGWjljZkFReWVObGt1Q1huNmUyai05d3NIU0RjUFVEcTdFWnFzSTlJMmIzWE9zSXRHS0E?oc=5"
+        }
+      ],
+      "query": "PLAN"
+    },
+    {
+      "id": "04efc97eeadd",
+      "title": "Hammerfest, Økonomi og næringsliv | Tok over uten en plan da faren døde – nå er hun direktør i næringsforeningen - iFinnmark",
+      "published": "2026-12-05T03:01:00+00:00",
+      "summary": "Hammerfest, Økonomi og næringsliv | Tok over uten en plan da faren døde – nå er hun direktør i næringsforeningen&nbsp;&nbsp;iFinnmark",
+      "sources": [
+        {
+          "name": "iFinnmark",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZ0M2ZVFrb2tLQnJ3MFd0VHlmYkhfOFVYeEdFNmEyM2lLWlozaDVkamlvV3NPS1hsYnZQbXhSSnFQb21QeEZlcnFPWFFOWFNHWHdidzVjR1liMXFwcDVQWUczUFVGeU5FV25JZWVaanhITkJIT1pVNzlXQmo3eXpVYmc5NTcwTDJaYkNmQVg2ZDdyNHQ0bDNKX19FeHNxOGxmZU1pMVJ6OF9nVWxuUURyOG0tYw?oc=5"
+        }
+      ],
+      "query": "PLAN"
+    },
+    {
+      "id": "7c58ddb8e638",
+      "title": "Det er ventet at den amerikanske sentralbanken (Fed) vil heve renten neste uke, og en ny plan for 2027 er under utvikling. - Vietnam.vn",
+      "published": "2026-12-05T00:55:02+00:00",
+      "summary": "Det er ventet at den amerikanske sentralbanken (Fed) vil heve renten neste uke, og en ny plan for 2027 er under utvikling.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSk9HMFhqSnBudVdZRXdIU0EtanNHbUpvZFdwaTFwbkNKc3N4b3ljdXoxajhpMjZQTDRJMmN2SklTU1JjMmszV3N2NHJjcnVlRVQybXF4cXRQVDB1NUVhUTFlQmd3RGxxb3E3RFdISXpCSDJIYXBzWHZZVVdSYTZfbTB4VXRCYlpfaTlrRWR6S3g4RDg?oc=5"
+        }
+      ],
+      "query": "PLAN"
+    },
+    {
+      "id": "cf7829ef2744",
+      "title": "Kongsberg, Politikk | Ny plan for helse, omsorg og mestring fram mot 2036 - Laagendalsposten",
+      "published": "2026-12-04T19:11:22+00:00",
+      "summary": "Kongsberg, Politikk | Ny plan for helse, omsorg og mestring fram mot 2036&nbsp;&nbsp;Laagendalsposten",
+      "sources": [
+        {
+          "name": "Laagendalsposten",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQc0VaRkQyUHJ4bVA5VFVTRl9hSjN4eW5sTnQ1Wmh1cXViTHZXSktRXzRyMzVXcG9PV216LXFDbjRLNHQ3dkdmS3pCTHUyM2Z2NmFUQjhFVmI3UUJRWTNIaDVJU0dKTlNOb2o4cHRJMW5MNUlQUlUwRTk2ZE9MQjNLNW9Ba2M0R3F6aUNQYzJYNTA5QlpPd05fMEI5Zkw?oc=5"
+        }
+      ],
+      "query": "PLAN"
+    },
+    {
+      "id": "d7bdff63817a",
+      "title": "Tay Ninh velger prioriterte bransjekjeder for å implementere sin «store plan». - Vietnam.vn",
+      "published": "2026-12-04T18:19:24+00:00",
+      "summary": "Tay Ninh velger prioriterte bransjekjeder for å implementere sin «store plan».&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYWQzbEJkdURmdlNCOGlJMlFWdldXR0h5eXBtT3kxVGtjNTliUGpnSVBMMWhqTWxXM29uRFdKM1l1UkhBVHFWUDFqdm1yM3FDRmNjY29LaXpWdFk0WWQ5WDZwZzhRb29pY0dmdEJtLUNSNDF6dHNGOWZ6S0I4VHBjNk1PR000bXJPaG52Y25sNVlzaGFCb3dmS1dVWQ?oc=5"
+        }
+      ],
+      "query": "PLAN"
+    },
+    {
+      "id": "425c020ff857",
+      "title": "NFF om Lysekloster: – Vi har ein plan B - Midtsiden",
+      "published": "2026-12-04T18:00:49+00:00",
+      "summary": "NFF om Lysekloster: – Vi har ein plan B&nbsp;&nbsp;Midtsiden",
+      "sources": [
+        {
+          "name": "Midtsiden",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1DRDJzZlZNZkxmbWRXWGZya3V1M3RKVnVwdVYxWUlMZ1JMTGtSSU1qdU1kQVdSUnROM0VWYWN1UERwaFhvZWZWYi1sYXRaRnNPYnB5bnFzSHRIeHVTa28xdmhVd0xlLW1JM1VnbUVOY2Y3NVJWT2RfeHRB?oc=5"
+        }
+      ],
+      "query": "PLAN"
+    },
+    {
+      "id": "46bb10638beb",
+      "title": "Hotell, Gjøvik | To hotellinvestorer med hver sin plan for Gjøvik: – Det er den beste som vinner - Oppland Arbeiderblad",
+      "published": "2026-12-04T16:38:43+00:00",
+      "summary": "Hotell, Gjøvik | To hotellinvestorer med hver sin plan for Gjøvik: – Det er den beste som vinner&nbsp;&nbsp;Oppland Arbeiderblad",
+      "sources": [
+        {
+          "name": "Oppland Arbeiderblad",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRDI3YXJ5di1ycnpvOW1FaUNqTE9PdXpxZk50QS0tdnJhOHd0djFPT3k0eWJUM0FqOTEwNVFvSkRGSUxxMXdwZkFJWG5mY19qZ0QweENfWnFFVE41dWFycE5XV2tJZU5VaG9hVHNzQlctb01aTWtsVnQ0Q0R3bnZkcnJ0M2N5cU41ejdITm0xc0NZZWNNSHJ3ZURoYncyRFkwd3dUN282cTEtT3c4?oc=5"
+        }
+      ],
+      "query": "PLAN"
+    },
+    {
+      "id": "f6efc454e148",
+      "title": "Grytekluter best i test 2026, trygg varmebeskyttelse og grep - testix.no",
+      "published": "2026-12-04T08:15:32+00:00",
+      "summary": "Grytekluter best i test 2026, trygg varmebeskyttelse og grep&nbsp;&nbsp;testix.no",
       "sources": [
         {
           "name": "testix.no",
-          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB1V1YzSmcyUjNXR2VUTkctbEhsWXRiSGdtMFJLWGlzSzY2M2pDQ1B3dUxCZWJrUGdqck9yOG82clU3Y29LZnc?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1jRC1GWFA0NG5TczZiYmxWekQ4ZE5uUldtNndRV1ZBRnNTQm00SXozVXVHN0U3UEpoWlJwU1RmWi1NXzJic1R6dVln?oc=5"
         }
       ],
-      "query": "eksem"
-    },
-    {
-      "id": "9d36923cac49",
-      "title": "Alle blir ikke friske, men vi må snakke om at folk kan få det bedre - Dagens Medisin",
-      "published": "2026-12-04T05:28:00+00:00",
-      "summary": "Alle blir ikke friske, men vi må snakke om at folk kan få det bedre&nbsp;&nbsp;Dagens Medisin",
-      "sources": [
-        {
-          "name": "Dagens Medisin",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQMThDdVoxbHJVVkYxbHJJNGNEUzQwcFVxRmlQUndmQ0d6MXVNSEdMTjNxazZOSnhQN2RVLTRFTnBENUpVaFdBbThxTlBad2VWZWxwQTd2eDRHTmFMOGVqbFdLSnZndFFVUGd0aTZYTEhwbUZ3Q0pkYmJCMzAzWkV0aElzNDd6eG9oN2R0Y1VjdnRUQ1gtWWhOaS01Ykl1VGszUERvQjdGbU9STFl2aWVEUG5fZEwtZTR3U2RUT3Bod1gwRnQ0cDlhUVNrRmpVMjJXczh3OTR0NzNmV2tBd1Jr?oc=5"
-        }
-      ],
-      "query": "fibromyalgi"
-    },
-    {
-      "id": "ffdbea8a710b",
-      "title": "Fibromyalgi er en reell diagnose, ikke «bare plager» - Dagens Medisin",
-      "published": "2026-12-04T05:07:00+00:00",
-      "summary": "Fibromyalgi er en reell diagnose, ikke «bare plager»&nbsp;&nbsp;Dagens Medisin",
-      "sources": [
-        {
-          "name": "Dagens Medisin",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTnh5STdsNHA5aGYzb1FhZHJ0UVNMS1FrZEU1S2JsOWxLdGVvWm9yVDhDdEVLTEhhQUxhYjNEU21JeHJ1RTd2bjJWX3Y0QUZJTmdVckhIVjlud1ZMZU9lVXIwOVBIVUlMUENkS1NGcnNuY3dzY3BiSmNJY1VnOHUxdWpwQkFnTGNSWU5ZUVlIc2lMSTlBMm1Kc01IUEt5eEcwTW1lbHFHSllvMzdOSFRzc1loN1V0LWwwZHQ0VnlSVjlsWDY2YUFtNDc2Tlp4dw?oc=5"
-        }
-      ],
-      "query": "fibromyalgi"
-    },
-    {
-      "id": "873f9694ee8a",
-      "title": "Behandling mot fibromyalgi: - Kan redusere smerte og bedre søvn betydelig - kk.no",
-      "published": "2026-11-30T21:30:00+00:00",
-      "summary": "Behandling mot fibromyalgi: - Kan redusere smerte og bedre søvn betydelig&nbsp;&nbsp;kk.no",
-      "sources": [
-        {
-          "name": "kk.no",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd255MmZSSFExLUYxSURuV2h0TlhzeTVtalJSQkN1akVkMlBXd1pZd01GVnBIaVQyNXNRQ2ZhUHJMdzdKcUpPWXVlQ3JWNFRzVUotWFJ6SFFyWmlsZm8wLXV6c3VMVHdlTVYxUkpfMGNQZllTN3FGaGcyRmVucWpzdEwwMzFCRlY0UzhlR3o1SDlSM2lMZnIyS0Y3ak5nbHhsYWxkVEdR?oc=5"
-        }
-      ],
-      "query": "fibromyalgi"
-    },
-    {
-      "id": "ceda2fbe3ce3",
-      "title": "FHI bekymret for rask spredning av multiresistente bakterier - Sykepleien",
-      "published": "2026-12-01T06:28:57+00:00",
-      "summary": "FHI bekymret for rask spredning av multiresistente bakterier&nbsp;&nbsp;Sykepleien",
-      "sources": [
-        {
-          "name": "Sykepleien",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1DU0RNaXk5cFZ4UVBNX05kVmpCQjluWkhPVVpMYjR5QVBUWkdoTDNSak4yZjlfTndLclB4a3B4cVJtZ1Qzb3BKNnNLdWMxTWxKTzROMTdlSDU5cWZSR1RkUkpuSUl5TklaZmVTUld4VGxTdDVheENaOWk4RWFiYVU?oc=5"
-        }
-      ],
-      "query": "gonoré"
+      "query": "POTS"
     }
   ]
 }

@@ -219,12 +219,12 @@
     {
       "url": "/news/entacapone/",
       "title": "Nyheter om Entacapone",
-      "count": 6
+      "count": 16
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Nyheter om PLAN (pla2g6-associated neurodegeneration)",
-      "count": 6
+      "count": 16
     }
   ],
   "/drugs/epinephrine/": [
@@ -630,12 +630,12 @@
     {
       "url": "/news/rasagiline/",
       "title": "Nyheter om Rasagiline",
-      "count": 6
+      "count": 16
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Nyheter om PLAN (pla2g6-associated neurodegeneration)",
-      "count": 6
+      "count": 16
     }
   ],
   "/drugs/regadenoson/": [
@@ -719,12 +719,12 @@
     {
       "url": "/news/safinamide/",
       "title": "Nyheter om Safinamide",
-      "count": 6
+      "count": 16
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Nyheter om PLAN (pla2g6-associated neurodegeneration)",
-      "count": 6
+      "count": 16
     }
   ],
   "/drugs/solriamfetol/": [
@@ -803,12 +803,12 @@
     {
       "url": "/news/tolcapone/",
       "title": "Nyheter om Tolcapone",
-      "count": 6
+      "count": 16
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Nyheter om PLAN (pla2g6-associated neurodegeneration)",
-      "count": 6
+      "count": 16
     }
   ],
   "/drugs/travoprost/": [
