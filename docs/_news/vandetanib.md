@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Vandetanib. 10 predikerte indikasjoner."
 permalink: /news/vandetanib/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 ---
 
 # Nyheter om Vandetanib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Vandetanib?">
-<strong>Vandetanib</strong> har for tiden <strong>2 nyhetssaker</strong> og 10 predikerte indikasjoner.
+<strong>Vandetanib</strong> har for tiden <strong>3 nyhetssaker</strong> og 10 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Vandetanib med de sist
 <p><a href="{{ '/drugs/vandetanib/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (2)
+## Relaterte nyheter (3)
+
+### [En 66 år gammel mann oppdaget at han hadde metastatisk kreft i bukspyttkjertelen basert på to symptomer mange vietnamesere overser.](https://news.google.com/rss/articles/CBMirAFBVV95cUxNSU9QUE0zMFFvam1pbnVpNWZiR1JLMmVsSG5jRUY4M09fMFZneGhuaVduXzhlQXBsWnBmdVVGU0VRRnNCbjZGYlNlQlBkWHNqRktlblhPQlB3TkZUbTd4bVd6d0NoVWpGUVNQeGphdDhYMXhhMXUtUDdRWGMweG5Bb2xEUU43NEsxaDZmcExMdHBaZXduUXY0Zm1pRXdTNnV5SUFSS2RrQWxJQzhF?oc=5)
+
+2026-12-02 <span class="news-indication-tag">kreft</span> <span class="news-indication-tag">metastatisk kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «nyrecellekarsinom (renal cell carcinoma (disease))» (L3)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxNSU9QUE0zMFFvam1pbnVpNWZiR1JLMmVsSG5jRUY4M09fMFZneGhuaVduXzhlQXBsWnBmdVVGU0VRRnNCbjZGYlNlQlBkWHNqRktlblhPQlB3TkZUbTd4bVd6d0NoVWpGUVNQeGphdDhYMXhhMXUtUDdRWGMweG5Bb2xEUU43NEsxaDZmcExMdHBaZXduUXY0Zm1pRXdTNnV5SUFSS2RrQWxJQzhF?oc=5)
+
+---
 
 ### [En 56 år gammel kvinne oppdaget at hun hadde tre typer kreft samtidig, basert på symptomer mange overser.](https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ0N4YmxHYXRXeENqVkFqTXlaWXlFMXhKT1RLTDhEWXpEcmYwT1FPSVMybHBhUjI0cFpQbDlMRGhwZWVfWlItMW00SG4xUUxyRzZoVVNvakZmOFlQNDFvT0xhUC12aHV2UWRpekNhY2lSNnVoM3ktenJDZ2R6UzZrQWRFYk9PU2xUcHFMRnNJczZZNlR2RC1ObnFqeS00dkNFYUZBdmdwa2dfbU9vSm05bXFvOWZvdTg?oc=5)
 

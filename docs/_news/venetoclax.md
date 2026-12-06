@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Venetoclax. 6 predikerte indikasjoner."
 permalink: /news/venetoclax/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Nyheter om Venetoclax
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Venetoclax?">
-<strong>Venetoclax</strong> har for tiden <strong>1 nyhetssaker</strong> og 6 predikerte indikasjoner.
+<strong>Venetoclax</strong> har for tiden <strong>2 nyhetssaker</strong> og 6 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Venetoclax med de sist
 <p><a href="{{ '/drugs/venetoclax/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (1)
+## Relaterte nyheter (2)
+
+### [En 66 år gammel mann oppdaget at han hadde metastatisk kreft i bukspyttkjertelen basert på to symptomer mange vietnamesere overser.](https://news.google.com/rss/articles/CBMirAFBVV95cUxNSU9QUE0zMFFvam1pbnVpNWZiR1JLMmVsSG5jRUY4M09fMFZneGhuaVduXzhlQXBsWnBmdVVGU0VRRnNCbjZGYlNlQlBkWHNqRktlblhPQlB3TkZUbTd4bVd6d0NoVWpGUVNQeGphdDhYMXhhMXUtUDdRWGMweG5Bb2xEUU43NEsxaDZmcExMdHBaZXduUXY0Zm1pRXdTNnV5SUFSS2RrQWxJQzhF?oc=5)
+
+2026-12-02 <span class="news-indication-tag">kreft</span> <span class="news-indication-tag">metastatisk kreft</span>
+
+<span class="news-basis">Sammenheng: “metastatisk kreft” → predikert indikasjon «metastatic neoplasm» (L5)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxNSU9QUE0zMFFvam1pbnVpNWZiR1JLMmVsSG5jRUY4M09fMFZneGhuaVduXzhlQXBsWnBmdVVGU0VRRnNCbjZGYlNlQlBkWHNqRktlblhPQlB3TkZUbTd4bVd6d0NoVWpGUVNQeGphdDhYMXhhMXUtUDdRWGMweG5Bb2xEUU43NEsxaDZmcExMdHBaZXduUXY0Zm1pRXdTNnV5SUFSS2RrQWxJQzhF?oc=5)
+
+---
 
 ### [FHI bekymret for rask spredning av multiresistente bakterier](https://news.google.com/rss/articles/CBMif0FVX3lxTE1DU0RNaXk5cFZ4UVBNX05kVmpCQjluWkhPVVpMYjR5QVBUWkdoTDNSak4yZjlfTndLclB4a3B4cVJtZ1Qzb3BKNnNLdWMxTWxKTzROMTdlSDU5cWZSR1RkUkpuSUl5TklaZmVTUld4VGxTdDVheENaOWk4RWFiYVU?oc=5)
 

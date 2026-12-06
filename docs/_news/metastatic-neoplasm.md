@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nyheter om spredning (metastatic neoplasm)"
+title: "Nyheter om metastatisk kreft (metastatic neoplasm)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om spredning (metastatic neoplasm). 1 saker, 2 relaterte legemidler."
+description: "Helsenyheter om metastatisk kreft (metastatic neoplasm). 2 saker, 2 relaterte legemidler."
 permalink: /news/metastatic-neoplasm/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
-# Nyheter om spredning (metastatic neoplasm)
+# Nyheter om metastatisk kreft (metastatic neoplasm)
 
 [← Tilbake til nyhetsoversikten]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Hvilke nyheter finnes om spredning (metastatic neoplasm)?">
-<strong>spredning (metastatic neoplasm)</strong> har for tiden <strong>1 nyhetssaker</strong> og 2 relaterte legemidler.
+<p class="key-answer" data-question="Hvilke nyheter finnes om metastatisk kreft (metastatic neoplasm)?">
+<strong>metastatisk kreft (metastatic neoplasm)</strong> har for tiden <strong>2 nyhetssaker</strong> og 2 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">
-Denne siden samler de siste helsenyhetene om «spredning» og viser separat legemidlene i NOTxGNN-databasen der de predikerte indikasjonene omfatter denne sykdommen, og dem der den opprinnelige indikasjonen nevner den.
+Denne siden samler de siste helsenyhetene om «metastatisk kreft» og viser separat legemidlene i NOTxGNN-databasen der de predikerte indikasjonene omfatter denne sykdommen, og dem der den opprinnelige indikasjonen nevner den.
 </div>
 
 <div class="related-drugs-card">
@@ -31,7 +31,15 @@ Denne siden samler de siste helsenyhetene om «spredning» og viser separat lege
 </ul>
 </div>
 
-## Relaterte nyheter (1)
+## Relaterte nyheter (2)
+
+### [En 66 år gammel mann oppdaget at han hadde metastatisk kreft i bukspyttkjertelen basert på to symptomer mange vietnamesere overser.](https://news.google.com/rss/articles/CBMirAFBVV95cUxNSU9QUE0zMFFvam1pbnVpNWZiR1JLMmVsSG5jRUY4M09fMFZneGhuaVduXzhlQXBsWnBmdVVGU0VRRnNCbjZGYlNlQlBkWHNqRktlblhPQlB3TkZUbTd4bVd6d0NoVWpGUVNQeGphdDhYMXhhMXUtUDdRWGMweG5Bb2xEUU43NEsxaDZmcExMdHBaZXduUXY0Zm1pRXdTNnV5SUFSS2RrQWxJQzhF?oc=5)
+
+2026-12-02
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxNSU9QUE0zMFFvam1pbnVpNWZiR1JLMmVsSG5jRUY4M09fMFZneGhuaVduXzhlQXBsWnBmdVVGU0VRRnNCbjZGYlNlQlBkWHNqRktlblhPQlB3TkZUbTd4bVd6d0NoVWpGUVNQeGphdDhYMXhhMXUtUDdRWGMweG5Bb2xEUU43NEsxaDZmcExMdHBaZXduUXY0Zm1pRXdTNnV5SUFSS2RrQWxJQzhF?oc=5)
+
+---
 
 ### [FHI bekymret for rask spredning av multiresistente bakterier](https://news.google.com/rss/articles/CBMif0FVX3lxTE1DU0RNaXk5cFZ4UVBNX05kVmpCQjluWkhPVVpMYjR5QVBUWkdoTDNSak4yZjlfTndLclB4a3B4cVJtZ1Qzb3BKNnNLdWMxTWxKTzROMTdlSDU5cWZSR1RkUkpuSUl5TklaZmVTUld4VGxTdDVheENaOWk4RWFiYVU?oc=5)
 
