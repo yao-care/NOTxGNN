@@ -1,96 +1,369 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-06T11:45:15.494661+00:00",
-  "count": 2,
+  "fetched_at": "2026-12-06T20:22:07.015454+00:00",
+  "count": 23,
   "queries": [
-    "basilarismigrene",
-    "bekkenperitonitt",
-    "bekkenvaricer",
-    "beta-ketotiolase-mangel",
-    "bihulebetennelse",
-    "bilateral parasagittal parieto-oksipital polymikrogyri",
-    "binyreadenom",
-    "blodplatemangel",
-    "blodpropp i hjernen",
-    "blodpropp i venene",
-    "blodproppsykdom",
-    "blodtypeimmunisering",
-    "blodtypeuforlikelighet",
-    "blåtåsyndrom",
-    "blærebilharzia",
-    "blærekatarr",
-    "blødende åreknuter i spiserøret",
-    "blødende øsofagusvaricer",
-    "blødersykdom",
-    "borreliose",
-    "botulisme",
-    "brennende munn-syndrom",
-    "brennkopper",
-    "brysttumor luminal A eller B",
-    "bukhinnekreft",
-    "bukhulesvangerskap",
-    "bukspyttkjertelbetennelse",
-    "bukspyttkjertelsvikt",
-    "bulløs impetigo",
-    "candidainfeksjon",
-    "central core-myopati",
-    "cerebrovaskulær sykdom",
-    "cor pulmonale",
-    "cystinose",
-    "cytomegalovirus",
-    "cøkal villøst adenom",
-    "delirium tremens",
-    "demens med lewylegemer",
-    "dermatofibrosarkom",
-    "diabetesretinopati",
-    "diabetisk nyresykdom",
-    "diffus systemisk sklerose",
-    "duodenalobstruksjon",
-    "duodenalsår",
-    "dystymi",
-    "eggledersvangerskap",
-    "ekinokokkose",
-    "eksem",
-    "eksokrin pankreasinsuffisiens",
-    "eksposisjonskeratitt",
-    "ekstrauterin graviditet",
-    "endogen depresjon",
-    "endometriepolypp",
-    "eosinofili-myalgi-syndrom",
-    "epidemisk keratokonjunktivitt",
-    "epiglottitt",
-    "erythroblastosis fetalis",
-    "faktor V-mangel",
-    "faktor XI-mangel",
-    "faktor XIII-mangel"
+    "MGUS",
+    "MPS III",
+    "MRSA",
+    "Makrotrombocytopeni med mitralklaffinsuffisiens",
+    "Malans syndrom",
+    "Malign hypertensiv nyresykdom",
+    "Mantelcellelymfom",
+    "May-Thurner syndrom",
+    "May-Thurners syndrom",
+    "Medulloblastom med utbredt nodularitet",
+    "Migrene med hjernestammeaura",
+    "Monosomi X",
+    "Multippel endokrin neoplasi",
+    "Myelodysplastisk syndrom",
+    "Myeloid leukemi",
+    "Mönckebergs sklerose",
+    "Nasofaryngealt teratom",
+    "Nefrogent syndrom med uhensiktsmessig antidiurese",
+    "Nevrotisk lidelse",
+    "Non-syndromisk esofagusmisdannelse",
+    "Obstruktiv lungesykdom",
+    "Ohdo syndrom",
+    "Opsismodysplasi",
+    "PLA2G6-assosiert nevrodegenerasjon",
+    "PLAN",
+    "PLEVA",
+    "POTS",
+    "PPHN",
+    "Paget sykdom",
+    "Paget-Schroetters syndrom",
+    "Pagets sykdom",
+    "Pancoast-tumor",
+    "Papillær konjunktivitt",
+    "Phelan-McDermid syndrom",
+    "Phelan-McDermids syndrom",
+    "Plateepitelkarsinom i glottis",
+    "Postmenopausal osteoporose",
+    "Premalign neoplasi",
+    "Primær arvelig glaukom",
+    "Primært kutant B-cellelymfom",
+    "Primært kutant T-cellelymfom",
+    "Prinzmetals angina",
+    "Proksimalt 16p11.2-mikrodelesjonssyndrom",
+    "Prostatisk uretral urotelkarsinom",
+    "Pseudo-von Willebrand sykdom",
+    "Punktformet epitelial keratokonjunktivitt",
+    "Pyelonefritt",
+    "Quinckes ødem",
+    "RRMS",
+    "Rasmussens encefalitt",
+    "Rasmussens subakutte encefalitt",
+    "Raynauds fenomen",
+    "Raynauds sykdom",
+    "Reaktiv trombocytose",
+    "Refraktær cytopeni hos barn",
+    "Relapsing-remitting multippel sklerose",
+    "Renal hypourikemi",
+    "Renal tubulær acidose",
+    "Restless legs-syndrom",
+    "Richter-transformasjon"
   ],
-  "failed": 1,
+  "failed": 0,
   "news": [
     {
-      "id": "3be3a0a45eb4",
-      "title": "Overlege: Disse tegnene bør du ta på alvor - ABC Nyheter",
-      "published": "2026-12-03T18:21:39+00:00",
-      "summary": "Overlege: Disse tegnene bør du ta på alvor&nbsp;&nbsp;ABC Nyheter",
+      "id": "5c081e9be846",
+      "title": "Slår alarm om superbakterie - Dagbladet",
+      "published": "2026-11-30T06:18:35+00:00",
+      "summary": "Slår alarm om superbakterie&nbsp;&nbsp;Dagbladet",
       "sources": [
         {
-          "name": "ABC Nyheter",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZDN6TEI4MzhaOGlzY3JmQV9wWTVsZXV5V1FFUFB3YUl1QXhweHZLemtqeUw1TE9nTUd0SGx4QU9YajVCZVp5Y0IyRm5aWGswNDJoWnBScWVaTE8xY2R5aU83S3YxekdrS0FIWEJlU0JDMjRaY3g3aXRrZ2pBQl9Jc05GQ0JnQUg5Z1A0WnN3aTkxNnpvYll1MDliRi01NjZ0?oc=5"
+          "name": "Dagbladet",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9Cc2ZOQzdVXzdrWUNpWGRNei00ZkN6Z01XMFBHRjhQbWVFZmRHNV9ZUUIxTFVzV2ZqX2pFMjVjU3N0Z2tBcmU5X2hzdXdWUWdxQkpVczNHSkQ4TWc0MENBN25KU2VGR3AwR2l4MGdiMkxWNU5nNmlNVw?oc=5"
         }
       ],
-      "query": "demens med lewylegemer"
+      "query": "MRSA"
     },
     {
-      "id": "7589c1cf9b90",
-      "title": "Badeskum best i test 2026: test av skumbad hjemme - testix.no",
-      "published": "2026-12-03T19:07:51+00:00",
-      "summary": "Badeskum best i test 2026: test av skumbad hjemme&nbsp;&nbsp;testix.no",
+      "id": "4a7b350a17c1",
+      "title": "Pasient uten påvisbart hiv seks år etter stamcelletransplantasjon - Oslo Universitetssykehus",
+      "published": "2026-12-02T08:00:00+00:00",
+      "summary": "Pasient uten påvisbart hiv seks år etter stamcelletransplantasjon&nbsp;&nbsp;Oslo Universitetssykehus",
+      "sources": [
+        {
+          "name": "Oslo Universitetssykehus",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZXI4WTB1MkN3djhZa2RSWjBicVhScVNhWExYMWNaWEdNeGhXVkppNXVEYzZjbzdFa09fQzRyWXdGZHdkWnJBdnlHYzlYOHJDZVRXR2NjZGtHUTZLbko3ZDJKejFUNUwwSkgwbW92TzZtUFhUN2ZiTHJsNFJQNENoWkhkTXZYc05xd0c0N2p6ZHVwRmdfZVd4YVlPQ0xNY1NYQmJsVGFqS2RMM0VTNEJ0dXpmWUNsbVVELWlrdQ?oc=5"
+        }
+      ],
+      "query": "Myelodysplastisk syndrom"
+    },
+    {
+      "id": "edeb6c24ff91",
+      "title": "15 år gammel jente overvinner sjelden akutt leukemi. - Vietnam.vn",
+      "published": "2026-12-02T07:55:29+00:00",
+      "summary": "15 år gammel jente overvinner sjelden akutt leukemi.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdUdfWEpiNi1SYm9Ca1FhcVNKNUU4dWhPZEl0UGVaczVhNlVBSHdLTDE3dXhQdlA0djBxbDFWWU5PYXJyUXcyb2o3YmpNTnp4WXVNc2xxQjcwY0xvS1c0REFsUHZpakhDVjc1YlE5UDAxaFdrZlJCR3pwV0JWZXlPOTJJMnAwdmNSbHl6MGRFSlVzQQ?oc=5"
+        }
+      ],
+      "query": "Myeloid leukemi"
+    },
+    {
+      "id": "64a6c41c669e",
+      "title": "Nesten 20 gallestein ble fjernet perkutant. - Vietnam.vn",
+      "published": "2026-12-06T15:16:36+00:00",
+      "summary": "Nesten 20 gallestein ble fjernet perkutant.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5mcU5CekxoQmRraTdfVHlUWDV6SHhxR2t6UkhKVVRkNGJKeW03Skxid1plSnZhN2c4VVFmOXZLYUdHVHp5YjR1dmdiOFhBMWlIUXh4MHJWbkFaeVU3R2RnU2xjbUlWb0U4LUY0X1dBOA?oc=5"
+        }
+      ],
+      "query": "Obstruktiv lungesykdom"
+    },
+    {
+      "id": "9dfbf8ce0589",
+      "title": "Ta proaktive tiltak for å forhindre sykdom i dager med luftforurensning. - Vietnam.vn",
+      "published": "2026-12-05T06:09:28+00:00",
+      "summary": "Ta proaktive tiltak for å forhindre sykdom i dager med luftforurensning.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMjFYa29wcVNJMW40dXpaTkZTXzVOdkt1aTJmT29pN0hjTXNxWmNfYWVnT1M0NVRDR2pRVUpJajZaX1NpU2JLbGxFMXJSUS1jSnhZM0dfUDJDZUszbHJNNDdHVGE1TG56NkdWekI4Y1JBVjlBQkJZNnpKd3V4TGVuU3RYdk50NlE?oc=5"
+        }
+      ],
+      "query": "Obstruktiv lungesykdom"
+    },
+    {
+      "id": "b8f259b6440b",
+      "title": "Luftforurensning i Hanoi: Økt antall sykehusinnleggelser på grunn av luftveissykdommer. - Vietnam.vn",
+      "published": "2026-12-05T01:52:47+00:00",
+      "summary": "Luftforurensning i Hanoi: Økt antall sykehusinnleggelser på grunn av luftveissykdommer.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNX1BMNGdPdVVpZnkzZEpRY1VOaXg1SUVLd0dXX3lPQnlpeEFkUVIxZTUwaEl0V0lLRlpTV3hPbzdlLURFMDByVkhKQU9EWmZxZndjOTBfVGFaV0ZaQTFxTk1JQWtGRHNPbl9PNEVvOUM3UzljOEkzYkFibndLX09Lb0ZjVm04aUNROU5tdEV3TWpqNnR6WHRfSnFuR24wQ0k?oc=5"
+        }
+      ],
+      "query": "Obstruktiv lungesykdom"
+    },
+    {
+      "id": "1aedd8a586b3",
+      "title": "Medisinsk innovasjon som stammer fra Vietnams uløste utfordringer. - Vietnam.vn",
+      "published": "2026-12-03T13:18:34+00:00",
+      "summary": "Medisinsk innovasjon som stammer fra Vietnams uløste utfordringer.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVS1RM1lGTlI1Yzd3UmFqcDRrcG1USERsNE1fZ09MQ2dtZEJGQnJkQ243VTRvNW9qejR5TFRtR01aZW5YbWtMSDkzR0w1akVBUlJtN2UyQ3JISnIwNnIzUzFaYlcxMno4N3JyR29xMG5nWG9WcEdVdE1aN0NxblhXRUtEaHdaMmFiMXNJdnJ3ZWQ?oc=5"
+        }
+      ],
+      "query": "Obstruktiv lungesykdom"
+    },
+    {
+      "id": "ecbc10e7a43f",
+      "title": "Med høye konsentrasjoner av fint støv råder myndighetene i Hanoi innbyggerne til å proaktivt beskytte helsen sin. - Vietnam.vn",
+      "published": "2026-12-03T04:58:09+00:00",
+      "summary": "Med høye konsentrasjoner av fint støv råder myndighetene i Hanoi innbyggerne til å proaktivt beskytte helsen sin.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTDdmcnNmanFKaGZjNVB6WjNPdkV0Mno5aFZ5elRTX3loeTN5eDRMdnM5dzRJZFFpM3M2VjlLNHhiNGp2T2J0VE9ZQXhpS0hXRmZyRFFHN0NtNVVIMTlDQXU0YWZZbEw4bExhQk9tZ21IMWQ4b0M2V2NjcHg5Yk80Zy1ESlJPZlBHQ2dTamVjRlhPVXFtUkhzOQ?oc=5"
+        }
+      ],
+      "query": "Obstruktiv lungesykdom"
+    },
+    {
+      "id": "423ba3a8cb20",
+      "title": "Perkutan endoskopisk fjerning av gallestein hos KOLS-pasienter | HTV Midday News, 2. desember 2026 - Vietnam.vn",
+      "published": "2026-12-02T11:42:50+00:00",
+      "summary": "Perkutan endoskopisk fjerning av gallestein hos KOLS-pasienter | HTV Midday News, 2. desember 2026&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQS1RwcmwtcVdJTmxGQ3hIYlFzbjhycHQtNXhvVFVXQi1OWkJNeDl6RmxPeHJWNll3ZER3dERxemdOUGNiV09fNm1QbGNmR1dnTFFyYUVKdmptREliM0pPWlFxMzE0d21kMDhzVW9yNFFyUHBqYjV0OWZ6bTZKbnJndHQtaHpGM2ozR3ZkQkNESndzR2FSZHRadS04dklLMkF2dTdOZGlka3dxQjFHOGc?oc=5"
+        }
+      ],
+      "query": "Obstruktiv lungesykdom"
+    },
+    {
+      "id": "b9bd1b6c8ddc",
+      "title": "Med sin uavhengige stamcelleteknologi skaper Vinmec gjennombrudd i behandlingen av mange alvorlige sykdommer. - Vietnam.vn",
+      "published": "2026-12-01T19:01:30+00:00",
+      "summary": "Med sin uavhengige stamcelleteknologi skaper Vinmec gjennombrudd i behandlingen av mange alvorlige sykdommer.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMndjTWlBMW9DeHl1U1FVdDVtWkhrOFdFYjFTLTFBY1R5c2RTQkx1cjJ4MGU1STNXcDZUYTh2b1Rob05TZ013Y2JyTk5NSmJKMHFma0w0NjZaTVA1YWFlNEFWcFNhZGE3UElsV3hOc0oxOHRCZEc5V0E0NWplTUZPTHp5MWwwZFhxbDRGRU90a053SHhHLWJ0UjZTdHVPZHVEbDhlVVFVODF0YWFjNXc?oc=5"
+        }
+      ],
+      "query": "Obstruktiv lungesykdom"
+    },
+    {
+      "id": "e2b70e78e01c",
+      "title": "Hanoi kontrollerer proaktivt sykdomsutbrudd i løpet av høst-vintersesongen. - Vietnam.vn",
+      "published": "2026-12-01T03:04:30+00:00",
+      "summary": "Hanoi kontrollerer proaktivt sykdomsutbrudd i løpet av høst-vintersesongen.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zNkZGZGMxbjV5b2ZYQzFWbG9xc2pDSzdaSkw0cHQyc1lZQUdkbEFudzRQdHFuajlmMjRMWnlGY3RXUDIxLU5qdWxkS08wOWN5amp5S0NOdjhmUk9OUXI3WGI5TmYzM1RseXNwSjhuaGtZbVI4Q2EyYjlFWWVaR0k?oc=5"
+        }
+      ],
+      "query": "Obstruktiv lungesykdom"
+    },
+    {
+      "id": "234ebeffcc9c",
+      "title": "UIT-studenter publiserer en AI-modell som støtter screening for kronisk obstruktiv lungesykdom (KOLS) med 92,2 % nøyaktighet i et SCIE Q1-tidsskrift. - Vietnam.vn",
+      "published": "2026-11-30T09:12:03+00:00",
+      "summary": "UIT-studenter publiserer en AI-modell som støtter screening for kronisk obstruktiv lungesykdom (KOLS) med 92,2 % nøyaktighet i et SCIE Q1-tidsskrift.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNZVJnYzZaVXJHM0xVMG12UE9HR0lzb1BTZ0Z3YUxCb1p4UU5MUVEzMzdneE96WW9HRkxlMDV1SVZ3MHVjdi1SZWFsVUpsc3FoV0lOSEVqTjBITHhyc2x6UTVMcUlEb0cwU3dERmlxdmgycXd6WUdncElvMmtmYXpmQTBSeVRDZVZRUnZqZmpRQ2tRbklDYnhvRXJoQXVDT19iVS0yR2ZzTl9PZXlmZk01NU0xMVdELTlRaHJ3RHdhYXN6MkxzajB1QlFyeldKd29QWE1kc0xsYnlQb0dEN0Vj?oc=5"
+        }
+      ],
+      "query": "Obstruktiv lungesykdom"
+    },
+    {
+      "id": "e5311bd47afd",
+      "title": "Eigersund, Helse | Skal lande ny plan – besøkte apoteket i Egersund - Dalane Tidende",
+      "published": "2026-12-06T15:52:21+00:00",
+      "summary": "Eigersund, Helse | Skal lande ny plan – besøkte apoteket i Egersund&nbsp;&nbsp;Dalane Tidende",
+      "sources": [
+        {
+          "name": "Dalane Tidende",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMkJqekR4T01TdmYyekVobnZFZ2dMZHpyNjRzMUV5RUR4MkRKRlpQUTdWLXB3ekdsUVUxX3h3NTBrR2stVlAyM0ZvZFZTYnVBZnpYVm11SG9mdjRiNnpVeGRBYW80M2pmd1RBbVU0Z2pvUm1vRWJQU1hXUmRQcWpBMmVRR3dtYTU3QjIwLXE0eE9sWVU0bXc?oc=5"
+        }
+      ],
+      "query": "PLAN"
+    },
+    {
+      "id": "911b9ab40f1e",
+      "title": "Uventet plan avslørt for å hjelpe Vietnam med å være medarrangør av VM - Vietnam.vn",
+      "published": "2026-12-06T13:48:22+00:00",
+      "summary": "Uventet plan avslørt for å hjelpe Vietnam med å være medarrangør av VM&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWHpPc3pwTDNOT3lmckNLcVR3UG05VlpEbmdGVS1DRnJwcnU2UExtSDhEUmZpdlJUSlM5UEQ0XzJZS2UzTjFURXVybWYwWk5Fc3ZRYnpsVU1YNWpldDd2MUlod0FRTFZ5SnhWY2JYRENFc1RLNUs4cnBqVHVQSXUyLTRVcVNHR1B2OTlELUtUaw?oc=5"
+        }
+      ],
+      "query": "PLAN"
+    },
+    {
+      "id": "59516b48a6fc",
+      "title": "Kina følger sin egen KI-plan - Dagens Perspektiv",
+      "published": "2026-12-06T11:58:45+00:00",
+      "summary": "Kina følger sin egen KI-plan&nbsp;&nbsp;Dagens Perspektiv",
+      "sources": [
+        {
+          "name": "Dagens Perspektiv",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNaUhXTUZYQ3I4QlVQZ2ZBVWFyY2xYRWpNY2pwamRnQWFSVmNuT1d3c1FmanhqUy1mNE4wNFVoYWRfaWpUSzJEbFlPb2hZbUtfWXJKaDhreXptOWNXYVp5Nm56OVlzZWV3R0Fib244ejdhVFhUYVRIMjZmcHNUQUVILWVXRm4?oc=5"
+        }
+      ],
+      "query": "PLAN"
+    },
+    {
+      "id": "a45aeb2b4b50",
+      "title": "Annonsørinnhold: Digital sikkerhet er et lederansvar – men mange mangler en plan for det - Dagens Næringsliv",
+      "published": "2026-12-06T11:16:17+00:00",
+      "summary": "Annonsørinnhold: Digital sikkerhet er et lederansvar – men mange mangler en plan for det&nbsp;&nbsp;Dagens Næringsliv",
+      "sources": [
+        {
+          "name": "Dagens Næringsliv",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZFJkTjRKd0ltRkJHV1RNTFZNdHZRcDkxSVlaand6Rkc4NXlYUE1JVGFmY3NnRE5xZlN6ZjVkTE55bmlPcVRGMjZ6T0ljem5NZzRoUTdTVXJVZl9nQnJDN05vSDIyNE45ajN3UkZNd2swZTl2RHNCMnRTUjNHdHh6UEFlVkwwb2laU2RHMHhscTF4Zmd3TEVobnRzdlAtb0x2TVVfNDNoTGlDVlhT?oc=5"
+        }
+      ],
+      "query": "PLAN"
+    },
+    {
+      "id": "5475153ee1fc",
+      "title": "Norge vil forby omstridte AI-briller: Nå slår teknologigiganten tilbake mot regjeringens plan - Dagens.no",
+      "published": "2026-12-06T09:09:39+00:00",
+      "summary": "Norge vil forby omstridte AI-briller: Nå slår teknologigiganten tilbake mot regjeringens plan&nbsp;&nbsp;Dagens.no",
+      "sources": [
+        {
+          "name": "Dagens.no",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNDI3LS14LVVBTmlrYTdENnVlRUxkejczTjhyVlk1bmpCSU9iQ3I2TWhvY09ObnM0Q0tISWFYSXNCcThwd3Z2dUk5cHl2NE4xUERHUDJVd05hWkR2ekRxV1N1THIyTW5UM2kxenpxWThlSEFlYW5wcjJZRDBjWmRPVTV0QmVrYjlkNHJHakdLLWlfSjlJQWJfRkd2RjhQb09IZDROLTctcmVBdFNQcHEzZUMxVGxObGFGdlFueV96aw?oc=5"
+        }
+      ],
+      "query": "PLAN"
+    },
+    {
+      "id": "59941b55fe79",
+      "title": "Quang Ngai-provinsen utvikler en plan for omorganisering av administrative enheter på kommunenivå. - Vietnam.vn",
+      "published": "2026-12-06T07:59:17+00:00",
+      "summary": "Quang Ngai-provinsen utvikler en plan for omorganisering av administrative enheter på kommunenivå.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPOHlXR1VQSXk2UnRua05GN29uNkt1Y2xyMXVHQ3I4c1VBNzc1RFdaX0haeUthY1hzUEk0RnRsOGFNZmVxUWtKVzJoZ1B3bnNTcXBsLXBGTWJsMUpmYXRCYjhtMmlTRUtqekQxZERUazlCWFFvaEJZSzM2UjBRVXhRNVpxV0lrZHV1MFRrSjhBUHQxUQ?oc=5"
+        }
+      ],
+      "query": "PLAN"
+    },
+    {
+      "id": "73eaf36152cd",
+      "title": "Ane kan selv styre hjelpen hun trenger - Frifagbevegelse",
+      "published": "2026-12-06T05:00:00+00:00",
+      "summary": "Ane kan selv styre hjelpen hun trenger&nbsp;&nbsp;Frifagbevegelse",
+      "sources": [
+        {
+          "name": "Frifagbevegelse",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNM21UaFFSMlVDQmJicjFPOWlXNy04Z2ZXbUlBekZSNzdrRUhHd1VNNHItMXROYl93ZTNBdDk5N29ZOUNpMkFweEp6X3gxZnNjUC1oaVRPbXZyaFRIR2Z2VU9iNmNJYml4dml6NHhxODNacloxMVc5dVF5WW4wWHY0LUctMXdQQlFsMGpkdjN4andEV3N4X2xMeTdSWnJpdTg4SlEwRjczWjNHNF85REZhX0VVZGZYTUpvbTFJYVdLSzNCLU1VNTZEcDc2Mzg?oc=5"
+        }
+      ],
+      "query": "PLAN"
+    },
+    {
+      "id": "3f4482298895",
+      "title": "Hanoi foreslår en plan for nedbemanning av arbeidsstyrken de neste fem årene. - Vietnam.vn",
+      "published": "2026-12-06T02:02:13+00:00",
+      "summary": "Hanoi foreslår en plan for nedbemanning av arbeidsstyrken de neste fem årene.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOaUUtVUI5MjVUN08yS3l1Q0x5NjgxTnFjSk1sMGpGSmMzbzJZMEJkeXlzdjhYQU9FMkdsWUVjT0dJRGl1LVJNd1JsbVhpdEVrWjJOUjVZemNfQUNPQ3JHOHc4ZXhTVTFLX0QtQ19VbDJOV0otbF9henBla0ZQdkdFWG5XTmt2V1J6U0pMcQ?oc=5"
+        }
+      ],
+      "query": "PLAN"
+    },
+    {
+      "id": "527d3f6ff629",
+      "title": "Frankrike foreslår en plan for å opprettholde en fredsbevarende styrke i Libanon. - Vietnam.vn",
+      "published": "2026-12-05T21:30:18+00:00",
+      "summary": "Frankrike foreslår en plan for å opprettholde en fredsbevarende styrke i Libanon.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdkduTGF2MXZiYTJlX3I5eWJIVmNyUGo5WC1pRHVUNUJ4SS13ZHh1cVdEanBLdE95UTgtbC1GM2lxdl9jR3FIVlJuTGZsUU8zYjF0djd3RDVZQzJldTBfTXZBd0c5S1g3cjdjY3p0NnZCMTRmNU9nNkoyUG42VzE4d3p3RFk3dHA4dHgwUFkyTUFjTjUwNmZB?oc=5"
+        }
+      ],
+      "query": "PLAN"
+    },
+    {
+      "id": "c96d3eb19a29",
+      "title": "Feil rammer Intel CPU-er – selskapet uten plan - ITavisen",
+      "published": "2026-12-05T10:50:34+00:00",
+      "summary": "Feil rammer Intel CPU-er – selskapet uten plan&nbsp;&nbsp;ITavisen",
+      "sources": [
+        {
+          "name": "ITavisen",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWGpjbUFRbXpCcm9WWl9tT1ZaVkVGTGlHbHUzZGJNb29USU1TVm9EbmFXdUtiaTRoM1BBTGp6czNacXdRRTAtekd2MU0yMVFXUEY5RFlsaENYWHgtMV9QYl96RDUyY2U1WnQ1NzBHc0tRM0lGSWhZMFJtTWJTc2hrTVZn?oc=5"
+        }
+      ],
+      "query": "PLAN"
+    },
+    {
+      "id": "f6efc454e148",
+      "title": "Grytekluter best i test 2026, trygg varmebeskyttelse og grep - testix.no",
+      "published": "2026-12-04T08:15:32+00:00",
+      "summary": "Grytekluter best i test 2026, trygg varmebeskyttelse og grep&nbsp;&nbsp;testix.no",
       "sources": [
         {
           "name": "testix.no",
-          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB1V1YzSmcyUjNXR2VUTkctbEhsWXRiSGdtMFJLWGlzSzY2M2pDQ1B3dUxCZWJrUGdqck9yOG82clU3Y29LZnc?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1jRC1GWFA0NG5TczZiYmxWekQ4ZE5uUldtNndRV1ZBRnNTQm00SXozVXVHN0U3UEpoWlJwU1RmWi1NXzJic1R6dVln?oc=5"
         }
       ],
-      "query": "eksem"
+      "query": "POTS"
     }
   ]
 }

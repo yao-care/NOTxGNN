@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Tolcapone. 10 predikerte indikasjoner."
 permalink: /news/tolcapone/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-06
 ---
 
 # Nyheter om Tolcapone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Tolcapone?">
-<strong>Tolcapone</strong> har for tiden <strong>16 nyhetssaker</strong> og 10 predikerte indikasjoner.
+<strong>Tolcapone</strong> har for tiden <strong>24 nyhetssaker</strong> og 10 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,87 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Tolcapone med de siste
 <p><a href="{{ '/drugs/tolcapone/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (16)
+## Relaterte nyheter (24)
+
+### [Eigersund, Helse | Skal lande ny plan – besøkte apoteket i Egersund - Dalane Tidende](https://news.google.com/rss/articles/CBMilgFBVV95cUxOMkJqekR4T01TdmYyekVobnZFZ2dMZHpyNjRzMUV5RUR4MkRKRlpQUTdWLXB3ekdsUVUxX3h3NTBrR2stVlAyM0ZvZFZTYnVBZnpYVm11SG9mdjRiNnpVeGRBYW80M2pmd1RBbVU0Z2pvUm1vRWJQU1hXUmRQcWpBMmVRR3dtYTU3QjIwLXE0eE9sWVU0bXc?oc=5)
+
+2026-12-06 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Sammenheng: “PLAN” → predikert indikasjon «PLA2G6-assosiert nevrodegenerasjon (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Kilde: [Dalane Tidende](https://news.google.com/rss/articles/CBMilgFBVV95cUxOMkJqekR4T01TdmYyekVobnZFZ2dMZHpyNjRzMUV5RUR4MkRKRlpQUTdWLXB3ekdsUVUxX3h3NTBrR2stVlAyM0ZvZFZTYnVBZnpYVm11SG9mdjRiNnpVeGRBYW80M2pmd1RBbVU0Z2pvUm1vRWJQU1hXUmRQcWpBMmVRR3dtYTU3QjIwLXE0eE9sWVU0bXc?oc=5)
+
+---
+
+### [Uventet plan avslørt for å hjelpe Vietnam med å være medarrangør av VM](https://news.google.com/rss/articles/CBMijwFBVV95cUxOWHpPc3pwTDNOT3lmckNLcVR3UG05VlpEbmdGVS1DRnJwcnU2UExtSDhEUmZpdlJUSlM5UEQ0XzJZS2UzTjFURXVybWYwWk5Fc3ZRYnpsVU1YNWpldDd2MUlod0FRTFZ5SnhWY2JYRENFc1RLNUs4cnBqVHVQSXUyLTRVcVNHR1B2OTlELUtUaw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Sammenheng: “PLAN” → predikert indikasjon «PLA2G6-assosiert nevrodegenerasjon (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxOWHpPc3pwTDNOT3lmckNLcVR3UG05VlpEbmdGVS1DRnJwcnU2UExtSDhEUmZpdlJUSlM5UEQ0XzJZS2UzTjFURXVybWYwWk5Fc3ZRYnpsVU1YNWpldDd2MUlod0FRTFZ5SnhWY2JYRENFc1RLNUs4cnBqVHVQSXUyLTRVcVNHR1B2OTlELUtUaw?oc=5)
+
+---
+
+### [Kina følger sin egen KI-plan - Dagens Perspektiv](https://news.google.com/rss/articles/CBMihAFBVV95cUxNaUhXTUZYQ3I4QlVQZ2ZBVWFyY2xYRWpNY2pwamRnQWFSVmNuT1d3c1FmanhqUy1mNE4wNFVoYWRfaWpUSzJEbFlPb2hZbUtfWXJKaDhreXptOWNXYVp5Nm56OVlzZWV3R0Fib244ejdhVFhUYVRIMjZmcHNUQUVILWVXRm4?oc=5)
+
+2026-12-06 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Sammenheng: “PLAN” → predikert indikasjon «PLA2G6-assosiert nevrodegenerasjon (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Kilde: [Dagens Perspektiv](https://news.google.com/rss/articles/CBMihAFBVV95cUxNaUhXTUZYQ3I4QlVQZ2ZBVWFyY2xYRWpNY2pwamRnQWFSVmNuT1d3c1FmanhqUy1mNE4wNFVoYWRfaWpUSzJEbFlPb2hZbUtfWXJKaDhreXptOWNXYVp5Nm56OVlzZWV3R0Fib244ejdhVFhUYVRIMjZmcHNUQUVILWVXRm4?oc=5)
+
+---
+
+### [Annonsørinnhold: Digital sikkerhet er et lederansvar – men mange mangler en plan for det - Dagens Næringsliv](https://news.google.com/rss/articles/CBMirAFBVV95cUxQZFJkTjRKd0ltRkJHV1RNTFZNdHZRcDkxSVlaand6Rkc4NXlYUE1JVGFmY3NnRE5xZlN6ZjVkTE55bmlPcVRGMjZ6T0ljem5NZzRoUTdTVXJVZl9nQnJDN05vSDIyNE45ajN3UkZNd2swZTl2RHNCMnRTUjNHdHh6UEFlVkwwb2laU2RHMHhscTF4Zmd3TEVobnRzdlAtb0x2TVVfNDNoTGlDVlhT?oc=5)
+
+2026-12-06 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Sammenheng: “PLAN” → predikert indikasjon «PLA2G6-assosiert nevrodegenerasjon (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Kilde: [Dagens Næringsliv](https://news.google.com/rss/articles/CBMirAFBVV95cUxQZFJkTjRKd0ltRkJHV1RNTFZNdHZRcDkxSVlaand6Rkc4NXlYUE1JVGFmY3NnRE5xZlN6ZjVkTE55bmlPcVRGMjZ6T0ljem5NZzRoUTdTVXJVZl9nQnJDN05vSDIyNE45ajN3UkZNd2swZTl2RHNCMnRTUjNHdHh6UEFlVkwwb2laU2RHMHhscTF4Zmd3TEVobnRzdlAtb0x2TVVfNDNoTGlDVlhT?oc=5)
+
+---
+
+### [Norge vil forby omstridte AI-briller: Nå slår teknologigiganten tilbake mot regjeringens plan](https://news.google.com/rss/articles/CBMivwFBVV95cUxNNDI3LS14LVVBTmlrYTdENnVlRUxkejczTjhyVlk1bmpCSU9iQ3I2TWhvY09ObnM0Q0tISWFYSXNCcThwd3Z2dUk5cHl2NE4xUERHUDJVd05hWkR2ekRxV1N1THIyTW5UM2kxenpxWThlSEFlYW5wcjJZRDBjWmRPVTV0QmVrYjlkNHJHakdLLWlfSjlJQWJfRkd2RjhQb09IZDROLTctcmVBdFNQcHEzZUMxVGxObGFGdlFueV96aw?oc=5)
+
+2026-12-06 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Sammenheng: “PLAN” → predikert indikasjon «PLA2G6-assosiert nevrodegenerasjon (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Kilde: [Dagens.no](https://news.google.com/rss/articles/CBMivwFBVV95cUxNNDI3LS14LVVBTmlrYTdENnVlRUxkejczTjhyVlk1bmpCSU9iQ3I2TWhvY09ObnM0Q0tISWFYSXNCcThwd3Z2dUk5cHl2NE4xUERHUDJVd05hWkR2ekRxV1N1THIyTW5UM2kxenpxWThlSEFlYW5wcjJZRDBjWmRPVTV0QmVrYjlkNHJHakdLLWlfSjlJQWJfRkd2RjhQb09IZDROLTctcmVBdFNQcHEzZUMxVGxObGFGdlFueV96aw?oc=5)
+
+---
+
+### [Quang Ngai-provinsen utvikler en plan for omorganisering av administrative enheter på kommunenivå.](https://news.google.com/rss/articles/CBMikgFBVV95cUxPOHlXR1VQSXk2UnRua05GN29uNkt1Y2xyMXVHQ3I4c1VBNzc1RFdaX0haeUthY1hzUEk0RnRsOGFNZmVxUWtKVzJoZ1B3bnNTcXBsLXBGTWJsMUpmYXRCYjhtMmlTRUtqekQxZERUazlCWFFvaEJZSzM2UjBRVXhRNVpxV0lrZHV1MFRrSjhBUHQxUQ?oc=5)
+
+2026-12-06 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Sammenheng: “PLAN” → predikert indikasjon «PLA2G6-assosiert nevrodegenerasjon (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxPOHlXR1VQSXk2UnRua05GN29uNkt1Y2xyMXVHQ3I4c1VBNzc1RFdaX0haeUthY1hzUEk0RnRsOGFNZmVxUWtKVzJoZ1B3bnNTcXBsLXBGTWJsMUpmYXRCYjhtMmlTRUtqekQxZERUazlCWFFvaEJZSzM2UjBRVXhRNVpxV0lrZHV1MFRrSjhBUHQxUQ?oc=5)
+
+---
+
+### [Hanoi foreslår en plan for nedbemanning av arbeidsstyrken de neste fem årene.](https://news.google.com/rss/articles/CBMijAFBVV95cUxOaUUtVUI5MjVUN08yS3l1Q0x5NjgxTnFjSk1sMGpGSmMzbzJZMEJkeXlzdjhYQU9FMkdsWUVjT0dJRGl1LVJNd1JsbVhpdEVrWjJOUjVZemNfQUNPQ3JHOHc4ZXhTVTFLX0QtQ19VbDJOV0otbF9henBla0ZQdkdFWG5XTmt2V1J6U0pMcQ?oc=5)
+
+2026-12-06 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Sammenheng: “PLAN” → predikert indikasjon «PLA2G6-assosiert nevrodegenerasjon (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxOaUUtVUI5MjVUN08yS3l1Q0x5NjgxTnFjSk1sMGpGSmMzbzJZMEJkeXlzdjhYQU9FMkdsWUVjT0dJRGl1LVJNd1JsbVhpdEVrWjJOUjVZemNfQUNPQ3JHOHc4ZXhTVTFLX0QtQ19VbDJOV0otbF9henBla0ZQdkdFWG5XTmt2V1J6U0pMcQ?oc=5)
+
+---
+
+### [Frankrike foreslår en plan for å opprettholde en fredsbevarende styrke i Libanon.](https://news.google.com/rss/articles/CBMilwFBVV95cUxOdkduTGF2MXZiYTJlX3I5eWJIVmNyUGo5WC1pRHVUNUJ4SS13ZHh1cVdEanBLdE95UTgtbC1GM2lxdl9jR3FIVlJuTGZsUU8zYjF0djd3RDVZQzJldTBfTXZBd0c5S1g3cjdjY3p0NnZCMTRmNU9nNkoyUG42VzE4d3p3RFk3dHA4dHgwUFkyTUFjTjUwNmZB?oc=5)
+
+2026-12-05 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Sammenheng: “PLAN” → predikert indikasjon «PLA2G6-assosiert nevrodegenerasjon (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxOdkduTGF2MXZiYTJlX3I5eWJIVmNyUGo5WC1pRHVUNUJ4SS13ZHh1cVdEanBLdE95UTgtbC1GM2lxdl9jR3FIVlJuTGZsUU8zYjF0djd3RDVZQzJldTBfTXZBd0c5S1g3cjdjY3p0NnZCMTRmNU9nNkoyUG42VzE4d3p3RFk3dHA4dHgwUFkyTUFjTjUwNmZB?oc=5)
+
+---
 
 ### [Feil rammer Intel CPU-er – selskapet uten plan](https://news.google.com/rss/articles/CBMiggFBVV95cUxPWGpjbUFRbXpCcm9WWl9tT1ZaVkVGTGlHbHUzZGJNb29USU1TVm9EbmFXdUtiaTRoM1BBTGp6czNacXdRRTAtekd2MU0yMVFXUEY5RFlsaENYWHgtMV9QYl96RDUyY2U1WnQ1NzBHc0tRM0lGSWhZMFJtTWJTc2hrTVZn?oc=5)
 
