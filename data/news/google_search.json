@@ -1,279 +1,71 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-07T12:06:17.546174+00:00",
-  "count": 26,
+  "fetched_at": "2026-12-07T13:06:01.243331+00:00",
+  "count": 23,
   "queries": [
-    "jernlagringssykdom",
-    "junksjonell epidermolysis bullosa",
-    "kaliummangel",
-    "kalkskulder",
-    "kalsifiserende tendinitt",
-    "karsykdom",
-    "karsykdom i hjernen",
-    "karsykdommer",
-    "katte-aids",
-    "klaffefeil",
-    "klarcellet nyrekreft",
-    "klebsiella",
-    "klebsiellainfeksjon",
-    "kokcygodyni",
-    "kolesterylesterlagringssykdom",
-    "kondrom",
-    "konjunktivitt",
-    "kontaktallergi",
-    "kontaktdermatitt",
-    "kontakteksem",
-    "koroideremi",
-    "koronar hjertesykdom",
-    "koronarstenose",
-    "koronarsykdom",
-    "kortisonindusert osteoporose",
-    "kransåresykdom",
-    "kreft",
-    "kronisk bihulebetennelse",
-    "kronisk hepatitt B",
-    "kronisk hepatitt C",
-    "kronisk myelogen leukemi",
-    "kronisk rhinosinusitt",
-    "kronisk sinusitt",
-    "kronisk ticslidelse",
-    "krupp",
-    "kryptokokkmeningitt",
-    "kuldeallergi",
-    "kuldeurtikaria",
-    "kutant T-cellelymfom",
-    "kviser",
-    "kyssesyke",
-    "lagoftalmus",
-    "langerhanscellehistiocytose",
-    "laryngitt",
-    "laryngotrakeitt",
-    "lavt antall blodplater",
-    "leverikte",
-    "lewylegemedemens",
-    "likfingre",
-    "livmorligamentadenokarsinom",
-    "livmorpolypp",
-    "luftrørsforsnevring",
-    "lumbal spinalstenose",
-    "lungehamartom",
-    "lungehinnekreft",
-    "lungehypertensjon",
-    "lymfangiektasi",
-    "lymfangioleiomyomatose",
-    "lymfosarkom",
-    "magesekklammelse"
+    "magesår",
+    "magesårsykdom",
+    "malaria tropica",
+    "malign nefrosklerose",
+    "malignt glaukom",
+    "malignt melanom",
+    "manisk bipolar lidelse",
+    "manisk episode",
+    "medial halscyste",
+    "median arcuate ligament-syndrom",
+    "melanom",
+    "meningokokksepsis",
+    "meningokokksykdom",
+    "mesoteliom i lungehinnen",
+    "metakromatisk leukodystrofi",
+    "metastaser",
+    "metastatisk kreft",
+    "methemoglobinemi",
+    "migrene",
+    "moderat multiminicore-sykdom med håndaffeksjon",
+    "monocyttleukemi",
+    "monoklonal gammopati",
+    "mononukleose",
+    "multippel sklerose",
+    "multippel systematrofi",
+    "munnsopp",
+    "mycosis fungoides",
+    "myelitt",
+    "mykoplasma",
+    "mykoplasmalungebetennelse",
+    "myofascielt smertesyndrom",
+    "myokardiskemi",
+    "myositt",
+    "månebarn",
+    "nefrogen diabetes insipidus",
+    "nefrotisk syndrom",
+    "neonatal hemokromatose",
+    "neovaskulært glaukom",
+    "nesehulesykdom",
+    "netthinnebetennelse",
+    "nevralgi",
+    "nevroblastom",
+    "nevrose",
+    "nevrotrofisk keratopati",
+    "normal brystlignende subtype av brystkarsinom",
+    "nyrebekkenbetennelse",
+    "nyrebekkenkreft",
+    "nyrecellekarsinom",
+    "nyrecellekreft",
+    "nyrekreft",
+    "okulær rosacea",
+    "onkologi",
+    "optikusnevritt",
+    "orbitacellulitt",
+    "osteitis deformans",
+    "overaktiv skjoldbruskkjertel",
+    "pankreatitt",
+    "parameningeal embryonal rabdomyosarkom",
+    "paranoid personlighetsforstyrrelse",
+    "paratyfoidfeber"
   ],
-  "failed": 3,
+  "failed": 4,
   "news": [
-    {
-      "id": "cb47f2978472",
-      "title": "– Vi ble kjempeglade. Den er så viktig for hele Norges befolkning - itromso.no",
-      "published": "2026-12-07T08:35:19+00:00",
-      "summary": "– Vi ble kjempeglade. Den er så viktig for hele Norges befolkning&nbsp;&nbsp;itromso.no",
-      "sources": [
-        {
-          "name": "itromso.no",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdXhvb1hwemN2dk1jXzFNUWctdmZiaFpqV0xjaXRZT1pYUFlnYWxFS0FrdlEtc09Lc3BNaWtLVU91bEVIdy1NeWVRN1VmZFVPN1hNX2ZoWEMxWFp3X3JxaktnVWR0LWpuRTNZMnRBa1I0WnNCMWxvZm50WnlJZmtMVFJyQjdvdnphdGdCYkRpSEp4VUlNQ0hCSWNHM0wwb0Zfb3NPTlVn?oc=5"
-        }
-      ],
-      "query": "karsykdom"
-    },
-    {
-      "id": "2240762eb27d",
-      "title": "Åreforkalkning er vanligere enn forskere tidligere har trodd - Forskning.no",
-      "published": "2026-12-06T23:01:28+00:00",
-      "summary": "Åreforkalkning er vanligere enn forskere tidligere har trodd&nbsp;&nbsp;Forskning.no",
-      "sources": [
-        {
-          "name": "Forskning.no",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdjFXT01mUFVsd200enZWS25nbXdBNnhzTjUtN0pKcTllZ1ExOTBsNWV0WVZidWktTExpdVRpNWVMb0hfcndObGZnNnhnZldwSWF5UXdURDBGd291WW5Bd2F1Q2hWMExudnlfRUY5RmtISERReENlMlE1b0Vja3dlcGNNTTA1dEhTZk52djRHdEhlVmVhLUJVTVFHd3llSFk3dlN3LW5HekZjU1hqczlhX3VnbVdZOVdNODlYUGJadFEtdw?oc=5"
-        }
-      ],
-      "query": "karsykdom"
-    },
-    {
-      "id": "a5792a161342",
-      "title": "Er smør godt for hjertet? Forskere slakter NRKs fremstilling av ny forskning om mettet fett - Forskning.no",
-      "published": "2026-12-04T23:05:40+00:00",
-      "summary": "Er smør godt for hjertet? Forskere slakter NRKs fremstilling av ny forskning om mettet fett&nbsp;&nbsp;Forskning.no",
-      "sources": [
-        {
-          "name": "Forskning.no",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORXA2WDdoWjZxdHhoblZFY3Z5cnpXakRKMWNfSFBXZkg2b1pkUXRmaVdxVkIwcWF3OHFfMC1NcjRkOXJFZGJMZGJpa1QxMkwzRFFDcXpYTDBBbEJxOFpyQkg2Z3VhTmZCREViSU5kTHBoY3hPdlB5aVdvVUk2Vy0zWW5odnJaa0VNeE9COTd5N2JIMWJRYmxkMF9lRVpCc3JPVXNuME9Ra1N3ZEd0RUlPNjRHZGZTb0EyRm04ZzBSTHc?oc=5"
-        }
-      ],
-      "query": "karsykdom"
-    },
-    {
-      "id": "6fb34b6fe8df",
-      "title": "Vanskeligheter med å gå, urinveisdysfunksjon: Farlig karsykdom i ryggmargen påvist. - Vietnam.vn",
-      "published": "2026-12-03T12:28:23+00:00",
-      "summary": "Vanskeligheter med å gå, urinveisdysfunksjon: Farlig karsykdom i ryggmargen påvist.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb2E4TGRxZGNlOUlDMW1tTVNyZ1RiVFNXTElRVjRoUzViZktpamlPVUhrUkRLTTluMUE2d0pjbnJuVG1DNENOQjBPbmlJbmdpTVpwTThTbU9VREVCbWtEWm12amZzcmFtN3o0LTc4WDJ3dUFCREU4Yi1TcW9DRFFfOUhnWGxXaWdBYktJRmFTSHptR3lDSGo0RmZhc1BLT2I5YUl6ZTlR?oc=5"
-        }
-      ],
-      "query": "karsykdom"
-    },
-    {
-      "id": "5b6a6d4dce0e",
-      "title": "(+) FHI: Færre dør for tidlig av ikke-smittsomme sykdommer - Dagens Medisin",
-      "published": "2026-12-03T08:00:12+00:00",
-      "summary": "(+) FHI: Færre dør for tidlig av ikke-smittsomme sykdommer&nbsp;&nbsp;Dagens Medisin",
-      "sources": [
-        {
-          "name": "Dagens Medisin",
-          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQTjBlRWRWYW8wQnh5Njd0VF9xeXhJZnhvcDQzZmdPaklCMHl1OU9WLUtCSlFIeHJteU5QZkVzYWp6U0RjLU5jU2Y3LWZNc0ZPN0pIXzNFMlZSbENPZEV3VV9VeHBLZC1tTWtuc2VJY3M0S2tSTFJUZmdwVEIzNnA1aG9EY3NIZDRyTVl3QUdSZWFEOXRWcmV4eHlrdHRPVkt1cmhlRnRGN3lJLXFDZUxldHNzMTU4RTEwV0lkZWkwaXRfMFZLUGpaREszVUlOWjV0Q01iUzVfMHlCR3pWYlZtRDNvRWNJTG9teXd1ZUpMaw?oc=5"
-        }
-      ],
-      "query": "karsykdom"
-    },
-    {
-      "id": "aab2e23bbccb",
-      "title": "Slik har handlekurvene våre endret seg på ti år. Denne utviklingen bekymrer helsedirektøren. - Stavanger Aftenblad",
-      "published": "2026-12-02T07:07:47+00:00",
-      "summary": "Slik har handlekurvene våre endret seg på ti år. Denne utviklingen bekymrer helsedirektøren.&nbsp;&nbsp;Stavanger Aftenblad",
-      "sources": [
-        {
-          "name": "Stavanger Aftenblad",
-          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOTkd0V1czdkZ3ZEJNZjZQS1k0Skh4TW5YYlRpaWN3VTI5QVg4UXN1c0sxOU1ySWk1TWpIYi04akZIcXFuR1FLQmdsdVBGZ2NMSjJyVGhQN0FlQWdvYVNkZGFGV0hNcy1sZWFOc3VkV0doVzN6clZXc0VGOTFDTmhBaWhOMlpXWHNaWVJ5ZnIxLVE2cXQtNDBlYjdoZzZkRHg1UFJZRl9qeXFHaTI3d2FxV0ZtTE9JWTRhUW8yc0xBM2lDWTNraFJDUFEtT3NNaWNtYTRpU2Vpcm9MSk5TQXlWWWxPUnFQUDVUTEZTNWxGREtTRGZ6Rm5Udg?oc=5"
-        }
-      ],
-      "query": "karsykdom"
-    },
-    {
-      "id": "9dfbf8ce0589",
-      "title": "Ta proaktive tiltak for å forhindre sykdom i dager med luftforurensning. - Vietnam.vn",
-      "published": "2026-12-05T06:09:28+00:00",
-      "summary": "Ta proaktive tiltak for å forhindre sykdom i dager med luftforurensning.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMjFYa29wcVNJMW40dXpaTkZTXzVOdkt1aTJmT29pN0hjTXNxWmNfYWVnT1M0NVRDR2pRVUpJajZaX1NpU2JLbGxFMXJSUS1jSnhZM0dfUDJDZUszbHJNNDdHVGE1TG56NkdWekI4Y1JBVjlBQkJZNnpKd3V4TGVuU3RYdk50NlE?oc=5"
-        }
-      ],
-      "query": "karsykdommer"
-    },
-    {
-      "id": "2254018d8069",
-      "title": "Da Lat foreslår å bygge et hjerte- og karsykehus med 300 senger. - Vietnam.vn",
-      "published": "2026-12-03T13:18:27+00:00",
-      "summary": "Da Lat foreslår å bygge et hjerte- og karsykehus med 300 senger.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQllFSlVPVmlKZWpsXzhRVm4tYXc2SjJ6YUpXNy11SDBNcl9QUEJjeUxMbFJxS2VLS0pxbm14bEFXOHdDQ3UzNU14TXlNQndsQUNnTWRhYk5wX25XTGRGZldFTE9BdldsZXNVby10UmdCcEJqWWFUbVdGaVBZbnM4SDl1QUpqdHgwb2c?oc=5"
-        }
-      ],
-      "query": "karsykdommer"
-    },
-    {
-      "id": "6b61271723f0",
-      "title": "An Giang-provinsen gjennomfører opplæring i forebygging av hjerte- og karsykdommer hos eldre. - Vietnam.vn",
-      "published": "2026-12-03T09:58:06+00:00",
-      "summary": "An Giang-provinsen gjennomfører opplæring i forebygging av hjerte- og karsykdommer hos eldre.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcHEtRWxjNjhWc2RhcHFRS3plTV9ta0ZhQXl0V1BLNHdkMkdhb2lMYkt4WFo2TkdQdW9aX25DOEdPU2xidzl1OElHR1ZYN0dBYlZqUTloUW5UY21Tc1NPMWoxSkRTSmdQZk9aN190OE1DQk55aVFISjVMOG53Ymg3N2dDc1Z6N055My1ueE05WFdjQQ?oc=5"
-        }
-      ],
-      "query": "karsykdommer"
-    },
-    {
-      "id": "7261eb2f0e41",
-      "title": "Tri Ton gjennomfører brannslokkings- og redningsøvelser på legesenteret. - Vietnam.vn",
-      "published": "2026-12-03T09:31:56+00:00",
-      "summary": "Tri Ton gjennomfører brannslokkings- og redningsøvelser på legesenteret.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSHNvbEVuNzhhUmRZSHBaejNlaDFFdnFGWTU2Y0JhZ0NRZ0wzRUtNc0p2MTdlYkZiN1ZVNC1ya2RYMTV4cmxUdm5tQjZmQWFLVHpoajZ5c1VoZ0R0Sk5BU0NNaWgxczQtOEI3RFZfVWlfcWJKdnFldGQ3NTVNZXVPYzlTLVc0Zw?oc=5"
-        }
-      ],
-      "query": "karsykdommer"
-    },
-    {
-      "id": "2b1fc79e2a0a",
-      "title": "FHI, Helse | FHI: Færre dør for tidlig av ikke-smittsomme sykdommer - Nettavisen",
-      "published": "2026-12-03T06:04:26+00:00",
-      "summary": "FHI, Helse | FHI: Færre dør for tidlig av ikke-smittsomme sykdommer&nbsp;&nbsp;Nettavisen",
-      "sources": [
-        {
-          "name": "Nettavisen",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTndodWVJaWxQbEZxTWQtOEFDLVdJQ3FqaFBFODhOMjVaUHh0cXJjaV9YS1A5WmNUdEV5NTdGR0xLTFduOUUtTjdhT3NuazNSc0x0Mk16di1Wem5YTXpacmZYZFF3Z0I5MFNLT1pFWkVndGdZTUxsTnpBQll1WnZ4Mks0YWFiREE0ZGdEY0F5SDVVb2NDNXBCUUpFN2h6VHpPaTVfUw?oc=5"
-        }
-      ],
-      "query": "karsykdommer"
-    },
-    {
-      "id": "ecbc10e7a43f",
-      "title": "Med høye konsentrasjoner av fint støv råder myndighetene i Hanoi innbyggerne til å proaktivt beskytte helsen sin. - Vietnam.vn",
-      "published": "2026-12-03T04:58:09+00:00",
-      "summary": "Med høye konsentrasjoner av fint støv råder myndighetene i Hanoi innbyggerne til å proaktivt beskytte helsen sin.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTDdmcnNmanFKaGZjNVB6WjNPdkV0Mno5aFZ5elRTX3loeTN5eDRMdnM5dzRJZFFpM3M2VjlLNHhiNGp2T2J0VE9ZQXhpS0hXRmZyRFFHN0NtNVVIMTlDQXU0YWZZbEw4bExhQk9tZ21IMWQ4b0M2V2NjcHg5Yk80Zy1ESlJPZlBHQ2dTamVjRlhPVXFtUkhzOQ?oc=5"
-        }
-      ],
-      "query": "karsykdommer"
-    },
-    {
-      "id": "09be195956b5",
-      "title": "Denne frukten, som regnes som en av de «beste i verden», koster bare 25 000 VND/kg i Vietnam. - Vietnam.vn",
-      "published": "2026-12-06T03:29:40+00:00",
-      "summary": "Denne frukten, som regnes som en av de «beste i verden», koster bare 25 000 VND/kg i Vietnam.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTG84cVNHQTh4S05fWUVCNndvTlc0U0EwS2JBTkVLTHZRY0YzNjlyNEFMSXBKV2JkZzdvLWlOUkVSM21DOEdwdTVWM2xRS1htNW8wNndRamNJSjZoQTVpRDJ1NldHX2d5Z3gxYTBsX25iSE5UdU43bjhYZEUxOHRid0JIVjNYS1VzNmN4UEF3X3oyR1hSMkFLWGduTlE?oc=5"
-        }
-      ],
-      "query": "koronar hjertesykdom"
-    },
-    {
-      "id": "02edc15192ab",
-      "title": "Tarmkreft: Forskere studerte tarmflora og fant store kjønnsforskjeller | UiO - Det matematisk-naturvitenskapelige fakultet - NTB Kommunikasjon",
-      "published": "2026-12-07T08:00:00+00:00",
-      "summary": "Tarmkreft: Forskere studerte tarmflora og fant store kjønnsforskjeller | UiO - Det matematisk-naturvitenskapelige fakultet&nbsp;&nbsp;NTB Kommunikasjon",
-      "sources": [
-        {
-          "name": "NTB Kommunikasjon",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPZWZzQzJjdFc3SkdPQ044TEtSRW41dUs0NENLYjlEb2VWMjg3d2RBc0tWT3VPdm5iRHdLUk5CZnhlSF83UkEwSVN4ME4tVlZaQjRjaUdJaXlQMGtaclhaWWxZc2FhMm15TkZoZVhhMGI3QmdrRzJzQlJydjEzMDdPUlZLTHRHZHlWMzc1bFNHZTBTU2kzcHhXV1RHZXNmYURiY2hYbWFZaFlzOF94UC1va1JvVkFDU1djZW5KejlsejgyQVI5ek9PSlJxWnlrbGtiSS1VeVpDM3lFLVJ3eVJNNkZoQQ?oc=5"
-        }
-      ],
-      "query": "kreft"
-    },
-    {
-      "id": "439b05d4f87b",
-      "title": "En ung mann i Hanoi oppdager at han har kreft fra en rødlilla flekk på fingeren. - Vietnam.vn",
-      "published": "2026-12-07T05:18:25+00:00",
-      "summary": "En ung mann i Hanoi oppdager at han har kreft fra en rødlilla flekk på fingeren.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZFA2STJ6eF9fOGRsMkJBWkUyclBjVHlzWFdKVVJLbTljaVg3MVk2bnJjSGRqbEFMMVdCZkJoU1lJcDNJczMxdEtSbXV4WktBMmFaZVN6aUlyVm85bFdpUWlSdUxsWHg3ZzF3VjhEWHZvdmkxTjJQV0U2eXZHTVdOQm5HMldZQk5PcEQ0NnBhM3RyM3cy?oc=5"
-        }
-      ],
-      "query": "kreft"
-    },
-    {
-      "id": "ad0aa057bb9b",
-      "title": "Nye funn om kreft hos offshorearbeidere - Dagsavisen",
-      "published": "2026-12-07T05:00:00+00:00",
-      "summary": "Nye funn om kreft hos offshorearbeidere&nbsp;&nbsp;Dagsavisen",
-      "sources": [
-        {
-          "name": "Dagsavisen",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcjlobFVNMjU0OWZHV0luOWRneV83alh6TFpIdXJEd3Y1QndvUDVHRmVkaGd3UW02ckNsTm8tcER2d3A2dEt1MHJHRXFoQ0ZsNnBVV2NtcjNmY2VHcklHQi02M3B6dFU2Z05pcFAyTVBrbVp5X2hQNGFpTnJkQVVXdFRDTlNuVTdTdFE?oc=5"
-        }
-      ],
-      "query": "kreft"
-    },
     {
       "id": "28917471cd8f",
       "title": "En nyretransplantasjonsmottaker oppdaget kreft fra en liten lilla flekk på neglen sin. - Vietnam.vn",
@@ -285,124 +77,293 @@
           "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeWNoMl9DMm1xSEhMaTQ5TUk0WTZLZWk1cDNJMXI5OF9zSVlGcjBpZElyTzdBaWtPbTFTSndVNmNoWnlSdDNQZ3plNG5FdmFxVnEzdHhtc0I1XzY0Ul9uRjB6ZEF3MUdxSXAxS2k4bFNLdlFXdGx2NHY2WldXTTdCQ245TkNYUF9TM0xZTG53?oc=5"
         }
       ],
-      "query": "kreft"
+      "query": "melanom"
     },
     {
-      "id": "96e975c97bc9",
-      "title": "TikTokeren Dan Thy døde av leukemi i en alder av 23 år: Lett oversette tegn på huden. - Vietnam.vn",
-      "published": "2026-12-07T04:13:30+00:00",
-      "summary": "TikTokeren Dan Thy døde av leukemi i en alder av 23 år: Lett oversette tegn på huden.&nbsp;&nbsp;Vietnam.vn",
+      "id": "df5a71a9f0d1",
+      "title": "Å redusere gapet i tilgang til helsetjenester for å få slutt på AIDS innen 2030 - Vietnam.vn",
+      "published": "2026-12-02T10:02:22+00:00",
+      "summary": "Å redusere gapet i tilgang til helsetjenester for å få slutt på AIDS innen 2030&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONUZlSjZoaVlDYVlQX3l2S3B1VHRick9EQm12TF8xcWR0MUx4NExZa0w5ajdkYXE5cERfZG5kc2E0eWx3VXNxV0xtYjhwWXpzTGFhQlJ0dXA5SXhLUlZ5bFJyMGtMWVlBOThuWk5GRHhEc1RXZ3Rha24zOF9nN3pxeDJVUEhvVHdqZTQzb3ZfM2dTbXd4UHZ3RXFJOEpQSDQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcWZmNXRiWlVIb01SMXV4aUxhTXJHdmwwa3UwMl9UMXRpdjlKdzdFNzlYQUlnenVyRFJVMnQwQ2R3MExWTDh0VnVHYURQcWt4dFA5VXFyUGpWVTdjSXo5VTJ3VGowSG5iVmNfSEZhYXhFV2NEc1ZpcVJtQmVRRWZvcXdmXy1ZdjJkY2tqaS02OXRSOVk2WXF0S182S3JEZw?oc=5"
         }
       ],
-      "query": "kreft"
+      "query": "metastatisk kreft"
     },
     {
-      "id": "a960527298cb",
-      "title": "Norge topper Norden i to kreftformer blant unge – dette bør du være oppmerksom på - Sosialnytt.com",
-      "published": "2026-12-06T21:02:10+00:00",
-      "summary": "Norge topper Norden i to kreftformer blant unge – dette bør du være oppmerksom på&nbsp;&nbsp;Sosialnytt.com",
-      "sources": [
-        {
-          "name": "Sosialnytt.com",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE05S3FPYVRaV09FaVhGTDJBYzlCSVRXZFo4YTFDTVVDR0tYYnMzNDNfbW1uMTVsSFgtWTRPQmVTbmhjczBoQ1laQnpSM0xRUk9CZVBGV1ZEbXlQTTF4UWExSXBrdWNnZVR1OXlrT0lpRU9WQkx3MUE?oc=5"
-        }
-      ],
-      "query": "kreft"
-    },
-    {
-      "id": "fbbf1b6af2e6",
-      "title": "Helse, Arbeidsliv | Tone var på jobb i Nordsjøen da datteren fikk kreft igjen - iHarstad",
-      "published": "2026-12-06T21:01:37+00:00",
-      "summary": "Helse, Arbeidsliv | Tone var på jobb i Nordsjøen da datteren fikk kreft igjen&nbsp;&nbsp;iHarstad",
-      "sources": [
-        {
-          "name": "iHarstad",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVEtmTmhpMmpyaVNwS3kzLW1pbkk0NGUwd0R6WFNKMkQwWjhNZ3pzZ1hpYUFMZ3dOV0RhZ3hUMFlRZkFONThyQmx6OS0xS2x1UzFrSTZHdHp0UV9PRFdjZ3JrbGs0VlNLRkN6b0JqSjg4VFRwTGhrNHpWS2RNOXl0YkhEQm8xVTJwRmlNaWJ5TEZxVTQ5SExuM1RLYkg?oc=5"
-        }
-      ],
-      "query": "kreft"
-    },
-    {
-      "id": "27a5b35fb041",
-      "title": "«Kjære, vær så snill, ikke ta fra meg Lise!» - kk.no",
-      "published": "2026-12-06T21:00:00+00:00",
-      "summary": "«Kjære, vær så snill, ikke ta fra meg Lise!»&nbsp;&nbsp;kk.no",
-      "sources": [
-        {
-          "name": "kk.no",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Bby1iNUs1S3pmNUYzbjFzZ1V0TlFiZjNjRDh6cEJQWFNWd01QYnBxTi10UGxoNDhkSVQ5R3ZPdVo3M1hGRmNsUXN0ZlhSdFBQVEVyYzJVUmFuNURQWUIyT0sxVzYydDBwWi1aUDJoNGdOZWxjS0FjR1RpNFFxbGM?oc=5"
-        }
-      ],
-      "query": "kreft"
-    },
-    {
-      "id": "f546c386297d",
-      "title": "Prinsesse Kate «slår» svigerinnen Meghan Markle uten å ty til gimmicks? - Vietnam.vn",
-      "published": "2026-12-06T20:13:20+00:00",
-      "summary": "Prinsesse Kate «slår» svigerinnen Meghan Markle uten å ty til gimmicks?&nbsp;&nbsp;Vietnam.vn",
+      "id": "080db79993fe",
+      "title": "Tidlig identifisering av apekopper kan forhindre spredning i samfunnet. - Vietnam.vn",
+      "published": "2026-12-02T10:00:32+00:00",
+      "summary": "Tidlig identifisering av apekopper kan forhindre spredning i samfunnet.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSllUU2h6ZW1hODlaRWYwX3QyNzdNcUxQWEF6dG9lVGdxY0YxSnBhOW9zUGE5T0ZjNV9FN3ozRUhKOGp4TVFDTnpLeHhmY3RLeldhSXBJZk8yUkszRS0tMG1mT0JOb3EwTmQ4cEhJZDJyMVg3RjdfWGZRaW5RWGl5UzlZbmh3ckRCbFFvMEdDV0lkd0VlVjNXZA?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSzdKNVY3YndWMmJhVG85Z19zSlVMMk93RWI4NEYydmNSRVdPZzk5RkFtd1ZJbXFjX3FLMm9PUTBBN1BYbDllT2VLdkFDbVl1S2dzcVZXelJDQTk0V2xrbWVRY0dOWUY1QmI5VEpLbTlGV2VZWTlkTzdPTmlncFVvTHU2OTFSNmlxUzZwRHZhSUtTQQ?oc=5"
         }
       ],
-      "query": "kreft"
+      "query": "metastatisk kreft"
     },
     {
-      "id": "cfde43f45000",
-      "title": "Brystkreft, Strømsø | Andrea (40) og Anette (53) fikk kreft i ung alder: – Tiden etterpå er verst - Drammens Tidende",
-      "published": "2026-12-06T19:26:12+00:00",
-      "summary": "Brystkreft, Strømsø | Andrea (40) og Anette (53) fikk kreft i ung alder: – Tiden etterpå er verst&nbsp;&nbsp;Drammens Tidende",
-      "sources": [
-        {
-          "name": "Drammens Tidende",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQT1FoZERrNnVMdjR6d1ZEVzZVRGQ2d2NDRFRHdFNES181Qi1fY1kxRUh0UG04NEtfdm5jd3VxMFl3dkwydURYNlhIdEQzQ2JXV0xLZ1JZTlYwaVVMRVVfWl92ZnpwSDhpdWlyX3NYdlp4YVBWMjRudE94cVpvUjZINFpSR0hMSFNDX0FCWWdueDRXY0xhbTI4VXMtUEVoVnk1d0E?oc=5"
-        }
-      ],
-      "query": "kreft"
-    },
-    {
-      "id": "afefbb9e65af",
-      "title": "Hiểm họa từ ổ nấm \"ẩn mình\" và lời cảnh báo khi viêm mũi xoang tái phát - Vietnam.vn",
-      "published": "2026-12-07T04:44:24+00:00",
-      "summary": "Hiểm họa từ ổ nấm \"ẩn mình\" và lời cảnh báo khi viêm mũi xoang tái phát&nbsp;&nbsp;Vietnam.vn",
+      "id": "088ee4661903",
+      "title": "Skape forhold som oppmuntrer familier til å få to barn. - Vietnam.vn",
+      "published": "2026-12-02T09:42:27+00:00",
+      "summary": "Skape forhold som oppmuntrer familier til å få to barn.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNc1hzNWN4UTE3TksxQjBmTjVYLXpBT0hmeEdwREZOdVVlblluaEloT0NzaEhsMVZ5ajZFczZnUC1xZFpvN2dKVS1KblQwcngzMllacjBNaEM0MVM2a3JXREdIZlhSaWNKcV9iNFRpQ2U1UGwyR29jQ2FUSGtHaWNtZUwtM3pSZG9VZXdIOGxtTUtxV1A0WXl1elBpaw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE00THdyUk9Ecjhudzl3dExzZ0lza1lKU05JcmszMy12d184NW96aXZ4NHI1djRnZkZhZ3d4OXZmX2h0VnZiVEZMTVhORmhSM2w4TmotMWNPeXBiN0F2VnNvVy1SOFhFVlhhY1FWd0M2UEpXWVBBWFJ2RU9YYw?oc=5"
         }
       ],
-      "query": "kronisk bihulebetennelse"
+      "query": "metastatisk kreft"
     },
     {
-      "id": "dc1a9b781448",
-      "title": "Ble sengeliggende etter sykdommen: – Jeg har mistet en del av meg selv - TV 2",
-      "published": "2026-12-05T18:20:24+00:00",
-      "summary": "Ble sengeliggende etter sykdommen: – Jeg har mistet en del av meg selv&nbsp;&nbsp;TV 2",
-      "sources": [
-        {
-          "name": "TV 2",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUE1qQlotMDJhenRhUlZoZ0c5RUsyeFRxMXd4Q210eERZMnhUNDh1aHQydXhKN1ZBTzhSUURWZ0MySG1WbTBaYTduNXU5LVBWSUpSODRybWIzOWc4d3FXZVNfLWF1eVpBVUJydWVOS0psS3gwc1lRNXR6OHhIa2lZVmwwX3otbDl1QVo4azJtSk5hbWNzQWNjcVRnWlFLZ2RxSmtEdmJENA?oc=5"
-        }
-      ],
-      "query": "kyssesyke"
-    },
-    {
-      "id": "a63ef47b7478",
-      "title": "Forebygging og kontroll av denguefeber: Krever koordinert innsats. - Vietnam.vn",
-      "published": "2026-12-06T09:51:43+00:00",
-      "summary": "Forebygging og kontroll av denguefeber: Krever koordinert innsats.&nbsp;&nbsp;Vietnam.vn",
+      "id": "60557d5f7b5b",
+      "title": "Forbedre kvaliteten på munnhelsetjenester for samfunnet. - Vietnam.vn",
+      "published": "2026-12-02T09:42:27+00:00",
+      "summary": "Forbedre kvaliteten på munnhelsetjenester for samfunnet.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcTc3aExYZXFEbWdpNTkybGlMaThHME1WT3Rnc01BTUNUaWs1S3BGNXVoRkJrRmtEekpuZHFQSUVVeUp3WVpyd2pqd21ibUtCTjhqYjZYUVVSdTE0ZlBzVVF4V2VVcHpTSnBxdG5vR2Q3aTF3WW8zdjd1R254VWM2Rm9n?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOM3U5TXB0V2RjSzRkTUhzRmtWYVZ1aEpqVWt1dHRhcHdmT3llS2I3RUhFQVJ5a0sxZlplMURScnFjbFZBa214cEN0ZEpyQjI0eGtKdzV5UGZfSFlEam9STVFIc3pSVWpOUmxrYUp3cHE4T2FQVEhTX1drMV9VaVlqeEZfazYwUXpwWWE3NzJReU8xQQ?oc=5"
         }
       ],
-      "query": "lavt antall blodplater"
+      "query": "metastatisk kreft"
+    },
+    {
+      "id": "71082c1fb18a",
+      "title": "Førsteamanuensis Hoang Bui Hai er utnevnt til direktør for Sentralsykehuset 71. - Vietnam.vn",
+      "published": "2026-12-02T09:42:25+00:00",
+      "summary": "Førsteamanuensis Hoang Bui Hai er utnevnt til direktør for Sentralsykehuset 71.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQTVNRV8yNmdmdllOT0dWZUJxNzVYNVdJQ3Ixd2FLNVN4NEZUVjB2V0hob09iRXhETmZEZGZRb1FkOFN6NlhwTnpiUjl2dlNyOUt6dGlKeGdGN2pNQ3dEaGszZW5vQzQzSlRfNkpOSTlwYVo3dFRZZjAxWEExTkdWQ0laYVlDUGhXSlVKS3BVOVQ1eDRyTzJ0MW5zTmtKSi13X20tSQ?oc=5"
+        }
+      ],
+      "query": "metastatisk kreft"
+    },
+    {
+      "id": "efe854a99a21",
+      "title": "Effektiviteten av modellen for å koble sammen offentlige sykehus. - Vietnam.vn",
+      "published": "2026-12-02T07:55:29+00:00",
+      "summary": "Effektiviteten av modellen for å koble sammen offentlige sykehus.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPendydHB0QURDNW9hZkZaeFNMSENzOE12OVVwajZkZ2RPN1ZuN09raHFhZEpxRlNjYTRIempMVXh3WUZ6em41bmJqcmdYdmhnV181bW53MGRpcFpEbEUyajJ6aG52dmlaVXJMR1BIWUI0Vk5BVV96cVNMZkJWZVZ5eHRUWQ?oc=5"
+        }
+      ],
+      "query": "metastatisk kreft"
+    },
+    {
+      "id": "edeb6c24ff91",
+      "title": "15 år gammel jente overvinner sjelden akutt leukemi. - Vietnam.vn",
+      "published": "2026-12-02T07:55:29+00:00",
+      "summary": "15 år gammel jente overvinner sjelden akutt leukemi.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdUdfWEpiNi1SYm9Ca1FhcVNKNUU4dWhPZEl0UGVaczVhNlVBSHdLTDE3dXhQdlA0djBxbDFWWU5PYXJyUXcyb2o3YmpNTnp4WXVNc2xxQjcwY0xvS1c0REFsUHZpakhDVjc1YlE5UDAxaFdrZlJCR3pwV0JWZXlPOTJJMnAwdmNSbHl6MGRFSlVzQQ?oc=5"
+        }
+      ],
+      "query": "metastatisk kreft"
+    },
+    {
+      "id": "f87b9f46b363",
+      "title": "En 48 år gammel kvinne med en livmorfibrom på størrelse med et 16-ukers svangerskap avslører en beklagelig detalj etter 5 år. - Vietnam.vn",
+      "published": "2026-12-02T06:57:49+00:00",
+      "summary": "En 48 år gammel kvinne med en livmorfibrom på størrelse med et 16-ukers svangerskap avslører en beklagelig detalj etter 5 år.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOYVI0dG84NlJFZm1iZnNPamI0YVE5cHJXd2M2WDM1OW5JRFFxV1J4QVNzQkJnRkh0ZFZvd2dvTHVqaEtsMi1wRFc2Yi1Va0Z3eE9BSXhWWjJTRFI5VUVUTDg4V2FhVDF0R3AySW9McHVaUlNlem0yOS1ScDkxLU4tSDk2M05IRU9sR0M2V2hRVmtEUGUzYkZHWThrX3hFTk1HLWR0SXdzVGZVejhTOHA4MV82UGwtRGxGVHlhVg?oc=5"
+        }
+      ],
+      "query": "metastatisk kreft"
+    },
+    {
+      "id": "1c2efdb7cf50",
+      "title": "Bringer avansert medisinsk teknologi nærmere folket i Can Gio. - Vietnam.vn",
+      "published": "2026-12-02T06:01:20+00:00",
+      "summary": "Bringer avansert medisinsk teknologi nærmere folket i Can Gio.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOY2U3dkt1bFptUXNvZUpINDI4SXYxRy1rZUhjbm93SlRBa25CMDFLMGh3X1gwZ0h4T0NsY2JCYi1La1Rhbk9mY0UxT1E2bEV6bDJLX3JkUm56d1J2X09WVXNXWlcxUXN0OXNyLWp2ZF95RkdTOGZxbDNscVlwb0lLdmc5ZHVjRms?oc=5"
+        }
+      ],
+      "query": "metastatisk kreft"
+    },
+    {
+      "id": "1a9ed315eea0",
+      "title": "En 56 år gammel kvinne oppdaget at hun hadde tre typer kreft samtidig, basert på symptomer mange overser. - Vietnam.vn",
+      "published": "2026-12-01T04:34:44+00:00",
+      "summary": "En 56 år gammel kvinne oppdaget at hun hadde tre typer kreft samtidig, basert på symptomer mange overser.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ0N4YmxHYXRXeENqVkFqTXlaWXlFMXhKT1RLTDhEWXpEcmYwT1FPSVMybHBhUjI0cFpQbDlMRGhwZWVfWlItMW00SG4xUUxyRzZoVVNvakZmOFlQNDFvT0xhUC12aHV2UWRpekNhY2lSNnVoM3ktenJDZ2R6UzZrQWRFYk9PU2xUcHFMRnNJczZZNlR2RC1ObnFqeS00dkNFYUZBdmdwa2dfbU9vSm05bXFvOWZvdTg?oc=5"
+        }
+      ],
+      "query": "metastatisk kreft"
+    },
+    {
+      "id": "b361e98f8a24",
+      "title": "Migrene: Færre dårlige dager og mindre smerter med ny app - Gemini.no",
+      "published": "2026-12-03T10:41:58+00:00",
+      "summary": "Migrene: Færre dårlige dager og mindre smerter med ny app&nbsp;&nbsp;Gemini.no",
+      "sources": [
+        {
+          "name": "Gemini.no",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUkVEakNkbVhkZFpYMF9FTHpHemJlNFBYTFlCMWoxeDVvOE1sSXVZU2RjZGFFV0RMdlc0S1hmRktmQ0dCOFJISExkWk9oajJmLTktZGxnUWxrbUFCeV9qM3pFNXFvVlp2b0Mxdlp2aDQ4ZUR5SG9ZOHNPOHUzcTYwTElpaEdhYkhVdzZUc01n?oc=5"
+        }
+      ],
+      "query": "migrene"
+    },
+    {
+      "id": "508a19341a90",
+      "title": "Rabbiner mener folkemordanklagen mot Israel er hatprat - Bergens Tidende",
+      "published": "2026-12-02T04:55:16+00:00",
+      "summary": "Rabbiner mener folkemordanklagen mot Israel er hatprat&nbsp;&nbsp;Bergens Tidende",
+      "sources": [
+        {
+          "name": "Bergens Tidende",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYWpZNDhaeHBvazZWam5mM05kNDdvNnpFekYzamg5VjBBckt4RUdmdFpRRFVkamFGVjJscXBnN19kbnhxWV9hQUJtYmUxdWtDWmhwTnN3dFZBWUs5MGh6d0JpbVBvRDJ3R3JJdGRNY2pqTDNSY0dIR19Va2xYV0wyT2Zha0NTVEkyTjc1OUh6dVlOVmY5QkE?oc=5"
+        }
+      ],
+      "query": "migrene"
+    },
+    {
+      "id": "b746ca985988",
+      "title": "Har du spørsmål om migrene? Hodepineforsker og lege Martin Syvertsen Mykland svarer. - NHI.no",
+      "published": "2026-12-01T16:19:10+00:00",
+      "summary": "Har du spørsmål om migrene? Hodepineforsker og lege Martin Syvertsen Mykland svarer.&nbsp;&nbsp;NHI.no",
+      "sources": [
+        {
+          "name": "NHI.no",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdHZsTG9BTDkyNk9WYVdINkJvLTl2Tm5hZVJKSDdDOHhhY3dVbm43MDZxaGtzeHFSQmFLRmhLakdxTWRUcUtvLWs4Ty1rQW9henc5WnNFQWxCUERMSVpEVUJuZmFJdmpOUzZNa2tJSmVBZ0QyZ1BneWdRQWNOZlFMRG9kdVdkLV80czZwYk1xQk9DOHB5X3ZMdFhjY3liRDVoZ3JtLV96eFFBN2MzT2tIX0NJVVlYYlJSSmlNSFUtZG9ZTlctVnF0bEFEZHZSdw?oc=5"
+        }
+      ],
+      "query": "migrene"
+    },
+    {
+      "id": "c630f6bb23f1",
+      "title": "Norskutviklet KI for norske kliniske behov - Tidsskrift for Den norske legeforening",
+      "published": "2026-12-03T19:18:25+00:00",
+      "summary": "Norskutviklet KI for norske kliniske behov&nbsp;&nbsp;Tidsskrift for Den norske legeforening",
+      "sources": [
+        {
+          "name": "Tidsskrift for Den norske legeforening",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPT19UaFZFQTFYVVZUekVqckh3OTdHc2VRQWRUbGNhRWJOaDVGTDBCdkNha215bGZRVGhiMnRHdG1ndUQtR1Z3Rmk4S3FDN2hFSGpiMUdPTlpZMVJUSXp3ZlduLVUyTlpYU0Q4SnVVT0VaLWwyUDNYeUs2bFJJSXdYUzFmeU9ONUgxb3hrcnpObw?oc=5"
+        }
+      ],
+      "query": "multippel sklerose"
+    },
+    {
+      "id": "5dc61afa82d8",
+      "title": "Styrker rehabiliteringstilbud for pasienter over 30 år - NTB Kommunikasjon",
+      "published": "2026-12-03T13:01:20+00:00",
+      "summary": "Styrker rehabiliteringstilbud for pasienter over 30 år&nbsp;&nbsp;NTB Kommunikasjon",
+      "sources": [
+        {
+          "name": "NTB Kommunikasjon",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNcEIwd0FMSjBmUjA3Q2NOTEFBSndtQUFuRFhSWFZWOElJT0k5dkdUVUQzVFNnY2JuMnFSYUQ4UEZ6MjYxQnJTSnpMem9SMHF2OEN2YmtBUUxZMzhvS1dWbmxPSTV2QXNlWXRKeGhpV0RRNjR1RTNVWDRSOHp0NzlscWV0dHVfSWVqa3RrTF9JVG1qNDg4VXBHRUM4bmh2Q2NfOE9JV1lrWGxodkl3YmJCRmZteFVDVVlTU0FxOG9yUXJESnJQcGxtT0xfQWRvUk11?oc=5"
+        }
+      ],
+      "query": "multippel sklerose"
+    },
+    {
+      "id": "ebb1037e5fa2",
+      "title": "- Kroppen min sluttet å fungere - Seoghør.no",
+      "published": "2026-12-02T10:01:20+00:00",
+      "summary": "- Kroppen min sluttet å fungere&nbsp;&nbsp;Seoghør.no",
+      "sources": [
+        {
+          "name": "Seoghør.no",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBGWHZMQmlOQXUteDlLSVVjSkp4cFZTTWdoUmp6RUV1VVFZYnZJVG14bHpiYlZpTlFPRnJKWGNuRmRHbTJHTWMwdHpvNTdFSGJkMDNNQzRQOEJLT0h5OFFHSHZsX05fbl9VZjZOZnpGY3FrMHpnS2lF?oc=5"
+        }
+      ],
+      "query": "multippel sklerose"
+    },
+    {
+      "id": "33a88fa9f2b5",
+      "title": "Er helvetesild (herpes zoster) smittsomt? - NHI.no",
+      "published": "2026-12-02T08:08:37+00:00",
+      "summary": "Er helvetesild (herpes zoster) smittsomt?&nbsp;&nbsp;NHI.no",
+      "sources": [
+        {
+          "name": "NHI.no",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeUZoUjNZcjB1dER5NFFuZHpXSEtETFhBNGFrZDRJTlJ6QXZteDR5elhtR0dtZXhqM0RpS190bXVnbWQtRnloWFhIQkQ5ckZMMi15UVJ3dnA0aFA3eWhRbkxpNjBOZlhrM2twNlpYTEhZcE9zdklZbUl0SGJlTTRiVVBqT083YzB0QXhKaDEzSQ?oc=5"
+        }
+      ],
+      "query": "nevralgi"
+    },
+    {
+      "id": "b6e5815d8242",
+      "title": "(+) Debatten om Therese Bohmans influenser­roman avslører vår tids store nevrose - Morgenbladet",
+      "published": "2026-12-01T03:15:00+00:00",
+      "summary": "(+) Debatten om Therese Bohmans influenser­roman avslører vår tids store nevrose&nbsp;&nbsp;Morgenbladet",
+      "sources": [
+        {
+          "name": "Morgenbladet",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOemlvUUVoQy03djdMdlY0UC1PQXprcjljN0h2bEVDSnlJSzZlbFppRThhWS1UckhJdmNOUXhERTRPSDl1MFM1ZTJUcklfM1ZZSXAzZDZJa01peWhUVGc2VndDazdoR1h5S0tpUWxFbXo1X2x6cXJPV3NQcDU3VG1wbXJpYm5JUnFUemFHeGJzNlNFTEdPcDBJdmpmMVI5ZFFjQjlFMXZsVExReXNpT0xEWG4tVld4U1VTMUE?oc=5"
+        }
+      ],
+      "query": "nevrose"
+    },
+    {
+      "id": "b2fa91fa959f",
+      "title": "Frich om habilitetskravene: – Jeg tror vi kan bli for strenge - HealthTalk",
+      "published": "2026-12-03T13:01:43+00:00",
+      "summary": "Frich om habilitetskravene: – Jeg tror vi kan bli for strenge&nbsp;&nbsp;HealthTalk",
+      "sources": [
+        {
+          "name": "HealthTalk",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTFFlWUtYWHNadFFHakhuenBnczR3UTJXckNSUEFiOVotbVI0Nng4TGdPVHdQTVdCMlpNcU5WLTZuU1Y3RGVQVGxTTVc2eFNMcnZGcmQ2UEIzdlJNeDlrYmFUall5S0RBSFkzMEhEUFdhNHlNQ0RFNHhOc0JoUE0tN3Uwa2hPQ2VXcGc5eU02aVlyeU1sandtZVN0TjJOUGlicUhRMjFjbGdiRmI0azItZw?oc=5"
+        }
+      ],
+      "query": "onkologi"
+    },
+    {
+      "id": "008310f95225",
+      "title": "Førsteamanuensis, dr. Hoang Bui Hai, er utnevnt til direktør for General Hospital nr. 2 - Hanoi Medical University. - Vietnam.vn",
+      "published": "2026-12-02T17:31:26+00:00",
+      "summary": "Førsteamanuensis, dr. Hoang Bui Hai, er utnevnt til direktør for General Hospital nr. 2 - Hanoi Medical University.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPLUVZTUtOYXM1ejRUUERla01ENTBxVEJWWFh2MTNwbHpoeGxxZW02NzVxcmNfM1VySkp4dmNUUzN2VmRVUVVqV3JBeC1LeVllbDJwNWw2V3VWaE5tbThRRFlSNjM1V19BMG5SQ0hkZl82aGllWkduMmxVbFFwMXh4VFpONURrTE9Uamg0THQ3b3FuOTFrZTQwUzR4Vmt0am5SblpvLXJkWE1xYkR0d1ItNHlB?oc=5"
+        }
+      ],
+      "query": "onkologi"
+    },
+    {
+      "id": "585c664b2f56",
+      "title": "Fra gentest til behandling – status for nasjonal strategi for persontilpasset medisin - Kreftforeningen",
+      "published": "2026-12-01T08:00:00+00:00",
+      "summary": "Fra gentest til behandling – status for nasjonal strategi for persontilpasset medisin&nbsp;&nbsp;Kreftforeningen",
+      "sources": [
+        {
+          "name": "Kreftforeningen",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOVFB2T2M3NkNpU2l5TzN4NEp2aHlySTFRT0tjRXR6ejVEMkUyUWhIREtOT0ZoVERlUVBsYXc2STZqa19iMzA3aUY0b2kxTHFhR0tDU2RGajMxNkU1SHE3SEZkVzVDQWdlWjloVk5iMzVKRjE1dFZlcE1ESXFEOEdlaUdhVjZfaHVzZmFTWWpFRno4d3NXVXRGZG9KUG1lMjhqYmdsLUtGVlZoMFhZMGIyOHVZNE81UkszbHFuZVN3ZHhZTnNuTVRlYTBNU2o?oc=5"
+        }
+      ],
+      "query": "onkologi"
+    },
+    {
+      "id": "d3af060e784e",
+      "title": "En 38 år gammel kvinne har melkehvitt blod: Mysteriet bak det overrasker mange. - Vietnam.vn",
+      "published": "2026-12-06T23:22:39+00:00",
+      "summary": "En 38 år gammel kvinne har melkehvitt blod: Mysteriet bak det overrasker mange.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdXBiQ2ZucGRfczVMX0pMVm4tZmc0b08ybzJTMTdMT2NXalB1RFpUVkdmVzVFb01yMEY3bGZta0lONlBsSlNlZG94UWk0ZlZ5V2xxNXk2QTNhTGdIaExBMEF4a0Vkd3l2UlpzVU1kYWpPUUxwNkZ3N3dGYlVUZUpXLWUwdFJFNDZGQWhPMVlsZWFSUmtuRXZyQkhYMFJyMjBxcWQzUHQta3hEdm1sWktWT0dR?oc=5"
+        }
+      ],
+      "query": "pankreatitt"
     }
   ]
 }
