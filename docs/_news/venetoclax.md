@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Venetoclax. 6 predikerte indikasjoner."
 permalink: /news/venetoclax/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Nyheter om Venetoclax
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Venetoclax?">
-<strong>Venetoclax</strong> har for tiden <strong>2 nyhetssaker</strong> og 6 predikerte indikasjoner.
+<strong>Venetoclax</strong> har for tiden <strong>4 nyhetssaker</strong> og 6 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Venetoclax med de sist
 <p><a href="{{ '/drugs/venetoclax/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (2)
+## Relaterte nyheter (4)
+
+### [Tidlig identifisering av apekopper kan forhindre spredning i samfunnet.](https://news.google.com/rss/articles/CBMikgFBVV95cUxPSzdKNVY3YndWMmJhVG85Z19zSlVMMk93RWI4NEYydmNSRVdPZzk5RkFtd1ZJbXFjX3FLMm9PUTBBN1BYbDllT2VLdkFDbVl1S2dzcVZXelJDQTk0V2xrbWVRY0dOWUY1QmI5VEpLbTlGV2VZWTlkTzdPTmlncFVvTHU2OTFSNmlxUzZwRHZhSUtTQQ?oc=5)
+
+2026-12-02 <span class="news-indication-tag">spredning</span>
+
+<span class="news-basis">Sammenheng: “spredning” → predikert indikasjon «metastatic neoplasm» (L5)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxPSzdKNVY3YndWMmJhVG85Z19zSlVMMk93RWI4NEYydmNSRVdPZzk5RkFtd1ZJbXFjX3FLMm9PUTBBN1BYbDllT2VLdkFDbVl1S2dzcVZXelJDQTk0V2xrbWVRY0dOWUY1QmI5VEpLbTlGV2VZWTlkTzdPTmlncFVvTHU2OTFSNmlxUzZwRHZhSUtTQQ?oc=5)
+
+---
 
 ### [En 66 år gammel mann oppdaget at han hadde metastatisk kreft i bukspyttkjertelen basert på to symptomer mange vietnamesere overser.](https://news.google.com/rss/articles/CBMirAFBVV95cUxNSU9QUE0zMFFvam1pbnVpNWZiR1JLMmVsSG5jRUY4M09fMFZneGhuaVduXzhlQXBsWnBmdVVGU0VRRnNCbjZGYlNlQlBkWHNqRktlblhPQlB3TkZUbTd4bVd6d0NoVWpGUVNQeGphdDhYMXhhMXUtUDdRWGMweG5Bb2xEUU43NEsxaDZmcExMdHBaZXduUXY0Zm1pRXdTNnV5SUFSS2RrQWxJQzhF?oc=5)
 
@@ -47,6 +57,16 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Venetoclax med de sist
 <span class="news-basis">Sammenheng: “metastatisk kreft” → predikert indikasjon «metastatic neoplasm» (L5)</span>
 
 Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxNSU9QUE0zMFFvam1pbnVpNWZiR1JLMmVsSG5jRUY4M09fMFZneGhuaVduXzhlQXBsWnBmdVVGU0VRRnNCbjZGYlNlQlBkWHNqRktlblhPQlB3TkZUbTd4bVd6d0NoVWpGUVNQeGphdDhYMXhhMXUtUDdRWGMweG5Bb2xEUU43NEsxaDZmcExMdHBaZXduUXY0Zm1pRXdTNnV5SUFSS2RrQWxJQzhF?oc=5)
+
+---
+
+### [Dyplæring for risikostratifisering og identifikasjon av prognostiske kjennetegn hos pasienter med spredning av tykk- og endetarmskreft - Oslo Universitetssykehus](https://news.google.com/rss/articles/CBMioAJBVV95cUxNay0tbV9kZDUxSS1hS1VLVm15akhMLUgwRUtLa0tIMVY1S0JSb2dscE05eXZpb3lTdTctTzRBbzVaZDlETFZYZXdPR2tkZlNnaEhQZHQ2SEhmdVBJZlczUkZKMGNSdlZ2cnE2c0t4eVJqWHdDYnFnR3FMbml1dzkzMjVja2JaSzJlaTJ4M0RnWHFidzVfOV9fR05rWktxSEMxS1pzZVBPaE9vWEsxUndPVVIxSTgtMHhJUEJUTWphOGhtX25MTFpYRHdTYXpRT2VVcUZuQkctUUVkaWhhZnRmaHhZM01kbTZneHFHTWFUbnZXVEFLZmZ0TFZPRHBsQUs1LWpsQ2c1VGxTd2dRd0N6ZDc0WTlnMlI2WnpuUjVQVFA?oc=5)
+
+2026-12-01 <span class="news-indication-tag">spredning</span>
+
+<span class="news-basis">Sammenheng: “spredning” → predikert indikasjon «metastatic neoplasm» (L5)</span>
+
+Kilde: [Oslo Universitetssykehus](https://news.google.com/rss/articles/CBMioAJBVV95cUxNay0tbV9kZDUxSS1hS1VLVm15akhMLUgwRUtLa0tIMVY1S0JSb2dscE05eXZpb3lTdTctTzRBbzVaZDlETFZYZXdPR2tkZlNnaEhQZHQ2SEhmdVBJZlczUkZKMGNSdlZ2cnE2c0t4eVJqWHdDYnFnR3FMbml1dzkzMjVja2JaSzJlaTJ4M0RnWHFidzVfOV9fR05rWktxSEMxS1pzZVBPaE9vWEsxUndPVVIxSTgtMHhJUEJUTWphOGhtX25MTFpYRHdTYXpRT2VVcUZuQkctUUVkaWhhZnRmaHhZM01kbTZneHFHTWFUbnZXVEFLZmZ0TFZPRHBsQUs1LWpsQ2c1VGxTd2dRd0N6ZDc0WTlnMlI2WnpuUjVQVFA?oc=5)
 
 ---
 

@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nyheter om metastatisk kreft (metastatic neoplasm)"
+title: "Nyheter om spredning (metastatic neoplasm)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om metastatisk kreft (metastatic neoplasm). 2 saker, 2 relaterte legemidler."
+description: "Helsenyheter om spredning (metastatic neoplasm). 4 saker, 2 relaterte legemidler."
 permalink: /news/metastatic-neoplasm/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
-# Nyheter om metastatisk kreft (metastatic neoplasm)
+# Nyheter om spredning (metastatic neoplasm)
 
 [← Tilbake til nyhetsoversikten]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Hvilke nyheter finnes om metastatisk kreft (metastatic neoplasm)?">
-<strong>metastatisk kreft (metastatic neoplasm)</strong> har for tiden <strong>2 nyhetssaker</strong> og 2 relaterte legemidler.
+<p class="key-answer" data-question="Hvilke nyheter finnes om spredning (metastatic neoplasm)?">
+<strong>spredning (metastatic neoplasm)</strong> har for tiden <strong>4 nyhetssaker</strong> og 2 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">
-Denne siden samler de siste helsenyhetene om «metastatisk kreft» og viser separat legemidlene i NOTxGNN-databasen der de predikerte indikasjonene omfatter denne sykdommen, og dem der den opprinnelige indikasjonen nevner den.
+Denne siden samler de siste helsenyhetene om «spredning» og viser separat legemidlene i NOTxGNN-databasen der de predikerte indikasjonene omfatter denne sykdommen, og dem der den opprinnelige indikasjonen nevner den.
 </div>
 
 <div class="related-drugs-card">
@@ -31,13 +31,29 @@ Denne siden samler de siste helsenyhetene om «metastatisk kreft» og viser sepa
 </ul>
 </div>
 
-## Relaterte nyheter (2)
+## Relaterte nyheter (4)
+
+### [Tidlig identifisering av apekopper kan forhindre spredning i samfunnet.](https://news.google.com/rss/articles/CBMikgFBVV95cUxPSzdKNVY3YndWMmJhVG85Z19zSlVMMk93RWI4NEYydmNSRVdPZzk5RkFtd1ZJbXFjX3FLMm9PUTBBN1BYbDllT2VLdkFDbVl1S2dzcVZXelJDQTk0V2xrbWVRY0dOWUY1QmI5VEpLbTlGV2VZWTlkTzdPTmlncFVvTHU2OTFSNmlxUzZwRHZhSUtTQQ?oc=5)
+
+2026-12-02
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxPSzdKNVY3YndWMmJhVG85Z19zSlVMMk93RWI4NEYydmNSRVdPZzk5RkFtd1ZJbXFjX3FLMm9PUTBBN1BYbDllT2VLdkFDbVl1S2dzcVZXelJDQTk0V2xrbWVRY0dOWUY1QmI5VEpLbTlGV2VZWTlkTzdPTmlncFVvTHU2OTFSNmlxUzZwRHZhSUtTQQ?oc=5)
+
+---
 
 ### [En 66 år gammel mann oppdaget at han hadde metastatisk kreft i bukspyttkjertelen basert på to symptomer mange vietnamesere overser.](https://news.google.com/rss/articles/CBMirAFBVV95cUxNSU9QUE0zMFFvam1pbnVpNWZiR1JLMmVsSG5jRUY4M09fMFZneGhuaVduXzhlQXBsWnBmdVVGU0VRRnNCbjZGYlNlQlBkWHNqRktlblhPQlB3TkZUbTd4bVd6d0NoVWpGUVNQeGphdDhYMXhhMXUtUDdRWGMweG5Bb2xEUU43NEsxaDZmcExMdHBaZXduUXY0Zm1pRXdTNnV5SUFSS2RrQWxJQzhF?oc=5)
 
 2026-12-02
 
 Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxNSU9QUE0zMFFvam1pbnVpNWZiR1JLMmVsSG5jRUY4M09fMFZneGhuaVduXzhlQXBsWnBmdVVGU0VRRnNCbjZGYlNlQlBkWHNqRktlblhPQlB3TkZUbTd4bVd6d0NoVWpGUVNQeGphdDhYMXhhMXUtUDdRWGMweG5Bb2xEUU43NEsxaDZmcExMdHBaZXduUXY0Zm1pRXdTNnV5SUFSS2RrQWxJQzhF?oc=5)
+
+---
+
+### [Dyplæring for risikostratifisering og identifikasjon av prognostiske kjennetegn hos pasienter med spredning av tykk- og endetarmskreft - Oslo Universitetssykehus](https://news.google.com/rss/articles/CBMioAJBVV95cUxNay0tbV9kZDUxSS1hS1VLVm15akhMLUgwRUtLa0tIMVY1S0JSb2dscE05eXZpb3lTdTctTzRBbzVaZDlETFZYZXdPR2tkZlNnaEhQZHQ2SEhmdVBJZlczUkZKMGNSdlZ2cnE2c0t4eVJqWHdDYnFnR3FMbml1dzkzMjVja2JaSzJlaTJ4M0RnWHFidzVfOV9fR05rWktxSEMxS1pzZVBPaE9vWEsxUndPVVIxSTgtMHhJUEJUTWphOGhtX25MTFpYRHdTYXpRT2VVcUZuQkctUUVkaWhhZnRmaHhZM01kbTZneHFHTWFUbnZXVEFLZmZ0TFZPRHBsQUs1LWpsQ2c1VGxTd2dRd0N6ZDc0WTlnMlI2WnpuUjVQVFA?oc=5)
+
+2026-12-01
+
+Kilde: [Oslo Universitetssykehus](https://news.google.com/rss/articles/CBMioAJBVV95cUxNay0tbV9kZDUxSS1hS1VLVm15akhMLUgwRUtLa0tIMVY1S0JSb2dscE05eXZpb3lTdTctTzRBbzVaZDlETFZYZXdPR2tkZlNnaEhQZHQ2SEhmdVBJZlczUkZKMGNSdlZ2cnE2c0t4eVJqWHdDYnFnR3FMbml1dzkzMjVja2JaSzJlaTJ4M0RnWHFidzVfOV9fR05rWktxSEMxS1pzZVBPaE9vWEsxUndPVVIxSTgtMHhJUEJUTWphOGhtX25MTFpYRHdTYXpRT2VVcUZuQkctUUVkaWhhZnRmaHhZM01kbTZneHFHTWFUbnZXVEFLZmZ0TFZPRHBsQUs1LWpsQ2c1VGxTd2dRd0N6ZDc0WTlnMlI2WnpuUjVQVFA?oc=5)
 
 ---
 

@@ -551,17 +551,17 @@
     {
       "url": "/news/ofatumumab/",
       "title": "Nyheter om Ofatumumab",
+      "count": 6
+    },
+    {
+      "url": "/news/metastatic-neoplasm/",
+      "title": "Nyheter om spredning (metastatic neoplasm)",
       "count": 4
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
       "count": 3
-    },
-    {
-      "url": "/news/metastatic-neoplasm/",
-      "title": "Nyheter om metastatisk kreft (metastatic neoplasm)",
-      "count": 2
     }
   ],
   "/drugs/olanzapine/": [
@@ -1010,12 +1010,12 @@
     {
       "url": "/news/venetoclax/",
       "title": "Nyheter om Venetoclax",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/metastatic-neoplasm/",
-      "title": "Nyheter om metastatisk kreft (metastatic neoplasm)",
-      "count": 2
+      "title": "Nyheter om spredning (metastatic neoplasm)",
+      "count": 4
     }
   ],
   "/drugs/vildagliptin/": [
