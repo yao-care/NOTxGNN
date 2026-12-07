@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Vortioxetine. 2 predikerte indikasjoner."
 permalink: /news/vortioxetine/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Nyheter om Vortioxetine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Vortioxetine?">
-<strong>Vortioxetine</strong> har for tiden <strong>1 nyhetssaker</strong> og 2 predikerte indikasjoner.
+<strong>Vortioxetine</strong> har for tiden <strong>2 nyhetssaker</strong> og 2 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Vortioxetine med de si
 <p><a href="{{ '/drugs/vortioxetine/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (1)
+## Relaterte nyheter (2)
+
+### [(+) Innfører ny behandling ved depresjon: – Vi trenger dette i verktøykassen - Dagens Medisin](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUlZDYUQzcGFsaExVVUpSY0Q2RUFuMTNNNzQ4NDNqU1NUaHRjV09OSmZvWUZpMmkyVVc1dDRKcXhPalhRZWxMLUN2X200NERfN2ViZjJCa0Y1cGYzX3l4cUQ0OW9YUk4tRkVYUUM5TXNLWWdBLWthaWVEOHlDMzBuVWQ0QzQzdWNNZUVnQlN0S0Nwc05YNzdua1FaOWhubVpBVnFzRlZWWlcxR0UxMERaRTRZeHFabzkwMi1oR3RQYUU0M1R0b2FSQ1pOM2tQTkM3ckdka0lzcmZ3UQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">depresjon</span>
+
+<span class="news-basis">Sammenheng: “depresjon” → opprinnelig indikasjon</span>
+
+Kilde: [Dagens Medisin](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUlZDYUQzcGFsaExVVUpSY0Q2RUFuMTNNNzQ4NDNqU1NUaHRjV09OSmZvWUZpMmkyVVc1dDRKcXhPalhRZWxMLUN2X200NERfN2ViZjJCa0Y1cGYzX3l4cUQ0OW9YUk4tRkVYUUM5TXNLWWdBLWthaWVEOHlDMzBuVWQ0QzQzdWNNZUVnQlN0S0Nwc05YNzdua1FaOWhubVpBVnFzRlZWWlcxR0UxMERaRTRZeHFabzkwMi1oR3RQYUU0M1R0b2FSQ1pOM2tQTkM3ckdka0lzcmZ3UQ?oc=5)
+
+---
 
 ### [(+) Debatten om Therese Bohmans influenser­roman avslører vår tids store nevrose](https://news.google.com/rss/articles/CBMiugFBVV95cUxOemlvUUVoQy03djdMdlY0UC1PQXprcjljN0h2bEVDSnlJSzZlbFppRThhWS1UckhJdmNOUXhERTRPSDl1MFM1ZTJUcklfM1ZZSXAzZDZJa01peWhUVGc2VndDazdoR1h5S0tpUWxFbXo1X2x6cXJPV3NQcDU3VG1wbXJpYm5JUnFUemFHeGJzNlNFTEdPcDBJdmpmMVI5ZFFjQjlFMXZsVExReXNpT0xEWG4tVld4U1VTMUE?oc=5)
 

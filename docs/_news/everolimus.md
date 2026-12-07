@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Everolimus. 8 predikerte indikasjoner."
 permalink: /news/everolimus/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 ---
 
 # Nyheter om Everolimus
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Everolimus?">
-<strong>Everolimus</strong> har for tiden <strong>3 nyhetssaker</strong> og 8 predikerte indikasjoner.
+<strong>Everolimus</strong> har for tiden <strong>8 nyhetssaker</strong> og 8 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,57 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Everolimus med de sist
 <p><a href="{{ '/drugs/everolimus/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (3)
+## Relaterte nyheter (8)
+
+### [En ung mann i Hanoi oppdager at han har kreft fra en rødlilla flekk på fingeren.](https://news.google.com/rss/articles/CBMilAFBVV95cUxPZFA2STJ6eF9fOGRsMkJBWkUyclBjVHlzWFdKVVJLbTljaVg3MVk2bnJjSGRqbEFMMVdCZkJoU1lJcDNJczMxdEtSbXV4WktBMmFaZVN6aUlyVm85bFdpUWlSdUxsWHg3ZzF3VjhEWHZvdmkxTjJQV0U2eXZHTVdOQm5HMldZQk5PcEQ0NnBhM3RyM3cy?oc=5)
+
+2026-12-07 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Liposarkom (liposarcoma)» (L2)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxPZFA2STJ6eF9fOGRsMkJBWkUyclBjVHlzWFdKVVJLbTljaVg3MVk2bnJjSGRqbEFMMVdCZkJoU1lJcDNJczMxdEtSbXV4WktBMmFaZVN6aUlyVm85bFdpUWlSdUxsWHg3ZzF3VjhEWHZvdmkxTjJQV0U2eXZHTVdOQm5HMldZQk5PcEQ0NnBhM3RyM3cy?oc=5)
+
+---
+
+### [Nye funn om kreft hos offshorearbeidere](https://news.google.com/rss/articles/CBMiigFBVV95cUxQcjlobFVNMjU0OWZHV0luOWRneV83alh6TFpIdXJEd3Y1QndvUDVHRmVkaGd3UW02ckNsTm8tcER2d3A2dEt1MHJHRXFoQ0ZsNnBVV2NtcjNmY2VHcklHQi02M3B6dFU2Z05pcFAyTVBrbVp5X2hQNGFpTnJkQVVXdFRDTlNuVTdTdFE?oc=5)
+
+2026-12-07 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Liposarkom (liposarcoma)» (L2)</span>
+
+Kilde: [Dagsavisen](https://news.google.com/rss/articles/CBMiigFBVV95cUxQcjlobFVNMjU0OWZHV0luOWRneV83alh6TFpIdXJEd3Y1QndvUDVHRmVkaGd3UW02ckNsTm8tcER2d3A2dEt1MHJHRXFoQ0ZsNnBVV2NtcjNmY2VHcklHQi02M3B6dFU2Z05pcFAyTVBrbVp5X2hQNGFpTnJkQVVXdFRDTlNuVTdTdFE?oc=5)
+
+---
+
+### [En nyretransplantasjonsmottaker oppdaget kreft fra en liten lilla flekk på neglen sin.](https://news.google.com/rss/articles/CBMijgFBVV95cUxPeWNoMl9DMm1xSEhMaTQ5TUk0WTZLZWk1cDNJMXI5OF9zSVlGcjBpZElyTzdBaWtPbTFTSndVNmNoWnlSdDNQZ3plNG5FdmFxVnEzdHhtc0I1XzY0Ul9uRjB6ZEF3MUdxSXAxS2k4bFNLdlFXdGx2NHY2WldXTTdCQ245TkNYUF9TM0xZTG53?oc=5)
+
+2026-12-07 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Liposarkom (liposarcoma)» (L2)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxPeWNoMl9DMm1xSEhMaTQ5TUk0WTZLZWk1cDNJMXI5OF9zSVlGcjBpZElyTzdBaWtPbTFTSndVNmNoWnlSdDNQZ3plNG5FdmFxVnEzdHhtc0I1XzY0Ul9uRjB6ZEF3MUdxSXAxS2k4bFNLdlFXdGx2NHY2WldXTTdCQ245TkNYUF9TM0xZTG53?oc=5)
+
+---
+
+### [Helse, Arbeidsliv | Tone var på jobb i Nordsjøen da datteren fikk kreft igjen](https://news.google.com/rss/articles/CBMinAFBVV95cUxQVEtmTmhpMmpyaVNwS3kzLW1pbkk0NGUwd0R6WFNKMkQwWjhNZ3pzZ1hpYUFMZ3dOV0RhZ3hUMFlRZkFONThyQmx6OS0xS2x1UzFrSTZHdHp0UV9PRFdjZ3JrbGs0VlNLRkN6b0JqSjg4VFRwTGhrNHpWS2RNOXl0YkhEQm8xVTJwRmlNaWJ5TEZxVTQ5SExuM1RLYkg?oc=5)
+
+2026-12-06 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Liposarkom (liposarcoma)» (L2)</span>
+
+Kilde: [iHarstad](https://news.google.com/rss/articles/CBMinAFBVV95cUxQVEtmTmhpMmpyaVNwS3kzLW1pbkk0NGUwd0R6WFNKMkQwWjhNZ3pzZ1hpYUFMZ3dOV0RhZ3hUMFlRZkFONThyQmx6OS0xS2x1UzFrSTZHdHp0UV9PRFdjZ3JrbGs0VlNLRkN6b0JqSjg4VFRwTGhrNHpWS2RNOXl0YkhEQm8xVTJwRmlNaWJ5TEZxVTQ5SExuM1RLYkg?oc=5)
+
+---
+
+### [Brystkreft, Strømsø | Andrea (40) og Anette (53) fikk kreft i ung alder: – Tiden etterpå er verst - Drammens Tidende](https://news.google.com/rss/articles/CBMiogFBVV95cUxQT1FoZERrNnVMdjR6d1ZEVzZVRGQ2d2NDRFRHdFNES181Qi1fY1kxRUh0UG04NEtfdm5jd3VxMFl3dkwydURYNlhIdEQzQ2JXV0xLZ1JZTlYwaVVMRVVfWl92ZnpwSDhpdWlyX3NYdlp4YVBWMjRudE94cVpvUjZINFpSR0hMSFNDX0FCWWdueDRXY0xhbTI4VXMtUEVoVnk1d0E?oc=5)
+
+2026-12-06 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Liposarkom (liposarcoma)» (L2)</span>
+
+Kilde: [Drammens Tidende](https://news.google.com/rss/articles/CBMiogFBVV95cUxQT1FoZERrNnVMdjR6d1ZEVzZVRGQ2d2NDRFRHdFNES181Qi1fY1kxRUh0UG04NEtfdm5jd3VxMFl3dkwydURYNlhIdEQzQ2JXV0xLZ1JZTlYwaVVMRVVfWl92ZnpwSDhpdWlyX3NYdlp4YVBWMjRudE94cVpvUjZINFpSR0hMSFNDX0FCWWdueDRXY0xhbTI4VXMtUEVoVnk1d0E?oc=5)
+
+---
 
 ### [En 66 år gammel mann oppdaget at han hadde metastatisk kreft i bukspyttkjertelen basert på to symptomer mange vietnamesere overser.](https://news.google.com/rss/articles/CBMirAFBVV95cUxNSU9QUE0zMFFvam1pbnVpNWZiR1JLMmVsSG5jRUY4M09fMFZneGhuaVduXzhlQXBsWnBmdVVGU0VRRnNCbjZGYlNlQlBkWHNqRktlblhPQlB3TkZUbTd4bVd6d0NoVWpGUVNQeGphdDhYMXhhMXUtUDdRWGMweG5Bb2xEUU43NEsxaDZmcExMdHBaZXduUXY0Zm1pRXdTNnV5SUFSS2RrQWxJQzhF?oc=5)
 
