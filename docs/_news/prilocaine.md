@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Prilocaine. 10 predikerte indikasjoner."
 permalink: /news/prilocaine/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Nyheter om Prilocaine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Prilocaine?">
-<strong>Prilocaine</strong> har for tiden <strong>2 nyhetssaker</strong> og 10 predikerte indikasjoner.
+<strong>Prilocaine</strong> har for tiden <strong>3 nyhetssaker</strong> og 10 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -35,14 +35,24 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Prilocaine med de sist
 <li>Migrene med hjernestammeaura (migraine with brainstem aura)</li>
 <li>Atopisk eksem (atopic eczema)</li>
 <li>allergic asthma</li>
-<li>rhinitis</li>
+<li class="indication-matched">rhinitis<span class="indication-tag">📰 tett nese</span></li>
 <li>Rosacea-konjunktivitt (rosacea conjunctivitis)</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/prilocaine/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (2)
+## Relaterte nyheter (3)
+
+### [Sport, Langrenn | Våknet med tett nese og vurderte å stå over: – Jeg hadde ikke forventet å vinne](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdWE3aE1OZ2tXWVlOZ3RzczNHT3VFeGRIajBTZlZDNUVrNWFtdG03SmNmSWRCZXJJbnp0amNOUzY3Z0xjdWdoTjEtVXR0R1lQRWNCcy1PWjJ3allIOEF3OXhTZnF1aVpjLWd5OEVoTjRneDAzenhJMVVnYmp2OEJIYjZmNVhPc1BOckFlQ2pJMFhPLVp3WkFaS3FsYnFNYWt5ODJEMHc5SV9XVDlxUVQwMmdIZVByZDJJREtv?oc=5)
+
+2026-12-06 <span class="news-indication-tag">tett nese</span>
+
+<span class="news-basis">Sammenheng: “tett nese” → predikert indikasjon «rhinitis» (L5)</span>
+
+Kilde: [Meråkerposten](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdWE3aE1OZ2tXWVlOZ3RzczNHT3VFeGRIajBTZlZDNUVrNWFtdG03SmNmSWRCZXJJbnp0amNOUzY3Z0xjdWdoTjEtVXR0R1lQRWNCcy1PWjJ3allIOEF3OXhTZnF1aVpjLWd5OEVoTjRneDAzenhJMVVnYmp2OEJIYjZmNVhPc1BOckFlQ2pJMFhPLVp3WkFaS3FsYnFNYWt5ODJEMHc5SV9XVDlxUVQwMmdIZVByZDJJREtv?oc=5)
+
+---
 
 ### [Migrene: Færre dårlige dager og mindre smerter med ny app](https://news.google.com/rss/articles/CBMijgFBVV95cUxNUkVEakNkbVhkZFpYMF9FTHpHemJlNFBYTFlCMWoxeDVvOE1sSXVZU2RjZGFFV0RMdlc0S1hmRktmQ0dCOFJISExkWk9oajJmLTktZGxnUWxrbUFCeV9qM3pFNXFvVlp2b0Mxdlp2aDQ4ZUR5SG9ZOHNPOHUzcTYwTElpaEdhYkhVdzZUc01n?oc=5)
 

@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Aripiprazole. 8 predikerte indikasjoner."
 permalink: /news/aripiprazole/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # Nyheter om Aripiprazole
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Aripiprazole?">
-<strong>Aripiprazole</strong> har for tiden <strong>1 nyhetssaker</strong> og 8 predikerte indikasjoner.
+<strong>Aripiprazole</strong> har for tiden <strong>2 nyhetssaker</strong> og 8 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Aripiprazole med de si
 <p><a href="{{ '/drugs/aripiprazole/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (1)
+## Relaterte nyheter (2)
+
+### [Mange med schizofreni dør av hjertesykdom ingen vet de har](https://news.google.com/rss/articles/CBMijgFBVV95cUxNRm0tYllBOUxNeEg3MmtfYWs1VTNxNlRDNkxielpFemxCeURDSy1RRGxlLXExNzVLdHNLVzA0clcyYlI0dGFOWUlxeTBITGJmZ3RkeUxzeF8xdGZUSWtwYjd6SWJlZjlyVFF3WE8wQl9NMkZDeWJkTVFXWEsyaXppV1BLOHV0NWFFdl9DdlVn?oc=5)
+
+2026-12-07 <span class="news-indication-tag">hjertesykdom</span> <span class="news-indication-tag">schizofreni</span>
+
+<span class="news-basis">Sammenheng: “schizofreni” → opprinnelig indikasjon</span>
+
+Kilde: [Gemini.no](https://news.google.com/rss/articles/CBMijgFBVV95cUxNRm0tYllBOUxNeEg3MmtfYWs1VTNxNlRDNkxielpFemxCeURDSy1RRGxlLXExNzVLdHNLVzA0clcyYlI0dGFOWUlxeTBITGJmZ3RkeUxzeF8xdGZUSWtwYjd6SWJlZjlyVFF3WE8wQl9NMkZDeWJkTVFXWEsyaXppV1BLOHV0NWFFdl9DdlVn?oc=5)
+
+---
 
 ### [Mange med schizofreni kan ha uoppdaget hjertesykdom](https://news.google.com/rss/articles/CBMifkFVX3lxTFBpanJFb0M3WFBMREdiZVlLWnk0VFZJOVlZRVhjM1Rpc19ZeXQ5Sm52REJqbUx2cFlLRmRGb05vamRCRXVBd2tFWkdqbEprdzVmOUdLd29EeW91NF9nQ1YzbVZMMDlOeTVPTjRPbVVIVDM3aWxfSmI1TFZxVlh4dw?oc=5)
 

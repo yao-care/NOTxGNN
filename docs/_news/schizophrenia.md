@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om schizofreni (schizophrenia)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om schizofreni (schizophrenia). 1 saker, 7 relaterte legemidler."
+description: "Helsenyheter om schizofreni (schizophrenia). 2 saker, 7 relaterte legemidler."
 permalink: /news/schizophrenia/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # Nyheter om schizofreni (schizophrenia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om schizofreni (schizophrenia)?">
-<strong>schizofreni (schizophrenia)</strong> har for tiden <strong>1 nyhetssaker</strong> og 7 relaterte legemidler.
+<strong>schizofreni (schizophrenia)</strong> har for tiden <strong>2 nyhetssaker</strong> og 7 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">
@@ -43,7 +43,15 @@ Denne siden samler de siste helsenyhetene om «schizofreni» og viser separat le
 </ul>
 </div>
 
-## Relaterte nyheter (1)
+## Relaterte nyheter (2)
+
+### [Mange med schizofreni dør av hjertesykdom ingen vet de har](https://news.google.com/rss/articles/CBMijgFBVV95cUxNRm0tYllBOUxNeEg3MmtfYWs1VTNxNlRDNkxielpFemxCeURDSy1RRGxlLXExNzVLdHNLVzA0clcyYlI0dGFOWUlxeTBITGJmZ3RkeUxzeF8xdGZUSWtwYjd6SWJlZjlyVFF3WE8wQl9NMkZDeWJkTVFXWEsyaXppV1BLOHV0NWFFdl9DdlVn?oc=5)
+
+2026-12-07
+
+Kilde: [Gemini.no](https://news.google.com/rss/articles/CBMijgFBVV95cUxNRm0tYllBOUxNeEg3MmtfYWs1VTNxNlRDNkxielpFemxCeURDSy1RRGxlLXExNzVLdHNLVzA0clcyYlI0dGFOWUlxeTBITGJmZ3RkeUxzeF8xdGZUSWtwYjd6SWJlZjlyVFF3WE8wQl9NMkZDeWJkTVFXWEsyaXppV1BLOHV0NWFFdl9DdlVn?oc=5)
+
+---
 
 ### [Mange med schizofreni kan ha uoppdaget hjertesykdom](https://news.google.com/rss/articles/CBMifkFVX3lxTFBpanJFb0M3WFBMREdiZVlLWnk0VFZJOVlZRVhjM1Rpc19ZeXQ5Sm52REJqbUx2cFlLRmRGb05vamRCRXVBd2tFWkdqbEprdzVmOUdLd29EeW91NF9nQ1YzbVZMMDlOeTVPTjRPbVVIVDM3aWxfSmI1TFZxVlh4dw?oc=5)
 

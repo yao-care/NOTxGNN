@@ -68,12 +68,12 @@
     {
       "url": "/news/aripiprazole/",
       "title": "Nyheter om Aripiprazole",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Nyheter om schizofreni (schizophrenia)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/atosiban/": [
@@ -97,6 +97,18 @@
     {
       "url": "/news/dermatitis/",
       "title": "Nyheter om Dermatitt (dermatitis)",
+      "count": 1
+    }
+  ],
+  "/drugs/bezlotoxumab/": [
+    {
+      "url": "/news/bezlotoxumab/",
+      "title": "Nyheter om Bezlotoxumab",
+      "count": 1
+    },
+    {
+      "url": "/news/tubal-pregnancy/",
+      "title": "Nyheter om svangerskap utenfor livmoren (tubal pregnancy)",
       "count": 1
     }
   ],
@@ -140,12 +152,12 @@
     {
       "url": "/news/clofarabine/",
       "title": "Nyheter om Clofarabine",
-      "count": 8
+      "count": 13
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
-      "count": 8
+      "count": 13
     }
   ],
   "/drugs/clopidogrel/": [
@@ -169,72 +181,84 @@
     {
       "url": "/news/cytarabine/",
       "title": "Nyheter om Cytarabine",
-      "count": 8
+      "count": 13
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
-      "count": 8
+      "count": 13
     }
   ],
   "/drugs/dasatinib/": [
     {
       "url": "/news/dasatinib/",
       "title": "Nyheter om Dasatinib",
-      "count": 8
+      "count": 13
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
-      "count": 8
+      "count": 13
     }
   ],
   "/drugs/daunorubicin/": [
     {
       "url": "/news/daunorubicin/",
       "title": "Nyheter om Daunorubicin",
-      "count": 8
+      "count": 13
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
-      "count": 8
+      "count": 13
+    }
+  ],
+  "/drugs/desloratadine/": [
+    {
+      "url": "/news/desloratadine/",
+      "title": "Nyheter om Desloratadine",
+      "count": 1
+    },
+    {
+      "url": "/news/rhinitis/",
+      "title": "Nyheter om tett nese (rhinitis)",
+      "count": 1
     }
   ],
   "/drugs/docetaxel/": [
     {
       "url": "/news/docetaxel/",
       "title": "Nyheter om Docetaxel",
-      "count": 8
+      "count": 13
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
-      "count": 8
+      "count": 13
     }
   ],
   "/drugs/doxorubicin/": [
     {
       "url": "/news/doxorubicin/",
       "title": "Nyheter om Doxorubicin",
-      "count": 8
+      "count": 13
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
-      "count": 8
+      "count": 13
     }
   ],
   "/drugs/dronedarone/": [
     {
       "url": "/news/dronedarone/",
       "title": "Nyheter om Dronedarone",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/stroke/",
-      "title": "Nyheter om hjerneslag (stroke)",
-      "count": 1
+      "title": "Nyheter om slag (stroke)",
+      "count": 2
     }
   ],
   "/drugs/dupilumab/": [
@@ -306,12 +330,12 @@
     {
       "url": "/news/everolimus/",
       "title": "Nyheter om Everolimus",
-      "count": 8
+      "count": 13
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
-      "count": 8
+      "count": 13
     }
   ],
   "/drugs/fosaprepitant/": [
@@ -366,24 +390,24 @@
     {
       "url": "/news/idelalisib/",
       "title": "Nyheter om Idelalisib",
-      "count": 8
+      "count": 13
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
-      "count": 8
+      "count": 13
     }
   ],
   "/drugs/imatinib/": [
     {
       "url": "/news/imatinib/",
       "title": "Nyheter om Imatinib",
-      "count": 8
+      "count": 13
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
-      "count": 8
+      "count": 13
     }
   ],
   "/drugs/imipenem/": [
@@ -443,24 +467,24 @@
     {
       "url": "/news/lenalidomide/",
       "title": "Nyheter om Lenalidomide",
-      "count": 8
+      "count": 13
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
-      "count": 8
+      "count": 13
     }
   ],
   "/drugs/lenvatinib/": [
     {
       "url": "/news/lenvatinib/",
       "title": "Nyheter om Lenvatinib",
-      "count": 8
+      "count": 13
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
-      "count": 8
+      "count": 13
     }
   ],
   "/drugs/lonafarnib/": [
@@ -479,12 +503,12 @@
     {
       "url": "/news/loxapine/",
       "title": "Nyheter om Loxapine",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Nyheter om schizofreni (schizophrenia)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/lumacaftor/": [
@@ -503,12 +527,12 @@
     {
       "url": "/news/lurasidone/",
       "title": "Nyheter om Lurasidone",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Nyheter om schizofreni (schizophrenia)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/memantine/": [
@@ -532,12 +556,12 @@
     {
       "url": "/news/mercaptopurine/",
       "title": "Nyheter om Mercaptopurine",
-      "count": 8
+      "count": 13
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
-      "count": 8
+      "count": 13
     }
   ],
   "/drugs/metformin/": [
@@ -568,35 +592,40 @@
     {
       "url": "/news/ofatumumab/",
       "title": "Nyheter om Ofatumumab",
-      "count": 11
+      "count": 18
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
-      "count": 8
+      "count": 13
     },
     {
       "url": "/news/metastatic-neoplasm/",
       "title": "Nyheter om spredning (metastatic neoplasm)",
-      "count": 4
+      "count": 6
     }
   ],
   "/drugs/olanzapine/": [
     {
       "url": "/news/olanzapine/",
       "title": "Nyheter om Olanzapine",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Nyheter om schizofreni (schizophrenia)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/omalizumab/": [
     {
       "url": "/news/omalizumab/",
       "title": "Nyheter om Omalizumab",
+      "count": 2
+    },
+    {
+      "url": "/news/rhinitis/",
+      "title": "Nyheter om tett nese (rhinitis)",
       "count": 1
     },
     {
@@ -609,12 +638,12 @@
     {
       "url": "/news/paliperidone/",
       "title": "Nyheter om Paliperidone",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Nyheter om schizofreni (schizophrenia)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/palonosetron/": [
@@ -633,36 +662,36 @@
     {
       "url": "/news/panobinostat/",
       "title": "Nyheter om Panobinostat",
-      "count": 8
+      "count": 13
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
-      "count": 8
+      "count": 13
     }
   ],
   "/drugs/pazopanib/": [
     {
       "url": "/news/pazopanib/",
       "title": "Nyheter om Pazopanib",
-      "count": 8
+      "count": 13
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
-      "count": 8
+      "count": 13
     }
   ],
   "/drugs/pegaspargase/": [
     {
       "url": "/news/pegaspargase/",
       "title": "Nyheter om Pegaspargase",
-      "count": 8
+      "count": 13
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
-      "count": 8
+      "count": 13
     }
   ],
   "/drugs/pioglitazone/": [
@@ -734,12 +763,17 @@
     {
       "url": "/news/prilocaine/",
       "title": "Nyheter om Prilocaine",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Nyheter om migrene (migraine disorder)",
       "count": 2
+    },
+    {
+      "url": "/news/rhinitis/",
+      "title": "Nyheter om tett nese (rhinitis)",
+      "count": 1
     }
   ],
   "/drugs/prucalopride/": [
@@ -751,6 +785,18 @@
     {
       "url": "/news/duodenal-ulcer/",
       "title": "Nyheter om duodenalsår (duodenal ulcer)",
+      "count": 1
+    }
+  ],
+  "/drugs/pseudoephedrine/": [
+    {
+      "url": "/news/pseudoephedrine/",
+      "title": "Nyheter om Pseudoephedrine",
+      "count": 1
+    },
+    {
+      "url": "/news/rhinitis/",
+      "title": "Nyheter om tett nese (rhinitis)",
       "count": 1
     }
   ],
@@ -794,12 +840,12 @@
     {
       "url": "/news/regorafenib/",
       "title": "Nyheter om Regorafenib",
-      "count": 8
+      "count": 13
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
-      "count": 8
+      "count": 13
     }
   ],
   "/drugs/risankizumab/": [
@@ -818,12 +864,12 @@
     {
       "url": "/news/risperidone/",
       "title": "Nyheter om Risperidone",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Nyheter om schizofreni (schizophrenia)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/rivastigmine/": [
@@ -842,7 +888,7 @@
     {
       "url": "/news/rotigotine/",
       "title": "Nyheter om Rotigotine",
-      "count": 10
+      "count": 11
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -852,7 +898,7 @@
     {
       "url": "/news/schizophrenia/",
       "title": "Nyheter om schizofreni (schizophrenia)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/safinamide/": [
@@ -895,12 +941,12 @@
     {
       "url": "/news/sunitinib/",
       "title": "Nyheter om Sunitinib",
-      "count": 8
+      "count": 13
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
-      "count": 8
+      "count": 13
     }
   ],
   "/drugs/tacrolimus/": [
@@ -991,24 +1037,24 @@
     {
       "url": "/news/valsartan/",
       "title": "Nyheter om Valsartan",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/heart-disease/",
       "title": "Nyheter om hjertesykdom (heart disease)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/vandetanib/": [
     {
       "url": "/news/vandetanib/",
       "title": "Nyheter om Vandetanib",
-      "count": 8
+      "count": 13
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
-      "count": 8
+      "count": 13
     }
   ],
   "/drugs/varenicline/": [
@@ -1027,12 +1073,12 @@
     {
       "url": "/news/venetoclax/",
       "title": "Nyheter om Venetoclax",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/metastatic-neoplasm/",
       "title": "Nyheter om spredning (metastatic neoplasm)",
-      "count": 4
+      "count": 6
     }
   ],
   "/drugs/vildagliptin/": [
@@ -1068,12 +1114,17 @@
     {
       "url": "/news/ziconotide/",
       "title": "Nyheter om Ziconotide",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Nyheter om migrene (migraine disorder)",
       "count": 2
+    },
+    {
+      "url": "/news/preeclampsia/",
+      "title": "Nyheter om svangerskapsforgiftning (preeclampsia)",
+      "count": 1
     }
   ],
   "/drugs/zonisamide/": [

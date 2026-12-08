@@ -1,16 +1,93 @@
 ---
-layout: id_redirect
-permalink: /news/pseudoephedrine/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Nyheter om Pseudoephedrine"
+parent: Helsenyheter
 nav_exclude: true
+description: "Helsenyheter om Pseudoephedrine. 2 predikerte indikasjoner."
+permalink: /news/pseudoephedrine/
+last_modified_at: 2026-12-08
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/pseudoephedrine/">
-<meta http-equiv="refresh" content="0; url=/drugs/pseudoephedrine/">
-<script>location="/drugs/pseudoephedrine/"</script>
-<a href="/drugs/pseudoephedrine/">/drugs/pseudoephedrine/</a>
-</html>
+
+# Nyheter om Pseudoephedrine
+
+[← Tilbake til nyhetsoversikten]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Hvilke nyheter finnes om Pseudoephedrine?">
+<strong>Pseudoephedrine</strong> har for tiden <strong>1 nyhetssaker</strong> og 2 predikerte indikasjoner.
+</p>
+
+<div class="key-takeaway">
+Denne siden kombinerer de AI-predikerte indikasjonene for Pseudoephedrine med de siste helsenyhetene. Indikasjoner merket med oransje har vært omtalt i nyhetene nylig.
+</div>
+
+<div class="drug-info-card">
+<strong>Legemiddelinformasjon</strong>
+<ul>
+<li><strong>Evidensnivå</strong>: L5</li>
+<li><strong>Predikerte indikasjoner (2)</strong>:<ul>
+<li>nesehulesykdom (nasal cavity disease)</li>
+<li>allergisk urticaria (allergic urticaria)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/pseudoephedrine/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
+</div>
+
+## Relaterte nyheter (1)
+
+### [Sport, Langrenn | Våknet med tett nese og vurderte å stå over: – Jeg hadde ikke forventet å vinne](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdWE3aE1OZ2tXWVlOZ3RzczNHT3VFeGRIajBTZlZDNUVrNWFtdG03SmNmSWRCZXJJbnp0amNOUzY3Z0xjdWdoTjEtVXR0R1lQRWNCcy1PWjJ3allIOEF3OXhTZnF1aVpjLWd5OEVoTjRneDAzenhJMVVnYmp2OEJIYjZmNVhPc1BOckFlQ2pJMFhPLVp3WkFaS3FsYnFNYWt5ODJEMHc5SV9XVDlxUVQwMmdIZVByZDJJREtv?oc=5)
+
+2026-12-06 <span class="news-indication-tag">tett nese</span>
+
+<span class="news-basis">Sammenheng: “tett nese” → opprinnelig indikasjon</span>
+
+Kilde: [Meråkerposten](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdWE3aE1OZ2tXWVlOZ3RzczNHT3VFeGRIajBTZlZDNUVrNWFtdG03SmNmSWRCZXJJbnp0amNOUzY3Z0xjdWdoTjEtVXR0R1lQRWNCcy1PWjJ3allIOEF3OXhTZnF1aVpjLWd5OEVoTjRneDAzenhJMVVnYmp2OEJIYjZmNVhPc1BOckFlQ2pJMFhPLVp3WkFaS3FsYnFNYWt5ODJEMHc5SV9XVDlxUVQwMmdIZVByZDJJREtv?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Ansvarsfraskrivelse</strong>: Nyhetene på denne siden samles inn automatisk og er kun ment som forskningsreferanse; de utgjør ikke medisinsk rådgivning.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

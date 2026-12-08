@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Valsartan. 6 predikerte indikasjoner."
 permalink: /news/valsartan/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-08
 ---
 
 # Nyheter om Valsartan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Valsartan?">
-<strong>Valsartan</strong> har for tiden <strong>3 nyhetssaker</strong> og 6 predikerte indikasjoner.
+<strong>Valsartan</strong> har for tiden <strong>4 nyhetssaker</strong> og 6 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Valsartan med de siste
 <p><a href="{{ '/drugs/valsartan/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (3)
+## Relaterte nyheter (4)
+
+### [Mange med schizofreni dør av hjertesykdom ingen vet de har](https://news.google.com/rss/articles/CBMijgFBVV95cUxNRm0tYllBOUxNeEg3MmtfYWs1VTNxNlRDNkxielpFemxCeURDSy1RRGxlLXExNzVLdHNLVzA0clcyYlI0dGFOWUlxeTBITGJmZ3RkeUxzeF8xdGZUSWtwYjd6SWJlZjlyVFF3WE8wQl9NMkZDeWJkTVFXWEsyaXppV1BLOHV0NWFFdl9DdlVn?oc=5)
+
+2026-12-07 <span class="news-indication-tag">hjertesykdom</span> <span class="news-indication-tag">schizofreni</span>
+
+<span class="news-basis">Sammenheng: “hjertesykdom” → predikert indikasjon «chronic pulmonary heart disease» (L4)</span>
+
+Kilde: [Gemini.no](https://news.google.com/rss/articles/CBMijgFBVV95cUxNRm0tYllBOUxNeEg3MmtfYWs1VTNxNlRDNkxielpFemxCeURDSy1RRGxlLXExNzVLdHNLVzA0clcyYlI0dGFOWUlxeTBITGJmZ3RkeUxzeF8xdGZUSWtwYjd6SWJlZjlyVFF3WE8wQl9NMkZDeWJkTVFXWEsyaXppV1BLOHV0NWFFdl9DdlVn?oc=5)
+
+---
 
 ### [Kroppsformen kan avsløre om du er utsatt for hjertesykdom og diabetes, viser ny studie - Illustrert Vitenskap](https://news.google.com/rss/articles/CBMirgFBVV95cUxNdEt5VmxwZ1JhM21XN04tT2FHekVGM0Rmc1FSNFhFc3EtWXRHRW5mMldhMkNIaThZQVVHSUc4c0JlZGZKdXM1RG5BMlUzYXpuT2Z5b2tUQjhiWkZNQTRrTzhTQmdiQmt0LUtnSU1QYk5jZXNVNkV5aGY2WUlJeDRQN053a1R3M21NNTN3c2JadFZHUEI1R3J4ZUFWMF81STdrRVJXN2ZndkpqSDRFS2c?oc=5)
 

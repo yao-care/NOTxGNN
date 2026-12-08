@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Ziconotide. 9 predikerte indikasjoner."
 permalink: /news/ziconotide/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-08
 ---
 
 # Nyheter om Ziconotide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Ziconotide?">
-<strong>Ziconotide</strong> har for tiden <strong>2 nyhetssaker</strong> og 9 predikerte indikasjoner.
+<strong>Ziconotide</strong> har for tiden <strong>3 nyhetssaker</strong> og 9 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -35,13 +35,13 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Ziconotide med de sist
 <li>open-angle glaucoma</li>
 <li>obsolete neurogenic bladder (disease)</li>
 <li>Primær arvelig glaukom (primary hereditary glaucoma)</li>
-<li>preeclampsia</li>
+<li class="indication-matched">preeclampsia<span class="indication-tag">📰 svangerskapsforgiftning</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/ziconotide/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (2)
+## Relaterte nyheter (3)
 
 ### [Migrene: Færre dårlige dager og mindre smerter med ny app](https://news.google.com/rss/articles/CBMijgFBVV95cUxNUkVEakNkbVhkZFpYMF9FTHpHemJlNFBYTFlCMWoxeDVvOE1sSXVZU2RjZGFFV0RMdlc0S1hmRktmQ0dCOFJISExkWk9oajJmLTktZGxnUWxrbUFCeV9qM3pFNXFvVlp2b0Mxdlp2aDQ4ZUR5SG9ZOHNPOHUzcTYwTElpaEdhYkhVdzZUc01n?oc=5)
 
@@ -50,6 +50,16 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Ziconotide med de sist
 <span class="news-basis">Sammenheng: “migrene” → predikert indikasjon «migrene (migraine disorder)» (L4)</span>
 
 Kilde: [Gemini.no](https://news.google.com/rss/articles/CBMijgFBVV95cUxNUkVEakNkbVhkZFpYMF9FTHpHemJlNFBYTFlCMWoxeDVvOE1sSXVZU2RjZGFFV0RMdlc0S1hmRktmQ0dCOFJISExkWk9oajJmLTktZGxnUWxrbUFCeV9qM3pFNXFvVlp2b0Mxdlp2aDQ4ZUR5SG9ZOHNPOHUzcTYwTElpaEdhYkhVdzZUc01n?oc=5)
+
+---
+
+### [Dette bør du vite om svangerskapsforgiftning](https://news.google.com/rss/articles/CBMirgFBVV95cUxNYmwyRC1xSkxKT1hWQnV3TUkyTWd5MEVfN3ZHRk9YQ3JvU2tXVGhiT2xidEI5WmNDSGtoYTFSM2YxLWtOVm04NlhfdjM2WnBUbXVIV3VJMzlnRFdCM1cyY1g1cERkbkdBVnQzeV92bTBSaGIwdXY2MUQyUDgxZGV4V0tqVUV3MnkxRzBfOTNUNWdXYXN2aFhoN1hfU2wwemNDRXNZaTB2NmFjM3A5aGc?oc=5)
+
+2026-12-03 <span class="news-indication-tag">svangerskapsforgiftning</span>
+
+<span class="news-basis">Sammenheng: “svangerskapsforgiftning” → predikert indikasjon «preeclampsia» (L5)</span>
+
+Kilde: [Babyverden.no](https://news.google.com/rss/articles/CBMirgFBVV95cUxNYmwyRC1xSkxKT1hWQnV3TUkyTWd5MEVfN3ZHRk9YQ3JvU2tXVGhiT2xidEI5WmNDSGtoYTFSM2YxLWtOVm04NlhfdjM2WnBUbXVIV3VJMzlnRFdCM1cyY1g1cERkbkdBVnQzeV92bTBSaGIwdXY2MUQyUDgxZGV4V0tqVUV3MnkxRzBfOTNUNWdXYXN2aFhoN1hfU2wwemNDRXNZaTB2NmFjM3A5aGc?oc=5)
 
 ---
 

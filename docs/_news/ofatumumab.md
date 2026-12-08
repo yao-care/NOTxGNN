@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Ofatumumab. 4 predikerte indikasjoner."
 permalink: /news/ofatumumab/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Nyheter om Ofatumumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Ofatumumab?">
-<strong>Ofatumumab</strong> har for tiden <strong>11 nyhetssaker</strong> og 4 predikerte indikasjoner.
+<strong>Ofatumumab</strong> har for tiden <strong>18 nyhetssaker</strong> og 4 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Ofatumumab med de sist
 <p><a href="{{ '/drugs/ofatumumab/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (11)
+## Relaterte nyheter (18)
+
+### [Byens politiske og sosiale organisasjoners emuleringsblokk: Spredning av den patriotiske emuleringsbevegelsen.](https://news.google.com/rss/articles/CBMiswFBVV95cUxNN0xFZlJQTE12ay1qS1M1ZEtMOW9BSmRqMTFQSVQ2elk1cFBJOWo1ZWVqcW9tdW5hbzJCWmIta0J5ckhyY25XcmNTRVhCclAzaUF4a1l5RW5mX21wd2xVWmJuVFA3Q01aUjJ1MzBmVEt5ZUlnUWtKdzQ1U3p0dHY0RzhXOWp1VDRzZmkxNXNZWmt1aGtWOHNTWk1hNlUta0FSVjJCZ3EzdUlGX1JHNDlicERNRQ?oc=5)
+
+2026-12-07 <span class="news-indication-tag">spredning</span>
+
+<span class="news-basis">Sammenheng: “spredning” → predikert indikasjon «metastatic neoplasm» (L5)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxNN0xFZlJQTE12ay1qS1M1ZEtMOW9BSmRqMTFQSVQ2elk1cFBJOWo1ZWVqcW9tdW5hbzJCWmIta0J5ckhyY25XcmNTRVhCclAzaUF4a1l5RW5mX21wd2xVWmJuVFA3Q01aUjJ1MzBmVEt5ZUlnUWtKdzQ1U3p0dHY0RzhXOWp1VDRzZmkxNXNZWmt1aGtWOHNTWk1hNlUta0FSVjJCZ3EzdUlGX1JHNDlicERNRQ?oc=5)
+
+---
 
 ### [En ung mann i Hanoi oppdager at han har kreft fra en rødlilla flekk på fingeren.](https://news.google.com/rss/articles/CBMilAFBVV95cUxPZFA2STJ6eF9fOGRsMkJBWkUyclBjVHlzWFdKVVJLbTljaVg3MVk2bnJjSGRqbEFMMVdCZkJoU1lJcDNJczMxdEtSbXV4WktBMmFaZVN6aUlyVm85bFdpUWlSdUxsWHg3ZzF3VjhEWHZvdmkxTjJQV0U2eXZHTVdOQm5HMldZQk5PcEQ0NnBhM3RyM3cy?oc=5)
 
@@ -68,6 +78,16 @@ Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxPeWNoMl9
 
 ---
 
+### [Lokale myndigheter forebygger proaktivt spredning av apekopper i lokalsamfunnet.](https://news.google.com/rss/articles/CBMipgFBVV95cUxOWU9tMzV4QVFYMzV2ZnYxU1poQjRJUFlTekUtWUFJU0dEZ25keTR1M3hrZThldlVNM2FIeXlYUHlhVVVlNTlOckI4WUFkTWhtQ0U5bUYwS3FVMHM1M0JmS3RPVEhINjFHb210ZzhqTmhpWjNhX0RCYnJwY0hvUkpfMVJSR0xqb1Q5OERTOTRuLUlZVzlMTHlQVDFzVkhuUFJCTHg5dGhn?oc=5)
+
+2026-12-06 <span class="news-indication-tag">spredning</span>
+
+<span class="news-basis">Sammenheng: “spredning” → predikert indikasjon «metastatic neoplasm» (L5)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxOWU9tMzV4QVFYMzV2ZnYxU1poQjRJUFlTekUtWUFJU0dEZ25keTR1M3hrZThldlVNM2FIeXlYUHlhVVVlNTlOckI4WUFkTWhtQ0U5bUYwS3FVMHM1M0JmS3RPVEhINjFHb210ZzhqTmhpWjNhX0RCYnJwY0hvUkpfMVJSR0xqb1Q5OERTOTRuLUlZVzlMTHlQVDFzVkhuUFJCTHg5dGhn?oc=5)
+
+---
+
 ### [Helse, Arbeidsliv | Tone var på jobb i Nordsjøen da datteren fikk kreft igjen](https://news.google.com/rss/articles/CBMinAFBVV95cUxQVEtmTmhpMmpyaVNwS3kzLW1pbkk0NGUwd0R6WFNKMkQwWjhNZ3pzZ1hpYUFMZ3dOV0RhZ3hUMFlRZkFONThyQmx6OS0xS2x1UzFrSTZHdHp0UV9PRFdjZ3JrbGs0VlNLRkN6b0JqSjg4VFRwTGhrNHpWS2RNOXl0YkhEQm8xVTJwRmlNaWJ5TEZxVTQ5SExuM1RLYkg?oc=5)
 
 2026-12-06 <span class="news-indication-tag">kreft</span>
@@ -85,6 +105,46 @@ Kilde: [iHarstad](https://news.google.com/rss/articles/CBMinAFBVV95cUxQVEtmTmhpM
 <span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
 
 Kilde: [Drammens Tidende](https://news.google.com/rss/articles/CBMiogFBVV95cUxQT1FoZERrNnVMdjR6d1ZEVzZVRGQ2d2NDRFRHdFNES181Qi1fY1kxRUh0UG04NEtfdm5jd3VxMFl3dkwydURYNlhIdEQzQ2JXV0xLZ1JZTlYwaVVMRVVfWl92ZnpwSDhpdWlyX3NYdlp4YVBWMjRudE94cVpvUjZINFpSR0hMSFNDX0FCWWdueDRXY0xhbTI4VXMtUEVoVnk1d0E?oc=5)
+
+---
+
+### [Mens en 21 år gammel mann var innlagt på sykehus for ryggsmerter, ble det uventet oppdaget at han hadde en sjelden svulst i tynntarmen.](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPelFBY3JMVzVJT3ZQQWkwWXhMTXpyUFFYbUV0TFM3RVo5c2k0SUFmaUpCakVObndxeXhHd1ZramVDdmExbldQRlJTUDlQRTJwMkpFV2hvVWZvS0lORGlhM3E5cUdZTG1KSk44clltLXg0bFF5OWRXdllEeDNEcmpBOWZ2VWVuYktIdUVkUExmU3JFeHo5aDVNOU51SXh2WkJWd0VPMDc0R3RSaHdjRDJodm1hRU02ZEZK?oc=5)
+
+2026-12-04 <span class="news-indication-tag">svulst</span>
+
+<span class="news-basis">Sammenheng: “svulst” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPelFBY3JMVzVJT3ZQQWkwWXhMTXpyUFFYbUV0TFM3RVo5c2k0SUFmaUpCakVObndxeXhHd1ZramVDdmExbldQRlJTUDlQRTJwMkpFV2hvVWZvS0lORGlhM3E5cUdZTG1KSk44clltLXg0bFF5OWRXdllEeDNEcmpBOWZ2VWVuYktIdUVkUExmU3JFeHo5aDVNOU51SXh2WkJWd0VPMDc0R3RSaHdjRDJodm1hRU02ZEZK?oc=5)
+
+---
+
+### [Etter å ha avføring bare én gang hver tredje dag, avdekket en medisinsk undersøkelse kreft i en alder av 32 år.](https://news.google.com/rss/articles/CBMijgFBVV95cUxONjNTc0trM0FDNHVVbkxiMTJDdnZpOHpJUWRfOGxyWEZ5U1htR2tJeGVDdkFHTmF4ekRVT19QTTJPb3FKOXI4X0Q1UlhZNXQ2SzRzcUU3MjQ3ckRWMFZ2dFpwdEhjQXZhZVFFVzhxeEcxRWloX3pFdVVPLWhjLWhPNVBGQmVPVTY5dWhsdEJB?oc=5)
+
+2026-12-04 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxONjNTc0trM0FDNHVVbkxiMTJDdnZpOHpJUWRfOGxyWEZ5U1htR2tJeGVDdkFHTmF4ekRVT19QTTJPb3FKOXI4X0Q1UlhZNXQ2SzRzcUU3MjQ3ckRWMFZ2dFpwdEhjQXZhZVFFVzhxeEcxRWloX3pFdVVPLWhjLWhPNVBGQmVPVTY5dWhsdEJB?oc=5)
+
+---
+
+### [Mens en ung mann var innlagt på sykehus for ryggsmerter, ble det uventet oppdaget at han hadde en sjelden svulst i tynntarmen.](https://news.google.com/rss/articles/CBMirgFBVV95cUxNYkYyeGxqNTRSenBpdHA5NndlcWZNRGVrM1EyWFBvM2JkLXQtQ0pDeEU4Q3RrT2xpX0hwbGV0ZExBbDBRR3c5Y2Y3YUpCckpPSDhhQW4zT3FId1U5NU9NR3VkeHRiMmJwLVRYVlRQQmxsNEJQblZVS1lHR1YzWGYzRmVpV1R1ZHVETkdMbjhfN1ZDdVhQNjN3R2xvam5NRzRIVGtSWVBtTW04Q0psN3c?oc=5)
+
+2026-12-02 <span class="news-indication-tag">svulst</span>
+
+<span class="news-basis">Sammenheng: “svulst” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxNYkYyeGxqNTRSenBpdHA5NndlcWZNRGVrM1EyWFBvM2JkLXQtQ0pDeEU4Q3RrT2xpX0hwbGV0ZExBbDBRR3c5Y2Y3YUpCckpPSDhhQW4zT3FId1U5NU9NR3VkeHRiMmJwLVRYVlRQQmxsNEJQblZVS1lHR1YzWGYzRmVpV1R1ZHVETkdMbjhfN1ZDdVhQNjN3R2xvam5NRzRIVGtSWVBtTW04Q0psN3c?oc=5)
+
+---
+
+### [Etter å ha levd med en svulst i ni år på grunn av frykt for operasjon, oppdaget kvinnen uventet at hun hadde et svangerskap utenfor livmoren.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZmlBelhWQlEzVUpIR0hGUGxaMU94XzVIejR5M3dSWlFJbURQVEpINUNwOGtpNllnZjNzaGxhTHJaMGRPd2MzQ3RyYkwzNzZQY1haSV9wLTlid2tEMmNyMDVZSmZrU0l5bFpsQ0ozeUEwTk9LMWNNdVdxRTBxUU1YRS1LX3J4enp3RzRIMTdad3Bha2l6blhNTU40Ny1TRGdCR2xGRUc4Vk0?oc=5)
+
+2026-12-02 <span class="news-indication-tag">svulst</span> <span class="news-indication-tag">svangerskap utenfor livmoren</span>
+
+<span class="news-basis">Sammenheng: “svulst” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZmlBelhWQlEzVUpIR0hGUGxaMU94XzVIejR5M3dSWlFJbURQVEpINUNwOGtpNllnZjNzaGxhTHJaMGRPd2MzQ3RyYkwzNzZQY1haSV9wLTlid2tEMmNyMDVZSmZrU0l5bFpsQ0ozeUEwTk9LMWNNdVdxRTBxUU1YRS1LX3J4enp3RzRIMTdad3Bha2l6blhNTU40Ny1TRGdCR2xGRUc4Vk0?oc=5)
 
 ---
 
@@ -135,6 +195,16 @@ Kilde: [Sykepleien](https://news.google.com/rss/articles/CBMif0FVX3lxTE1DU0RNaXk
 <span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
 
 Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ0N4YmxHYXRXeENqVkFqTXlaWXlFMXhKT1RLTDhEWXpEcmYwT1FPSVMybHBhUjI0cFpQbDlMRGhwZWVfWlItMW00SG4xUUxyRzZoVVNvakZmOFlQNDFvT0xhUC12aHV2UWRpekNhY2lSNnVoM3ktenJDZ2R6UzZrQWRFYk9PU2xUcHFMRnNJczZZNlR2RC1ObnFqeS00dkNFYUZBdmdwa2dfbU9vSm05bXFvOWZvdTg?oc=5)
+
+---
+
+### [Uten uvanlige symptomer fikk den 55 år gamle kvinnen uventet diagnosen kreft.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMndWc0NrQXM5SnFXa25wcWllOGJYSlhrV0lfSUR6SnQwQndNcktmMlRzYmRSWEZNMTFGaUlsWDJpeEJOc3pzR2RLVHBBMjQ0SU5ncVNEMlYyLXF4U0ZQaU9ybW1FUmVDNE9JWnVYN002eUV5S1hmeFZONmloeWtvNWFxbGpaRlA5MmdCMEN5ZHhFSFF3eHRBOGkyWVhxNFFPOTlRRFU3Wl8?oc=5)
+
+2026-12-01 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMndWc0NrQXM5SnFXa25wcWllOGJYSlhrV0lfSUR6SnQwQndNcktmMlRzYmRSWEZNMTFGaUlsWDJpeEJOc3pzR2RLVHBBMjQ0SU5ncVNEMlYyLXF4U0ZQaU9ybW1FUmVDNE9JWnVYN002eUV5S1hmeFZONmloeWtvNWFxbGpaRlA5MmdCMEN5ZHhFSFF3eHRBOGkyWVhxNFFPOTlRRFU3Wl8?oc=5)
 
 ---
 

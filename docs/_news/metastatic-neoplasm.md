@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om spredning (metastatic neoplasm)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om spredning (metastatic neoplasm). 4 saker, 2 relaterte legemidler."
+description: "Helsenyheter om spredning (metastatic neoplasm). 6 saker, 2 relaterte legemidler."
 permalink: /news/metastatic-neoplasm/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Nyheter om spredning (metastatic neoplasm)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om spredning (metastatic neoplasm)?">
-<strong>spredning (metastatic neoplasm)</strong> har for tiden <strong>4 nyhetssaker</strong> og 2 relaterte legemidler.
+<strong>spredning (metastatic neoplasm)</strong> har for tiden <strong>6 nyhetssaker</strong> og 2 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,23 @@ Denne siden samler de siste helsenyhetene om «spredning» og viser separat lege
 </ul>
 </div>
 
-## Relaterte nyheter (4)
+## Relaterte nyheter (6)
+
+### [Byens politiske og sosiale organisasjoners emuleringsblokk: Spredning av den patriotiske emuleringsbevegelsen.](https://news.google.com/rss/articles/CBMiswFBVV95cUxNN0xFZlJQTE12ay1qS1M1ZEtMOW9BSmRqMTFQSVQ2elk1cFBJOWo1ZWVqcW9tdW5hbzJCWmIta0J5ckhyY25XcmNTRVhCclAzaUF4a1l5RW5mX21wd2xVWmJuVFA3Q01aUjJ1MzBmVEt5ZUlnUWtKdzQ1U3p0dHY0RzhXOWp1VDRzZmkxNXNZWmt1aGtWOHNTWk1hNlUta0FSVjJCZ3EzdUlGX1JHNDlicERNRQ?oc=5)
+
+2026-12-07
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxNN0xFZlJQTE12ay1qS1M1ZEtMOW9BSmRqMTFQSVQ2elk1cFBJOWo1ZWVqcW9tdW5hbzJCWmIta0J5ckhyY25XcmNTRVhCclAzaUF4a1l5RW5mX21wd2xVWmJuVFA3Q01aUjJ1MzBmVEt5ZUlnUWtKdzQ1U3p0dHY0RzhXOWp1VDRzZmkxNXNZWmt1aGtWOHNTWk1hNlUta0FSVjJCZ3EzdUlGX1JHNDlicERNRQ?oc=5)
+
+---
+
+### [Lokale myndigheter forebygger proaktivt spredning av apekopper i lokalsamfunnet.](https://news.google.com/rss/articles/CBMipgFBVV95cUxOWU9tMzV4QVFYMzV2ZnYxU1poQjRJUFlTekUtWUFJU0dEZ25keTR1M3hrZThldlVNM2FIeXlYUHlhVVVlNTlOckI4WUFkTWhtQ0U5bUYwS3FVMHM1M0JmS3RPVEhINjFHb210ZzhqTmhpWjNhX0RCYnJwY0hvUkpfMVJSR0xqb1Q5OERTOTRuLUlZVzlMTHlQVDFzVkhuUFJCTHg5dGhn?oc=5)
+
+2026-12-06
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxOWU9tMzV4QVFYMzV2ZnYxU1poQjRJUFlTekUtWUFJU0dEZ25keTR1M3hrZThldlVNM2FIeXlYUHlhVVVlNTlOckI4WUFkTWhtQ0U5bUYwS3FVMHM1M0JmS3RPVEhINjFHb210ZzhqTmhpWjNhX0RCYnJwY0hvUkpfMVJSR0xqb1Q5OERTOTRuLUlZVzlMTHlQVDFzVkhuUFJCTHg5dGhn?oc=5)
+
+---
 
 ### [Tidlig identifisering av apekopper kan forhindre spredning i samfunnet.](https://news.google.com/rss/articles/CBMikgFBVV95cUxPSzdKNVY3YndWMmJhVG85Z19zSlVMMk93RWI4NEYydmNSRVdPZzk5RkFtd1ZJbXFjX3FLMm9PUTBBN1BYbDllT2VLdkFDbVl1S2dzcVZXelJDQTk0V2xrbWVRY0dOWUY1QmI5VEpLbTlGV2VZWTlkTzdPTmlncFVvTHU2OTFSNmlxUzZwRHZhSUtTQQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Vandetanib. 10 predikerte indikasjoner."
 permalink: /news/vandetanib/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-08
 ---
 
 # Nyheter om Vandetanib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Vandetanib?">
-<strong>Vandetanib</strong> har for tiden <strong>8 nyhetssaker</strong> og 10 predikerte indikasjoner.
+<strong>Vandetanib</strong> har for tiden <strong>13 nyhetssaker</strong> og 10 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Vandetanib med de sist
 <p><a href="{{ '/drugs/vandetanib/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (8)
+## Relaterte nyheter (13)
 
 ### [En ung mann i Hanoi oppdager at han har kreft fra en rødlilla flekk på fingeren.](https://news.google.com/rss/articles/CBMilAFBVV95cUxPZFA2STJ6eF9fOGRsMkJBWkUyclBjVHlzWFdKVVJLbTljaVg3MVk2bnJjSGRqbEFMMVdCZkJoU1lJcDNJczMxdEtSbXV4WktBMmFaZVN6aUlyVm85bFdpUWlSdUxsWHg3ZzF3VjhEWHZvdmkxTjJQV0U2eXZHTVdOQm5HMldZQk5PcEQ0NnBhM3RyM3cy?oc=5)
 
@@ -94,6 +94,46 @@ Kilde: [Drammens Tidende](https://news.google.com/rss/articles/CBMiogFBVV95cUxQT
 
 ---
 
+### [Mens en 21 år gammel mann var innlagt på sykehus for ryggsmerter, ble det uventet oppdaget at han hadde en sjelden svulst i tynntarmen.](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPelFBY3JMVzVJT3ZQQWkwWXhMTXpyUFFYbUV0TFM3RVo5c2k0SUFmaUpCakVObndxeXhHd1ZramVDdmExbldQRlJTUDlQRTJwMkpFV2hvVWZvS0lORGlhM3E5cUdZTG1KSk44clltLXg0bFF5OWRXdllEeDNEcmpBOWZ2VWVuYktIdUVkUExmU3JFeHo5aDVNOU51SXh2WkJWd0VPMDc0R3RSaHdjRDJodm1hRU02ZEZK?oc=5)
+
+2026-12-04 <span class="news-indication-tag">svulst</span>
+
+<span class="news-basis">Sammenheng: “svulst” → predikert indikasjon «nyrecellekarsinom (renal cell carcinoma (disease))» (L3)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPelFBY3JMVzVJT3ZQQWkwWXhMTXpyUFFYbUV0TFM3RVo5c2k0SUFmaUpCakVObndxeXhHd1ZramVDdmExbldQRlJTUDlQRTJwMkpFV2hvVWZvS0lORGlhM3E5cUdZTG1KSk44clltLXg0bFF5OWRXdllEeDNEcmpBOWZ2VWVuYktIdUVkUExmU3JFeHo5aDVNOU51SXh2WkJWd0VPMDc0R3RSaHdjRDJodm1hRU02ZEZK?oc=5)
+
+---
+
+### [Etter å ha avføring bare én gang hver tredje dag, avdekket en medisinsk undersøkelse kreft i en alder av 32 år.](https://news.google.com/rss/articles/CBMijgFBVV95cUxONjNTc0trM0FDNHVVbkxiMTJDdnZpOHpJUWRfOGxyWEZ5U1htR2tJeGVDdkFHTmF4ekRVT19QTTJPb3FKOXI4X0Q1UlhZNXQ2SzRzcUU3MjQ3ckRWMFZ2dFpwdEhjQXZhZVFFVzhxeEcxRWloX3pFdVVPLWhjLWhPNVBGQmVPVTY5dWhsdEJB?oc=5)
+
+2026-12-04 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «nyrecellekarsinom (renal cell carcinoma (disease))» (L3)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxONjNTc0trM0FDNHVVbkxiMTJDdnZpOHpJUWRfOGxyWEZ5U1htR2tJeGVDdkFHTmF4ekRVT19QTTJPb3FKOXI4X0Q1UlhZNXQ2SzRzcUU3MjQ3ckRWMFZ2dFpwdEhjQXZhZVFFVzhxeEcxRWloX3pFdVVPLWhjLWhPNVBGQmVPVTY5dWhsdEJB?oc=5)
+
+---
+
+### [Mens en ung mann var innlagt på sykehus for ryggsmerter, ble det uventet oppdaget at han hadde en sjelden svulst i tynntarmen.](https://news.google.com/rss/articles/CBMirgFBVV95cUxNYkYyeGxqNTRSenBpdHA5NndlcWZNRGVrM1EyWFBvM2JkLXQtQ0pDeEU4Q3RrT2xpX0hwbGV0ZExBbDBRR3c5Y2Y3YUpCckpPSDhhQW4zT3FId1U5NU9NR3VkeHRiMmJwLVRYVlRQQmxsNEJQblZVS1lHR1YzWGYzRmVpV1R1ZHVETkdMbjhfN1ZDdVhQNjN3R2xvam5NRzRIVGtSWVBtTW04Q0psN3c?oc=5)
+
+2026-12-02 <span class="news-indication-tag">svulst</span>
+
+<span class="news-basis">Sammenheng: “svulst” → predikert indikasjon «nyrecellekarsinom (renal cell carcinoma (disease))» (L3)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxNYkYyeGxqNTRSenBpdHA5NndlcWZNRGVrM1EyWFBvM2JkLXQtQ0pDeEU4Q3RrT2xpX0hwbGV0ZExBbDBRR3c5Y2Y3YUpCckpPSDhhQW4zT3FId1U5NU9NR3VkeHRiMmJwLVRYVlRQQmxsNEJQblZVS1lHR1YzWGYzRmVpV1R1ZHVETkdMbjhfN1ZDdVhQNjN3R2xvam5NRzRIVGtSWVBtTW04Q0psN3c?oc=5)
+
+---
+
+### [Etter å ha levd med en svulst i ni år på grunn av frykt for operasjon, oppdaget kvinnen uventet at hun hadde et svangerskap utenfor livmoren.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZmlBelhWQlEzVUpIR0hGUGxaMU94XzVIejR5M3dSWlFJbURQVEpINUNwOGtpNllnZjNzaGxhTHJaMGRPd2MzQ3RyYkwzNzZQY1haSV9wLTlid2tEMmNyMDVZSmZrU0l5bFpsQ0ozeUEwTk9LMWNNdVdxRTBxUU1YRS1LX3J4enp3RzRIMTdad3Bha2l6blhNTU40Ny1TRGdCR2xGRUc4Vk0?oc=5)
+
+2026-12-02 <span class="news-indication-tag">svulst</span> <span class="news-indication-tag">svangerskap utenfor livmoren</span>
+
+<span class="news-basis">Sammenheng: “svulst” → predikert indikasjon «nyrecellekarsinom (renal cell carcinoma (disease))» (L3)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZmlBelhWQlEzVUpIR0hGUGxaMU94XzVIejR5M3dSWlFJbURQVEpINUNwOGtpNllnZjNzaGxhTHJaMGRPd2MzQ3RyYkwzNzZQY1haSV9wLTlid2tEMmNyMDVZSmZrU0l5bFpsQ0ozeUEwTk9LMWNNdVdxRTBxUU1YRS1LX3J4enp3RzRIMTdad3Bha2l6blhNTU40Ny1TRGdCR2xGRUc4Vk0?oc=5)
+
+---
+
 ### [En 66 år gammel mann oppdaget at han hadde metastatisk kreft i bukspyttkjertelen basert på to symptomer mange vietnamesere overser.](https://news.google.com/rss/articles/CBMirAFBVV95cUxNSU9QUE0zMFFvam1pbnVpNWZiR1JLMmVsSG5jRUY4M09fMFZneGhuaVduXzhlQXBsWnBmdVVGU0VRRnNCbjZGYlNlQlBkWHNqRktlblhPQlB3TkZUbTd4bVd6d0NoVWpGUVNQeGphdDhYMXhhMXUtUDdRWGMweG5Bb2xEUU43NEsxaDZmcExMdHBaZXduUXY0Zm1pRXdTNnV5SUFSS2RrQWxJQzhF?oc=5)
 
 2026-12-02 <span class="news-indication-tag">kreft</span> <span class="news-indication-tag">metastatisk kreft</span>
@@ -111,6 +151,16 @@ Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxNSU9QUE0
 <span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «nyrecellekarsinom (renal cell carcinoma (disease))» (L3)</span>
 
 Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ0N4YmxHYXRXeENqVkFqTXlaWXlFMXhKT1RLTDhEWXpEcmYwT1FPSVMybHBhUjI0cFpQbDlMRGhwZWVfWlItMW00SG4xUUxyRzZoVVNvakZmOFlQNDFvT0xhUC12aHV2UWRpekNhY2lSNnVoM3ktenJDZ2R6UzZrQWRFYk9PU2xUcHFMRnNJczZZNlR2RC1ObnFqeS00dkNFYUZBdmdwa2dfbU9vSm05bXFvOWZvdTg?oc=5)
+
+---
+
+### [Uten uvanlige symptomer fikk den 55 år gamle kvinnen uventet diagnosen kreft.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMndWc0NrQXM5SnFXa25wcWllOGJYSlhrV0lfSUR6SnQwQndNcktmMlRzYmRSWEZNMTFGaUlsWDJpeEJOc3pzR2RLVHBBMjQ0SU5ncVNEMlYyLXF4U0ZQaU9ybW1FUmVDNE9JWnVYN002eUV5S1hmeFZONmloeWtvNWFxbGpaRlA5MmdCMEN5ZHhFSFF3eHRBOGkyWVhxNFFPOTlRRFU3Wl8?oc=5)
+
+2026-12-01 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «nyrecellekarsinom (renal cell carcinoma (disease))» (L3)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMndWc0NrQXM5SnFXa25wcWllOGJYSlhrV0lfSUR6SnQwQndNcktmMlRzYmRSWEZNMTFGaUlsWDJpeEJOc3pzR2RLVHBBMjQ0SU5ncVNEMlYyLXF4U0ZQaU9ybW1FUmVDNE9JWnVYN002eUV5S1hmeFZONmloeWtvNWFxbGpaRlA5MmdCMEN5ZHhFSFF3eHRBOGkyWVhxNFFPOTlRRFU3Wl8?oc=5)
 
 ---
 
