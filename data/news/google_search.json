@@ -1,8 +1,23 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-08T02:55:22.595624+00:00",
-  "count": 37,
+  "fetched_at": "2026-12-08T13:41:13.355757+00:00",
+  "count": 45,
   "queries": [
+    "pulmonalklaffesykdom",
+    "pulsåreutvidelse i hjernen",
+    "pyruvatkinasemangel",
+    "rastløse bein",
+    "relapsing-remitting MS",
+    "renal osteodystrofi",
+    "rennende øyne",
+    "restless legs",
+    "retinitt",
+    "rhesusimmunisering",
+    "rhesussykdom",
+    "rhinitt",
+    "ringorm",
+    "salmonella",
+    "salmonellainfeksjon",
     "salmonellose",
     "schizofreni",
     "schizoid personlighetsforstyrrelse",
@@ -47,25 +62,179 @@
     "svangerskapsforgiftning",
     "svulst",
     "syklisk nøytropeni",
-    "synsnervebetennelse",
-    "sår i spiserøret",
-    "tarmobstruksjon",
-    "tarmslyng",
-    "telogent effluvium",
-    "tendinitt",
-    "testotoksikose",
-    "tett nese",
-    "thoracic outlet syndrom",
-    "thyreoglossuscyste",
-    "tiamin-responsivt dysfunksjonssyndrom",
-    "tolvfingertarmsår",
-    "torgskrekk",
-    "trakealstenose",
-    "trange kransårer",
-    "trangvinkelglaukom"
+    "synsnervebetennelse"
   ],
-  "failed": 1,
+  "failed": 2,
   "news": [
+    {
+      "id": "3e8177a6917b",
+      "title": "3000 søvnspesialister samlet til spennende samling - Oslo universitetssykehus",
+      "published": "2026-12-08T10:21:32+00:00",
+      "summary": "3000 søvnspesialister samlet til spennende samling&nbsp;&nbsp;Oslo universitetssykehus",
+      "sources": [
+        {
+          "name": "Oslo universitetssykehus",
+          "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPZ21fbllKWExya2FqaE9XYVdrSkNNRWM0WU94VEpqZmVmMzFjTlYwSGlnUEdDU1o0akhMdy1kZTc5TTMxZU85SHF1eXg0NHpKdUljUF9NSFZnUUl2TXFrOXdUWkZQcjloUGNrblhxZ2x4SUVfSGlnaWM4c2YzUDk5Ykt0TG5DcXY3MFVnUTNVbzVha01JRERiVV9lY2FfbmNocWIzUi1DWExkRFZjSnhqSTN3bTZDTkpCX0lkaXJac29WZFBkakhrMDhCS1o1cC12THNJcUpONlp6ZGRRNnUwNWRVZ3laWWxzUkMtLTlfX3A3b1pVTFoxbUktN1UtY0k4R0x4NVhhYzhsTDZQaWFtVWE3UG8tMTJxS2hz?oc=5"
+        }
+      ],
+      "query": "rastløse bein"
+    },
+    {
+      "id": "1ca6d8a29a82",
+      "title": "Fot- & benmassasje best i test 2026: testvinnerne - testix.no",
+      "published": "2026-12-03T08:00:00+00:00",
+      "summary": "Fot- & benmassasje best i test 2026: testvinnerne&nbsp;&nbsp;testix.no",
+      "sources": [
+        {
+          "name": "testix.no",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5xdTJfNjVkdk1HTDBYaWk2QXBqUGVIbERHNm9EWWpRYTJ4ZFpKY1RfTGlmX3FobmhCaG1DbjQ3WktkLWlianhVU0hHb21OTUdranh3?oc=5"
+        }
+      ],
+      "query": "rastløse bein"
+    },
+    {
+      "id": "8e4b0300d6af",
+      "title": "Å redusere immunitetsgapet forhindrer risikoen for at meslingutbrudd kommer tilbake. - Vietnam.vn",
+      "published": "2026-12-07T17:24:32+00:00",
+      "summary": "Å redusere immunitetsgapet forhindrer risikoen for at meslingutbrudd kommer tilbake.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaGg4VndXeXhveDZINmpEXzB4bjROZTV1ajZ1LWtpY3BfUFk3V0syNnVNNU9TaG9iTFppckpoVWQ5N1pXMGF6YmlsWGtOT1FaQVdMdTJXUThxWDJDOG9MdXRCRVFlanIwRFN1Q1hDdHhhVXZTMnd3TUxHcV8zdVJCZ3RoNHpxVjcyRU5oc01MVWVlMnRpTHc?oc=5"
+        }
+      ],
+      "query": "rennende øyne"
+    },
+    {
+      "id": "a0936701377b",
+      "title": "Sởi quay trở lại: Vì sao cần duy trì miễn dịch cộng đồng? - Vietnam.vn",
+      "published": "2026-12-05T17:19:19+00:00",
+      "summary": "Sởi quay trở lại: Vì sao cần duy trì miễn dịch cộng đồng?&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQnRJcGxBVWRmR0FGNVREX0Fiems1Y0RkVFVmZzBVN2hLMW9veldEd25HNmVRUTItYmllS3VUVW9pc1FiRXhVeHRpVUFLWDJmOWZVbHB0VTdsNWhQWlRZcHB3ZmtvSjl4b2lVa2Qya0ZiajdnUTNJRkhFNXdncFNISkFxaGl6dnZr?oc=5"
+        }
+      ],
+      "query": "rennende øyne"
+    },
+    {
+      "id": "063288b99378",
+      "title": "Dobermann-virus skal kartlegges: Uvisst om andre raser kan smittes - folkebladet.no",
+      "published": "2026-12-03T13:23:28+00:00",
+      "summary": "Dobermann-virus skal kartlegges: Uvisst om andre raser kan smittes&nbsp;&nbsp;folkebladet.no",
+      "sources": [
+        {
+          "name": "folkebladet.no",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVWIyN3VETTFmODRsRko3azN2M19hNmc5cG9KUDBWdGE4Y3FOQXZ5TnpzQTI5Ukg1SXRVVVA0ZzlweDRIa0ExSjh2bHdTZTlpMjV6T1pjbkdCWS12WTVBSmdhd0wtZjMxTmhyaG1uYmYwalEyWjQ4TVZSZ0FndjdKR1NkSnhsUkdxbmU5QnR5WGtmeF83Wk50cnFQSjhxcnpXV1pQa0ptU19UbGpDMUZmUVo1cER4QQ?oc=5"
+        }
+      ],
+      "query": "rennende øyne"
+    },
+    {
+      "id": "8562837f3e27",
+      "title": "Disse symptomene kan være fugleinfluensa - Nationen",
+      "published": "2026-12-03T12:46:32+00:00",
+      "summary": "Disse symptomene kan være fugleinfluensa&nbsp;&nbsp;Nationen",
+      "sources": [
+        {
+          "name": "Nationen",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNX0NRaU5uUnB1cHpLcjQxUjROU3V0VVhSZkg0bzBYY2FRcURURkV5dUg4YUtHSjFSOHZlb1JLVFlnMnN2ZGptWmwwR3lpaHVUNm5ONzljZmhxRW5zSi1ZaE9xMFdYNUliMHRxU3dGUmQ4SmNXb1liWEZYZ2Vaem8yZVlMRW1XZw?oc=5"
+        }
+      ],
+      "query": "rennende øyne"
+    },
+    {
+      "id": "614be142a708",
+      "title": "Nytt tilfelle av fugleinfluensa i Klepp: Må avlive 7.500 fugler - Jærbladet",
+      "published": "2026-12-03T08:34:31+00:00",
+      "summary": "Nytt tilfelle av fugleinfluensa i Klepp: Må avlive 7.500 fugler&nbsp;&nbsp;Jærbladet",
+      "sources": [
+        {
+          "name": "Jærbladet",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE01VVIzb0hfcUpyT29JZjAyNURfSUQwTmZvVjEwMGtGMTExLVFGMFRJbldCMUlQbFF2Q0lRMTE0VWxadkF0UVRIS3JtaU9UdnZrM1Jld2EyOHpFUHllZFhvRl9Nc3JHOExWbEZRdHE3cHA2MkhiaG9ITURwYkVCZw?oc=5"
+        }
+      ],
+      "query": "rennende øyne"
+    },
+    {
+      "id": "0d21d284259c",
+      "title": "Tidlige tegn på fugleinfluensa er ikke alltid økt dødelighet - NTB Kommunikasjon",
+      "published": "2026-12-02T16:58:51+00:00",
+      "summary": "Tidlige tegn på fugleinfluensa er ikke alltid økt dødelighet&nbsp;&nbsp;NTB Kommunikasjon",
+      "sources": [
+        {
+          "name": "NTB Kommunikasjon",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNEUtUjB3S3hpMFVCUzBubVJ4ekFQMW10NjRBLWcySEFmYjA1UlcwSTd2LUY3ZWpLbzZxNFlFT3drRm52UUNyaVF0SU1ZM2dqbGg4SFBVR3oybVRGNXRja2xQQWlPNHFndkFHMjg2S2VsUWRzbW03ZHdsdWNCSk1uZGdmeUpiS2Z3T0FwMlhVbEZPWWJMbGhMUUZGRTNlLWxLdHFxYVV2MnA3Y0xBd2hsNm81Y0d4ODA5VWx1Z0htWmo0R2hGaE5NalJneUtuYVFDX3lKLXM3ckM?oc=5"
+        }
+      ],
+      "query": "rennende øyne"
+    },
+    {
+      "id": "9dfbf8ce0589",
+      "title": "Ta proaktive tiltak for å forhindre sykdom i dager med luftforurensning. - Vietnam.vn",
+      "published": "2026-12-05T06:09:28+00:00",
+      "summary": "Ta proaktive tiltak for å forhindre sykdom i dager med luftforurensning.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOMjFYa29wcVNJMW40dXpaTkZTXzVOdkt1aTJmT29pN0hjTXNxWmNfYWVnT1M0NVRDR2pRVUpJajZaX1NpU2JLbGxFMXJSUS1jSnhZM0dfUDJDZUszbHJNNDdHVGE1TG56NkdWekI4Y1JBVjlBQkJZNnpKd3V4TGVuU3RYdk50NlE?oc=5"
+        }
+      ],
+      "query": "rhinitt"
+    },
+    {
+      "id": "f6d2c6fae151",
+      "title": "Nasjonalt tilsynsprogram for produksjon av skjell og andre bløtdyr – prøver analysert i 2025 for kjemiske forurensende stoffer og mikroorganismer - Havforskningsinstituttet",
+      "published": "2026-12-08T07:36:59+00:00",
+      "summary": "Nasjonalt tilsynsprogram for produksjon av skjell og andre bløtdyr – prøver analysert i 2025 for kjemiske forurensende stoffer og mikroorganismer&nbsp;&nbsp;Havforskningsinstituttet",
+      "sources": [
+        {
+          "name": "Havforskningsinstituttet",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB6d1p5LWZLWlJDWEdsUzU2MERnOXhxU2R2X3BOVWI5cjR5eU1PRXJnQXVlSjFLSGFScW1nbkR1aDI3cU9zeVFJRWhqWmgyZ0VOY3d3SVBLSDhJUEVERDVwQ190ZHhUenRESExIOVRhRTFfdnNsWk9lNQ?oc=5"
+        }
+      ],
+      "query": "salmonella"
+    },
+    {
+      "id": "0531e8671bdd",
+      "title": "Brann­vesenet har rykket til barne­skole: – Elev har satt fast fingeren - adressa.no",
+      "published": "2026-12-03T10:17:07+00:00",
+      "summary": "Brann­vesenet har rykket til barne­skole: – Elev har satt fast fingeren&nbsp;&nbsp;adressa.no",
+      "sources": [
+        {
+          "name": "adressa.no",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRXRuTG5yWFc3RURyTWdvOHpuYVJZME5aVVNhT2pQd0Fwd2hTcTVEaHFxVzh3ZndTcWhsU3M3R0lDQjRGLXhtb0pYbjBmTmc1QUEtR3Q4b0szUmdyR3A5cGpjazlxZnAyaS16dmF5WnNHWU82cDVsbWZrV2ZnUUdCekQ5aUdtMFhFOEZmWTFLRENudXczWUwxZ2ZDSHV4SnhYV19rSGFLUmdNNll2UkMw?oc=5"
+        }
+      ],
+      "query": "salmonella"
+    },
+    {
+      "id": "b2198d257854",
+      "title": "Tilbakekaller svensk kjøttdeig etter salmonella­funn - adressa.no",
+      "published": "2026-12-01T21:03:50+00:00",
+      "summary": "Tilbakekaller svensk kjøttdeig etter salmonella­funn&nbsp;&nbsp;adressa.no",
+      "sources": [
+        {
+          "name": "adressa.no",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLWhjSEFhOHJZNzBDQnJnX2JEVzJRYVpzS3FhUE1vNDV1VkhpT1dNeHR2SWdqZFpHV04wN0VFQXVjdVFkRzVYbFhPNHZlWEdYTE1RWWxBZ1lXVmlIXzJHZVpucE5pa0VwdVNUNnZMNnJGdlp5QTQ1dnh5MVpvOENVak0yLVQ4TUNsQjlkVDJadzY2T1di?oc=5"
+        }
+      ],
+      "query": "salmonella"
+    },
+    {
+      "id": "ae5f37cddbe3",
+      "title": "Tilbakekaller produkt etter funn av salmonella - bladet.no",
+      "published": "2026-12-01T18:34:47+00:00",
+      "summary": "Tilbakekaller produkt etter funn av salmonella&nbsp;&nbsp;bladet.no",
+      "sources": [
+        {
+          "name": "bladet.no",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQc3hxdFZJTXZiYVA3YzlWZTA2QjNVWElIVjkxdXA4Q3pJUi1LLWxzRUJ0MVpyZEw5X2xRQWhOQ0NFMnpyY2VWQWZnT2lLT0N3a0dFcXNqMEpjTnRlRUdJVThDend2V2lJNDdwSUtqUTF4SXV5LW1uSWhkZUt3WnhlR3NCMnVIM1lyb2dBZUg1TDBsYmh0MW9adW1GSURnZ3hjZ3c4?oc=5"
+        }
+      ],
+      "query": "salmonella"
+    },
     {
       "id": "6eb5ca7b2c4d",
       "title": "Mange med schizofreni dør av hjertesykdom ingen vet de har - Gemini.no",
@@ -80,10 +249,62 @@
       "query": "schizofreni"
     },
     {
-      "id": "284693565c20",
-      "title": "Skrekkskade for Bundesliga-profil - Nettavisen",
+      "id": "3f3006465be4",
+      "title": "Trivelig julekonsert - driva.no",
+      "published": "2026-12-08T10:45:00+00:00",
+      "summary": "Trivelig julekonsert&nbsp;&nbsp;driva.no",
+      "sources": [
+        {
+          "name": "driva.no",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5mSjNHNnF5Q3VXRzF0WHdGRnhKc3RCV0dWUzRrZVFqcXprMGFqSzEyRjc0dWwzOXYyN0wtVk9IeUtZeDhmMVBtUExkak9MX1pBNnc5Sk1KcmV1a2FIMVJTRnB4OXJRUEpw?oc=5"
+        }
+      ],
+      "query": "slag"
+    },
+    {
+      "id": "672551b624ed",
+      "title": "Unike grotter i Trysil kartlagt – de eneste av sitt slag i Sør-Norge! - Statsforvalteren.no",
+      "published": "2026-12-08T08:27:01+00:00",
+      "summary": "Unike grotter i Trysil kartlagt – de eneste av sitt slag i Sør-Norge!&nbsp;&nbsp;Statsforvalteren.no",
+      "sources": [
+        {
+          "name": "Statsforvalteren.no",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWWdHOERmaTlKbzh2eElwbHl2ZVlnLUNCLXVJdVRQZGtCOGJiZ2U3cktHZk9ybVYtelBWVG4tWXFyOGwwYmpYMTNVN3pIUVhibjFzWEwyQ2hGWEt6U1ZzelFQYV9ndzZHbVVTVEhlNmlVaGhMOHJNRElJUlowV3RlamhkYzAzV09DYk5lRQ?oc=5"
+        }
+      ],
+      "query": "slag"
+    },
+    {
+      "id": "ea11a94c2d8b",
+      "title": "12 altaværinger vil erstatte Ida - altaposten.no",
+      "published": "2026-12-08T06:30:00+00:00",
+      "summary": "12 altaværinger vil erstatte Ida&nbsp;&nbsp;altaposten.no",
+      "sources": [
+        {
+          "name": "altaposten.no",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeVdYX3U2enRTOUNuNmM0TDlUM1RoVS0xZWU2WVNNUjJFT21naTFzRjNvcUpFSExWaEFnUWV1QXU5TDZYY2pQeVBSZFFEckFTcDdxeGFJXzcwalhMbDlIX3FUZlZYS3hBV3F6T3VxLXNacWZvZzJpT3o2TUdwankxbnJR?oc=5"
+        }
+      ],
+      "query": "slag"
+    },
+    {
+      "id": "c21c21bc12d5",
+      "title": "Biljard: Vietnamesisk spiller overrasker med en rekke imponerende slag på åpningsdagen av VM i Egypt. - Vietnam.vn",
+      "published": "2026-12-08T02:29:30+00:00",
+      "summary": "Biljard: Vietnamesisk spiller overrasker med en rekke imponerende slag på åpningsdagen av VM i Egypt.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOUowZkIzYlJWMmV2dWV0RWVaMC14UmxJcDdTQXlvaHlIZzdrQ0hWSHgyQkRSbFhFTmxfQklob0VsNHg2OXNudVVCaUhaOVlEN21WdzA0TkFia2FRQzNwek9Ic2VBcXZFTW01OTZuZnpYdXJiUV9TU0tGV0pMcHBkNl9adTlKN1ZuWUZpMFlnVDE5ZmYzeW4ySUsyN3ZHQ19sRl9XQlVaV2hlUQ?oc=5"
+        }
+      ],
+      "query": "slag"
+    },
+    {
+      "id": "74512eba500c",
+      "title": "Skrekkskade for Bundesliga-profil mot Bayern München - Nettavisen",
       "published": "2026-12-07T23:28:50+00:00",
-      "summary": "Skrekkskade for Bundesliga-profil&nbsp;&nbsp;Nettavisen",
+      "summary": "Skrekkskade for Bundesliga-profil mot Bayern München&nbsp;&nbsp;Nettavisen",
       "sources": [
         {
           "name": "Nettavisen",
@@ -158,95 +379,17 @@
       "query": "slag"
     },
     {
-      "id": "ffcec0837148",
-      "title": "Tiger Woods endte sist i comebacket - Nettavisen",
-      "published": "2026-12-07T09:31:13+00:00",
-      "summary": "Tiger Woods endte sist i comebacket&nbsp;&nbsp;Nettavisen",
+      "id": "c836d9601ce3",
+      "title": "(+) Vil fjerne noen treslag: – Hensynet til naturverdiene i naturreservatet bør veie tyngst - Fjell-Ljom",
+      "published": "2026-12-08T03:38:00+00:00",
+      "summary": "(+) Vil fjerne noen treslag: – Hensynet til naturverdiene i naturreservatet bør veie tyngst&nbsp;&nbsp;Fjell-Ljom",
       "sources": [
         {
-          "name": "Nettavisen",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQam84dkJoVEQ4TXdkeFJsX1ZlblJ2QXNtX3ZsZ0pibkJtMHFvRzdycGw0NkZabVh1Y3dpUDRibjZrcGxVWDVLVVRjbTQ1aENGb2JONjVRc2Ewbl9yMld0T3lDQmNySlhfRzZmeDR1UUkxQllPaFUtNHNRTzFaaDhhTlltX2V3WFlpbTRkUXZxNGM2c2FQUEF5NWQ1QWVsRFFsMU51YjM1Y1R0Zl9sY0FKT2h3M0VtZjRMb1E?oc=5"
+          "name": "Fjell-Ljom",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORjF0MlBqNVh3TFZBd0F1bl9IR09FRllMcFM4YU14WTZURUY0Q0M3aVdYQ0xvbURpdHhIemJGQUZsVHE5ZXZiR1k0SWhnbEk2bWVKV1JNOEZ3cFVFZ1hETndpZlhwY0drZ2R1TlJQVkxXOVA4UV9pcmpaY3BRWjF2aGNFSFRSbE9ZOVUyUTdJTUJoX3RSb05XTVhGZnZVWXRrX3YxbjBRbW5oNlpDSnkxS0lOYzdYdXFp?oc=5"
         }
       ],
-      "query": "slag"
-    },
-    {
-      "id": "91bc24c9b5c4",
-      "title": "Scottie Scheffler vinner Hero World Challenge for tredje gang. - Vietnam.vn",
-      "published": "2026-12-07T09:20:24+00:00",
-      "summary": "Scottie Scheffler vinner Hero World Challenge for tredje gang.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNDZBd2RRNklELVVobVV2MW04bW9lRnAxekpGUzQzcFZVTGVPV0pCdTRZOVNwcmJaUFBtcjNOWWxWaDJpMFRCSFBRZ0QyZnJmX0tIeDBHcVdzc056Wm95M3EwWVdFcEs4emtrZmw4U2cwTHU0eGxnM3dkaWN6OThYem9DZjROT3JwV253?oc=5"
-        }
-      ],
-      "query": "slag"
-    },
-    {
-      "id": "46d6a2997ccb",
-      "title": "Woods fullførte comebacket – Scheffler vant Hero World Challenge - Golferen.no",
-      "published": "2026-12-07T07:24:00+00:00",
-      "summary": "Woods fullførte comebacket – Scheffler vant Hero World Challenge&nbsp;&nbsp;Golferen.no",
-      "sources": [
-        {
-          "name": "Golferen.no",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOa1Q2NUJKVllnNFg4a0xzMDFyNEprazJkRExDY2tINnZ6QWtjVlEwcWx2OGR6aUdoakNZRE1hbVRPOEVHYk52ZFpTdEpfYTlXamotbmtCYWRtNXhVdDlxMC1qUHVUYTRraTNvd2dYX0lNMkwzSUV3bEdiUVhhRUF3NmFsMkkwanVVZjJR?oc=5"
-        }
-      ],
-      "query": "slag"
-    },
-    {
-      "id": "aade396662d5",
-      "title": "Franklin slår seg sammen med «dronningen» av pickleball, Anna Leigh Waters, for å utvikle en ny generasjon racketer. - Vietnam.vn",
-      "published": "2026-12-07T07:01:07+00:00",
-      "summary": "Franklin slår seg sammen med «dronningen» av pickleball, Anna Leigh Waters, for å utvikle en ny generasjon racketer.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNb2doSHdIeXBjeHQzN1FCZ1pJYngxZnZqUGJLb0Y1TURQRUhvNk1jcEdvMVl0Q3M0c2tmcGpfY2lvXzRsMTBQTF94bE5BdW9ENUVMX2xLTEN1emZ5dWRoZWN4NE1RY0NqRmMzNDQ5TUJfZ010Y21CMHdQZUFSeFhKcjNJLVppSU9GVFhWU0R5cUREaS02X0R1NEpPMW5sLU42MFZBMWZhMkg?oc=5"
-        }
-      ],
-      "query": "slag"
-    },
-    {
-      "id": "1d01f397adcc",
-      "title": "Kinesiskutviklet kreftlegemiddel slo Keytruda i stor lungekreftstudie - Medwatch.no",
-      "published": "2026-12-01T11:31:29+00:00",
-      "summary": "Kinesiskutviklet kreftlegemiddel slo Keytruda i stor lungekreftstudie&nbsp;&nbsp;Medwatch.no",
-      "sources": [
-        {
-          "name": "Medwatch.no",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ZZ3JDZUxUb1k3OXlBMkpEVnY2MmVFLXh4UnI5U0xHb01CTUtNX1hnMmd3VWlsMTIxUV8tMzE1aHVSc2RWWjk5RGo0TDc2N0doYTU2MHUzejF3ZGZXeExxeXVnNEdtSEFobmNYRHV3eC1adFE?oc=5"
-        }
-      ],
-      "query": "småcellet lungekreft"
-    },
-    {
-      "id": "2b62714cf58a",
-      "title": "Eline Aas vil prøve ut en ny metode for klinikerinnspill i DMP og Helsedirektoratet - HealthTalk",
-      "published": "2026-12-01T07:40:35+00:00",
-      "summary": "Eline Aas vil prøve ut en ny metode for klinikerinnspill i DMP og Helsedirektoratet&nbsp;&nbsp;HealthTalk",
-      "sources": [
-        {
-          "name": "HealthTalk",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNC1reTdTSHdaU2lHYnp2R29oNEFJeFU2akRxdlM5U2l4Y2s1eHVxQWxrSkVrUmpUN2pDak1FV1NjTkhzVFdBckFRUk5ZVm5GMkxQUG1UQ2R4STYyUWJOdDlrVDRENjZkMm1Zb2l1RS1KWHpLXy15NFlOMzdIQ0twX2F3NmdMd1V5VlliU1dFb3ZnLVA4RGJYby13LWZDZjRYWlM3ZDlFLXpuQWpiWFFud0hjUXlGYzdvalFqNjB1M3ZoLXpqQWhUakhjZUJ5QXFZWGc?oc=5"
-        }
-      ],
-      "query": "småcellet lungekreft"
-    },
-    {
-      "id": "5161fba49c44",
-      "title": "Spedalskhet har ikke «forsvunnet» helt og forveksles lett med dermatitt. - Vietnam.vn",
-      "published": "2026-12-03T09:43:15+00:00",
-      "summary": "Spedalskhet har ikke «forsvunnet» helt og forveksles lett med dermatitt.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOLUNsVGZlYlRFM1otSnJTSy1UdTRjMDJwblp2WTR2NVpqd3VIQnNMaGxtV2JadUZCcFNuTVNITHFTeDlvbTBpVFJaMm9uM2hLTWtwSFlvSXVZUkkyM01jVFVNT0tuZ2VaYWV0UVJyaDl3TEkzMVNXdDdubWVQMWF5SjJ4R2p0aDg?oc=5"
-        }
-      ],
-      "query": "spedalskhet"
+      "query": "spredning"
     },
     {
       "id": "ef2a4a874c84",
@@ -353,19 +496,6 @@
       "query": "spredning"
     },
     {
-      "id": "b0f0b87cfaa1",
-      "title": "Mann forsøkte å tenne på busker i Haugesund - Radio Haugaland",
-      "published": "2026-12-06T20:20:58+00:00",
-      "summary": "Mann forsøkte å tenne på busker i Haugesund&nbsp;&nbsp;Radio Haugaland",
-      "sources": [
-        {
-          "name": "Radio Haugaland",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE05a1Y0eEczS3dydG90UjZpbGFkaFVqSlZzSG0xLThhZ2ZaYmRiRVZBNHNKOUx6eHM4NExRUy1wbXhGaWZSVzhQRnB6bzZXWWxkM0NDdUVyX0tVNko1Rmp4TDhidE40b0d3Y2t2NzV4UQ?oc=5"
-        }
-      ],
-      "query": "spredning"
-    },
-    {
       "id": "97cc8c5b6ca2",
       "title": "Ikke alt rundt Unis er helt som det burde være - Svalbardposten",
       "published": "2026-12-06T13:00:00+00:00",
@@ -392,19 +522,6 @@
       "query": "stiff person syndrom"
     },
     {
-      "id": "3040cfd580a7",
-      "title": "KP julekalender, Portrett | Først måtte legene redde Hanne – så kjempet 965 gram tunge Thomas for livet - Kronstadposten",
-      "published": "2026-12-06T03:00:00+00:00",
-      "summary": "KP julekalender, Portrett | Først måtte legene redde Hanne – så kjempet 965 gram tunge Thomas for livet&nbsp;&nbsp;Kronstadposten",
-      "sources": [
-        {
-          "name": "Kronstadposten",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdW1laVZuRE5Kc0Y0SDRmY3Qyek94bm82bC1VMVltNngwbS1STXh4NkJiQUxrYTJXYkR3TGNoUDhPN2N6NHh6VEJXNFg0aGhkdFJuMUhLSXlaTGJISFhCR0s5WUhPT19LMnpEUWVmNWkwbWRGVnFjbXhZMTVtRlRLekp3NFc0QzN3dWZONDhnOVUzNC0zWFFkMGFHa2w5c1B4aUVIVkRhUDBGZw?oc=5"
-        }
-      ],
-      "query": "svangerskapsforgiftning"
-    },
-    {
       "id": "5739d74a47f4",
       "title": "Dette bør du vite om svangerskapsforgiftning - Babyverden.no",
       "published": "2026-12-03T08:00:00+00:00",
@@ -416,6 +533,58 @@
         }
       ],
       "query": "svangerskapsforgiftning"
+    },
+    {
+      "id": "f07ac6333e44",
+      "title": "Intersykehussamarbeid for å fjerne øyesvulst som kan vansire ansiktet til en 18 år gammel pasient. - Vietnam.vn",
+      "published": "2026-12-08T09:28:32+00:00",
+      "summary": "Intersykehussamarbeid for å fjerne øyesvulst som kan vansire ansiktet til en 18 år gammel pasient.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNDhsbGQ5Sy1HNEhyWWhEb29XUTJJcXpmYXA2eFVLa1pTemgzX0NPNDhmbk9sX2dFSFF2VTlQZGs3V2RqNXYtMTlNT1NqU0U4cng5Zko3Ni1iSTBtc0RUdE0tekkzUXV2M2tmWWZSWEdRa1lGRkhoV3hQOWd3dDRvMVoyd1IybkhPaVVNbVpZbk9HeFVQZVNmczdmNzdzX2w4NGYtbmZCN01RZw?oc=5"
+        }
+      ],
+      "query": "svulst"
+    },
+    {
+      "id": "d7f878b1e032",
+      "title": "To store sykehus i Ho Chi Minh-byen utførte kirurgi for å fjerne svulsten, og dermed bevare jentas syn og utseende. - Vietnam.vn",
+      "published": "2026-12-08T08:34:17+00:00",
+      "summary": "To store sykehus i Ho Chi Minh-byen utførte kirurgi for å fjerne svulsten, og dermed bevare jentas syn og utseende.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNekM5ZzhKaUNTQ1BRZEdPTG9OcUhtYTZKV2dPd0FSQ0N6NndBY3VjWW9UT29WVEpHNmRCcm1hNTdIZ3ZWNWo5NmpwNFdVTzA0Z2trOGtkT2JYNTJqRlNlWnJFeXNGWmd2RHlOVHZ1YnhlNzVoc3lqY09jaFVDZW1PbWhnQVVrTmJVYms4ei1BNmE2blZiaW9VRjc4X0ctNVkwVTA3ajJB?oc=5"
+        }
+      ],
+      "query": "svulst"
+    },
+    {
+      "id": "371f3e3f0ba3",
+      "title": "En merkelig svulst plaget den unge jenta i mange år. - Vietnam.vn",
+      "published": "2026-12-08T04:57:42+00:00",
+      "summary": "En merkelig svulst plaget den unge jenta i mange år.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLUHlKTEJFNHZpWldoZFBCV18wVFhhZUZfSjk2OXM5V1JGVTNUNEprSjJwVnFRZnhSVVBBZWJST1VNSk4teXlhUVhjT0hTODV4WmF6YnVLVmctSy1HR0Q1b1FmbmJtLW04RWFnandVTEh6czlrUUE?oc=5"
+        }
+      ],
+      "query": "svulst"
+    },
+    {
+      "id": "6128ca4f334e",
+      "title": "Et samarbeid mellom flere sykehus førte til fullstendig fjerning av en svulst nær øyelokket til en 18 år gammel jente. - Vietnam.vn",
+      "published": "2026-12-08T03:41:35+00:00",
+      "summary": "Et samarbeid mellom flere sykehus førte til fullstendig fjerning av en svulst nær øyelokket til en 18 år gammel jente.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUTZnZ1BWS3ptZ1gzeUM0eFg2enoyQ2JoVmJFd1kxSGpfZ3RGLVJfaU1vNEdCc0VWNHRMbnRHOVdsM01TdlFIdVRxdXJXLUF1bU0xYW9HbmxSSkRIMnQ0YWRoUFF0Z2NaSTNtTUtncHFtNy1nNTlrakxPV1Y4NVMxNDlubEZWUndsVWxhVFh3SWxZTlJJc3V3MDVqWW53aVRrNXFV?oc=5"
+        }
+      ],
+      "query": "svulst"
     },
     {
       "id": "5d2c1fa45c9e",
@@ -481,71 +650,6 @@
         }
       ],
       "query": "svulst"
-    },
-    {
-      "id": "8ea0cfbf5317",
-      "title": "Emma (22) trodde ryggsmertene var nyrestein - Dagbladet",
-      "published": "2026-12-01T23:42:36+00:00",
-      "summary": "Emma (22) trodde ryggsmertene var nyrestein&nbsp;&nbsp;Dagbladet",
-      "sources": [
-        {
-          "name": "Dagbladet",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE16Y3lOdFZHdGdTRXhtUVNZYnoyaHIyRU9RdHN4eWZkdXBXNUplX0RPRGhHNDB3d0lvN0tad3h2YmwwX3BYWmRKa2RlNExDT1haNjNpX0xuaWZSeXJFMklLNjNidkpZRWg1WW1kUW5WRWgtd1k?oc=5"
-        }
-      ],
-      "query": "svulst"
-    },
-    {
-      "id": "1846fecd9a8b",
-      "title": "Uten uvanlige symptomer fikk den 55 år gamle kvinnen uventet diagnosen kreft. - Vietnam.vn",
-      "published": "2026-12-01T04:00:42+00:00",
-      "summary": "Uten uvanlige symptomer fikk den 55 år gamle kvinnen uventet diagnosen kreft.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMndWc0NrQXM5SnFXa25wcWllOGJYSlhrV0lfSUR6SnQwQndNcktmMlRzYmRSWEZNMTFGaUlsWDJpeEJOc3pzR2RLVHBBMjQ0SU5ncVNEMlYyLXF4U0ZQaU9ybW1FUmVDNE9JWnVYN002eUV5S1hmeFZONmloeWtvNWFxbGpaRlA5MmdCMEN5ZHhFSFF3eHRBOGkyWVhxNFFPOTlRRFU3Wl8?oc=5"
-        }
-      ],
-      "query": "svulst"
-    },
-    {
-      "id": "7fda4222e322",
-      "title": "– Ingen grunn til å forvente at covid blir stadig mildere - Forskning.no",
-      "published": "2026-12-07T23:01:13+00:00",
-      "summary": "– Ingen grunn til å forvente at covid blir stadig mildere&nbsp;&nbsp;Forskning.no",
-      "sources": [
-        {
-          "name": "Forskning.no",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcWN4UVg5dHF5OE5uWTQ4Wjh4bkNiRkF1c3k0d2tVUHZuUEpyRWxONWtsbG4wek1reUdvdnFxQmlXb2JMVDZ3cWNzVFRfMV9kc2d3dkN6YVNXX1pTZTI0ZVhSRE5SYlJqdVdBVjlpVlAzZU5PeHhLV09LQ2VWMHJDQUdOc3liMmVrMDBfSDhlamNJWXBVbWNtLWNfemFnenotSjBXNmM1ZHdMM09lLUVwNnpB?oc=5"
-        }
-      ],
-      "query": "tett nese"
-    },
-    {
-      "id": "afefbb9e65af",
-      "title": "Hiểm họa từ ổ nấm \"ẩn mình\" và lời cảnh báo khi viêm mũi xoang tái phát - Vietnam.vn",
-      "published": "2026-12-07T04:44:24+00:00",
-      "summary": "Hiểm họa từ ổ nấm \"ẩn mình\" và lời cảnh báo khi viêm mũi xoang tái phát&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNc1hzNWN4UTE3TksxQjBmTjVYLXpBT0hmeEdwREZOdVVlblluaEloT0NzaEhsMVZ5ajZFczZnUC1xZFpvN2dKVS1KblQwcngzMllacjBNaEM0MVM2a3JXREdIZlhSaWNKcV9iNFRpQ2U1UGwyR29jQ2FUSGtHaWNtZUwtM3pSZG9VZXdIOGxtTUtxV1A0WXl1elBpaw?oc=5"
-        }
-      ],
-      "query": "tett nese"
-    },
-    {
-      "id": "cb58f380e0d9",
-      "title": "Sport, Langrenn | Våknet med tett nese og vurderte å stå over: – Jeg hadde ikke forventet å vinne - Meråkerposten",
-      "published": "2026-12-06T18:45:22+00:00",
-      "summary": "Sport, Langrenn | Våknet med tett nese og vurderte å stå over: – Jeg hadde ikke forventet å vinne&nbsp;&nbsp;Meråkerposten",
-      "sources": [
-        {
-          "name": "Meråkerposten",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdWE3aE1OZ2tXWVlOZ3RzczNHT3VFeGRIajBTZlZDNUVrNWFtdG03SmNmSWRCZXJJbnp0amNOUzY3Z0xjdWdoTjEtVXR0R1lQRWNCcy1PWjJ3allIOEF3OXhTZnF1aVpjLWd5OEVoTjRneDAzenhJMVVnYmp2OEJIYjZmNVhPc1BOckFlQ2pJMFhPLVp3WkFaS3FsYnFNYWt5ODJEMHc5SV9XVDlxUVQwMmdIZVByZDJJREtv?oc=5"
-        }
-      ],
-      "query": "tett nese"
     }
   ]
 }

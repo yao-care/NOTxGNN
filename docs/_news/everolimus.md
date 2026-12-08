@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Everolimus?">
-<strong>Everolimus</strong> har for tiden <strong>13 nyhetssaker</strong> og 8 predikerte indikasjoner.
+<strong>Everolimus</strong> har for tiden <strong>15 nyhetssaker</strong> og 8 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,27 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Everolimus med de sist
 <p><a href="{{ '/drugs/everolimus/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (13)
+## Relaterte nyheter (15)
+
+### [En merkelig svulst plaget den unge jenta i mange år.](https://news.google.com/rss/articles/CBMidkFVX3lxTFBLUHlKTEJFNHZpWldoZFBCV18wVFhhZUZfSjk2OXM5V1JGVTNUNEprSjJwVnFRZnhSVVBBZWJST1VNSk4teXlhUVhjT0hTODV4WmF6YnVLVmctSy1HR0Q1b1FmbmJtLW04RWFnandVTEh6czlrUUE?oc=5)
+
+2026-12-08 <span class="news-indication-tag">svulst</span>
+
+<span class="news-basis">Sammenheng: “svulst” → predikert indikasjon «Liposarkom (liposarcoma)» (L2)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMidkFVX3lxTFBLUHlKTEJFNHZpWldoZFBCV18wVFhhZUZfSjk2OXM5V1JGVTNUNEprSjJwVnFRZnhSVVBBZWJST1VNSk4teXlhUVhjT0hTODV4WmF6YnVLVmctSy1HR0Q1b1FmbmJtLW04RWFnandVTEh6czlrUUE?oc=5)
+
+---
+
+### [Et samarbeid mellom flere sykehus førte til fullstendig fjerning av en svulst nær øyelokket til en 18 år gammel jente.](https://news.google.com/rss/articles/CBMiowFBVV95cUxQUTZnZ1BWS3ptZ1gzeUM0eFg2enoyQ2JoVmJFd1kxSGpfZ3RGLVJfaU1vNEdCc0VWNHRMbnRHOVdsM01TdlFIdVRxdXJXLUF1bU0xYW9HbmxSSkRIMnQ0YWRoUFF0Z2NaSTNtTUtncHFtNy1nNTlrakxPV1Y4NVMxNDlubEZWUndsVWxhVFh3SWxZTlJJc3V3MDVqWW53aVRrNXFV?oc=5)
+
+2026-12-08 <span class="news-indication-tag">svulst</span>
+
+<span class="news-basis">Sammenheng: “svulst” → predikert indikasjon «Liposarkom (liposarcoma)» (L2)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxQUTZnZ1BWS3ptZ1gzeUM0eFg2enoyQ2JoVmJFd1kxSGpfZ3RGLVJfaU1vNEdCc0VWNHRMbnRHOVdsM01TdlFIdVRxdXJXLUF1bU0xYW9HbmxSSkRIMnQ0YWRoUFF0Z2NaSTNtTUtncHFtNy1nNTlrakxPV1Y4NVMxNDlubEZWUndsVWxhVFh3SWxZTlJJc3V3MDVqWW53aVRrNXFV?oc=5)
+
+---
 
 ### [En ung mann i Hanoi oppdager at han har kreft fra en rødlilla flekk på fingeren.](https://news.google.com/rss/articles/CBMilAFBVV95cUxPZFA2STJ6eF9fOGRsMkJBWkUyclBjVHlzWFdKVVJLbTljaVg3MVk2bnJjSGRqbEFMMVdCZkJoU1lJcDNJczMxdEtSbXV4WktBMmFaZVN6aUlyVm85bFdpUWlSdUxsWHg3ZzF3VjhEWHZvdmkxTjJQV0U2eXZHTVdOQm5HMldZQk5PcEQ0NnBhM3RyM3cy?oc=5)
 

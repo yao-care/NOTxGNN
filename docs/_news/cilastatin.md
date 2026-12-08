@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Cilastatin. 9 predikerte indikasjoner."
 permalink: /news/cilastatin/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-08
 ---
 
 # Nyheter om Cilastatin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Cilastatin?">
-<strong>Cilastatin</strong> har for tiden <strong>1 nyhetssaker</strong> og 9 predikerte indikasjoner.
+<strong>Cilastatin</strong> har for tiden <strong>3 nyhetssaker</strong> og 9 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -35,13 +35,33 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Cilastatin med de sist
 <li>paratyfoidfeber (paratyphoid fever)</li>
 <li>Bronkitt (bronchitis)</li>
 <li>Diffus sklerodermi (diffuse scleroderma)</li>
-<li>salmonellosis</li>
+<li class="indication-matched">salmonellosis<span class="indication-tag">📰 salmonella</span></li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/cilastatin/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (1)
+## Relaterte nyheter (3)
+
+### [Tilbakekaller svensk kjøttdeig etter salmonella­funn](https://news.google.com/rss/articles/CBMilAFBVV95cUxOLWhjSEFhOHJZNzBDQnJnX2JEVzJRYVpzS3FhUE1vNDV1VkhpT1dNeHR2SWdqZFpHV04wN0VFQXVjdVFkRzVYbFhPNHZlWEdYTE1RWWxBZ1lXVmlIXzJHZVpucE5pa0VwdVNUNnZMNnJGdlp5QTQ1dnh5MVpvOENVak0yLVQ4TUNsQjlkVDJadzY2T1di?oc=5)
+
+2026-12-01 <span class="news-indication-tag">salmonella</span>
+
+<span class="news-basis">Sammenheng: “salmonella” → predikert indikasjon «salmonellosis» (L5)</span>
+
+Kilde: [adressa.no](https://news.google.com/rss/articles/CBMilAFBVV95cUxOLWhjSEFhOHJZNzBDQnJnX2JEVzJRYVpzS3FhUE1vNDV1VkhpT1dNeHR2SWdqZFpHV04wN0VFQXVjdVFkRzVYbFhPNHZlWEdYTE1RWWxBZ1lXVmlIXzJHZVpucE5pa0VwdVNUNnZMNnJGdlp5QTQ1dnh5MVpvOENVak0yLVQ4TUNsQjlkVDJadzY2T1di?oc=5)
+
+---
+
+### [Tilbakekaller produkt etter funn av salmonella](https://news.google.com/rss/articles/CBMiowFBVV95cUxQc3hxdFZJTXZiYVA3YzlWZTA2QjNVWElIVjkxdXA4Q3pJUi1LLWxzRUJ0MVpyZEw5X2xRQWhOQ0NFMnpyY2VWQWZnT2lLT0N3a0dFcXNqMEpjTnRlRUdJVThDend2V2lJNDdwSUtqUTF4SXV5LW1uSWhkZUt3WnhlR3NCMnVIM1lyb2dBZUg1TDBsYmh0MW9adW1GSURnZ3hjZ3c4?oc=5)
+
+2026-12-01 <span class="news-indication-tag">salmonella</span>
+
+<span class="news-basis">Sammenheng: “salmonella” → predikert indikasjon «salmonellosis» (L5)</span>
+
+Kilde: [bladet.no](https://news.google.com/rss/articles/CBMiowFBVV95cUxQc3hxdFZJTXZiYVA3YzlWZTA2QjNVWElIVjkxdXA4Q3pJUi1LLWxzRUJ0MVpyZEw5X2xRQWhOQ0NFMnpyY2VWQWZnT2lLT0N3a0dFcXNqMEpjTnRlRUdJVThDend2V2lJNDdwSUtqUTF4SXV5LW1uSWhkZUt3WnhlR3NCMnVIM1lyb2dBZUg1TDBsYmh0MW9adW1GSURnZ3hjZ3c4?oc=5)
+
+---
 
 ### [Bihulebetennelse i kaldt vær: Prisen for egenbehandlingsvaner.](https://news.google.com/rss/articles/CBMihgFBVV95cUxPZjFYaXU1MEZiM3FJa1RaT3E0SGFyZUpKM0VFTHpoNFlLYU1vdkY4VGNKTExiOVF2R0l3eHNUTzNaUDBIUlZRX3ZPYUhuRHo0ckRzdjBNUml3ZmVxYi1yQXpZaEQ3VWlBQ1FkbFpLd2NHT1JzMjZmVEJtRlNxRlVDakxXZDJmZw?oc=5)
 

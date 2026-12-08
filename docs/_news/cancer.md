@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nyheter om kreft (cancer)"
+title: "Nyheter om svulst (cancer)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om kreft (cancer). 13 saker, 20 relaterte legemidler."
+description: "Helsenyheter om svulst (cancer). 15 saker, 20 relaterte legemidler."
 permalink: /news/cancer/
 last_modified_at: 2026-12-08
 ---
 
-# Nyheter om kreft (cancer)
+# Nyheter om svulst (cancer)
 
 [← Tilbake til nyhetsoversikten]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Hvilke nyheter finnes om kreft (cancer)?">
-<strong>kreft (cancer)</strong> har for tiden <strong>13 nyhetssaker</strong> og 20 relaterte legemidler.
+<p class="key-answer" data-question="Hvilke nyheter finnes om svulst (cancer)?">
+<strong>svulst (cancer)</strong> har for tiden <strong>15 nyhetssaker</strong> og 20 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">
-Denne siden samler de siste helsenyhetene om «kreft» og viser separat legemidlene i NOTxGNN-databasen der de predikerte indikasjonene omfatter denne sykdommen, og dem der den opprinnelige indikasjonen nevner den.
+Denne siden samler de siste helsenyhetene om «svulst» og viser separat legemidlene i NOTxGNN-databasen der de predikerte indikasjonene omfatter denne sykdommen, og dem der den opprinnelige indikasjonen nevner den.
 </div>
 
 <div class="related-drugs-card">
@@ -48,7 +48,23 @@ Denne siden samler de siste helsenyhetene om «kreft» og viser separat legemidl
 </ul>
 </div>
 
-## Relaterte nyheter (13)
+## Relaterte nyheter (15)
+
+### [En merkelig svulst plaget den unge jenta i mange år.](https://news.google.com/rss/articles/CBMidkFVX3lxTFBLUHlKTEJFNHZpWldoZFBCV18wVFhhZUZfSjk2OXM5V1JGVTNUNEprSjJwVnFRZnhSVVBBZWJST1VNSk4teXlhUVhjT0hTODV4WmF6YnVLVmctSy1HR0Q1b1FmbmJtLW04RWFnandVTEh6czlrUUE?oc=5)
+
+2026-12-08
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMidkFVX3lxTFBLUHlKTEJFNHZpWldoZFBCV18wVFhhZUZfSjk2OXM5V1JGVTNUNEprSjJwVnFRZnhSVVBBZWJST1VNSk4teXlhUVhjT0hTODV4WmF6YnVLVmctSy1HR0Q1b1FmbmJtLW04RWFnandVTEh6czlrUUE?oc=5)
+
+---
+
+### [Et samarbeid mellom flere sykehus førte til fullstendig fjerning av en svulst nær øyelokket til en 18 år gammel jente.](https://news.google.com/rss/articles/CBMiowFBVV95cUxQUTZnZ1BWS3ptZ1gzeUM0eFg2enoyQ2JoVmJFd1kxSGpfZ3RGLVJfaU1vNEdCc0VWNHRMbnRHOVdsM01TdlFIdVRxdXJXLUF1bU0xYW9HbmxSSkRIMnQ0YWRoUFF0Z2NaSTNtTUtncHFtNy1nNTlrakxPV1Y4NVMxNDlubEZWUndsVWxhVFh3SWxZTlJJc3V3MDVqWW53aVRrNXFV?oc=5)
+
+2026-12-08
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxQUTZnZ1BWS3ptZ1gzeUM0eFg2enoyQ2JoVmJFd1kxSGpfZ3RGLVJfaU1vNEdCc0VWNHRMbnRHOVdsM01TdlFIdVRxdXJXLUF1bU0xYW9HbmxSSkRIMnQ0YWRoUFF0Z2NaSTNtTUtncHFtNy1nNTlrakxPV1Y4NVMxNDlubEZWUndsVWxhVFh3SWxZTlJJc3V3MDVqWW53aVRrNXFV?oc=5)
+
+---
 
 ### [En ung mann i Hanoi oppdager at han har kreft fra en rødlilla flekk på fingeren.](https://news.google.com/rss/articles/CBMilAFBVV95cUxPZFA2STJ6eF9fOGRsMkJBWkUyclBjVHlzWFdKVVJLbTljaVg3MVk2bnJjSGRqbEFMMVdCZkJoU1lJcDNJczMxdEtSbXV4WktBMmFaZVN6aUlyVm85bFdpUWlSdUxsWHg3ZzF3VjhEWHZvdmkxTjJQV0U2eXZHTVdOQm5HMldZQk5PcEQ0NnBhM3RyM3cy?oc=5)
 

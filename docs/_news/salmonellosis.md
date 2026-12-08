@@ -1,0 +1,56 @@
+---
+layout: default
+title: "Nyheter om salmonella (salmonellosis)"
+parent: Helsenyheter
+nav_exclude: true
+description: "Helsenyheter om salmonella (salmonellosis). 2 saker, 3 relaterte legemidler."
+permalink: /news/salmonellosis/
+last_modified_at: 2026-12-08
+---
+
+# Nyheter om salmonella (salmonellosis)
+
+[← Tilbake til nyhetsoversikten]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Hvilke nyheter finnes om salmonella (salmonellosis)?">
+<strong>salmonella (salmonellosis)</strong> har for tiden <strong>2 nyhetssaker</strong> og 3 relaterte legemidler.
+</p>
+
+<div class="key-takeaway">
+Denne siden samler de siste helsenyhetene om «salmonella» og viser separat legemidlene i NOTxGNN-databasen der de predikerte indikasjonene omfatter denne sykdommen, og dem der den opprinnelige indikasjonen nevner den.
+</div>
+
+<div class="related-drugs-card">
+<strong>Legemidler med en relatert predikert indikasjon</strong>
+<p>De AI-predikerte indikasjonene for følgende legemidler omfatter denne sykdommen. Prediksjonene er ikke klinisk validert:</p>
+<ul>
+<li><a href="{{ '/drugs/amikacin/' | relative_url }}">Amikacin</a></li>
+<li><a href="{{ '/drugs/cilastatin/' | relative_url }}">Cilastatin</a></li>
+<li><a href="{{ '/drugs/imipenem/' | relative_url }}">Imipenem</a></li>
+</ul>
+</div>
+
+## Relaterte nyheter (2)
+
+### [Tilbakekaller svensk kjøttdeig etter salmonella­funn](https://news.google.com/rss/articles/CBMilAFBVV95cUxOLWhjSEFhOHJZNzBDQnJnX2JEVzJRYVpzS3FhUE1vNDV1VkhpT1dNeHR2SWdqZFpHV04wN0VFQXVjdVFkRzVYbFhPNHZlWEdYTE1RWWxBZ1lXVmlIXzJHZVpucE5pa0VwdVNUNnZMNnJGdlp5QTQ1dnh5MVpvOENVak0yLVQ4TUNsQjlkVDJadzY2T1di?oc=5)
+
+2026-12-01
+
+Kilde: [adressa.no](https://news.google.com/rss/articles/CBMilAFBVV95cUxOLWhjSEFhOHJZNzBDQnJnX2JEVzJRYVpzS3FhUE1vNDV1VkhpT1dNeHR2SWdqZFpHV04wN0VFQXVjdVFkRzVYbFhPNHZlWEdYTE1RWWxBZ1lXVmlIXzJHZVpucE5pa0VwdVNUNnZMNnJGdlp5QTQ1dnh5MVpvOENVak0yLVQ4TUNsQjlkVDJadzY2T1di?oc=5)
+
+---
+
+### [Tilbakekaller produkt etter funn av salmonella](https://news.google.com/rss/articles/CBMiowFBVV95cUxQc3hxdFZJTXZiYVA3YzlWZTA2QjNVWElIVjkxdXA4Q3pJUi1LLWxzRUJ0MVpyZEw5X2xRQWhOQ0NFMnpyY2VWQWZnT2lLT0N3a0dFcXNqMEpjTnRlRUdJVThDend2V2lJNDdwSUtqUTF4SXV5LW1uSWhkZUt3WnhlR3NCMnVIM1lyb2dBZUg1TDBsYmh0MW9adW1GSURnZ3hjZ3c4?oc=5)
+
+2026-12-01
+
+Kilde: [bladet.no](https://news.google.com/rss/articles/CBMiowFBVV95cUxQc3hxdFZJTXZiYVA3YzlWZTA2QjNVWElIVjkxdXA4Q3pJUi1LLWxzRUJ0MVpyZEw5X2xRQWhOQ0NFMnpyY2VWQWZnT2lLT0N3a0dFcXNqMEpjTnRlRUdJVThDend2V2lJNDdwSUtqUTF4SXV5LW1uSWhkZUt3WnhlR3NCMnVIM1lyb2dBZUg1TDBsYmh0MW9adW1GSURnZ3hjZ3c4?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Ansvarsfraskrivelse</strong>: Nyhetene på denne siden samles inn automatisk og er kun ment som forskningsreferanse; de utgjør ikke medisinsk rådgivning.
+</div>
