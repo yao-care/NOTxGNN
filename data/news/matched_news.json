@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-08T02:35:58.193882+00:00",
-  "total_count": 112,
+  "last_updated": "2026-12-08T02:56:20.976608+00:00",
+  "total_count": 113,
   "matched_count": 76,
   "news": [
     {
@@ -364,6 +364,19 @@
       "matched_keywords": []
     },
     {
+      "id": "e92da326fdfe",
+      "title": "Nyhende, Helse | – Paracet hjelper ikkje mot uro",
+      "published": "2026-12-06T20:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Kvinnheringen",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAzdlU1SVJYbWl3UUwydGVjcTRTZWRWU0xmZXdaNkZXSXlnRU94UVl4bnpQWTV6Wi1vb1lYOVdaNWNMYkVYdm1IeE1MN3VRVXhhdmdHOW4yNndadmhSbmxxdVBSbXQwQUlyaG84SFdfdG1tM1BESmtwb0tRUno?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "cb58f380e0d9",
       "title": "Sport, Langrenn | Våknet med tett nese og vurderte å stå over: – Jeg hadde ikke forventet å vinne",
       "published": "2026-12-06T18:45:22+00:00",
@@ -538,6 +551,30 @@
       ]
     },
     {
+      "id": "5161fba49c44",
+      "title": "Spedalskhet har ikke «forsvunnet» helt og forveksles lett med dermatitt.",
+      "published": "2026-12-03T09:43:15+00:00",
+      "summary": "Spedalskhet har ikke «forsvunnet» helt og forveksles lett med dermatitt.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOLUNsVGZlYlRFM1otSnJTSy1UdTRjMDJwblp2WTR2NVpqd3VIQnNMaGxtV2JadUZCcFNuTVNITHFTeDlvbTBpVFJaMm9uM2hLTWtwSFlvSXVZUkkyM01jVFVNT0tuZ2VaYWV0UVJyaDl3TEkzMVNXdDdubWVQMWF5SjJ4R2p0aDg?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "leprosy",
+          "keyword": "spedalskhet"
+        },
+        {
+          "type": "indication",
+          "name": "dermatitis",
+          "keyword": "Dermatitt"
+        }
+      ]
+    },
+    {
       "id": "5739d74a47f4",
       "title": "Dette bør du vite om svangerskapsforgiftning",
       "published": "2026-12-03T08:00:00+00:00",
@@ -572,30 +609,6 @@
           "type": "indication",
           "name": "cancer",
           "keyword": "svulst"
-        }
-      ]
-    },
-    {
-      "id": "3385053716f5",
-      "title": "Etter å ha levd med en svulst i ni år på grunn av frykt for operasjon, oppdaget kvinnen uventet at hun hadde et svangerskap utenfor livmoren.",
-      "published": "2026-12-02T11:15:12+00:00",
-      "summary": "Etter å ha levd med en svulst i ni år på grunn av frykt for operasjon, oppdaget kvinnen uventet at hun hadde et svangerskap utenfor livmoren.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZmlBelhWQlEzVUpIR0hGUGxaMU94XzVIejR5M3dSWlFJbURQVEpINUNwOGtpNllnZjNzaGxhTHJaMGRPd2MzQ3RyYkwzNzZQY1haSV9wLTlid2tEMmNyMDVZSmZrU0l5bFpsQ0ozeUEwTk9LMWNNdVdxRTBxUU1YRS1LX3J4enp3RzRIMTdad3Bha2l6blhNTU40Ny1TRGdCR2xGRUc4Vk0?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "svulst"
-        },
-        {
-          "type": "indication",
-          "name": "tubal pregnancy",
-          "keyword": "svangerskap utenfor livmoren"
         }
       ]
     },
@@ -708,6 +721,30 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "3385053716f5",
+      "title": "Etter å ha levd med en svulst i ni år på grunn av frykt for operasjon, oppdaget kvinnen uventet at hun hadde et svangerskap utenfor livmoren.",
+      "published": "2026-12-02T11:15:12+00:00",
+      "summary": "Etter å ha levd med en svulst i ni år på grunn av frykt for operasjon, oppdaget kvinnen uventet at hun hadde et svangerskap utenfor livmoren.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZmlBelhWQlEzVUpIR0hGUGxaMU94XzVIejR5M3dSWlFJbURQVEpINUNwOGtpNllnZjNzaGxhTHJaMGRPd2MzQ3RyYkwzNzZQY1haSV9wLTlid2tEMmNyMDVZSmZrU0l5bFpsQ0ozeUEwTk9LMWNNdVdxRTBxUU1YRS1LX3J4enp3RzRIMTdad3Bha2l6blhNTU40Ny1TRGdCR2xGRUc4Vk0?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "svulst"
+        },
+        {
+          "type": "indication",
+          "name": "tubal pregnancy",
+          "keyword": "svangerskap utenfor livmoren"
+        }
+      ]
     },
     {
       "id": "28917471cd8f",
@@ -1690,30 +1727,6 @@
           "type": "indication",
           "name": "attention deficit-hyperactivity disorder",
           "keyword": "ADHD"
-        }
-      ]
-    },
-    {
-      "id": "5161fba49c44",
-      "title": "Spedalskhet har ikke «forsvunnet» helt og forveksles lett med dermatitt.",
-      "published": "2026-12-03T09:43:15+00:00",
-      "summary": "Spedalskhet har ikke «forsvunnet» helt og forveksles lett med dermatitt.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOLUNsVGZlYlRFM1otSnJTSy1UdTRjMDJwblp2WTR2NVpqd3VIQnNMaGxtV2JadUZCcFNuTVNITHFTeDlvbTBpVFJaMm9uM2hLTWtwSFlvSXVZUkkyM01jVFVNT0tuZ2VaYWV0UVJyaDl3TEkzMVNXdDdubWVQMWF5SjJ4R2p0aDg?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "leprosy",
-          "keyword": "spedalskhet"
-        },
-        {
-          "type": "indication",
-          "name": "dermatitis",
-          "keyword": "Dermatitt"
         }
       ]
     },

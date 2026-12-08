@@ -1,6 +1,6 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-08T02:35:01.963125+00:00",
+  "fetched_at": "2026-12-08T02:55:22.595624+00:00",
   "count": 37,
   "queries": [
     "salmonellose",
@@ -64,7 +64,7 @@
     "trange kransårer",
     "trangvinkelglaukom"
   ],
-  "failed": 0,
+  "failed": 1,
   "news": [
     {
       "id": "6eb5ca7b2c4d",
@@ -236,6 +236,19 @@
       "query": "småcellet lungekreft"
     },
     {
+      "id": "5161fba49c44",
+      "title": "Spedalskhet har ikke «forsvunnet» helt og forveksles lett med dermatitt. - Vietnam.vn",
+      "published": "2026-12-03T09:43:15+00:00",
+      "summary": "Spedalskhet har ikke «forsvunnet» helt og forveksles lett med dermatitt.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOLUNsVGZlYlRFM1otSnJTSy1UdTRjMDJwblp2WTR2NVpqd3VIQnNMaGxtV2JadUZCcFNuTVNITHFTeDlvbTBpVFJaMm9uM2hLTWtwSFlvSXVZUkkyM01jVFVNT0tuZ2VaYWV0UVJyaDl3TEkzMVNXdDdubWVQMWF5SjJ4R2p0aDg?oc=5"
+        }
+      ],
+      "query": "spedalskhet"
+    },
+    {
       "id": "ef2a4a874c84",
       "title": "Jegere rodde unna politiet: – Ikke kjent med jaktforbudet - Stavanger Aftenblad",
       "published": "2026-12-07T20:05:27+00:00",
@@ -377,19 +390,6 @@
         }
       ],
       "query": "stiff person syndrom"
-    },
-    {
-      "id": "3385053716f5",
-      "title": "Etter å ha levd med en svulst i ni år på grunn av frykt for operasjon, oppdaget kvinnen uventet at hun hadde et svangerskap utenfor livmoren. - Vietnam.vn",
-      "published": "2026-12-02T11:15:12+00:00",
-      "summary": "Etter å ha levd med en svulst i ni år på grunn av frykt for operasjon, oppdaget kvinnen uventet at hun hadde et svangerskap utenfor livmoren.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZmlBelhWQlEzVUpIR0hGUGxaMU94XzVIejR5M3dSWlFJbURQVEpINUNwOGtpNllnZjNzaGxhTHJaMGRPd2MzQ3RyYkwzNzZQY1haSV9wLTlid2tEMmNyMDVZSmZrU0l5bFpsQ0ozeUEwTk9LMWNNdVdxRTBxUU1YRS1LX3J4enp3RzRIMTdad3Bha2l6blhNTU40Ny1TRGdCR2xGRUc4Vk0?oc=5"
-        }
-      ],
-      "query": "svangerskap utenfor livmoren"
     },
     {
       "id": "3040cfd580a7",
