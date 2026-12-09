@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Mercaptopurine?">
-<strong>Mercaptopurine</strong> har for tiden <strong>16 nyhetssaker</strong> og 8 predikerte indikasjoner.
+<strong>Mercaptopurine</strong> har for tiden <strong>17 nyhetssaker</strong> og 8 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Mercaptopurine med de 
 <p><a href="{{ '/drugs/mercaptopurine/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (16)
+## Relaterte nyheter (17)
+
+### [Intersykehussamarbeid for behandling av en svulst nær øyelokket hos en pasient med skrumplever.](https://news.google.com/rss/articles/CBMimgFBVV95cUxNU2MxQmhHZlM4RUQ4LWJfUl9WZmlGNTRudHFoMVdrbGlxdTEwR25fUlhnNjBWZ2VQbW1Ob05JY3piRnloUW5sNjM1OU9Eb3ozUVp0WjlXYTQ0TUFUNjN0LTRyclR3YTcwVVR3Mm9aczlMdDlIOThoLVVqRXIwRDE4a2JPNGV4WFQxdUo4QXUxNklYM3ZwZXdEMzVR?oc=5)
+
+2026-12-08 <span class="news-indication-tag">svulst</span>
+
+<span class="news-basis">Sammenheng: “svulst” → predikert indikasjon «Myeloid leukemi (myeloid leukemia)» (L3)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNU2MxQmhHZlM4RUQ4LWJfUl9WZmlGNTRudHFoMVdrbGlxdTEwR25fUlhnNjBWZ2VQbW1Ob05JY3piRnloUW5sNjM1OU9Eb3ozUVp0WjlXYTQ0TUFUNjN0LTRyclR3YTcwVVR3Mm9aczlMdDlIOThoLVVqRXIwRDE4a2JPNGV4WFQxdUo4QXUxNklYM3ZwZXdEMzVR?oc=5)
+
+---
 
 ### [Ny studie på behandling av småcellet lungekreft](https://news.google.com/rss/articles/CBMibkFVX3lxTE9vVWx4by13TTNmbmN3NWdaOUdlcmlUbm9UNWdiOGp5ZER1bnVUeHF2Z0paSjE1aUZPeVF2Rm93VmowRGVlMWhmbVJoV2d0OHU0UE9CTFl5ay1Qam53ZGgxcjQ2ZjRJNjdjQS1GWE13?oc=5)
 

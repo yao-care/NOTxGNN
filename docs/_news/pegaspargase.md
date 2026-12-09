@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Pegaspargase. 7 predikerte indikasjoner."
 permalink: /news/pegaspargase/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Nyheter om Pegaspargase
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Pegaspargase?">
-<strong>Pegaspargase</strong> har for tiden <strong>15 nyhetssaker</strong> og 7 predikerte indikasjoner.
+<strong>Pegaspargase</strong> har for tiden <strong>16 nyhetssaker</strong> og 7 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Pegaspargase med de si
 <p><a href="{{ '/drugs/pegaspargase/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (15)
+## Relaterte nyheter (16)
+
+### [Intersykehussamarbeid for behandling av en svulst nær øyelokket hos en pasient med skrumplever.](https://news.google.com/rss/articles/CBMimgFBVV95cUxNU2MxQmhHZlM4RUQ4LWJfUl9WZmlGNTRudHFoMVdrbGlxdTEwR25fUlhnNjBWZ2VQbW1Ob05JY3piRnloUW5sNjM1OU9Eb3ozUVp0WjlXYTQ0TUFUNjN0LTRyclR3YTcwVVR3Mm9aczlMdDlIOThoLVVqRXIwRDE4a2JPNGV4WFQxdUo4QXUxNklYM3ZwZXdEMzVR?oc=5)
+
+2026-12-08 <span class="news-indication-tag">svulst</span>
+
+<span class="news-basis">Sammenheng: “svulst” → predikert indikasjon «lymphoid neoplasm» (L1), predikert indikasjon «Hodgkins lymfom (Hodgkins lymphoma)» (L1)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNU2MxQmhHZlM4RUQ4LWJfUl9WZmlGNTRudHFoMVdrbGlxdTEwR25fUlhnNjBWZ2VQbW1Ob05JY3piRnloUW5sNjM1OU9Eb3ozUVp0WjlXYTQ0TUFUNjN0LTRyclR3YTcwVVR3Mm9aczlMdDlIOThoLVVqRXIwRDE4a2JPNGV4WFQxdUo4QXUxNklYM3ZwZXdEMzVR?oc=5)
+
+---
 
 ### [En merkelig svulst plaget den unge jenta i mange år.](https://news.google.com/rss/articles/CBMidkFVX3lxTFBLUHlKTEJFNHZpWldoZFBCV18wVFhhZUZfSjk2OXM5V1JGVTNUNEprSjJwVnFRZnhSVVBBZWJST1VNSk4teXlhUVhjT0hTODV4WmF6YnVLVmctSy1HR0Q1b1FmbmJtLW04RWFnandVTEh6czlrUUE?oc=5)
 
