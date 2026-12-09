@@ -1,7 +1,64 @@
 {
-  "generated": "2026-12-09T01:16:49.509056+00:00",
-  "count": 84,
+  "generated": "2026-12-09T14:42:35.421963+00:00",
+  "count": 86,
   "news": [
+    {
+      "id": "a4b063032b7d",
+      "title": "Farlige komplikasjoner kan føre til at personer med diabetes mister synet.",
+      "published": "2026-12-09T14:11:13+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSmp0NFdYRVhOWTZTTlRudmtVMi1qNHB5blBUeFo1MFFVZE52eU9jQi1rdlRTZG0xOXoxOEpVeTFJak82UWtnU3AtNVQwWTNMdFVnSGxNR3hHLVRfOGgyUVlzRkI3UE84RnBxUTQyeWV3TUN6dm5hMVktdmgtWjkxZ21rWGEtaHZLeURlenUxbFVOT2tLcVd5eHF2ZFk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "8374882d6efe",
+      "title": "Forbedring av kapasiteten til behandling av endokrine sykdommer og diabetes.",
+      "published": "2026-12-09T02:26:04+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZjB6dV9kNjQ2d3RyWWNPMG5keVlYWEhWTlkwWUZoUkxnSG1KU2RycEpzbDUzUzVaRE1FM0JhVUE3U3FZR093dUpITlJNQnBNNG55d0RoNDc2QXM5Y3JLOGJZNk01UmVHVDBRbHpMdnhEUk0xTjV5aksxRHVtYnpPS3hCVExLR3lhV2Y2Yg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "bc920e1558e2",
+      "title": "(+) Innfører ny behandling ved depresjon: – Vi trenger dette i verktøykassen - Dagens Medisin",
+      "published": "2026-12-07T10:24:21+00:00",
+      "sources": [
+        {
+          "name": "Dagens Medisin",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUlZDYUQzcGFsaExVVUpSY0Q2RUFuMTNNNzQ4NDNqU1NUaHRjV09OSmZvWUZpMmkyVVc1dDRKcXhPalhRZWxMLUN2X200NERfN2ViZjJCa0Y1cGYzX3l4cUQ0OW9YUk4tRkVYUUM5TXNLWWdBLWthaWVEOHlDMzBuVWQ0QzQzdWNNZUVnQlN0S0Nwc05YNzdua1FaOWhubVpBVnFzRlZWWlcxR0UxMERaRTRZeHFabzkwMi1oR3RQYUU0M1R0b2FSQ1pOM2tQTkM3ckdka0lzcmZ3UQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "depression",
+          "keyword": "depresjon",
+          "related_drugs": []
+        }
+      ]
+    },
     {
       "id": "4320d2ce838a",
       "title": "Intersykehussamarbeid for behandling av en svulst nær øyelokket hos en pasient med skrumplever.",
@@ -344,25 +401,6 @@
               "url": "/drugs/vandetanib/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "bc920e1558e2",
-      "title": "(+) Innfører ny behandling ved depresjon: – Vi trenger dette i verktøykassen - Dagens Medisin",
-      "published": "2026-12-07T10:24:21+00:00",
-      "sources": [
-        {
-          "name": "Dagens Medisin",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUlZDYUQzcGFsaExVVUpSY0Q2RUFuMTNNNzQ4NDNqU1NUaHRjV09OSmZvWUZpMmkyVVc1dDRKcXhPalhRZWxMLUN2X200NERfN2ViZjJCa0Y1cGYzX3l4cUQ0OW9YUk4tRkVYUUM5TXNLWWdBLWthaWVEOHlDMzBuVWQ0QzQzdWNNZUVnQlN0S0Nwc05YNzdua1FaOWhubVpBVnFzRlZWWlcxR0UxMERaRTRZeHFabzkwMi1oR3RQYUU0M1R0b2FSQ1pOM2tQTkM3ckdka0lzcmZ3UQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "depression",
-          "keyword": "depresjon",
-          "related_drugs": []
         }
       ]
     },

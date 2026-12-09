@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Metformin. 5 predikerte indikasjoner."
 permalink: /news/metformin/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-09
 ---
 
 # Nyheter om Metformin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-05
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Metformin?">
-<strong>Metformin</strong> har for tiden <strong>1 nyhetssaker</strong> og 5 predikerte indikasjoner.
+<strong>Metformin</strong> har for tiden <strong>3 nyhetssaker</strong> og 5 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,27 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Metformin med de siste
 <p><a href="{{ '/drugs/metformin/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (1)
+## Relaterte nyheter (3)
+
+### [Farlige komplikasjoner kan føre til at personer med diabetes mister synet.](https://news.google.com/rss/articles/CBMinAFBVV95cUxNSmp0NFdYRVhOWTZTTlRudmtVMi1qNHB5blBUeFo1MFFVZE52eU9jQi1rdlRTZG0xOXoxOEpVeTFJak82UWtnU3AtNVQwWTNMdFVnSGxNR3hHLVRfOGgyUVlzRkI3UE84RnBxUTQyeWV3TUN6dm5hMVktdmgtWjkxZ21rWGEtaHZLeURlenUxbFVOT2tLcVd5eHF2ZFk?oc=5)
+
+2026-12-09 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Sammenheng: “diabetes” → opprinnelig indikasjon</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxNSmp0NFdYRVhOWTZTTlRudmtVMi1qNHB5blBUeFo1MFFVZE52eU9jQi1rdlRTZG0xOXoxOEpVeTFJak82UWtnU3AtNVQwWTNMdFVnSGxNR3hHLVRfOGgyUVlzRkI3UE84RnBxUTQyeWV3TUN6dm5hMVktdmgtWjkxZ21rWGEtaHZLeURlenUxbFVOT2tLcVd5eHF2ZFk?oc=5)
+
+---
+
+### [Forbedring av kapasiteten til behandling av endokrine sykdommer og diabetes.](https://news.google.com/rss/articles/CBMijAFBVV95cUxPZjB6dV9kNjQ2d3RyWWNPMG5keVlYWEhWTlkwWUZoUkxnSG1KU2RycEpzbDUzUzVaRE1FM0JhVUE3U3FZR093dUpITlJNQnBNNG55d0RoNDc2QXM5Y3JLOGJZNk01UmVHVDBRbHpMdnhEUk0xTjV5aksxRHVtYnpPS3hCVExLR3lhV2Y2Yg?oc=5)
+
+2026-12-09 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Sammenheng: “diabetes” → opprinnelig indikasjon</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxPZjB6dV9kNjQ2d3RyWWNPMG5keVlYWEhWTlkwWUZoUkxnSG1KU2RycEpzbDUzUzVaRE1FM0JhVUE3U3FZR093dUpITlJNQnBNNG55d0RoNDc2QXM5Y3JLOGJZNk01UmVHVDBRbHpMdnhEUk0xTjV5aksxRHVtYnpPS3hCVExLR3lhV2Y2Yg?oc=5)
+
+---
 
 ### [Kroppsformen kan avsløre om du er utsatt for hjertesykdom og diabetes, viser ny studie - Illustrert Vitenskap](https://news.google.com/rss/articles/CBMirgFBVV95cUxNdEt5VmxwZ1JhM21XN04tT2FHekVGM0Rmc1FSNFhFc3EtWXRHRW5mMldhMkNIaThZQVVHSUc4c0JlZGZKdXM1RG5BMlUzYXpuT2Z5b2tUQjhiWkZNQTRrTzhTQmdiQmt0LUtnSU1QYk5jZXNVNkV5aGY2WUlJeDRQN053a1R3M21NNTN3c2JadFZHUEI1R3J4ZUFWMF81STdrRVJXN2ZndkpqSDRFS2c?oc=5)
 

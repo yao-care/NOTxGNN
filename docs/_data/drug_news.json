@@ -3,12 +3,12 @@
     {
       "url": "/news/aflibercept/",
       "title": "Nyheter om Aflibercept",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Nyheter om diabetes (diabetes mellitus)",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/agomelatine/": [
@@ -345,12 +345,12 @@
     {
       "url": "/news/empagliflozin/",
       "title": "Nyheter om Empagliflozin",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Nyheter om diabetes (diabetes mellitus)",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/entacapone/": [
@@ -446,24 +446,24 @@
     {
       "url": "/news/glimepiride/",
       "title": "Nyheter om Glimepiride",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Nyheter om diabetes (diabetes mellitus)",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/glucagon/": [
     {
       "url": "/news/glucagon/",
       "title": "Nyheter om Glucagon",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Nyheter om diabetes (diabetes mellitus)",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/idelalisib/": [
@@ -670,12 +670,12 @@
     {
       "url": "/news/metformin/",
       "title": "Nyheter om Metformin",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Nyheter om diabetes (diabetes mellitus)",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/methylphenidate/": [
@@ -800,12 +800,12 @@
     {
       "url": "/news/pioglitazone/",
       "title": "Nyheter om Pioglitazone",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Nyheter om diabetes (diabetes mellitus)",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/pitolisant/": [
@@ -1204,12 +1204,12 @@
     {
       "url": "/news/vildagliptin/",
       "title": "Nyheter om Vildagliptin",
-      "count": 1
+      "count": 3
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Nyheter om diabetes (diabetes mellitus)",
-      "count": 1
+      "count": 3
     }
   ],
   "/drugs/vortioxetine/": [
