@@ -117,6 +117,18 @@
       "count": 1
     }
   ],
+  "/drugs/brigatinib/": [
+    {
+      "url": "/news/brigatinib/",
+      "title": "Nyheter om Brigatinib",
+      "count": 1
+    },
+    {
+      "url": "/news/small-cell-lung-carcinoma/",
+      "title": "Nyheter om småcellet lungekreft (small cell lung carcinoma)",
+      "count": 1
+    }
+  ],
   "/drugs/brodalumab/": [
     {
       "url": "/news/brodalumab/",
@@ -139,6 +151,18 @@
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
       "count": 9
+    }
+  ],
+  "/drugs/ceritinib/": [
+    {
+      "url": "/news/ceritinib/",
+      "title": "Nyheter om Ceritinib",
+      "count": 1
+    },
+    {
+      "url": "/news/small-cell-lung-carcinoma/",
+      "title": "Nyheter om småcellet lungekreft (small cell lung carcinoma)",
+      "count": 1
     }
   ],
   "/drugs/cilastatin/": [
@@ -187,16 +211,33 @@
       "count": 2
     }
   ],
+  "/drugs/crizotinib/": [
+    {
+      "url": "/news/crizotinib/",
+      "title": "Nyheter om Crizotinib",
+      "count": 1
+    },
+    {
+      "url": "/news/small-cell-lung-carcinoma/",
+      "title": "Nyheter om småcellet lungekreft (small cell lung carcinoma)",
+      "count": 1
+    }
+  ],
   "/drugs/cytarabine/": [
     {
       "url": "/news/cytarabine/",
       "title": "Nyheter om Cytarabine",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om svulst (cancer)",
       "count": 15
+    },
+    {
+      "url": "/news/small-cell-lung-carcinoma/",
+      "title": "Nyheter om småcellet lungekreft (small cell lung carcinoma)",
+      "count": 1
     }
   ],
   "/drugs/dasatinib/": [
@@ -215,12 +256,17 @@
     {
       "url": "/news/daunorubicin/",
       "title": "Nyheter om Daunorubicin",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om svulst (cancer)",
       "count": 15
+    },
+    {
+      "url": "/news/small-cell-lung-carcinoma/",
+      "title": "Nyheter om småcellet lungekreft (small cell lung carcinoma)",
+      "count": 1
     }
   ],
   "/drugs/desloratadine/": [
@@ -280,6 +326,18 @@
     {
       "url": "/news/dermatitis/",
       "title": "Nyheter om Dermatitt (dermatitis)",
+      "count": 1
+    }
+  ],
+  "/drugs/durvalumab/": [
+    {
+      "url": "/news/durvalumab/",
+      "title": "Nyheter om Durvalumab",
+      "count": 1
+    },
+    {
+      "url": "/news/small-cell-lung-carcinoma/",
+      "title": "Nyheter om småcellet lungekreft (small cell lung carcinoma)",
       "count": 1
     }
   ],
@@ -370,6 +428,18 @@
       "url": "/news/migraine-disorder/",
       "title": "Nyheter om migrene (migraine disorder)",
       "count": 2
+    }
+  ],
+  "/drugs/gefitinib/": [
+    {
+      "url": "/news/gefitinib/",
+      "title": "Nyheter om Gefitinib",
+      "count": 1
+    },
+    {
+      "url": "/news/small-cell-lung-carcinoma/",
+      "title": "Nyheter om småcellet lungekreft (small cell lung carcinoma)",
+      "count": 1
     }
   ],
   "/drugs/glimepiride/": [
@@ -514,6 +584,18 @@
       "count": 1
     }
   ],
+  "/drugs/lorlatinib/": [
+    {
+      "url": "/news/lorlatinib/",
+      "title": "Nyheter om Lorlatinib",
+      "count": 1
+    },
+    {
+      "url": "/news/small-cell-lung-carcinoma/",
+      "title": "Nyheter om småcellet lungekreft (small cell lung carcinoma)",
+      "count": 1
+    }
+  ],
   "/drugs/loxapine/": [
     {
       "url": "/news/loxapine/",
@@ -571,12 +653,17 @@
     {
       "url": "/news/mercaptopurine/",
       "title": "Nyheter om Mercaptopurine",
-      "count": 15
+      "count": 16
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om svulst (cancer)",
       "count": 15
+    },
+    {
+      "url": "/news/small-cell-lung-carcinoma/",
+      "title": "Nyheter om småcellet lungekreft (small cell lung carcinoma)",
+      "count": 1
     }
   ],
   "/drugs/metformin/": [
@@ -932,12 +1019,17 @@
     {
       "url": "/news/selpercatinib/",
       "title": "Nyheter om Selpercatinib",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Nyheter om migrene (migraine disorder)",
       "count": 2
+    },
+    {
+      "url": "/news/small-cell-lung-carcinoma/",
+      "title": "Nyheter om småcellet lungekreft (small cell lung carcinoma)",
+      "count": 1
     }
   ],
   "/drugs/solriamfetol/": [
@@ -1022,6 +1114,18 @@
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Nyheter om PLAN (pla2g6-associated neurodegeneration)",
       "count": 24
+    }
+  ],
+  "/drugs/topotecan/": [
+    {
+      "url": "/news/topotecan/",
+      "title": "Nyheter om Topotecan",
+      "count": 1
+    },
+    {
+      "url": "/news/small-cell-lung-carcinoma/",
+      "title": "Nyheter om småcellet lungekreft (small cell lung carcinoma)",
+      "count": 1
     }
   ],
   "/drugs/travoprost/": [

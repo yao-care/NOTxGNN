@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Cytarabine. 9 predikerte indikasjoner."
 permalink: /news/cytarabine/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Nyheter om Cytarabine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Cytarabine?">
-<strong>Cytarabine</strong> har for tiden <strong>15 nyhetssaker</strong> og 9 predikerte indikasjoner.
+<strong>Cytarabine</strong> har for tiden <strong>16 nyhetssaker</strong> og 9 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Cytarabine med de sist
 <p><a href="{{ '/drugs/cytarabine/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (15)
+## Relaterte nyheter (16)
+
+### [Ny studie på behandling av småcellet lungekreft](https://news.google.com/rss/articles/CBMibkFVX3lxTE9vVWx4by13TTNmbmN3NWdaOUdlcmlUbm9UNWdiOGp5ZER1bnVUeHF2Z0paSjE1aUZPeVF2Rm93VmowRGVlMWhmbVJoV2d0OHU0UE9CTFl5ay1Qam53ZGgxcjQ2ZjRJNjdjQS1GWE13?oc=5)
+
+2026-12-08 <span class="news-indication-tag">småcellet lungekreft</span>
+
+<span class="news-basis">Sammenheng: “småcellet lungekreft” → predikert indikasjon «småcellet lungekarsinom (small cell lung carcinoma)» (L3)</span>
+
+Kilde: [Kreftforeningen](https://news.google.com/rss/articles/CBMibkFVX3lxTE9vVWx4by13TTNmbmN3NWdaOUdlcmlUbm9UNWdiOGp5ZER1bnVUeHF2Z0paSjE1aUZPeVF2Rm93VmowRGVlMWhmbVJoV2d0OHU0UE9CTFl5ay1Qam53ZGgxcjQ2ZjRJNjdjQS1GWE13?oc=5)
+
+---
 
 ### [En merkelig svulst plaget den unge jenta i mange år.](https://news.google.com/rss/articles/CBMidkFVX3lxTFBLUHlKTEJFNHZpWldoZFBCV18wVFhhZUZfSjk2OXM5V1JGVTNUNEprSjJwVnFRZnhSVVBBZWJST1VNSk4teXlhUVhjT0hTODV4WmF6YnVLVmctSy1HR0Q1b1FmbmJtLW04RWFnandVTEh6czlrUUE?oc=5)
 

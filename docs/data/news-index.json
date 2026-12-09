@@ -1,7 +1,147 @@
 {
-  "generated": "2026-12-08T14:14:36.226230+00:00",
-  "count": 82,
+  "generated": "2026-12-09T00:59:28.883980+00:00",
+  "count": 83,
   "news": [
+    {
+      "id": "925df134fd96",
+      "title": "Ny studie på behandling av småcellet lungekreft",
+      "published": "2026-12-08T12:46:51+00:00",
+      "sources": [
+        {
+          "name": "Kreftforeningen",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9vVWx4by13TTNmbmN3NWdaOUdlcmlUbm9UNWdiOGp5ZER1bnVUeHF2Z0paSjE1aUZPeVF2Rm93VmowRGVlMWhmbVJoV2d0OHU0UE9CTFl5ay1Qam53ZGgxcjQ2ZjRJNjdjQS1GWE13?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "small cell lung carcinoma",
+          "keyword": "småcellet lungekreft",
+          "related_drugs": [
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "defa6f0800e3",
+      "title": "Arbeidsliv, Lokale nyheter | Ikke bare brød hos Siv: Slår et slag for noe annet enn de syv slag - Porsgrunns Dagblad",
+      "published": "2026-12-08T10:39:53+00:00",
+      "sources": [
+        {
+          "name": "Porsgrunns Dagblad",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNFhJYUJ2WHA1Qzk4bWUxSEdCaTdhcWlGZUFxMEJqNzJQZy03enZjSkNfVWxIRi1JcGRMYWZfajdoUkJWaDVvR1pPZTRqd0VmaVl2VFhyQ3dVeTZjMWRRMmZ6WFc0SHNFNnRKX2h2a000ZHJzU20tQVJSUjNrUFEtZUF2a3VDTTRDeU1qNVVGSXF0SFVpdFNYSnZWTGtUUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "slag",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "672551b624ed",
+      "title": "Unike grotter i Trysil kartlagt – de eneste av sitt slag i Sør-Norge!",
+      "published": "2026-12-08T08:27:01+00:00",
+      "sources": [
+        {
+          "name": "Statsforvalteren.no",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWWdHOERmaTlKbzh2eElwbHl2ZVlnLUNCLXVJdVRQZGtCOGJiZ2U3cktHZk9ybVYtelBWVG4tWXFyOGwwYmpYMTNVN3pIUVhibjFzWEwyQ2hGWEt6U1ZzelFQYV9ndzZHbVVTVEhlNmlVaGhMOHJNRElJUlowV3RlamhkYzAzV09DYk5lRQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "slag",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c21c21bc12d5",
+      "title": "Biljard: Vietnamesisk spiller overrasker med en rekke imponerende slag på åpningsdagen av VM i Egypt.",
+      "published": "2026-12-08T02:29:30+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOUowZkIzYlJWMmV2dWV0RWVaMC14UmxJcDdTQXlvaHlIZzdrQ0hWSHgyQkRSbFhFTmxfQklob0VsNHg2OXNudVVCaUhaOVlEN21WdzA0TkFia2FRQzNwek9Ic2VBcXZFTW01OTZuZnpYdXJiUV9TU0tGV0pMcHBkNl9adTlKN1ZuWUZpMFlnVDE5ZmYzeW4ySUsyN3ZHQ19sRl9XQlVaV2hlUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "slag",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9e89596d27d9",
+      "title": "Byens politiske og sosiale organisasjoners emuleringsblokk: Spredning av den patriotiske emuleringsbevegelsen.",
+      "published": "2026-12-07T17:26:33+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNN0xFZlJQTE12ay1qS1M1ZEtMOW9BSmRqMTFQSVQ2elk1cFBJOWo1ZWVqcW9tdW5hbzJCWmIta0J5ckhyY25XcmNTRVhCclAzaUF4a1l5RW5mX21wd2xVWmJuVFA3Q01aUjJ1MzBmVEt5ZUlnUWtKdzQ1U3p0dHY0RzhXOWp1VDRzZmkxNXNZWmt1aGtWOHNTWk1hNlUta0FSVjJCZ3EzdUlGX1JHNDlicERNRQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "metastatic neoplasm",
+          "keyword": "spredning",
+          "related_drugs": [
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "bc920e1558e2",
       "title": "(+) Innfører ny behandling ved depresjon: – Vi trenger dette i verktøykassen - Dagens Medisin",
@@ -18,6 +158,43 @@
           "name": "depression",
           "keyword": "depresjon",
           "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "6eb5ca7b2c4d",
+      "title": "Mange med schizofreni dør av hjertesykdom ingen vet de har",
+      "published": "2026-12-07T03:07:13+00:00",
+      "sources": [
+        {
+          "name": "Gemini.no",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRm0tYllBOUxNeEg3MmtfYWs1VTNxNlRDNkxielpFemxCeURDSy1RRGxlLXExNzVLdHNLVzA0clcyYlI0dGFOWUlxeTBITGJmZ3RkeUxzeF8xdGZUSWtwYjd6SWJlZjlyVFF3WE8wQl9NMkZDeWJkTVFXWEsyaXppV1BLOHV0NWFFdl9DdlVn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "hjertesykdom",
+          "related_drugs": [
+            {
+              "slug": "valsartan",
+              "name": "Valsartan",
+              "url": "/drugs/valsartan/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizofreni",
+          "related_drugs": [
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            }
+          ]
         }
       ]
     },
@@ -66,31 +243,6 @@
               "slug": "brodalumab",
               "name": "Brodalumab",
               "url": "/drugs/brodalumab/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "672551b624ed",
-      "title": "Unike grotter i Trysil kartlagt – de eneste av sitt slag i Sør-Norge!",
-      "published": "2026-12-08T08:27:01+00:00",
-      "sources": [
-        {
-          "name": "Statsforvalteren.no",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWWdHOERmaTlKbzh2eElwbHl2ZVlnLUNCLXVJdVRQZGtCOGJiZ2U3cktHZk9ybVYtelBWVG4tWXFyOGwwYmpYMTNVN3pIUVhibjFzWEwyQ2hGWEt6U1ZzelFQYV9ndzZHbVVTVEhlNmlVaGhMOHJNRElJUlowV3RlamhkYzAzV09DYk5lRQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "slag",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
             }
           ]
         }
@@ -321,123 +473,6 @@
               "slug": "vandetanib",
               "name": "Vandetanib",
               "url": "/drugs/vandetanib/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c21c21bc12d5",
-      "title": "Biljard: Vietnamesisk spiller overrasker med en rekke imponerende slag på åpningsdagen av VM i Egypt.",
-      "published": "2026-12-08T02:29:30+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOUowZkIzYlJWMmV2dWV0RWVaMC14UmxJcDdTQXlvaHlIZzdrQ0hWSHgyQkRSbFhFTmxfQklob0VsNHg2OXNudVVCaUhaOVlEN21WdzA0TkFia2FRQzNwek9Ic2VBcXZFTW01OTZuZnpYdXJiUV9TU0tGV0pMcHBkNl9adTlKN1ZuWUZpMFlnVDE5ZmYzeW4ySUsyN3ZHQ19sRl9XQlVaV2hlUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "slag",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "9e89596d27d9",
-      "title": "Byens politiske og sosiale organisasjoners emuleringsblokk: Spredning av den patriotiske emuleringsbevegelsen.",
-      "published": "2026-12-07T17:26:33+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNN0xFZlJQTE12ay1qS1M1ZEtMOW9BSmRqMTFQSVQ2elk1cFBJOWo1ZWVqcW9tdW5hbzJCWmIta0J5ckhyY25XcmNTRVhCclAzaUF4a1l5RW5mX21wd2xVWmJuVFA3Q01aUjJ1MzBmVEt5ZUlnUWtKdzQ1U3p0dHY0RzhXOWp1VDRzZmkxNXNZWmt1aGtWOHNTWk1hNlUta0FSVjJCZ3EzdUlGX1JHNDlicERNRQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "metastatic neoplasm",
-          "keyword": "spredning",
-          "related_drugs": [
-            {
-              "slug": "ofatumumab",
-              "name": "Ofatumumab",
-              "url": "/drugs/ofatumumab/"
-            },
-            {
-              "slug": "venetoclax",
-              "name": "Venetoclax",
-              "url": "/drugs/venetoclax/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "defa6f0800e3",
-      "title": "Arbeidsliv, Lokale nyheter | Ikke bare brød hos Siv: Slår et slag for noe annet enn de syv slag - Porsgrunns Dagblad",
-      "published": "2026-12-07T15:34:32+00:00",
-      "sources": [
-        {
-          "name": "Porsgrunns Dagblad",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNFhJYUJ2WHA1Qzk4bWUxSEdCaTdhcWlGZUFxMEJqNzJQZy03enZjSkNfVWxIRi1JcGRMYWZfajdoUkJWaDVvR1pPZTRqd0VmaVl2VFhyQ3dVeTZjMWRRMmZ6WFc0SHNFNnRKX2h2a000ZHJzU20tQVJSUjNrUFEtZUF2a3VDTTRDeU1qNVVGSXF0SFVpdFNYSnZWTGtUUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "slag",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "6eb5ca7b2c4d",
-      "title": "Mange med schizofreni dør av hjertesykdom ingen vet de har",
-      "published": "2026-12-07T03:07:13+00:00",
-      "sources": [
-        {
-          "name": "Gemini.no",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRm0tYllBOUxNeEg3MmtfYWs1VTNxNlRDNkxielpFemxCeURDSy1RRGxlLXExNzVLdHNLVzA0clcyYlI0dGFOWUlxeTBITGJmZ3RkeUxzeF8xdGZUSWtwYjd6SWJlZjlyVFF3WE8wQl9NMkZDeWJkTVFXWEsyaXppV1BLOHV0NWFFdl9DdlVn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "heart disease",
-          "keyword": "hjertesykdom",
-          "related_drugs": [
-            {
-              "slug": "valsartan",
-              "name": "Valsartan",
-              "url": "/drugs/valsartan/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "schizophrenia",
-          "keyword": "schizofreni",
-          "related_drugs": [
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
             }
           ]
         }

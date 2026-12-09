@@ -1,56 +1,346 @@
 {
-  "last_updated": "2026-12-08T14:14:36.128314+00:00",
-  "total_count": 109,
-  "matched_count": 82,
+  "last_updated": "2026-12-09T00:59:28.767189+00:00",
+  "total_count": 118,
+  "matched_count": 83,
   "news": [
     {
-      "id": "9e2f5d99f392",
-      "title": "Vil ha flere vestlandsstemmer i studentpolitikken",
-      "published": "2026-12-08T09:16:09+00:00",
-      "summary": "Vil ha flere vestlandsstemmer i studentpolitikken&nbsp;&nbsp;Studvest",
+      "id": "c5ac7b79e191",
+      "title": "Fikk fire økter til å gjøre Petter kampklar: – Jeg er trener, jeg er jo ikke trollmann",
+      "published": "2026-12-08T18:30:00+00:00",
+      "summary": "Fikk fire økter til å gjøre Petter kampklar: – Jeg er trener, jeg er jo ikke trollmann&nbsp;&nbsp;hitra-froya.no",
       "sources": [
         {
-          "name": "Studvest",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1TWVhqSTZSRmtpTzhaUWowaERXemlMMW1SWXBvZm50c215Z1ppdndyNDFBRWt2ZXdqN2NuTzZGRi02M2EwazVlWTlwZzVTZ2tIblduWUhQQW16Nzl4Tm4yNTVmLVAxeUdndHg0VlBLOHJ5S1l1MS1oeEo4eC0?oc=5"
+          "name": "hitra-froya.no",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORHBmaERtclRJWDNPR0dXWGEwTENMM0ZpdGtYYk9RZDJMRFVRTy1GMnNZcGlmMVFwdHlJUzZvR3NqdDNXUTlNNUdKcmtVOHRBLUlHYlN1SkRTdG5LVmRUZVM3cU92VW1UMC1ha3BIcXpwX0J1NERHOHp1Nko0ZzRIc0V1QUlxWnVENEZJU01WYUVFT1JZV0xiV1Z1TVVwcUhsb1JJb3pDNllQTUtXaHBPMVh3a0E3dXl1c1lOYnVNM19OZUg1MWc?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "7fda4222e322",
-      "title": "– Ingen grunn til å forvente at covid blir stadig mildere",
-      "published": "2026-12-07T23:01:13+00:00",
-      "summary": "– Ingen grunn til å forvente at covid blir stadig mildere&nbsp;&nbsp;Forskning.no",
+      "id": "d739ecc45f7f",
+      "title": "Helsedepartementet delegerer myndighet til å håndtere administrative prosedyrer knyttet til tillegg av spesielle medisinske teknikker.",
+      "published": "2026-12-08T17:21:13+00:00",
+      "summary": "Helsedepartementet delegerer myndighet til å håndtere administrative prosedyrer knyttet til tillegg av spesielle medisinske teknikker.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Forskning.no",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcWN4UVg5dHF5OE5uWTQ4Wjh4bkNiRkF1c3k0d2tVUHZuUEpyRWxONWtsbG4wek1reUdvdnFxQmlXb2JMVDZ3cWNzVFRfMV9kc2d3dkN6YVNXX1pTZTI0ZVhSRE5SYlJqdVdBVjlpVlAzZU5PeHhLV09LQ2VWMHJDQUdOc3liMmVrMDBfSDhlamNJWXBVbWNtLWNfemFnenotSjBXNmM1ZHdMM09lLUVwNnpB?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTjlrd1Q5WU95MVkzQ3c2bTNWZ2pLSm9rUm1pOWo4Qk5sbWo2Vi1uZ3Y2NUx3bE1kLWlfWkpCcjlaRG9ra3pWcGIxR2NZTGlwajE5d0ZfSHIyMDBjMm5sc1RXVFZwa0ZLN19RQ0FTQVhaVkpocWY1QTVHQTU4NXJMWmd5ZjlpRDV4QUpNSFJXdWh1clRMdlBLRjZ2ZWlVT202X19yRWlQYzZIVENJZHQ4X3RwUm5fQXBJ?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "7aa3fe391dc7",
-      "title": "Nå må vi gi oss med roingen",
-      "published": "2026-12-07T14:03:53+00:00",
-      "summary": "Nå må vi gi oss med roingen&nbsp;&nbsp;Studvest",
+      "id": "8bb23fb5a11e",
+      "title": "Fremme samarbeid mellom Vietnam og Tsjekkia innen opplæring av medisinsk personell.",
+      "published": "2026-12-08T17:21:13+00:00",
+      "summary": "Fremme samarbeid mellom Vietnam og Tsjekkia innen opplæring av medisinsk personell.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Studvest",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8tMWFrLVFWTHY4WGRwbzJVcWhIM1pEd0swQTJRX2JDNEUtREdPNzlmYXcwMTltaHM0WXFWOUMwVXNvY1J0NEFKYkt2bFcyNzFrXzJIaVA5c0o2cUZxcXB4WXVUVmQtenEwNm9HY2dLSHJPREFX?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcWNpM3lNeUR4SzhPWjlFVjV2OUNQUGdYNXE1UGtRYTF3SlU0SE1NR3g4SnpITGFpUy03S1hzcGFLcVpXbHN0cTczd0hJTUNkZEtfWGlXN3U4UE00NjFqd3VBQkJpVXFMRm40azBWU2tBYWh0MFlyT245eldDOFNIeFV6UWp3Mk5fWDBNeHRKVVdXcEZRWG1v?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "4d530ac436cf",
-      "title": "Julenissen er tilbake med mer blod og julestemning",
-      "published": "2026-12-07T13:23:50+00:00",
-      "summary": "Julenissen er tilbake med mer blod og julestemning&nbsp;&nbsp;Studvest",
+      "id": "de7ee398020f",
+      "title": "Samarbeid for å forbedre kvaliteten på kreftbehandlingen ved Ho Chi Minh City Oncology Hospital",
+      "published": "2026-12-08T17:21:13+00:00",
+      "summary": "Samarbeid for å forbedre kvaliteten på kreftbehandlingen ved Ho Chi Minh City Oncology Hospital&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Studvest",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MdGtYelY5QnBGdVdNMlNPNnAwa3N2bFVReXZHWGRKWmpmXzhsQXNabDBSRFlsS2UxRDl1VUpfUEdQRExDOWRkQnJPWVBsOEJKZmJwaVFQRUVxZllhVUR1R0lEOXc5WUlC?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT1pFNTBIdXNJZ1F6aG4yT1ItY3BNdHNvWWl0M3dyUTVkVTYxbTNRaTBtc0hJNi1EMi1saE1kUU9MUHA0QllrVU16eHV0VzJEWE9ZZzgySjNBb2tWSkpNelZkdl91VXgteHhUSUhnaVdVc1R6ZDJYTnI2WWFmMEc5NmVvMW9KYjRpcXA4N3hzQklDWUUzRHAtYzhVdW9kM2l3ZE5ldVZxam1LV1FMY2pGYzF1ckNrUQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "7d22c582cb02",
+      "title": "Epana henter 118 millioner dollar til utvikling av AI-veiledede legemidler mot autoimmune sykdommer",
+      "published": "2026-12-08T15:44:01+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Unite.AI",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSDNQeG9FSVNvVnNwOW5RVUc3UEU3ajNCbG5KdVpZcDhCcHZWS01ZOXFCOHRzNkJtNGVBSVpnQy1WTE1MZXhZZ2dxNnZhSTI0c0dUSi1pTFd5cVhCYm93VXVpRVBFUldDQjA2aDRLcEphOE0zeDNpQ2F5NjFlMnZ0cTkxY3VBbTExVGlfQg?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "bff5b8515bbf",
+      "title": "Rasismeskandale i Frankrike - TV 2",
+      "published": "2026-12-08T15:09:15+00:00",
+      "summary": "Rasismeskandale i Frankrike&nbsp;&nbsp;TV 2",
+      "sources": [
+        {
+          "name": "TV 2",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB1M0NDdlZQa05MX01GZjh2UVdtNVpxbWNHemNfRmFyS0NsWlJEMFpKQkYtNVQ5R3AyT2x3a0NSZDRsUDJKTDFFWjFnTDdhY091MVlxMWhFdUgyemcwMG1VRHRtcmJNdFN3bXBlTGU3RQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "4b21101cbe87",
+      "title": "Fransk toppfotball: Klubbansatte fikk sparken etter rasismeskandale - Radio Haugaland",
+      "published": "2026-12-08T15:05:21+00:00",
+      "summary": "Fransk toppfotball: Klubbansatte fikk sparken etter rasismeskandale&nbsp;&nbsp;Radio Haugaland",
+      "sources": [
+        {
+          "name": "Radio Haugaland",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVWZsQ24zTmp2TDEyTEt2MmhsMDlTSEZBTWk0cDFnc2ZKaGVlS1RPLXg2WXh2RFBrSGRnMWQ2ME5OZHRzMFhkWWRTcEQ3Tk9LZlcxZnB0V3RaYW1TaWFYOUR3X2JBaXdfM2RlcU5BX0VwaDMtMEFXVl85OHdCd0dYTWttVkx6ZHFkNXUzaDNB?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "421f261cc233",
+      "title": "– Godt brannvesenet fikk raskt kontroll - Stavanger Aftenblad",
+      "published": "2026-12-08T13:06:51+00:00",
+      "summary": "– Godt brannvesenet fikk raskt kontroll&nbsp;&nbsp;Stavanger Aftenblad",
+      "sources": [
+        {
+          "name": "Stavanger Aftenblad",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9DeDJ5R01rZlhBS0wxUUZIZ0JzS0ZBTHF1S043bVBDSzh6Y2J4dVRCUVBZMXRUZmV5TUZEaUt2SFQ0cDBXemZWamdGanphNVBVUmpzVTBfRUZ0LUItdkd3Qk5hTjlLOXh6THJZeUZCdWRKYUU?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "925df134fd96",
+      "title": "Ny studie på behandling av småcellet lungekreft",
+      "published": "2026-12-08T12:46:51+00:00",
+      "summary": "Ny studie på behandling av småcellet lungekreft&nbsp;&nbsp;Kreftforeningen",
+      "sources": [
+        {
+          "name": "Kreftforeningen",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9vVWx4by13TTNmbmN3NWdaOUdlcmlUbm9UNWdiOGp5ZER1bnVUeHF2Z0paSjE1aUZPeVF2Rm93VmowRGVlMWhmbVJoV2d0OHU0UE9CTFl5ay1Qam53ZGgxcjQ2ZjRJNjdjQS1GWE13?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "small cell lung carcinoma",
+          "keyword": "småcellet lungekreft"
+        }
+      ]
+    },
+    {
+      "id": "3f3006465be4",
+      "title": "Trivelig julekonsert",
+      "published": "2026-12-08T10:45:00+00:00",
+      "summary": "Trivelig julekonsert&nbsp;&nbsp;driva.no",
+      "sources": [
+        {
+          "name": "driva.no",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5mSjNHNnF5Q3VXRzF0WHdGRnhKc3RCV0dWUzRrZVFqcXprMGFqSzEyRjc0dWwzOXYyN0wtVk9IeUtZeDhmMVBtUExkak9MX1pBNnc5Sk1KcmV1a2FIMVJTRnB4OXJRUEpw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "defa6f0800e3",
+      "title": "Arbeidsliv, Lokale nyheter | Ikke bare brød hos Siv: Slår et slag for noe annet enn de syv slag - Porsgrunns Dagblad",
+      "published": "2026-12-08T10:39:53+00:00",
+      "summary": "Arbeidsliv, Lokale nyheter | Ikke bare brød hos Siv: Slår et slag for noe annet enn de syv slag&nbsp;&nbsp;Porsgrunns Dagblad",
+      "sources": [
+        {
+          "name": "Porsgrunns Dagblad",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNFhJYUJ2WHA1Qzk4bWUxSEdCaTdhcWlGZUFxMEJqNzJQZy03enZjSkNfVWxIRi1JcGRMYWZfajdoUkJWaDVvR1pPZTRqd0VmaVl2VFhyQ3dVeTZjMWRRMmZ6WFc0SHNFNnRKX2h2a000ZHJzU20tQVJSUjNrUFEtZUF2a3VDTTRDeU1qNVVGSXF0SFVpdFNYSnZWTGtUUQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "slag"
+        }
+      ]
+    },
+    {
+      "id": "bd93843f9989",
+      "title": "Trivelig førjulsstund i Valsøyfjord kirke",
+      "published": "2026-12-08T10:38:11+00:00",
+      "summary": "Trivelig førjulsstund i Valsøyfjord kirke&nbsp;&nbsp;Søvesten",
+      "sources": [
+        {
+          "name": "Søvesten",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5zOEZnVS1iRmNVaTFnS2laUjB4MVhoUDk5RnJFNGE3OS1kclJEeWJ3MjV0UEVUTTh4dHNTSS1zeHY0NFVWUGJvaW5lQ0JyaHdlRXp2aXRfd3ZzNmFZeWM4ZzVDRFB4ejFQYXRQYy1vbVowbTR6TU5FZ1h4NXV5dw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "3e8177a6917b",
+      "title": "3000 søvnspesialister samlet til spennende samling - Oslo universitetssykehus",
+      "published": "2026-12-08T10:21:32+00:00",
+      "summary": "3000 søvnspesialister samlet til spennende samling&nbsp;&nbsp;Oslo universitetssykehus",
+      "sources": [
+        {
+          "name": "Oslo universitetssykehus",
+          "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPZ21fbllKWExya2FqaE9XYVdrSkNNRWM0WU94VEpqZmVmMzFjTlYwSGlnUEdDU1o0akhMdy1kZTc5TTMxZU85SHF1eXg0NHpKdUljUF9NSFZnUUl2TXFrOXdUWkZQcjloUGNrblhxZ2x4SUVfSGlnaWM4c2YzUDk5Ykt0TG5DcXY3MFVnUTNVbzVha01JRERiVV9lY2FfbmNocWIzUi1DWExkRFZjSnhqSTN3bTZDTkpCX0lkaXJac29WZFBkakhrMDhCS1o1cC12THNJcUpONlp6ZGRRNnUwNWRVZ3laWWxzUkMtLTlfX3A3b1pVTFoxbUktN1UtY0k4R0x4NVhhYzhsTDZQaWFtVWE3UG8tMTJxS2hz?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "672551b624ed",
+      "title": "Unike grotter i Trysil kartlagt – de eneste av sitt slag i Sør-Norge!",
+      "published": "2026-12-08T08:27:01+00:00",
+      "summary": "Unike grotter i Trysil kartlagt – de eneste av sitt slag i Sør-Norge!&nbsp;&nbsp;Statsforvalteren.no",
+      "sources": [
+        {
+          "name": "Statsforvalteren.no",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWWdHOERmaTlKbzh2eElwbHl2ZVlnLUNCLXVJdVRQZGtCOGJiZ2U3cktHZk9ybVYtelBWVG4tWXFyOGwwYmpYMTNVN3pIUVhibjFzWEwyQ2hGWEt6U1ZzelFQYV9ndzZHbVVTVEhlNmlVaGhMOHJNRElJUlowV3RlamhkYzAzV09DYk5lRQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "slag"
+        }
+      ]
+    },
+    {
+      "id": "24d09f1d6114",
+      "title": "Så skriv det inn i loven, da - Dagens Næringsliv",
+      "published": "2026-12-08T08:02:00+00:00",
+      "summary": "Så skriv det inn i loven, da&nbsp;&nbsp;Dagens Næringsliv",
+      "sources": [
+        {
+          "name": "Dagens Næringsliv",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1LckFBOUt0OWg0a3FCMkhQNHh5U3RfUnRqODVrNnFTQWxhSmRUMUVEMTVoTDY3TVRfU3dJcUZMRjlkakQybHVISHpMajl5LS1VbzFrM3N2b2I5STdId3dCRWxWUXZmVWlBckdELWdYV2FtaGc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "f6d2c6fae151",
+      "title": "Nasjonalt tilsynsprogram for produksjon av skjell og andre bløtdyr – prøver analysert i 2025 for kjemiske forurensende stoffer og mikroorganismer",
+      "published": "2026-12-08T07:36:59+00:00",
+      "summary": "Nasjonalt tilsynsprogram for produksjon av skjell og andre bløtdyr – prøver analysert i 2025 for kjemiske forurensende stoffer og mikroorganismer&nbsp;&nbsp;Havforskningsinstituttet",
+      "sources": [
+        {
+          "name": "Havforskningsinstituttet",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB6d1p5LWZLWlJDWEdsUzU2MERnOXhxU2R2X3BOVWI5cjR5eU1PRXJnQXVlSjFLSGFScW1nbkR1aDI3cU9zeVFJRWhqWmgyZ0VOY3d3SVBLSDhJUEVERDVwQ190ZHhUenRESExIOVRhRTFfdnNsWk9lNQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "ea11a94c2d8b",
+      "title": "12 altaværinger vil erstatte Ida",
+      "published": "2026-12-08T06:30:00+00:00",
+      "summary": "12 altaværinger vil erstatte Ida&nbsp;&nbsp;altaposten.no",
+      "sources": [
+        {
+          "name": "altaposten.no",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeVdYX3U2enRTOUNuNmM0TDlUM1RoVS0xZWU2WVNNUjJFT21naTFzRjNvcUpFSExWaEFnUWV1QXU5TDZYY2pQeVBSZFFEckFTcDdxeGFJXzcwalhMbDlIX3FUZlZYS3hBV3F6T3VxLXNacWZvZzJpT3o2TUdwankxbnJR?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "c836d9601ce3",
+      "title": "(+) Vil fjerne noen treslag: – Hensynet til naturverdiene i naturreservatet bør veie tyngst",
+      "published": "2026-12-08T03:38:00+00:00",
+      "summary": "(+) Vil fjerne noen treslag: – Hensynet til naturverdiene i naturreservatet bør veie tyngst&nbsp;&nbsp;Fjell-Ljom",
+      "sources": [
+        {
+          "name": "Fjell-Ljom",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORjF0MlBqNVh3TFZBd0F1bl9IR09FRllMcFM4YU14WTZURUY0Q0M3aVdYQ0xvbURpdHhIemJGQUZsVHE5ZXZiR1k0SWhnbEk2bWVKV1JNOEZ3cFVFZ1hETndpZlhwY0drZ2R1TlJQVkxXOVA4UV9pcmpaY3BRWjF2aGNFSFRSbE9ZOVUyUTdJTUJoX3RSb05XTVhGZnZVWXRrX3YxbjBRbW5oNlpDSnkxS0lOYzdYdXFp?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "c21c21bc12d5",
+      "title": "Biljard: Vietnamesisk spiller overrasker med en rekke imponerende slag på åpningsdagen av VM i Egypt.",
+      "published": "2026-12-08T02:29:30+00:00",
+      "summary": "Biljard: Vietnamesisk spiller overrasker med en rekke imponerende slag på åpningsdagen av VM i Egypt.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOUowZkIzYlJWMmV2dWV0RWVaMC14UmxJcDdTQXlvaHlIZzdrQ0hWSHgyQkRSbFhFTmxfQklob0VsNHg2OXNudVVCaUhaOVlEN21WdzA0TkFia2FRQzNwek9Ic2VBcXZFTW01OTZuZnpYdXJiUV9TU0tGV0pMcHBkNl9adTlKN1ZuWUZpMFlnVDE5ZmYzeW4ySUsyN3ZHQ19sRl9XQlVaV2hlUQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "slag"
+        }
+      ]
+    },
+    {
+      "id": "ef2a4a874c84",
+      "title": "Jegere rodde unna politiet: – Ikke kjent med jaktforbudet - Stavanger Aftenblad",
+      "published": "2026-12-07T20:05:27+00:00",
+      "summary": "Jegere rodde unna politiet: – Ikke kjent med jaktforbudet&nbsp;&nbsp;Stavanger Aftenblad",
+      "sources": [
+        {
+          "name": "Stavanger Aftenblad",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaERaeXlPMjJ6NHM1MXI0LVlFUXpINFZWSmxGd2ZTRlgxbFZFMHFOWVkydnJKMmJReUcyYWxzaG53OXFsbFVhalJoNUo4dXRqNmN3blhOYUIzeDFDTlJFaVpYZTlCOGJweXEyOHFXcXIyOTlzbXhZcEREdzBPekRlcFV3NndSUjUzME1pQUxLalZjSDdMd0VvODVreUE3Zw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "861e2ad93d1c",
+      "title": "Nasdaq faller videre: Tesla stupte 11 % etter fusjonsbrudd med SpaceX",
+      "published": "2026-12-07T18:00:43+00:00",
+      "summary": "Nasdaq faller videre: Tesla stupte 11 % etter fusjonsbrudd med SpaceX&nbsp;&nbsp;Finansavisen",
+      "sources": [
+        {
+          "name": "Finansavisen",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPblROYmEtNk9QcWJiUDRoT0pFN1lVdlc4RWlCWTNSdVNJRzZRLXVaOG9qRURtM0xIQjlNZkRJdkhHWTYtYklLVHVMVHZZdl9yaE5aUlFYLWwzdVl4NmJSQWw4S2JXYlk0c3hMVEwtSjBwNF9qLUtCVDF4VXJEcXlQbkRHRDl3Y1FMTGh5NEJxYVBkTVhFZEV1c3U3dmZtZG5PcXo2S01ZWXVDMzVsLWo4cWtrcWU2U014RGdaaA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "d2ab14d94991",
+      "title": "Iran advarer om konsekvensene av atomkrig.",
+      "published": "2026-12-07T17:38:30+00:00",
+      "summary": "Iran advarer om konsekvensene av atomkrig.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE05VmcyQ2RsSW84Z1lZZkptcGpwbGpVNkpmOEJpOGItQkdPN0dURHh5X1U5cFdzNzNpUEVwa210TXZCUDk0R1lVb3FzcWNORnQxQ1VNWXdZWmE4d1BKdUpWMzQ3Z09aTFhJelRXQnNPZnk5Uzl4VjNqNU5xQQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "9e89596d27d9",
+      "title": "Byens politiske og sosiale organisasjoners emuleringsblokk: Spredning av den patriotiske emuleringsbevegelsen.",
+      "published": "2026-12-07T17:26:33+00:00",
+      "summary": "Byens politiske og sosiale organisasjoners emuleringsblokk: Spredning av den patriotiske emuleringsbevegelsen.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNN0xFZlJQTE12ay1qS1M1ZEtMOW9BSmRqMTFQSVQ2elk1cFBJOWo1ZWVqcW9tdW5hbzJCWmIta0J5ckhyY25XcmNTRVhCclAzaUF4a1l5RW5mX21wd2xVWmJuVFA3Q01aUjJ1MzBmVEt5ZUlnUWtKdzQ1U3p0dHY0RzhXOWp1VDRzZmkxNXNZWmt1aGtWOHNTWk1hNlUta0FSVjJCZ3EzdUlGX1JHNDlicERNRQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "metastatic neoplasm",
+          "keyword": "spredning"
+        }
+      ]
+    },
+    {
+      "id": "8e4b0300d6af",
+      "title": "Å redusere immunitetsgapet forhindrer risikoen for at meslingutbrudd kommer tilbake.",
+      "published": "2026-12-07T17:24:32+00:00",
+      "summary": "Å redusere immunitetsgapet forhindrer risikoen for at meslingutbrudd kommer tilbake.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaGg4VndXeXhveDZINmpEXzB4bjROZTV1ajZ1LWtpY3BfUFk3V0syNnVNNU9TaG9iTFppckpoVWQ5N1pXMGF6YmlsWGtOT1FaQVdMdTJXUThxWDJDOG9MdXRCRVFlanIwRFN1Q1hDdHhhVXZTMnd3TUxHcV8zdVJCZ3RoNHpxVjcyRU5oc01MVWVlMnRpTHc?oc=5"
         }
       ],
       "matched_keywords": []
@@ -75,40 +365,14 @@
       ]
     },
     {
-      "id": "d4f7a33f26cc",
-      "title": "Vi la bort smarttelefonen i én uke – og likte det",
-      "published": "2026-12-07T09:47:13+00:00",
-      "summary": "Vi la bort smarttelefonen i én uke – og likte det&nbsp;&nbsp;Studvest",
+      "id": "e49bba95ff71",
+      "title": "Er det kontoret vi diskuterer, eller måten vi jobber på?",
+      "published": "2026-12-07T10:21:54+00:00",
+      "summary": "Er det kontoret vi diskuterer, eller måten vi jobber på?&nbsp;&nbsp;Arkitektur",
       "sources": [
         {
-          "name": "Studvest",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMDkzRWowTXF0ZlhtNnJmTGFkOUVCem9ORk8xLVhpUlZBNlNtR19qWWxJLXdTZm1GaWJFYk4ycXZkUmZYUzNiWW9paWpXemFmTFpVM1ZoVjlxQi0taEpzSzQ5XzhkMFI1SjM0YTVJeTdUU1cxLUZuc1c2a3JLdERaLVZkM3lqSmladF9teFVVUjJUWmdGcFVYNzlpUUdmeW9NNW15Z2hn?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "6dab815046ac",
-      "title": "Beslutningsforum innfører ny Crohns-behandling",
-      "published": "2026-12-07T09:01:45+00:00",
-      "summary": "Beslutningsforum innfører ny Crohns-behandling&nbsp;&nbsp;Medwatch.no",
-      "sources": [
-        {
-          "name": "Medwatch.no",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE02dk5zZk5hd2V0WUl4T2tXb1BlbXZhRHZJeDJIWkR1NXhqWjFTTENfVTVUbUtyUDc0VnVtLTFZVkEyeXI0NjhZM1NWb2piYW0xVTZrWkZYdWQ3ajN3VWZKVG40dWRnTGx3X3F4ckdnNlZ6dDg?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "98633d8bcdd4",
-      "title": "(+) 10 metoder fikk ja og 4 metoder fikk nei til innføring - Dagens Medisin",
-      "published": "2026-12-07T09:00:08+00:00",
-      "summary": "(+) 10 metoder fikk ja og 4 metoder fikk nei til innføring&nbsp;&nbsp;Dagens Medisin",
-      "sources": [
-        {
-          "name": "Dagens Medisin",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcjVpOFJDZXowOXFPdzdCRktiR2hIUU10UWFDeEh6cXJpcEw3S1l3bC1KTFIxa19nemd2cWh3UzMteHRQMGRlT1lYZndFYk1qRmVkTFcwdEgwUGJzZEd0SURvNHMwcGZWd1BwOG1vYUpRTG9HRXNVSEJLT3FER2NHWkRsY2NqbnZ3cEhpU29saDhBQ1N4Y3ZldGFyMGtIanNONEozQmNNaVVxUG9aaHQzdEVZRS1PNmpyWFZ6bF9kQ2E5SWd3N2tQQ0FoVWZEd2h4V3JWVDlrZ2s?oc=5"
+          "name": "Arkitektur",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPa2FoRjllNVZpc1BGVWxMZ25JSkRMUlJSSG5XRWxtV28ya2szXzloRFR4SGV6VVpuaHFsTXJiSXBIcGVHSHRjRXVUNVVucnkzTnJSN0RQdjVUUUVNdVZTMURPbzNyM1JFYkRmZTVGcjlXVmJVMzFIZUw3OUpzQnBLYVoyVDJYSVlvb0Rhd0tRLXFRaW11NEczbU9SYVVPM3k3?oc=5"
         }
       ],
       "matched_keywords": []
@@ -127,43 +391,28 @@
       "matched_keywords": []
     },
     {
-      "id": "afefbb9e65af",
-      "title": "Hiểm họa từ ổ nấm \"ẩn mình\" và lời cảnh báo khi viêm mũi xoang tái phát",
-      "published": "2026-12-07T04:44:24+00:00",
-      "summary": "Hiểm họa từ ổ nấm \"ẩn mình\" và lời cảnh báo khi viêm mũi xoang tái phát&nbsp;&nbsp;Vietnam.vn",
+      "id": "6eb5ca7b2c4d",
+      "title": "Mange med schizofreni dør av hjertesykdom ingen vet de har",
+      "published": "2026-12-07T03:07:13+00:00",
+      "summary": "Mange med schizofreni dør av hjertesykdom ingen vet de har&nbsp;&nbsp;Gemini.no",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNc1hzNWN4UTE3TksxQjBmTjVYLXpBT0hmeEdwREZOdVVlblluaEloT0NzaEhsMVZ5ajZFczZnUC1xZFpvN2dKVS1KblQwcngzMllacjBNaEM0MVM2a3JXREdIZlhSaWNKcV9iNFRpQ2U1UGwyR29jQ2FUSGtHaWNtZUwtM3pSZG9VZXdIOGxtTUtxV1A0WXl1elBpaw?oc=5"
+          "name": "Gemini.no",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRm0tYllBOUxNeEg3MmtfYWs1VTNxNlRDNkxielpFemxCeURDSy1RRGxlLXExNzVLdHNLVzA0clcyYlI0dGFOWUlxeTBITGJmZ3RkeUxzeF8xdGZUSWtwYjd6SWJlZjlyVFF3WE8wQl9NMkZDeWJkTVFXWEsyaXppV1BLOHV0NWFFdl9DdlVn?oc=5"
         }
       ],
-      "matched_keywords": []
-    },
-    {
-      "id": "9e51d7b6e02a",
-      "title": "Vanen med å sitte i 10 timer om dagen fører til at kontoransatte lider av sykdommer som er vanlige hos eldre.",
-      "published": "2026-12-07T04:13:35+00:00",
-      "summary": "Vanen med å sitte i 10 timer om dagen fører til at kontoransatte lider av sykdommer som er vanlige hos eldre.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
+      "matched_keywords": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcHNPU003LTVKY0VDd0dYd2FnM1ZzSC1XYks5dTkxdngzak1CcUdMZDYtU2Z1MEp6cVZxakhEOWljNFpuZTlXQ2xEdXQtOXpwWW5oZXUxbXd6T1Y1czIyVGxHeEZtemg2YS1jUUdsX3Vxdkc3T2x6by1LVURYRmdrZVNtMmRPeEExV25Td2pFdS13SEF2UEkyQlk3blVfSllwNFNEU1FCZVFHQklKVllNWVlHSQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "f2f45a246ea5",
-      "title": "Ebola-mistanke i Australia",
-      "published": "2026-12-07T00:06:03+00:00",
-      "summary": "Ebola-mistanke i Australia&nbsp;&nbsp;VG",
-      "sources": [
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "hjertesykdom"
+        },
         {
-          "name": "VG",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9yZUFyTDA3Ym1lODN3RVlBb0xOWGRqZHR0S0hYQ0dVVGVVTk96aUkwY3A1aHE1Z2QwV3Z1NTZXVkh6allUNzZiRGR1OG1WMkxGOWZHeVhjVXZ2TU9pY0xYUUMwN2szYm5JdTh2a1FB?oc=5"
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizofreni"
         }
-      ],
-      "matched_keywords": []
+      ]
     },
     {
       "id": "e92da326fdfe",
@@ -179,85 +428,14 @@
       "matched_keywords": []
     },
     {
-      "id": "cb58f380e0d9",
-      "title": "Sport, Langrenn | Våknet med tett nese og vurderte å stå over: – Jeg hadde ikke forventet å vinne",
-      "published": "2026-12-06T18:45:22+00:00",
-      "summary": "Sport, Langrenn | Våknet med tett nese og vurderte å stå over: – Jeg hadde ikke forventet å vinne&nbsp;&nbsp;Meråkerposten",
-      "sources": [
-        {
-          "name": "Meråkerposten",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdWE3aE1OZ2tXWVlOZ3RzczNHT3VFeGRIajBTZlZDNUVrNWFtdG03SmNmSWRCZXJJbnp0amNOUzY3Z0xjdWdoTjEtVXR0R1lQRWNCcy1PWjJ3allIOEF3OXhTZnF1aVpjLWd5OEVoTjRneDAzenhJMVVnYmp2OEJIYjZmNVhPc1BOckFlQ2pJMFhPLVp3WkFaS3FsYnFNYWt5ODJEMHc5SV9XVDlxUVQwMmdIZVByZDJJREtv?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "rhinitis",
-          "keyword": "tett nese"
-        }
-      ]
-    },
-    {
-      "id": "a659e2571674",
-      "title": "«Skal vi danse» er dritkjedelig",
-      "published": "2026-12-05T17:48:44+00:00",
-      "summary": "«Skal vi danse» er dritkjedelig&nbsp;&nbsp;Studvest",
-      "sources": [
-        {
-          "name": "Studvest",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA0NTlYYWd1c3NfRll5dFNoeV82UmhtR2tMbDNrNDhPR0Y2YkwzMTY3dzlHUnBEQmlLUzNldGZCYTY1c2RMZ2lvSGNLMENPY29aUTNMRDAxWTkyWFBlU2R1RFFNdGZ4dm10dEprT2RQSXIzQWpWZ3ZKRA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "19f75d944493",
-      "title": "Hva er effektene på kroppen av å regelmessig være oppe sent etter klokken 23?",
-      "published": "2026-12-05T11:40:43+00:00",
-      "summary": "Hva er effektene på kroppen av å regelmessig være oppe sent etter klokken 23?&nbsp;&nbsp;Vietnam.vn",
+      "id": "a0936701377b",
+      "title": "Sởi quay trở lại: Vì sao cần duy trì miễn dịch cộng đồng?",
+      "published": "2026-12-05T17:19:19+00:00",
+      "summary": "Sởi quay trở lại: Vì sao cần duy trì miễn dịch cộng đồng?&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5EUUtZLWZxeFl2LWZvQ0dJM0RLcWVmMnI2SUxaTFNOTzZDV3BrWTBfS1hnWERWTTFOZjh4bVN5cTgwMjRJQ0E3NS1CX3lFdzNNMXRVSUlKSGNVc3E0SENEYWppS1RJMG9RbzRoRk5uNTh3eVRlcDNxNUU2UFFhWW8?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "fbfdce40b461",
-      "title": "Techno-rave på oljeplattform: Sterk stemning, svak retning",
-      "published": "2026-12-04T11:53:11+00:00",
-      "summary": "Techno-rave på oljeplattform: Sterk stemning, svak retning&nbsp;&nbsp;Studvest",
-      "sources": [
-        {
-          "name": "Studvest",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1nTUVXN2JvVUozTTNfRmlkNTJSYnByVThlSl8xRHo5czZwZVlBSFo0c2xsUXhJa2pCejNzc091Qm5zekxfaVJEVEdLYkZvWndHUVVQa294a3ZPbnE0MzNIN3ZiZzdpc18xemptbFNWdWpabmdk?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "5634091725dd",
-      "title": "Sammen Psykisk Helse slipper millionkutt",
-      "published": "2026-12-04T11:30:19+00:00",
-      "summary": "Sammen Psykisk Helse slipper millionkutt&nbsp;&nbsp;Studvest",
-      "sources": [
-        {
-          "name": "Studvest",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQYjY5TTJDTFgza2Y4ZjF3ZlRjc3FKRjlOSXA0ZS1PbVdMeHR4eWtzSUR5SXgzX0FOYU8yc2pvU3RNNUpuZl9mVmhQUWZoQW1rWXpuZzNMVmllelIxY3dvRlFMOFJZLWJCNm41UVB3c2lfc0Y3aXhqTll2bUdEbTFVclFsNA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "257406555469",
-      "title": "Vurderer å gi fastlege medisinnekt: – Vi ser alvorlig på slike saker - Avisa Nordland",
-      "published": "2026-12-04T10:20:34+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Avisa Nordland",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbTVTZk1TVjl5TjBWR29uN0k0dko2LTh6ZDdKVjNab0I0bXZUanJheVFLNjlKMHI4TUJBMGpKbDdPY3g5M1IwU3JGbFI5dmZscWdDanFvdU1kUU02ZmhZSzdEVVZ2bTRva01jSkdTOG9sZ0E0U0ZpczIxVUJUbGJUM01KSUxMTVFFOU01T1doTWpZMVZmdHdHbU8yMmw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQnRJcGxBVWRmR0FGNVREX0Fiems1Y0RkVFVmZzBVN2hLMW9veldEd25HNmVRUTItYmllS3VUVW9pc1FiRXhVeHRpVUFLWDJmOWZVbHB0VTdsNWhQWlRZcHB3ZmtvSjl4b2lVa2Qya0ZiajdnUTNJRkhFNXdncFNISkFxaGl6dnZr?oc=5"
         }
       ],
       "matched_keywords": []
@@ -276,19 +454,6 @@
       "matched_keywords": []
     },
     {
-      "id": "9a5738dd1f20",
-      "title": "Komfortdråper best i test for tørre og irriterte øyne",
-      "published": "2026-12-04T03:02:25+00:00",
-      "summary": "Komfortdråper best i test for tørre og irriterte øyne&nbsp;&nbsp;testix.no",
-      "sources": [
-        {
-          "name": "testix.no",
-          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9BMjBIM3E0MW16a3ZhdUVlZXV3Q0F4cWt5bGw3dU5aS2dBak1qdm5IdW5sMllzREY1eXN6RWhxbWpKcVVSTHp6anRuaDQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "6ba84ea20cf8",
       "title": "(+) Ingen åpenhet om industrisamarbeid og honorarer: – For dårlig - Dagens Medisin",
       "published": "2026-12-04T03:00:00+00:00",
@@ -302,59 +467,79 @@
       "matched_keywords": []
     },
     {
-      "id": "686c6cd916ea",
-      "title": "En ny variant av COVID-19 har tatt store steg i utviklingen og finnes nå i minst 18 land.",
-      "published": "2026-12-04T00:08:12+00:00",
-      "summary": "En ny variant av COVID-19 har tatt store steg i utviklingen og finnes nå i minst 18 land.&nbsp;&nbsp;Vietnam.vn",
+      "id": "b107fe4842d4",
+      "title": "MIT-studie viser hvor KI-basert risikoprediksjon i svangerskapet kan være til hjelp",
+      "published": "2026-12-03T22:32:04+00:00",
+      "summary": "MIT-studie viser hvor KI-basert risikoprediksjon i svangerskapet kan være til hjelp&nbsp;&nbsp;Unite.AI",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUE9jWFZIcjJuNnpZOUFweTdTcmo0dE9VejZCZGpFX01jZEY2ZVcwV2x5V1pVRUJUUmpqM3B4WUplbUswOEplV3pDdC1KeXp4X1VJdDdHWTJXOHBNUnpkM1U2eFUtZXI5T0g4N1pnUDhuNnB3VGVGSEVxQ1JJOUE3UWprd2thMTJIX0V6NlZDN2UyTWtMLWd3?oc=5"
+          "name": "Unite.AI",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPLXdpQkp4R2JlVnpLSkFPVjFaUlFmdWZyT19ZSnlGR19DR2FSdnJ1TXg0cVlWcmNkNEcwS1A5TDUya1BGQTBuUkRFMktJakNuS1JfSENodmRGSl9oOVQzdXNoVjZFUWN1WkhwWWpTUHVsZ0JBQ01NM0tKNG5EczNsUTR2UWJtUzNnSFRVQk05cndvOEx0c1E?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "ee243e10d19c",
-      "title": "Hvor vanskelig skal det være å stave sitt eget etternavn?",
-      "published": "2026-12-03T10:44:59+00:00",
-      "summary": "Hvor vanskelig skal det være å stave sitt eget etternavn?&nbsp;&nbsp;Studvest",
+      "id": "063288b99378",
+      "title": "Dobermann-virus skal kartlegges: Uvisst om andre raser kan smittes",
+      "published": "2026-12-03T13:23:28+00:00",
+      "summary": "Dobermann-virus skal kartlegges: Uvisst om andre raser kan smittes&nbsp;&nbsp;folkebladet.no",
       "sources": [
         {
-          "name": "Studvest",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYkRqeE5ObXFlSjE4bnRQSDMwNWZKRkc3cFNnRGdGb0VRQmxRb2VtMmJLY3pLZ0NTMi0xWmVmR2t3TTRjTWVjRHJ5bXNqMjhTX3pzaGpBbUV6TF90eGVIbnV4cXFwX0g1Z3NBdXJEV09lU1g4TjhueTN2R3pqWlJGQ29NSTlPanRsXzRCVHMyd2ZudlZDVTdJWnU0M0s?oc=5"
+          "name": "folkebladet.no",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVWIyN3VETTFmODRsRko3azN2M19hNmc5cG9KUDBWdGE4Y3FOQXZ5TnpzQTI5Ukg1SXRVVVA0ZzlweDRIa0ExSjh2bHdTZTlpMjV6T1pjbkdCWS12WTVBSmdhd0wtZjMxTmhyaG1uYmYwalEyWjQ4TVZSZ0FndjdKR1NkSnhsUkdxbmU5QnR5WGtmeF83Wk50cnFQSjhxcnpXV1pQa0ptU19UbGpDMUZmUVo1cER4QQ?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "f6f403853fbd",
-      "title": "Mange tror de er i overgangsalderen eller har vitaminmangel, men nevrobiologen ser ofte en helt annen årsak",
-      "published": "2026-12-02T21:30:00+00:00",
-      "summary": "Mange tror de er i overgangsalderen eller har vitaminmangel, men nevrobiologen ser ofte en helt annen årsak&nbsp;&nbsp;kk.no",
+      "id": "8562837f3e27",
+      "title": "Disse symptomene kan være fugleinfluensa",
+      "published": "2026-12-03T12:46:32+00:00",
+      "summary": "Disse symptomene kan være fugleinfluensa&nbsp;&nbsp;Nationen",
       "sources": [
         {
-          "name": "kk.no",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPai12ZjAyYUFnZGxhb0ZIRHIxdmxPUlB1SXl4SDd2TDM3SU5XUWpwVmNLUkJpMUdMTGNUNlgxMWJUYXJzSHVsbFpCckpabEZXZlhaQUhYVms1V2ZqSldmSHdELWdOVEwzeDEzOHJlaWh2XzlHakhPMm40RllIZlRuZ002WnRzT0p0bDVQTFRBSDBMY0Vzb3pVdFpadXYxbTctc09GOU15UGxWcHdNMFVQTG9HMFgzencxT3p3QjlhdmMxMlByVjA1d1U5aEtmSENYNFhWenFn?oc=5"
+          "name": "Nationen",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNX0NRaU5uUnB1cHpLcjQxUjROU3V0VVhSZkg0bzBYY2FRcURURkV5dUg4YUtHSjFSOHZlb1JLVFlnMnN2ZGptWmwwR3lpaHVUNm5ONzljZmhxRW5zSi1ZaE9xMFdYNUliMHRxU3dGUmQ4SmNXb1liWEZYZ2Vaem8yZVlMRW1XZw?oc=5"
         }
       ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "vitamin deficiency disorder",
-          "keyword": "vitaminmangel"
-        }
-      ]
+      "matched_keywords": []
     },
     {
-      "id": "05e5b607bdcf",
-      "title": "Tvangstanken er ikke problemet. Det er hvordan du møter den",
-      "published": "2026-12-02T05:00:00+00:00",
-      "summary": "Tvangstanken er ikke problemet. Det er hvordan du møter den&nbsp;&nbsp;Psykologisk.no",
+      "id": "614be142a708",
+      "title": "Nytt tilfelle av fugleinfluensa i Klepp: Må avlive 7.500 fugler",
+      "published": "2026-12-03T08:34:31+00:00",
+      "summary": "Nytt tilfelle av fugleinfluensa i Klepp: Må avlive 7.500 fugler&nbsp;&nbsp;Jærbladet",
       "sources": [
         {
-          "name": "Psykologisk.no",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTzU3TVJSaVA0TFNoSWJtNUFjY1FzeXRrU3BiSjJ0TlJIRWgyTDJlU000TEpCb3c0NkNWQkhfa2pPQ0RGcnNScEcxZlVkVGpHMUhOaC1zRTI0X2l5bkpZTnNVczQ4WjN4UFV0NGdublQ2MDhMMjJlbFNMVzZnZm9razV3UzFFOHZkbFo3cEVpUlRPYk80SmQxV0x5X09zTEEtLXc?oc=5"
+          "name": "Jærbladet",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE01VVIzb0hfcUpyT29JZjAyNURfSUQwTmZvVjEwMGtGMTExLVFGMFRJbldCMUlQbFF2Q0lRMTE0VWxadkF0UVRIS3JtaU9UdnZrM1Jld2EyOHpFUHllZFhvRl9Nc3JHOExWbEZRdHE3cHA2MkhiaG9ITURwYkVCZw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "1ca6d8a29a82",
+      "title": "Fot- & benmassasje best i test 2026: testvinnerne",
+      "published": "2026-12-03T08:00:00+00:00",
+      "summary": "Fot- & benmassasje best i test 2026: testvinnerne&nbsp;&nbsp;testix.no",
+      "sources": [
+        {
+          "name": "testix.no",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5xdTJfNjVkdk1HTDBYaWk2QXBqUGVIbERHNm9EWWpRYTJ4ZFpKY1RfTGlmX3FobmhCaG1DbjQ3WktkLWlianhVU0hHb21OTUdranh3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "0d21d284259c",
+      "title": "Tidlige tegn på fugleinfluensa er ikke alltid økt dødelighet - NTB Kommunikasjon",
+      "published": "2026-12-02T16:58:51+00:00",
+      "summary": "Tidlige tegn på fugleinfluensa er ikke alltid økt dødelighet&nbsp;&nbsp;NTB Kommunikasjon",
+      "sources": [
+        {
+          "name": "NTB Kommunikasjon",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNEUtUjB3S3hpMFVCUzBubVJ4ekFQMW10NjRBLWcySEFmYjA1UlcwSTd2LUY3ZWpLbzZxNFlFT3drRm52UUNyaVF0SU1ZM2dqbGg4SFBVR3oybVRGNXRja2xQQWlPNHFndkFHMjg2S2VsUWRzbW03ZHdsdWNCSk1uZGdmeUpiS2Z3T0FwMlhVbEZPWWJMbGhMUUZGRTNlLWxLdHFxYVV2MnA3Y0xBd2hsNm81Y0d4ODA5VWx1Z0htWmo0R2hGaE5NalJneUtuYVFDX3lKLXM3ckM?oc=5"
         }
       ],
       "matched_keywords": []
@@ -412,21 +597,40 @@
       "matched_keywords": []
     },
     {
-      "id": "672551b624ed",
-      "title": "Unike grotter i Trysil kartlagt – de eneste av sitt slag i Sør-Norge!",
-      "published": "2026-12-08T08:27:01+00:00",
-      "summary": "Unike grotter i Trysil kartlagt – de eneste av sitt slag i Sør-Norge!&nbsp;&nbsp;Statsforvalteren.no",
+      "id": "cb58f380e0d9",
+      "title": "Sport, Langrenn | Våknet med tett nese og vurderte å stå over: – Jeg hadde ikke forventet å vinne",
+      "published": "2026-12-06T18:45:22+00:00",
+      "summary": "Sport, Langrenn | Våknet med tett nese og vurderte å stå over: – Jeg hadde ikke forventet å vinne&nbsp;&nbsp;Meråkerposten",
       "sources": [
         {
-          "name": "Statsforvalteren.no",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWWdHOERmaTlKbzh2eElwbHl2ZVlnLUNCLXVJdVRQZGtCOGJiZ2U3cktHZk9ybVYtelBWVG4tWXFyOGwwYmpYMTNVN3pIUVhibjFzWEwyQ2hGWEt6U1ZzelFQYV9ndzZHbVVTVEhlNmlVaGhMOHJNRElJUlowV3RlamhkYzAzV09DYk5lRQ?oc=5"
+          "name": "Meråkerposten",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdWE3aE1OZ2tXWVlOZ3RzczNHT3VFeGRIajBTZlZDNUVrNWFtdG03SmNmSWRCZXJJbnp0amNOUzY3Z0xjdWdoTjEtVXR0R1lQRWNCcy1PWjJ3allIOEF3OXhTZnF1aVpjLWd5OEVoTjRneDAzenhJMVVnYmp2OEJIYjZmNVhPc1BOckFlQ2pJMFhPLVp3WkFaS3FsYnFNYWt5ODJEMHc5SV9XVDlxUVQwMmdIZVByZDJJREtv?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "stroke",
-          "keyword": "slag"
+          "name": "rhinitis",
+          "keyword": "tett nese"
+        }
+      ]
+    },
+    {
+      "id": "f6f403853fbd",
+      "title": "Mange tror de er i overgangsalderen eller har vitaminmangel, men nevrobiologen ser ofte en helt annen årsak",
+      "published": "2026-12-02T21:30:00+00:00",
+      "summary": "Mange tror de er i overgangsalderen eller har vitaminmangel, men nevrobiologen ser ofte en helt annen årsak&nbsp;&nbsp;kk.no",
+      "sources": [
+        {
+          "name": "kk.no",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPai12ZjAyYUFnZGxhb0ZIRHIxdmxPUlB1SXl4SDd2TDM3SU5XUWpwVmNLUkJpMUdMTGNUNlgxMWJUYXJzSHVsbFpCckpabEZXZlhaQUhYVms1V2ZqSldmSHdELWdOVEwzeDEzOHJlaWh2XzlHakhPMm40RllIZlRuZ002WnRzT0p0bDVQTFRBSDBMY0Vzb3pVdFpadXYxbTctc09GOU15UGxWcHdNMFVQTG9HMFgzencxT3p3QjlhdmMxMlByVjA1d1U5aEtmSENYNFhWenFn?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "vitamin deficiency disorder",
+          "keyword": "vitaminmangel"
         }
       ]
     },
@@ -465,87 +669,6 @@
           "type": "indication",
           "name": "cancer",
           "keyword": "svulst"
-        }
-      ]
-    },
-    {
-      "id": "c21c21bc12d5",
-      "title": "Biljard: Vietnamesisk spiller overrasker med en rekke imponerende slag på åpningsdagen av VM i Egypt.",
-      "published": "2026-12-08T02:29:30+00:00",
-      "summary": "Biljard: Vietnamesisk spiller overrasker med en rekke imponerende slag på åpningsdagen av VM i Egypt.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOUowZkIzYlJWMmV2dWV0RWVaMC14UmxJcDdTQXlvaHlIZzdrQ0hWSHgyQkRSbFhFTmxfQklob0VsNHg2OXNudVVCaUhaOVlEN21WdzA0TkFia2FRQzNwek9Ic2VBcXZFTW01OTZuZnpYdXJiUV9TU0tGV0pMcHBkNl9adTlKN1ZuWUZpMFlnVDE5ZmYzeW4ySUsyN3ZHQ19sRl9XQlVaV2hlUQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "slag"
-        }
-      ]
-    },
-    {
-      "id": "9e89596d27d9",
-      "title": "Byens politiske og sosiale organisasjoners emuleringsblokk: Spredning av den patriotiske emuleringsbevegelsen.",
-      "published": "2026-12-07T17:26:33+00:00",
-      "summary": "Byens politiske og sosiale organisasjoners emuleringsblokk: Spredning av den patriotiske emuleringsbevegelsen.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNN0xFZlJQTE12ay1qS1M1ZEtMOW9BSmRqMTFQSVQ2elk1cFBJOWo1ZWVqcW9tdW5hbzJCWmIta0J5ckhyY25XcmNTRVhCclAzaUF4a1l5RW5mX21wd2xVWmJuVFA3Q01aUjJ1MzBmVEt5ZUlnUWtKdzQ1U3p0dHY0RzhXOWp1VDRzZmkxNXNZWmt1aGtWOHNTWk1hNlUta0FSVjJCZ3EzdUlGX1JHNDlicERNRQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "metastatic neoplasm",
-          "keyword": "spredning"
-        }
-      ]
-    },
-    {
-      "id": "defa6f0800e3",
-      "title": "Arbeidsliv, Lokale nyheter | Ikke bare brød hos Siv: Slår et slag for noe annet enn de syv slag - Porsgrunns Dagblad",
-      "published": "2026-12-07T15:34:32+00:00",
-      "summary": "Arbeidsliv, Lokale nyheter | Ikke bare brød hos Siv: Slår et slag for noe annet enn de syv slag&nbsp;&nbsp;Porsgrunns Dagblad",
-      "sources": [
-        {
-          "name": "Porsgrunns Dagblad",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNFhJYUJ2WHA1Qzk4bWUxSEdCaTdhcWlGZUFxMEJqNzJQZy03enZjSkNfVWxIRi1JcGRMYWZfajdoUkJWaDVvR1pPZTRqd0VmaVl2VFhyQ3dVeTZjMWRRMmZ6WFc0SHNFNnRKX2h2a000ZHJzU20tQVJSUjNrUFEtZUF2a3VDTTRDeU1qNVVGSXF0SFVpdFNYSnZWTGtUUQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "slag"
-        }
-      ]
-    },
-    {
-      "id": "6eb5ca7b2c4d",
-      "title": "Mange med schizofreni dør av hjertesykdom ingen vet de har",
-      "published": "2026-12-07T03:07:13+00:00",
-      "summary": "Mange med schizofreni dør av hjertesykdom ingen vet de har&nbsp;&nbsp;Gemini.no",
-      "sources": [
-        {
-          "name": "Gemini.no",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRm0tYllBOUxNeEg3MmtfYWs1VTNxNlRDNkxielpFemxCeURDSy1RRGxlLXExNzVLdHNLVzA0clcyYlI0dGFOWUlxeTBITGJmZ3RkeUxzeF8xdGZUSWtwYjd6SWJlZjlyVFF3WE8wQl9NMkZDeWJkTVFXWEsyaXppV1BLOHV0NWFFdl9DdlVn?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "heart disease",
-          "keyword": "hjertesykdom"
-        },
-        {
-          "type": "indication",
-          "name": "schizophrenia",
-          "keyword": "schizofreni"
         }
       ]
     },

@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om slag (stroke). 4 saker, 1 relaterte legemidler."
 permalink: /news/stroke/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-09
 ---
 
 # Nyheter om slag (stroke)
@@ -32,6 +32,14 @@ Denne siden samler de siste helsenyhetene om «slag» og viser separat legemidle
 
 ## Relaterte nyheter (4)
 
+### [Arbeidsliv, Lokale nyheter | Ikke bare brød hos Siv: Slår et slag for noe annet enn de syv slag - Porsgrunns Dagblad](https://news.google.com/rss/articles/CBMingFBVV95cUxQNFhJYUJ2WHA1Qzk4bWUxSEdCaTdhcWlGZUFxMEJqNzJQZy03enZjSkNfVWxIRi1JcGRMYWZfajdoUkJWaDVvR1pPZTRqd0VmaVl2VFhyQ3dVeTZjMWRRMmZ6WFc0SHNFNnRKX2h2a000ZHJzU20tQVJSUjNrUFEtZUF2a3VDTTRDeU1qNVVGSXF0SFVpdFNYSnZWTGtUUQ?oc=5)
+
+2026-12-08
+
+Kilde: [Porsgrunns Dagblad](https://news.google.com/rss/articles/CBMingFBVV95cUxQNFhJYUJ2WHA1Qzk4bWUxSEdCaTdhcWlGZUFxMEJqNzJQZy03enZjSkNfVWxIRi1JcGRMYWZfajdoUkJWaDVvR1pPZTRqd0VmaVl2VFhyQ3dVeTZjMWRRMmZ6WFc0SHNFNnRKX2h2a000ZHJzU20tQVJSUjNrUFEtZUF2a3VDTTRDeU1qNVVGSXF0SFVpdFNYSnZWTGtUUQ?oc=5)
+
+---
+
 ### [Unike grotter i Trysil kartlagt – de eneste av sitt slag i Sør-Norge!](https://news.google.com/rss/articles/CBMijAFBVV95cUxQWWdHOERmaTlKbzh2eElwbHl2ZVlnLUNCLXVJdVRQZGtCOGJiZ2U3cktHZk9ybVYtelBWVG4tWXFyOGwwYmpYMTNVN3pIUVhibjFzWEwyQ2hGWEt6U1ZzelFQYV9ndzZHbVVTVEhlNmlVaGhMOHJNRElJUlowV3RlamhkYzAzV09DYk5lRQ?oc=5)
 
 2026-12-08
@@ -45,14 +53,6 @@ Kilde: [Statsforvalteren.no](https://news.google.com/rss/articles/CBMijAFBVV95cU
 2026-12-08
 
 Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOUowZkIzYlJWMmV2dWV0RWVaMC14UmxJcDdTQXlvaHlIZzdrQ0hWSHgyQkRSbFhFTmxfQklob0VsNHg2OXNudVVCaUhaOVlEN21WdzA0TkFia2FRQzNwek9Ic2VBcXZFTW01OTZuZnpYdXJiUV9TU0tGV0pMcHBkNl9adTlKN1ZuWUZpMFlnVDE5ZmYzeW4ySUsyN3ZHQ19sRl9XQlVaV2hlUQ?oc=5)
-
----
-
-### [Arbeidsliv, Lokale nyheter | Ikke bare brød hos Siv: Slår et slag for noe annet enn de syv slag - Porsgrunns Dagblad](https://news.google.com/rss/articles/CBMingFBVV95cUxQNFhJYUJ2WHA1Qzk4bWUxSEdCaTdhcWlGZUFxMEJqNzJQZy03enZjSkNfVWxIRi1JcGRMYWZfajdoUkJWaDVvR1pPZTRqd0VmaVl2VFhyQ3dVeTZjMWRRMmZ6WFc0SHNFNnRKX2h2a000ZHJzU20tQVJSUjNrUFEtZUF2a3VDTTRDeU1qNVVGSXF0SFVpdFNYSnZWTGtUUQ?oc=5)
-
-2026-12-07
-
-Kilde: [Porsgrunns Dagblad](https://news.google.com/rss/articles/CBMingFBVV95cUxQNFhJYUJ2WHA1Qzk4bWUxSEdCaTdhcWlGZUFxMEJqNzJQZy03enZjSkNfVWxIRi1JcGRMYWZfajdoUkJWaDVvR1pPZTRqd0VmaVl2VFhyQ3dVeTZjMWRRMmZ6WFc0SHNFNnRKX2h2a000ZHJzU20tQVJSUjNrUFEtZUF2a3VDTTRDeU1qNVVGSXF0SFVpdFNYSnZWTGtUUQ?oc=5)
 
 ---
 
