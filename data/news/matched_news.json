@@ -1,103 +1,46 @@
 {
-  "last_updated": "2026-12-09T14:42:35.205227+00:00",
-  "total_count": 102,
+  "last_updated": "2026-12-10T05:40:13.783797+00:00",
+  "total_count": 97,
   "matched_count": 86,
   "news": [
     {
-      "id": "a4b063032b7d",
-      "title": "Farlige komplikasjoner kan føre til at personer med diabetes mister synet.",
-      "published": "2026-12-09T14:11:13+00:00",
-      "summary": "Farlige komplikasjoner kan føre til at personer med diabetes mister synet.&nbsp;&nbsp;Vietnam.vn",
+      "id": "09cfd3179642",
+      "title": "En 17 måneder gammel gutt ble født med en sjelden misdannelse i hjernen.",
+      "published": "2026-12-09T06:37:18+00:00",
+      "summary": "En 17 måneder gammel gutt ble født med en sjelden misdannelse i hjernen.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSmp0NFdYRVhOWTZTTlRudmtVMi1qNHB5blBUeFo1MFFVZE52eU9jQi1rdlRTZG0xOXoxOEpVeTFJak82UWtnU3AtNVQwWTNMdFVnSGxNR3hHLVRfOGgyUVlzRkI3UE84RnBxUTQyeWV3TUN6dm5hMVktdmgtWjkxZ21rWGEtaHZLeURlenUxbFVOT2tLcVd5eHF2ZFk?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetes"
-        }
-      ]
-    },
-    {
-      "id": "143d9e75bb35",
-      "title": "Den mannlige studenten brast i gråt da han fikk resultatet av blodprøven.",
-      "published": "2026-12-09T06:06:40+00:00",
-      "summary": "Den mannlige studenten brast i gråt da han fikk resultatet av blodprøven.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNa1lVZE1vdDNfM2g3ZHRVVndDdnNOd0pfajVTeC1hQkJockpYMUlvSFNzTDdfbWZvWTFGaDJKb2JnTlpWRXYzYUVrNkY5MkZlcElyTFEzQnRXUjZJUVdJNWtleWFVQzFqamJjX1ZyLW9FUE41aHlHSnFwMUtldVNOaQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMGdzbVRXR21tYlFBNHdBNF90Mkh5UnJSWkhnaHE2X0tvTzBXSUpLTmJiMEpQSUZEMURhLTM4ZHJHdHJrZW5IS01ESmlKQnpCay1YZmhzZkFJTmtHS0JiZVFGdW12MUFtN01lYV9IRzVYWlA4T3NGd3UtaGpDSEY5a3NZZi1Sdk9rNDNnTjNZQW1JSXc4ZTJ4WFlKaEdzZ0U?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "028a5343489e",
-      "title": "Russland registrerer tre innenlandsproduserte kreftmedisiner for markedsføring.",
-      "published": "2026-12-09T05:46:58+00:00",
-      "summary": "Russland registrerer tre innenlandsproduserte kreftmedisiner for markedsføring.&nbsp;&nbsp;Vietnam.vn",
+      "id": "d4b83fc13c89",
+      "title": "Ny nasjonal storsatsing skal gi bedre hjernehelse og skape vekst i norsk næringsliv | Universitetet i Bergen (UiB) - NTB Kommunikasjon",
+      "published": "2026-12-08T09:00:00+00:00",
+      "summary": "Ny nasjonal storsatsing skal gi bedre hjernehelse og skape vekst i norsk næringsliv | Universitetet i Bergen (UiB)&nbsp;&nbsp;NTB Kommunikasjon",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWXAzbUw1ZV9FNWpXNm4zZXBGZVNOV1JJN1RYQURsZVZjTkpWQnVqbGl1bXlaaXBMTmRERzJrc0RMZk9kMTFyNjZPeHFLb3VfMjhQTjU4R1hVRlU4ZTR6ZHpCQVpBQjZHbGxvX2U1UE5WU04ySi1MTVlZUXJGSkhqbXp5Qmt6UGhWN00tbjkwOUk5bGEwSkx3MVdLcm8?oc=5"
+          "name": "NTB Kommunikasjon",
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNOTFxLXhGT3huLWl0UkNCdzhFdndlLWlmeGhfU2VVY3F2d3hiV2sxVHM5SkRKLVpBSER0YWVON3c5TjFHT2w3VDFzeXZPZy1JejJRTnFDU1VxX2xrUTNEZnYxeGJPTXg0OTFFU0hrQUQ3cXA2elM4cl85VnNGMlA3Y2g2amVLbkM5TU9mZi1SSkIzdkhjV3Z2ZU9pdzZIMjBacExwdVBTOGxXb2JiRnlxdDZJVC1xOGxjTExGZUVKTWZ6RzkzVXpIcGRzRWViMHhRYV9YaEFjNlE1SmxaUTgtRnYwQW5EYzg5MGY0MFNWa2hwcEFhZXB1Qg?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "8374882d6efe",
-      "title": "Forbedring av kapasiteten til behandling av endokrine sykdommer og diabetes.",
-      "published": "2026-12-09T02:26:04+00:00",
-      "summary": "Forbedring av kapasiteten til behandling av endokrine sykdommer og diabetes.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZjB6dV9kNjQ2d3RyWWNPMG5keVlYWEhWTlkwWUZoUkxnSG1KU2RycEpzbDUzUzVaRE1FM0JhVUE3U3FZR093dUpITlJNQnBNNG55d0RoNDc2QXM5Y3JLOGJZNk01UmVHVDBRbHpMdnhEUk0xTjV5aksxRHVtYnpPS3hCVExLR3lhV2Y2Yg?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetes"
-        }
-      ]
-    },
-    {
-      "id": "cd20fb10fd74",
-      "title": "Kreftsyk fan fikk prøve The Elder Scrolls 6 hos Bethesda",
-      "published": "2026-12-08T14:16:02+00:00",
-      "summary": "Kreftsyk fan fikk prøve The Elder Scrolls 6 hos Bethesda&nbsp;&nbsp;Tek.no",
-      "sources": [
-        {
-          "name": "Tek.no",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSWdWVW10dDJrN1BnR21ObXYzMkoxWklIM3ZyQjU4WlctOWxJdllPT2VJSzAxbHREZ1JpQnZUdDNQY2xnejQtQ0tzejFTclAwMHA2dk5HYVlxNmFLWnJlWExBQjhxSDR5dTgxci0xOEJ1YjdNY3lqRkdObDN6VnFidHNhVE82MmJ5TzdSbXNCcUlnRHZKc21CNWxUWUdFWEpz?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "bc920e1558e2",
-      "title": "(+) Innfører ny behandling ved depresjon: – Vi trenger dette i verktøykassen - Dagens Medisin",
-      "published": "2026-12-07T10:24:21+00:00",
+      "id": "80d9da4d049e",
+      "title": "(+) Lapper, bøker og opptil 17 ulike kilder: Slik gjentar alvorlige legemiddelfeil seg - Dagens Medisin",
+      "published": "2026-12-07T07:47:03+00:00",
       "summary": "",
       "sources": [
         {
           "name": "Dagens Medisin",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUlZDYUQzcGFsaExVVUpSY0Q2RUFuMTNNNzQ4NDNqU1NUaHRjV09OSmZvWUZpMmkyVVc1dDRKcXhPalhRZWxMLUN2X200NERfN2ViZjJCa0Y1cGYzX3l4cUQ0OW9YUk4tRkVYUUM5TXNLWWdBLWthaWVEOHlDMzBuVWQ0QzQzdWNNZUVnQlN0S0Nwc05YNzdua1FaOWhubVpBVnFzRlZWWlcxR0UxMERaRTRZeHFabzkwMi1oR3RQYUU0M1R0b2FSQ1pOM2tQTkM3ckdka0lzcmZ3UQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNbWhfWWhTcnRURFFQS1J6TDRoRkxfcHJJcTZESmN2Mk1qOVA0d0JwazdLZ25nUXFxN3BWUmVSTERsdDRQcW1OeUNqM2RNUFlXU3pmSnNFYTVPOEFBX284LS1hcF96OUlVNGpoYVgxSXRLSHFrNVJRbDlsS2xFVURWbHMwYmNNdUFwUDh3STBjRkZuM3NnVlZpSWMzR1hEOWhwTWR3b2NxUS02TFJZc3NBZVdOQWx4Vkg3R0JYY2RPdXRyX2NITXJpdnNacjkxY3NGY1h6R1BBdk1OQTVNdUE?oc=5"
         }
       ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "depression",
-          "keyword": "depresjon"
-        }
-      ]
+      "matched_keywords": []
     },
     {
       "id": "cb92bb7151ed",
@@ -113,53 +56,14 @@
       "matched_keywords": []
     },
     {
-      "id": "96e975c97bc9",
-      "title": "TikTokeren Dan Thy døde av leukemi i en alder av 23 år: Lett oversette tegn på huden.",
-      "published": "2026-12-07T04:13:30+00:00",
-      "summary": "TikTokeren Dan Thy døde av leukemi i en alder av 23 år: Lett oversette tegn på huden.&nbsp;&nbsp;Vietnam.vn",
+      "id": "afefbb9e65af",
+      "title": "Hiểm họa từ ổ nấm \"ẩn mình\" và lời cảnh báo khi viêm mũi xoang tái phát",
+      "published": "2026-12-07T04:44:24+00:00",
+      "summary": "Hiểm họa từ ổ nấm \"ẩn mình\" và lời cảnh báo khi viêm mũi xoang tái phát&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONUZlSjZoaVlDYVlQX3l2S3B1VHRick9EQm12TF8xcWR0MUx4NExZa0w5ajdkYXE5cERfZG5kc2E0eWx3VXNxV0xtYjhwWXpzTGFhQlJ0dXA5SXhLUlZ5bFJyMGtMWVlBOThuWk5GRHhEc1RXZ3Rha24zOF9nN3pxeDJVUEhvVHdqZTQzb3ZfM2dTbXd4UHZ3RXFJOEpQSDQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d45dc27f9ef9",
-      "title": "Smerten og håpet bak sykdommen førte til Dan Thys død i en alder av 24 år.",
-      "published": "2026-12-06T22:10:14+00:00",
-      "summary": "Smerten og håpet bak sykdommen førte til Dan Thys død i en alder av 24 år.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYVBJMG9SbzhrbjJRckVrZEt1R1dhU1lUMU9FLUJiMDZGVjVyUFpUOEhydkFRdWtzX0Z3dXhfSEo3alJGc2ZZODdWNVpJeVhJaE9QdGJlQlZzYTVqaEQ4S01vbkxtek1kSFNwMDAxZFJGYlVpeGlPeWhRNW9Dakl3cmdmaFplQThpbDQ3MkRodjhWRFZxeG80b3Jn?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "e92da326fdfe",
-      "title": "Nyhende, Helse | – Paracet hjelper ikkje mot uro",
-      "published": "2026-12-06T20:00:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Kvinnheringen",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAzdlU1SVJYbWl3UUwydGVjcTRTZWRWU0xmZXdaNkZXSXlnRU94UVl4bnpQWTV6Wi1vb1lYOVdaNWNMYkVYdm1IeE1MN3VRVXhhdmdHOW4yNndadmhSbmxxdVBSbXQwQUlyaG84SFdfdG1tM1BESmtwb0tRUno?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "06808a7a810d",
-      "title": "– Sigmund er et kulturelt, kunstnerisk tidsvitne, sa initiativtaker Kjell",
-      "published": "2026-12-06T16:03:00+00:00",
-      "summary": "– Sigmund er et kulturelt, kunstnerisk tidsvitne, sa initiativtaker Kjell&nbsp;&nbsp;vol.no",
-      "sources": [
-        {
-          "name": "vol.no",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT1RrVWI4ZmZhTUF1Y0xCRC01b1VZclJoWGxteXExem1OZVRlbW9RUmJFZUZvWTN5bHpRLVhFR1BtSjZoc1ZnSm8xalIyVVZIZEpvbXlHTEItNmVBTGkzTmhNRDQxSkVnMkcwTVR0OWlERU1fdzBmRGZwTmZObXpfRm95MHJ4SnQ4NkNF?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNc1hzNWN4UTE3TksxQjBmTjVYLXpBT0hmeEdwREZOdVVlblluaEloT0NzaEhsMVZ5ajZFczZnUC1xZFpvN2dKVS1KblQwcngzMllacjBNaEM0MVM2a3JXREdIZlhSaWNKcV9iNFRpQ2U1UGwyR29jQ2FUSGtHaWNtZUwtM3pSZG9VZXdIOGxtTUtxV1A0WXl1elBpaw?oc=5"
         }
       ],
       "matched_keywords": []
@@ -178,40 +82,14 @@
       "matched_keywords": []
     },
     {
-      "id": "75a82622e4a1",
-      "title": "Hevder kortere behandling med brystkreft-legemiddel kan være like effektivt - Dagens Medisin",
-      "published": "2026-12-04T13:03:45+00:00",
-      "summary": "Hevder kortere behandling med brystkreft-legemiddel kan være like effektivt&nbsp;&nbsp;Dagens Medisin",
+      "id": "7589c1cf9b90",
+      "title": "Badeskum best i test 2026: test av skumbad hjemme",
+      "published": "2026-12-03T19:07:51+00:00",
+      "summary": "Badeskum best i test 2026: test av skumbad hjemme&nbsp;&nbsp;testix.no",
       "sources": [
         {
-          "name": "Dagens Medisin",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRlVIYWdrYXNCREZaNGRVek5FcWxJSFplcVBZUmo4Zk0wc3NxdDRfX0Fka2pCWDVrRmdkdXNBSGpIbzVMTlVER0I2LXVEUWUyaG9SMDlabHlSMFZoNG1YSzJuYjNsSTdLV182aGQ3ODhaOEJPYzZfcXVnOGpUSUZWN0ZhM2pSVjUwcGpWTW4yal83VzJJVndHRVQyNFNLb042X2plbFQ4Y3FyMVRTd1djcFducXR1dXJjMkZSYzBkNVFaNG1McWsxaHFoS0Z3dEczMVpmTFJxSzh2anBFQUw0?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "4be71e6694cc",
-      "title": "Over 6000 døde, bistandskutt bidro til svekket ebola-respons - Panorama nyheter",
-      "published": "2026-12-04T09:15:39+00:00",
-      "summary": "Over 6000 døde, bistandskutt bidro til svekket ebola-respons&nbsp;&nbsp;Panorama nyheter",
-      "sources": [
-        {
-          "name": "Panorama nyheter",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTDZUblFDTzNUVnV1VjZuSENBV2oxclpVaFVFbTRFbmxSV3hJYURQd2lrWHNsbmw0SE0xZjhQSmEwdGE2M3pOTzNyenozNW1lWkFPRkZxejZPaXB1WUVQODdUSmZqNlBua2I1R0RZblJsZFZITTl3cV9wOTE4cHNEQWNYNUxIX0NDLVBvVE9zSXNYb0ZMNkk1bkt1WkFaZXN2Nnpsb2VsV0FlQTl2Y2o0b2NYeTRlN3hUb3B3?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "b3200991eefc",
-      "title": "Beskytter barns helse i den kalde årstiden.",
-      "published": "2026-12-04T06:54:30+00:00",
-      "summary": "Beskytter barns helse i den kalde årstiden.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBTWjlPN3RSTm1ha0lJb05LOU1YS25jcERpWlcwWUl3cjFrWTVjVEp1RDZOYjh3TE5hQ3hsemJXM2l1MndtTGZOZGxic1lORmlkN29hUlFrRFZPQkdKeHRoZm8tX3ZJS0FzQVA5c0Q3Q1lIZw?oc=5"
+          "name": "testix.no",
+          "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB1V1YzSmcyUjNXR2VUTkctbEhsWXRiSGdtMFJLWGlzSzY2M2pDQ1B3dUxCZWJrUGdqck9yOG82clU3Y29LZnc?oc=5"
         }
       ],
       "matched_keywords": []
@@ -267,6 +145,63 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "a4b063032b7d",
+      "title": "Farlige komplikasjoner kan føre til at personer med diabetes mister synet.",
+      "published": "2026-12-09T14:11:13+00:00",
+      "summary": "Farlige komplikasjoner kan føre til at personer med diabetes mister synet.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNSmp0NFdYRVhOWTZTTlRudmtVMi1qNHB5blBUeFo1MFFVZE52eU9jQi1rdlRTZG0xOXoxOEpVeTFJak82UWtnU3AtNVQwWTNMdFVnSGxNR3hHLVRfOGgyUVlzRkI3UE84RnBxUTQyeWV3TUN6dm5hMVktdmgtWjkxZ21rWGEtaHZLeURlenUxbFVOT2tLcVd5eHF2ZFk?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes"
+        }
+      ]
+    },
+    {
+      "id": "8374882d6efe",
+      "title": "Forbedring av kapasiteten til behandling av endokrine sykdommer og diabetes.",
+      "published": "2026-12-09T02:26:04+00:00",
+      "summary": "Forbedring av kapasiteten til behandling av endokrine sykdommer og diabetes.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZjB6dV9kNjQ2d3RyWWNPMG5keVlYWEhWTlkwWUZoUkxnSG1KU2RycEpzbDUzUzVaRE1FM0JhVUE3U3FZR093dUpITlJNQnBNNG55d0RoNDc2QXM5Y3JLOGJZNk01UmVHVDBRbHpMdnhEUk0xTjV5aksxRHVtYnpPS3hCVExLR3lhV2Y2Yg?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes"
+        }
+      ]
+    },
+    {
+      "id": "bc920e1558e2",
+      "title": "(+) Innfører ny behandling ved depresjon: – Vi trenger dette i verktøykassen - Dagens Medisin",
+      "published": "2026-12-07T10:24:21+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Dagens Medisin",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUlZDYUQzcGFsaExVVUpSY0Q2RUFuMTNNNzQ4NDNqU1NUaHRjV09OSmZvWUZpMmkyVVc1dDRKcXhPalhRZWxMLUN2X200NERfN2ViZjJCa0Y1cGYzX3l4cUQ0OW9YUk4tRkVYUUM5TXNLWWdBLWthaWVEOHlDMzBuVWQ0QzQzdWNNZUVnQlN0S0Nwc05YNzdua1FaOWhubVpBVnFzRlZWWlcxR0UxMERaRTRZeHFabzkwMi1oR3RQYUU0M1R0b2FSQ1pOM2tQTkM3ckdka0lzcmZ3UQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "depression",
+          "keyword": "depresjon"
+        }
+      ]
     },
     {
       "id": "4320d2ce838a",
