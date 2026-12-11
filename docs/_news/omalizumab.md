@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Omalizumab. 9 predikerte indikasjoner."
 permalink: /news/omalizumab/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-11
 ---
 
 # Nyheter om Omalizumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Omalizumab?">
-<strong>Omalizumab</strong> har for tiden <strong>2 nyhetssaker</strong> og 9 predikerte indikasjoner.
+<strong>Omalizumab</strong> har for tiden <strong>3 nyhetssaker</strong> og 9 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Omalizumab med de sist
 <p><a href="{{ '/drugs/omalizumab/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (2)
+## Relaterte nyheter (3)
+
+### [Tilgang til løsninger for å støtte behandling av atopisk dermatitt hos barn.](https://news.google.com/rss/articles/CBMikwFBVV95cUxOTVhmY1BRdG44aFg5YkpXc3BIY25oYUFZWndyWUZib3BjVTFSTUY1Tno1SDI0R3VsbjdIR1k3Y1EtZ2Q4RjI3d1pLV2RpWThTRWpUX1QzUTBsNnZna2tjM0VCT2Z0NkdxdVk1dU9lN05jQWhaVkdFUW9EUjZMVkFrRXptMy1UTGRBenpmZ2hNNTRaYlk?oc=5)
+
+2026-12-11 <span class="news-indication-tag">Dermatitt</span>
+
+<span class="news-basis">Sammenheng: “Dermatitt” → predikert indikasjon «Dermatitt (dermatitis)» (L5)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOTVhmY1BRdG44aFg5YkpXc3BIY25oYUFZWndyWUZib3BjVTFSTUY1Tno1SDI0R3VsbjdIR1k3Y1EtZ2Q4RjI3d1pLV2RpWThTRWpUX1QzUTBsNnZna2tjM0VCT2Z0NkdxdVk1dU9lN05jQWhaVkdFUW9EUjZMVkFrRXptMy1UTGRBenpmZ2hNNTRaYlk?oc=5)
+
+---
 
 ### [Sport, Langrenn | Våknet med tett nese og vurderte å stå over: – Jeg hadde ikke forventet å vinne](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdWE3aE1OZ2tXWVlOZ3RzczNHT3VFeGRIajBTZlZDNUVrNWFtdG03SmNmSWRCZXJJbnp0amNOUzY3Z0xjdWdoTjEtVXR0R1lQRWNCcy1PWjJ3allIOEF3OXhTZnF1aVpjLWd5OEVoTjRneDAzenhJMVVnYmp2OEJIYjZmNVhPc1BOckFlQ2pJMFhPLVp3WkFaS3FsYnFNYWt5ODJEMHc5SV9XVDlxUVQwMmdIZVByZDJJREtv?oc=5)
 

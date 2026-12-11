@@ -97,12 +97,12 @@
     {
       "url": "/news/benralizumab/",
       "title": "Nyheter om Benralizumab",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/dermatitis/",
       "title": "Nyheter om Dermatitt (dermatitis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/bezlotoxumab/": [
@@ -151,6 +151,18 @@
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
       "count": 9
+    }
+  ],
+  "/drugs/catumaxomab/": [
+    {
+      "url": "/news/catumaxomab/",
+      "title": "Nyheter om Catumaxomab",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "Nyheter om Diabetisk retinopati (diabetic retinopathy)",
+      "count": 1
     }
   ],
   "/drugs/ceritinib/": [
@@ -269,6 +281,18 @@
       "count": 1
     }
   ],
+  "/drugs/denosumab/": [
+    {
+      "url": "/news/denosumab/",
+      "title": "Nyheter om Denosumab",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "Nyheter om Diabetisk retinopati (diabetic retinopathy)",
+      "count": 1
+    }
+  ],
   "/drugs/desloratadine/": [
     {
       "url": "/news/desloratadine/",
@@ -321,12 +345,12 @@
     {
       "url": "/news/dupilumab/",
       "title": "Nyheter om Dupilumab",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/dermatitis/",
       "title": "Nyheter om Dermatitt (dermatitis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/durvalumab/": [
@@ -466,6 +490,18 @@
       "count": 3
     }
   ],
+  "/drugs/glucarpidase/": [
+    {
+      "url": "/news/glucarpidase/",
+      "title": "Nyheter om Glucarpidase",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "Nyheter om Diabetisk retinopati (diabetic retinopathy)",
+      "count": 1
+    }
+  ],
   "/drugs/idelalisib/": [
     {
       "url": "/news/idelalisib/",
@@ -570,6 +606,18 @@
       "url": "/news/cancer/",
       "title": "Nyheter om svulst (cancer)",
       "count": 18
+    }
+  ],
+  "/drugs/lipegfilgrastim/": [
+    {
+      "url": "/news/lipegfilgrastim/",
+      "title": "Nyheter om Lipegfilgrastim",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "Nyheter om Diabetisk retinopati (diabetic retinopathy)",
+      "count": 1
     }
   ],
   "/drugs/lonafarnib/": [
@@ -723,16 +771,16 @@
     {
       "url": "/news/omalizumab/",
       "title": "Nyheter om Omalizumab",
+      "count": 3
+    },
+    {
+      "url": "/news/dermatitis/",
+      "title": "Nyheter om Dermatitt (dermatitis)",
       "count": 2
     },
     {
       "url": "/news/rhinitis/",
       "title": "Nyheter om tett nese (rhinitis)",
-      "count": 1
-    },
-    {
-      "url": "/news/dermatitis/",
-      "title": "Nyheter om Dermatitt (dermatitis)",
       "count": 1
     }
   ],
@@ -794,6 +842,30 @@
       "url": "/news/cancer/",
       "title": "Nyheter om svulst (cancer)",
       "count": 18
+    }
+  ],
+  "/drugs/pegfilgrastim/": [
+    {
+      "url": "/news/pegfilgrastim/",
+      "title": "Nyheter om Pegfilgrastim",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "Nyheter om Diabetisk retinopati (diabetic retinopathy)",
+      "count": 1
+    }
+  ],
+  "/drugs/pegvaliase/": [
+    {
+      "url": "/news/pegvaliase/",
+      "title": "Nyheter om Pegvaliase",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "Nyheter om Diabetisk retinopati (diabetic retinopathy)",
+      "count": 1
     }
   ],
   "/drugs/pioglitazone/": [
@@ -954,12 +1026,12 @@
     {
       "url": "/news/risankizumab/",
       "title": "Nyheter om Risankizumab",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/dermatitis/",
       "title": "Nyheter om Dermatitt (dermatitis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/risperidone/": [
@@ -1044,6 +1116,18 @@
       "count": 9
     }
   ],
+  "/drugs/sotatercept/": [
+    {
+      "url": "/news/sotatercept/",
+      "title": "Nyheter om Sotatercept",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "Nyheter om Diabetisk retinopati (diabetic retinopathy)",
+      "count": 1
+    }
+  ],
   "/drugs/sunitinib/": [
     {
       "url": "/news/sunitinib/",
@@ -1060,12 +1144,12 @@
     {
       "url": "/news/tacrolimus/",
       "title": "Nyheter om Tacrolimus",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/dermatitis/",
       "title": "Nyheter om Dermatitt (dermatitis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/teriparatide/": [
@@ -1102,6 +1186,18 @@
       "url": "/news/vascular-disease/",
       "title": "Nyheter om karsykdom (vascular disease)",
       "count": 2
+    }
+  ],
+  "/drugs/tildrakizumab/": [
+    {
+      "url": "/news/tildrakizumab/",
+      "title": "Nyheter om Tildrakizumab",
+      "count": 1
+    },
+    {
+      "url": "/news/diabetic-retinopathy/",
+      "title": "Nyheter om Diabetisk retinopati (diabetic retinopathy)",
+      "count": 1
     }
   ],
   "/drugs/tolcapone/": [
@@ -1144,12 +1240,12 @@
     {
       "url": "/news/ustekinumab/",
       "title": "Nyheter om Ustekinumab",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/dermatitis/",
       "title": "Nyheter om Dermatitt (dermatitis)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/valsartan/": [
