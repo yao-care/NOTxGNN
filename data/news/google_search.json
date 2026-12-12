@@ -1,239 +1,278 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-11T11:59:26.858258+00:00",
-  "count": 13,
+  "fetched_at": "2026-12-12T05:45:43.282359+00:00",
+  "count": 16,
   "queries": [
-    "Brenner-tumor",
-    "Bronkitt",
-    "Brystkreft hos kvinner",
-    "Bulbær polio",
-    "C1-hemmermangel",
-    "CETP-mangel",
-    "CMV-infeksjon",
-    "CSWS",
-    "Cauda equina-syndrom",
-    "Chagas kardiomyopati",
-    "Choroideremi",
-    "Dermatitt",
-    "Diabetisk katarakt",
-    "Diabetisk nefropati",
-    "Diabetisk retinopati",
-    "Diffus kutan leishmaniasis",
-    "Diffus sklerodermi",
-    "Duodenalt sår",
-    "E coli-infeksjon",
-    "E coli-smitte",
-    "ESES",
-    "Eksposjonskeratitt",
-    "Ekstrakutant mastocytom",
-    "Endocervikalt karsinom",
-    "Epiglottisneoplasme",
-    "Esotropi",
-    "Ewing-sarkom",
-    "Ewings sarkom",
-    "FNAIT",
-    "Familiær generalisert lentiginose",
-    "Familiær visceral myopati",
-    "Follikulært lymfom",
-    "Gastroduodenitt",
-    "Gastroparese",
-    "Gaucher sykdom",
-    "Gauchers sykdom",
-    "Gingival fibromatose",
-    "Glanzmanns trombasteni",
-    "Glaukom",
-    "Godartede skjelveanfall",
-    "Griscellis syndrom",
-    "HER2-positiv brystkreft",
-    "HIV-infeksjon",
-    "Hemoglobinopati",
-    "Heparinkofaktor 2-mangel",
-    "Hirayamas sykdom",
-    "Hjernestamme-infarkt",
-    "Hjernestamme­infarkt",
-    "Hjertefibrosarkom",
-    "Hodgkin lymfom",
-    "Hodgkins lymfom",
-    "Homozygot familiær hyperkolesterolemi",
-    "Humant herpesvirus 8-relatert svulst",
-    "Hurler syndrom",
-    "Hurlers syndrom",
-    "Hyperamylasemi",
-    "Hyperfosfatemi",
-    "Hypermobilitet av coccyx",
-    "Hypertrikose",
-    "Hypervitaminose"
+    "kronisk myelogen leukemi",
+    "kronisk rhinosinusitt",
+    "kronisk sinusitt",
+    "kronisk ticslidelse",
+    "krupp",
+    "kryptokokkmeningitt",
+    "kuldeallergi",
+    "kuldeurtikaria",
+    "kutant T-cellelymfom",
+    "kviser",
+    "kyssesyke",
+    "lagoftalmus",
+    "langerhanscellehistiocytose",
+    "laryngitt",
+    "laryngotrakeitt",
+    "lavt antall blodplater",
+    "leverikte",
+    "lewylegemedemens",
+    "likfingre",
+    "livmorligamentadenokarsinom",
+    "livmorpolypp",
+    "luftrørsforsnevring",
+    "lumbal spinalstenose",
+    "lungehamartom",
+    "lungehinnekreft",
+    "lungehypertensjon",
+    "lymfangiektasi",
+    "lymfangioleiomyomatose",
+    "lymfosarkom",
+    "magesekklammelse",
+    "magesår",
+    "magesårsykdom",
+    "malaria tropica",
+    "malign nefrosklerose",
+    "malignt glaukom",
+    "malignt melanom",
+    "manisk bipolar lidelse",
+    "manisk episode",
+    "medial halscyste",
+    "median arcuate ligament-syndrom",
+    "melanom",
+    "meningokokksepsis",
+    "meningokokksykdom",
+    "mesoteliom i lungehinnen",
+    "metakromatisk leukodystrofi",
+    "metastaser",
+    "metastatisk kreft",
+    "methemoglobinemi",
+    "migrene",
+    "moderat multiminicore-sykdom med håndaffeksjon",
+    "monocyttleukemi",
+    "monoklonal gammopati",
+    "mononukleose",
+    "multippel sklerose",
+    "multippel systematrofi",
+    "munnsopp",
+    "mycosis fungoides",
+    "myelitt",
+    "mykoplasma",
+    "mykoplasmalungebetennelse"
   ],
-  "failed": 1,
+  "failed": 5,
   "news": [
     {
-      "id": "06808a7a810d",
-      "title": "– Sigmund er et kulturelt, kunstnerisk tidsvitne, sa initiativtaker Kjell - vol.no",
-      "published": "2026-12-06T16:03:00+00:00",
-      "summary": "– Sigmund er et kulturelt, kunstnerisk tidsvitne, sa initiativtaker Kjell&nbsp;&nbsp;vol.no",
-      "sources": [
-        {
-          "name": "vol.no",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT1RrVWI4ZmZhTUF1Y0xCRC01b1VZclJoWGxteXExem1OZVRlbW9RUmJFZUZvWTN5bHpRLVhFR1BtSjZoc1ZnSm8xalIyVVZIZEpvbXlHTEItNmVBTGkzTmhNRDQxSkVnMkcwTVR0OWlERU1fdzBmRGZwTmZObXpfRm95MHJ4SnQ4NkNF?oc=5"
-        }
-      ],
-      "query": "Bronkitt"
-    },
-    {
-      "id": "028a5343489e",
-      "title": "Russland registrerer tre innenlandsproduserte kreftmedisiner for markedsføring. - Vietnam.vn",
-      "published": "2026-12-09T05:46:58+00:00",
-      "summary": "Russland registrerer tre innenlandsproduserte kreftmedisiner for markedsføring.&nbsp;&nbsp;Vietnam.vn",
+      "id": "901a716e74c5",
+      "title": "Fint støvteppe i Hanoi: Advarsel fra et ledende dermatologisk sykehus. - Vietnam.vn",
+      "published": "2026-12-11T16:00:27+00:00",
+      "summary": "Fint støvteppe i Hanoi: Advarsel fra et ledende dermatologisk sykehus.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWXAzbUw1ZV9FNWpXNm4zZXBGZVNOV1JJN1RYQURsZVZjTkpWQnVqbGl1bXlaaXBMTmRERzJrc0RMZk9kMTFyNjZPeHFLb3VfMjhQTjU4R1hVRlU4ZTR6ZHpCQVpBQjZHbGxvX2U1UE5WU04ySi1MTVlZUXJGSkhqbXp5Qmt6UGhWN00tbjkwOUk5bGEwSkx3MVdLcm8?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVTdNVjE4RDVhMU5aTkV0RTdxcks5N2NTTzVqa0tYYllDdXpUWlU4N1Q0OEpRWWxjYnd6NW54NmJoalNNdl9nbEE0OVVXYlVFWmxPdE9xTjVhYXVhNGU1RTQtR1owS1pFNzZVNENIdHI4MGxCc1NudmQ3N1VWcUxzOUJkeXJCSFV1VjBYbVVXd3RoZw?oc=5"
         }
       ],
-      "query": "Brystkreft hos kvinner"
+      "query": "kviser"
     },
     {
-      "id": "fefee609cbdb",
-      "title": "Tilgang til løsninger for å støtte behandling av atopisk dermatitt hos barn. - Vietnam.vn",
-      "published": "2026-12-11T06:45:23+00:00",
-      "summary": "Tilgang til løsninger for å støtte behandling av atopisk dermatitt hos barn.&nbsp;&nbsp;Vietnam.vn",
+      "id": "dc1a9b781448",
+      "title": "Ble sengeliggende etter sykdommen: – Jeg har mistet en del av meg selv - TV 2",
+      "published": "2026-12-05T18:20:24+00:00",
+      "summary": "Ble sengeliggende etter sykdommen: – Jeg har mistet en del av meg selv&nbsp;&nbsp;TV 2",
+      "sources": [
+        {
+          "name": "TV 2",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUE1qQlotMDJhenRhUlZoZ0c5RUsyeFRxMXd4Q210eERZMnhUNDh1aHQydXhKN1ZBTzhSUURWZ0MySG1WbTBaYTduNXU5LVBWSUpSODRybWIzOWc4d3FXZVNfLWF1eVpBVUJydWVOS0psS3gwc1lRNXR6OHhIa2lZVmwwX3otbDl1QVo4azJtSk5hbWNzQWNjcVRnWlFLZ2RxSmtEdmJENA?oc=5"
+        }
+      ],
+      "query": "kyssesyke"
+    },
+    {
+      "id": "df86e55952e7",
+      "title": "12-åring lider av perforert mage; legen påpeker tegn som ikke bør ignoreres. - Vietnam.vn",
+      "published": "2026-12-08T08:00:00+00:00",
+      "summary": "12-åring lider av perforert mage; legen påpeker tegn som ikke bør ignoreres.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTVhmY1BRdG44aFg5YkpXc3BIY25oYUFZWndyWUZib3BjVTFSTUY1Tno1SDI0R3VsbjdIR1k3Y1EtZ2Q4RjI3d1pLV2RpWThTRWpUX1QzUTBsNnZna2tjM0VCT2Z0NkdxdVk1dU9lN05jQWhaVkdFUW9EUjZMVkFrRXptMy1UTGRBenpmZ2hNNTRaYlk?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTUVVYlhyTjlFN2tpaDViV1ZfcU5lNWdOdDhKMWFJRlh6QlJNWS1ZRWxnZGlkeTRpVUJmaGVpQnVsUENabnBXN0J2Mjl0dUFxb3dqbU1HSFZfUk9aeGZfRjkwa3V3d0RvOXdXR1NnZnhqWmNLRUtJTWg4Z1lIRTJtc0xTaWV6U0xVVElyRkpuVkxyQzdXX3FFNQ?oc=5"
         }
       ],
-      "query": "Dermatitt"
+      "query": "magesår"
     },
     {
-      "id": "c2a153fff8c1",
-      "title": "Diabetisk retinopati rammer yngre mennesker, med risiko for synstap hvis det oppdages sent. - Vietnam.vn",
-      "published": "2026-12-09T15:34:44+00:00",
-      "summary": "Diabetisk retinopati rammer yngre mennesker, med risiko for synstap hvis det oppdages sent.&nbsp;&nbsp;Vietnam.vn",
+      "id": "0e9a5b76a97e",
+      "title": "– I fjor kom det et barnekor og sang på avdelingen - Sykepleien",
+      "published": "2026-12-10T05:12:00+00:00",
+      "summary": "– I fjor kom det et barnekor og sang på avdelingen&nbsp;&nbsp;Sykepleien",
+      "sources": [
+        {
+          "name": "Sykepleien",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1HZm9QUGFzWDM5OFNCVjBFbngybXA5YnJzUWxWNmlFeHZRYWpxSXc3aUsxQnBwODluWGE0czh6Mjd2QWtsSXNtY3BiTUhhUmtHb01JNzFFR1ZpZmJITU9pTXdHZ3k1RmswV3ZQaDYwZGZ0SEZkWU5EM1JR?oc=5"
+        }
+      ],
+      "query": "manisk episode"
+    },
+    {
+      "id": "730dfda8f49e",
+      "title": "– Kanskje julaften bare er en stor manisk episode for julenissen - Sykepleien",
+      "published": "2026-12-08T05:12:00+00:00",
+      "summary": "– Kanskje julaften bare er en stor manisk episode for julenissen&nbsp;&nbsp;Sykepleien",
+      "sources": [
+        {
+          "name": "Sykepleien",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQjQwVy1HUWYtVmxHZEVncVVNM0VpNlA3VTMyUDJEaHNLWl9QNzY1R3hHSmJMVnJfeU0zRGZERjI2VEpHQ1FRQW02Nnp4QUNPMFZ0bWE1OXllVktFRFJ5WjBFcjhacUtuRTk3N0YwUEcyeWZLMVhZcXdxRmhvN3VTcUwzYVllN1k?oc=5"
+        }
+      ],
+      "query": "manisk episode"
+    },
+    {
+      "id": "ab8ef6f92b3c",
+      "title": "Lam Dong-provinsen iverksetter raskt tiltak for å forebygge og kontrollere meningokokksykdom. - Vietnam.vn",
+      "published": "2026-12-11T17:05:59+00:00",
+      "summary": "Lam Dong-provinsen iverksetter raskt tiltak for å forebygge og kontrollere meningokokksykdom.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcW5tZEVMczRhVXV3YURsN3pEQ2RBYXBfcVpGeEpTZ0JGV3FUa2pKUXJoN1pxbHdhQllNbG1yTEItVXlXUTFTOGVVSHFZTEEyWFhhdi1fNlNIWElxYmtBTXBqdHhnbWU0dlAwaGJHbFl6MG4zeVZDNVc1QnJ5U19qT29Lalhyc1laMjFyZV8xb1lPVy1LR2lCcWlFcTFkYUpFV2FR?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbDI2SEhvSlY4STgyWkxiVTF3Z2lCX2xMa1pHa0ZWOXZ2NEZwdU10Wm1KV3c1V2JRVjkwbDkwT1E4S3k0SFRZZExJc3ZOeldfZnhKbXRiMjJrdlF6TWpBb3ZTTHR0Tzk1R0xtbm1ZaUk3bGdmRmUwOEJiZTFZOVV3cFhReEJtblhib19jel9aQ2oza1g2QnR5WDBpUQ?oc=5"
         }
       ],
-      "query": "Diabetisk retinopati"
+      "query": "meningokokksykdom"
     },
     {
-      "id": "8374882d6efe",
-      "title": "Forbedring av kapasiteten til behandling av endokrine sykdommer og diabetes. - Vietnam.vn",
-      "published": "2026-12-09T02:26:04+00:00",
-      "summary": "Forbedring av kapasiteten til behandling av endokrine sykdommer og diabetes.&nbsp;&nbsp;Vietnam.vn",
+      "id": "bc5812a70d54",
+      "title": "Med over 300 personer som trenger profylaktisk antibiotika for å forhindre meningokokksykdom, hva anbefaler ekspertene? - Vietnam.vn",
+      "published": "2026-12-09T22:02:55+00:00",
+      "summary": "Med over 300 personer som trenger profylaktisk antibiotika for å forhindre meningokokksykdom, hva anbefaler ekspertene?&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZjB6dV9kNjQ2d3RyWWNPMG5keVlYWEhWTlkwWUZoUkxnSG1KU2RycEpzbDUzUzVaRE1FM0JhVUE3U3FZR093dUpITlJNQnBNNG55d0RoNDc2QXM5Y3JLOGJZNk01UmVHVDBRbHpMdnhEUk0xTjV5aksxRHVtYnpPS3hCVExLR3lhV2Y2Yg?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbmxUUGlKb1I4NFN3eFpINW81T1lnOVNCdUpaZnNzWFo5UzlMaDBscHRrNGFoR2VjYlZ4NFQ0dUtjUEVpUHZuRUpGc2RVUFJieGcyQ3E3Y0FEWVJEVVRWbHpsdXh3RU1KYm1QS3ZjSWlWRDdIUlBRejJjNG9ZU1hkdVRJd2hjNHVQY05tdExpTUFNZ1VYazNKTXF3Q2Y4a2szdmV4czBmR2lUTi1obDBv?oc=5"
         }
       ],
-      "query": "Diabetisk retinopati"
+      "query": "meningokokksykdom"
     },
     {
-      "id": "9c501dc6efb5",
-      "title": "En 35 år gammel mann oppdaget at han hadde diabeteskomplikasjoner fra et symptom mange overser. - Vietnam.vn",
-      "published": "2026-12-06T08:00:00+00:00",
-      "summary": "En 35 år gammel mann oppdaget at han hadde diabeteskomplikasjoner fra et symptom mange overser.&nbsp;&nbsp;Vietnam.vn",
+      "id": "d0363b6cf7a1",
+      "title": "Proaktivt forhindre spredning av meningokokksykdom. - Vietnam.vn",
+      "published": "2026-12-09T02:58:26+00:00",
+      "summary": "Proaktivt forhindre spredning av meningokokksykdom.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcTlIVjNvRUZWQ1VrN1FDbUhoNHMxczVpVVk5RkhBVVhkSnh0Ti1hdHZzUlhNRWw0Mm9KdFV0VHhWNTFWM1lhbzVQYzJlN0tDWEdreFU3WXpmUUcyTlZZZ0FUblk3WDNWbnNLNGIzZE9LUTZzYU1rSEF6OHduLWs0WENUemhmWHB5R01sckt3NkJSNW0tN2drQzdmV0haY1M2SWFYZ1JKeHVLY2JzTlY0?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWEFNQkVFc25jWjFCdllUZDJxLUx5V2w3Nm5wa0t6Mms3WnZFaHJORV8xalRsUHlXNWtoRzFtQzBHdHpGODRzMFJ6ZXI0SkNWRFgtOEpJUXdUTklKdTc1V1dUWkVxaE5kb3FDbmNTNFRLY2xYWUJBckd1Znp1bEgtVTlvMWRjZw?oc=5"
         }
       ],
-      "query": "Diabetisk retinopati"
+      "query": "meningokokksykdom"
     },
     {
-      "id": "ef57970e55fd",
-      "title": "Hung Yen bruker PCR-teknikk for å studere risikoen for bakteriell forurensning i kjøtt. - Vietnam.vn",
-      "published": "2026-12-10T06:51:39+00:00",
-      "summary": "Hung Yen bruker PCR-teknikk for å studere risikoen for bakteriell forurensning i kjøtt.&nbsp;&nbsp;Vietnam.vn",
+      "id": "b36d78517b3e",
+      "title": "ONCIN: Oncoinvent inngår lisens- og samarbeidsavtale med GPHL verdt opptil 120 millioner USD pluss royalties - Finansavisen",
+      "published": "2026-12-11T02:42:40+00:00",
+      "summary": "ONCIN: Oncoinvent inngår lisens- og samarbeidsavtale med GPHL verdt opptil 120 millioner USD pluss royalties&nbsp;&nbsp;Finansavisen",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdWY3ZDRiRWFMUk1fcVBaaS11NzdndVl4TXhuQ3NUZ252VmFieEZTNnp5a1I4VzczMHZGQktGUFFRTmdXVW43VmN0TlpDVXBNVl8xb0pzQ0lNLVBOcFRxWjJ3UUg0Vmdkd0hlWExrcGg5dWVsc3VFOGVLYUhkX2tPWndnTW5IZG14dHhXaEpDVllyT2YzdHhndy13Rjd0Zw?oc=5"
+          "name": "Finansavisen",
+          "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPREZWWlJUUUpkVXN4WjFmZWR2bENBVmgtMF9rUjMyMzhleEpiR2pSYnR2Zk9pLTRQSXJEazZhejdSeDZ0STJXVkpYSmpsdUZzWmRycWJCZHFfY3VMTFBsczF2a2lQNjh4ZGxFRTZjeTBheXl1TDQ1UndKMFBaYVMweG02cTZIVURaQ0hqc3ZBZHZ5cFJwRnRsdFpVZm9ObU5qN2VrNzNucktVRlg5aTVuLVJGWXFULU1pbkxOQ1VGVkRUT3FMdzhXRDBjeWxMUUtqb3RncEsyNFBzd1JGTm01MWxjWXFnejVLS0RXZE92akJMdTdVMmxTcTNHZVpsZ1luUmVMbmFtd0tVUDhOUUZaSXgwajkyeG5CN3BkZk1sWlpNQQ?oc=5"
         }
       ],
-      "query": "E coli-infeksjon"
+      "query": "metastaser"
     },
     {
-      "id": "cd20fb10fd74",
-      "title": "Kreftsyk fan fikk prøve The Elder Scrolls 6 hos Bethesda - Tek.no",
-      "published": "2026-12-08T14:16:02+00:00",
-      "summary": "Kreftsyk fan fikk prøve The Elder Scrolls 6 hos Bethesda&nbsp;&nbsp;Tek.no",
+      "id": "0741f8f69432",
+      "title": "\"Learning from deep learning\" - Oslo Universitetssykehus",
+      "published": "2026-12-09T12:57:58+00:00",
+      "summary": "\"Learning from deep learning\"&nbsp;&nbsp;Oslo Universitetssykehus",
       "sources": [
         {
-          "name": "Tek.no",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSWdWVW10dDJrN1BnR21ObXYzMkoxWklIM3ZyQjU4WlctOWxJdllPT2VJSzAxbHREZ1JpQnZUdDNQY2xnejQtQ0tzejFTclAwMHA2dk5HYVlxNmFLWnJlWExBQjhxSDR5dTgxci0xOEJ1YjdNY3lqRkdObDN6VnFidHNhVE82MmJ5TzdSbXNCcUlnRHZKc21CNWxUWUdFWEpz?oc=5"
+          "name": "Oslo Universitetssykehus",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOTjFIbEd2cC1RYUtFa0dPRFBzWkxEaGZWdlhMNHZ3c2I2aXhvU1NYMDBuYTB3RjZsaTEzWW5mclBLSlppT3N5UWZoME5JQ2txRVUtcDNqVVJrdFl5cTAxbW9ObGdTOFB3c0x2dGczYm1fQWhYY1NkNDNRbXJ3cEVrMWMtRUJVbDlOekgxR0RIbUlHOVc0dzd0eEZ5MzNGN1pFbXpFRy1sRTNpa1Q4a1hETUdHNFo1cHlZMkFFQ0tnTUdfbDk3MWNnM2ROaHQ4cTZEa3c0blhHTjJiZlpnN01McG9n?oc=5"
         }
       ],
-      "query": "Ewings sarkom"
+      "query": "metastaser"
     },
     {
-      "id": "d70aa584823d",
-      "title": "Kan eldre med lymfom snart slippe cellegift? - HealthTalk",
-      "published": "2026-12-10T07:52:33+00:00",
-      "summary": "Kan eldre med lymfom snart slippe cellegift?&nbsp;&nbsp;HealthTalk",
+      "id": "90da27a212ec",
+      "title": "MS-rammede må sjekke dette - Dagbladet",
+      "published": "2026-12-11T23:34:42+00:00",
+      "summary": "MS-rammede må sjekke dette&nbsp;&nbsp;Dagbladet",
       "sources": [
         {
-          "name": "HealthTalk",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdVZBMmVOVjNhNDVTZFF1LXlTSjNKQTRUc1BlNVdOUmxRbjVaT2lHSDhwekZhdWtJQ1ktb0ZDRTB1SGdGekJLMXZzQ1AxRm50MC0yaWhSN2wzUGdsR3BPbmxDS3VvcUpNOFRlajB3QTVCQ3RHbEM2dUFBU3hMMm5lZkJERkhkQkRfWVVjSVBBS1RJbzVZSGZvQWhkS29QdXI4WW5TVWI0RQ?oc=5"
+          "name": "Dagbladet",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5vUGlQLUloWi1sdVJBSlh2Vk5HdXlPcTliaVgzVUxDeDFDcjNFWVZyN1NucENGWC1KNFB0UlFPU21KaVlud19RbkRaWlRNYkxoNUJZSmhYYnZtR3VSRmFRWEhPMVU4UXQ3NXlRcE1CZUhKTGs?oc=5"
         }
       ],
-      "query": "Follikulært lymfom"
+      "query": "multippel sklerose"
     },
     {
-      "id": "33ce9b6c6568",
-      "title": "Leger advarer om pickleball. - Vietnam.vn",
-      "published": "2026-12-10T00:38:11+00:00",
-      "summary": "Leger advarer om pickleball.&nbsp;&nbsp;Vietnam.vn",
+      "id": "a8ea751fcf0a",
+      "title": "Debatt, Meninger | Blir Haugalandet en kollektiv blindvei? - Haugesunds Avis",
+      "published": "2026-12-11T12:24:56+00:00",
+      "summary": "Debatt, Meninger | Blir Haugalandet en kollektiv blindvei?&nbsp;&nbsp;Haugesunds Avis",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBRenFUeGo3Y0tCaXNlaFVJLWZNRGlDZDRzMU5kY2V2NC0ybmhmdkwzelFJS0F2TkROX2FHZ0MtNHVTRFFBTHAyNU9RSkp5TUVBTGtRcEtHQVFmNUpwX1RyeFBDdmYtQUt2WUJ0YV8wRTBGaC1RekhXV3NB?oc=5"
+          "name": "Haugesunds Avis",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mWDdOOUhxSTRnZnljeGxfeEVxbjFLaFVzc0NoUVAxOThIQi1aOE9XWGp1RDRfSzVtcE5Ecm5YT2lscF9hMjJaYlp2WjZLNFlLV3ZsTnlhUGZYbkkzOWt4Q08zelFxc3o5R1pKbWp0QW9sTXJQeTRodmY2dmhwdjA?oc=5"
         }
       ],
-      "query": "Glaukom"
+      "query": "multippel sklerose"
     },
     {
-      "id": "75a82622e4a1",
-      "title": "Hevder kortere behandling med brystkreft-legemiddel kan være like effektivt - Dagens Medisin",
-      "published": "2026-12-04T13:03:45+00:00",
-      "summary": "Hevder kortere behandling med brystkreft-legemiddel kan være like effektivt&nbsp;&nbsp;Dagens Medisin",
+      "id": "76a81256efbd",
+      "title": "Kjøper ekstra kapasitet for å sikre gravide tidlig ultralyd - NTB Kommunikasjon",
+      "published": "2026-12-10T15:26:31+00:00",
+      "summary": "Kjøper ekstra kapasitet for å sikre gravide tidlig ultralyd&nbsp;&nbsp;NTB Kommunikasjon",
       "sources": [
         {
-          "name": "Dagens Medisin",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRlVIYWdrYXNCREZaNGRVek5FcWxJSFplcVBZUmo4Zk0wc3NxdDRfX0Fka2pCWDVrRmdkdXNBSGpIbzVMTlVER0I2LXVEUWUyaG9SMDlabHlSMFZoNG1YSzJuYjNsSTdLV182aGQ3ODhaOEJPYzZfcXVnOGpUSUZWN0ZhM2pSVjUwcGpWTW4yal83VzJJVndHRVQyNFNLb042X2plbFQ4Y3FyMVRTd1djcFducXR1dXJjMkZSYzBkNVFaNG1McWsxaHFoS0Z3dEczMVpmTFJxSzh2anBFQUw0?oc=5"
+          "name": "NTB Kommunikasjon",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWXFlNnNwaS1xNzQ1X1EzbDVJakhRQ3QzMmN1X1lYMTB5cTh3Sm1qLTJWQTZQckRXYmFSdXJsbmJhVmI1Y1U4UEt3cFpWdnBOd1FyVkNsZFFwYmpGLTlFQW9LZkw4VU9NSE4xcjQwVk1zVThUOGJIM2k3VzEwZTVTdHB6bFNUM1QwX0YxOGlxdkpJLWRDM1Z6WXhjQ1VsdG5aYzNQSzVNZTFZdmVtVjFOTGFtVUZpOTZlT295M0N2VHE5dG52YUdUVkRxTUhMWXlkMFNXcHZGaw?oc=5"
         }
       ],
-      "query": "HER2-positiv brystkreft"
+      "query": "multippel sklerose"
     },
     {
-      "id": "c6d9ad0a80eb",
-      "title": "Målet om å utrydde AIDS: En vei som fortsatt er full av hindringer. - Vietnam.vn",
-      "published": "2026-12-06T02:02:13+00:00",
-      "summary": "Målet om å utrydde AIDS: En vei som fortsatt er full av hindringer.&nbsp;&nbsp;Vietnam.vn",
+      "id": "5afcf9e2feb4",
+      "title": "Lokale nyheter, MS | Siren fikk beskjed om at hun var for gammel – så dro hun til Moskva - Porsgrunns Dagblad",
+      "published": "2026-12-09T07:40:25+00:00",
+      "summary": "Lokale nyheter, MS | Siren fikk beskjed om at hun var for gammel – så dro hun til Moskva&nbsp;&nbsp;Porsgrunns Dagblad",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYkgyZHFtaXREUkg4Q0dSdUVtOUQyQjI4ZUFOcFJOb2Z4aW9ObkpZcGlTa1FuWEFvYkFEYUVSLUxCRV9TbzBIVzBMRzdBQVhsY1FTcHpRZ29SQ004aGZpeDFJSEE5cjBmcEYtRUhqYmpiWlJiTVc3RmFBNnNBQ2NIcHVxbDdvUQ?oc=5"
+          "name": "Porsgrunns Dagblad",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPd1FacGF1ajBSZGQ1eTJUcG04ZXY5bjVCTVBJbEdxcnBMTkJVRGY1dVowWkRlV3Jrbk9ZTDlpME5yTjVxWmQxbmdqdWwzZmZZVUFZamJBTzZhWV81aXJyOUYwZkVwR1NYaDVzR1FibWxLWWJTbVFQbEhab05pamtlcVROZGl2VndvV3hlTm1IcWJfYUg3a2p2M2lhbk4tZw?oc=5"
         }
       ],
-      "query": "HIV-infeksjon"
+      "query": "multippel sklerose"
     },
     {
-      "id": "d45dc27f9ef9",
-      "title": "Smerten og håpet bak sykdommen førte til Dan Thys død i en alder av 24 år. - Vietnam.vn",
-      "published": "2026-12-06T22:10:14+00:00",
-      "summary": "Smerten og håpet bak sykdommen førte til Dan Thys død i en alder av 24 år.&nbsp;&nbsp;Vietnam.vn",
+      "id": "d08b40ced59e",
+      "title": "Skriftlig spørsmål fra Kathy Lie (SV) til utenriksministeren - Stortinget.no",
+      "published": "2026-12-08T08:00:00+00:00",
+      "summary": "Skriftlig spørsmål fra Kathy Lie (SV) til utenriksministeren&nbsp;&nbsp;Stortinget.no",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYVBJMG9SbzhrbjJRckVrZEt1R1dhU1lUMU9FLUJiMDZGVjVyUFpUOEhydkFRdWtzX0Z3dXhfSEo3alJGc2ZZODdWNVpJeVhJaE9QdGJlQlZzYTVqaEQ4S01vbkxtek1kSFNwMDAxZFJGYlVpeGlPeWhRNW9Dakl3cmdmaFplQThpbDQ3MkRodjhWRFZxeG80b3Jn?oc=5"
+          "name": "Stortinget.no",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOTNqcElmbTFiWTlTcjJybGlEaGIzZmwxOTJYNEl4QnBHbnl0SUg2RE5KSE1RNmNpOUY2ckd1bVd3QkNyWGhubzRDNGo3QVNIYmZpaENWUkExYi1oaU9FbF9lVmhfb05Od1cza3Q4NnE4ZXpWbDZRNVUwRllxQ3hrQmY4X3FFeWhkb2MxNGFRT2k5cjIxQnJBRks4TXlQaWlRRUJSRGdIQ0V5RzhTUXlCblBtMFAxc1JSb1l0eg?oc=5"
         }
       ],
-      "query": "Hodgkins lymfom"
+      "query": "multippel sklerose"
+    },
+    {
+      "id": "d4b83fc13c89",
+      "title": "Ny nasjonal storsatsing skal gi bedre hjernehelse og skape vekst i norsk næringsliv | Universitetet i Bergen (UiB) - NTB Kommunikasjon",
+      "published": "2026-12-08T09:00:00+00:00",
+      "summary": "Ny nasjonal storsatsing skal gi bedre hjernehelse og skape vekst i norsk næringsliv | Universitetet i Bergen (UiB)&nbsp;&nbsp;NTB Kommunikasjon",
+      "sources": [
+        {
+          "name": "NTB Kommunikasjon",
+          "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNOTFxLXhGT3huLWl0UkNCdzhFdndlLWlmeGhfU2VVY3F2d3hiV2sxVHM5SkRKLVpBSER0YWVON3c5TjFHT2w3VDFzeXZPZy1JejJRTnFDU1VxX2xrUTNEZnYxeGJPTXg0OTFFU0hrQUQ3cXA2elM4cl85VnNGMlA3Y2g2amVLbkM5TU9mZi1SSkIzdkhjV3Z2ZU9pdzZIMjBacExwdVBTOGxXb2JiRnlxdDZJVC1xOGxjTExGZUVKTWZ6RzkzVXpIcGRzRWViMHhRYV9YaEFjNlE1SmxaUTgtRnYwQW5EYzg5MGY0MFNWa2hwcEFhZXB1Qg?oc=5"
+        }
+      ],
+      "query": "multippel systematrofi"
     }
   ]
 }

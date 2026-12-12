@@ -32,17 +32,17 @@
     {
       "url": "/news/amikacin/",
       "title": "Nyheter om Amikacin",
-      "count": 3
+      "count": 6
+    },
+    {
+      "url": "/news/meningococcemia/",
+      "title": "Nyheter om meningokokksykdom (meningococcemia)",
+      "count": 4
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Nyheter om salmonella (salmonellosis)",
       "count": 2
-    },
-    {
-      "url": "/news/meningococcemia/",
-      "title": "Nyheter om meningokokksykdom (meningococcemia)",
-      "count": 1
     }
   ],
   "/drugs/apixaban/": [
@@ -502,6 +502,30 @@
       "count": 1
     }
   ],
+  "/drugs/granisetron/": [
+    {
+      "url": "/news/granisetron/",
+      "title": "Nyheter om Granisetron",
+      "count": 1
+    },
+    {
+      "url": "/news/manic-bipolar-affective-disorder/",
+      "title": "Nyheter om manisk episode (manic bipolar affective disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/guanfacine/": [
+    {
+      "url": "/news/guanfacine/",
+      "title": "Nyheter om Guanfacine",
+      "count": 1
+    },
+    {
+      "url": "/news/manic-bipolar-affective-disorder/",
+      "title": "Nyheter om manisk episode (manic bipolar affective disorder)",
+      "count": 1
+    }
+  ],
   "/drugs/idelalisib/": [
     {
       "url": "/news/idelalisib/",
@@ -576,12 +600,17 @@
     {
       "url": "/news/lacosamide/",
       "title": "Nyheter om Lacosamide",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Nyheter om migrene (migraine disorder)",
       "count": 2
+    },
+    {
+      "url": "/news/manic-bipolar-affective-disorder/",
+      "title": "Nyheter om manisk episode (manic bipolar affective disorder)",
+      "count": 1
     }
   ],
   "/drugs/lenalidomide/": [
@@ -742,7 +771,7 @@
     {
       "url": "/news/ofatumumab/",
       "title": "Nyheter om Ofatumumab",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/cancer/",
@@ -752,7 +781,7 @@
     {
       "url": "/news/metastatic-neoplasm/",
       "title": "Nyheter om spredning (metastatic neoplasm)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/olanzapine/": [
@@ -937,12 +966,17 @@
     {
       "url": "/news/prilocaine/",
       "title": "Nyheter om Prilocaine",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Nyheter om migrene (migraine disorder)",
       "count": 2
+    },
+    {
+      "url": "/news/manic-bipolar-affective-disorder/",
+      "title": "Nyheter om manisk episode (manic bipolar affective disorder)",
+      "count": 1
     },
     {
       "url": "/news/rhinitis/",
@@ -1288,12 +1322,12 @@
     {
       "url": "/news/venetoclax/",
       "title": "Nyheter om Venetoclax",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/metastatic-neoplasm/",
       "title": "Nyheter om spredning (metastatic neoplasm)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/vildagliptin/": [
@@ -1346,12 +1380,17 @@
     {
       "url": "/news/zonisamide/",
       "title": "Nyheter om Zonisamide",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/fibromyalgia/",
       "title": "Nyheter om fibromyalgi (fibromyalgia)",
       "count": 2
+    },
+    {
+      "url": "/news/manic-bipolar-affective-disorder/",
+      "title": "Nyheter om manisk episode (manic bipolar affective disorder)",
+      "count": 1
     }
   ]
 }

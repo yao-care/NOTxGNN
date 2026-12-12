@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Ofatumumab. 4 predikerte indikasjoner."
 permalink: /news/ofatumumab/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-12
 ---
 
 # Nyheter om Ofatumumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Ofatumumab?">
-<strong>Ofatumumab</strong> har for tiden <strong>23 nyhetssaker</strong> og 4 predikerte indikasjoner.
+<strong>Ofatumumab</strong> har for tiden <strong>24 nyhetssaker</strong> og 4 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Ofatumumab med de sist
 <p><a href="{{ '/drugs/ofatumumab/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (23)
+## Relaterte nyheter (24)
+
+### [Proaktivt forhindre spredning av meningokokksykdom.](https://news.google.com/rss/articles/CBMihgFBVV95cUxOWEFNQkVFc25jWjFCdllUZDJxLUx5V2w3Nm5wa0t6Mms3WnZFaHJORV8xalRsUHlXNWtoRzFtQzBHdHpGODRzMFJ6ZXI0SkNWRFgtOEpJUXdUTklKdTc1V1dUWkVxaE5kb3FDbmNTNFRLY2xYWUJBckd1Znp1bEgtVTlvMWRjZw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">meningokokksykdom</span> <span class="news-indication-tag">spredning</span>
+
+<span class="news-basis">Sammenheng: “spredning” → predikert indikasjon «metastatic neoplasm» (L5)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxOWEFNQkVFc25jWjFCdllUZDJxLUx5V2w3Nm5wa0t6Mms3WnZFaHJORV8xalRsUHlXNWtoRzFtQzBHdHpGODRzMFJ6ZXI0SkNWRFgtOEpJUXdUTklKdTc1V1dUWkVxaE5kb3FDbmNTNFRLY2xYWUJBckd1Znp1bEgtVTlvMWRjZw?oc=5)
+
+---
 
 ### [En 18 år gammel jente hadde en svulst i nærheten av øyet; leger fra to sykehus samarbeidet om operasjonen.](https://news.google.com/rss/articles/CBMingFBVV95cUxPcjRyZGZRdXZwOXNjLWRtazNfSlBfVFYycWxwX2x1Qy1TeEdvZGpZbDlvN1FlLVVJZmVoUlIyU3RtS3JmRW9yQ1dtZ2dqdUp4Rk5ndXRXdWx0anVMYk42RTBjUnlJdG1Gd0U2RU56Mm5CdUpPdUl6bUpvYmY1dEprMTZvMHQzNnd5NWJyalFmbFFFZVliampNZ0U3LVVhQQ?oc=5)
 

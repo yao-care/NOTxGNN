@@ -1,7 +1,144 @@
 {
-  "generated": "2026-12-11T12:00:14.276807+00:00",
-  "count": 90,
+  "generated": "2026-12-12T05:46:34.901359+00:00",
+  "count": 94,
   "news": [
+    {
+      "id": "ab8ef6f92b3c",
+      "title": "Lam Dong-provinsen iverksetter raskt tiltak for å forebygge og kontrollere meningokokksykdom.",
+      "published": "2026-12-11T17:05:59+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbDI2SEhvSlY4STgyWkxiVTF3Z2lCX2xMa1pHa0ZWOXZ2NEZwdU10Wm1KV3c1V2JRVjkwbDkwT1E4S3k0SFRZZExJc3ZOeldfZnhKbXRiMjJrdlF6TWpBb3ZTTHR0Tzk1R0xtbm1ZaUk3bGdmRmUwOEJiZTFZOVV3cFhReEJtblhib19jel9aQ2oza1g2QnR5WDBpUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "meningococcemia",
+          "keyword": "meningokokksykdom",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bc5812a70d54",
+      "title": "Med over 300 personer som trenger profylaktisk antibiotika for å forhindre meningokokksykdom, hva anbefaler ekspertene?",
+      "published": "2026-12-09T22:02:55+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbmxUUGlKb1I4NFN3eFpINW81T1lnOVNCdUpaZnNzWFo5UzlMaDBscHRrNGFoR2VjYlZ4NFQ0dUtjUEVpUHZuRUpGc2RVUFJieGcyQ3E3Y0FEWVJEVVRWbHpsdXh3RU1KYm1QS3ZjSWlWRDdIUlBRejJjNG9ZU1hkdVRJd2hjNHVQY05tdExpTUFNZ1VYazNKTXF3Q2Y4a2szdmV4czBmR2lUTi1obDBv?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "meningococcemia",
+          "keyword": "meningokokksykdom",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d0363b6cf7a1",
+      "title": "Proaktivt forhindre spredning av meningokokksykdom.",
+      "published": "2026-12-09T02:58:26+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWEFNQkVFc25jWjFCdllUZDJxLUx5V2w3Nm5wa0t6Mms3WnZFaHJORV8xalRsUHlXNWtoRzFtQzBHdHpGODRzMFJ6ZXI0SkNWRFgtOEpJUXdUTklKdTc1V1dUWkVxaE5kb3FDbmNTNFRLY2xYWUJBckd1Znp1bEgtVTlvMWRjZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "meningococcemia",
+          "keyword": "meningokokksykdom",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "metastatic neoplasm",
+          "keyword": "spredning",
+          "related_drugs": [
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "730dfda8f49e",
+      "title": "– Kanskje julaften bare er en stor manisk episode for julenissen",
+      "published": "2026-12-08T05:12:00+00:00",
+      "sources": [
+        {
+          "name": "Sykepleien",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQjQwVy1HUWYtVmxHZEVncVVNM0VpNlA3VTMyUDJEaHNLWl9QNzY1R3hHSmJMVnJfeU0zRGZERjI2VEpHQ1FRQW02Nnp4QUNPMFZ0bWE1OXllVktFRFJ5WjBFcjhacUtuRTk3N0YwUEcyeWZLMVhZcXdxRmhvN3VTcUwzYVllN1k?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "manic bipolar affective disorder",
+          "keyword": "manisk episode",
+          "related_drugs": [
+            {
+              "slug": "granisetron",
+              "name": "Granisetron",
+              "url": "/drugs/granisetron/"
+            },
+            {
+              "slug": "guanfacine",
+              "name": "Guanfacine",
+              "url": "/drugs/guanfacine/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "prilocaine",
+              "name": "Prilocaine",
+              "url": "/drugs/prilocaine/"
+            },
+            {
+              "slug": "zonisamide",
+              "name": "Zonisamide",
+              "url": "/drugs/zonisamide/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "fefee609cbdb",
       "title": "Tilgang til løsninger for å støtte behandling av atopisk dermatitt hos barn.",

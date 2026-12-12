@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om spredning (metastatic neoplasm)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om spredning (metastatic neoplasm). 6 saker, 2 relaterte legemidler."
+description: "Helsenyheter om spredning (metastatic neoplasm). 7 saker, 2 relaterte legemidler."
 permalink: /news/metastatic-neoplasm/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-12
 ---
 
 # Nyheter om spredning (metastatic neoplasm)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om spredning (metastatic neoplasm)?">
-<strong>spredning (metastatic neoplasm)</strong> har for tiden <strong>6 nyhetssaker</strong> og 2 relaterte legemidler.
+<strong>spredning (metastatic neoplasm)</strong> har for tiden <strong>7 nyhetssaker</strong> og 2 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Denne siden samler de siste helsenyhetene om «spredning» og viser separat lege
 </ul>
 </div>
 
-## Relaterte nyheter (6)
+## Relaterte nyheter (7)
+
+### [Proaktivt forhindre spredning av meningokokksykdom.](https://news.google.com/rss/articles/CBMihgFBVV95cUxOWEFNQkVFc25jWjFCdllUZDJxLUx5V2w3Nm5wa0t6Mms3WnZFaHJORV8xalRsUHlXNWtoRzFtQzBHdHpGODRzMFJ6ZXI0SkNWRFgtOEpJUXdUTklKdTc1V1dUWkVxaE5kb3FDbmNTNFRLY2xYWUJBckd1Znp1bEgtVTlvMWRjZw?oc=5)
+
+2026-12-09
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxOWEFNQkVFc25jWjFCdllUZDJxLUx5V2w3Nm5wa0t6Mms3WnZFaHJORV8xalRsUHlXNWtoRzFtQzBHdHpGODRzMFJ6ZXI0SkNWRFgtOEpJUXdUTklKdTc1V1dUWkVxaE5kb3FDbmNTNFRLY2xYWUJBckd1Znp1bEgtVTlvMWRjZw?oc=5)
+
+---
 
 ### [Byens politiske og sosiale organisasjoners emuleringsblokk: Spredning av den patriotiske emuleringsbevegelsen.](https://news.google.com/rss/articles/CBMiswFBVV95cUxNN0xFZlJQTE12ay1qS1M1ZEtMOW9BSmRqMTFQSVQ2elk1cFBJOWo1ZWVqcW9tdW5hbzJCWmIta0J5ckhyY25XcmNTRVhCclAzaUF4a1l5RW5mX21wd2xVWmJuVFA3Q01aUjJ1MzBmVEt5ZUlnUWtKdzQ1U3p0dHY0RzhXOWp1VDRzZmkxNXNZWmt1aGtWOHNTWk1hNlUta0FSVjJCZ3EzdUlGX1JHNDlicERNRQ?oc=5)
 

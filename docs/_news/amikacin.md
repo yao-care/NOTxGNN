@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Amikacin. 10 predikerte indikasjoner."
 permalink: /news/amikacin/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-12
 ---
 
 # Nyheter om Amikacin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Amikacin?">
-<strong>Amikacin</strong> har for tiden <strong>3 nyhetssaker</strong> og 10 predikerte indikasjoner.
+<strong>Amikacin</strong> har for tiden <strong>6 nyhetssaker</strong> og 10 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Amikacin med de siste 
 <p><a href="{{ '/drugs/amikacin/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (3)
+## Relaterte nyheter (6)
+
+### [Lam Dong-provinsen iverksetter raskt tiltak for å forebygge og kontrollere meningokokksykdom.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQbDI2SEhvSlY4STgyWkxiVTF3Z2lCX2xMa1pHa0ZWOXZ2NEZwdU10Wm1KV3c1V2JRVjkwbDkwT1E4S3k0SFRZZExJc3ZOeldfZnhKbXRiMjJrdlF6TWpBb3ZTTHR0Tzk1R0xtbm1ZaUk3bGdmRmUwOEJiZTFZOVV3cFhReEJtblhib19jel9aQ2oza1g2QnR5WDBpUQ?oc=5)
+
+2026-12-11 <span class="news-indication-tag">meningokokksykdom</span>
+
+<span class="news-basis">Sammenheng: “meningokokksykdom” → predikert indikasjon «meningococcemia» (L5)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQbDI2SEhvSlY4STgyWkxiVTF3Z2lCX2xMa1pHa0ZWOXZ2NEZwdU10Wm1KV3c1V2JRVjkwbDkwT1E4S3k0SFRZZExJc3ZOeldfZnhKbXRiMjJrdlF6TWpBb3ZTTHR0Tzk1R0xtbm1ZaUk3bGdmRmUwOEJiZTFZOVV3cFhReEJtblhib19jel9aQ2oza1g2QnR5WDBpUQ?oc=5)
+
+---
+
+### [Med over 300 personer som trenger profylaktisk antibiotika for å forhindre meningokokksykdom, hva anbefaler ekspertene?](https://news.google.com/rss/articles/CBMirwFBVV95cUxNbmxUUGlKb1I4NFN3eFpINW81T1lnOVNCdUpaZnNzWFo5UzlMaDBscHRrNGFoR2VjYlZ4NFQ0dUtjUEVpUHZuRUpGc2RVUFJieGcyQ3E3Y0FEWVJEVVRWbHpsdXh3RU1KYm1QS3ZjSWlWRDdIUlBRejJjNG9ZU1hkdVRJd2hjNHVQY05tdExpTUFNZ1VYazNKTXF3Q2Y4a2szdmV4czBmR2lUTi1obDBv?oc=5)
+
+2026-12-09 <span class="news-indication-tag">meningokokksykdom</span>
+
+<span class="news-basis">Sammenheng: “meningokokksykdom” → predikert indikasjon «meningococcemia» (L5)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxNbmxUUGlKb1I4NFN3eFpINW81T1lnOVNCdUpaZnNzWFo5UzlMaDBscHRrNGFoR2VjYlZ4NFQ0dUtjUEVpUHZuRUpGc2RVUFJieGcyQ3E3Y0FEWVJEVVRWbHpsdXh3RU1KYm1QS3ZjSWlWRDdIUlBRejJjNG9ZU1hkdVRJd2hjNHVQY05tdExpTUFNZ1VYazNKTXF3Q2Y4a2szdmV4czBmR2lUTi1obDBv?oc=5)
+
+---
+
+### [Proaktivt forhindre spredning av meningokokksykdom.](https://news.google.com/rss/articles/CBMihgFBVV95cUxOWEFNQkVFc25jWjFCdllUZDJxLUx5V2w3Nm5wa0t6Mms3WnZFaHJORV8xalRsUHlXNWtoRzFtQzBHdHpGODRzMFJ6ZXI0SkNWRFgtOEpJUXdUTklKdTc1V1dUWkVxaE5kb3FDbmNTNFRLY2xYWUJBckd1Znp1bEgtVTlvMWRjZw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">meningokokksykdom</span> <span class="news-indication-tag">spredning</span>
+
+<span class="news-basis">Sammenheng: “meningokokksykdom” → predikert indikasjon «meningococcemia» (L5)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxOWEFNQkVFc25jWjFCdllUZDJxLUx5V2w3Nm5wa0t6Mms3WnZFaHJORV8xalRsUHlXNWtoRzFtQzBHdHpGODRzMFJ6ZXI0SkNWRFgtOEpJUXdUTklKdTc1V1dUWkVxaE5kb3FDbmNTNFRLY2xYWUJBckd1Znp1bEgtVTlvMWRjZw?oc=5)
+
+---
 
 ### [Én student fikk meningokokksykdom, og over 300 andre fikk profylaktisk antibiotika.](https://news.google.com/rss/articles/CBMingFBVV95cUxNRzJqUDdXZmFyN3Rkcmo5Z1Q3bkRtbFdUQW9iWjhRZjVmQmRlNl9QMlU2U3ZYWUZ4WEtmbi1CQWQ4Nm9LOWxXVXFEbnBZbE1nYm9jUHJEdEx4SzNabTcxcXhZQ241cFQ3VHExZ1ZUeVJudTFXZG5Mcy05bFZkUFdROHNseTFjUVR5ekVfZXkwcll1b1NObUdCZlk0OUpBZw?oc=5)
 

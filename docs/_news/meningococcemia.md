@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om meningokokksykdom (meningococcemia)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om meningokokksykdom (meningococcemia). 1 saker, 1 relaterte legemidler."
+description: "Helsenyheter om meningokokksykdom (meningococcemia). 4 saker, 1 relaterte legemidler."
 permalink: /news/meningococcemia/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-12
 ---
 
 # Nyheter om meningokokksykdom (meningococcemia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om meningokokksykdom (meningococcemia)?">
-<strong>meningokokksykdom (meningococcemia)</strong> har for tiden <strong>1 nyhetssaker</strong> og 1 relaterte legemidler.
+<strong>meningokokksykdom (meningococcemia)</strong> har for tiden <strong>4 nyhetssaker</strong> og 1 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,31 @@ Denne siden samler de siste helsenyhetene om «meningokokksykdom» og viser sepa
 </ul>
 </div>
 
-## Relaterte nyheter (1)
+## Relaterte nyheter (4)
+
+### [Lam Dong-provinsen iverksetter raskt tiltak for å forebygge og kontrollere meningokokksykdom.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQbDI2SEhvSlY4STgyWkxiVTF3Z2lCX2xMa1pHa0ZWOXZ2NEZwdU10Wm1KV3c1V2JRVjkwbDkwT1E4S3k0SFRZZExJc3ZOeldfZnhKbXRiMjJrdlF6TWpBb3ZTTHR0Tzk1R0xtbm1ZaUk3bGdmRmUwOEJiZTFZOVV3cFhReEJtblhib19jel9aQ2oza1g2QnR5WDBpUQ?oc=5)
+
+2026-12-11
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQbDI2SEhvSlY4STgyWkxiVTF3Z2lCX2xMa1pHa0ZWOXZ2NEZwdU10Wm1KV3c1V2JRVjkwbDkwT1E4S3k0SFRZZExJc3ZOeldfZnhKbXRiMjJrdlF6TWpBb3ZTTHR0Tzk1R0xtbm1ZaUk3bGdmRmUwOEJiZTFZOVV3cFhReEJtblhib19jel9aQ2oza1g2QnR5WDBpUQ?oc=5)
+
+---
+
+### [Med over 300 personer som trenger profylaktisk antibiotika for å forhindre meningokokksykdom, hva anbefaler ekspertene?](https://news.google.com/rss/articles/CBMirwFBVV95cUxNbmxUUGlKb1I4NFN3eFpINW81T1lnOVNCdUpaZnNzWFo5UzlMaDBscHRrNGFoR2VjYlZ4NFQ0dUtjUEVpUHZuRUpGc2RVUFJieGcyQ3E3Y0FEWVJEVVRWbHpsdXh3RU1KYm1QS3ZjSWlWRDdIUlBRejJjNG9ZU1hkdVRJd2hjNHVQY05tdExpTUFNZ1VYazNKTXF3Q2Y4a2szdmV4czBmR2lUTi1obDBv?oc=5)
+
+2026-12-09
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMirwFBVV95cUxNbmxUUGlKb1I4NFN3eFpINW81T1lnOVNCdUpaZnNzWFo5UzlMaDBscHRrNGFoR2VjYlZ4NFQ0dUtjUEVpUHZuRUpGc2RVUFJieGcyQ3E3Y0FEWVJEVVRWbHpsdXh3RU1KYm1QS3ZjSWlWRDdIUlBRejJjNG9ZU1hkdVRJd2hjNHVQY05tdExpTUFNZ1VYazNKTXF3Q2Y4a2szdmV4czBmR2lUTi1obDBv?oc=5)
+
+---
+
+### [Proaktivt forhindre spredning av meningokokksykdom.](https://news.google.com/rss/articles/CBMihgFBVV95cUxOWEFNQkVFc25jWjFCdllUZDJxLUx5V2w3Nm5wa0t6Mms3WnZFaHJORV8xalRsUHlXNWtoRzFtQzBHdHpGODRzMFJ6ZXI0SkNWRFgtOEpJUXdUTklKdTc1V1dUWkVxaE5kb3FDbmNTNFRLY2xYWUJBckd1Znp1bEgtVTlvMWRjZw?oc=5)
+
+2026-12-09
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxOWEFNQkVFc25jWjFCdllUZDJxLUx5V2w3Nm5wa0t6Mms3WnZFaHJORV8xalRsUHlXNWtoRzFtQzBHdHpGODRzMFJ6ZXI0SkNWRFgtOEpJUXdUTklKdTc1V1dUWkVxaE5kb3FDbmNTNFRLY2xYWUJBckd1Znp1bEgtVTlvMWRjZw?oc=5)
+
+---
 
 ### [Én student fikk meningokokksykdom, og over 300 andre fikk profylaktisk antibiotika.](https://news.google.com/rss/articles/CBMingFBVV95cUxNRzJqUDdXZmFyN3Rkcmo5Z1Q3bkRtbFdUQW9iWjhRZjVmQmRlNl9QMlU2U3ZYWUZ4WEtmbi1CQWQ4Nm9LOWxXVXFEbnBZbE1nYm9jUHJEdEx4SzNabTcxcXhZQ241cFQ3VHExZ1ZUeVJudTFXZG5Mcy05bFZkUFdROHNseTFjUVR5ekVfZXkwcll1b1NObUdCZlk0OUpBZw?oc=5)
 

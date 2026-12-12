@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Prilocaine. 10 predikerte indikasjoner."
 permalink: /news/prilocaine/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-12
 ---
 
 # Nyheter om Prilocaine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Prilocaine?">
-<strong>Prilocaine</strong> har for tiden <strong>3 nyhetssaker</strong> og 10 predikerte indikasjoner.
+<strong>Prilocaine</strong> har for tiden <strong>4 nyhetssaker</strong> og 10 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Prilocaine med de sist
 <p><a href="{{ '/drugs/prilocaine/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (3)
+## Relaterte nyheter (4)
+
+### [– Kanskje julaften bare er en stor manisk episode for julenissen](https://news.google.com/rss/articles/CBMihwFBVV95cUxQQjQwVy1HUWYtVmxHZEVncVVNM0VpNlA3VTMyUDJEaHNLWl9QNzY1R3hHSmJMVnJfeU0zRGZERjI2VEpHQ1FRQW02Nnp4QUNPMFZ0bWE1OXllVktFRFJ5WjBFcjhacUtuRTk3N0YwUEcyeWZLMVhZcXdxRmhvN3VTcUwzYVllN1k?oc=5)
+
+2026-12-08 <span class="news-indication-tag">manisk episode</span>
+
+<span class="news-basis">Sammenheng: “manisk episode” → predikert indikasjon «manisk bipolar lidelse (manic bipolar affective disorder)» (L5)</span>
+
+Kilde: [Sykepleien](https://news.google.com/rss/articles/CBMihwFBVV95cUxQQjQwVy1HUWYtVmxHZEVncVVNM0VpNlA3VTMyUDJEaHNLWl9QNzY1R3hHSmJMVnJfeU0zRGZERjI2VEpHQ1FRQW02Nnp4QUNPMFZ0bWE1OXllVktFRFJ5WjBFcjhacUtuRTk3N0YwUEcyeWZLMVhZcXdxRmhvN3VTcUwzYVllN1k?oc=5)
+
+---
 
 ### [Sport, Langrenn | Våknet med tett nese og vurderte å stå over: – Jeg hadde ikke forventet å vinne](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdWE3aE1OZ2tXWVlOZ3RzczNHT3VFeGRIajBTZlZDNUVrNWFtdG03SmNmSWRCZXJJbnp0amNOUzY3Z0xjdWdoTjEtVXR0R1lQRWNCcy1PWjJ3allIOEF3OXhTZnF1aVpjLWd5OEVoTjRneDAzenhJMVVnYmp2OEJIYjZmNVhPc1BOckFlQ2pJMFhPLVp3WkFaS3FsYnFNYWt5ODJEMHc5SV9XVDlxUVQwMmdIZVByZDJJREtv?oc=5)
 

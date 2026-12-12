@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Lacosamide. 10 predikerte indikasjoner."
 permalink: /news/lacosamide/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-12
 ---
 
 # Nyheter om Lacosamide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Lacosamide?">
-<strong>Lacosamide</strong> har for tiden <strong>2 nyhetssaker</strong> og 10 predikerte indikasjoner.
+<strong>Lacosamide</strong> har for tiden <strong>3 nyhetssaker</strong> og 10 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Lacosamide med de sist
 <p><a href="{{ '/drugs/lacosamide/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (2)
+## Relaterte nyheter (3)
+
+### [– Kanskje julaften bare er en stor manisk episode for julenissen](https://news.google.com/rss/articles/CBMihwFBVV95cUxQQjQwVy1HUWYtVmxHZEVncVVNM0VpNlA3VTMyUDJEaHNLWl9QNzY1R3hHSmJMVnJfeU0zRGZERjI2VEpHQ1FRQW02Nnp4QUNPMFZ0bWE1OXllVktFRFJ5WjBFcjhacUtuRTk3N0YwUEcyeWZLMVhZcXdxRmhvN3VTcUwzYVllN1k?oc=5)
+
+2026-12-08 <span class="news-indication-tag">manisk episode</span>
+
+<span class="news-basis">Sammenheng: “manisk episode” → predikert indikasjon «manisk bipolar lidelse (manic bipolar affective disorder)» (L5)</span>
+
+Kilde: [Sykepleien](https://news.google.com/rss/articles/CBMihwFBVV95cUxQQjQwVy1HUWYtVmxHZEVncVVNM0VpNlA3VTMyUDJEaHNLWl9QNzY1R3hHSmJMVnJfeU0zRGZERjI2VEpHQ1FRQW02Nnp4QUNPMFZ0bWE1OXllVktFRFJ5WjBFcjhacUtuRTk3N0YwUEcyeWZLMVhZcXdxRmhvN3VTcUwzYVllN1k?oc=5)
+
+---
 
 ### [Migrene: Færre dårlige dager og mindre smerter med ny app](https://news.google.com/rss/articles/CBMijgFBVV95cUxNUkVEakNkbVhkZFpYMF9FTHpHemJlNFBYTFlCMWoxeDVvOE1sSXVZU2RjZGFFV0RMdlc0S1hmRktmQ0dCOFJISExkWk9oajJmLTktZGxnUWxrbUFCeV9qM3pFNXFvVlp2b0Mxdlp2aDQ4ZUR5SG9ZOHNPOHUzcTYwTElpaEdhYkhVdzZUc01n?oc=5)
 
