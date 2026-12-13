@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Epinephrine. 3 predikerte indikasjoner."
 permalink: /news/epinephrine/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-13
 ---
 
 # Nyheter om Epinephrine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Epinephrine?">
-<strong>Epinephrine</strong> har for tiden <strong>3 nyhetssaker</strong> og 3 predikerte indikasjoner.
+<strong>Epinephrine</strong> har for tiden <strong>4 nyhetssaker</strong> og 3 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Epinephrine med de sis
 <p><a href="{{ '/drugs/epinephrine/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (3)
+## Relaterte nyheter (4)
+
+### [Å løse opp i knutene i diagnostisering og behandling av kronisk obstruktiv lungesykdom.](https://news.google.com/rss/articles/CBMilgFBVV95cUxOLUdHT095ZHNZNE0xSFRYVVNaQjNfU3MwUDhaSk5JZ2dneEhOTzhRY3RPSTgtMUZvbVhrN1FKTGtKZ3FLX1dEUV9WRDJaTjQxS01tTEowYzd2RGQtMnZFTDFBVDUtVk9RclNGY3BzaUdTaUxOSURqYU4yNE1kQThPMFlIb204R0NqdEdaa0tWYUFtUkwyQXc?oc=5)
+
+2026-12-12 <span class="news-indication-tag">Obstruktiv lungesykdom</span>
+
+<span class="news-basis">Sammenheng: “Obstruktiv lungesykdom” → predikert indikasjon «Obstruktiv lungesykdom (obstructive lung disease)» (L5)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxOLUdHT095ZHNZNE0xSFRYVVNaQjNfU3MwUDhaSk5JZ2dneEhOTzhRY3RPSTgtMUZvbVhrN1FKTGtKZ3FLX1dEUV9WRDJaTjQxS01tTEowYzd2RGQtMnZFTDFBVDUtVk9RclNGY3BzaUdTaUxOSURqYU4yNE1kQThPMFlIb204R0NqdEdaa0tWYUFtUkwyQXc?oc=5)
+
+---
 
 ### [Farlige komplikasjoner for personer med kronisk obstruktiv lungesykdom.](https://news.google.com/rss/articles/CBMimAFBVV95cUxPbnhBU3NnUEJPX1pSRGprZDY2cDBfOE1YSXYxUm9zTm10dzJ1QkstNEVlNkJtMkxRLUNvbEZpWi01ZnY5dmtxU0ZrVXJuRGxhdTdCQXMzNzBRM29XYmFXLWR0NzI3SFpTWmlEWTg5LU4xcVFYd2xUYUgzeWw5YmVCa3JYUkpzMHBIdzJuZzctNDExUkI0UnM2Yg?oc=5)
 

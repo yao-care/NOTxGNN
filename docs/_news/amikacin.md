@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Amikacin. 10 predikerte indikasjoner."
 permalink: /news/amikacin/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Nyheter om Amikacin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Amikacin?">
-<strong>Amikacin</strong> har for tiden <strong>6 nyhetssaker</strong> og 10 predikerte indikasjoner.
+<strong>Amikacin</strong> har for tiden <strong>7 nyhetssaker</strong> og 10 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Amikacin med de siste 
 <p><a href="{{ '/drugs/amikacin/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (6)
+## Relaterte nyheter (7)
 
 ### [Lam Dong-provinsen iverksetter raskt tiltak for å forebygge og kontrollere meningokokksykdom.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQbDI2SEhvSlY4STgyWkxiVTF3Z2lCX2xMa1pHa0ZWOXZ2NEZwdU10Wm1KV3c1V2JRVjkwbDkwT1E4S3k0SFRZZExJc3ZOeldfZnhKbXRiMjJrdlF6TWpBb3ZTTHR0Tzk1R0xtbm1ZaUk3bGdmRmUwOEJiZTFZOVV3cFhReEJtblhib19jel9aQ2oza1g2QnR5WDBpUQ?oc=5)
 
@@ -51,6 +51,16 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Amikacin med de siste 
 <span class="news-basis">Sammenheng: “meningokokksykdom” → predikert indikasjon «meningococcemia» (L5)</span>
 
 Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQbDI2SEhvSlY4STgyWkxiVTF3Z2lCX2xMa1pHa0ZWOXZ2NEZwdU10Wm1KV3c1V2JRVjkwbDkwT1E4S3k0SFRZZExJc3ZOeldfZnhKbXRiMjJrdlF6TWpBb3ZTTHR0Tzk1R0xtbm1ZaUk3bGdmRmUwOEJiZTFZOVV3cFhReEJtblhib19jel9aQ2oza1g2QnR5WDBpUQ?oc=5)
+
+---
+
+### [Lam Dong: Personer som har hatt nærkontakt med et tilfelle av meningokokksykdom har normal helse.](https://news.google.com/rss/articles/CBMirgFBVV95cUxQeXd6WllJd09ONkl5eUZ4M0VRUFBKZC1RN0UzUkF5U2M2ZnU5Z2ZqSTA1Wm1STkNzdzlGOWh4d1l2MFZDOUNBN1NTQ0V6NFR5ZnVtUTNpcThsV1BoWEZSVDJ0Q1ktb25rci1MZWE4N1V4bHNyUkdwdUZMNk5QOEVWX3JBdWp4OUZraDc5NlQ1b3hjOTJQUWhOcDlSdVRrNC0xU3VXUm13c2ZqNnkyWHc?oc=5)
+
+2026-12-11 <span class="news-indication-tag">meningokokksykdom</span>
+
+<span class="news-basis">Sammenheng: “meningokokksykdom” → predikert indikasjon «meningococcemia» (L5)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxQeXd6WllJd09ONkl5eUZ4M0VRUFBKZC1RN0UzUkF5U2M2ZnU5Z2ZqSTA1Wm1STkNzdzlGOWh4d1l2MFZDOUNBN1NTQ0V6NFR5ZnVtUTNpcThsV1BoWEZSVDJ0Q1ktb25rci1MZWE4N1V4bHNyUkdwdUZMNk5QOEVWX3JBdWp4OUZraDc5NlQ1b3hjOTJQUWhOcDlSdVRrNC0xU3VXUm13c2ZqNnkyWHc?oc=5)
 
 ---
 

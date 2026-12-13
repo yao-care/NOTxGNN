@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om meningokokksykdom (meningococcemia)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om meningokokksykdom (meningococcemia). 4 saker, 1 relaterte legemidler."
+description: "Helsenyheter om meningokokksykdom (meningococcemia). 5 saker, 1 relaterte legemidler."
 permalink: /news/meningococcemia/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-13
 ---
 
 # Nyheter om meningokokksykdom (meningococcemia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om meningokokksykdom (meningococcemia)?">
-<strong>meningokokksykdom (meningococcemia)</strong> har for tiden <strong>4 nyhetssaker</strong> og 1 relaterte legemidler.
+<strong>meningokokksykdom (meningococcemia)</strong> har for tiden <strong>5 nyhetssaker</strong> og 1 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ Denne siden samler de siste helsenyhetene om «meningokokksykdom» og viser sepa
 </ul>
 </div>
 
-## Relaterte nyheter (4)
+## Relaterte nyheter (5)
 
 ### [Lam Dong-provinsen iverksetter raskt tiltak for å forebygge og kontrollere meningokokksykdom.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQbDI2SEhvSlY4STgyWkxiVTF3Z2lCX2xMa1pHa0ZWOXZ2NEZwdU10Wm1KV3c1V2JRVjkwbDkwT1E4S3k0SFRZZExJc3ZOeldfZnhKbXRiMjJrdlF6TWpBb3ZTTHR0Tzk1R0xtbm1ZaUk3bGdmRmUwOEJiZTFZOVV3cFhReEJtblhib19jel9aQ2oza1g2QnR5WDBpUQ?oc=5)
 
 2026-12-11
 
 Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQbDI2SEhvSlY4STgyWkxiVTF3Z2lCX2xMa1pHa0ZWOXZ2NEZwdU10Wm1KV3c1V2JRVjkwbDkwT1E4S3k0SFRZZExJc3ZOeldfZnhKbXRiMjJrdlF6TWpBb3ZTTHR0Tzk1R0xtbm1ZaUk3bGdmRmUwOEJiZTFZOVV3cFhReEJtblhib19jel9aQ2oza1g2QnR5WDBpUQ?oc=5)
+
+---
+
+### [Lam Dong: Personer som har hatt nærkontakt med et tilfelle av meningokokksykdom har normal helse.](https://news.google.com/rss/articles/CBMirgFBVV95cUxQeXd6WllJd09ONkl5eUZ4M0VRUFBKZC1RN0UzUkF5U2M2ZnU5Z2ZqSTA1Wm1STkNzdzlGOWh4d1l2MFZDOUNBN1NTQ0V6NFR5ZnVtUTNpcThsV1BoWEZSVDJ0Q1ktb25rci1MZWE4N1V4bHNyUkdwdUZMNk5QOEVWX3JBdWp4OUZraDc5NlQ1b3hjOTJQUWhOcDlSdVRrNC0xU3VXUm13c2ZqNnkyWHc?oc=5)
+
+2026-12-11
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxQeXd6WllJd09ONkl5eUZ4M0VRUFBKZC1RN0UzUkF5U2M2ZnU5Z2ZqSTA1Wm1STkNzdzlGOWh4d1l2MFZDOUNBN1NTQ0V6NFR5ZnVtUTNpcThsV1BoWEZSVDJ0Q1ktb25rci1MZWE4N1V4bHNyUkdwdUZMNk5QOEVWX3JBdWp4OUZraDc5NlQ1b3hjOTJQUWhOcDlSdVRrNC0xU3VXUm13c2ZqNnkyWHc?oc=5)
 
 ---
 

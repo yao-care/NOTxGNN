@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Omalizumab. 9 predikerte indikasjoner."
 permalink: /news/omalizumab/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-13
 ---
 
 # Nyheter om Omalizumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Omalizumab?">
-<strong>Omalizumab</strong> har for tiden <strong>3 nyhetssaker</strong> og 9 predikerte indikasjoner.
+<strong>Omalizumab</strong> har for tiden <strong>4 nyhetssaker</strong> og 9 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Omalizumab med de sist
 <p><a href="{{ '/drugs/omalizumab/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (3)
+## Relaterte nyheter (4)
 
 ### [Tilgang til løsninger for å støtte behandling av atopisk dermatitt hos barn.](https://news.google.com/rss/articles/CBMikwFBVV95cUxOTVhmY1BRdG44aFg5YkpXc3BIY25oYUFZWndyWUZib3BjVTFSTUY1Tno1SDI0R3VsbjdIR1k3Y1EtZ2Q4RjI3d1pLV2RpWThTRWpUX1QzUTBsNnZna2tjM0VCT2Z0NkdxdVk1dU9lN05jQWhaVkdFUW9EUjZMVkFrRXptMy1UTGRBenpmZ2hNNTRaYlk?oc=5)
 
@@ -50,6 +50,16 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Omalizumab med de sist
 <span class="news-basis">Sammenheng: “Dermatitt” → predikert indikasjon «Dermatitt (dermatitis)» (L5)</span>
 
 Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOTVhmY1BRdG44aFg5YkpXc3BIY25oYUFZWndyWUZib3BjVTFSTUY1Tno1SDI0R3VsbjdIR1k3Y1EtZ2Q4RjI3d1pLV2RpWThTRWpUX1QzUTBsNnZna2tjM0VCT2Z0NkdxdVk1dU9lN05jQWhaVkdFUW9EUjZMVkFrRXptMy1UTGRBenpmZ2hNNTRaYlk?oc=5)
+
+---
+
+### [Implementering av forebygging og behandling ved «samfunnets kontaktpunkter» bidrar til å redusere dødeligheten av astma.](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMFg1d3RCR3VnVWhodEFtZkhmVXdHelpXWXFxRk5sM0lXS0ktTXRQWlJKYzl4ZGV0Nkdzb2N4R2NjYlVzVzJ3clpFU29sRjZyN0lZX1lIT1ZkQXRJYVZqNzJwa3F3ckJUaFR2XzZrakNPNEZLaEQ1cVZndUhGMVRqZWtjZXE5S2hWWmpYUmlqZ3pvN0hNLVJGdG14b2pzLWt1TWRpbk1aVFM5SlhfLWZySUd1bWhyNnlrb0wzcjRnbnBLVVU?oc=5)
+
+2026-12-08 <span class="news-indication-tag">astma</span>
+
+<span class="news-basis">Sammenheng: “astma” → opprinnelig indikasjon</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMFg1d3RCR3VnVWhodEFtZkhmVXdHelpXWXFxRk5sM0lXS0ktTXRQWlJKYzl4ZGV0Nkdzb2N4R2NjYlVzVzJ3clpFU29sRjZyN0lZX1lIT1ZkQXRJYVZqNzJwa3F3ckJUaFR2XzZrakNPNEZLaEQ1cVZndUhGMVRqZWtjZXE5S2hWWmpYUmlqZ3pvN0hNLVJGdG14b2pzLWt1TWRpbk1aVFM5SlhfLWZySUd1bWhyNnlrb0wzcjRnbnBLVVU?oc=5)
 
 ---
 

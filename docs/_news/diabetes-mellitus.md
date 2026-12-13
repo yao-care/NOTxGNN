@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om diabetes (diabetes mellitus)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om diabetes (diabetes mellitus). 3 saker, 14 relaterte legemidler."
+description: "Helsenyheter om diabetes (diabetes mellitus). 4 saker, 14 relaterte legemidler."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-13
 ---
 
 # Nyheter om diabetes (diabetes mellitus)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> har for tiden <strong>3 nyhetssaker</strong> og 14 relaterte legemidler.
+<strong>diabetes (diabetes mellitus)</strong> har for tiden <strong>4 nyhetssaker</strong> og 14 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,15 @@ Denne siden samler de siste helsenyhetene om «diabetes» og viser separat legem
 </ul>
 </div>
 
-## Relaterte nyheter (3)
+## Relaterte nyheter (4)
+
+### [Personer med diabetes kan oppleve uventede beinbrudd hvis de ignorerer disse tingene.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOXRvNlFfVnV3X1JrYTZXcWZNQmlhcGliQ1pHX1lfSzRrNlNDT2VBQ0ZwWDlqdURUeEItbDRiSWN4VTk4TWRXLXZPYzJrRV95TEpfTjMtd3VzVG1RamJPcEpTZTVjcVZSR3RERU9ib1B4QmFSOHRQTWJNbjFNd3lFbzFuMmc0VF9DLXhwV0NPOHJVSTQ2eDVGR2dLTUZlQ2JHX0luZzMzcXM?oc=5)
+
+2026-12-12
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOXRvNlFfVnV3X1JrYTZXcWZNQmlhcGliQ1pHX1lfSzRrNlNDT2VBQ0ZwWDlqdURUeEItbDRiSWN4VTk4TWRXLXZPYzJrRV95TEpfTjMtd3VzVG1RamJPcEpTZTVjcVZSR3RERU9ib1B4QmFSOHRQTWJNbjFNd3lFbzFuMmc0VF9DLXhwV0NPOHJVSTQ2eDVGR2dLTUZlQ2JHX0luZzMzcXM?oc=5)
+
+---
 
 ### [Farlige komplikasjoner kan føre til at personer med diabetes mister synet.](https://news.google.com/rss/articles/CBMinAFBVV95cUxNSmp0NFdYRVhOWTZTTlRudmtVMi1qNHB5blBUeFo1MFFVZE52eU9jQi1rdlRTZG0xOXoxOEpVeTFJak82UWtnU3AtNVQwWTNMdFVnSGxNR3hHLVRfOGgyUVlzRkI3UE84RnBxUTQyeWV3TUN6dm5hMVktdmgtWjkxZ21rWGEtaHZLeURlenUxbFVOT2tLcVd5eHF2ZFk?oc=5)
 

@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Bupropion. 10 predikerte indikasjoner."
 permalink: /news/bupropion/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-13
 ---
 
 # Nyheter om Bupropion
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Bupropion?">
-<strong>Bupropion</strong> har for tiden <strong>9 nyhetssaker</strong> og 10 predikerte indikasjoner.
+<strong>Bupropion</strong> har for tiden <strong>10 nyhetssaker</strong> og 10 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Bupropion med de siste
 <p><a href="{{ '/drugs/bupropion/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (9)
+## Relaterte nyheter (10)
+
+### [Ny stor studie om ADHD-medisiner: – Jeg skulle ønske at jeg visste](https://news.google.com/rss/articles/CBMilgFBVV95cUxPS3pUeXR0MXpMVWhyMW1BRTdhRzFQaWgydWN3UDFWX2pWLW80OWdPN01WeGhNYkJ4OXlvOHFUMWJTU3Naa19Walh5MWlKTUN4bExpU2pxaFBVWTdGY1Q5ZlBPaVJmRlF3cGEwVm8zUUZsblZSS2lFc2JIVXNNOFZNX2lZa25DVDhxa0tNMkV6R1NUOFljT3c?oc=5)
+
+2026-12-07 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Sammenheng: “ADHD” → predikert indikasjon «ADHD (attention deficit-hyperactivity disorder)» (L1)</span>
+
+Kilde: [Aftenposten](https://news.google.com/rss/articles/CBMilgFBVV95cUxPS3pUeXR0MXpMVWhyMW1BRTdhRzFQaWgydWN3UDFWX2pWLW80OWdPN01WeGhNYkJ4OXlvOHFUMWJTU3Naa19Walh5MWlKTUN4bExpU2pxaFBVWTdGY1Q5ZlBPaVJmRlF3cGEwVm8zUUZsblZSS2lFc2JIVXNNOFZNX2lZa25DVDhxa0tNMkV6R1NUOFljT3c?oc=5)
+
+---
 
 ### [Politi-rektor vil opne for studentar med ADHD - Framsida | Framtida](https://news.google.com/rss/articles/CBMiggFBVV95cUxPS1YwNlBKTDJnRTVpbkh5NkdDUVhPeXN1VXN0TkdHOWR1WnQ4bGpaaXpydG1YRkZOc0JyWjlzNVBQbDJaNk9SMXRwWEhaMEdfOVdBY1ppS2lidjZscmlKUHVoeU9SWWhJZVZwVnZJSERFRHpiQ3M5VFdoZ01pTHU4S193?oc=5)
 

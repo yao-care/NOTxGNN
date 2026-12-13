@@ -1,53 +1,8 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-12T21:58:38.133915+00:00",
-  "count": 4,
+  "fetched_at": "2026-12-13T09:35:58.761544+00:00",
+  "count": 23,
   "queries": [
-    "Diffus kutan leishmaniasis",
-    "Diffus sklerodermi",
-    "Duodenalt sår",
-    "E coli-infeksjon",
-    "E coli-smitte",
-    "ESES",
-    "Eksposjonskeratitt",
-    "Ekstrakutant mastocytom",
-    "Endocervikalt karsinom",
-    "Epiglottisneoplasme",
-    "Esotropi",
-    "Ewing-sarkom",
-    "Ewings sarkom",
-    "FNAIT",
-    "Familiær generalisert lentiginose",
-    "Familiær visceral myopati",
-    "Follikulært lymfom",
-    "Gastroduodenitt",
-    "Gastroparese",
-    "Gaucher sykdom",
-    "Gauchers sykdom",
-    "Gingival fibromatose",
-    "Glanzmanns trombasteni",
-    "Glaukom",
-    "Godartede skjelveanfall",
-    "Griscellis syndrom",
-    "HER2-positiv brystkreft",
-    "HIV-infeksjon",
-    "Hemoglobinopati",
-    "Heparinkofaktor 2-mangel",
-    "Hirayamas sykdom",
-    "Hjernestamme-infarkt",
-    "Hjernestamme­infarkt",
-    "Hjertefibrosarkom",
-    "Hodgkin lymfom",
-    "Hodgkins lymfom",
-    "Homozygot familiær hyperkolesterolemi",
-    "Humant herpesvirus 8-relatert svulst",
-    "Hurler syndrom",
-    "Hurlers syndrom",
-    "Hyperamylasemi",
-    "Hyperfosfatemi",
-    "Hypermobilitet av coccyx",
-    "Hypertrikose",
-    "Hypervitaminose",
     "Hypoalfalipoproteinemi",
     "Hypotrichosis simplex i hodebunnen",
     "INAD",
@@ -62,36 +17,55 @@
     "Kronisk hepatitt C-virusinfeksjon",
     "LAL-mangel",
     "Langerhans celle histiocytose",
-    "Laubry-Pezzi syndrom"
+    "Laubry-Pezzi syndrom",
+    "Legemiddelindusert osteoporose",
+    "Lepra",
+    "Lesch-Nyhan syndrom",
+    "Lesch-Nyhans syndrom",
+    "Leverinfarkt",
+    "Leverporfyri",
+    "Lewy body demens",
+    "Liposarkom",
+    "Luftveismisdannelse",
+    "Lungeblastom",
+    "Lyme borreliose",
+    "Lysosomal lagringssykdom med skjelettaffeksjon",
+    "MALS",
+    "MEN1",
+    "MEN2",
+    "MGUS",
+    "MPS III",
+    "MRSA",
+    "Makrotrombocytopeni med mitralklaffinsuffisiens",
+    "Malans syndrom",
+    "Malign hypertensiv nyresykdom",
+    "Mantelcellelymfom",
+    "May-Thurner syndrom",
+    "May-Thurners syndrom",
+    "Medulloblastom med utbredt nodularitet",
+    "Migrene med hjernestammeaura",
+    "Monosomi X",
+    "Multippel endokrin neoplasi",
+    "Myelodysplastisk syndrom",
+    "Myeloid leukemi",
+    "Mönckebergs sklerose",
+    "Nasofaryngealt teratom",
+    "Nefrogent syndrom med uhensiktsmessig antidiurese",
+    "Nevrotisk lidelse",
+    "Non-syndromisk esofagusmisdannelse",
+    "Obstruktiv lungesykdom",
+    "Ohdo syndrom",
+    "Opsismodysplasi",
+    "PLA2G6-assosiert nevrodegenerasjon",
+    "PLAN",
+    "PLEVA",
+    "POTS",
+    "PPHN",
+    "Paget sykdom",
+    "Paget-Schroetters syndrom"
   ],
-  "failed": 0,
+  "failed": 1,
   "news": [
-    {
-      "id": "ef57970e55fd",
-      "title": "Hung Yen bruker PCR-teknikk for å studere risikoen for bakteriell forurensning i kjøtt. - Vietnam.vn",
-      "published": "2026-12-10T06:51:39+00:00",
-      "summary": "Hung Yen bruker PCR-teknikk for å studere risikoen for bakteriell forurensning i kjøtt.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdWY3ZDRiRWFMUk1fcVBaaS11NzdndVl4TXhuQ3NUZ252VmFieEZTNnp5a1I4VzczMHZGQktGUFFRTmdXVW43VmN0TlpDVXBNVl8xb0pzQ0lNLVBOcFRxWjJ3UUg0Vmdkd0hlWExrcGg5dWVsc3VFOGVLYUhkX2tPWndnTW5IZG14dHhXaEpDVllyT2YzdHhndy13Rjd0Zw?oc=5"
-        }
-      ],
-      "query": "E coli-infeksjon"
-    },
-    {
-      "id": "cd20fb10fd74",
-      "title": "Kreftsyk fan fikk prøve The Elder Scrolls 6 hos Bethesda - Tek.no",
-      "published": "2026-12-08T14:16:02+00:00",
-      "summary": "Kreftsyk fan fikk prøve The Elder Scrolls 6 hos Bethesda&nbsp;&nbsp;Tek.no",
-      "sources": [
-        {
-          "name": "Tek.no",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSWdWVW10dDJrN1BnR21ObXYzMkoxWklIM3ZyQjU4WlctOWxJdllPT2VJSzAxbHREZ1JpQnZUdDNQY2xnejQtQ0tzejFTclAwMHA2dk5HYVlxNmFLWnJlWExBQjhxSDR5dTgxci0xOEJ1YjdNY3lqRkdObDN6VnFidHNhVE82MmJ5TzdSbXNCcUlnRHZKc21CNWxUWUdFWEpz?oc=5"
-        }
-      ],
-      "query": "Ewings sarkom"
-    },
     {
       "id": "88ab1ad1d124",
       "title": "Kan flere med lymfom slippe cellegift? Dette følger vi på ASH - HealthTalk",
@@ -103,20 +77,293 @@
           "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdVZBMmVOVjNhNDVTZFF1LXlTSjNKQTRUc1BlNVdOUmxRbjVaT2lHSDhwekZhdWtJQ1ktb0ZDRTB1SGdGekJLMXZzQ1AxRm50MC0yaWhSN2wzUGdsR3BPbmxDS3VvcUpNOFRlajB3QTVCQ3RHbEM2dUFBU3hMMm5lZkJERkhkQkRfWVVjSVBBS1RJbzVZSGZvQWhkS29QdXI4WW5TVWI0RQ?oc=5"
         }
       ],
-      "query": "Follikulært lymfom"
+      "query": "Mantelcellelymfom"
     },
     {
-      "id": "33ce9b6c6568",
-      "title": "Leger advarer om pickleball. - Vietnam.vn",
-      "published": "2026-12-10T00:38:11+00:00",
-      "summary": "Leger advarer om pickleball.&nbsp;&nbsp;Vietnam.vn",
+      "id": "2d3d3e8b8af2",
+      "title": "Russland godkjenner tre innenlandsproduserte kreftmedisiner. - Vietnam.vn",
+      "published": "2026-12-08T08:00:00+00:00",
+      "summary": "Russland godkjenner tre innenlandsproduserte kreftmedisiner.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBRenFUeGo3Y0tCaXNlaFVJLWZNRGlDZDRzMU5kY2V2NC0ybmhmdkwzelFJS0F2TkROX2FHZ0MtNHVTRFFBTHAyNU9RSkp5TUVBTGtRcEtHQVFmNUpwX1RyeFBDdmYtQUt2WUJ0YV8wRTBGaC1RekhXV3NB?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5zZUh0NkpvUUlfMm91RHU2NFNEV1F6RENRbFVidVBwRHdZSm16RldsbWRfcHB6Yk0wcC1PdEl3S1NuMS1RZDhPa1ZsaEQteWcyamljSC15akg5X2lhcGFWVXg2Mmd5dlhQQjNCbktyNnlabGk3MWFR?oc=5"
         }
       ],
-      "query": "Glaukom"
+      "query": "Mantelcellelymfom"
+    },
+    {
+      "id": "d0991f05ea6b",
+      "title": "Å løse opp i knutene i diagnostisering og behandling av kronisk obstruktiv lungesykdom. - Vietnam.vn",
+      "published": "2026-12-12T15:08:21+00:00",
+      "summary": "Å løse opp i knutene i diagnostisering og behandling av kronisk obstruktiv lungesykdom.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOLUdHT095ZHNZNE0xSFRYVVNaQjNfU3MwUDhaSk5JZ2dneEhOTzhRY3RPSTgtMUZvbVhrN1FKTGtKZ3FLX1dEUV9WRDJaTjQxS01tTEowYzd2RGQtMnZFTDFBVDUtVk9RclNGY3BzaUdTaUxOSURqYU4yNE1kQThPMFlIb204R0NqdEdaa0tWYUFtUkwyQXc?oc=5"
+        }
+      ],
+      "query": "Obstruktiv lungesykdom"
+    },
+    {
+      "id": "f44466222775",
+      "title": "Long Khoa Hoc koker reker og nudler for å teste Livotec-vannsberederen. - Vietnam.vn",
+      "published": "2026-12-12T15:08:20+00:00",
+      "summary": "Long Khoa Hoc koker reker og nudler for å teste Livotec-vannsberederen.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPblI4QkVlTmVUUS0zdkRucmFkWmNULVdxQ2Qxck5ZNzI4UDFwQUl0ZEdwNUdMVkQyYzRTQlB3Vm5MSFFMaTU3bG15OTdsZmhLMTRzaXRvSFhZNzQ3NElCbGkxVGdjc2JCWWY1TGNxdkNpQU1XRVlIQjgxVFZmRDk3b2NYUXNmYnFFSGdKZkREdFNFWjg?oc=5"
+        }
+      ],
+      "query": "Obstruktiv lungesykdom"
+    },
+    {
+      "id": "853a3980ff0e",
+      "title": "Forskning på sammenhengen mellom vaksinasjon mot helvetesild og kardiovaskulær helse. - Vietnam.vn",
+      "published": "2026-12-12T07:10:07+00:00",
+      "summary": "Forskning på sammenhengen mellom vaksinasjon mot helvetesild og kardiovaskulær helse.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQb1lXVHJwTWkxNnRzei1MQV9wRVh6MVRjLXl6WG9fOVM3dlNtdmRJYzVUNThzMTUwUEhsWjBzQVFybllxa2xQN2xiV2p4bm5NVjRVTy1GN09sYkg2a0lCSXRmUzZSSDNWRzdta21Bb2pRamFrRTJ2aFRydGFKT2VPWEZZNXYtb1g0NkExZVlpUTBiZXJa?oc=5"
+        }
+      ],
+      "query": "Obstruktiv lungesykdom"
+    },
+    {
+      "id": "b2dd97ef16d4",
+      "title": "Personer med diabetes kan oppleve uventede beinbrudd hvis de ignorerer disse tingene. - Vietnam.vn",
+      "published": "2026-12-12T05:32:21+00:00",
+      "summary": "Personer med diabetes kan oppleve uventede beinbrudd hvis de ignorerer disse tingene.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOXRvNlFfVnV3X1JrYTZXcWZNQmlhcGliQ1pHX1lfSzRrNlNDT2VBQ0ZwWDlqdURUeEItbDRiSWN4VTk4TWRXLXZPYzJrRV95TEpfTjMtd3VzVG1RamJPcEpTZTVjcVZSR3RERU9ib1B4QmFSOHRQTWJNbjFNd3lFbzFuMmc0VF9DLXhwV0NPOHJVSTQ2eDVGR2dLTUZlQ2JHX0luZzMzcXM?oc=5"
+        }
+      ],
+      "query": "Obstruktiv lungesykdom"
+    },
+    {
+      "id": "a24d058d1127",
+      "title": "Over 38 millioner mennesker har informasjon om medisinske undersøkelser og behandlinger i den elektroniske helsejournalen VNeID. - Vietnam.vn",
+      "published": "2026-12-12T01:13:58+00:00",
+      "summary": "Over 38 millioner mennesker har informasjon om medisinske undersøkelser og behandlinger i den elektroniske helsejournalen VNeID.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTFNkZG1lWGx6VFUwSE4zdlB0eE9sNmNyOVlvY0RpcTRxNDJMV0EyOGhUckU0VXh0aHMxZG9hWXE0czRzZWJnTVJnMlpJdTJHRGFSLTc1QVNfNHZtaEJQRGtyX09SeUlJcHhUOEQyS1ZHeDBmSGdzalozNW55WVROcHlOXzl6SXczOWU1THlRYjd1WWpaeTA4YzBnU1I0ajFYazhHOXRB?oc=5"
+        }
+      ],
+      "query": "Obstruktiv lungesykdom"
+    },
+    {
+      "id": "bdcfcd7ea2d8",
+      "title": "Lam Dong: Personer som har hatt nærkontakt med et tilfelle av meningokokksykdom har normal helse. - Vietnam.vn",
+      "published": "2026-12-11T08:00:00+00:00",
+      "summary": "Lam Dong: Personer som har hatt nærkontakt med et tilfelle av meningokokksykdom har normal helse.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeXd6WllJd09ONkl5eUZ4M0VRUFBKZC1RN0UzUkF5U2M2ZnU5Z2ZqSTA1Wm1STkNzdzlGOWh4d1l2MFZDOUNBN1NTQ0V6NFR5ZnVtUTNpcThsV1BoWEZSVDJ0Q1ktb25rci1MZWE4N1V4bHNyUkdwdUZMNk5QOEVWX3JBdWp4OUZraDc5NlQ1b3hjOTJQUWhOcDlSdVRrNC0xU3VXUm13c2ZqNnkyWHc?oc=5"
+        }
+      ],
+      "query": "Obstruktiv lungesykdom"
+    },
+    {
+      "id": "2f7dab891e0e",
+      "title": "Vietnams fremskritt innen politikk og håndtering av astmabehandling. - Vietnam.vn",
+      "published": "2026-12-10T05:42:11+00:00",
+      "summary": "Vietnams fremskritt innen politikk og håndtering av astmabehandling.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVTU4NU83WmcxTlQ1cjVOVGd0NDdEdVNXbXc3Ri1EWVZMZmR1THdtM2xrNWx4V0xLTFNyYk56NTUtdlFRU0lQMkdQaHNhV3BGY19YVlMxcVhkeGp4VHlfUjV1VGFnN2owOFZtaGJQQWl5TzJsaW9nYzJZU3lrZU5mMU5CeW85Ym5hbjR3Y0FRNmhndVJOeHlIVXdaamVuSHZiVWpRV3YydlRpUQ?oc=5"
+        }
+      ],
+      "query": "Obstruktiv lungesykdom"
+    },
+    {
+      "id": "75579bc03b58",
+      "title": "Media for å hjelpe folk med å gjenkjenne risikoene tidlig. - Vietnam.vn",
+      "published": "2026-12-09T09:23:39+00:00",
+      "summary": "Media for å hjelpe folk med å gjenkjenne risikoene tidlig.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUkMwd0dLbXlKRFBKcG40NlJtS1FValpGMXJpLU5JMkVWclVFOGhvNXZmNG5oQVRWRGNuQktZd2luNkJ2UnZGcjVLMVlWblBkaTV5RmRFOU92QVlFcWdOUGdhWlRZY1AyZE8zRnc4WmZiX2t0UUdzNEJHcHBmRUY5bzEtbGg?oc=5"
+        }
+      ],
+      "query": "Obstruktiv lungesykdom"
+    },
+    {
+      "id": "f488fd5a4a6a",
+      "title": "Implementering av forebygging og behandling ved «samfunnets kontaktpunkter» bidrar til å redusere dødeligheten av astma. - Vietnam.vn",
+      "published": "2026-12-08T08:00:00+00:00",
+      "summary": "Implementering av forebygging og behandling ved «samfunnets kontaktpunkter» bidrar til å redusere dødeligheten av astma.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMFg1d3RCR3VnVWhodEFtZkhmVXdHelpXWXFxRk5sM0lXS0ktTXRQWlJKYzl4ZGV0Nkdzb2N4R2NjYlVzVzJ3clpFU29sRjZyN0lZX1lIT1ZkQXRJYVZqNzJwa3F3ckJUaFR2XzZrakNPNEZLaEQ1cVZndUhGMVRqZWtjZXE5S2hWWmpYUmlqZ3pvN0hNLVJGdG14b2pzLWt1TWRpbk1aVFM5SlhfLWZySUd1bWhyNnlrb0wzcjRnbnBLVVU?oc=5"
+        }
+      ],
+      "query": "Obstruktiv lungesykdom"
+    },
+    {
+      "id": "33da49ef2da1",
+      "title": "Pharmacitys løsning for langsiktig helse for kroniske pasienter. - Vietnam.vn",
+      "published": "2026-12-08T04:59:37+00:00",
+      "summary": "Pharmacitys løsning for langsiktig helse for kroniske pasienter.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNV1pTWTI4N1QyU1BfZjFoYU9sUDZGcUVMT291cUNOMGdsalJfcFdEYVdDbHdhVXBiWDNYZ0lpNmFqekQxQzlSSnFacGRZVUk2akVwM0hQSHR2MFhDOU9ZNEZPYXdHR0Juc0JfQU5FdFBCUzlTN2k3blljZTFwRl8weERFS056d0hXcGJPV2M1SGZ1bkdw?oc=5"
+        }
+      ],
+      "query": "Obstruktiv lungesykdom"
+    },
+    {
+      "id": "77866eb0e47f",
+      "title": "Reagerer på idrettskutt: – Forlenga nettopp plan som seier noko heilt anna - hallingdolen.no",
+      "published": "2026-12-13T09:12:00+00:00",
+      "summary": "Reagerer på idrettskutt: – Forlenga nettopp plan som seier noko heilt anna&nbsp;&nbsp;hallingdolen.no",
+      "sources": [
+        {
+          "name": "hallingdolen.no",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbktVRTQ1NHZQRUl4R2g0WTRfNzBvaDh1cmJjdkNuYldoZWlMQ2trajUwS2VYVThEbVUxVTNXY1pvdnFqYTRzQ0xXQWdDNFVwUUtYWG9OODcwd3JycXlDcHpPQUhaMl8xcFZ3cFNJeVc5S3VFNEg0UVZTNlFjT2tqaGw3QWRMaUREME5fSGMxcDZVYzE0QmRtc1h6bzBwdlJjbHRmQVNqZS1uSlp1RFkyTENZQU1SQQ?oc=5"
+        }
+      ],
+      "query": "PLAN"
+    },
+    {
+      "id": "9c645d0d4606",
+      "title": "Kultur, Øystre Slidre | Silje (24) har ingen plan B: – Alt jeg vet er at jeg vil formidle historier - Avisa Valdres",
+      "published": "2026-12-13T07:00:00+00:00",
+      "summary": "Kultur, Øystre Slidre | Silje (24) har ingen plan B: – Alt jeg vet er at jeg vil formidle historier&nbsp;&nbsp;Avisa Valdres",
+      "sources": [
+        {
+          "name": "Avisa Valdres",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNGVYNG02aFpydXFKN1RIakRQekNYT0oyNzUxTENwamJRdktpaWpjakRpVmFQelByWnpNSEV4WFI2Q0RKNUJON2s5RGtoX0pXRzZyLUdUWTVNU21TSk5DY2U1UmJBMGF0WXIzTURSd1FVZ0d2ZmhpZWZhZkpIbW81WmVOSUNwdHlRNzZfdklKS3RhbXBhb1FSU0JQdW1FTjV0akNrWWtLclh5XzYtT1VmS202OA?oc=5"
+        }
+      ],
+      "query": "PLAN"
+    },
+    {
+      "id": "6c7735c1adc9",
+      "title": "Ville kutte frå 900 til 700 fritidsbustader: – Dette er ein gedigen plan - hallingdolen.no",
+      "published": "2026-12-13T04:18:00+00:00",
+      "summary": "Ville kutte frå 900 til 700 fritidsbustader: – Dette er ein gedigen plan&nbsp;&nbsp;hallingdolen.no",
+      "sources": [
+        {
+          "name": "hallingdolen.no",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYjdvY0pZOUdmR3F2YUtVVS0zQzhhRGRlNnR2NXNtS1ROdGV5UkppUktzOTVHWHY5VUEwWC1FREdCbmpEdVNSRTBsTmRFdy1rZ1AzQ0JVRnZDOEt0S3BZNkxxLVpReHN1V0JydjlHVVFOeWR2MTJlbWVWcENiaFhxOTh2N0JTeWNUOEdyWk93S0dDSVdJdGFXMmhRczNINjNMTjNlYnpheVA3VHRHRDZndG41QkJncGs?oc=5"
+        }
+      ],
+      "query": "PLAN"
+    },
+    {
+      "id": "9b617680acb1",
+      "title": "Sameiet varslet allerede for elleve år siden. Nå krever kommunen full oversikt: – Føles som å bo på hotell - Avisa Oslo",
+      "published": "2026-12-12T23:05:00+00:00",
+      "summary": "Sameiet varslet allerede for elleve år siden. Nå krever kommunen full oversikt: – Føles som å bo på hotell&nbsp;&nbsp;Avisa Oslo",
+      "sources": [
+        {
+          "name": "Avisa Oslo",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTFhUN1hoV0lmeWxrTmhsSXNiRnJ6U3ppTkVTX0dzVTBubjJoMTE3M2VVaVJ5cjZlUVVOc1h6RXRQSV9hRVhvc09rbS1hLVllRnBYcWQxbENONkpIRXZab2U1bThqUnN1dlk1N1h4SlgtbTVGcnMyTmZ3U2ZnNllleXhnQkdicGV2QW5rQ0J2MkxGY1FuenJObmFOdWU1RGlIY0RBYVBWaDBIZEs2WW4tVXgyd2FXclk?oc=5"
+        }
+      ],
+      "query": "PLAN"
+    },
+    {
+      "id": "b3c723b8ec09",
+      "title": "Nye E39, Politikk | Enstemmig ja til E39-plan: – Vi bygger ikke denne veien for oss selv - Avisen Agder",
+      "published": "2026-12-12T23:00:00+00:00",
+      "summary": "Nye E39, Politikk | Enstemmig ja til E39-plan: – Vi bygger ikke denne veien for oss selv&nbsp;&nbsp;Avisen Agder",
+      "sources": [
+        {
+          "name": "Avisen Agder",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZl9VZExzNFd3emxWSUFMVV82WE95NFlKckJnbWFKMUxlRUt0WWQtV0ZvVTQwanlqamlJQU9faGdJTE5MQ3ByM2RJY3p5SWUzUy1WS0dwVzRldVFaeDhTaHZWcm9MVkdlVTI0b3FyblZXNVFTeTVkSVBhS2pwRkVZUXp5SDZvd3BSZVFOOFFNdGM4UHpYMUdqZTZDMDRuUU1XeldPZnRQX3kxUQ?oc=5"
+        }
+      ],
+      "query": "PLAN"
+    },
+    {
+      "id": "09505f566b99",
+      "title": "Konsultasjonsverksted om utvikling av en plan for teknologisk innovasjon i viktige økonomiske sektorer i Lang Son-provinsen frem til 2035. - Vietnam.vn",
+      "published": "2026-12-12T19:14:43+00:00",
+      "summary": "Konsultasjonsverksted om utvikling av en plan for teknologisk innovasjon i viktige økonomiske sektorer i Lang Son-provinsen frem til 2035.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdmMxR3Y4Qnd6ZTFXek1XcFBBcEV2cjA0YUotYVdGaFpLcFQ3Z0d0UGd5bk5DaFN3SGtsSFRFNkxvSllhSXpRSWF1Zm9IenpMMDVndVl6aThSOWExSEZhRkJDN3gyNHhkSXdKTGQ3SHNzaUNybmlqMnNHM2Vwa281ZWcwUjVSUDVMc29OM1RBVHRZRUpsUFNEZkFmb3N0bFBDakVUTDB5X2c3WU5BRk5STXN0Vk9EMHFxNllYaUdkZUhTR0MzeGlXNlpnT2YtR0QyQy1R?oc=5"
+        }
+      ],
+      "query": "PLAN"
+    },
+    {
+      "id": "f26242893200",
+      "title": "Myndighetene avdekket en plan for å gjemme over 12 000 narkopiller i husholdningsartikler og barneleker. - Vietnam.vn",
+      "published": "2026-12-12T18:48:43+00:00",
+      "summary": "Myndighetene avdekket en plan for å gjemme over 12 000 narkopiller i husholdningsartikler og barneleker.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQkt6UTliWHdDeWZDcFdhTWpVWVJjNDAxcExMMDZ0WXNtNFlSZFhSdThwSmQtSFVFTkpxMTBfSTgwZzFpR2NiUUJsRlJQd292dnpwQW5Bd1VJOFlnSHJXYS1JOHFtbFBMZDJPVXhTSUNTV0g5N1RwdlFjRFRnWU9maHZGUFZyaTdHU3RIaFFPZnZNMTJ2YTZHdHBxVGszZlV0Z281SF9zdHc?oc=5"
+        }
+      ],
+      "query": "PLAN"
+    },
+    {
+      "id": "74c062ef61ce",
+      "title": "Jakt og fiske, Engerdal | Fikk ingenting gjort med hjort – Rådyr plan vedtatt i skrapet kommune - Lokalavisa Trysil Engerdal",
+      "published": "2026-12-12T13:19:00+00:00",
+      "summary": "Jakt og fiske, Engerdal | Fikk ingenting gjort med hjort – Rådyr plan vedtatt i skrapet kommune&nbsp;&nbsp;Lokalavisa Trysil Engerdal",
+      "sources": [
+        {
+          "name": "Lokalavisa Trysil Engerdal",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWHRZeS0tTkdBOXk4WW9jUWc0YUNUZHBGbUFrUjVxZlloOEVEVWhmYTJ2VWRycUxoNmt4YnE5NlhVWk9lalhUNk5jNmxGQmlfNUZaTllxLVhCQzAycGdkUy1VTVlRTnk0bTYzbmtmOS1DNEU5dHltY19meHVHTk5iUWxDTFRzQVlfT00wWnJjN0pJblpNMTN0d2tvQWd1ZThYV05JTVpnV25fcnJtVmc?oc=5"
+        }
+      ],
+      "query": "PLAN"
+    },
+    {
+      "id": "bd83ab584bf0",
+      "title": "Kongsveien: Det er ingen skam å snu! - Nordstrands Blad",
+      "published": "2026-12-12T10:00:00+00:00",
+      "summary": "Kongsveien: Det er ingen skam å snu!&nbsp;&nbsp;Nordstrands Blad",
+      "sources": [
+        {
+          "name": "Nordstrands Blad",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5yNjZEaFFsUngtM1MtN2l3UGpoSkduYURPVzFFRnN5M2Z2SHdITmtPOFBsR05FMUs5bVFGdXBIZk9WVzBNNk9FTHo5RC1CR1B6UDlaQUhpTVRIcTR2SU5tVzU2aUx3SHBuc0pqRm1sXzNEb2wxdUhsbk5R?oc=5"
+        }
+      ],
+      "query": "PLAN"
+    },
+    {
+      "id": "1a62588307de",
+      "title": "Ho Chi Minh-byen – Realisering av visjonen til en århundregammel plan – Del 2: Forbedring av effektiviteten av overvåking av planleggingsimplementering - Vietnam.vn",
+      "published": "2026-12-12T07:40:51+00:00",
+      "summary": "Ho Chi Minh-byen – Realisering av visjonen til en århundregammel plan – Del 2: Forbedring av effektiviteten av overvåking av planleggingsimplementering&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSUxDVWFuSG5OSVdXZ2FqczROeGhXalA1RkZMUkJ1MXhja2pUdjJIN3Ewb29KZkl4Zk92MWlZcnZhUWk4Nk5Cb3c3eTQ1d2tKQVFBVWFJZlhZNmpKX1JpemJRQ0VObzMySXRRcDhmejcyRDdmRW5UY1VGSTE4dkFBcVZuWmtwZ2lkaHZBQ25rTFgxMHdHYWVRNS0wQ0xhUkNOOTZvYWRXcGk0bElmb3I4M2wtRXFFOTRILXFTSFIyd04xODNsazNILXp6cVo?oc=5"
+        }
+      ],
+      "query": "PLAN"
+    },
+    {
+      "id": "046dae138670",
+      "title": "Sjuk etter koronavaksine: – Eg mista jo alt - NRK",
+      "published": "2026-12-08T13:57:44+00:00",
+      "summary": "Sjuk etter koronavaksine: – Eg mista jo alt&nbsp;&nbsp;NRK",
+      "sources": [
+        {
+          "name": "NRK",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUFFVUkY4LXgtaFI1bEtiLXNZb0YtdVFPT0VaamwxTGdpbFMxQWhUQmFzMlFhenkxcmFwRWZrX2V6ZFZqeDF0enpUMkgyZFFhUGpPOWloQjhYQl9FZDQ3eHhjR2x2NVdkZlNxaldTT2xJY1lHUXJ0cUh1Z19GNHpiX2tR?oc=5"
+        }
+      ],
+      "query": "POTS"
     }
   ]
 }

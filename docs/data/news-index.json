@@ -1,7 +1,455 @@
 {
-  "generated": "2026-12-12T21:59:28.312698+00:00",
-  "count": 94,
+  "generated": "2026-12-13T09:36:57.823578+00:00",
+  "count": 107,
   "news": [
+    {
+      "id": "77866eb0e47f",
+      "title": "Reagerer på idrettskutt: – Forlenga nettopp plan som seier noko heilt anna",
+      "published": "2026-12-13T09:12:00+00:00",
+      "sources": [
+        {
+          "name": "hallingdolen.no",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbktVRTQ1NHZQRUl4R2g0WTRfNzBvaDh1cmJjdkNuYldoZWlMQ2trajUwS2VYVThEbVUxVTNXY1pvdnFqYTRzQ0xXQWdDNFVwUUtYWG9OODcwd3JycXlDcHpPQUhaMl8xcFZ3cFNJeVc5S3VFNEg0UVZTNlFjT2tqaGw3QWRMaUREME5fSGMxcDZVYzE0QmRtc1h6bzBwdlJjbHRmQVNqZS1uSlp1RFkyTENZQU1SQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9c645d0d4606",
+      "title": "Kultur, Øystre Slidre | Silje (24) har ingen plan B: – Alt jeg vet er at jeg vil formidle historier - Avisa Valdres",
+      "published": "2026-12-13T07:00:00+00:00",
+      "sources": [
+        {
+          "name": "Avisa Valdres",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNGVYNG02aFpydXFKN1RIakRQekNYT0oyNzUxTENwamJRdktpaWpjakRpVmFQelByWnpNSEV4WFI2Q0RKNUJON2s5RGtoX0pXRzZyLUdUWTVNU21TSk5DY2U1UmJBMGF0WXIzTURSd1FVZ0d2ZmhpZWZhZkpIbW81WmVOSUNwdHlRNzZfdklKS3RhbXBhb1FSU0JQdW1FTjV0akNrWWtLclh5XzYtT1VmS202OA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6c7735c1adc9",
+      "title": "Ville kutte frå 900 til 700 fritidsbustader: – Dette er ein gedigen plan",
+      "published": "2026-12-13T04:18:00+00:00",
+      "sources": [
+        {
+          "name": "hallingdolen.no",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYjdvY0pZOUdmR3F2YUtVVS0zQzhhRGRlNnR2NXNtS1ROdGV5UkppUktzOTVHWHY5VUEwWC1FREdCbmpEdVNSRTBsTmRFdy1rZ1AzQ0JVRnZDOEt0S3BZNkxxLVpReHN1V0JydjlHVVFOeWR2MTJlbWVWcENiaFhxOTh2N0JTeWNUOEdyWk93S0dDSVdJdGFXMmhRczNINjNMTjNlYnpheVA3VHRHRDZndG41QkJncGs?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b3c723b8ec09",
+      "title": "Nye E39, Politikk | Enstemmig ja til E39-plan: – Vi bygger ikke denne veien for oss selv - Avisen Agder",
+      "published": "2026-12-12T23:00:00+00:00",
+      "sources": [
+        {
+          "name": "Avisen Agder",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZl9VZExzNFd3emxWSUFMVV82WE95NFlKckJnbWFKMUxlRUt0WWQtV0ZvVTQwanlqamlJQU9faGdJTE5MQ3ByM2RJY3p5SWUzUy1WS0dwVzRldVFaeDhTaHZWcm9MVkdlVTI0b3FyblZXNVFTeTVkSVBhS2pwRkVZUXp5SDZvd3BSZVFOOFFNdGM4UHpYMUdqZTZDMDRuUU1XeldPZnRQX3kxUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "09505f566b99",
+      "title": "Konsultasjonsverksted om utvikling av en plan for teknologisk innovasjon i viktige økonomiske sektorer i Lang Son-provinsen frem til 2035.",
+      "published": "2026-12-12T19:14:43+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdmMxR3Y4Qnd6ZTFXek1XcFBBcEV2cjA0YUotYVdGaFpLcFQ3Z0d0UGd5bk5DaFN3SGtsSFRFNkxvSllhSXpRSWF1Zm9IenpMMDVndVl6aThSOWExSEZhRkJDN3gyNHhkSXdKTGQ3SHNzaUNybmlqMnNHM2Vwa281ZWcwUjVSUDVMc29OM1RBVHRZRUpsUFNEZkFmb3N0bFBDakVUTDB5X2c3WU5BRk5STXN0Vk9EMHFxNllYaUdkZUhTR0MzeGlXNlpnT2YtR0QyQy1R?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f26242893200",
+      "title": "Myndighetene avdekket en plan for å gjemme over 12 000 narkopiller i husholdningsartikler og barneleker.",
+      "published": "2026-12-12T18:48:43+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQkt6UTliWHdDeWZDcFdhTWpVWVJjNDAxcExMMDZ0WXNtNFlSZFhSdThwSmQtSFVFTkpxMTBfSTgwZzFpR2NiUUJsRlJQd292dnpwQW5Bd1VJOFlnSHJXYS1JOHFtbFBMZDJPVXhTSUNTV0g5N1RwdlFjRFRnWU9maHZGUFZyaTdHU3RIaFFPZnZNMTJ2YTZHdHBxVGszZlV0Z281SF9zdHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d0991f05ea6b",
+      "title": "Å løse opp i knutene i diagnostisering og behandling av kronisk obstruktiv lungesykdom.",
+      "published": "2026-12-12T15:08:21+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOLUdHT095ZHNZNE0xSFRYVVNaQjNfU3MwUDhaSk5JZ2dneEhOTzhRY3RPSTgtMUZvbVhrN1FKTGtKZ3FLX1dEUV9WRDJaTjQxS01tTEowYzd2RGQtMnZFTDFBVDUtVk9RclNGY3BzaUdTaUxOSURqYU4yNE1kQThPMFlIb204R0NqdEdaa0tWYUFtUkwyQXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "Obstruktiv lungesykdom",
+          "related_drugs": [
+            {
+              "slug": "epinephrine",
+              "name": "Epinephrine",
+              "url": "/drugs/epinephrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "74c062ef61ce",
+      "title": "Jakt og fiske, Engerdal | Fikk ingenting gjort med hjort – Rådyr plan vedtatt i skrapet kommune - Lokalavisa Trysil Engerdal",
+      "published": "2026-12-12T13:19:00+00:00",
+      "sources": [
+        {
+          "name": "Lokalavisa Trysil Engerdal",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWHRZeS0tTkdBOXk4WW9jUWc0YUNUZHBGbUFrUjVxZlloOEVEVWhmYTJ2VWRycUxoNmt4YnE5NlhVWk9lalhUNk5jNmxGQmlfNUZaTllxLVhCQzAycGdkUy1VTVlRTnk0bTYzbmtmOS1DNEU5dHltY19meHVHTk5iUWxDTFRzQVlfT00wWnJjN0pJblpNMTN0d2tvQWd1ZThYV05JTVpnV25fcnJtVmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1a62588307de",
+      "title": "Ho Chi Minh-byen – Realisering av visjonen til en århundregammel plan – Del 2: Forbedring av effektiviteten av overvåking av planleggingsimplementering",
+      "published": "2026-12-12T07:40:51+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSUxDVWFuSG5OSVdXZ2FqczROeGhXalA1RkZMUkJ1MXhja2pUdjJIN3Ewb29KZkl4Zk92MWlZcnZhUWk4Nk5Cb3c3eTQ1d2tKQVFBVWFJZlhZNmpKX1JpemJRQ0VObzMySXRRcDhmejcyRDdmRW5UY1VGSTE4dkFBcVZuWmtwZ2lkaHZBQ25rTFgxMHdHYWVRNS0wQ0xhUkNOOTZvYWRXcGk0bElmb3I4M2wtRXFFOTRILXFTSFIyd04xODNsazNILXp6cVo?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b2dd97ef16d4",
+      "title": "Personer med diabetes kan oppleve uventede beinbrudd hvis de ignorerer disse tingene.",
+      "published": "2026-12-12T05:32:21+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOXRvNlFfVnV3X1JrYTZXcWZNQmlhcGliQ1pHX1lfSzRrNlNDT2VBQ0ZwWDlqdURUeEItbDRiSWN4VTk4TWRXLXZPYzJrRV95TEpfTjMtd3VzVG1RamJPcEpTZTVjcVZSR3RERU9ib1B4QmFSOHRQTWJNbjFNd3lFbzFuMmc0VF9DLXhwV0NPOHJVSTQ2eDVGR2dLTUZlQ2JHX0luZzMzcXM?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "bdcfcd7ea2d8",
+      "title": "Lam Dong: Personer som har hatt nærkontakt med et tilfelle av meningokokksykdom har normal helse.",
+      "published": "2026-12-11T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeXd6WllJd09ONkl5eUZ4M0VRUFBKZC1RN0UzUkF5U2M2ZnU5Z2ZqSTA1Wm1STkNzdzlGOWh4d1l2MFZDOUNBN1NTQ0V6NFR5ZnVtUTNpcThsV1BoWEZSVDJ0Q1ktb25rci1MZWE4N1V4bHNyUkdwdUZMNk5QOEVWX3JBdWp4OUZraDc5NlQ1b3hjOTJQUWhOcDlSdVRrNC0xU3VXUm13c2ZqNnkyWHc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "meningococcemia",
+          "keyword": "meningokokksykdom",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f488fd5a4a6a",
+      "title": "Implementering av forebygging og behandling ved «samfunnets kontaktpunkter» bidrar til å redusere dødeligheten av astma.",
+      "published": "2026-12-08T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMFg1d3RCR3VnVWhodEFtZkhmVXdHelpXWXFxRk5sM0lXS0ktTXRQWlJKYzl4ZGV0Nkdzb2N4R2NjYlVzVzJ3clpFU29sRjZyN0lZX1lIT1ZkQXRJYVZqNzJwa3F3ckJUaFR2XzZrakNPNEZLaEQ1cVZndUhGMVRqZWtjZXE5S2hWWmpYUmlqZ3pvN0hNLVJGdG14b2pzLWt1TWRpbk1aVFM5SlhfLWZySUd1bWhyNnlrb0wzcjRnbnBLVVU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "asthma",
+          "keyword": "astma",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "4801cf59399e",
+      "title": "Ny stor studie om ADHD-medisiner: – Jeg skulle ønske at jeg visste",
+      "published": "2026-12-07T17:26:06+00:00",
+      "sources": [
+        {
+          "name": "Aftenposten",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS3pUeXR0MXpMVWhyMW1BRTdhRzFQaWgydWN3UDFWX2pWLW80OWdPN01WeGhNYkJ4OXlvOHFUMWJTU3Naa19Walh5MWlKTUN4bExpU2pxaFBVWTdGY1Q5ZlBPaVJmRlF3cGEwVm8zUUZsblZSS2lFc2JIVXNNOFZNX2lZa25DVDhxa0tNMkV6R1NUOFljT3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "ab8ef6f92b3c",
       "title": "Lam Dong-provinsen iverksetter raskt tiltak for å forebygge og kontrollere meningokokksykdom.",

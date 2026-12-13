@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Glucagon. 1 predikerte indikasjoner."
 permalink: /news/glucagon/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-13
 ---
 
 # Nyheter om Glucagon
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Glucagon?">
-<strong>Glucagon</strong> har for tiden <strong>3 nyhetssaker</strong> og 1 predikerte indikasjoner.
+<strong>Glucagon</strong> har for tiden <strong>4 nyhetssaker</strong> og 1 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Glucagon med de siste 
 <p><a href="{{ '/drugs/glucagon/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (3)
+## Relaterte nyheter (4)
+
+### [Personer med diabetes kan oppleve uventede beinbrudd hvis de ignorerer disse tingene.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOXRvNlFfVnV3X1JrYTZXcWZNQmlhcGliQ1pHX1lfSzRrNlNDT2VBQ0ZwWDlqdURUeEItbDRiSWN4VTk4TWRXLXZPYzJrRV95TEpfTjMtd3VzVG1RamJPcEpTZTVjcVZSR3RERU9ib1B4QmFSOHRQTWJNbjFNd3lFbzFuMmc0VF9DLXhwV0NPOHJVSTQ2eDVGR2dLTUZlQ2JHX0luZzMzcXM?oc=5)
+
+2026-12-12 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Sammenheng: “diabetes” → opprinnelig indikasjon</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOXRvNlFfVnV3X1JrYTZXcWZNQmlhcGliQ1pHX1lfSzRrNlNDT2VBQ0ZwWDlqdURUeEItbDRiSWN4VTk4TWRXLXZPYzJrRV95TEpfTjMtd3VzVG1RamJPcEpTZTVjcVZSR3RERU9ib1B4QmFSOHRQTWJNbjFNd3lFbzFuMmc0VF9DLXhwV0NPOHJVSTQ2eDVGR2dLTUZlQ2JHX0luZzMzcXM?oc=5)
+
+---
 
 ### [Farlige komplikasjoner kan føre til at personer med diabetes mister synet.](https://news.google.com/rss/articles/CBMinAFBVV95cUxNSmp0NFdYRVhOWTZTTlRudmtVMi1qNHB5blBUeFo1MFFVZE52eU9jQi1rdlRTZG0xOXoxOEpVeTFJak82UWtnU3AtNVQwWTNMdFVnSGxNR3hHLVRfOGgyUVlzRkI3UE84RnBxUTQyeWV3TUN6dm5hMVktdmgtWjkxZ21rWGEtaHZLeURlenUxbFVOT2tLcVd5eHF2ZFk?oc=5)
 

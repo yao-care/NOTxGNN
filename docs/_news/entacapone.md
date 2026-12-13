@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Entacapone. 10 predikerte indikasjoner."
 permalink: /news/entacapone/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-13
 ---
 
 # Nyheter om Entacapone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Entacapone?">
-<strong>Entacapone</strong> har for tiden <strong>24 nyhetssaker</strong> og 10 predikerte indikasjoner.
+<strong>Entacapone</strong> har for tiden <strong>32 nyhetssaker</strong> og 10 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,87 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Entacapone med de sist
 <p><a href="{{ '/drugs/entacapone/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (24)
+## Relaterte nyheter (32)
+
+### [Reagerer på idrettskutt: – Forlenga nettopp plan som seier noko heilt anna](https://news.google.com/rss/articles/CBMitgFBVV95cUxQbktVRTQ1NHZQRUl4R2g0WTRfNzBvaDh1cmJjdkNuYldoZWlMQ2trajUwS2VYVThEbVUxVTNXY1pvdnFqYTRzQ0xXQWdDNFVwUUtYWG9OODcwd3JycXlDcHpPQUhaMl8xcFZ3cFNJeVc5S3VFNEg0UVZTNlFjT2tqaGw3QWRMaUREME5fSGMxcDZVYzE0QmRtc1h6bzBwdlJjbHRmQVNqZS1uSlp1RFkyTENZQU1SQQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Sammenheng: “PLAN” → predikert indikasjon «PLA2G6-assosiert nevrodegenerasjon (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Kilde: [hallingdolen.no](https://news.google.com/rss/articles/CBMitgFBVV95cUxQbktVRTQ1NHZQRUl4R2g0WTRfNzBvaDh1cmJjdkNuYldoZWlMQ2trajUwS2VYVThEbVUxVTNXY1pvdnFqYTRzQ0xXQWdDNFVwUUtYWG9OODcwd3JycXlDcHpPQUhaMl8xcFZ3cFNJeVc5S3VFNEg0UVZTNlFjT2tqaGw3QWRMaUREME5fSGMxcDZVYzE0QmRtc1h6bzBwdlJjbHRmQVNqZS1uSlp1RFkyTENZQU1SQQ?oc=5)
+
+---
+
+### [Kultur, Øystre Slidre | Silje (24) har ingen plan B: – Alt jeg vet er at jeg vil formidle historier - Avisa Valdres](https://news.google.com/rss/articles/CBMiswFBVV95cUxQNGVYNG02aFpydXFKN1RIakRQekNYT0oyNzUxTENwamJRdktpaWpjakRpVmFQelByWnpNSEV4WFI2Q0RKNUJON2s5RGtoX0pXRzZyLUdUWTVNU21TSk5DY2U1UmJBMGF0WXIzTURSd1FVZ0d2ZmhpZWZhZkpIbW81WmVOSUNwdHlRNzZfdklKS3RhbXBhb1FSU0JQdW1FTjV0akNrWWtLclh5XzYtT1VmS202OA?oc=5)
+
+2026-12-13 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Sammenheng: “PLAN” → predikert indikasjon «PLA2G6-assosiert nevrodegenerasjon (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Kilde: [Avisa Valdres](https://news.google.com/rss/articles/CBMiswFBVV95cUxQNGVYNG02aFpydXFKN1RIakRQekNYT0oyNzUxTENwamJRdktpaWpjakRpVmFQelByWnpNSEV4WFI2Q0RKNUJON2s5RGtoX0pXRzZyLUdUWTVNU21TSk5DY2U1UmJBMGF0WXIzTURSd1FVZ0d2ZmhpZWZhZkpIbW81WmVOSUNwdHlRNzZfdklKS3RhbXBhb1FSU0JQdW1FTjV0akNrWWtLclh5XzYtT1VmS202OA?oc=5)
+
+---
+
+### [Ville kutte frå 900 til 700 fritidsbustader: – Dette er ein gedigen plan](https://news.google.com/rss/articles/CBMitwFBVV95cUxPYjdvY0pZOUdmR3F2YUtVVS0zQzhhRGRlNnR2NXNtS1ROdGV5UkppUktzOTVHWHY5VUEwWC1FREdCbmpEdVNSRTBsTmRFdy1rZ1AzQ0JVRnZDOEt0S3BZNkxxLVpReHN1V0JydjlHVVFOeWR2MTJlbWVWcENiaFhxOTh2N0JTeWNUOEdyWk93S0dDSVdJdGFXMmhRczNINjNMTjNlYnpheVA3VHRHRDZndG41QkJncGs?oc=5)
+
+2026-12-13 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Sammenheng: “PLAN” → predikert indikasjon «PLA2G6-assosiert nevrodegenerasjon (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Kilde: [hallingdolen.no](https://news.google.com/rss/articles/CBMitwFBVV95cUxPYjdvY0pZOUdmR3F2YUtVVS0zQzhhRGRlNnR2NXNtS1ROdGV5UkppUktzOTVHWHY5VUEwWC1FREdCbmpEdVNSRTBsTmRFdy1rZ1AzQ0JVRnZDOEt0S3BZNkxxLVpReHN1V0JydjlHVVFOeWR2MTJlbWVWcENiaFhxOTh2N0JTeWNUOEdyWk93S0dDSVdJdGFXMmhRczNINjNMTjNlYnpheVA3VHRHRDZndG41QkJncGs?oc=5)
+
+---
+
+### [Nye E39, Politikk | Enstemmig ja til E39-plan: – Vi bygger ikke denne veien for oss selv - Avisen Agder](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZl9VZExzNFd3emxWSUFMVV82WE95NFlKckJnbWFKMUxlRUt0WWQtV0ZvVTQwanlqamlJQU9faGdJTE5MQ3ByM2RJY3p5SWUzUy1WS0dwVzRldVFaeDhTaHZWcm9MVkdlVTI0b3FyblZXNVFTeTVkSVBhS2pwRkVZUXp5SDZvd3BSZVFOOFFNdGM4UHpYMUdqZTZDMDRuUU1XeldPZnRQX3kxUQ?oc=5)
+
+2026-12-12 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Sammenheng: “PLAN” → predikert indikasjon «PLA2G6-assosiert nevrodegenerasjon (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Kilde: [Avisen Agder](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZl9VZExzNFd3emxWSUFMVV82WE95NFlKckJnbWFKMUxlRUt0WWQtV0ZvVTQwanlqamlJQU9faGdJTE5MQ3ByM2RJY3p5SWUzUy1WS0dwVzRldVFaeDhTaHZWcm9MVkdlVTI0b3FyblZXNVFTeTVkSVBhS2pwRkVZUXp5SDZvd3BSZVFOOFFNdGM4UHpYMUdqZTZDMDRuUU1XeldPZnRQX3kxUQ?oc=5)
+
+---
+
+### [Konsultasjonsverksted om utvikling av en plan for teknologisk innovasjon i viktige økonomiske sektorer i Lang Son-provinsen frem til 2035.](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdmMxR3Y4Qnd6ZTFXek1XcFBBcEV2cjA0YUotYVdGaFpLcFQ3Z0d0UGd5bk5DaFN3SGtsSFRFNkxvSllhSXpRSWF1Zm9IenpMMDVndVl6aThSOWExSEZhRkJDN3gyNHhkSXdKTGQ3SHNzaUNybmlqMnNHM2Vwa281ZWcwUjVSUDVMc29OM1RBVHRZRUpsUFNEZkFmb3N0bFBDakVUTDB5X2c3WU5BRk5STXN0Vk9EMHFxNllYaUdkZUhTR0MzeGlXNlpnT2YtR0QyQy1R?oc=5)
+
+2026-12-12 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Sammenheng: “PLAN” → predikert indikasjon «PLA2G6-assosiert nevrodegenerasjon (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdmMxR3Y4Qnd6ZTFXek1XcFBBcEV2cjA0YUotYVdGaFpLcFQ3Z0d0UGd5bk5DaFN3SGtsSFRFNkxvSllhSXpRSWF1Zm9IenpMMDVndVl6aThSOWExSEZhRkJDN3gyNHhkSXdKTGQ3SHNzaUNybmlqMnNHM2Vwa281ZWcwUjVSUDVMc29OM1RBVHRZRUpsUFNEZkFmb3N0bFBDakVUTDB5X2c3WU5BRk5STXN0Vk9EMHFxNllYaUdkZUhTR0MzeGlXNlpnT2YtR0QyQy1R?oc=5)
+
+---
+
+### [Myndighetene avdekket en plan for å gjemme over 12 000 narkopiller i husholdningsartikler og barneleker.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQkt6UTliWHdDeWZDcFdhTWpVWVJjNDAxcExMMDZ0WXNtNFlSZFhSdThwSmQtSFVFTkpxMTBfSTgwZzFpR2NiUUJsRlJQd292dnpwQW5Bd1VJOFlnSHJXYS1JOHFtbFBMZDJPVXhTSUNTV0g5N1RwdlFjRFRnWU9maHZGUFZyaTdHU3RIaFFPZnZNMTJ2YTZHdHBxVGszZlV0Z281SF9zdHc?oc=5)
+
+2026-12-12 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Sammenheng: “PLAN” → predikert indikasjon «PLA2G6-assosiert nevrodegenerasjon (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQkt6UTliWHdDeWZDcFdhTWpVWVJjNDAxcExMMDZ0WXNtNFlSZFhSdThwSmQtSFVFTkpxMTBfSTgwZzFpR2NiUUJsRlJQd292dnpwQW5Bd1VJOFlnSHJXYS1JOHFtbFBMZDJPVXhTSUNTV0g5N1RwdlFjRFRnWU9maHZGUFZyaTdHU3RIaFFPZnZNMTJ2YTZHdHBxVGszZlV0Z281SF9zdHc?oc=5)
+
+---
+
+### [Jakt og fiske, Engerdal | Fikk ingenting gjort med hjort – Rådyr plan vedtatt i skrapet kommune - Lokalavisa Trysil Engerdal](https://news.google.com/rss/articles/CBMirgFBVV95cUxPWHRZeS0tTkdBOXk4WW9jUWc0YUNUZHBGbUFrUjVxZlloOEVEVWhmYTJ2VWRycUxoNmt4YnE5NlhVWk9lalhUNk5jNmxGQmlfNUZaTllxLVhCQzAycGdkUy1VTVlRTnk0bTYzbmtmOS1DNEU5dHltY19meHVHTk5iUWxDTFRzQVlfT00wWnJjN0pJblpNMTN0d2tvQWd1ZThYV05JTVpnV25fcnJtVmc?oc=5)
+
+2026-12-12 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Sammenheng: “PLAN” → predikert indikasjon «PLA2G6-assosiert nevrodegenerasjon (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Kilde: [Lokalavisa Trysil Engerdal](https://news.google.com/rss/articles/CBMirgFBVV95cUxPWHRZeS0tTkdBOXk4WW9jUWc0YUNUZHBGbUFrUjVxZlloOEVEVWhmYTJ2VWRycUxoNmt4YnE5NlhVWk9lalhUNk5jNmxGQmlfNUZaTllxLVhCQzAycGdkUy1VTVlRTnk0bTYzbmtmOS1DNEU5dHltY19meHVHTk5iUWxDTFRzQVlfT00wWnJjN0pJblpNMTN0d2tvQWd1ZThYV05JTVpnV25fcnJtVmc?oc=5)
+
+---
+
+### [Ho Chi Minh-byen – Realisering av visjonen til en århundregammel plan – Del 2: Forbedring av effektiviteten av overvåking av planleggingsimplementering](https://news.google.com/rss/articles/CBMizAFBVV95cUxQSUxDVWFuSG5OSVdXZ2FqczROeGhXalA1RkZMUkJ1MXhja2pUdjJIN3Ewb29KZkl4Zk92MWlZcnZhUWk4Nk5Cb3c3eTQ1d2tKQVFBVWFJZlhZNmpKX1JpemJRQ0VObzMySXRRcDhmejcyRDdmRW5UY1VGSTE4dkFBcVZuWmtwZ2lkaHZBQ25rTFgxMHdHYWVRNS0wQ0xhUkNOOTZvYWRXcGk0bElmb3I4M2wtRXFFOTRILXFTSFIyd04xODNsazNILXp6cVo?oc=5)
+
+2026-12-12 <span class="news-indication-tag">PLAN</span>
+
+<span class="news-basis">Sammenheng: “PLAN” → predikert indikasjon «PLA2G6-assosiert nevrodegenerasjon (PLA2G6-associated neurodegeneration)» (L5)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMizAFBVV95cUxQSUxDVWFuSG5OSVdXZ2FqczROeGhXalA1RkZMUkJ1MXhja2pUdjJIN3Ewb29KZkl4Zk92MWlZcnZhUWk4Nk5Cb3c3eTQ1d2tKQVFBVWFJZlhZNmpKX1JpemJRQ0VObzMySXRRcDhmejcyRDdmRW5UY1VGSTE4dkFBcVZuWmtwZ2lkaHZBQ25rTFgxMHdHYWVRNS0wQ0xhUkNOOTZvYWRXcGk0bElmb3I4M2wtRXFFOTRILXFTSFIyd04xODNsazNILXp6cVo?oc=5)
+
+---
 
 ### [Eigersund, Helse | Skal lande ny plan – besøkte apoteket i Egersund - Dalane Tidende](https://news.google.com/rss/articles/CBMilgFBVV95cUxOMkJqekR4T01TdmYyekVobnZFZ2dMZHpyNjRzMUV5RUR4MkRKRlpQUTdWLXB3ekdsUVUxX3h3NTBrR2stVlAyM0ZvZFZTYnVBZnpYVm11SG9mdjRiNnpVeGRBYW80M2pmd1RBbVU0Z2pvUm1vRWJQU1hXUmRQcWpBMmVRR3dtYTU3QjIwLXE0eE9sWVU0bXc?oc=5)
 
