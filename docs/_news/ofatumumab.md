@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Ofatumumab. 4 predikerte indikasjoner."
 permalink: /news/ofatumumab/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-14
 ---
 
 # Nyheter om Ofatumumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Ofatumumab?">
-<strong>Ofatumumab</strong> har for tiden <strong>24 nyhetssaker</strong> og 4 predikerte indikasjoner.
+<strong>Ofatumumab</strong> har for tiden <strong>26 nyhetssaker</strong> og 4 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,27 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Ofatumumab med de sist
 <p><a href="{{ '/drugs/ofatumumab/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (24)
+## Relaterte nyheter (26)
+
+### [Operert for kreft](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ILXZHU1pyWU55aTlLYU95Z0QxNlNYNTJtalgwd0ZOd3lZUWFmVVo4RXdrT0xKZVNtRlRPaVZoRzQ3NURTX1NsNmY0VTBTUHNDb0w1MjNDNVVkTlBJc0owTFFJSm5LR25x?oc=5)
+
+2026-12-13 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
+
+Kilde: [Dagbladet](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ILXZHU1pyWU55aTlLYU95Z0QxNlNYNTJtalgwd0ZOd3lZUWFmVVo4RXdrT0xKZVNtRlRPaVZoRzQ3NURTX1NsNmY0VTBTUHNDb0w1MjNDNVVkTlBJc0owTFFJSm5LR25x?oc=5)
+
+---
+
+### [Å spise store mengder av denne typen kjøtt øker risikoen for å dø av kreft.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd2JITXBCNUVidFprU2ZwcUppVUU0TUxCSzF3WExJakgyMHdKclQ3WUpDdkd4dThna29ZcGhLVFctbk9fWm5GN3BtVk50M0xnS1RkSWdDWm1GZ3JWQjcyak5HaEt3WlpKU3pQMGNyV3B2SHhGUC1lNmJqVlNnNzlfdHlNYWplQ3VUOHZr?oc=5)
+
+2026-12-10 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd2JITXBCNUVidFprU2ZwcUppVUU0TUxCSzF3WExJakgyMHdKclQ3WUpDdkd4dThna29ZcGhLVFctbk9fWm5GN3BtVk50M0xnS1RkSWdDWm1GZ3JWQjcyak5HaEt3WlpKU3pQMGNyV3B2SHhGUC1lNmJqVlNnNzlfdHlNYWplQ3VUOHZr?oc=5)
+
+---
 
 ### [Proaktivt forhindre spredning av meningokokksykdom.](https://news.google.com/rss/articles/CBMihgFBVV95cUxOWEFNQkVFc25jWjFCdllUZDJxLUx5V2w3Nm5wa0t6Mms3WnZFaHJORV8xalRsUHlXNWtoRzFtQzBHdHpGODRzMFJ6ZXI0SkNWRFgtOEpJUXdUTklKdTc1V1dUWkVxaE5kb3FDbmNTNFRLY2xYWUJBckd1Znp1bEgtVTlvMWRjZw?oc=5)
 

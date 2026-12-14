@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Valsartan. 6 predikerte indikasjoner."
 permalink: /news/valsartan/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-14
 ---
 
 # Nyheter om Valsartan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Valsartan?">
-<strong>Valsartan</strong> har for tiden <strong>4 nyhetssaker</strong> og 6 predikerte indikasjoner.
+<strong>Valsartan</strong> har for tiden <strong>6 nyhetssaker</strong> og 6 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Valsartan med de siste
 <p><a href="{{ '/drugs/valsartan/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (4)
+## Relaterte nyheter (6)
+
+### [For en med hjertesvikt og lungesykdom kan et busstopp for lite bety mye - Drammens Tidende](https://news.google.com/rss/articles/CBMipgFBVV95cUxPaDdvMm40UGFuUnVWbC1YNWlCeGVfZ0F2RWo1eXplS0hiQ0dmekpHbTF3eW5mQ1g5V2FsWEJ3WjV2WU1qX25PSG1vb2c5cTc4Ri02Z1pqTTNTRlRXcGRpbEgwemp1SXhPRGpPZmgtbEtZUnQ0Qm1EVmE0UVRhX0hVNjAyUEZVVDZyam95X3pwMVlJTURRSEpzeHg5RkVCUWd3cUd0c3R3?oc=5)
+
+2026-12-09 <span class="news-indication-tag">hjertesvikt</span>
+
+<span class="news-basis">Sammenheng: “hjertesvikt” → predikert indikasjon «chronic pulmonary heart disease» (L4)</span>
+
+Kilde: [Drammens Tidende](https://news.google.com/rss/articles/CBMipgFBVV95cUxPaDdvMm40UGFuUnVWbC1YNWlCeGVfZ0F2RWo1eXplS0hiQ0dmekpHbTF3eW5mQ1g5V2FsWEJ3WjV2WU1qX25PSG1vb2c5cTc4Ri02Z1pqTTNTRlRXcGRpbEgwemp1SXhPRGpPZmgtbEtZUnQ0Qm1EVmE0UVRhX0hVNjAyUEZVVDZyam95X3pwMVlJTURRSEpzeHg5RkVCUWd3cUd0c3R3?oc=5)
+
+---
+
+### [En 15-åring fikk diagnosen høyt blodtrykk under en helsesjekk, og tilstanden hans er kritisk på grunn av hjertesykdom.](https://news.google.com/rss/articles/CBMiowFBVV95cUxNdlRGRUw0aE1tZjFvVWpHNVVEdkVfT1BaZzlmSzl1eWEzejBZdFBFQkR0QlItS3EzdHZDd1ZkTEgyNU9pbHBXMHJqSGFpZ3ZldkYzd1JiRDZra212ekNFM1d2YzhSbDdJUFZlTUlqbkFHUWc1QVJVMEdLeVFUczM4UjZhV2dRakNkdi1pN1VMYllxLW13bGtXcjBnOHRyRTROcWE0?oc=5)
+
+2026-12-09 <span class="news-indication-tag">høyt blodtrykk</span> <span class="news-indication-tag">hjertesykdom</span>
+
+<span class="news-basis">Sammenheng: “høyt blodtrykk” → opprinnelig indikasjon; “hjertesykdom” → predikert indikasjon «chronic pulmonary heart disease» (L4)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxNdlRGRUw0aE1tZjFvVWpHNVVEdkVfT1BaZzlmSzl1eWEzejBZdFBFQkR0QlItS3EzdHZDd1ZkTEgyNU9pbHBXMHJqSGFpZ3ZldkYzd1JiRDZra212ekNFM1d2YzhSbDdJUFZlTUlqbkFHUWc1QVJVMEdLeVFUczM4UjZhV2dRakNkdi1pN1VMYllxLW13bGtXcjBnOHRyRTROcWE0?oc=5)
+
+---
 
 ### [Mange med schizofreni dør av hjertesykdom ingen vet de har](https://news.google.com/rss/articles/CBMijgFBVV95cUxNRm0tYllBOUxNeEg3MmtfYWs1VTNxNlRDNkxielpFemxCeURDSy1RRGxlLXExNzVLdHNLVzA0clcyYlI0dGFOWUlxeTBITGJmZ3RkeUxzeF8xdGZUSWtwYjd6SWJlZjlyVFF3WE8wQl9NMkZDeWJkTVFXWEsyaXppV1BLOHV0NWFFdl9DdlVn?oc=5)
 

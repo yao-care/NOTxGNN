@@ -1,16 +1,111 @@
 ---
-layout: id_redirect
-permalink: /news/grazoprevir/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Nyheter om Grazoprevir"
+parent: Helsenyheter
 nav_exclude: true
+description: "Helsenyheter om Grazoprevir. 10 predikerte indikasjoner."
+permalink: /news/grazoprevir/
+last_modified_at: 2026-12-14
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/grazoprevir/">
-<meta http-equiv="refresh" content="0; url=/drugs/grazoprevir/">
-<script>location="/drugs/grazoprevir/"</script>
-<a href="/drugs/grazoprevir/">/drugs/grazoprevir/</a>
-</html>
+
+# Nyheter om Grazoprevir
+
+[← Tilbake til nyhetsoversikten]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Hvilke nyheter finnes om Grazoprevir?">
+<strong>Grazoprevir</strong> har for tiden <strong>2 nyhetssaker</strong> og 10 predikerte indikasjoner.
+</p>
+
+<div class="key-takeaway">
+Denne siden kombinerer de AI-predikerte indikasjonene for Grazoprevir med de siste helsenyhetene. Indikasjoner merket med oransje har vært omtalt i nyhetene nylig.
+</div>
+
+<div class="drug-info-card">
+<strong>Legemiddelinformasjon</strong>
+<ul>
+<li><strong>Evidensnivå</strong>: L5</li>
+<li><strong>Predikerte indikasjoner (10)</strong>:<ul>
+<li>HIV-infeksjon (HIV infectious disease)</li>
+<li>hepatitt B-virusinfeksjon (hepatitis B virus infection)</li>
+<li>hepatitis E virus infection</li>
+<li>hepatitis A virus infection</li>
+<li>hepatitis, viral, animal</li>
+<li>Omsk hemorrhagic fever</li>
+<li>Kyasanur forest disease</li>
+<li>simianimmunsviktvirusinfeksjon (simian immunodeficiency virus infection)</li>
+<li>felint ervervet immunsviktsyndrom (feline acquired immunodeficiency syndrome)</li>
+<li>neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/grazoprevir/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
+</div>
+
+## Relaterte nyheter (2)
+
+### [Positiv HBsAg etter hepatitt B-vaksine: Når skal man teste på nytt? - Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMikgFBVV95cUxON2dUeHNfY25adzFjUUR4SF9lQWg3X1VKbGlSZ1dIZk00XzFSM2pmbTB4ak9vQXQ1WVJGZFA2RmZvRXZ1cl9hOUhkRjRnUi0yV2labmh1Wm9vVVlUeEp2NWV1Nkg0ZmJpbjRWRW4wbXYtdjJoMlI1M0gwSGo2bmcwdkRKR2FyaFFmbHJjaXg3YTltZw?oc=5)
+
+2026-12-11 <span class="news-indication-tag">hepatitt B</span>
+
+<span class="news-basis">Sammenheng: “hepatitt B” → predikert indikasjon «hepatitt B-virusinfeksjon (hepatitis B virus infection)» (L5)</span>
+
+Kilde: [Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMikgFBVV95cUxON2dUeHNfY25adzFjUUR4SF9lQWg3X1VKbGlSZ1dIZk00XzFSM2pmbTB4ak9vQXQ1WVJGZFA2RmZvRXZ1cl9hOUhkRjRnUi0yV2labmh1Wm9vVVlUeEp2NWV1Nkg0ZmJpbjRWRW4wbXYtdjJoMlI1M0gwSGo2bmcwdkRKR2FyaFFmbHJjaXg3YTltZw?oc=5)
+
+---
+
+### [Helsenyhetsoppdatering 9. desember: Advarsel om risikoen for leverkreft hos personer med kronisk hepatitt B.](https://news.google.com/rss/articles/CBMirgFBVV95cUxOSXpJV3h4MUNHc1lVc2pVNW5Hc0dJc1oxdEI5bTdUZnJQNWswbV9fM2E2WllUYVhkNlJWMWtUazZtamk4V3RnYjl5b05sTUo1UlRHU2lXcGVZdVNVSFpHcllzX0xPRnZiLXZvU0dUa2NJZV9DYThROUtVQzlBcXYzdnI2QXJkQ2pURlUyUlV4MktFZHZ0OGtNWHJYdjA5dTNtcUlvRmdqd1IzZ0JvbHc?oc=5)
+
+2026-12-09 <span class="news-indication-tag">hepatitt B</span> <span class="news-indication-tag">kronisk hepatitt B</span>
+
+<span class="news-basis">Sammenheng: “hepatitt B” → predikert indikasjon «hepatitt B-virusinfeksjon (hepatitis B virus infection)» (L5)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxOSXpJV3h4MUNHc1lVc2pVNW5Hc0dJc1oxdEI5bTdUZnJQNWswbV9fM2E2WllUYVhkNlJWMWtUazZtamk4V3RnYjl5b05sTUo1UlRHU2lXcGVZdVNVSFpHcllzX0xPRnZiLXZvU0dUa2NJZV9DYThROUtVQzlBcXYzdnI2QXJkQ2pURlUyUlV4MktFZHZ0OGtNWHJYdjA5dTNtcUlvRmdqd1IzZ0JvbHc?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Ansvarsfraskrivelse</strong>: Nyhetene på denne siden samles inn automatisk og er kun ment som forskningsreferanse; de utgjør ikke medisinsk rådgivning.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

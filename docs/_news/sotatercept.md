@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Sotatercept. 10 predikerte indikasjoner."
 permalink: /news/sotatercept/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-14
 ---
 
 # Nyheter om Sotatercept
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Sotatercept?">
-<strong>Sotatercept</strong> har for tiden <strong>1 nyhetssaker</strong> og 10 predikerte indikasjoner.
+<strong>Sotatercept</strong> har for tiden <strong>2 nyhetssaker</strong> og 10 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Sotatercept med de sis
 <p><a href="{{ '/drugs/sotatercept/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (1)
+## Relaterte nyheter (2)
 
 ### [Diabetisk retinopati rammer yngre mennesker, med risiko for synstap hvis det oppdages sent.](https://news.google.com/rss/articles/CBMiowFBVV95cUxNcW5tZEVMczRhVXV3YURsN3pEQ2RBYXBfcVpGeEpTZ0JGV3FUa2pKUXJoN1pxbHdhQllNbG1yTEItVXlXUTFTOGVVSHFZTEEyWFhhdi1fNlNIWElxYmtBTXBqdHhnbWU0dlAwaGJHbFl6MG4zeVZDNVc1QnJ5U19qT29Lalhyc1laMjFyZV8xb1lPVy1LR2lCcWlFcTFkYUpFV2FR?oc=5)
 
@@ -51,6 +51,16 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Sotatercept med de sis
 <span class="news-basis">Sammenheng: “Diabetisk retinopati” → predikert indikasjon «Diabetisk retinopati (diabetic retinopathy)» (L5)</span>
 
 Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxNcW5tZEVMczRhVXV3YURsN3pEQ2RBYXBfcVpGeEpTZ0JGV3FUa2pKUXJoN1pxbHdhQllNbG1yTEItVXlXUTFTOGVVSHFZTEEyWFhhdi1fNlNIWElxYmtBTXBqdHhnbWU0dlAwaGJHbFl6MG4zeVZDNVc1QnJ5U19qT29Lalhyc1laMjFyZV8xb1lPVy1LR2lCcWlFcTFkYUpFV2FR?oc=5)
+
+---
+
+### [En 15-åring fikk diagnosen høyt blodtrykk under en helsesjekk, og tilstanden hans er kritisk på grunn av hjertesykdom.](https://news.google.com/rss/articles/CBMiowFBVV95cUxNdlRGRUw0aE1tZjFvVWpHNVVEdkVfT1BaZzlmSzl1eWEzejBZdFBFQkR0QlItS3EzdHZDd1ZkTEgyNU9pbHBXMHJqSGFpZ3ZldkYzd1JiRDZra212ekNFM1d2YzhSbDdJUFZlTUlqbkFHUWc1QVJVMEdLeVFUczM4UjZhV2dRakNkdi1pN1VMYllxLW13bGtXcjBnOHRyRTROcWE0?oc=5)
+
+2026-12-09 <span class="news-indication-tag">høyt blodtrykk</span> <span class="news-indication-tag">hjertesykdom</span>
+
+<span class="news-basis">Sammenheng: “høyt blodtrykk” → opprinnelig indikasjon</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxNdlRGRUw0aE1tZjFvVWpHNVVEdkVfT1BaZzlmSzl1eWEzejBZdFBFQkR0QlItS3EzdHZDd1ZkTEgyNU9pbHBXMHJqSGFpZ3ZldkYzd1JiRDZra212ekNFM1d2YzhSbDdJUFZlTUlqbkFHUWc1QVJVMEdLeVFUczM4UjZhV2dRakNkdi1pN1VMYllxLW13bGtXcjBnOHRyRTROcWE0?oc=5)
 
 ---
 

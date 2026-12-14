@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Lenalidomide. 4 predikerte indikasjoner."
 permalink: /news/lenalidomide/
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-14
 ---
 
 # Nyheter om Lenalidomide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-10
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Lenalidomide?">
-<strong>Lenalidomide</strong> har for tiden <strong>18 nyhetssaker</strong> og 4 predikerte indikasjoner.
+<strong>Lenalidomide</strong> har for tiden <strong>20 nyhetssaker</strong> og 4 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,27 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Lenalidomide med de si
 <p><a href="{{ '/drugs/lenalidomide/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (18)
+## Relaterte nyheter (20)
+
+### [Operert for kreft](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ILXZHU1pyWU55aTlLYU95Z0QxNlNYNTJtalgwd0ZOd3lZUWFmVVo4RXdrT0xKZVNtRlRPaVZoRzQ3NURTX1NsNmY0VTBTUHNDb0w1MjNDNVVkTlBJc0owTFFJSm5LR25x?oc=5)
+
+2026-12-13 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Myeloid leukemi (myeloid leukemia)» (L2)</span>
+
+Kilde: [Dagbladet](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ILXZHU1pyWU55aTlLYU95Z0QxNlNYNTJtalgwd0ZOd3lZUWFmVVo4RXdrT0xKZVNtRlRPaVZoRzQ3NURTX1NsNmY0VTBTUHNDb0w1MjNDNVVkTlBJc0owTFFJSm5LR25x?oc=5)
+
+---
+
+### [Å spise store mengder av denne typen kjøtt øker risikoen for å dø av kreft.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd2JITXBCNUVidFprU2ZwcUppVUU0TUxCSzF3WExJakgyMHdKclQ3WUpDdkd4dThna29ZcGhLVFctbk9fWm5GN3BtVk50M0xnS1RkSWdDWm1GZ3JWQjcyak5HaEt3WlpKU3pQMGNyV3B2SHhGUC1lNmJqVlNnNzlfdHlNYWplQ3VUOHZr?oc=5)
+
+2026-12-10 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Myeloid leukemi (myeloid leukemia)» (L2)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd2JITXBCNUVidFprU2ZwcUppVUU0TUxCSzF3WExJakgyMHdKclQ3WUpDdkd4dThna29ZcGhLVFctbk9fWm5GN3BtVk50M0xnS1RkSWdDWm1GZ3JWQjcyak5HaEt3WlpKU3pQMGNyV3B2SHhGUC1lNmJqVlNnNzlfdHlNYWplQ3VUOHZr?oc=5)
+
+---
 
 ### [En 18 år gammel jente hadde en svulst i nærheten av øyet; leger fra to sykehus samarbeidet om operasjonen.](https://news.google.com/rss/articles/CBMingFBVV95cUxPcjRyZGZRdXZwOXNjLWRtazNfSlBfVFYycWxwX2x1Qy1TeEdvZGpZbDlvN1FlLVVJZmVoUlIyU3RtS3JmRW9yQ1dtZ2dqdUp4Rk5ndXRXdWx0anVMYk42RTBjUnlJdG1Gd0U2RU56Mm5CdUpPdUl6bUpvYmY1dEprMTZvMHQzNnd5NWJyalFmbFFFZVliampNZ0U3LVVhQQ?oc=5)
 

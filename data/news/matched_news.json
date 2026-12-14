@@ -1,8 +1,137 @@
 {
-  "last_updated": "2026-12-13T09:36:57.703725+00:00",
-  "total_count": 129,
-  "matched_count": 107,
+  "last_updated": "2026-12-14T01:48:24.181771+00:00",
+  "total_count": 177,
+  "matched_count": 119,
   "news": [
+    {
+      "id": "98b0bf65c17c",
+      "title": "Da beskjeden kom, gikk gardina ned: - Så bestemte jeg meg for å løse kreften som en arbeidsoppgave",
+      "published": "2026-12-13T18:30:53+00:00",
+      "summary": "Da beskjeden kom, gikk gardina ned: - Så bestemte jeg meg for å løse kreften som en arbeidsoppgave&nbsp;&nbsp;Telemarksavisa",
+      "sources": [
+        {
+          "name": "Telemarksavisa",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUGNjeUJsTzAwNFp4M3h0UjJ3TjNGMVdJRUloRlpZY2VKaDY3VzNlX2lueUM2bFVrX2lSdjVRLXF1RTEwQlJrd0l6RnprNFFRbmJTWjF5WHVQY0RyUkdJS0Fid0RUaFc0T0VkVkRfTDVIRHVpNjFra3dPUGJsWGNjVjdJSXNabWQ1X2M3VWxmNEU2M3RxMjB5el8zMlRSY3FzWWp0M2JLYmxoVk9ieUpuaQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "0ef903e575ea",
+      "title": "Vonn operert for hudkreft: –⁠ 2027 må begynne så fort som mulig",
+      "published": "2026-12-13T16:07:51+00:00",
+      "summary": "Vonn operert for hudkreft: –⁠ 2027 må begynne så fort som mulig&nbsp;&nbsp;VG",
+      "sources": [
+        {
+          "name": "VG",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZGtCbWRlNElfSkd3NktENng5M2hXZkFLYlV0N1NLMVJ3TUs2WnZ4Y1g2amRRRlhab2ZZOEt2QmZxZ2VsZDEzR0pmbks1aEVRTm5rSUR3SmgzT2FoeTJ6WV9ocDNTLVZzcjZCTXlBLTdiTmowOER4SlhFclBmb2tucWp1SDQwR2J3NkhIcU9iYw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "3ecacd55c320",
+      "title": "Operert for kreft",
+      "published": "2026-12-13T16:02:51+00:00",
+      "summary": "Operert for kreft&nbsp;&nbsp;Dagbladet",
+      "sources": [
+        {
+          "name": "Dagbladet",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ILXZHU1pyWU55aTlLYU95Z0QxNlNYNTJtalgwd0ZOd3lZUWFmVVo4RXdrT0xKZVNtRlRPaVZoRzQ3NURTX1NsNmY0VTBTUHNDb0w1MjNDNVVkTlBJc0owTFFJSm5LR25x?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kreft"
+        }
+      ]
+    },
+    {
+      "id": "de3cdefc8408",
+      "title": "Danset til siste slutt",
+      "published": "2026-12-13T15:47:02+00:00",
+      "summary": "Danset til siste slutt&nbsp;&nbsp;Seoghør.no",
+      "sources": [
+        {
+          "name": "Seoghør.no",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3R0VhRHhLaG9Da3BCa3F5U2ROUDRsY2twZThVLTFxOVA1X2Rlb01tOHJqeXYydGhpRG5TMXNMd3dwd09wczJCcW13RE1nQnBEM0NuQlpQazVpZHNVV29XQjljcWNFUWRreDN2dA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b9a07dc591af",
+      "title": "Ikke skjedd siden 1960-tallet: – Revolusjonerende behandling av hårtap - KRS - Avisen Kristiansand",
+      "published": "2026-12-13T15:13:14+00:00",
+      "summary": "Ikke skjedd siden 1960-tallet: – Revolusjonerende behandling av hårtap&nbsp;&nbsp;KRS - Avisen Kristiansand",
+      "sources": [
+        {
+          "name": "KRS - Avisen Kristiansand",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTktSd3BRWDNjUG8xOWtBdmFXTUxXclRCNUhxTzA3Z251OGVhOW5ha25jbUNMRFJyRDVYRnF5dkRDUFN4QmNaODA2Z3ZWTFNaR0xzLURKVlBhQ1RHZ0FBbFJ2TUItUUNfeWYwY2xvS19fTTBNSUVYLTV2MnRiQnpCSk5uV3pfbmhyVllaUmlTWmZ5UzNCNUR6SF9GR0tHVHUxVl9R?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hårtap"
+        }
+      ]
+    },
+    {
+      "id": "a3d73a3082bd",
+      "title": "Avslører mystisk spray",
+      "published": "2026-12-13T13:25:03+00:00",
+      "summary": "Avslører mystisk spray&nbsp;&nbsp;Dagbladet",
+      "sources": [
+        {
+          "name": "Dagbladet",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KeDU1SUllUWEyV0V1VHpPeDJBODNxM2JXY3FJUlJXUjRiUm5RQ1dFeVU5VHRDNlFWaENaMGU4Q2VPeG03VDZaQ2o0cnY2aFc3amxaQTVLOURoWk5Fc3VqV1NjV2tLZ2pVTWExZTY4Yw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "4e81e48e0b25",
+      "title": "Implementering av KPI-er på sykehus var det heteste temaet i helsevesenet forrige uke.",
+      "published": "2026-12-13T10:59:05+00:00",
+      "summary": "Implementering av KPI-er på sykehus var det heteste temaet i helsevesenet forrige uke.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQkFzR205QWdLRXRKcGZWQ21IXzc4RXFWdE03dnQxd01GR0U4ME9nTUpCMVVNMHhYWHpCbEUybmhBLVlqQl9yM0xJNnl0ZDkwMlJJcHhJOUNsUjNscXp6dVZMdVJ2dGUyWU9sWHF3cTVWaWo5LXlxMTRFYjJDWWhmQjlzMHR3QVNmSDhIcQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "7236b0613414",
+      "title": "Storhamar hockey, Sport | Da han var i vennens begravelse, slo det ham: «Hva skjer med barna hvis jeg dør?» - Hamar Arbeiderblad",
+      "published": "2026-12-13T10:11:14+00:00",
+      "summary": "Storhamar hockey, Sport | Da han var i vennens begravelse, slo det ham: «Hva skjer med barna hvis jeg dør?»&nbsp;&nbsp;Hamar Arbeiderblad",
+      "sources": [
+        {
+          "name": "Hamar Arbeiderblad",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWTN4WUhsa2swYnQ2WlViMTZab0RYaFpJRVZpUkxtaHNIM09uME5iZGxrTEUzYUhDZXJudDFNZ0c5MWM0ekwzcDczSUtZTnI1YlRETlRTTkNzdVhjemg3a2NrSXBwX0RKU19wYld2dDVObzZXRGpiaktiOXd1NDhETDJjWHJhUFJZd0lEbnA3bUZlcDRfclR1aS1KZFh3T1Q1cEJTSFlXNUp2ZWFRLWJWaw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "18606a55884a",
+      "title": "Da Nang obstetrikk- og barnesykehus utførte medisinske undersøkelser, donerte medisinsk utstyr og delte ut 500 gavepakker i Dong Giang kommune.",
+      "published": "2026-12-13T09:28:55+00:00",
+      "summary": "Da Nang obstetrikk- og barnesykehus utførte medisinske undersøkelser, donerte medisinsk utstyr og delte ut 500 gavepakker i Dong Giang kommune.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNXpCR3kwNXdZeUVWQnFXRE5kUnZnT013S1VxTlgyQU15TXBSME9LNW9GbXgxLUpZTXMtVTVzZmNFMmstd3NybXhnOElRenEyeEZHZjZ4dVdSZDhPUkJkYzBsWXc0cnVuLU5TbEFqSG1ua2VwNFdkbTMxcUlEaTBjRl9UUVdQQU5IZllNU01HZ3JBVDEySG9Kb1RETjhpeko3ejFXZTI4ME45bDBtX1JFcm00R0JjWUtPU0E?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
     {
       "id": "b9e877ac24bd",
       "title": "AstraZeneca nær gigantoppkjøp",
@@ -12,6 +141,903 @@
         {
           "name": "Finansavisen",
           "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSGI4R1pndjAzUWEyV1E1cWh6aTI5c1BfMFhPcDQ5YkpiZDZOdW52OERhZWFkNjJvRVdJcTBFVUZldjdSYncyNFZoS3BEaTVzMzVPc3c1aDZJZm1IZ3E1ZHVrRUZ3TmRadzNfRFFHa2xfdFBwbzBmNDd5QXFzYnZrUXNQLUl5NmFyaVlv?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "3c6f2c8add51",
+      "title": "Da Pia ble dårlig, trodde hun kreften var tilbake",
+      "published": "2026-12-13T06:00:00+00:00",
+      "summary": "Da Pia ble dårlig, trodde hun kreften var tilbake&nbsp;&nbsp;kk.no",
+      "sources": [
+        {
+          "name": "kk.no",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNT2NwMnlGMUI0NEJSWjd6SWR1X0RaZ3U2b2Eta2twYS0yNlg5MVdTTENMUXhSUWl5M1JIaURHNFZXVEhqQlV4bjV5OHp0S01FbExkTzdOMmpOYWp6b1djd0drS29TZl9NeEt1c05EUGFyRDc2SDl2SUxVdDR2S0FrV0V1X3VZak15eVEw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "28c0d997d888",
+      "title": "De med lav inntekt overlever i mindre grad sykdom, viser studie: – En dobbel urettferdighet",
+      "published": "2026-12-13T05:00:00+00:00",
+      "summary": "De med lav inntekt overlever i mindre grad sykdom, viser studie: – En dobbel urettferdighet&nbsp;&nbsp;Dagsavisen",
+      "sources": [
+        {
+          "name": "Dagsavisen",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcWRDVklzQzZmSG9Kci1ZeHFhOTZoWGwtNm4wcGFvM2R3b0prMlgyN2hTdHZtUmV3S1FQLXlLWFhOUVZmWXFTSnBMdEtrT3Z2b0ptaGtxbGE4YmVDUmZiNF9uQlFIXzFYRUh4Y195Z3A2cnhVcW5mdVd5dG1JR0pmWWo3NWZENFp5ZXBhVGEtcV8zUDVhbFdiTzhVWm9TeHo4S0t6SS13a0lYdjlsaVlQWmtPOGk2dTMwZ3lOVUxPQkhPUlF1TEk1dVNB?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b1ef40c38984",
+      "title": "Over 500 helsepersonell deltok på den internasjonale vitenskapelige konferansen «Oppdateringer om gastroenterologi og hepatologi i 2026» i Gia Lai.",
+      "published": "2026-12-13T03:49:25+00:00",
+      "summary": "Over 500 helsepersonell deltok på den internasjonale vitenskapelige konferansen «Oppdateringer om gastroenterologi og hepatologi i 2026» i Gia Lai.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaXFWR1ZNT25NRUExNTNnN0xoZzlVNnhydmJmTkd4Y3NqN1pjd256SldKcHRqemk4Y3l4SVdZNWdzM2VjN0EwUUg1TV80Nmh1bkJZRVF1OXQ4Sjl4ZXJzZ2RGSzY3by00ZGtBYThCVWVSYU5WQWNNTzVOZGlMRWdodXlrMTgzaUFoWVJHTmpKTkNuYmg0anpmc1RwWWxrOGlqUTlzdEJOYjNmT0tPUnpDdUZlTVFCenB0WkpaQTYxdGhIeldRaGdQOA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "3506d2058895",
+      "title": "En 63 år gammel kvinne er i kritisk tilstand på grunn av respirasjonssvikt etter å ha vært i kontakt med barnebarnet sitt som hadde influensa A.",
+      "published": "2026-12-13T02:04:41+00:00",
+      "summary": "En 63 år gammel kvinne er i kritisk tilstand på grunn av respirasjonssvikt etter å ha vært i kontakt med barnebarnet sitt som hadde influensa A.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcFRvVjYzUFVsUF9TSHhqcEhfU2dfeUlHVE96Z0JqSHJoUFdLMnpUMEVrTXBKSlZJM0FZa0ZoUWhpbllQWlpqVjBuR0UzRkVTSmh5cGpQRWFoaDN6eHZNUXNzOTdsNmc2Q3N1dWxHQlo4QUdtVDJuNms0bGJWTld4cHo4ZXB4a1JieUFjSXhnSlNWclFITWVxckJnaUdRLWM?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "6339494440d8",
+      "title": "Kygo hyller kjæresten",
+      "published": "2026-12-12T22:27:46+00:00",
+      "summary": "Kygo hyller kjæresten&nbsp;&nbsp;Dagbladet",
+      "sources": [
+        {
+          "name": "Dagbladet",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBFdHNMODZ3WktPdUtkemRKMldkWVRmbV81cDI1NHZ6TmFIalduaVpocDRRa3ppY1h2dnBYbS1ROVc0UWxONDN4M3U1Q1ZzTzdfMEY0Z1ZmeVl3N3V1R0E0cGtYUl9pZVZx?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "89f841ffd0f2",
+      "title": "- Hatt behov for å trekke meg tilbake",
+      "published": "2026-12-12T22:20:38+00:00",
+      "summary": "- Hatt behov for å trekke meg tilbake&nbsp;&nbsp;Dagbladet",
+      "sources": [
+        {
+          "name": "Dagbladet",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdTZZQ21JZ19VQnNuVDBaLVM2WEo1dzdPdDFuRXlkU2ZUYjhvU0R0MWxxREZyVXhBYTJCOHBrdUhYZ0R3NjE2czhtNHFNUXRvcERCX2dTZnBMYWg5TWxEamlvT0xCeXFvdjhWem85UnQ5Mk1aSTRnN0dLd3dCUWQ4UTJn?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "41d5e1012b64",
+      "title": "«Skal vi danse»-finalen 2026: Dette legger dommerne vekt på",
+      "published": "2026-12-12T20:57:01+00:00",
+      "summary": "«Skal vi danse»-finalen 2026: Dette legger dommerne vekt på&nbsp;&nbsp;Dagbladet",
+      "sources": [
+        {
+          "name": "Dagbladet",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5jeVlzdl9LVGRqdjRiOTllLWN1cWxyMllUdmpicE9aTHIwVWw5MjZOUnlBRFBveFdXRkUyaEpIWktzaXJnSmVNYVh5U05zSHhaTlk0eVJZcVp0LU9vUTN6RVdLcVgycFVzblV0V2xsTFFBcnFVYjAyWA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "dd36dd65ea2e",
+      "title": "Sjokkuttalelse fra kongressmedlem: - Gå og dø",
+      "published": "2026-12-12T17:22:10+00:00",
+      "summary": "Sjokkuttalelse fra kongressmedlem: - Gå og dø&nbsp;&nbsp;Dagbladet",
+      "sources": [
+        {
+          "name": "Dagbladet",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNE5VU0M1SlFVam5zQjJvakcyejh5SnBGZE13T0N2Zks1bjZNcVl5c1U2VnJHbHVyUzBUSklWazVpZXh3UHpEczZfSnRvR0J3OE9tSkM2Y29kaE5rc2JJMUNLRHRSdm1lalpYaHlNdVBocHF3YktyNWdUYXlkQVRIVVlWaVhobXNoU2c?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b8b27ce763ea",
+      "title": "(+) Pasienter opplevde remisjon ved behandlingsstopp: – Veldig interessant - Dagens Medisin",
+      "published": "2026-12-12T15:00:00+00:00",
+      "summary": "(+) Pasienter opplevde remisjon ved behandlingsstopp: – Veldig interessant&nbsp;&nbsp;Dagens Medisin",
+      "sources": [
+        {
+          "name": "Dagens Medisin",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOLWdRUWNFOWtHdUUyRU91MXRCSC16c0ZRdFRyN3hCSnpaT2lnMGxTRlhoN3VvOWJfTUpNd1hLSWFlS3VrMko3ZE5BYk4tdmN5OUlFSG9rajBwQVA0V2hjV0Fnc1V6UDZUdkQ0eU5GR0NGNHN1WGZBWHZ2QXk3cnpNQjgwSWczQTdEZk1sVFBGMHVkcGxyeVg3TlZQdDN1NXBnRXc5VVFXVElvZ3J5OUYzQlZRZW1qc1hEZllaR2tIVHNjV3kx?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "324509e16f99",
+      "title": "Frøken Thailand barberer hodet etter fire runder med cellegiftbehandling.",
+      "published": "2026-12-12T12:09:18+00:00",
+      "summary": "Frøken Thailand barberer hodet etter fire runder med cellegiftbehandling.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ocVlMSF9QdGNhRWN1ZHlCbHZoU1ljck9FbmxKcU9nUU5KWmJuSXJJSzNxbHczdDlWXzRGNjZlWEZzZU9qUTdoR1NQX3ROWDF4SFVBUmRKS19tM19udHhWYUp1UmJKeXR6U2xkYjM4dUlKZndfNl9YTUhSZlFvUQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "f56377fd50fa",
+      "title": "Samarbeider for å ta vare på kvinners helse i den østlige regionen av Lam Dong-provinsen.",
+      "published": "2026-12-12T09:19:51+00:00",
+      "summary": "Samarbeider for å ta vare på kvinners helse i den østlige regionen av Lam Dong-provinsen.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVWdrblNPdV8zM3BoMTlzSXRrM0F1R1Jrb0ZtaHVFZkJySHUzSGdPOGdHcEJ4RVY3c2NwOVcybnNWR0EyZlV0LXFJN2lSbkc4OVlKdXpRVjRxTXQydEQ1NFl2Z1ZyNVBCY0tKdVlTQ2ttRjBXNnVIYUJuai1uR0g4aWNtNzlfQl9kMzN3eWFaSWtIcjl6VHc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "853a3980ff0e",
+      "title": "Forskning på sammenhengen mellom vaksinasjon mot helvetesild og kardiovaskulær helse.",
+      "published": "2026-12-12T07:10:07+00:00",
+      "summary": "Forskning på sammenhengen mellom vaksinasjon mot helvetesild og kardiovaskulær helse.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQb1lXVHJwTWkxNnRzei1MQV9wRVh6MVRjLXl6WG9fOVM3dlNtdmRJYzVUNThzMTUwUEhsWjBzQVFybllxa2xQN2xiV2p4bm5NVjRVTy1GN09sYkg2a0lCSXRmUzZSSDNWRzdta21Bb2pRamFrRTJ2aFRydGFKT2VPWEZZNXYtb1g0NkExZVlpUTBiZXJa?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "cc4deb5c7dcc",
+      "title": "Tykktarmskreft: Ikke vent til du har symptomer med å bli sjekket.",
+      "published": "2026-12-12T06:50:00+00:00",
+      "summary": "Tykktarmskreft: Ikke vent til du har symptomer med å bli sjekket.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOX1FHanJncm9FQkV6NVNBMFBkT2hkNWJ5TXpoaWNRYVh0OTE4WWwtUDhxSlBpYVhyTVJWMzBGdzF6WFM5WFJ4Mm5fQU5SZEdSVF9xaldublMtM2dickhucVN2czRVTFBmMVlyanJ6MVpZMUJlVjAtVG0tTjNLYlFLQTVXYnZfMFlCMlc3Uw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "90da27a212ec",
+      "title": "MS-rammede må sjekke dette",
+      "published": "2026-12-11T23:34:42+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Dagbladet",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5vUGlQLUloWi1sdVJBSlh2Vk5HdXlPcTliaVgzVUxDeDFDcjNFWVZyN1NucENGWC1KNFB0UlFPU21KaVlud19RbkRaWlRNYkxoNUJZSmhYYnZtR3VSRmFRWEhPMVU4UXQ3NXlRcE1CZUhKTGs?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "536bd2eab83e",
+      "title": "Ninh Thuan General Hospital arrangerte et vitenskapelig seminar om hjerte- og karsykdommer, nyresykdommer og metabolske sykdommer.",
+      "published": "2026-12-11T19:40:03+00:00",
+      "summary": "Ninh Thuan General Hospital arrangerte et vitenskapelig seminar om hjerte- og karsykdommer, nyresykdommer og metabolske sykdommer.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNT0JKZnczYlRxZ0VtUXJQb25lNHc0emR1UTlSeUZxM2c5TGNaM2s5UXZBbVJMbGpmdEVfRUhCNlExdDhaRDFQOE41UWI1VDZodE9zdGtieENOb3hPUjlrQ0h3bGVNNFZLWHRjN1lBbEw0WWVvM0hwVHA5bTkyTWNVclQ0bDVBWnZWdnlFSjlsV0FBam1BdFhlb0pGa1Z2Y0dyX2gxdmp4ZUxqZm1wcnVfcDROMkJwWjA?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "vascular disease",
+          "keyword": "karsykdommer"
+        }
+      ]
+    },
+    {
+      "id": "bbaa605cb0ff",
+      "title": "Ut mot dansk media: - Det er typisk dem",
+      "published": "2026-12-11T16:08:37+00:00",
+      "summary": "Ut mot dansk media: - Det er typisk dem&nbsp;&nbsp;Dagbladet",
+      "sources": [
+        {
+          "name": "Dagbladet",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbTI3WjZiVzF0V3M5RkE1d094Z0o1alZHQkVFR3dhVzBSajVLdC1RZXlXOC1ROWlrVENaU3B0enRfUG80RmNtMEdfSmlxSm9yV2hoLUEyWndxbEJUV3pLMlp2Ql9nSDRxTWdEZV9YaXFyRDB6YU9ZemtGLXJOd1Z3VHNn?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "901a716e74c5",
+      "title": "Fint støvteppe i Hanoi: Advarsel fra et ledende dermatologisk sykehus.",
+      "published": "2026-12-11T16:00:27+00:00",
+      "summary": "Fint støvteppe i Hanoi: Advarsel fra et ledende dermatologisk sykehus.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVTdNVjE4RDVhMU5aTkV0RTdxcks5N2NTTzVqa0tYYllDdXpUWlU4N1Q0OEpRWWxjYnd6NW54NmJoalNNdl9nbEE0OVVXYlVFWmxPdE9xTjVhYXVhNGU1RTQtR1owS1pFNzZVNENIdHI4MGxCc1NudmQ3N1VWcUxzOUJkeXJCSFV1VjBYbVVXd3RoZw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "372a1f34a9f8",
+      "title": "Positiv HBsAg etter hepatitt B-vaksine: Når skal man teste på nytt? - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-11T15:35:59+00:00",
+      "summary": "Positiv HBsAg etter hepatitt B-vaksine: Når skal man teste på nytt?&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxON2dUeHNfY25adzFjUUR4SF9lQWg3X1VKbGlSZ1dIZk00XzFSM2pmbTB4ak9vQXQ1WVJGZFA2RmZvRXZ1cl9hOUhkRjRnUi0yV2labmh1Wm9vVVlUeEp2NWV1Nkg0ZmJpbjRWRW4wbXYtdjJoMlI1M0gwSGo2bmcwdkRKR2FyaFFmbHJjaXg3YTltZw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis b virus infection",
+          "keyword": "hepatitt B"
+        }
+      ]
+    },
+    {
+      "id": "c9beb8188ac4",
+      "title": "Vekker sterke reaksjoner: - Kvalmt!",
+      "published": "2026-12-11T14:57:02+00:00",
+      "summary": "Vekker sterke reaksjoner: - Kvalmt!&nbsp;&nbsp;Dagbladet",
+      "sources": [
+        {
+          "name": "Dagbladet",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE01UWFHS2lJV2RWNnVTeGk1V0Q2ZnhJMHlOS3FZeGNPZjFIdGNwTkpuNk9ESUYxSmdrWGJ3VFR5R2xHSGhWbzdjY0RpcmRMaC00eENKMWRybmlxSUg1aFZqX3ZYNVlxODFRNjFaUzl2WVI0ODVOZng1cUUtVQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "d9576502c04c",
+      "title": "Suy hô hấp cấp sau 2 ngày mắc cúm A",
+      "published": "2026-12-11T08:00:00+00:00",
+      "summary": "Suy hô hấp cấp sau 2 ngày mắc cúm A&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9PMnRvblctQzFNa3hhWmQtYXNDX3UtSjNoMEpQTWl3YkkyRUdaMExGQkV4TFZkMV9ZV1hxd1Bqd19WdG5HTjA0V2ZUUmFRdmFtZWpfTUpxYmJQTjZUYUVyVDJ3QW4wMVc4U2FHanln?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "e09ce50a6387",
+      "title": "Galens vaskulære misdannelse: 17 måneder gammel baby gjennomgår spesiell intervensjon.",
+      "published": "2026-12-11T08:00:00+00:00",
+      "summary": "Galens vaskulære misdannelse: 17 måneder gammel baby gjennomgår spesiell intervensjon.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUTdFOThoS1ZtSWc4YnFOYnBOOFdmLW5MT2E2eFR3Znd5YXJBUUd0WGFpRW9GdXFHX0xXMVBuZW50SWJJMkdkOVVfalZFb3BjT1ZJd3VkbThHMUhjQzBmZ0tVdVF2cS1JRDh4Y3JjQmc4WngxeWE2bEhneGdReUxBTXhTWVBNYk54by1mekt3b3hYS1lnRGpFbXVJRnZTZXc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "4db917caaed8",
+      "title": "Er all ultraprosessert mat dårlig for tarmen? Tarmlegen advarer mot å se seg blind på én ting. - Bergens Tidende",
+      "published": "2026-12-11T05:30:06+00:00",
+      "summary": "Er all ultraprosessert mat dårlig for tarmen? Tarmlegen advarer mot å se seg blind på én ting.&nbsp;&nbsp;Bergens Tidende",
+      "sources": [
+        {
+          "name": "Bergens Tidende",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQblJPU1ZKN0dFY2lkNE9CM1F6bjhwMXlCNVNZSWtNbkVOSDNBS1pIeHpVMDFQeEgybHNNdjhKc1NiNXJ5R1pxRDM2QWVfYmFKNjNqTy1vemdWVnVvaEJYMGxzTF9GM0wzUkZ3UGhEQ3FveG5oUl82dDRhT2FEeGdMajZZTmxBR29hckV0clVPb2JKdnA4SWU1YWo2dFVSTTN6dXFtT3QxdHptQWw5TzB3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "4d8ed504f493",
+      "title": "Ikke skjedd siden 1960-tallet: – Revolusjonerende behandling av hårtap",
+      "published": "2026-12-11T04:39:46+00:00",
+      "summary": "Ikke skjedd siden 1960-tallet: – Revolusjonerende behandling av hårtap&nbsp;&nbsp;Nettavisen",
+      "sources": [
+        {
+          "name": "Nettavisen",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLWZmZ2QyX2F0dmJpbE13OGplV1FFTHpvMEJxQ3VadG5mMlFlR21uZzU3LXFuVzVONExvbWRTbkVCcU1XSG43RHV3VGZuZXgzSzFBYlpMb0o5NFFFWVVmXzVqMmZYanIwNW9FZmFBRWhNbFFaZFRvU3paaDBLUklpZkdFZnYyaWVwVGFVQ0ZFQnVodWRXNXRNZjIzNUlfSndUNThZMFNEdTRkQk1xRy1Pb2xnaw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hårtap"
+        }
+      ]
+    },
+    {
+      "id": "3f0ea11e15fb",
+      "title": "(+) – Et detektivarbeid å finne ut hvilke legemidler en pasient faktisk bruker - Dagens Medisin",
+      "published": "2026-12-11T02:55:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Dagens Medisin",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPYjVIVzU1WXMxWlBiMkhQQzFhU3MxZnRweFd6VXBLSmNZNEFraDNiaGZYZUZiN25XNmgxNVA1X2lUYy1JR25pTnNKdklublpUNFBYdHBkYWFuLVQ4enh1bnNOUmlxbmV2Z1pKajJLcTAtWlJpTkJBbDJGVlZXRzJKeUs4eUIyVnI3NWF6NnlDZVA1Nnh2Sm1yelNzQmNaSFM2dmZxWFFwRkVaN1k4YUotc3F5M0l6clJEYjMwbzNDMjZoa3NkZ1VSMHVGVG9nalJYN2JzTER4XzQ0UQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "744156fba8bb",
+      "title": "Artist Don McLean er død",
+      "published": "2026-12-10T21:34:06+00:00",
+      "summary": "Artist Don McLean er død&nbsp;&nbsp;Nettavisen",
+      "sources": [
+        {
+          "name": "Nettavisen",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1qT3ZHVHBpb2RvRFRxZFNHNGp1cFcyd3FPdTZpTkYtNU5lNFQ2NWV6Tnp0NmFaOVJyZHVFR09QM1Fxa1FDQW1QWHo5N1hORTlfYk43V3lzWjVaQU9IeWV3allZdU9adjlUTkRCQ3pwd3pjUUx3RXQ1NnViZkFCdw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "00f3b1ffe2ae",
+      "title": "Håndballdrama: Her griper vakta inn",
+      "published": "2026-12-10T20:21:21+00:00",
+      "summary": "Håndballdrama: Her griper vakta inn&nbsp;&nbsp;Dagbladet",
+      "sources": [
+        {
+          "name": "Dagbladet",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1GVFRGdjlXNjM1ajA4c3VoVFY5bWx1eHUtNFZkQ3lTLVNNd3hZYmFUQ2s1ck9RdEM3dHUwN3Fqcm1MWVhhcDR6UGsybi1oY0ZoUktxeWlYVmJhaVBHeWdNWHk2ZzdlUGduVElrdVJuMG4xVE9Kd21wMEIyeXAyNk0?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "42efdee87986",
+      "title": "Knekker sammen i julekalenderen",
+      "published": "2026-12-10T19:20:00+00:00",
+      "summary": "Knekker sammen i julekalenderen&nbsp;&nbsp;Dagbladet",
+      "sources": [
+        {
+          "name": "Dagbladet",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9BZEU1ZVp3eDlUdUxKNTM4MldJVV8wbTZTeWxMZEVpXzBUQ1RCZ0U3NkFYSFYwX1JCRE1iT1JOM1RPcXBTeUwzTkMxQ1Frbi1NOU5sX0JaR09ZcHh4WkhsTkpra2N2RmgtcU1HS3VMb2tLTE5ab2pqZHlKaw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "8efb5a581db3",
+      "title": "Å spise store mengder av denne typen kjøtt øker risikoen for å dø av kreft.",
+      "published": "2026-12-10T17:14:12+00:00",
+      "summary": "Å spise store mengder av denne typen kjøtt øker risikoen for å dø av kreft.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd2JITXBCNUVidFprU2ZwcUppVUU0TUxCSzF3WExJakgyMHdKclQ3WUpDdkd4dThna29ZcGhLVFctbk9fWm5GN3BtVk50M0xnS1RkSWdDWm1GZ3JWQjcyak5HaEt3WlpKU3pQMGNyV3B2SHhGUC1lNmJqVlNnNzlfdHlNYWplQ3VUOHZr?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kreft"
+        }
+      ]
+    },
+    {
+      "id": "1bb13d6e597d",
+      "title": "Layer Health utvider registerarbeidet ved Penn Medicine med hjelp av KI",
+      "published": "2026-12-10T13:45:04+00:00",
+      "summary": "Layer Health utvider registerarbeidet ved Penn Medicine med hjelp av KI&nbsp;&nbsp;Unite.AI",
+      "sources": [
+        {
+          "name": "Unite.AI",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTXRjRXRPdk9JNW5CbkVpNFdHRjhkel9DTFR4SWRobjlyNUJKYmlyemN6OFBTeWsyeE80d3lHT3p0aXRIbzVmRHA0UHN6S2tvZkNKVEFKYXA3VXNTS2p6aXZxNTRZbS16emNWVERBR0poQTF1Z0g2WERXZ2tkNURsQUZ4TUx3cnM4aHJmZjh2TXBiT1NC?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "6e45359dabcc",
+      "title": "Medisinfritt grep fjerner hjerteflimmer",
+      "published": "2026-12-10T13:26:29+00:00",
+      "summary": "Medisinfritt grep fjerner hjerteflimmer&nbsp;&nbsp;Dagbladet",
+      "sources": [
+        {
+          "name": "Dagbladet",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOFBySXFYMGZiSTROUGZLdDJCamVGU3U1akRlY00zRmlMYUFROFdBWVBfTjczcV9ZMnFLSlhLZDZ1V0h3SldLeWxiZjRVT2tEN21DMmNuQ3Rua19HcE1wa3V3d2QzTGJncFFBYjJ2SHZGR3FBOTVfendRRDVqaXROSFFMalY?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "9fc49db3fe47",
+      "title": "Kjæresten ga drahjelp",
+      "published": "2026-12-10T13:15:45+00:00",
+      "summary": "Kjæresten ga drahjelp&nbsp;&nbsp;ht.no",
+      "sources": [
+        {
+          "name": "ht.no",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5DT09neklya3JvVXJYQThsY0tGcVZUTFY4R0xCREJJYl85MklZSG5SWE9aRDlPWDR3dGtZamFLZF9RQUhUTnRhN3puMHBuYk5YOGhELUl5Y080WnZTc3UtdUpXcWlVdw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "7be250cd1fd4",
+      "title": "Periodontitt og koronarsykdom",
+      "published": "2026-12-10T09:08:15+00:00",
+      "summary": "Periodontitt og koronarsykdom&nbsp;&nbsp;NHI.no",
+      "sources": [
+        {
+          "name": "NHI.no",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNnd2ck1SYUQ5dE5DNW95OFUwZDJ5NXdnUnh6cTAzTEJONlFXM01XUUZPMnlIRVNVVDlYSTRkd3pXN1dwbzFnOXp1ZjFBWElDQzFLUnBPRUxYV0pxU3FQazl4bWVlYzdIR2lDeDRrd0psMUd0NUJ1OGl3UVpNVm5DaWJjbmhEZw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "coronary artery disease",
+          "keyword": "koronarsykdom"
+        }
+      ]
+    },
+    {
+      "id": "6fa0b5a8b50f",
+      "title": "Dronning Sonja er sykmeldt",
+      "published": "2026-12-10T08:37:55+00:00",
+      "summary": "Dronning Sonja er sykmeldt&nbsp;&nbsp;Sosialnytt.com",
+      "sources": [
+        {
+          "name": "Sosialnytt.com",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA1cGZ4LUJqS0NIbENkUzdEbS1ZYnlKaGo5dU9MSGw0Q09VVzEyTjlXRktKMndKSXE1VHpGVWx5eElOQlEzeUF6YmFIQlVKMmowalZnS2UwTW1YTUpxcXRR?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b807366f15ac",
+      "title": "Hepatitt B: Å stoppe medisinering på egenhånd når du ser gode resultater risikerer å forverre sykdommen.",
+      "published": "2026-12-10T08:00:00+00:00",
+      "summary": "Hepatitt B: Å stoppe medisinering på egenhånd når du ser gode resultater risikerer å forverre sykdommen.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcHdyaWx6OWdfSWZUU1dEOXliS002UWY2VzU3NVJEX29PODlGbERMUF9mZk0zSWhZYUlqTTJNdW4yNTFIaENPb1dRUmsyWmJHZ3FoRUJUUmNSaVU3QmVWZDd4SEQzTkxLTzlnNnZDd0xsMTZuelhwOVVLNHpQWThyNzlyRl9NcFZzQzdKekw1by1RR0gxZGFwbkZR?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "0cb2deaef54e",
+      "title": "Gia Lai: Over 100 leger får avansert opplæring for å forbedre sine ferdigheter innen behandling av hjerte- og karsykdommer.",
+      "published": "2026-12-10T07:41:28+00:00",
+      "summary": "Gia Lai: Over 100 leger får avansert opplæring for å forbedre sine ferdigheter innen behandling av hjerte- og karsykdommer.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNd3VVelNnc09lWU9sR1ZvS0xYUU9hcVZxX0E0bkhDNFF2WjNMYVRrZ0YwaWdwa1hZSE5fSVR5dVdGaFU1amJ4SThsSl9wMnRieXlJUVZ3algwV080SEFmcjVfdElIVUQ0eHlOZE5BVTBYWXk1ZlpTY1VyMUtDbDhOc01fOUtjb2JKSGc4R1kwN3lxTnNPSUk2R2pvRVhWaWM?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "vascular disease",
+          "keyword": "karsykdommer"
+        }
+      ]
+    },
+    {
+      "id": "fb714b07b483",
+      "title": "To 42 år gamle menn fikk hjerteinfarkt på rad: Et varseltegn på hjerte- og karsykdommer hos unge mennesker.",
+      "published": "2026-12-10T07:01:39+00:00",
+      "summary": "To 42 år gamle menn fikk hjerteinfarkt på rad: Et varseltegn på hjerte- og karsykdommer hos unge mennesker.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNzZxRjBCLVBjS1RBbG1OTGx5RWNWVlFTNDBpaUlRLV9jcHl1NWlneWpqYnotLXFIU1FMWXlkMDZmOXI1cFlCRVk2ZEg0RUhrblNKUVJoV1JpSEUta29Fdng1U1h5ejVFaS1QbUsyWjNPUHp1UGhRMGg4M1JFVDNZam5ZS3dUSTlMUlc1dWtTV0trWkIyYWJwNnU3eHdoR1ZGS2JyYTZPQnpta0hpZlQ0NFJR?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "vascular disease",
+          "keyword": "karsykdommer"
+        }
+      ]
+    },
+    {
+      "id": "067af2af96a1",
+      "title": "Forbedre kvaliteten på nyansatte, med utgangspunkt i helsesjekkprosessen.",
+      "published": "2026-12-10T04:40:09+00:00",
+      "summary": "Forbedre kvaliteten på nyansatte, med utgangspunkt i helsesjekkprosessen.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYUpOYnVtNWFXT0I1REFmU2U0UWJvc2tQM3QtZ3Q0cWpTaW9lTzFTMGR5THFjeGo1YjhFTnQ2T2hEYmRvcHlmODdSclJkOWlCWDJxNlF6dmFfOU94QlRJVlQtaGp6Z09ZRjREQVdwS09vdXNtc21wajJLQ3A3TEdZOTMxYXIyNjlOaVE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b8fda969c7b5",
+      "title": "«Manglende sykehjemsplasser har store ringvirkninger»",
+      "published": "2026-12-09T21:17:23+00:00",
+      "summary": "«Manglende sykehjemsplasser har store ringvirkninger»&nbsp;&nbsp;vol.no",
+      "sources": [
+        {
+          "name": "vol.no",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNXJEbVB0SVdjWTJNRk04Y1AxSEN5QkVDQ0FwbzN1bU1wakU0cXcyanZPdlFEWEtQblZFZzkxaXduYmYwckFoYjg3bzRGNXViT0Q2YWx5VVdyckR6eWhyZ3ZWZlVkcXRRNUFSdnJpOG1oZFhsRnZLeEdISlpFOXYwQTRLM2QyZTZRYWFTS3o5c0ZKdw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "cce652004352",
+      "title": "Thor-Erik Eide merket at noe var galt. Denne treningen ga betydelig mindre atrieflimmer i ny norsk studie.",
+      "published": "2026-12-09T19:47:39+00:00",
+      "summary": "Thor-Erik Eide merket at noe var galt. Denne treningen ga betydelig mindre atrieflimmer i ny norsk studie.&nbsp;&nbsp;Aftenposten",
+      "sources": [
+        {
+          "name": "Aftenposten",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMlpxWVlxUExybFNUZlNrTVIwM0pJZ0Q4TWttbl96bnc1UlZDUVhqNDZ3cUpUSXN6aWd6YkR6NmdkUXN6cnEzVUVveXVfWXlObzlPbkUzOGZHSmNOUlY2ZjFjelNjVlFDb2ppSGtiN0dVVW9LSVAwOVJBTW1qUDcwbU1tdWpaaDZKUFE4S1Z3dGVkamZIRDJia3gydTdKRFRPMTE0UEJSV2VScWY3SUtaY2FWX29vbkZjRmRONlZaOEQyNHExekVMMGhVeGtDVzdpN1E?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "9f413b08da02",
+      "title": "For en med hjertesvikt og lungesykdom kan et busstopp for lite bety mye - Drammens Tidende",
+      "published": "2026-12-09T08:05:49+00:00",
+      "summary": "For en med hjertesvikt og lungesykdom kan et busstopp for lite bety mye&nbsp;&nbsp;Drammens Tidende",
+      "sources": [
+        {
+          "name": "Drammens Tidende",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaDdvMm40UGFuUnVWbC1YNWlCeGVfZ0F2RWo1eXplS0hiQ0dmekpHbTF3eW5mQ1g5V2FsWEJ3WjV2WU1qX25PSG1vb2c5cTc4Ri02Z1pqTTNTRlRXcGRpbEgwemp1SXhPRGpPZmgtbEtZUnQ0Qm1EVmE0UVRhX0hVNjAyUEZVVDZyam95X3pwMVlJTURRSEpzeHg5RkVCUWd3cUd0c3R3?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "hjertesvikt"
+        }
+      ]
+    },
+    {
+      "id": "d4df6e00d315",
+      "title": "Tegneserielegenden Frank Miller er gått bort, 69 år gammel.",
+      "published": "2026-12-09T08:00:00+00:00",
+      "summary": "Tegneserielegenden Frank Miller er gått bort, 69 år gammel.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYkVJX3UtVFRDaUt5TmpMaFFEYlM4VHhSc0pleDhmR2tIRFBoVEtGQXBoRXVyeDBWX0lUUExaV0tQMHZjQzRtWEV4UWp6NEtkRm80b1JBRUozaDVxNFN6SVhFS1ZURzdzbnFJU0FmV3dFN3JhUGxlcTlLMzBDRkRMYkJPNTBpRE80?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "115ffda8d11e",
+      "title": "Anvendelse av intravaskulær ultralyd integrert med kunstig intelligens.",
+      "published": "2026-12-09T08:00:00+00:00",
+      "summary": "Anvendelse av intravaskulær ultralyd integrert med kunstig intelligens.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUk9SOHZFMF9zbFE2SThiVUp1d1lxRHdBaEt5RXMwak54SExTZTRnR05WcVk2ZUJGTHhQeC1LNjhOanl6eHpValozaEZWYTd1T3NzY1hWaXIyYUd3WTRFZDI0M1hNMDF2N1hpdVd4Qm4yemRRWUQ5a0F0QURUWWYxTkQtUDlLMHdZMDh2eg?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "e2a1b67a5a9a",
+      "title": "Kontroll av risikofaktorer – nøkkelen til å redusere sykdomsbyrden.",
+      "published": "2026-12-09T08:00:00+00:00",
+      "summary": "Kontroll av risikofaktorer – nøkkelen til å redusere sykdomsbyrden.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcXBZdnJjdFFJcWhKNTBTSHZFM1NKTFp2emM2OU5oc2xlcVVFXzdrSU12bEhIZzBaZ3ltejJXTGxiUUxId1RmaUlaTDZPM3dRazh6SkZNMmdmNDBoaUVhR1RmUXZsUG4telFab3d3TTZVTTd3M2N3SWRMOEdLQnZvYkZqUEhJSERpUnpJYw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "3e16c240cc70",
+      "title": "Helsenyhetsoppdatering 9. desember: Advarsel om risikoen for leverkreft hos personer med kronisk hepatitt B.",
+      "published": "2026-12-09T08:00:00+00:00",
+      "summary": "Helsenyhetsoppdatering 9. desember: Advarsel om risikoen for leverkreft hos personer med kronisk hepatitt B.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSXpJV3h4MUNHc1lVc2pVNW5Hc0dJc1oxdEI5bTdUZnJQNWswbV9fM2E2WllUYVhkNlJWMWtUazZtamk4V3RnYjl5b05sTUo1UlRHU2lXcGVZdVNVSFpHcllzX0xPRnZiLXZvU0dUa2NJZV9DYThROUtVQzlBcXYzdnI2QXJkQ2pURlUyUlV4MktFZHZ0OGtNWHJYdjA5dTNtcUlvRmdqd1IzZ0JvbHc?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis b virus infection",
+          "keyword": "hepatitt B"
+        },
+        {
+          "type": "indication",
+          "name": "chronic hepatitis b virus infection",
+          "keyword": "kronisk hepatitt B"
+        }
+      ]
+    },
+    {
+      "id": "429c2687b612",
+      "title": "En 15-åring fikk diagnosen høyt blodtrykk under en helsesjekk, og tilstanden hans er kritisk på grunn av hjertesykdom.",
+      "published": "2026-12-09T00:19:45+00:00",
+      "summary": "En 15-åring fikk diagnosen høyt blodtrykk under en helsesjekk, og tilstanden hans er kritisk på grunn av hjertesykdom.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdlRGRUw0aE1tZjFvVWpHNVVEdkVfT1BaZzlmSzl1eWEzejBZdFBFQkR0QlItS3EzdHZDd1ZkTEgyNU9pbHBXMHJqSGFpZ3ZldkYzd1JiRDZra212ekNFM1d2YzhSbDdJUFZlTUlqbkFHUWc1QVJVMEdLeVFUczM4UjZhV2dRakNkdi1pN1VMYllxLW13bGtXcjBnOHRyRTROcWE0?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "høyt blodtrykk"
+        },
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "hjertesykdom"
+        }
+      ]
+    },
+    {
+      "id": "bffb1ad746d4",
+      "title": "Den 11. nefrologi- og dialysekonferansen i 2026 vil oppdatere deltakerne om mange fremskritt innen behandling av kronisk nyresykdom.",
+      "published": "2026-12-08T18:00:19+00:00",
+      "summary": "Den 11. nefrologi- og dialysekonferansen i 2026 vil oppdatere deltakerne om mange fremskritt innen behandling av kronisk nyresykdom.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQmZnVDAwaW9sWWYwQUl1eG90d0wzVXMtMnNTbzN4Y3VEVDZxdUk0b2taQUdpeVpZd0JFVTY5Z08xVlJDcXlYd09IVFVUeEVxandEMUhqWXlKRk5wYVRsR25mYUFMbm1nSnFXQkoyMUo3anJJWkUzdTRZbkdaUElNWExaZnQtVzVPWnFOZlV2UEJtSE11STUyeXlfN3hDOVZUQ0NJVmlsaXNtWUU0b3IwcGhYaTJJczRtUUNN?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "77d1ad6d6de9",
+      "title": "«Batman»-tegner Frank Miller er død - TV 2",
+      "published": "2026-12-08T16:55:20+00:00",
+      "summary": "«Batman»-tegner Frank Miller er død&nbsp;&nbsp;TV 2",
+      "sources": [
+        {
+          "name": "TV 2",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BVXBQYkJkY3BZbFRKN3ZyQjR0WGtrLTRDcG85MjBVZ1VjdXJ2X2lFR3hyZnRuR1BHU0gzZURGVjlPLUxLWmFaNUUxMl9pSi1MQm9lOFpMTlE5U1FhLXc0Ry0zZUtxNnJEUVNiMWN2NzAyVU9XdmI1ZlFn?oc=5"
+        },
+        {
+          "name": "VG",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcGJ6SE0tc0MxSk1NYUtnSW56M01IZkY2OEJaRFFjc0FEUGs4MGE1MXZCemplRnlsM2l0SUh1OG1BbHRyUFl6Rno3Mks0MVQwdWhQZjgzd0VKM3lHdmkybVF4RFdWYXZ1UENuYWNyczlQb21rMjRIbkF4T0V0YUhRRHNDeG1KeXpJMHVHOQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "4b5471d5dce9",
+      "title": "Serieskaper Frank Miller er død",
+      "published": "2026-12-08T16:56:31+00:00",
+      "summary": "Serieskaper Frank Miller er død&nbsp;&nbsp;NRK",
+      "sources": [
+        {
+          "name": "NRK",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Ra2VKT3VpTnFrU2p6aEhKNXd1RGNXLUFjdkZWMmFKa2ZWX0pCUDBnN2xrSjZseXpvYmotS0xEZjdjM0poXzNJRXdISUFQZGoyUjBOQjgtcGhCWk1ZVHF5cEtscGRTclM2Q1pnd2hCSlRpcDFmMFE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "bbad4fc49dc4",
+      "title": "Fedmeekspert: – Uheldig at vi fortsatt ikke har fått på plass en refusjonsordning",
+      "published": "2026-12-08T06:49:30+00:00",
+      "summary": "Fedmeekspert: – Uheldig at vi fortsatt ikke har fått på plass en refusjonsordning&nbsp;&nbsp;HealthTalk",
+      "sources": [
+        {
+          "name": "HealthTalk",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMlNvd0RLQTFoQWpSSlhaNXpjdTNrTFNKSlhPWGxHRER6cjVhQnFoR09uT3N5N1hjeklIcFZfRV9fTzlhWHl2di1LXzF2Z1ZSSlRSV05jZUJUUWU4alAyM1NyNjN6WmdjSHhaeWJKZldOei1MV3YtalN2dTVyRXRsRXpMajBnUXhIcDNlRzViUkF5azRmSlB6T0R6RnhUcjgzSEdId25vR0tGYTZManJWRGhuM0dXTENQOF9lR0c2Nk8tOHExMDF1cmJsM19taVE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "4801cf59399e",
+      "title": "Ny stor studie om ADHD-medisiner: – Jeg skulle ønske at jeg visste",
+      "published": "2026-12-07T17:26:06+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Aftenposten",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS3pUeXR0MXpMVWhyMW1BRTdhRzFQaWgydWN3UDFWX2pWLW80OWdPN01WeGhNYkJ4OXlvOHFUMWJTU3Naa19Walh5MWlKTUN4bExpU2pxaFBVWTdGY1Q5ZlBPaVJmRlF3cGEwVm8zUUZsblZSS2lFc2JIVXNNOFZNX2lZa25DVDhxa0tNMkV6R1NUOFljT3c?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD"
+        }
+      ]
+    },
+    {
+      "id": "da04013ab9d9",
+      "title": "(+) Hjerteinfarkt: Kvinner oppgir å ha fått mindre forebyggende oppfølging - Dagens Medisin",
+      "published": "2026-12-07T14:51:25+00:00",
+      "summary": "(+) Hjerteinfarkt: Kvinner oppgir å ha fått mindre forebyggende oppfølging&nbsp;&nbsp;Dagens Medisin",
+      "sources": [
+        {
+          "name": "Dagens Medisin",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQVjdsN0dmY0d5c3Z5TXBqS0V2SHdZTXZUNWhBa2JMR3ZoQ2NBYUpvVmM5NkxtTGdDT21GZUZqUlRsSF9VRmlEYkRBbDltSHN5akJ2SFpLbGpCbkZsaWZOSkxaZWp0b2o5bC1WYno1R0JjNGswd0dlNE1WeDNiWFZkWDBEdUpqbjhDMjhTWkppWVhXT2dwaG9qV0dzbzlPbDF3U3dvRU5uUjJqSmh5UE81NWlrOGlzWlU3SE9HbTFMR21rTERVQzgxVjY5clJvNWxISEpHdUdDZHZYMlBtczVlQ0Q4dVI2cHJuMWc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "4d7581ef5050",
+      "title": "Kvinner kjenner hjerteinfarkt bedre enn menn, men føler seg mindre utsatt - NTB Kommunikasjon",
+      "published": "2026-12-07T14:08:56+00:00",
+      "summary": "Kvinner kjenner hjerteinfarkt bedre enn menn, men føler seg mindre utsatt&nbsp;&nbsp;NTB Kommunikasjon",
+      "sources": [
+        {
+          "name": "NTB Kommunikasjon",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPYUtpdXFtb3pJbDlNSjlLalV4THFvUUNKOVZtQ01RYVFYOGNsZG13T1RQTnBtWDlxR2U3dzNSd0U1TVNoak9YaDBNTUhIVmQ1ekRBRnNzNlBCVnRYQmJSZkZ3UW41VUZGWC1mZFMza0xZTXRIODlnZ2kxOWpLSW9pZ202MnZ3WEdCZ3BMQ19LRnhueDY0bnZUUnBud19DeHFERHVsQm9LMTJlQWFmVFlVUHdQNm1YSzY1Ulg0QVduM3lHSXlZMTJFTzNMSWVCOV9pVDRQRk1PWWFwVDU4QjA3Smw3QjhSTmV5?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "d4e8d3b0d775",
+      "title": "Asymptomatiske funn ved MR av skulderen",
+      "published": "2026-12-07T10:05:20+00:00",
+      "summary": "Asymptomatiske funn ved MR av skulderen&nbsp;&nbsp;NHI.no",
+      "sources": [
+        {
+          "name": "NHI.no",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZnNabnZXR2RUTXlJZ2p5OGN2cmNrc2J1NjJsQWtmMDVNUE53LS1IdE9JRk9uZXZqMFNiLXRRN3IydU5JQVBkQWRfeksxdjZXYk9zMUJ3R1JJaG0za0RsdUFMUnpwemlnMTlUcW1pSmdWNzZHNkZBT2RXbW5lRmF1QzQ0WlFMZ1BpbkpjU1RVaS1peFk?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "cb47f2978472",
+      "title": "– Vi ble kjempeglade. Den er så viktig for hele Norges befolkning",
+      "published": "2026-12-07T08:35:19+00:00",
+      "summary": "– Vi ble kjempeglade. Den er så viktig for hele Norges befolkning&nbsp;&nbsp;itromso.no",
+      "sources": [
+        {
+          "name": "itromso.no",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdXhvb1hwemN2dk1jXzFNUWctdmZiaFpqV0xjaXRZT1pYUFlnYWxFS0FrdlEtc09Lc3BNaWtLVU91bEVIdy1NeWVRN1VmZFVPN1hNX2ZoWEMxWFp3X3JxaktnVWR0LWpuRTNZMnRBa1I0WnNCMWxvZm50WnlJZmtMVFJyQjdvdnphdGdCYkRpSEp4VUlNQ0hCSWNHM0wwb0Zfb3NPTlVn?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "baf2597634d6",
+      "title": "Hva betyr lavt kalium? Årsaker og neste steg - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-07T08:00:00+00:00",
+      "summary": "Hva betyr lavt kalium? Årsaker og neste steg&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQXh1dXNDZF8xSUxIMktpaEtqbF9GT3lKUU5lRkkwakFlS19lSUhjRFhwWUViMkhMSFk0STdhVFQtc0g1aktJVE5yREtucHppRExXSVRzcWNUOER0V1duaG5TQ21ad2FaYlE0Ti1NTlplX3draGoxRzRPOFJnUXN1N2FqdzFEdw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "cb92bb7151ed",
+      "title": "Kronikk : Norge bør satse på legemidler fra havet",
+      "published": "2026-12-07T06:25:08+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Medwatch.no",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE10SlJBbFhMOEt1SS1IUHEwUHB6dHVtZENEU0dNY3J1Ym5aal8zRHdBNGVlMW9xSk5ldUh4U3l3RENlZkZqSFlGbHU4ZV9zdlpBZlJoci1ZMTBZS1B6aWxoTWpQUS0?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "6eb5ca7b2c4d",
+      "title": "Mange med schizofreni dør av hjertesykdom ingen vet de har",
+      "published": "2026-12-07T03:07:13+00:00",
+      "summary": "Mange med schizofreni dør av hjertesykdom ingen vet de har&nbsp;&nbsp;Gemini.no",
+      "sources": [
+        {
+          "name": "Gemini.no",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRm0tYllBOUxNeEg3MmtfYWs1VTNxNlRDNkxielpFemxCeURDSy1RRGxlLXExNzVLdHNLVzA0clcyYlI0dGFOWUlxeTBITGJmZ3RkeUxzeF8xdGZUSWtwYjd6SWJlZjlyVFF3WE8wQl9NMkZDeWJkTVFXWEsyaXppV1BLOHV0NWFFdl9DdlVn?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "hjertesykdom"
+        },
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizofreni"
+        }
+      ]
+    },
+    {
+      "id": "1775cd443365",
+      "title": "Ny forskning: Eldre kan trenge lavere doser av antipsykotiske legemidler - Rådet for psykisk helse",
+      "published": "2026-11-24T13:55:03+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Rådet for psykisk helse",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZkhzSjlZdzVkakVoTUgtNWt6cWJPQ1l0ZnMzSW5zbEZKUGdCUS1HX1JZa1NhMVdialkxQmJhajJJYXJ6bWRsa191dk9tRGFsM3FVTXlrVVVZQmJlQy13RlpGbE5KSkdMUmRyN2xGQmpHcDhkbXVnLU9EU2FpUHN1R0JXYzJzOFNPYXJtUHduS2d2Ymo5WFp2WTdZTW4?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "79910d53ff5f",
+      "title": "Mangel på reseptbelagt medisin hele vinteren - Oppland Arbeiderblad",
+      "published": "2026-11-20T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Oppland Arbeiderblad",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYTE3RW5UQ0FkRlpwZHpzdUY2UkVWRVhUVXQwR0N2VFpfenAtdmZUenJadUdJS21lVVo4TkVMamR1ZlZ6blFKVFNOSG5HNlVzNlBxclBIYTMwNnFqVldvZ2JDQU9iMHRicWxuQjVfV2pZa0thQ0dfdl8zb28yMmNGYUJ3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "7b3f5e7d0972",
+      "title": "Drangedøler bruker mye angstdempende medisiner – slik jobber kommunen med saken",
+      "published": "2026-11-17T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Drangedalsposten",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONDNaZ1BlYUItaDJOSDU2QV82a1JvUFZCMkhrOWF1UENKRnBRbzZBdFgtUnlVSmxOaExMLWd3bDNJY191ZTBIbDdwNGtJWENzcW9BQ3NPMWZpUWo3SkY2Snl0OThMM3JoTm0zWlkwaVBTLTdRN3BMclVMZVNzS2tOWWpHek9jenZUeTJvTG8zVGtqNC1mMkI3bFNuWC1Kd1VISk9lRlA5NXFTLWVBS2ZoVldJeGxKbFdLOGlkT25rcko?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "9b068a8f5bb9",
+      "title": "Genterapi mot epilepsi",
+      "published": "2026-11-16T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "NHI.no",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1IQXV3b0dJOE9NT2hISzlBV2xoNGV1WURkVm53RTUwVVEzdF91bGRta2FVSjl4dkxGdmttSW9rbW1FRWExSWlVZkc2R0V5TUxnZ25GQjExVU5uVDgyWWJocmZRa0Fuc3ZMU09CV19IdkNTbHR1NGJocG5zcDI?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "5a3d98d166f4",
+      "title": "(+) Grønt lys for fire medisiner - Dagens Medisin",
+      "published": "2026-11-16T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Dagens Medisin",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVEFld1piMUt4Sm9yX1BRYmpSRFpWc25FRzNKVlZQUGQwZER6MTlXc1VlSTFGejI2NXV1MWtxek1xcGxfcExhTWJrZUlGT0tLWjVWdjhrbE82SWFjdEVuWjFJeHAwOGlYYVI4TkVLVEdEX2I2cTc2VndnQUcwb0NWQzdHM2RKYVoySWxMRC1rYVhIS0pUS0RWSlpfS3BweW01UGlRUlZvWHc?oc=5"
         }
       ],
       "matched_keywords": []
@@ -72,19 +1098,6 @@
           "keyword": "PLAN"
         }
       ]
-    },
-    {
-      "id": "9b617680acb1",
-      "title": "Sameiet varslet allerede for elleve år siden. Nå krever kommunen full oversikt: – Føles som å bo på hotell - Avisa Oslo",
-      "published": "2026-12-12T23:05:00+00:00",
-      "summary": "Sameiet varslet allerede for elleve år siden. Nå krever kommunen full oversikt: – Føles som å bo på hotell&nbsp;&nbsp;Avisa Oslo",
-      "sources": [
-        {
-          "name": "Avisa Oslo",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTFhUN1hoV0lmeWxrTmhsSXNiRnJ6U3ppTkVTX0dzVTBubjJoMTE3M2VVaVJ5cjZlUVVOc1h6RXRQSV9hRVhvc09rbS1hLVllRnBYcWQxbENONkpIRXZab2U1bThqUnN1dlk1N1h4SlgtbTVGcnMyTmZ3U2ZnNllleXhnQkdicGV2QW5rQ0J2MkxGY1FuenJObmFOdWU1RGlIY0RBYVBWaDBIZEs2WW4tVXgyd2FXclk?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "b3c723b8ec09",
@@ -163,19 +1176,6 @@
       ]
     },
     {
-      "id": "f44466222775",
-      "title": "Long Khoa Hoc koker reker og nudler for å teste Livotec-vannsberederen.",
-      "published": "2026-12-12T15:08:20+00:00",
-      "summary": "Long Khoa Hoc koker reker og nudler for å teste Livotec-vannsberederen.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPblI4QkVlTmVUUS0zdkRucmFkWmNULVdxQ2Qxck5ZNzI4UDFwQUl0ZEdwNUdMVkQyYzRTQlB3Vm5MSFFMaTU3bG15OTdsZmhLMTRzaXRvSFhZNzQ3NElCbGkxVGdjc2JCWWY1TGNxdkNpQU1XRVlIQjgxVFZmRDk3b2NYUXNmYnFFSGdKZkREdFNFWjg?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "74c062ef61ce",
       "title": "Jakt og fiske, Engerdal | Fikk ingenting gjort med hjort – Rådyr plan vedtatt i skrapet kommune - Lokalavisa Trysil Engerdal",
       "published": "2026-12-12T13:19:00+00:00",
@@ -193,19 +1193,6 @@
           "keyword": "PLAN"
         }
       ]
-    },
-    {
-      "id": "bd83ab584bf0",
-      "title": "Kongsveien: Det er ingen skam å snu! - Nordstrands Blad",
-      "published": "2026-12-12T10:00:00+00:00",
-      "summary": "Kongsveien: Det er ingen skam å snu!&nbsp;&nbsp;Nordstrands Blad",
-      "sources": [
-        {
-          "name": "Nordstrands Blad",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5yNjZEaFFsUngtM1MtN2l3UGpoSkduYURPVzFFRnN5M2Z2SHdITmtPOFBsR05FMUs5bVFGdXBIZk9WVzBNNk9FTHo5RC1CR1B6UDlaQUhpTVRIcTR2SU5tVzU2aUx3SHBuc0pqRm1sXzNEb2wxdUhsbk5R?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "1a62588307de",
@@ -227,19 +1214,6 @@
       ]
     },
     {
-      "id": "853a3980ff0e",
-      "title": "Forskning på sammenhengen mellom vaksinasjon mot helvetesild og kardiovaskulær helse.",
-      "published": "2026-12-12T07:10:07+00:00",
-      "summary": "Forskning på sammenhengen mellom vaksinasjon mot helvetesild og kardiovaskulær helse.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQb1lXVHJwTWkxNnRzei1MQV9wRVh6MVRjLXl6WG9fOVM3dlNtdmRJYzVUNThzMTUwUEhsWjBzQVFybllxa2xQN2xiV2p4bm5NVjRVTy1GN09sYkg2a0lCSXRmUzZSSDNWRzdta21Bb2pRamFrRTJ2aFRydGFKT2VPWEZZNXYtb1g0NkExZVlpUTBiZXJa?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "b2dd97ef16d4",
       "title": "Personer med diabetes kan oppleve uventede beinbrudd hvis de ignorerer disse tingene.",
       "published": "2026-12-12T05:32:21+00:00",
@@ -257,32 +1231,6 @@
           "keyword": "diabetes"
         }
       ]
-    },
-    {
-      "id": "a24d058d1127",
-      "title": "Over 38 millioner mennesker har informasjon om medisinske undersøkelser og behandlinger i den elektroniske helsejournalen VNeID.",
-      "published": "2026-12-12T01:13:58+00:00",
-      "summary": "Over 38 millioner mennesker har informasjon om medisinske undersøkelser og behandlinger i den elektroniske helsejournalen VNeID.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTFNkZG1lWGx6VFUwSE4zdlB0eE9sNmNyOVlvY0RpcTRxNDJMV0EyOGhUckU0VXh0aHMxZG9hWXE0czRzZWJnTVJnMlpJdTJHRGFSLTc1QVNfNHZtaEJQRGtyX09SeUlJcHhUOEQyS1ZHeDBmSGdzalozNW55WVROcHlOXzl6SXczOWU1THlRYjd1WWpaeTA4YzBnU1I0ajFYazhHOXRB?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "90da27a212ec",
-      "title": "MS-rammede må sjekke dette",
-      "published": "2026-12-11T23:34:42+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Dagbladet",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5vUGlQLUloWi1sdVJBSlh2Vk5HdXlPcTliaVgzVUxDeDFDcjNFWVZyN1NucENGWC1KNFB0UlFPU21KaVlud19RbkRaWlRNYkxoNUJZSmhYYnZtR3VSRmFRWEhPMVU4UXQ3NXlRcE1CZUhKTGs?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "bdcfcd7ea2d8",
@@ -304,110 +1252,6 @@
       ]
     },
     {
-      "id": "3f0ea11e15fb",
-      "title": "(+) – Et detektivarbeid å finne ut hvilke legemidler en pasient faktisk bruker - Dagens Medisin",
-      "published": "2026-12-11T02:55:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Dagens Medisin",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPYjVIVzU1WXMxWlBiMkhQQzFhU3MxZnRweFd6VXBLSmNZNEFraDNiaGZYZUZiN25XNmgxNVA1X2lUYy1JR25pTnNKdklublpUNFBYdHBkYWFuLVQ4enh1bnNOUmlxbmV2Z1pKajJLcTAtWlJpTkJBbDJGVlZXRzJKeUs4eUIyVnI3NWF6NnlDZVA1Nnh2Sm1yelNzQmNaSFM2dmZxWFFwRkVaN1k4YUotc3F5M0l6clJEYjMwbzNDMjZoa3NkZ1VSMHVGVG9nalJYN2JzTER4XzQ0UQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "0cd3fc5ad7b4",
-      "title": "(+) Nå får FHI daglig legemiddelopplysninger fra Helseplattformen - Dagens Medisin",
-      "published": "2026-12-10T09:50:51+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Dagens Medisin",
-          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOYU5fOEZQcjQyWTVMWVJQcHZQSFU1dThjYkU1Wklyc21XX21wRE1JQlJJdzJBV25hRC0xYWZvZmRYTzA4eUFuajljREI0YnpIVmlxM3czbFFVVGprMG02dWZlcktRUWNQM2NPYS1HeDZwSkVyb0FvSm0wUElKcy1IZDNjVTU3SHVac29jRC1XTDZaUkh5MlE2d3R6MmVDWDZ3YlltRWd6Z3hCOHNTNVczeEFzb0lBalNTejdNbFNmNHNBLWh2aThzclg5THBDTUZEM05IVGZ4bGZzT1hnYVJ2YTN3?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "88ab1ad1d124",
-      "title": "Kan flere med lymfom slippe cellegift? Dette følger vi på ASH",
-      "published": "2026-12-10T07:52:33+00:00",
-      "summary": "Kan flere med lymfom slippe cellegift? Dette følger vi på ASH&nbsp;&nbsp;HealthTalk",
-      "sources": [
-        {
-          "name": "HealthTalk",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdVZBMmVOVjNhNDVTZFF1LXlTSjNKQTRUc1BlNVdOUmxRbjVaT2lHSDhwekZhdWtJQ1ktb0ZDRTB1SGdGekJLMXZzQ1AxRm50MC0yaWhSN2wzUGdsR3BPbmxDS3VvcUpNOFRlajB3QTVCQ3RHbEM2dUFBU3hMMm5lZkJERkhkQkRfWVVjSVBBS1RJbzVZSGZvQWhkS29QdXI4WW5TVWI0RQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "2f7dab891e0e",
-      "title": "Vietnams fremskritt innen politikk og håndtering av astmabehandling.",
-      "published": "2026-12-10T05:42:11+00:00",
-      "summary": "Vietnams fremskritt innen politikk og håndtering av astmabehandling.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVTU4NU83WmcxTlQ1cjVOVGd0NDdEdVNXbXc3Ri1EWVZMZmR1THdtM2xrNWx4V0xLTFNyYk56NTUtdlFRU0lQMkdQaHNhV3BGY19YVlMxcVhkeGp4VHlfUjV1VGFnN2owOFZtaGJQQWl5TzJsaW9nYzJZU3lrZU5mMU5CeW85Ym5hbjR3Y0FRNmhndVJOeHlIVXdaamVuSHZiVWpRV3YydlRpUQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "97a32b9906f8",
-      "title": "(+) Milliarder brukt på digitale systemer – kan ikke dokumentere at pasientene er tryggere - Dagens Medisin",
-      "published": "2026-12-10T03:05:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Dagens Medisin",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaW10UWVRSHF4aTdaQWM3ekdBN0FxRW5DdXJ0VklfV1R0cldta1pqcmo0Z3Zmbk5paU5ZYWlKbnVhUWYyUVlza0JGVWJkX0xtTFhFM0VKNUI4VWpaQ0czSnZOQUxDRkFvTTN3N3Q3cEZXeWpsUTdNQkNocmRZWDNqQk9tRW80aVJqOEZpdWR2c3dxVGlwWXRhWU1LcVg1b2xXaUFHa1pfVkM3YTJoZkRfREEyYzJxSWJkcm1hTVlFcUM4R1gwQnNWQXlnd1hZZDRpVGc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "75579bc03b58",
-      "title": "Media for å hjelpe folk med å gjenkjenne risikoene tidlig.",
-      "published": "2026-12-09T09:23:39+00:00",
-      "summary": "Media for å hjelpe folk med å gjenkjenne risikoene tidlig.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPUkMwd0dLbXlKRFBKcG40NlJtS1FValpGMXJpLU5JMkVWclVFOGhvNXZmNG5oQVRWRGNuQktZd2luNkJ2UnZGcjVLMVlWblBkaTV5RmRFOU92QVlFcWdOUGdhWlRZY1AyZE8zRnc4WmZiX2t0UUdzNEJHcHBmRUY5bzEtbGg?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "046dae138670",
-      "title": "Sjuk etter koronavaksine: – Eg mista jo alt",
-      "published": "2026-12-08T13:57:44+00:00",
-      "summary": "Sjuk etter koronavaksine: – Eg mista jo alt&nbsp;&nbsp;NRK",
-      "sources": [
-        {
-          "name": "NRK",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPUFFVUkY4LXgtaFI1bEtiLXNZb0YtdVFPT0VaamwxTGdpbFMxQWhUQmFzMlFhenkxcmFwRWZrX2V6ZFZqeDF0enpUMkgyZFFhUGpPOWloQjhYQl9FZDQ3eHhjR2x2NVdkZlNxaldTT2xJY1lHUXJ0cUh1Z19GNHpiX2tR?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "2d3d3e8b8af2",
-      "title": "Russland godkjenner tre innenlandsproduserte kreftmedisiner.",
-      "published": "2026-12-08T08:00:00+00:00",
-      "summary": "Russland godkjenner tre innenlandsproduserte kreftmedisiner.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5zZUh0NkpvUUlfMm91RHU2NFNEV1F6RENRbFVidVBwRHdZSm16RldsbWRfcHB6Yk0wcC1PdEl3S1NuMS1RZDhPa1ZsaEQteWcyamljSC15akg5X2lhcGFWVXg2Mmd5dlhQQjNCbktyNnlabGk3MWFR?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "f488fd5a4a6a",
       "title": "Implementering av forebygging og behandling ved «samfunnets kontaktpunkter» bidrar til å redusere dødeligheten av astma.",
       "published": "2026-12-08T08:00:00+00:00",
@@ -425,116 +1269,6 @@
           "keyword": "astma"
         }
       ]
-    },
-    {
-      "id": "33da49ef2da1",
-      "title": "Pharmacitys løsning for langsiktig helse for kroniske pasienter.",
-      "published": "2026-12-08T04:59:37+00:00",
-      "summary": "Pharmacitys løsning for langsiktig helse for kroniske pasienter.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNV1pTWTI4N1QyU1BfZjFoYU9sUDZGcUVMT291cUNOMGdsalJfcFdEYVdDbHdhVXBiWDNYZ0lpNmFqekQxQzlSSnFacGRZVUk2akVwM0hQSHR2MFhDOU9ZNEZPYXdHR0Juc0JfQU5FdFBCUzlTN2k3blljZTFwRl8weERFS056d0hXcGJPV2M1SGZ1bkdw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "4801cf59399e",
-      "title": "Ny stor studie om ADHD-medisiner: – Jeg skulle ønske at jeg visste",
-      "published": "2026-12-07T17:26:06+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Aftenposten",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS3pUeXR0MXpMVWhyMW1BRTdhRzFQaWgydWN3UDFWX2pWLW80OWdPN01WeGhNYkJ4OXlvOHFUMWJTU3Naa19Walh5MWlKTUN4bExpU2pxaFBVWTdGY1Q5ZlBPaVJmRlF3cGEwVm8zUUZsblZSS2lFc2JIVXNNOFZNX2lZa25DVDhxa0tNMkV6R1NUOFljT3c?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD"
-        }
-      ]
-    },
-    {
-      "id": "cb92bb7151ed",
-      "title": "Kronikk : Norge bør satse på legemidler fra havet",
-      "published": "2026-12-07T06:25:08+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Medwatch.no",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE10SlJBbFhMOEt1SS1IUHEwUHB6dHVtZENEU0dNY3J1Ym5aal8zRHdBNGVlMW9xSk5ldUh4U3l3RENlZkZqSFlGbHU4ZV9zdlpBZlJoci1ZMTBZS1B6aWxoTWpQUS0?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "1775cd443365",
-      "title": "Ny forskning: Eldre kan trenge lavere doser av antipsykotiske legemidler - Rådet for psykisk helse",
-      "published": "2026-11-24T13:55:03+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Rådet for psykisk helse",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZkhzSjlZdzVkakVoTUgtNWt6cWJPQ1l0ZnMzSW5zbEZKUGdCUS1HX1JZa1NhMVdialkxQmJhajJJYXJ6bWRsa191dk9tRGFsM3FVTXlrVVVZQmJlQy13RlpGbE5KSkdMUmRyN2xGQmpHcDhkbXVnLU9EU2FpUHN1R0JXYzJzOFNPYXJtUHduS2d2Ymo5WFp2WTdZTW4?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "79910d53ff5f",
-      "title": "Mangel på reseptbelagt medisin hele vinteren - Oppland Arbeiderblad",
-      "published": "2026-11-20T08:00:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Oppland Arbeiderblad",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYTE3RW5UQ0FkRlpwZHpzdUY2UkVWRVhUVXQwR0N2VFpfenAtdmZUenJadUdJS21lVVo4TkVMamR1ZlZ6blFKVFNOSG5HNlVzNlBxclBIYTMwNnFqVldvZ2JDQU9iMHRicWxuQjVfV2pZa0thQ0dfdl8zb28yMmNGYUJ3?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "7b3f5e7d0972",
-      "title": "Drangedøler bruker mye angstdempende medisiner – slik jobber kommunen med saken",
-      "published": "2026-11-17T08:00:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Drangedalsposten",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONDNaZ1BlYUItaDJOSDU2QV82a1JvUFZCMkhrOWF1UENKRnBRbzZBdFgtUnlVSmxOaExMLWd3bDNJY191ZTBIbDdwNGtJWENzcW9BQ3NPMWZpUWo3SkY2Snl0OThMM3JoTm0zWlkwaVBTLTdRN3BMclVMZVNzS2tOWWpHek9jenZUeTJvTG8zVGtqNC1mMkI3bFNuWC1Kd1VISk9lRlA5NXFTLWVBS2ZoVldJeGxKbFdLOGlkT25rcko?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "5a3d98d166f4",
-      "title": "(+) Grønt lys for fire medisiner - Dagens Medisin",
-      "published": "2026-11-16T08:00:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Dagens Medisin",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVEFld1piMUt4Sm9yX1BRYmpSRFpWc25FRzNKVlZQUGQwZER6MTlXc1VlSTFGejI2NXV1MWtxek1xcGxfcExhTWJrZUlGT0tLWjVWdjhrbE82SWFjdEVuWjFJeHAwOGlYYVI4TkVLVEdEX2I2cTc2VndnQUcwb0NWQzdHM2RKYVoySWxMRC1rYVhIS0pUS0RWSlpfS3BweW01UGlRUlZvWHc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "9b068a8f5bb9",
-      "title": "Genterapi mot epilepsi",
-      "published": "2026-11-16T08:00:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "NHI.no",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1IQXV3b0dJOE9NT2hISzlBV2xoNGV1WURkVm53RTUwVVEzdF91bGRta2FVSjl4dkxGdmttSW9rbW1FRWExSWlVZkc2R0V5TUxnZ25GQjExVU5uVDgyWWJocmZRa0Fuc3ZMU09CV19IdkNTbHR1NGJocG5zcDI?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "ab8ef6f92b3c",
@@ -975,30 +1709,6 @@
           "type": "indication",
           "name": "metastatic neoplasm",
           "keyword": "spredning"
-        }
-      ]
-    },
-    {
-      "id": "6eb5ca7b2c4d",
-      "title": "Mange med schizofreni dør av hjertesykdom ingen vet de har",
-      "published": "2026-12-07T03:07:13+00:00",
-      "summary": "Mange med schizofreni dør av hjertesykdom ingen vet de har&nbsp;&nbsp;Gemini.no",
-      "sources": [
-        {
-          "name": "Gemini.no",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRm0tYllBOUxNeEg3MmtfYWs1VTNxNlRDNkxielpFemxCeURDSy1RRGxlLXExNzVLdHNLVzA0clcyYlI0dGFOWUlxeTBITGJmZ3RkeUxzeF8xdGZUSWtwYjd6SWJlZjlyVFF3WE8wQl9NMkZDeWJkTVFXWEsyaXppV1BLOHV0NWFFdl9DdlVn?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "heart disease",
-          "keyword": "hjertesykdom"
-        },
-        {
-          "type": "indication",
-          "name": "schizophrenia",
-          "keyword": "schizofreni"
         }
       ]
     },

@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Clopidogrel. 7 predikerte indikasjoner."
 permalink: /news/clopidogrel/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-14
 ---
 
 # Nyheter om Clopidogrel
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Clopidogrel?">
-<strong>Clopidogrel</strong> har for tiden <strong>4 nyhetssaker</strong> og 7 predikerte indikasjoner.
+<strong>Clopidogrel</strong> har for tiden <strong>7 nyhetssaker</strong> og 7 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,37 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Clopidogrel med de sis
 <p><a href="{{ '/drugs/clopidogrel/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (4)
+## Relaterte nyheter (7)
+
+### [Ninh Thuan General Hospital arrangerte et vitenskapelig seminar om hjerte- og karsykdommer, nyresykdommer og metabolske sykdommer.](https://news.google.com/rss/articles/CBMitwFBVV95cUxNT0JKZnczYlRxZ0VtUXJQb25lNHc0emR1UTlSeUZxM2c5TGNaM2s5UXZBbVJMbGpmdEVfRUhCNlExdDhaRDFQOE41UWI1VDZodE9zdGtieENOb3hPUjlrQ0h3bGVNNFZLWHRjN1lBbEw0WWVvM0hwVHA5bTkyTWNVclQ0bDVBWnZWdnlFSjlsV0FBam1BdFhlb0pGa1Z2Y0dyX2gxdmp4ZUxqZm1wcnVfcDROMkJwWjA?oc=5)
+
+2026-12-11 <span class="news-indication-tag">karsykdommer</span>
+
+<span class="news-basis">Sammenheng: “karsykdommer” → opprinnelig indikasjon</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMitwFBVV95cUxNT0JKZnczYlRxZ0VtUXJQb25lNHc0emR1UTlSeUZxM2c5TGNaM2s5UXZBbVJMbGpmdEVfRUhCNlExdDhaRDFQOE41UWI1VDZodE9zdGtieENOb3hPUjlrQ0h3bGVNNFZLWHRjN1lBbEw0WWVvM0hwVHA5bTkyTWNVclQ0bDVBWnZWdnlFSjlsV0FBam1BdFhlb0pGa1Z2Y0dyX2gxdmp4ZUxqZm1wcnVfcDROMkJwWjA?oc=5)
+
+---
+
+### [Gia Lai: Over 100 leger får avansert opplæring for å forbedre sine ferdigheter innen behandling av hjerte- og karsykdommer.](https://news.google.com/rss/articles/CBMinwFBVV95cUxNd3VVelNnc09lWU9sR1ZvS0xYUU9hcVZxX0E0bkhDNFF2WjNMYVRrZ0YwaWdwa1hZSE5fSVR5dVdGaFU1amJ4SThsSl9wMnRieXlJUVZ3algwV080SEFmcjVfdElIVUQ0eHlOZE5BVTBYWXk1ZlpTY1VyMUtDbDhOc01fOUtjb2JKSGc4R1kwN3lxTnNPSUk2R2pvRVhWaWM?oc=5)
+
+2026-12-10 <span class="news-indication-tag">karsykdommer</span>
+
+<span class="news-basis">Sammenheng: “karsykdommer” → opprinnelig indikasjon</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNd3VVelNnc09lWU9sR1ZvS0xYUU9hcVZxX0E0bkhDNFF2WjNMYVRrZ0YwaWdwa1hZSE5fSVR5dVdGaFU1amJ4SThsSl9wMnRieXlJUVZ3algwV080SEFmcjVfdElIVUQ0eHlOZE5BVTBYWXk1ZlpTY1VyMUtDbDhOc01fOUtjb2JKSGc4R1kwN3lxTnNPSUk2R2pvRVhWaWM?oc=5)
+
+---
+
+### [To 42 år gamle menn fikk hjerteinfarkt på rad: Et varseltegn på hjerte- og karsykdommer hos unge mennesker.](https://news.google.com/rss/articles/CBMisgFBVV95cUxQNzZxRjBCLVBjS1RBbG1OTGx5RWNWVlFTNDBpaUlRLV9jcHl1NWlneWpqYnotLXFIU1FMWXlkMDZmOXI1cFlCRVk2ZEg0RUhrblNKUVJoV1JpSEUta29Fdng1U1h5ejVFaS1QbUsyWjNPUHp1UGhRMGg4M1JFVDNZam5ZS3dUSTlMUlc1dWtTV0trWkIyYWJwNnU3eHdoR1ZGS2JyYTZPQnpta0hpZlQ0NFJR?oc=5)
+
+2026-12-10 <span class="news-indication-tag">karsykdommer</span>
+
+<span class="news-basis">Sammenheng: “karsykdommer” → opprinnelig indikasjon</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMisgFBVV95cUxQNzZxRjBCLVBjS1RBbG1OTGx5RWNWVlFTNDBpaUlRLV9jcHl1NWlneWpqYnotLXFIU1FMWXlkMDZmOXI1cFlCRVk2ZEg0RUhrblNKUVJoV1JpSEUta29Fdng1U1h5ejVFaS1QbUsyWjNPUHp1UGhRMGg4M1JFVDNZam5ZS3dUSTlMUlc1dWtTV0trWkIyYWJwNnU3eHdoR1ZGS2JyYTZPQnpta0hpZlQ0NFJR?oc=5)
+
+---
 
 ### [Vanskeligheter med å gå, urinveisdysfunksjon: Farlig karsykdom i ryggmargen påvist.](https://news.google.com/rss/articles/CBMipgFBVV95cUxPb2E4TGRxZGNlOUlDMW1tTVNyZ1RiVFNXTElRVjRoUzViZktpamlPVUhrUkRLTTluMUE2d0pjbnJuVG1DNENOQjBPbmlJbmdpTVpwTThTbU9VREVCbWtEWm12amZzcmFtN3o0LTc4WDJ3dUFCREU4Yi1TcW9DRFFfOUhnWGxXaWdBYktJRmFTSHptR3lDSGo0RmZhc1BLT2I5YUl6ZTlR?oc=5)
 

@@ -1,16 +1,100 @@
 ---
-layout: id_redirect
-permalink: /news/amlodipine/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Nyheter om Amlodipine"
+parent: Helsenyheter
 nav_exclude: true
+description: "Helsenyheter om Amlodipine. 9 predikerte indikasjoner."
+permalink: /news/amlodipine/
+last_modified_at: 2026-12-14
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/amlodipine/">
-<meta http-equiv="refresh" content="0; url=/drugs/amlodipine/">
-<script>location="/drugs/amlodipine/"</script>
-<a href="/drugs/amlodipine/">/drugs/amlodipine/</a>
-</html>
+
+# Nyheter om Amlodipine
+
+[← Tilbake til nyhetsoversikten]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Hvilke nyheter finnes om Amlodipine?">
+<strong>Amlodipine</strong> har for tiden <strong>1 nyhetssaker</strong> og 9 predikerte indikasjoner.
+</p>
+
+<div class="key-takeaway">
+Denne siden kombinerer de AI-predikerte indikasjonene for Amlodipine med de siste helsenyhetene. Indikasjoner merket med oransje har vært omtalt i nyhetene nylig.
+</div>
+
+<div class="drug-info-card">
+<strong>Legemiddelinformasjon</strong>
+<ul>
+<li><strong>Evidensnivå</strong>: L5</li>
+<li><strong>Predikerte indikasjoner (9)</strong>:<ul>
+<li>Hjernestamme-infarkt (brain stem infarction)</li>
+<li>pulmonary hypertension with unclear multifactorial mechanism</li>
+<li>pulmonal hypertensjon som følge av lungesykdom og/eller hypoksi (pulmonary hypertension owing to lung disease and/or hypoxia)</li>
+<li>Malign hypertensiv nyresykdom (malignant hypertensive renal disease)</li>
+<li>cerebral artery occlusion</li>
+<li>Braddock syndrome</li>
+<li>MRI defined brain infarct</li>
+<li>ABri amyloidosis</li>
+<li>intrakraniell blødning (intracerebral hemorrhage)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/amlodipine/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
+</div>
+
+## Relaterte nyheter (1)
+
+### [En 15-åring fikk diagnosen høyt blodtrykk under en helsesjekk, og tilstanden hans er kritisk på grunn av hjertesykdom.](https://news.google.com/rss/articles/CBMiowFBVV95cUxNdlRGRUw0aE1tZjFvVWpHNVVEdkVfT1BaZzlmSzl1eWEzejBZdFBFQkR0QlItS3EzdHZDd1ZkTEgyNU9pbHBXMHJqSGFpZ3ZldkYzd1JiRDZra212ekNFM1d2YzhSbDdJUFZlTUlqbkFHUWc1QVJVMEdLeVFUczM4UjZhV2dRakNkdi1pN1VMYllxLW13bGtXcjBnOHRyRTROcWE0?oc=5)
+
+2026-12-09 <span class="news-indication-tag">høyt blodtrykk</span> <span class="news-indication-tag">hjertesykdom</span>
+
+<span class="news-basis">Sammenheng: “høyt blodtrykk” → opprinnelig indikasjon</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxNdlRGRUw0aE1tZjFvVWpHNVVEdkVfT1BaZzlmSzl1eWEzejBZdFBFQkR0QlItS3EzdHZDd1ZkTEgyNU9pbHBXMHJqSGFpZ3ZldkYzd1JiRDZra212ekNFM1d2YzhSbDdJUFZlTUlqbkFHUWc1QVJVMEdLeVFUczM4UjZhV2dRakNkdi1pN1VMYllxLW13bGtXcjBnOHRyRTROcWE0?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Ansvarsfraskrivelse</strong>: Nyhetene på denne siden samles inn automatisk og er kun ment som forskningsreferanse; de utgjør ikke medisinsk rådgivning.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

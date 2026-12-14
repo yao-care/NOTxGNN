@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nyheter om karsykdom (vascular disease)"
+title: "Nyheter om karsykdommer (vascular disease)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om karsykdom (vascular disease). 2 saker, 4 relaterte legemidler."
+description: "Helsenyheter om karsykdommer (vascular disease). 5 saker, 4 relaterte legemidler."
 permalink: /news/vascular-disease/
-last_modified_at: 2026-12-05
+last_modified_at: 2026-12-14
 ---
 
-# Nyheter om karsykdom (vascular disease)
+# Nyheter om karsykdommer (vascular disease)
 
 [← Tilbake til nyhetsoversikten]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Hvilke nyheter finnes om karsykdom (vascular disease)?">
-<strong>karsykdom (vascular disease)</strong> har for tiden <strong>2 nyhetssaker</strong> og 4 relaterte legemidler.
+<p class="key-answer" data-question="Hvilke nyheter finnes om karsykdommer (vascular disease)?">
+<strong>karsykdommer (vascular disease)</strong> har for tiden <strong>5 nyhetssaker</strong> og 4 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">
-Denne siden samler de siste helsenyhetene om «karsykdom» og viser separat legemidlene i NOTxGNN-databasen der de predikerte indikasjonene omfatter denne sykdommen, og dem der den opprinnelige indikasjonen nevner den.
+Denne siden samler de siste helsenyhetene om «karsykdommer» og viser separat legemidlene i NOTxGNN-databasen der de predikerte indikasjonene omfatter denne sykdommen, og dem der den opprinnelige indikasjonen nevner den.
 </div>
 
 <div class="related-drugs-card">
@@ -40,7 +40,31 @@ Denne siden samler de siste helsenyhetene om «karsykdom» og viser separat lege
 </ul>
 </div>
 
-## Relaterte nyheter (2)
+## Relaterte nyheter (5)
+
+### [Ninh Thuan General Hospital arrangerte et vitenskapelig seminar om hjerte- og karsykdommer, nyresykdommer og metabolske sykdommer.](https://news.google.com/rss/articles/CBMitwFBVV95cUxNT0JKZnczYlRxZ0VtUXJQb25lNHc0emR1UTlSeUZxM2c5TGNaM2s5UXZBbVJMbGpmdEVfRUhCNlExdDhaRDFQOE41UWI1VDZodE9zdGtieENOb3hPUjlrQ0h3bGVNNFZLWHRjN1lBbEw0WWVvM0hwVHA5bTkyTWNVclQ0bDVBWnZWdnlFSjlsV0FBam1BdFhlb0pGa1Z2Y0dyX2gxdmp4ZUxqZm1wcnVfcDROMkJwWjA?oc=5)
+
+2026-12-11
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMitwFBVV95cUxNT0JKZnczYlRxZ0VtUXJQb25lNHc0emR1UTlSeUZxM2c5TGNaM2s5UXZBbVJMbGpmdEVfRUhCNlExdDhaRDFQOE41UWI1VDZodE9zdGtieENOb3hPUjlrQ0h3bGVNNFZLWHRjN1lBbEw0WWVvM0hwVHA5bTkyTWNVclQ0bDVBWnZWdnlFSjlsV0FBam1BdFhlb0pGa1Z2Y0dyX2gxdmp4ZUxqZm1wcnVfcDROMkJwWjA?oc=5)
+
+---
+
+### [Gia Lai: Over 100 leger får avansert opplæring for å forbedre sine ferdigheter innen behandling av hjerte- og karsykdommer.](https://news.google.com/rss/articles/CBMinwFBVV95cUxNd3VVelNnc09lWU9sR1ZvS0xYUU9hcVZxX0E0bkhDNFF2WjNMYVRrZ0YwaWdwa1hZSE5fSVR5dVdGaFU1amJ4SThsSl9wMnRieXlJUVZ3algwV080SEFmcjVfdElIVUQ0eHlOZE5BVTBYWXk1ZlpTY1VyMUtDbDhOc01fOUtjb2JKSGc4R1kwN3lxTnNPSUk2R2pvRVhWaWM?oc=5)
+
+2026-12-10
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNd3VVelNnc09lWU9sR1ZvS0xYUU9hcVZxX0E0bkhDNFF2WjNMYVRrZ0YwaWdwa1hZSE5fSVR5dVdGaFU1amJ4SThsSl9wMnRieXlJUVZ3algwV080SEFmcjVfdElIVUQ0eHlOZE5BVTBYWXk1ZlpTY1VyMUtDbDhOc01fOUtjb2JKSGc4R1kwN3lxTnNPSUk2R2pvRVhWaWM?oc=5)
+
+---
+
+### [To 42 år gamle menn fikk hjerteinfarkt på rad: Et varseltegn på hjerte- og karsykdommer hos unge mennesker.](https://news.google.com/rss/articles/CBMisgFBVV95cUxQNzZxRjBCLVBjS1RBbG1OTGx5RWNWVlFTNDBpaUlRLV9jcHl1NWlneWpqYnotLXFIU1FMWXlkMDZmOXI1cFlCRVk2ZEg0RUhrblNKUVJoV1JpSEUta29Fdng1U1h5ejVFaS1QbUsyWjNPUHp1UGhRMGg4M1JFVDNZam5ZS3dUSTlMUlc1dWtTV0trWkIyYWJwNnU3eHdoR1ZGS2JyYTZPQnpta0hpZlQ0NFJR?oc=5)
+
+2026-12-10
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMisgFBVV95cUxQNzZxRjBCLVBjS1RBbG1OTGx5RWNWVlFTNDBpaUlRLV9jcHl1NWlneWpqYnotLXFIU1FMWXlkMDZmOXI1cFlCRVk2ZEg0RUhrblNKUVJoV1JpSEUta29Fdng1U1h5ejVFaS1QbUsyWjNPUHp1UGhRMGg4M1JFVDNZam5ZS3dUSTlMUlc1dWtTV0trWkIyYWJwNnU3eHdoR1ZGS2JyYTZPQnpta0hpZlQ0NFJR?oc=5)
+
+---
 
 ### [Vanskeligheter med å gå, urinveisdysfunksjon: Farlig karsykdom i ryggmargen påvist.](https://news.google.com/rss/articles/CBMipgFBVV95cUxPb2E4TGRxZGNlOUlDMW1tTVNyZ1RiVFNXTElRVjRoUzViZktpamlPVUhrUkRLTTluMUE2d0pjbnJuVG1DNENOQjBPbmlJbmdpTVpwTThTbU9VREVCbWtEWm12amZzcmFtN3o0LTc4WDJ3dUFCREU4Yi1TcW9DRFFfOUhnWGxXaWdBYktJRmFTSHptR3lDSGo0RmZhc1BLT2I5YUl6ZTlR?oc=5)
 

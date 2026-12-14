@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Pretomanid. 5 predikerte indikasjoner."
 permalink: /news/pretomanid/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-14
 ---
 
 # Nyheter om Pretomanid
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Pretomanid?">
-<strong>Pretomanid</strong> har for tiden <strong>1 nyhetssaker</strong> og 5 predikerte indikasjoner.
+<strong>Pretomanid</strong> har for tiden <strong>2 nyhetssaker</strong> og 5 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -29,7 +29,7 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Pretomanid med de sist
 <li><strong>Predikerte indikasjoner (5)</strong>:<ul>
 <li>candidiasis</li>
 <li>Lepra (leprosy)</li>
-<li>coronary artery disease</li>
+<li class="indication-matched">coronary artery disease<span class="indication-tag">📰 koronarsykdom</span></li>
 <li>myocardial ischemia</li>
 <li>anomalous left coronary artery from the pulmonary artery</li>
 </ul></li>
@@ -37,7 +37,17 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Pretomanid med de sist
 <p><a href="{{ '/drugs/pretomanid/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (1)
+## Relaterte nyheter (2)
+
+### [Periodontitt og koronarsykdom](https://news.google.com/rss/articles/CBMihgFBVV95cUxQNnd2ck1SYUQ5dE5DNW95OFUwZDJ5NXdnUnh6cTAzTEJONlFXM01XUUZPMnlIRVNVVDlYSTRkd3pXN1dwbzFnOXp1ZjFBWElDQzFLUnBPRUxYV0pxU3FQazl4bWVlYzdIR2lDeDRrd0psMUd0NUJ1OGl3UVpNVm5DaWJjbmhEZw?oc=5)
+
+2026-12-10 <span class="news-indication-tag">koronarsykdom</span>
+
+<span class="news-basis">Sammenheng: “koronarsykdom” → predikert indikasjon «coronary artery disease» (L5)</span>
+
+Kilde: [NHI.no](https://news.google.com/rss/articles/CBMihgFBVV95cUxQNnd2ck1SYUQ5dE5DNW95OFUwZDJ5NXdnUnh6cTAzTEJONlFXM01XUUZPMnlIRVNVVDlYSTRkd3pXN1dwbzFnOXp1ZjFBWElDQzFLUnBPRUxYV0pxU3FQazl4bWVlYzdIR2lDeDRrd0psMUd0NUJ1OGl3UVpNVm5DaWJjbmhEZw?oc=5)
+
+---
 
 ### [Spedalskhet har ikke «forsvunnet» helt og forveksles lett med dermatitt.](https://news.google.com/rss/articles/CBMihwFBVV95cUxOLUNsVGZlYlRFM1otSnJTSy1UdTRjMDJwblp2WTR2NVpqd3VIQnNMaGxtV2JadUZCcFNuTVNITHFTeDlvbTBpVFJaMm9uM2hLTWtwSFlvSXVZUkkyM01jVFVNT0tuZ2VaYWV0UVJyaDl3TEkzMVNXdDdubWVQMWF5SjJ4R2p0aDg?oc=5)
 
