@@ -208,6 +208,11 @@
     {
       "url": "/news/brodalumab/",
       "title": "Nyheter om Brodalumab",
+      "count": 2
+    },
+    {
+      "url": "/news/eye-disease/",
+      "title": "Nyheter om Øyesykdom (eye disease)",
       "count": 1
     },
     {
@@ -220,12 +225,12 @@
     {
       "url": "/news/bupropion/",
       "title": "Nyheter om Bupropion",
-      "count": 10
+      "count": 15
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
-      "count": 10
+      "count": 15
     }
   ],
   "/drugs/catumaxomab/": [
@@ -502,6 +507,18 @@
     {
       "url": "/news/depression/",
       "title": "Nyheter om depresjon (depression)",
+      "count": 1
+    }
+  ],
+  "/drugs/etelcalcetide/": [
+    {
+      "url": "/news/etelcalcetide/",
+      "title": "Nyheter om Etelcalcetide",
+      "count": 1
+    },
+    {
+      "url": "/news/varicose-disease/",
+      "title": "Nyheter om åreknuter (varicose disease)",
       "count": 1
     }
   ],
@@ -935,12 +952,12 @@
     {
       "url": "/news/methylphenidate/",
       "title": "Nyheter om Methylphenidate",
-      "count": 10
+      "count": 15
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
-      "count": 10
+      "count": 15
     }
   ],
   "/drugs/mometasone/": [
@@ -952,6 +969,18 @@
     {
       "url": "/news/asthma/",
       "title": "Nyheter om astma (asthma)",
+      "count": 1
+    }
+  ],
+  "/drugs/nepafenac/": [
+    {
+      "url": "/news/nepafenac/",
+      "title": "Nyheter om Nepafenac",
+      "count": 1
+    },
+    {
+      "url": "/news/eye-disease/",
+      "title": "Nyheter om Øyesykdom (eye disease)",
       "count": 1
     }
   ],
@@ -1118,12 +1147,12 @@
     {
       "url": "/news/pitolisant/",
       "title": "Nyheter om Pitolisant",
-      "count": 10
+      "count": 15
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
-      "count": 10
+      "count": 15
     }
   ],
   "/drugs/prasugrel/": [
@@ -1318,12 +1347,12 @@
     {
       "url": "/news/rotigotine/",
       "title": "Nyheter om Rotigotine",
-      "count": 12
+      "count": 17
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
-      "count": 10
+      "count": 15
     },
     {
       "url": "/news/schizophrenia/",
@@ -1381,12 +1410,12 @@
     {
       "url": "/news/solriamfetol/",
       "title": "Nyheter om Solriamfetol",
-      "count": 10
+      "count": 15
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
-      "count": 10
+      "count": 15
     }
   ],
   "/drugs/sotatercept/": [
@@ -1451,6 +1480,18 @@
     {
       "url": "/news/hypertension/",
       "title": "Nyheter om høyt blodtrykk (hypertension)",
+      "count": 1
+    }
+  ],
+  "/drugs/teprotumumab/": [
+    {
+      "url": "/news/teprotumumab/",
+      "title": "Nyheter om Teprotumumab",
+      "count": 1
+    },
+    {
+      "url": "/news/varicose-disease/",
+      "title": "Nyheter om åreknuter (varicose disease)",
       "count": 1
     }
   ],
