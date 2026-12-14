@@ -846,6 +846,17 @@
     "x": 0
    },
    {
+    "t": "Ranibizumab",
+    "u": "/drugs/ranibizumab/",
+    "l": "L5",
+    "i": "immature cataract",
+    "lt": 11,
+    "lv": 11,
+    "r": 4,
+    "rs": "Rettet: «registrert som opphørt» → «gyldige» (uten antall)",
+    "x": 0
+   },
+   {
     "t": "Trastuzumab",
     "u": "/drugs/trastuzumab/",
     "l": "L5",
@@ -887,17 +898,6 @@
     "lv": 10,
     "r": 1,
     "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
-    "x": 0
-   },
-   {
-    "t": "Ranibizumab",
-    "u": "/drugs/ranibizumab/",
-    "l": "L5",
-    "i": "immature cataract",
-    "lt": 10,
-    "lv": 10,
-    "r": 4,
-    "rs": "Rettet: «registrert som opphørt» → «gyldige» (uten antall)",
     "x": 0
    },
    {
@@ -1877,6 +1877,17 @@
     "lv": 2,
     "r": 4,
     "rs": "«alle/begge gyldige, markedsført» → henvisning til hurtigoversikt og tabell",
+    "x": 0
+   },
+   {
+    "t": "Ezetimibe",
+    "u": "/drugs/ezetimibe/",
+    "l": "L5",
+    "i": "kolesterolester-transferproteinmangel",
+    "lt": 2,
+    "lv": 2,
+    "r": 1,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
     "x": 0
    },
    {
@@ -3010,17 +3021,6 @@
     "lv": 1,
     "r": 3,
     "rs": "«markedsført, N av N gyldig» → fjernet (tabellen står rett over)",
-    "x": 0
-   },
-   {
-    "t": "Ezetimibe",
-    "u": "/drugs/ezetimibe/",
-    "l": "L5",
-    "i": "kolesterolester-transferproteinmangel",
-    "lt": 1,
-    "lv": 1,
-    "r": 1,
-    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
     "x": 0
    },
    {
