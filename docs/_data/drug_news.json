@@ -56,17 +56,17 @@
     {
       "url": "/news/amikacin/",
       "title": "Nyheter om Amikacin",
-      "count": 9
+      "count": 10
+    },
+    {
+      "url": "/news/salmonellosis/",
+      "title": "Nyheter om salmonella (salmonellosis)",
+      "count": 5
     },
     {
       "url": "/news/meningococcemia/",
       "title": "Nyheter om meningokokksykdom (meningococcemia)",
       "count": 5
-    },
-    {
-      "url": "/news/salmonellosis/",
-      "title": "Nyheter om salmonella (salmonellosis)",
-      "count": 4
     }
   ],
   "/drugs/amlodipine/": [
@@ -261,12 +261,12 @@
     {
       "url": "/news/cilastatin/",
       "title": "Nyheter om Cilastatin",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Nyheter om salmonella (salmonellosis)",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/sinusitis/",
@@ -706,12 +706,12 @@
     {
       "url": "/news/imipenem/",
       "title": "Nyheter om Imipenem",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Nyheter om salmonella (salmonellosis)",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/sinusitis/",
@@ -774,6 +774,18 @@
     {
       "url": "/news/manic-bipolar-affective-disorder/",
       "title": "Nyheter om manisk episode (manic bipolar affective disorder)",
+      "count": 1
+    }
+  ],
+  "/drugs/lanadelumab/": [
+    {
+      "url": "/news/lanadelumab/",
+      "title": "Nyheter om Lanadelumab",
+      "count": 1
+    },
+    {
+      "url": "/news/pancreatitis/",
+      "title": "Nyheter om pankreatitt (pancreatitis)",
       "count": 1
     }
   ],
@@ -1629,12 +1641,17 @@
     {
       "url": "/news/vandetanib/",
       "title": "Nyheter om Vandetanib",
-      "count": 20
+      "count": 21
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
       "count": 20
+    },
+    {
+      "url": "/news/renal-carcinoma/",
+      "title": "Nyheter om nyrekreft (renal carcinoma)",
+      "count": 1
     }
   ],
   "/drugs/varenicline/": [

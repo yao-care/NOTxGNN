@@ -1,8 +1,79 @@
 {
-  "last_updated": "2026-12-15T02:44:00.114163+00:00",
-  "total_count": 148,
-  "matched_count": 128,
+  "last_updated": "2026-12-15T13:52:47.005224+00:00",
+  "total_count": 159,
+  "matched_count": 131,
   "news": [
+    {
+      "id": "b87d03e8f6f1",
+      "title": "Salmonella fortsatt en utfordring i EU",
+      "published": "2026-12-15T11:45:23+00:00",
+      "summary": "Salmonella fortsatt en utfordring i EU&nbsp;&nbsp;MatvareWatch",
+      "sources": [
+        {
+          "name": "MatvareWatch",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE40YkZCaUdvdGpSTUxWWEtqeDVWeVRCRDMxTlZCX1JGaDgxdmE2MWs4N3BPbEhXczlCTHlNRXF1Z0ZZdXdCa1dXTW1RTWxERU1uellYRldpd3YzX0M1TXpZdGNCRnFjUQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonella"
+        }
+      ]
+    },
+    {
+      "id": "664cbba8a215",
+      "title": "Helsedirektoratet publiserer nye råd om utmattelse etter infeksjon og ME/CFS",
+      "published": "2026-12-15T06:24:41+00:00",
+      "summary": "Helsedirektoratet publiserer nye råd om utmattelse etter infeksjon og ME/CFS&nbsp;&nbsp;Helsedirektoratet",
+      "sources": [
+        {
+          "name": "Helsedirektoratet",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNV3Z3Qmo3VmJjeTBmTm1IWkRvdjRBUTRmVVJGNm90S3dLaUxkOTZSVXZvVzl6ZVk0c3VCYmJKTXlXeHZ6WnpUSHVlUkh2N1NOUjVCd3lFWTdwNEp4YTdNblpwY3B5M1dlUHNsVHNRQlBnVFY5M3Z6QUExU3lJR0tveG44TFhmRnNnaFdQYWEwU1U2THRhWERuandjNDM3clNSeXRqZHd3d05BUVRmeERJbXZkYWJhMm5W?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "401720f3ce47",
+      "title": "Slik skal ME behandles",
+      "published": "2026-12-15T06:00:00+00:00",
+      "summary": "Slik skal ME behandles&nbsp;&nbsp;NRK",
+      "sources": [
+        {
+          "name": "NRK",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMnEzS0dzLTBHNFFVWjM3c2QtYUJoNXhSV1FYS1FNc2ZCRGVQV3RLM0ZaemdObVBXTE4tWXBmeVBxVzR3cjFVTUJKRTBrQ2lJYjFka2FpNW1NV1hrUENJMlJVbE9GUzJHNGE5VUZxWUlEMWZnM3F4dXBIdG1QOWZ3NXFkLVg3WlZoNDRYN0VyT1ZuUkNEMlV4Qk5DS3hsUGZQWlVtbThsQ0dvdWI3dkM4MTRsSmpxdWp6MnpZZUNCc2ZpRWFtTWtlSU9qMjlVNjQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b3f84d10ebc1",
+      "title": "(+) Ny retningslinje for utmattelse: – I denne saken har noen gått over streken - Dagens Medisin",
+      "published": "2026-12-15T06:00:00+00:00",
+      "summary": "(+) Ny retningslinje for utmattelse: – I denne saken har noen gått over streken&nbsp;&nbsp;Dagens Medisin",
+      "sources": [
+        {
+          "name": "Dagens Medisin",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZ1pVQWJhLVlIN19JWUdmaUx4NzRPUGZBYXJrb0ZKVEUzU09wbG93V0N3V3JOOXZMN0prc09iS0hkOW1RQjJKOVJmc2RwY2xBWDRUcnl6RlBXZHVkWFpGR1l6TWlsMnl0RjgtYmt1eW54SUVpNmhxcExQTnMzcDBXUDBPZlpfcWFVTGxSc0h0c1JxT3hjQm1Fb2VlWGZqVzN5ZE1lWl9RWXY5WllwRzE4LTlrcDBoX21fYk40WUJCeDQ0NHFHM2VLTklCNnRXQnRlVEtWZ05TUUZuUTFTTnRkMkNrOF9zS25Y?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "979db51676ba",
+      "title": "Omda får svensk avtale med varighet på opptil ti år",
+      "published": "2026-12-15T05:02:00+00:00",
+      "summary": "Omda får svensk avtale med varighet på opptil ti år&nbsp;&nbsp;MEDWATCH.no",
+      "sources": [
+        {
+          "name": "MEDWATCH.no",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB0Q1Z3aDEtQ0E5OXgtWExCR2xoMFplRmluU2tXUFNFSVJ0d2hjVklCSmFTT2hDd21VUWRoU0tLT3J3SjRZUkpudUg2dUZIMjV6YUNGLTJyR1V0WHgxOFY0c2s2dG0?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
     {
       "id": "324d2c73976d",
       "title": "Spiser du egg i utlandet? Dette bør du være oppmerksom på",
@@ -15,6 +86,25 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "531dd4a01c7e",
+      "title": "Forskning: Nytt AI-verktøy hjelper med å oppdage nyrekreft gjennom CT-skanning.",
+      "published": "2026-12-14T16:23:40+00:00",
+      "summary": "Forskning: Nytt AI-verktøy hjelper med å oppdage nyrekreft gjennom CT-skanning.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZDVMY0NnVzRUTkdmeGdwT1VDTjZQeDB5cm9lZ1JDcWNfQ0N2aHk3SzdLb2JJaG5NWEZLbTNVLTVrNU5NSmVpM3FySlc1SGtIc09hQi1mbkhWdnBWRUJhcVAzQkhSOWhVUmVidWQ2MlRsUy1Gb0QwZXRoLUx0MFRTcG1DcFprMldpb3VrZ1hQdVkzRVZiZ2VLNWY1bXRpdw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "renal carcinoma",
+          "keyword": "nyrekreft"
+        }
+      ]
     },
     {
       "id": "c8de7403bba1",
@@ -30,6 +120,25 @@
       "matched_keywords": []
     },
     {
+      "id": "22938695a314",
+      "title": "Akutt pankreatitt forårsaket av gallestein; ytterligere ovariecyste oppdaget hos ung jente.",
+      "published": "2026-12-14T10:11:09+00:00",
+      "summary": "Akutt pankreatitt forårsaket av gallestein; ytterligere ovariecyste oppdaget hos ung jente.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMmdNUDlIektVY0xzaGk5OWV6SGtFMEFneXRUOG1oUXVaQlpMRmRwc25NalhBZ2VneXZrQlNvOExGY1gxQ092eHZmczdaSEJ4REctem03eDlzb0lsaXRTdHBZU2lHVFZvZ0tmbHloUEp0ajhhSFJkdDRLcFI0eWZpQjVNMm0tU1pET3FlTFhsRm80OVdQY2NwbEtB?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "pancreatitis",
+          "keyword": "pankreatitt"
+        }
+      ]
+    },
+    {
       "id": "a7b79c4db5a3",
       "title": "(+) Privat helsetjeneste klager på DMP-vedtak om ulovlig reklame - Dagens Medisin",
       "published": "2026-12-14T10:08:02+00:00",
@@ -38,6 +147,19 @@
         {
           "name": "Dagens Medisin",
           "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMkVkbTlIVzBvWTNjVkZnZ000VTRJQjFYajBVTE45V2VjUGhqcDQ5bXE0VU5Xd2haTG9PamdJMWhUTHhVS0UycEhnOEJQUGtuQjA4ejIwQzNkSlFzdWJEMzJlQzAwSVBja3hoU3ZiX0tlUG1raXNUbEVTR0FvQmp1SXR6X0Z5c29CamlHZDhXWUdpQk1aSnNFSGt6aFAwV1BLNTlOQkUwdmNwLUNOMnRjMlhHQTl6Mi12RHVWMTE5RjlOdTkzSVhtUk5TUFBGZ2M4VHc4bXJSUi1URmJILVFpS2F5VQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "ef7d78f68824",
+      "title": "Abbvie blir partner med KI-selskap",
+      "published": "2026-12-14T06:18:22+00:00",
+      "summary": "Abbvie blir partner med KI-selskap&nbsp;&nbsp;MEDWATCH.no",
+      "sources": [
+        {
+          "name": "MEDWATCH.no",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1mSUMwM1pWVkVUbEFSbVVYRlRVcE1ScGs2THZBZE13bDhSMW5LTXFKUHdtaDNZSUprTC1LVWVMUE42TE9sX1F6aC1MbTRBOWViQ0FhMFA5eDJrY3dibWswTUxseFY?oc=5"
         }
       ],
       "matched_keywords": []
@@ -62,27 +184,27 @@
       ]
     },
     {
-      "id": "b9e877ac24bd",
-      "title": "AstraZeneca nær gigantoppkjøp",
-      "published": "2026-12-13T09:18:11+00:00",
-      "summary": "",
+      "id": "3867cbfa266d",
+      "title": "På vakt og sørger for helsen og sikkerheten til over en halv million besøkende på Forsvarsutstillingen.",
+      "published": "2026-12-13T13:57:34+00:00",
+      "summary": "På vakt og sørger for helsen og sikkerheten til over en halv million besøkende på Forsvarsutstillingen.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Finansavisen",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSGI4R1pndjAzUWEyV1E1cWh6aTI5c1BfMFhPcDQ5YkpiZDZOdW52OERhZWFkNjJvRVdJcTBFVUZldjdSYncyNFZoS3BEaTVzMzVPc3c1aDZJZm1IZ3E1ZHVrRUZ3TmRadzNfRFFHa2xfdFBwbzBmNDd5QXFzYnZrUXNQLUl5NmFyaVlv?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZ1YtYi12NjFBbnF0S2pENE1sbURVUmtETHp4U2ZuLU8xazRSVjBBRVZPTm5IcjZZcTFSRDBEWWF1WUN4dGxZNjBwUjVrQnhqQ0ZDc0ROVmppMWxWVllfbXM5SjFMalBjc1d5a19TU3NEekZRQlNHcnNnWkZmX2lKNVZRVEoya0VFZHlVNnBYb1RGbVFYN0RESUtVaEpOSV92Qks3Sg?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "79e3eb86062a",
-      "title": "Hva er de vanlige skadene nybegynnere i pickleball opplever?",
-      "published": "2026-12-13T07:09:48+00:00",
-      "summary": "Hva er de vanlige skadene nybegynnere i pickleball opplever?&nbsp;&nbsp;Vietnam.vn",
+      "id": "2b54c7c78c82",
+      "title": "Når Tet nærmer seg, advarer legene om tre sykdommer som lett kan føre til sykehusinnleggelse.",
+      "published": "2026-12-13T03:48:40+00:00",
+      "summary": "Når Tet nærmer seg, advarer legene om tre sykdommer som lett kan føre til sykehusinnleggelse.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOWFSU0dlZmkycl9Ic0Y5LVRtNUJ6cG40LTQ0YkpJUEw4bE94ZlVDbm5tYmVsTTExMUtLd3FYYVp0aERDQ0tVR2hmRlBHZGt0UjhhYTRpOEdxMl9ORFZPT2N6QXloaHZwYUdsVGRsUkNEc0JjNzFjVDVzckU5OGlvZ0wwZDNINnBSbEw3VA?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zeGNsTzJoRnZSckxscGdpQ3QtRUZtaTl4S0w2eVlUTXdHTGtocFdLQkstc21IWF9BOGYzbU9DN2VEQzM1THJLNmZQWWVsNjlPekFGU0gtYUFBZ3pvOUdZdy1yY1NhQXhEYndPMXM4RHBJcThSMDdaTWdPQjBiV2c?oc=5"
         }
       ],
       "matched_keywords": []
@@ -146,6 +268,19 @@
       ]
     },
     {
+      "id": "6052ee67169c",
+      "title": "Ber om 19 års forvaring for Hønefoss-drapet",
+      "published": "2026-12-11T10:35:59+00:00",
+      "summary": "Ber om 19 års forvaring for Hønefoss-drapet&nbsp;&nbsp;NRK",
+      "sources": [
+        {
+          "name": "NRK",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbkk1RVRkQWxVLUxKeUd1TUdOVzRENEx3Y09fcjB1UnR0Y21pNDkyRmVWMHp2a3A2Z2tYTDRCZXZLZjhCMnRpanhCX2U5M1BuaGdtSkctdDdOdzRNVzJZelNnUUd5RWp1VHlsVjl5dW1LMFV2VVlDaTZTYl9WaXNQdW4zOA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "e09ce50a6387",
       "title": "Galens vaskulære misdannelse: 17 måneder gammel baby gjennomgår spesiell intervensjon.",
       "published": "2026-12-11T08:00:00+00:00",
@@ -172,6 +307,45 @@
       "matched_keywords": []
     },
     {
+      "id": "971a63781f91",
+      "title": "Kriminalitet og rettsvesen, Drap | Har fått diagnose etter drapet: – Selv uskyldige ting gjør at han bærer det med seg - Ringerikes Blad",
+      "published": "2026-12-10T15:15:57+00:00",
+      "summary": "Kriminalitet og rettsvesen, Drap | Har fått diagnose etter drapet: – Selv uskyldige ting gjør at han bærer det med seg&nbsp;&nbsp;Ringerikes Blad",
+      "sources": [
+        {
+          "name": "Ringerikes Blad",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPODlhZklMdmZ6YUd5ZVVrM1JPMHgycWdkdXdmT1lhalZyYmRkTW4xNWxJTXBrQ3FGdERZZkR4RXZBUXU3cWwtazNGLTQzVzBha0MySEUxeHlHa09XRmdNTW0xQU5hV1ZyTFNPdENjMmhySUlJcmJEZV93OXpCVzBtUlFkRlFzUC1xVHJuWmo1ZWdSemFrcVFSN1NHSGtIMW43akZEYnFZWnhjT0JmTnBSeXlHY2ZldE9FUUE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "579891f64b89",
+      "title": "AbbVie skal bruke Latent Labs’ AI-modeller og agenter til å utvikle biologiske legemidler",
+      "published": "2026-12-10T13:28:07+00:00",
+      "summary": "AbbVie skal bruke Latent Labs’ AI-modeller og agenter til å utvikle biologiske legemidler&nbsp;&nbsp;Unite.AI",
+      "sources": [
+        {
+          "name": "Unite.AI",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaC1hWDFiX01MNkxFYUQ1emF4SHUtMHZaRVJySkZiSTc4N1JPMklhNlV3Zi02emVnQlNmUUFuYi0tLTB6RkJNLVBnU3BSeExpbHZ2QjNxUlhGdnc0allidUw1aVpKT0FpeHJ3bWx0TlNha0RmYUJlN3VRcGdaRzFKRS1tUTJieWV1cHFiUDZPb3RrVGxvek1j?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "f177121c76f7",
+      "title": "Retningslinjearbeid på dugnad? - Tidsskrift for Den norske legeforening",
+      "published": "2026-12-10T12:53:49+00:00",
+      "summary": "Retningslinjearbeid på dugnad?&nbsp;&nbsp;Tidsskrift for Den norske legeforening",
+      "sources": [
+        {
+          "name": "Tidsskrift for Den norske legeforening",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE80YXM1TFR1bUpsd2VLYnlFQzNtR2ZhbldMbW1Ec0dyY2pkeWtMRDVzcXFNMndudzZvNFAyN0g1WTlOVDdaSWVSUkhmcVJCdHhnXzh0NVZGN0VTMGNpd2tDS01uRGlST3ItdVlqRHp3Q0ptenViLXVaaTY0WQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "83ed23b21354",
       "title": "Intervensjon for en sjelden cerebral vaskulær misdannelse hos et 17 måneder gammelt barn ved bruk av dobbeltkateterteknikk.",
       "published": "2026-12-09T08:00:00+00:00",
@@ -193,32 +367,6 @@
         {
           "name": "Vietnam.vn",
           "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYzAtZ2RvWXNmd1ZLMHFLOWpGdW5wdXp4WXRkLTY4TU13dnBTeU1EMVI3MUx6QlhQU1F5Y2NCUlpvZG5GRGZwNE9fXzlWMjJqTkdHUUlVQ0ItNFQ4X210Smh3OFA2cE1HSzVCV0JEMHJOMTNmNEFkNVdjZWhmOHhnYzdZYkVjTWxyUXgyZm84QnV3bmozeXhkOHRYcm12Umw5UEJSejF3THp4UQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "3e8177a6917b",
-      "title": "3000 søvnspesialister samlet til spennende samling - Oslo universitetssykehus",
-      "published": "2026-12-08T10:21:32+00:00",
-      "summary": "3000 søvnspesialister samlet til spennende samling&nbsp;&nbsp;Oslo universitetssykehus",
-      "sources": [
-        {
-          "name": "Oslo universitetssykehus",
-          "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPZ21fbllKWExya2FqaE9XYVdrSkNNRWM0WU94VEpqZmVmMzFjTlYwSGlnUEdDU1o0akhMdy1kZTc5TTMxZU85SHF1eXg0NHpKdUljUF9NSFZnUUl2TXFrOXdUWkZQcjloUGNrblhxZ2x4SUVfSGlnaWM4c2YzUDk5Ykt0TG5DcXY3MFVnUTNVbzVha01JRERiVV9lY2FfbmNocWIzUi1DWExkRFZjSnhqSTN3bTZDTkpCX0lkaXJac29WZFBkakhrMDhCS1o1cC12THNJcUpONlp6ZGRRNnUwNWRVZ3laWWxzUkMtLTlfX3A3b1pVTFoxbUktN1UtY0k4R0x4NVhhYzhsTDZQaWFtVWE3UG8tMTJxS2hz?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "f6d2c6fae151",
-      "title": "Nasjonalt tilsynsprogram for produksjon av skjell og andre bløtdyr – prøver analysert i 2025 for kjemiske forurensende stoffer og mikroorganismer",
-      "published": "2026-12-08T07:36:59+00:00",
-      "summary": "Nasjonalt tilsynsprogram for produksjon av skjell og andre bløtdyr – prøver analysert i 2025 for kjemiske forurensende stoffer og mikroorganismer&nbsp;&nbsp;Havforskningsinstituttet",
-      "sources": [
-        {
-          "name": "Havforskningsinstituttet",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB6d1p5LWZLWlJDWEdsUzU2MERnOXhxU2R2X3BOVWI5cjR5eU1PRXJnQXVlSjFLSGFScW1nbkR1aDI3cU9zeVFJRWhqWmgyZ0VOY3d3SVBLSDhJUEVERDVwQ190ZHhUenRESExIOVRhRTFfdnNsWk9lNQ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -264,6 +412,19 @@
         {
           "name": "Rådet for psykisk helse",
           "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZkhzSjlZdzVkakVoTUgtNWt6cWJPQ1l0ZnMzSW5zbEZKUGdCUS1HX1JZa1NhMVdialkxQmJhajJJYXJ6bWRsa191dk9tRGFsM3FVTXlrVVVZQmJlQy13RlpGbE5KSkdMUmRyN2xGQmpHcDhkbXVnLU9EU2FpUHN1R0JXYzJzOFNPYXJtUHduS2d2Ymo5WFp2WTdZTW4?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "35d7f37985d1",
+      "title": "Persontilpasset medisin",
+      "published": "2026-11-20T10:25:40+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "SINTEF",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9UVEJXVnZJMThObzZwM1RsRUhFa2Q5NHZHME91dlh2Z29iMFZYTTh0RXR6Z0VRenRoSnhPTFdNdUJBSC1xN0ItMXhaa0RHX2VaVTNybHRQU2VrMWplRmhrU0MzQnhJc2lkRERFU0ZNZF9tcjVXMVRVQmhQMzdZdw?oc=5"
         }
       ],
       "matched_keywords": []

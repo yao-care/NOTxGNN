@@ -1,7 +1,92 @@
 {
-  "generated": "2026-12-15T02:44:00.236896+00:00",
-  "count": 128,
+  "generated": "2026-12-15T13:52:47.096483+00:00",
+  "count": 131,
   "news": [
+    {
+      "id": "b87d03e8f6f1",
+      "title": "Salmonella fortsatt en utfordring i EU",
+      "published": "2026-12-15T11:45:23+00:00",
+      "sources": [
+        {
+          "name": "MatvareWatch",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE40YkZCaUdvdGpSTUxWWEtqeDVWeVRCRDMxTlZCX1JGaDgxdmE2MWs4N3BPbEhXczlCTHlNRXF1Z0ZZdXdCa1dXTW1RTWxERU1uellYRldpd3YzX0M1TXpZdGNCRnFjUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonella",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "531dd4a01c7e",
+      "title": "Forskning: Nytt AI-verktøy hjelper med å oppdage nyrekreft gjennom CT-skanning.",
+      "published": "2026-12-14T16:23:40+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZDVMY0NnVzRUTkdmeGdwT1VDTjZQeDB5cm9lZ1JDcWNfQ0N2aHk3SzdLb2JJaG5NWEZLbTNVLTVrNU5NSmVpM3FySlc1SGtIc09hQi1mbkhWdnBWRUJhcVAzQkhSOWhVUmVidWQ2MlRsUy1Gb0QwZXRoLUx0MFRTcG1DcFprMldpb3VrZ1hQdVkzRVZiZ2VLNWY1bXRpdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "renal carcinoma",
+          "keyword": "nyrekreft",
+          "related_drugs": [
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "22938695a314",
+      "title": "Akutt pankreatitt forårsaket av gallestein; ytterligere ovariecyste oppdaget hos ung jente.",
+      "published": "2026-12-14T10:11:09+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMmdNUDlIektVY0xzaGk5OWV6SGtFMEFneXRUOG1oUXVaQlpMRmRwc25NalhBZ2VneXZrQlNvOExGY1gxQ092eHZmczdaSEJ4REctem03eDlzb0lsaXRTdHBZU2lHVFZvZ0tmbHloUEp0ajhhSFJkdDRLcFI0eWZpQjVNMm0tU1pET3FlTFhsRm80OVdQY2NwbEtB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pancreatitis",
+          "keyword": "pankreatitt",
+          "related_drugs": [
+            {
+              "slug": "lanadelumab",
+              "name": "Lanadelumab",
+              "url": "/drugs/lanadelumab/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "5b93532f8aa1",
       "title": "Salmonella fortsatt en utfordring i EU - NTB Kommunikasjon",

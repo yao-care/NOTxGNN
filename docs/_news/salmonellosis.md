@@ -3,7 +3,7 @@ layout: default
 title: "Nyheter om salmonella (salmonellosis)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om salmonella (salmonellosis). 4 saker, 3 relaterte legemidler."
+description: "Helsenyheter om salmonella (salmonellosis). 5 saker, 3 relaterte legemidler."
 permalink: /news/salmonellosis/
 last_modified_at: 2026-12-15
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om salmonella (salmonellosis)?">
-<strong>salmonella (salmonellosis)</strong> har for tiden <strong>4 nyhetssaker</strong> og 3 relaterte legemidler.
+<strong>salmonella (salmonellosis)</strong> har for tiden <strong>5 nyhetssaker</strong> og 3 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ Denne siden samler de siste helsenyhetene om «salmonella» og viser separat leg
 </ul>
 </div>
 
-## Relaterte nyheter (4)
+## Relaterte nyheter (5)
+
+### [Salmonella fortsatt en utfordring i EU](https://news.google.com/rss/articles/CBMiZkFVX3lxTE40YkZCaUdvdGpSTUxWWEtqeDVWeVRCRDMxTlZCX1JGaDgxdmE2MWs4N3BPbEhXczlCTHlNRXF1Z0ZZdXdCa1dXTW1RTWxERU1uellYRldpd3YzX0M1TXpZdGNCRnFjUQ?oc=5)
+
+2026-12-15
+
+Kilde: [MatvareWatch](https://news.google.com/rss/articles/CBMiZkFVX3lxTE40YkZCaUdvdGpSTUxWWEtqeDVWeVRCRDMxTlZCX1JGaDgxdmE2MWs4N3BPbEhXczlCTHlNRXF1Z0ZZdXdCa1dXTW1RTWxERU1uellYRldpd3YzX0M1TXpZdGNCRnFjUQ?oc=5)
+
+---
 
 ### [Salmonella fortsatt en utfordring i EU - NTB Kommunikasjon](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYU9RczJkYVNKenVxeTZ2eW1ZNG92QTZQVTRPUG5lcmQzOXBBNVRaUC00dEFwcUdYX0RscmdfbW1JWEhYeGM4Vk1DaE1QQXFkOUlkcEY0NHlWY2Y1VEtoY2thSjdZVF9Mcmd6TnJxU1ZVcFlLekhROWU0aW8xeURNWkYtZ3dvSGszVkcwNzZzR09zMmVoRlhYTWhTaWxyUXVYNlV1MGZNWU92Y1RVTzZ4ZXZDc2JpWm44OXRv?oc=5)
 
