@@ -1,408 +1,213 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-14T17:14:11.515433+00:00",
-  "count": 26,
+  "fetched_at": "2026-12-15T02:42:56.887437+00:00",
+  "count": 11,
   "queries": [
-    "ventrikkelseptumdefekt",
-    "venøs tromboembolisme",
-    "vibrio",
-    "vibrioinfeksjon",
-    "vitaminmangel",
-    "von Gierkes sykdom",
-    "yrkesrelatert eksem",
-    "ytre øregangsbetennelse",
-    "Øyesykdom",
-    "åpenvinkelglaukom",
-    "åreknuter",
-    "åreknuter i bekkenet",
-    "øsofaguskandidiasis",
-    "øsofagussår",
-    "øsofagusvaricer uten blødning",
-    "16p11.2-mikrodelesjonssyndrom",
-    "22q13-deletjonssyndrom",
-    "ADA-mangel",
-    "ADHD",
-    "AL-amyloidose",
-    "ALCAPA",
-    "Aarskog-Scott-syndrom",
-    "Aarskogs syndrom",
-    "Abnormal gastrinsekresjon",
-    "Agorafobi",
-    "Akne",
-    "Akrodermatitis chronica atrophicans",
-    "Akutt intermitterende porfyri",
-    "Alvorlig ikke-proliferativ diabetisk retinopati",
-    "Amenoré",
-    "Amyotrofisk lateral sklerose",
-    "Anafylaksi",
-    "Ankyloserende spondylitt",
-    "Atrofoderma vermiculata",
-    "Autoimmun oofoitt",
-    "Autosomal trombocytopeni med normale blodplater",
-    "Bacteroidaceae-infeksjon",
-    "Bakteriell artritt",
-    "Bekhterev",
-    "Bekhterevs sykdom",
-    "Benign paroksysmal torticollis hos spedbarn",
-    "Bilateral parasagittal parieto-occipital polymikrogyri",
-    "Blau syndrom",
-    "Blaus syndrom",
-    "Brakydaktyli-syndaktyli-syndrom",
-    "Brenner-tumor",
-    "Bronkitt",
-    "Brystkreft hos kvinner",
-    "Bulbær polio",
-    "C1-hemmermangel",
-    "CETP-mangel",
-    "CMV-infeksjon",
-    "CSWS",
-    "Cauda equina-syndrom",
-    "Chagas kardiomyopati",
-    "Choroideremi",
-    "Dermatitt",
-    "Diabetisk katarakt",
-    "Diabetisk nefropati",
-    "Diabetisk retinopati"
+    "paratyfus",
+    "periodisk paralyse",
+    "peritonealt mesoteliom",
+    "persisterende føtal sirkulasjon",
+    "pityriasis lichenoides et varioliformis acuta",
+    "plateepitelkarsinom",
+    "plateepitelkreft",
+    "pleuralt mesoteliom",
+    "pneumocystis-pneumoni",
+    "pneumocystose",
+    "podagra",
+    "polypp på stemmebåndet",
+    "postinfeksiøs utmattelse",
+    "postinfeksiøs vaskulitt",
+    "postinfeksiøst syndrom",
+    "postural ortostatisk takykardisyndrom",
+    "preeklampsi",
+    "priapisme",
+    "primær amyloidose",
+    "primær frigjøringsforstyrrelse i blodplater",
+    "primær hyperoksaluri",
+    "primær skleroserende kolangitt",
+    "progesteronreseptornegativ brystkreft",
+    "progesteronreseptorpositiv brystkreft",
+    "prostataleiomyom",
+    "protrombinmangel",
+    "pseudoakondroplasi",
+    "pseudoallergi",
+    "pulmonal arteriovenøs malformasjon",
+    "pulmonal hypertensjon",
+    "pulmonalklaffesykdom",
+    "pulsåreutvidelse i hjernen",
+    "pyruvatkinasemangel",
+    "rastløse bein",
+    "relapsing-remitting MS",
+    "renal osteodystrofi",
+    "rennende øyne",
+    "restless legs",
+    "retinitt",
+    "rhesusimmunisering",
+    "rhesussykdom",
+    "rhinitt",
+    "ringorm",
+    "salmonella",
+    "salmonellainfeksjon",
+    "salmonellose",
+    "schizofreni",
+    "schizoid personlighetsforstyrrelse",
+    "schizotyp personlighetsforstyrrelse",
+    "schuppenflechte",
+    "seboreisk eksem",
+    "seboreisk keratose",
+    "senebetennelse",
+    "sentronukleær myopati",
+    "septisk artritt",
+    "septisk leddbetennelse",
+    "serpinopati med toksisk serpinpolymerisering",
+    "sigdcelle-betatalassemi",
+    "simianimmunsviktvirusinfeksjon",
+    "sinusitt"
   ],
   "failed": 1,
   "news": [
     {
-      "id": "b21da1f2786a",
-      "title": "Mangel på D-vitaminer kan gjøre oss syke. Er kosttilskudd løsningen? - Aftenposten",
-      "published": "2026-12-10T18:12:05+00:00",
-      "summary": "Mangel på D-vitaminer kan gjøre oss syke. Er kosttilskudd løsningen?&nbsp;&nbsp;Aftenposten",
-      "sources": [
-        {
-          "name": "Aftenposten",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSTc0SVBMWVVFUnBsSTVsbk1ZOTN3VTJpU2NQNFNCREF2V2JfZzduVmNTcExDZkFqd0FTMHRqMEFSaVVsYkJLbHh6NlYteWFKSzktYUUtWHUtUzFQcnAxTHJHcFJUTDRMd29LMVVfT0pmZ25mUHZKWURRaXViZnc3ZVU5dTVaaG5yZjlTYkhINWJJc2FVX3JtYmpBVzR0dw?oc=5"
-        }
-      ],
-      "query": "vitaminmangel"
-    },
-    {
-      "id": "cc208b2d080e",
-      "title": "Slik husker de biskopen - Vårt Land",
-      "published": "2026-12-10T11:23:33+00:00",
-      "summary": "Slik husker de biskopen&nbsp;&nbsp;Vårt Land",
-      "sources": [
-        {
-          "name": "Vårt Land",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OUEE0OHFjREJwb3VTVnlMNy1vZ2Q0UnRja2YwVl96YmV1VHBUWlpRbV9KUzFtekdpREhqVVc0aXFfMFV3OFNMUHhmV2pna1UtcFM4R2NMQlZFOWY5NHpjT0RMVHNHMnVPR3c?oc=5"
-        }
-      ],
-      "query": "Øyesykdom"
-    },
-    {
-      "id": "59634fd92ac8",
-      "title": "Tidligere Stavanger-biskop Ivar Braut er død - Stavanger Aftenblad",
-      "published": "2026-12-10T10:27:53+00:00",
-      "summary": "Tidligere Stavanger-biskop Ivar Braut er død&nbsp;&nbsp;Stavanger Aftenblad",
-      "sources": [
-        {
-          "name": "Stavanger Aftenblad",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWE9YZzNIYUNjeHg5eG9yVWlja3RXR0NNclpsczRYMU9oelRzZ2RFcHgzTS00SUdXVW4wMkZiSVExbllDaVVvUkk4RlU5YjZPYUcyMEJnTFE0RmdwNGpaSWI4RlBEWHdxdDRTWFhxQS1sV1RSaXpIZndKUTZOZC1fX2Z5MmY5SGEtNUE3Ui1jU3BmWUk?oc=5"
-        }
-      ],
-      "query": "Øyesykdom"
-    },
-    {
-      "id": "603e0cadd032",
-      "title": "God morgen, Bergen! - Bergensavisen",
-      "published": "2026-12-09T04:47:31+00:00",
-      "summary": "God morgen, Bergen!&nbsp;&nbsp;Bergensavisen",
-      "sources": [
-        {
-          "name": "Bergensavisen",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA0VkVlQWZqc0g4S21MUk4wWTJVSWdadWg1WGllcFN1X2Vka0pFMG53UGloeDZ5WVRiNHEtT1JoejlZQWlueWlDT1k0TjhyUWw1aTdpX2JLY29tbVlHamc?oc=5"
-        }
-      ],
-      "query": "Øyesykdom"
-    },
-    {
-      "id": "1cb8da4b4a90",
-      "title": "Marit (51) lever med arvelig øyesykdom: – Avlysning skaper uro - Bergensavisen",
-      "published": "2026-12-08T19:42:01+00:00",
-      "summary": "Marit (51) lever med arvelig øyesykdom: – Avlysning skaper uro&nbsp;&nbsp;Bergensavisen",
-      "sources": [
-        {
-          "name": "Bergensavisen",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPaFVPQU5GMzEyYTg3MVYzWXUzTWRwTG1DTXVIMDFmeWNFTDlkZ0hKSUl4bEhhUzgxZHRrSUo3X2FLeVRZRHVkcTg4VVJsY01sdHlZNjluTzVTdlYyMTRTejRkSTZVUWIxU0NjX0lsdGVJUUNPQVExN1oyVHd6d292Q0lubnUyRXlxRklidlMtaERadVZMNjhSYUNHQnVPWHFERnFHM3h5ZmFmaXhHZ1lUckRCQ3RmSWl1M0lJc3hrRnJPZE8tNU5R?oc=5"
-        }
-      ],
-      "query": "Øyesykdom"
-    },
-    {
-      "id": "2d69427c06fd",
-      "title": "Åreknuter: En stille sykdom med høy risiko for farlige komplikasjoner. - Vietnam.vn",
-      "published": "2026-12-14T10:39:28+00:00",
-      "summary": "Åreknuter: En stille sykdom med høy risiko for farlige komplikasjoner.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORjFJaldxbGs4MzJaLURaOTJ5aWtFNVh5TVJmX1QxaU1DVlp4dGY1ZTRhWVNJTXNxc3FuOHhtb2dGTjRha0htRW5hcGdMcDZOZTNZMmV3eF9WU1RCbTFnOTRoZnFvUERkc3MyaWlLRTlOM2pfZzVlWjZ4WGtsMkcyVmQzV3BHV3R0c2RUVHZDSjdMYUx0?oc=5"
-        }
-      ],
-      "query": "åreknuter"
-    },
-    {
-      "id": "b7551a99d964",
-      "title": "Mener FHI at det plutselig er trygt for gravide å ta ADHD-medisiner? - Aftenposten",
-      "published": "2026-12-14T15:00:00+00:00",
-      "summary": "Mener FHI at det plutselig er trygt for gravide å ta ADHD-medisiner?&nbsp;&nbsp;Aftenposten",
-      "sources": [
-        {
-          "name": "Aftenposten",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQmN5OE5ieVBFam5aejNHaUpRbnNHNUxNRktzUHdQTXAzN284cjJGcDhhTnFIeVNseTZWc2lTQ2E1OHNMc0xyYkFnZmM1UlNBdUFGYy0zXzJVZXJydnpfazBqU3pBMWkxRXI3V0lJNWZUM2k1NDRqSHdtbGZsY1ZhQndDU2xxMndkNy1xbzJoUjZsZGQ5TTV2Nm1qRm0tc0ZnNHl2NHJJeG45cmNLV0MxYmE3MENqTzRHQzVLMkR1cTJ2MGpBTDA3cGNlUXZKdER4VGFaWA?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "4062b37777be",
-      "title": "Når psykisk uhelse blir inngangsbilletten til hjelp - Psykologisk.no",
-      "published": "2026-12-14T14:23:58+00:00",
-      "summary": "Når psykisk uhelse blir inngangsbilletten til hjelp&nbsp;&nbsp;Psykologisk.no",
-      "sources": [
-        {
-          "name": "Psykologisk.no",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQN1dYT21ma1IwRFlBWXhBWXNhY0RCRXZmU3RXZzBsZmlPZUJkeVR2RWZxSEpxYURpMHZrdkFuSm1SV0pyZnJlZWJLMEV0WTMzV2lUYnFJMWZzNTd0enk3c3hxN1dkUlJBeU5qSm1FNWk4NTJXZ21WWEdxbWoxZ0R5LW4zN1JMQWdwUHFIa2xOSXRLQm93S0lLbURkM1ljYWd4YmEtMl95WHRITlgwSnpzYmNhbWJBYnZudnBJTA?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "efb4a3c64e86",
-      "title": "Snakker ut om diagnosen - Nettavisen",
-      "published": "2026-12-13T12:03:17+00:00",
-      "summary": "Snakker ut om diagnosen&nbsp;&nbsp;Nettavisen",
-      "sources": [
-        {
-          "name": "Nettavisen",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdkhoVXpQeVRQbVZxSWIxQTB2ZmktaUZXNHJfYzhZZ3gtejUwcHBlOXdlVnQ0TFVZR0dYZXU4QjVNMUdJS21ROUlYSVpnWkwybF9yM252aGFCcWJ1LVE2Tl9WZHFJNmtoWFB0RHZSNnQ2SzlKdVJLcWs5LTZHRVZTblpnNElTZF9MblIzSExTbVlOSk5LVFE?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "98626d443079",
-      "title": "Medisinering for ADHD - altaposten.no",
-      "published": "2026-12-13T05:00:00+00:00",
-      "summary": "Medisinering for ADHD&nbsp;&nbsp;altaposten.no",
-      "sources": [
-        {
-          "name": "altaposten.no",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Ya1otMjNxU04zZVVGampqeExRcGJjdmtHaEFfYXUzV05wRXdTaU5ZVzN1NjRVeGFvUFk0bFJ6dGN6ZUtjejgzZlByXzlSV2NaUHhCNWl0QW41Nl9XRUI0N0lBcDRTRjFTUkhKb2p4UGdwTlU?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "319310e25f72",
-      "title": "Håvard Lilleheie åpner opp om diagnosen - Nettavisen",
-      "published": "2026-12-12T08:52:47+00:00",
-      "summary": "Håvard Lilleheie åpner opp om diagnosen&nbsp;&nbsp;Nettavisen",
-      "sources": [
-        {
-          "name": "Nettavisen",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQTJGeVBrZjBRZnhWVlBEMVZpNGpKQUdXWnZPQmFoTjFnQnp5TXRKVzNaNDcxeWI4TjM3cnk0VWhYQ0d5QWJaMEgyd0ozMExtZU9RY3ctUGpDeHlpQ0JNQzJiN29fZWJlS2xlbWtnS1BVWFBUSWFoSXUxZ0pDamhBRGViR1dvVENpZFlkOWUxNGJVNklXeHlhTg?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "5c9a28d9aae9",
-      "title": "– Det var på en måte litt parterapi - Klikk.no",
-      "published": "2026-12-11T18:45:00+00:00",
-      "summary": "– Det var på en måte litt parterapi&nbsp;&nbsp;Klikk.no",
-      "sources": [
-        {
-          "name": "Klikk.no",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZFRxRE0xVGlJamJBVXJiV2pCY0xkVEpZX3FWYjIwOE1yaEpxUGg5YzQ2ZDhqRlk4SktzQnZ4Y1ZKTW9uenZEQzQ5TGhUVGxzNmhOM3ltSWZVNzVSdjY1ZWktS0M4VnJvTVc2RFBBdndHSmgxTDh4OGlQaXNBTlpZWUJRcTZWVGNqdEJkUjNaTU9kdHJkbmFORmdTUHV3bEdwcjJOLQ?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "694b4a7daf52",
-      "title": "Tre ganger så mange får ADHD-diagnose i Brønnøysund som i Sandnessjøen - Helgelands Blad",
-      "published": "2026-12-11T08:50:59+00:00",
-      "summary": "Tre ganger så mange får ADHD-diagnose i Brønnøysund som i Sandnessjøen&nbsp;&nbsp;Helgelands Blad",
-      "sources": [
-        {
-          "name": "Helgelands Blad",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLUFseWI1Y3A2WkdUcmRLNERJcnVYMjNpZ3pLMnRlYm9uVzltZkRYXzhjS2JNMlFZdFBjVFFsXzlqNGc0TW41eUpUa0NuU2M1eFlENkpLb3dXZFk0X0I1MGp5dEl4Z2JUR0I4WDlaRG9QRXdNR0hoYW5Bd3plclNXT1dHakROWVR6NkwtZ2N2VjFHd2ZOdGU2di1fQVJ6QVJ5b211bVM2OU0?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "d8c4ab3f016c",
-      "title": "Tre ganger så mange får diagnosen i Brønnøysund som i Sandnessjøen - banett.no",
-      "published": "2026-12-11T07:06:35+00:00",
-      "summary": "Tre ganger så mange får diagnosen i Brønnøysund som i Sandnessjøen&nbsp;&nbsp;banett.no",
-      "sources": [
-        {
-          "name": "banett.no",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYXVERVZrUE5iclkzQTdORUlfV1lzQzhndjg0cUgxS09vMU5uVE0tdG9sdFNGZUhUSXNGVGV2T3hleGtFdEVaWWh3Zm9rbkhnUTJUYmxyNzRQa1g3ZFowNktHZTJvd3V1dS1wZTdCVTh0Ymk4ZkRDZW1MVzhmdXJPYlllYVZjU2dlb1RSU0tKcDNSMUJQVGpOeElMeUpvZWN2cDE3SEtBclRLandCUFd3QzVWSEs?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "3e1aadae84ce",
-      "title": "Hvordan inkludere medarbeidere med ADHD og andre nevrodivergente på arbeidsplassen - Dagens Perspektiv",
-      "published": "2026-12-10T12:04:19+00:00",
-      "summary": "Hvordan inkludere medarbeidere med ADHD og andre nevrodivergente på arbeidsplassen&nbsp;&nbsp;Dagens Perspektiv",
-      "sources": [
-        {
-          "name": "Dagens Perspektiv",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOXdmQ3FkdW5vcFQ3V01CaVB4dDRZbUtWWmNhMjhaeGVIdXE1ZG5CU0ZuMFlDRlpoMmd5STRiN3I0eXRkZkt1a3BUSVU4X0o2MWNyOFNJYlFaXzV0QmhRd25pdDdYQUxMTFFXME5faHdmZ3NRVnNILU8xbXFVUGFZd0VBOHRYUzVGUS1rWVlkSlhhVk5OdWJuQnBiN0lSMDJNQk0tYWtZZFFkR045UWpuQ3E0Nm9tNHNmT3dBM0pxcjZmLVRyakNVWGxB?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "d2c340a7ba97",
-      "title": "(+) Vi har oversett en hel gruppe med ADHD og autisme - Psykologisk.no",
-      "published": "2026-12-09T05:00:00+00:00",
-      "summary": "(+) Vi har oversett en hel gruppe med ADHD og autisme&nbsp;&nbsp;Psykologisk.no",
-      "sources": [
-        {
-          "name": "Psykologisk.no",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRlM2bUIwNGFDYlRHT2YyemJUOEg4MWdwV2VWU3lmYmRvZnZkUW9YVHVGMFRYRVlmN2M0VDZvMEhDa0RtejlvN3V0QWpRWlB3ZWp3bjY3Q2N1Q0VXNW1XdExobUNDb3lma0p1dUFoVkdWTXRnWVNQclA3Y3VNWTZPQzA4b1J3QUxNOHhGRlM5cWNiQ3BsSXZQOEIyUk1hQ0pscGRaY21aa1lBZXBwaklmLUdiVlB3NjlYV2tITkxtTXota1BqWm5sXw?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "4d8ed504f493",
-      "title": "Ikke skjedd siden 1960-tallet: – Revolusjonerende behandling av hårtap - Nettavisen",
-      "published": "2026-12-11T04:39:46+00:00",
-      "summary": "Ikke skjedd siden 1960-tallet: – Revolusjonerende behandling av hårtap&nbsp;&nbsp;Nettavisen",
-      "sources": [
-        {
-          "name": "Nettavisen",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLWZmZ2QyX2F0dmJpbE13OGplV1FFTHpvMEJxQ3VadG5mMlFlR21uZzU3LXFuVzVONExvbWRTbkVCcU1XSG43RHV3VGZuZXgzSzFBYlpMb0o5NFFFWVVmXzVqMmZYanIwNW9FZmFBRWhNbFFaZFRvU3paaDBLUklpZkdFZnYyaWVwVGFVQ0ZFQnVodWRXNXRNZjIzNUlfSndUNThZMFNEdTRkQk1xRy1Pb2xnaw?oc=5"
-        }
-      ],
-      "query": "Akne"
-    },
-    {
-      "id": "3baf574b54a8",
-      "title": "Snakker ut om sjukdommen: – Gikk ut uten noe håp - rbnett.no",
-      "published": "2026-12-09T19:58:51+00:00",
-      "summary": "Snakker ut om sjukdommen: – Gikk ut uten noe håp&nbsp;&nbsp;rbnett.no",
-      "sources": [
-        {
-          "name": "rbnett.no",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUklEMVVidExkVF9oWWFmeVlIWkZJRk1xRFNZRFc3Vnlxdk1FTHpqVG5tcmN2aXNZazR0azRmcTJNOUpTSWZsQnNneEdlZTFyU1d3bjJKaTZ4SEFzWFZyZzE0VDg3RU51ZFpSbzhVR0RtMWdacGlPcUNDY1RFUHROaUFZV01ENFJWNDlva05FcmdvcmczeURxZTdKUHFzUUlmamVmRWs3Z1ZydnZXTzRV?oc=5"
-        }
-      ],
-      "query": "Amyotrofisk lateral sklerose"
-    },
-    {
-      "id": "70f858d0a2a3",
-      "title": "Hai Phong barnesykehus åpner en spesialistklinikk for hudpleie. - Vietnam.vn",
-      "published": "2026-12-14T14:09:49+00:00",
-      "summary": "Hai Phong barnesykehus åpner en spesialistklinikk for hudpleie.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQa01hYzk2aXpYXy1SQl9Tckd0OFZPclBfY0V4Q1g0UHhqQ1h1X0FLam9tdVhaUncwLXBGbEJ0aktHMDNfMmJyc0Y3VVR6R2IxMmJJTE0tX1I0Ymx3OGphNWZPWE5UTGFGNGNYdEFHYlY1Q0FEcUcxWnQ4RVhRZVg0X3k1aVQzSk1wbnhN?oc=5"
-        }
-      ],
-      "query": "Dermatitt"
-    },
-    {
-      "id": "931152e503fe",
-      "title": "Sanger og melodier fyller landsbyen med glede. - Vietnam.vn",
-      "published": "2026-12-12T17:49:44+00:00",
-      "summary": "Sanger og melodier fyller landsbyen med glede.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MNXpWeHBEbjhsVlpRNkF3MXJGSVFZTEk4UzRGNEJvaTg2cVJSTzlhMFlNV19lZ2hjdnF3X1JUUkRnU1k2ZzBnLWZOV3o1X1JzZHd1dmNqclJnbFFTajRjNnFOMDZjb19lWmlwaQ?oc=5"
-        }
-      ],
-      "query": "Dermatitt"
-    },
-    {
-      "id": "ee11387839ee",
-      "title": "Fire bussruter fra Hai Phong til Hanoi vil endre destinasjonsterminaler fra slutten av desember. - Vietnam.vn",
-      "published": "2026-12-12T15:37:40+00:00",
-      "summary": "Fire bussruter fra Hai Phong til Hanoi vil endre destinasjonsterminaler fra slutten av desember.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdzJXTk56Wk1yeEU3MzRnbjNCMnFfRmlYd05NVHFOS2NyZDhyNFpQRkJzVDdETk1OQTJabHZjaUh6cmJ6QTBVcm9RaUxLSjhaQU14bHBJQkVlUEZmR1dYcVg4UWZCdHJPQ1pxSnZYNE9KS3ZRSk1ERU9YLTRBbVFreWdza3BaWTNtQUhIcGZqa3dQVThRS3c?oc=5"
-        }
-      ],
-      "query": "Dermatitt"
-    },
-    {
-      "id": "901a716e74c5",
-      "title": "Fint støvteppe i Hanoi: Advarsel fra et ledende dermatologisk sykehus. - Vietnam.vn",
-      "published": "2026-12-11T16:00:27+00:00",
-      "summary": "Fint støvteppe i Hanoi: Advarsel fra et ledende dermatologisk sykehus.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVTdNVjE4RDVhMU5aTkV0RTdxcks5N2NTTzVqa0tYYllDdXpUWlU4N1Q0OEpRWWxjYnd6NW54NmJoalNNdl9nbEE0OVVXYlVFWmxPdE9xTjVhYXVhNGU1RTQtR1owS1pFNzZVNENIdHI4MGxCc1NudmQ3N1VWcUxzOUJkeXJCSFV1VjBYbVVXd3RoZw?oc=5"
-        }
-      ],
-      "query": "Dermatitt"
-    },
-    {
-      "id": "bcb3e2dd4f89",
-      "title": "Finansdepartementet har ennå ikke gått med på å øke pålydende verdi på tradisjonelle lotterikuponger til 50 000 VND. - Vietnam.vn",
+      "id": "e09ce50a6387",
+      "title": "Galens vaskulære misdannelse: 17 måneder gammel baby gjennomgår spesiell intervensjon. - Vietnam.vn",
       "published": "2026-12-11T08:00:00+00:00",
-      "summary": "Finansdepartementet har ennå ikke gått med på å øke pålydende verdi på tradisjonelle lotterikuponger til 50 000 VND.&nbsp;&nbsp;Vietnam.vn",
+      "summary": "Galens vaskulære misdannelse: 17 måneder gammel baby gjennomgår spesiell intervensjon.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNX2NaOTNWQzRPbVpUOUdYWjB6c3FWRnhTeTVBcU1tcHIxZWFEYUtpcFRQRkFhSXBHZ25yYjE4Q19qc2VzU3Q5bFBPRnItRWZhTjJaZjdIMGdQdlpRM09YUjJrZU1hV29MdnlFc2xXMHB4QzRsbmVGM1dzYnNFTE5IcFVsSm9vcksyYmtTX3duYVB1aWNxOW9rcThlVTdtbnlN?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUTdFOThoS1ZtSWc4YnFOYnBOOFdmLW5MT2E2eFR3Znd5YXJBUUd0WGFpRW9GdXFHX0xXMVBuZW50SWJJMkdkOVVfalZFb3BjT1ZJd3VkbThHMUhjQzBmZ0tVdVF2cS1JRDh4Y3JjQmc4WngxeWE2bEhneGdReUxBTXhTWVBNYk54by1mekt3b3hYS1lnRGpFbXVJRnZTZXc?oc=5"
         }
       ],
-      "query": "Dermatitt"
+      "query": "pulmonal hypertensjon"
     },
     {
-      "id": "fefee609cbdb",
-      "title": "Tilgang til løsninger for å støtte behandling av atopisk dermatitt hos barn. - Vietnam.vn",
-      "published": "2026-12-11T06:45:23+00:00",
-      "summary": "Tilgang til løsninger for å støtte behandling av atopisk dermatitt hos barn.&nbsp;&nbsp;Vietnam.vn",
+      "id": "83ed23b21354",
+      "title": "Intervensjon for en sjelden cerebral vaskulær misdannelse hos et 17 måneder gammelt barn ved bruk av dobbeltkateterteknikk. - Vietnam.vn",
+      "published": "2026-12-09T08:00:00+00:00",
+      "summary": "Intervensjon for en sjelden cerebral vaskulær misdannelse hos et 17 måneder gammelt barn ved bruk av dobbeltkateterteknikk.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTVhmY1BRdG44aFg5YkpXc3BIY25oYUFZWndyWUZib3BjVTFSTUY1Tno1SDI0R3VsbjdIR1k3Y1EtZ2Q4RjI3d1pLV2RpWThTRWpUX1QzUTBsNnZna2tjM0VCT2Z0NkdxdVk1dU9lN05jQWhaVkdFUW9EUjZMVkFrRXptMy1UTGRBenpmZ2hNNTRaYlk?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdGNHb05JVUJBcTFzeUt6dThYOTZPc0NBRVJ6Njc0aV9pdXUyal9TYzQxdGotZVp4eWJQVmJXNTR5cVdmNnRxdS12Z3dPdF9uUm9qY3ZMYVNtQnpFUU05YjEzVkR2LU5HS0hxUnlLQW5tcS1xaHdZOGdpU3psZnFsLVU4Rk1TY29NbWFZU0RQMUdJc05IbUtSMlgwMnFVNTZITWJMRXdzMlJQcktYdzk5b01lSQ?oc=5"
         }
       ],
-      "query": "Dermatitt"
+      "query": "pulmonal hypertensjon"
     },
     {
-      "id": "64970ecd86ac",
-      "title": "Ca Mau øye- og hudsykehus: Mottar toppmoderne utstyr for fundusfotografering. - Vietnam.vn",
-      "published": "2026-12-14T02:23:04+00:00",
-      "summary": "Ca Mau øye- og hudsykehus: Mottar toppmoderne utstyr for fundusfotografering.&nbsp;&nbsp;Vietnam.vn",
+      "id": "f850474171b9",
+      "title": "Myndighetene i Can Tho grep raskt inn hos en 17 måneder gammel gutt med en sjelden Galen-vaskulær misdannelse. - Vietnam.vn",
+      "published": "2026-12-09T08:00:00+00:00",
+      "summary": "Myndighetene i Can Tho grep raskt inn hos en 17 måneder gammel gutt med en sjelden Galen-vaskulær misdannelse.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPc3haMk1CMFJ4eDJobzJEYjRuRmxMYkE5Zl9MYVlySS0tVElYRDNza0FwUWRJWkF0VnRrZlhsU1BDSkdlSnVmb2pOdW9sMi0yS0Z6WTNjZHhtcHY2dWhSVWVMaWNkNXJhYkFSWk1ZNy1yVXhpTGNiVDRMYUZXTENLa2VrNGdyZVF6TTBGQUQ2UnY2ZjVoTmhicGo0Z0lhS3lM?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYzAtZ2RvWXNmd1ZLMHFLOWpGdW5wdXp4WXRkLTY4TU13dnBTeU1EMVI3MUx6QlhQU1F5Y2NCUlpvZG5GRGZwNE9fXzlWMjJqTkdHUUlVQ0ItNFQ4X210Smh3OFA2cE1HSzVCV0JEMHJOMTNmNEFkNVdjZWhmOHhnYzdZYkVjTWxyUXgyZm84QnV3bmozeXhkOHRYcm12Umw5UEJSejF3THp4UQ?oc=5"
         }
       ],
-      "query": "Diabetisk retinopati"
+      "query": "pulmonal hypertensjon"
     },
     {
-      "id": "ea083e4e7839",
-      "title": "Kim (49) var småbarnsfar da han «ble blind på et kvarter»: – Jeg tenkte: Hva faen er det som skjer? - Drammens Tidende",
-      "published": "2026-12-13T02:55:00+00:00",
-      "summary": "Kim (49) var småbarnsfar da han «ble blind på et kvarter»: – Jeg tenkte: Hva faen er det som skjer?&nbsp;&nbsp;Drammens Tidende",
+      "id": "3e8177a6917b",
+      "title": "3000 søvnspesialister samlet til spennende samling - Oslo universitetssykehus",
+      "published": "2026-12-08T10:21:32+00:00",
+      "summary": "3000 søvnspesialister samlet til spennende samling&nbsp;&nbsp;Oslo universitetssykehus",
       "sources": [
         {
-          "name": "Drammens Tidende",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQV3FkcnREcmdURlJBbXhVckp4a2RKMUJqeERvQ2ttbTdOaFpVM1BtY3Ruc0VQck1RZUF0UDMzUGROVTJpMmRqek5LcVZab3d1NWplbDFyMmN0QnprUVFaeFJ3ek4yc3puSVc3SzZTQlF0WkwyTEVMcEx6TlhvYmU4eHVoQlhMU3BQdUhhRXhkYXB2a3MzRzJfSzY1MEY5a0ptQ0hoSnpLdmwzY1B3RW1Dbi1uelZzNldCWjE5QnYtUQ?oc=5"
+          "name": "Oslo universitetssykehus",
+          "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPZ21fbllKWExya2FqaE9XYVdrSkNNRWM0WU94VEpqZmVmMzFjTlYwSGlnUEdDU1o0akhMdy1kZTc5TTMxZU85SHF1eXg0NHpKdUljUF9NSFZnUUl2TXFrOXdUWkZQcjloUGNrblhxZ2x4SUVfSGlnaWM4c2YzUDk5Ykt0TG5DcXY3MFVnUTNVbzVha01JRERiVV9lY2FfbmNocWIzUi1DWExkRFZjSnhqSTN3bTZDTkpCX0lkaXJac29WZFBkakhrMDhCS1o1cC12THNJcUpONlp6ZGRRNnUwNWRVZ3laWWxzUkMtLTlfX3A3b1pVTFoxbUktN1UtY0k4R0x4NVhhYzhsTDZQaWFtVWE3UG8tMTJxS2hz?oc=5"
         }
       ],
-      "query": "Diabetisk retinopati"
+      "query": "rastløse bein"
+    },
+    {
+      "id": "f0b442f9690e",
+      "title": "Behandling av tilstanden «å gråte uten å føle seg trist» - Vietnam.vn",
+      "published": "2026-12-12T08:10:00+00:00",
+      "summary": "Behandling av tilstanden «å gråte uten å føle seg trist»&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE14bnJOSl9XVDEwX3FzLWl6VTgwYl9oNk1PQl9EWEZhMVNRalhMUnY1Y1AwOW5ZYkFlRGZGR1ZmOTJJSDJJaDNQaWVSeUctLVJHbjg4SGUxcnBUUTExR3JVRUhJdw?oc=5"
+        }
+      ],
+      "query": "rennende øyne"
+    },
+    {
+      "id": "c8de7403bba1",
+      "title": "Hyppige allergiske reaksjoner ved oppvåkning: Synderen kan være rett i sengen din. - Vietnam.vn",
+      "published": "2026-12-14T11:03:16+00:00",
+      "summary": "Hyppige allergiske reaksjoner ved oppvåkning: Synderen kan være rett i sengen din.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdHZESVF5bHpRRFU0Ny1ZdWs0OExHX0ZoUWUyZmp1YlJ3UG1yLS1DWWZNZlhrdko5dE9CVjAwcS1uTHdnRXZ2ZXp4U2xwaGRmWFFGSXhSR29rOVdyMGJnRUxUdF9USk1GeVFYMXVnT25ObFlMOGlXcFZBdkhVRUpENUNId2o0QTRjNWlCUURMQlkwaHlEazRR?oc=5"
+        }
+      ],
+      "query": "rhinitt"
+    },
+    {
+      "id": "324d2c73976d",
+      "title": "Spiser du egg i utlandet? Dette bør du være oppmerksom på - Sosialnytt.com",
+      "published": "2026-12-14T21:25:00+00:00",
+      "summary": "Spiser du egg i utlandet? Dette bør du være oppmerksom på&nbsp;&nbsp;Sosialnytt.com",
+      "sources": [
+        {
+          "name": "Sosialnytt.com",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9xTDRhakx2VmRaWmczRVkxVnlnc3MtZzVPQzd4SWdfS1FhSjM5QzRoUDdyelFzTEJxVzJMcXd1MkcyWThVQVhsZWNheWltQ1JvTW5sV29BbktnZXRheHJEYmtuRFpqV2c4MU04?oc=5"
+        }
+      ],
+      "query": "salmonella"
+    },
+    {
+      "id": "5b93532f8aa1",
+      "title": "Salmonella fortsatt en utfordring i EU - NTB Kommunikasjon",
+      "published": "2026-12-14T06:00:00+00:00",
+      "summary": "Salmonella fortsatt en utfordring i EU&nbsp;&nbsp;NTB Kommunikasjon",
+      "sources": [
+        {
+          "name": "NTB Kommunikasjon",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYU9RczJkYVNKenVxeTZ2eW1ZNG92QTZQVTRPUG5lcmQzOXBBNVRaUC00dEFwcUdYX0RscmdfbW1JWEhYeGM4Vk1DaE1QQXFkOUlkcEY0NHlWY2Y1VEtoY2thSjdZVF9Mcmd6TnJxU1ZVcFlLekhROWU0aW8xeURNWkYtZ3dvSGszVkcwNzZzR09zMmVoRlhYTWhTaWxyUXVYNlV1MGZNWU92Y1RVTzZ4ZXZDc2JpWm44OXRv?oc=5"
+        }
+      ],
+      "query": "salmonella"
+    },
+    {
+      "id": "30119157b1ac",
+      "title": "Salmonella, Egg | Egg største årsak til matsmitte i EU - Nationen",
+      "published": "2026-12-11T11:13:57+00:00",
+      "summary": "Salmonella, Egg | Egg største årsak til matsmitte i EU&nbsp;&nbsp;Nationen",
+      "sources": [
+        {
+          "name": "Nationen",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcWhKLTJkT0RGRk1VMEpwUFF0S0VWdVUySTBVSnRNMk9RQWNfNUlWb01pTGdRZ19oTmMxU0xSWmlGb0dNS214S2Zfdzlvbmw3WUt6eUN4aEw2eHFnU19mWE9ibFlKa1ZzUnhFa1FWYkxaSEtMNEx6dXNKZWNmX3ZVVQ?oc=5"
+        }
+      ],
+      "query": "salmonella"
+    },
+    {
+      "id": "f6d2c6fae151",
+      "title": "Nasjonalt tilsynsprogram for produksjon av skjell og andre bløtdyr – prøver analysert i 2025 for kjemiske forurensende stoffer og mikroorganismer - Havforskningsinstituttet",
+      "published": "2026-12-08T07:36:59+00:00",
+      "summary": "Nasjonalt tilsynsprogram for produksjon av skjell og andre bløtdyr – prøver analysert i 2025 for kjemiske forurensende stoffer og mikroorganismer&nbsp;&nbsp;Havforskningsinstituttet",
+      "sources": [
+        {
+          "name": "Havforskningsinstituttet",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB6d1p5LWZLWlJDWEdsUzU2MERnOXhxU2R2X3BOVWI5cjR5eU1PRXJnQXVlSjFLSGFScW1nbkR1aDI3cU9zeVFJRWhqWmgyZ0VOY3d3SVBLSDhJUEVERDVwQ190ZHhUenRESExIOVRhRTFfdnNsWk9lNQ?oc=5"
+        }
+      ],
+      "query": "salmonella"
+    },
+    {
+      "id": "79e3eb86062a",
+      "title": "Hva er de vanlige skadene nybegynnere i pickleball opplever? - Vietnam.vn",
+      "published": "2026-12-13T07:09:48+00:00",
+      "summary": "Hva er de vanlige skadene nybegynnere i pickleball opplever?&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOWFSU0dlZmkycl9Ic0Y5LVRtNUJ6cG40LTQ0YkpJUEw4bE94ZlVDbm5tYmVsTTExMUtLd3FYYVp0aERDQ0tVR2hmRlBHZGt0UjhhYTRpOEdxMl9ORFZPT2N6QXloaHZwYUdsVGRsUkNEc0JjNzFjVDVzckU5OGlvZ0wwZDNINnBSbEw3VA?oc=5"
+        }
+      ],
+      "query": "senebetennelse"
     }
   ]
 }
