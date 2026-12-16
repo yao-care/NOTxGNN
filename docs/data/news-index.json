@@ -1,7 +1,112 @@
 {
-  "generated": "2026-12-16T00:46:26.662286+00:00",
-  "count": 131,
+  "generated": "2026-12-16T06:58:05.604328+00:00",
+  "count": 132,
   "news": [
+    {
+      "id": "ca75ea699d78",
+      "title": "Eldre mann får alvorlig anafylaktisk sjokk etter å ha blitt stukket av en bie.",
+      "published": "2026-12-15T13:31:09+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBKc1A1RDgtaVd3bWVUeVVwbkJsbFV2c05KNlFKd3lrODlibHdUeXVPLXE2VGxhZ0NqU3N5cER6MkxaZU1vQXBsU0FEZXQtT2RKek1aM3FrUXBrUjMxNWIyUTJKR2Uzd3p2XzhtVGFhdUNvNVJzMngw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anafylaktisk sjokk",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "regadenoson",
+              "name": "Regadenoson",
+              "url": "/drugs/regadenoson/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4d8ed504f493",
+      "title": "Ikke skjedd siden 1960-tallet: – Revolusjonerende behandling av hårtap",
+      "published": "2026-12-11T04:39:46+00:00",
+      "sources": [
+        {
+          "name": "Nettavisen",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLWZmZ2QyX2F0dmJpbE13OGplV1FFTHpvMEJxQ3VadG5mMlFlR21uZzU3LXFuVzVONExvbWRTbkVCcU1XSG43RHV3VGZuZXgzSzFBYlpMb0o5NFFFWVVmXzVqMmZYanIwNW9FZmFBRWhNbFFaZFRvU3paaDBLUklpZkdFZnYyaWVwVGFVQ0ZFQnVodWRXNXRNZjIzNUlfSndUNThZMFNEdTRkQk1xRy1Pb2xnaw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hårtap",
+          "related_drugs": [
+            {
+              "slug": "atosiban",
+              "name": "Atosiban",
+              "url": "/drugs/atosiban/"
+            },
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4801cf59399e",
+      "title": "Ny stor studie om ADHD-medisiner: – Jeg skulle ønske at jeg visste",
+      "published": "2026-12-07T17:26:06+00:00",
+      "sources": [
+        {
+          "name": "Aftenposten",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS3pUeXR0MXpMVWhyMW1BRTdhRzFQaWgydWN3UDFWX2pWLW80OWdPN01WeGhNYkJ4OXlvOHFUMWJTU3Naa19Walh5MWlKTUN4bExpU2pxaFBVWTdGY1Q5ZlBPaVJmRlF3cGEwVm8zUUZsblZSS2lFc2JIVXNNOFZNX2lZa25DVDhxa0tNMkV6R1NUOFljT3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "531dd4a01c7e",
       "title": "Forskning: Nytt AI-verktøy hjelper med å oppdage nyrekreft gjennom CT-skanning.",
@@ -47,46 +152,6 @@
               "slug": "lanadelumab",
               "name": "Lanadelumab",
               "url": "/drugs/lanadelumab/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4801cf59399e",
-      "title": "Ny stor studie om ADHD-medisiner: – Jeg skulle ønske at jeg visste",
-      "published": "2026-12-07T17:26:06+00:00",
-      "sources": [
-        {
-          "name": "Aftenposten",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS3pUeXR0MXpMVWhyMW1BRTdhRzFQaWgydWN3UDFWX2pWLW80OWdPN01WeGhNYkJ4OXlvOHFUMWJTU3Naa19Walh5MWlKTUN4bExpU2pxaFBVWTdGY1Q5ZlBPaVJmRlF3cGEwVm8zUUZsblZSS2lFc2JIVXNNOFZNX2lZa25DVDhxa0tNMkV6R1NUOFljT3c?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "pitolisant",
-              "name": "Pitolisant",
-              "url": "/drugs/pitolisant/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "solriamfetol",
-              "name": "Solriamfetol",
-              "url": "/drugs/solriamfetol/"
             }
           ]
         }
@@ -386,41 +451,6 @@
               "slug": "ustekinumab",
               "name": "Ustekinumab",
               "url": "/drugs/ustekinumab/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4d8ed504f493",
-      "title": "Ikke skjedd siden 1960-tallet: – Revolusjonerende behandling av hårtap",
-      "published": "2026-12-11T04:39:46+00:00",
-      "sources": [
-        {
-          "name": "Nettavisen",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLWZmZ2QyX2F0dmJpbE13OGplV1FFTHpvMEJxQ3VadG5mMlFlR21uZzU3LXFuVzVONExvbWRTbkVCcU1XSG43RHV3VGZuZXgzSzFBYlpMb0o5NFFFWVVmXzVqMmZYanIwNW9FZmFBRWhNbFFaZFRvU3paaDBLUklpZkdFZnYyaWVwVGFVQ0ZFQnVodWRXNXRNZjIzNUlfSndUNThZMFNEdTRkQk1xRy1Pb2xnaw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "hårtap",
-          "related_drugs": [
-            {
-              "slug": "atosiban",
-              "name": "Atosiban",
-              "url": "/drugs/atosiban/"
-            },
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "varenicline",
-              "name": "Varenicline",
-              "url": "/drugs/varenicline/"
             }
           ]
         }

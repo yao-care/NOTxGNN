@@ -1,239 +1,161 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-16T00:45:32.860628+00:00",
-  "count": 13,
+  "fetched_at": "2026-12-16T06:57:13.146023+00:00",
+  "count": 7,
   "queries": [
-    "myofascielt smertesyndrom",
-    "myokardiskemi",
-    "myositt",
-    "månebarn",
-    "nefrogen diabetes insipidus",
-    "nefrotisk syndrom",
-    "neonatal hemokromatose",
-    "neovaskulært glaukom",
-    "nesehulesykdom",
-    "netthinnebetennelse",
-    "nevralgi",
-    "nevroblastom",
-    "nevrose",
-    "nevrotrofisk keratopati",
-    "normal brystlignende subtype av brystkarsinom",
-    "nyrebekkenbetennelse",
-    "nyrebekkenkreft",
-    "nyrecellekarsinom",
-    "nyrecellekreft",
-    "nyrekreft",
-    "okulær rosacea",
-    "onkologi",
-    "optikusnevritt",
-    "orbitacellulitt",
-    "osteitis deformans",
-    "overaktiv skjoldbruskkjertel",
-    "pankreatitt",
-    "parameningeal embryonal rabdomyosarkom",
-    "paranoid personlighetsforstyrrelse",
-    "paratyfoidfeber",
-    "paratyfus",
-    "periodisk paralyse",
-    "peritonealt mesoteliom",
-    "persisterende føtal sirkulasjon",
-    "pityriasis lichenoides et varioliformis acuta",
-    "plateepitelkarsinom",
-    "plateepitelkreft",
-    "pleuralt mesoteliom",
-    "pneumocystis-pneumoni",
-    "pneumocystose",
-    "podagra",
-    "polypp på stemmebåndet",
-    "postinfeksiøs utmattelse",
-    "postinfeksiøs vaskulitt",
-    "postinfeksiøst syndrom",
-    "postural ortostatisk takykardisyndrom",
-    "preeklampsi",
-    "priapisme",
-    "primær amyloidose",
-    "primær frigjøringsforstyrrelse i blodplater",
-    "primær hyperoksaluri",
-    "primær skleroserende kolangitt",
-    "progesteronreseptornegativ brystkreft",
-    "progesteronreseptorpositiv brystkreft",
-    "prostataleiomyom",
-    "protrombinmangel",
-    "pseudoakondroplasi",
-    "pseudoallergi",
-    "pulmonal arteriovenøs malformasjon",
-    "pulmonal hypertensjon"
+    "Richters syndrom",
+    "Rosacea-konjunktivitt",
+    "SCAD",
+    "SSSS",
+    "Sanfilippo syndrom",
+    "Sanfilippos syndrom",
+    "Scheie syndrom",
+    "Scheies syndrom",
+    "Seboreisk dermatitt",
+    "Skleroserende kolangitt",
+    "Småcellet lungekarsinom",
+    "Staphylococcus aureus-infeksjon",
+    "Syklisk hematopoese",
+    "Symptomatisk hemofili hos kvinnelige bærere",
+    "TRAPS",
+    "Tay-Sachs",
+    "Tay-Sachs sykdom",
+    "Tett granula-sykdom",
+    "Tourette",
+    "Tourettes syndrom",
+    "Turner syndrom",
+    "Turners syndrom",
+    "Tørrøyesyndrom",
+    "Uklassifisert myelodysplastisk syndrom",
+    "Ureter-tuberkulose",
+    "Urinveisinfeksjon",
+    "Visceral kalsifylaksi",
+    "Voksen polyglukosanlegemesykdom",
+    "Vulvær inversert follikulær keratose",
+    "WHIM-syndrom",
+    "Wernicke-Korsakoffs syndrom",
+    "Wernickes encefalopati",
+    "Willis-Ekboms sykdom",
+    "X-bundet iktyose",
+    "abdominalt svangerskap",
+    "abstinensdelirium",
+    "acne keloidalis",
+    "adenosarkom",
+    "adenosindeaminasemangel",
+    "aggressiv systemisk mastocytose",
+    "aksial spondylometafysær dysplasi",
+    "akutt cor pulmonale",
+    "akutt glaukom",
+    "akutt hepatisk porfyri",
+    "akutt kvinnelig bekkenperitonitt",
+    "akutt monocyttleukemi",
+    "aldersbetinget grå stær",
+    "alderspletter",
+    "aldersrelatert katarakt",
+    "aldersvorter",
+    "allergisk astma",
+    "allergisk elveblest",
+    "allergisk urticaria",
+    "alopesi",
+    "alvorlig medfødt nøytropeni",
+    "anafylaktisk reaksjon",
+    "anafylaktisk sjokk",
+    "aneurisme i hjernen",
+    "angiodysplasi",
+    "angiolipom"
   ],
-  "failed": 9,
+  "failed": 0,
   "news": [
     {
-      "id": "73e9a7bef760",
-      "title": "Vaksine mot helvetesild – effekt, bivirkninger og anbefalinger - NHI.no",
-      "published": "2026-12-14T09:54:51+00:00",
-      "summary": "Vaksine mot helvetesild – effekt, bivirkninger og anbefalinger&nbsp;&nbsp;NHI.no",
+      "id": "8093b5992961",
+      "title": "– Dette er ein rapport eg gler meg til og gruar meg til kvart einaste år - vikebladet.no",
+      "published": "2026-12-15T15:00:00+00:00",
+      "summary": "– Dette er ein rapport eg gler meg til og gruar meg til kvart einaste år&nbsp;&nbsp;vikebladet.no",
       "sources": [
         {
-          "name": "NHI.no",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOc2N4bWpIV244MEVwLW9qMzVPTjZhZHZCNlR2d2dvVkpOVXA1X28xSWFQOFExZG5jMHl0cWRabzh2RldPT0p2Z1JBU2NLVXVqZ2c4QlNzczNzM1lPM2ROaHRVYUxBelpWdU9TNkFkSEZ2WUVHci1UOHVCd0NzTG5NR1BUZ00xTHZnaU94dWxnUUtqTjBSQm41SmFXb2RGZ2VsY0FnWWxDeDdxTmZiUkQ5RHFn?oc=5"
+          "name": "vikebladet.no",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ2RSRzQwV2ZhcU42ajJBemRyR0ppd05XQjJqYUloRFhldUptWGRCcU4wZ3VyNjdneE9CRWI1YVZCa2xPZFc1VkdlanFBNjVBUElZRGVqbmQ5ZHBaeG9JM1BZZzFoa3F3am1abU9rRV81MWx4elhhT2lLckNITHBSSjliVF9xWUdOZWU1a0NRVk5aaFp1S1NJZ21jeVlmalpSVnFnZVZwN2l3a1JLcFBET2F3UEE?oc=5"
         }
       ],
-      "query": "nevralgi"
+      "query": "Tourettes syndrom"
     },
     {
-      "id": "531dd4a01c7e",
-      "title": "Forskning: Nytt AI-verktøy hjelper med å oppdage nyrekreft gjennom CT-skanning. - Vietnam.vn",
-      "published": "2026-12-14T16:23:40+00:00",
-      "summary": "Forskning: Nytt AI-verktøy hjelper med å oppdage nyrekreft gjennom CT-skanning.&nbsp;&nbsp;Vietnam.vn",
+      "id": "272de5a0dc92",
+      "title": "Sangerinnen Phuong My Chi, skuespillerinne fra «Human Trafficking Camp», ble hedret. - Vietnam.vn",
+      "published": "2026-12-12T07:14:05+00:00",
+      "summary": "Sangerinnen Phuong My Chi, skuespillerinne fra «Human Trafficking Camp», ble hedret.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZDVMY0NnVzRUTkdmeGdwT1VDTjZQeDB5cm9lZ1JDcWNfQ0N2aHk3SzdLb2JJaG5NWEZLbTNVLTVrNU5NSmVpM3FySlc1SGtIc09hQi1mbkhWdnBWRUJhcVAzQkhSOWhVUmVidWQ2MlRsUy1Gb0QwZXRoLUx0MFRTcG1DcFprMldpb3VrZ1hQdVkzRVZiZ2VLNWY1bXRpdw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSnhfb1RxcXhXRWtqbVpCYThEYlBUZ2FXVG5mdmNyMkJMOGg0V3B6Zk1xOWdMZG9kYVVIanAzdjJ3eGJqQUpwWUtPVzVmb3RCZl8tVWJwUXJ3MFRhbDdELXhtQWp1Y2U5S1RKS0UzRkdyaWg1NllJUXZoRjY0d3I1cTZGeEdZMlBIb2hYeF9ZSQ?oc=5"
         }
       ],
-      "query": "nyrekreft"
+      "query": "Tourettes syndrom"
     },
     {
-      "id": "979db51676ba",
-      "title": "Omda får svensk avtale med varighet på opptil ti år - MEDWATCH.no",
-      "published": "2026-12-15T05:02:00+00:00",
-      "summary": "Omda får svensk avtale med varighet på opptil ti år&nbsp;&nbsp;MEDWATCH.no",
+      "id": "26db15f1ed81",
+      "title": "Ikke lov å le på julaften - VGTV",
+      "published": "2026-12-09T22:59:18+00:00",
+      "summary": "Ikke lov å le på julaften&nbsp;&nbsp;VGTV",
       "sources": [
         {
-          "name": "MEDWATCH.no",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB0Q1Z3aDEtQ0E5OXgtWExCR2xoMFplRmluU2tXUFNFSVJ0d2hjVklCSmFTT2hDd21VUWRoU0tLT3J3SjRZUkpudUg2dUZIMjV6YUNGLTJyR1V0WHgxOFY0c2s2dG0?oc=5"
+          "name": "VGTV",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40ajhMTEpGRjAwMk9iQmlJZW5QRDhiQVpCMmtuT2VOR1BmZ3lBanBRX1ZpS3k0WGNPOWcteENycDYteUNTY1JjcUhZRUlvVUQ1YkZYNkd6ZHBmM0ZLRzFmTTVDcS1FV1Y2VU9Z?oc=5"
         }
       ],
-      "query": "onkologi"
+      "query": "Tourettes syndrom"
     },
     {
-      "id": "ef7d78f68824",
-      "title": "Abbvie blir partner med KI-selskap - MEDWATCH.no",
-      "published": "2026-12-14T06:18:22+00:00",
-      "summary": "Abbvie blir partner med KI-selskap&nbsp;&nbsp;MEDWATCH.no",
-      "sources": [
-        {
-          "name": "MEDWATCH.no",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1mSUMwM1pWVkVUbEFSbVVYRlRVcE1ScGs2THZBZE13bDhSMW5LTXFKUHdtaDNZSUprTC1LVWVMUE42TE9sX1F6aC1MbTRBOWViQ0FhMFA5eDJrY3dibWswTUxseFY?oc=5"
-        }
-      ],
-      "query": "onkologi"
-    },
-    {
-      "id": "3867cbfa266d",
-      "title": "På vakt og sørger for helsen og sikkerheten til over en halv million besøkende på Forsvarsutstillingen. - Vietnam.vn",
-      "published": "2026-12-13T13:57:34+00:00",
-      "summary": "På vakt og sørger for helsen og sikkerheten til over en halv million besøkende på Forsvarsutstillingen.&nbsp;&nbsp;Vietnam.vn",
+      "id": "c8de7403bba1",
+      "title": "Hyppige allergiske reaksjoner ved oppvåkning: Synderen kan være rett i sengen din. - Vietnam.vn",
+      "published": "2026-12-14T11:03:16+00:00",
+      "summary": "Hyppige allergiske reaksjoner ved oppvåkning: Synderen kan være rett i sengen din.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZ1YtYi12NjFBbnF0S2pENE1sbURVUmtETHp4U2ZuLU8xazRSVjBBRVZPTm5IcjZZcTFSRDBEWWF1WUN4dGxZNjBwUjVrQnhqQ0ZDc0ROVmppMWxWVllfbXM5SjFMalBjc1d5a19TU3NEekZRQlNHcnNnWkZmX2lKNVZRVEoya0VFZHlVNnBYb1RGbVFYN0RESUtVaEpOSV92Qks3Sg?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdHZESVF5bHpRRFU0Ny1ZdWs0OExHX0ZoUWUyZmp1YlJ3UG1yLS1DWWZNZlhrdko5dE9CVjAwcS1uTHdnRXZ2ZXp4U2xwaGRmWFFGSXhSR29rOVdyMGJnRUxUdF9USk1GeVFYMXVnT25ObFlMOGlXcFZBdkhVRUpENUNId2o0QTRjNWlCUURMQlkwaHlEazRR?oc=5"
         }
       ],
-      "query": "onkologi"
+      "query": "allergisk astma"
     },
     {
-      "id": "579891f64b89",
-      "title": "AbbVie skal bruke Latent Labs’ AI-modeller og agenter til å utvikle biologiske legemidler - Unite.AI",
-      "published": "2026-12-10T13:28:07+00:00",
-      "summary": "AbbVie skal bruke Latent Labs’ AI-modeller og agenter til å utvikle biologiske legemidler&nbsp;&nbsp;Unite.AI",
+      "id": "4d8ed504f493",
+      "title": "Ikke skjedd siden 1960-tallet: – Revolusjonerende behandling av hårtap - Nettavisen",
+      "published": "2026-12-11T04:39:46+00:00",
+      "summary": "Ikke skjedd siden 1960-tallet: – Revolusjonerende behandling av hårtap&nbsp;&nbsp;Nettavisen",
       "sources": [
         {
-          "name": "Unite.AI",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaC1hWDFiX01MNkxFYUQ1emF4SHUtMHZaRVJySkZiSTc4N1JPMklhNlV3Zi02emVnQlNmUUFuYi0tLTB6RkJNLVBnU3BSeExpbHZ2QjNxUlhGdnc0allidUw1aVpKT0FpeHJ3bWx0TlNha0RmYUJlN3VRcGdaRzFKRS1tUTJieWV1cHFiUDZPb3RrVGxvek1j?oc=5"
+          "name": "Nettavisen",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLWZmZ2QyX2F0dmJpbE13OGplV1FFTHpvMEJxQ3VadG5mMlFlR21uZzU3LXFuVzVONExvbWRTbkVCcU1XSG43RHV3VGZuZXgzSzFBYlpMb0o5NFFFWVVmXzVqMmZYanIwNW9FZmFBRWhNbFFaZFRvU3paaDBLUklpZkdFZnYyaWVwVGFVQ0ZFQnVodWRXNXRNZjIzNUlfSndUNThZMFNEdTRkQk1xRy1Pb2xnaw?oc=5"
         }
       ],
-      "query": "onkologi"
+      "query": "alopesi"
     },
     {
-      "id": "f177121c76f7",
-      "title": "Retningslinjearbeid på dugnad? - Tidsskrift for Den norske legeforening",
-      "published": "2026-12-10T12:53:49+00:00",
-      "summary": "Retningslinjearbeid på dugnad?&nbsp;&nbsp;Tidsskrift for Den norske legeforening",
-      "sources": [
-        {
-          "name": "Tidsskrift for Den norske legeforening",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE80YXM1TFR1bUpsd2VLYnlFQzNtR2ZhbldMbW1Ec0dyY2pkeWtMRDVzcXFNMndudzZvNFAyN0g1WTlOVDdaSWVSUkhmcVJCdHhnXzh0NVZGN0VTMGNpd2tDS01uRGlST3ItdVlqRHp3Q0ptenViLXVaaTY0WQ?oc=5"
-        }
-      ],
-      "query": "onkologi"
-    },
-    {
-      "id": "22938695a314",
-      "title": "Akutt pankreatitt forårsaket av gallestein; ytterligere ovariecyste oppdaget hos ung jente. - Vietnam.vn",
-      "published": "2026-12-14T10:11:09+00:00",
-      "summary": "Akutt pankreatitt forårsaket av gallestein; ytterligere ovariecyste oppdaget hos ung jente.&nbsp;&nbsp;Vietnam.vn",
+      "id": "ca75ea699d78",
+      "title": "Eldre mann får alvorlig anafylaktisk sjokk etter å ha blitt stukket av en bie. - Vietnam.vn",
+      "published": "2026-12-15T13:31:09+00:00",
+      "summary": "Eldre mann får alvorlig anafylaktisk sjokk etter å ha blitt stukket av en bie.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMmdNUDlIektVY0xzaGk5OWV6SGtFMEFneXRUOG1oUXVaQlpMRmRwc25NalhBZ2VneXZrQlNvOExGY1gxQ092eHZmczdaSEJ4REctem03eDlzb0lsaXRTdHBZU2lHVFZvZ0tmbHloUEp0ajhhSFJkdDRLcFI0eWZpQjVNMm0tU1pET3FlTFhsRm80OVdQY2NwbEtB?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBKc1A1RDgtaVd3bWVUeVVwbkJsbFV2c05KNlFKd3lrODlibHdUeXVPLXE2VGxhZ0NqU3N5cER6MkxaZU1vQXBsU0FEZXQtT2RKek1aM3FrUXBrUjMxNWIyUTJKR2Uzd3p2XzhtVGFhdUNvNVJzMngw?oc=5"
         }
       ],
-      "query": "pankreatitt"
+      "query": "anafylaktisk sjokk"
     },
     {
-      "id": "2b54c7c78c82",
-      "title": "Når Tet nærmer seg, advarer legene om tre sykdommer som lett kan føre til sykehusinnleggelse. - Vietnam.vn",
-      "published": "2026-12-13T03:48:40+00:00",
-      "summary": "Når Tet nærmer seg, advarer legene om tre sykdommer som lett kan føre til sykehusinnleggelse.&nbsp;&nbsp;Vietnam.vn",
+      "id": "ca698bdc3a7b",
+      "title": "Nyhet, Helse | Skulle fjerne fillers i leppene – havnet på sykehus - Drammens Tidende",
+      "published": "2026-12-09T10:29:36+00:00",
+      "summary": "Nyhet, Helse | Skulle fjerne fillers i leppene – havnet på sykehus&nbsp;&nbsp;Drammens Tidende",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zeGNsTzJoRnZSckxscGdpQ3QtRUZtaTl4S0w2eVlUTXdHTGtocFdLQkstc21IWF9BOGYzbU9DN2VEQzM1THJLNmZQWWVsNjlPekFGU0gtYUFBZ3pvOUdZdy1yY1NhQXhEYndPMXM4RHBJcThSMDdaTWdPQjBiV2c?oc=5"
+          "name": "Drammens Tidende",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQnQzZGtfRlBrM0U5clRxR1Fxa3dGUnZBSEVvU04xTldtbEVtWE5qdWk3d2REM1BZS2xHTThzNVc1X0t2ejYxNGJPampnVXR4emVhTmQtY0R5MktqZGEyVDJQUUVwaEhmUW9KMURwY1pBT2kwQk5RbkNYWGw3RkcxUUF4XzJwV1ky?oc=5"
         }
       ],
-      "query": "pankreatitt"
-    },
-    {
-      "id": "6052ee67169c",
-      "title": "Ber om 19 års forvaring for Hønefoss-drapet - NRK",
-      "published": "2026-12-11T10:35:59+00:00",
-      "summary": "Ber om 19 års forvaring for Hønefoss-drapet&nbsp;&nbsp;NRK",
-      "sources": [
-        {
-          "name": "NRK",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbkk1RVRkQWxVLUxKeUd1TUdOVzRENEx3Y09fcjB1UnR0Y21pNDkyRmVWMHp2a3A2Z2tYTDRCZXZLZjhCMnRpanhCX2U5M1BuaGdtSkctdDdOdzRNVzJZelNnUUd5RWp1VHlsVjl5dW1LMFV2VVlDaTZTYl9WaXNQdW4zOA?oc=5"
-        }
-      ],
-      "query": "paranoid personlighetsforstyrrelse"
-    },
-    {
-      "id": "971a63781f91",
-      "title": "Kriminalitet og rettsvesen, Drap | Har fått diagnose etter drapet: – Selv uskyldige ting gjør at han bærer det med seg - Ringerikes Blad",
-      "published": "2026-12-10T15:15:57+00:00",
-      "summary": "Kriminalitet og rettsvesen, Drap | Har fått diagnose etter drapet: – Selv uskyldige ting gjør at han bærer det med seg&nbsp;&nbsp;Ringerikes Blad",
-      "sources": [
-        {
-          "name": "Ringerikes Blad",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPODlhZklMdmZ6YUd5ZVVrM1JPMHgycWdkdXdmT1lhalZyYmRkTW4xNWxJTXBrQ3FGdERZZkR4RXZBUXU3cWwtazNGLTQzVzBha0MySEUxeHlHa09XRmdNTW0xQU5hV1ZyTFNPdENjMmhySUlJcmJEZV93OXpCVzBtUlFkRlFzUC1xVHJuWmo1ZWdSemFrcVFSN1NHSGtIMW43akZEYnFZWnhjT0JmTnBSeXlHY2ZldE9FUUE?oc=5"
-        }
-      ],
-      "query": "paranoid personlighetsforstyrrelse"
-    },
-    {
-      "id": "e09ce50a6387",
-      "title": "Galens vaskulære misdannelse: 17 måneder gammel baby gjennomgår spesiell intervensjon. - Vietnam.vn",
-      "published": "2026-12-11T08:00:00+00:00",
-      "summary": "Galens vaskulære misdannelse: 17 måneder gammel baby gjennomgår spesiell intervensjon.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUTdFOThoS1ZtSWc4YnFOYnBOOFdmLW5MT2E2eFR3Znd5YXJBUUd0WGFpRW9GdXFHX0xXMVBuZW50SWJJMkdkOVVfalZFb3BjT1ZJd3VkbThHMUhjQzBmZ0tVdVF2cS1JRDh4Y3JjQmc4WngxeWE2bEhneGdReUxBTXhTWVBNYk54by1mekt3b3hYS1lnRGpFbXVJRnZTZXc?oc=5"
-        }
-      ],
-      "query": "pulmonal hypertensjon"
-    },
-    {
-      "id": "83ed23b21354",
-      "title": "Intervensjon for en sjelden cerebral vaskulær misdannelse hos et 17 måneder gammelt barn ved bruk av dobbeltkateterteknikk. - Vietnam.vn",
-      "published": "2026-12-09T08:00:00+00:00",
-      "summary": "Intervensjon for en sjelden cerebral vaskulær misdannelse hos et 17 måneder gammelt barn ved bruk av dobbeltkateterteknikk.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdGNHb05JVUJBcTFzeUt6dThYOTZPc0NBRVJ6Njc0aV9pdXUyal9TYzQxdGotZVp4eWJQVmJXNTR5cVdmNnRxdS12Z3dPdF9uUm9qY3ZMYVNtQnpFUU05YjEzVkR2LU5HS0hxUnlLQW5tcS1xaHdZOGdpU3psZnFsLVU4Rk1TY29NbWFZU0RQMUdJc05IbUtSMlgwMnFVNTZITWJMRXdzMlJQcktYdzk5b01lSQ?oc=5"
-        }
-      ],
-      "query": "pulmonal hypertensjon"
+      "query": "anafylaktisk sjokk"
     }
   ]
 }
