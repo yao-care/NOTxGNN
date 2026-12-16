@@ -1,62 +1,17 @@
 {
-  "last_updated": "2026-12-15T13:52:47.005224+00:00",
-  "total_count": 159,
+  "last_updated": "2026-12-16T00:46:26.622602+00:00",
+  "total_count": 152,
   "matched_count": 131,
   "news": [
     {
-      "id": "b87d03e8f6f1",
-      "title": "Salmonella fortsatt en utfordring i EU",
-      "published": "2026-12-15T11:45:23+00:00",
-      "summary": "Salmonella fortsatt en utfordring i EU&nbsp;&nbsp;MatvareWatch",
-      "sources": [
-        {
-          "name": "MatvareWatch",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE40YkZCaUdvdGpSTUxWWEtqeDVWeVRCRDMxTlZCX1JGaDgxdmE2MWs4N3BPbEhXczlCTHlNRXF1Z0ZZdXdCa1dXTW1RTWxERU1uellYRldpd3YzX0M1TXpZdGNCRnFjUQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonella"
-        }
-      ]
-    },
-    {
-      "id": "664cbba8a215",
-      "title": "Helsedirektoratet publiserer nye råd om utmattelse etter infeksjon og ME/CFS",
-      "published": "2026-12-15T06:24:41+00:00",
-      "summary": "Helsedirektoratet publiserer nye råd om utmattelse etter infeksjon og ME/CFS&nbsp;&nbsp;Helsedirektoratet",
-      "sources": [
-        {
-          "name": "Helsedirektoratet",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNV3Z3Qmo3VmJjeTBmTm1IWkRvdjRBUTRmVVJGNm90S3dLaUxkOTZSVXZvVzl6ZVk0c3VCYmJKTXlXeHZ6WnpUSHVlUkh2N1NOUjVCd3lFWTdwNEp4YTdNblpwY3B5M1dlUHNsVHNRQlBnVFY5M3Z6QUExU3lJR0tveG44TFhmRnNnaFdQYWEwU1U2THRhWERuandjNDM3clNSeXRqZHd3d05BUVRmeERJbXZkYWJhMm5W?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "401720f3ce47",
-      "title": "Slik skal ME behandles",
-      "published": "2026-12-15T06:00:00+00:00",
-      "summary": "Slik skal ME behandles&nbsp;&nbsp;NRK",
-      "sources": [
-        {
-          "name": "NRK",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMnEzS0dzLTBHNFFVWjM3c2QtYUJoNXhSV1FYS1FNc2ZCRGVQV3RLM0ZaemdObVBXTE4tWXBmeVBxVzR3cjFVTUJKRTBrQ2lJYjFka2FpNW1NV1hrUENJMlJVbE9GUzJHNGE5VUZxWUlEMWZnM3F4dXBIdG1QOWZ3NXFkLVg3WlZoNDRYN0VyT1ZuUkNEMlV4Qk5DS3hsUGZQWlVtbThsQ0dvdWI3dkM4MTRsSmpxdWp6MnpZZUNCc2ZpRWFtTWtlSU9qMjlVNjQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "b3f84d10ebc1",
-      "title": "(+) Ny retningslinje for utmattelse: – I denne saken har noen gått over streken - Dagens Medisin",
-      "published": "2026-12-15T06:00:00+00:00",
-      "summary": "(+) Ny retningslinje for utmattelse: – I denne saken har noen gått over streken&nbsp;&nbsp;Dagens Medisin",
+      "id": "60d46e4c939b",
+      "title": "Vaksinering: Hvor vanskelig kan det være? - Dagens Medisin",
+      "published": "2026-12-15T07:41:06+00:00",
+      "summary": "",
       "sources": [
         {
           "name": "Dagens Medisin",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZ1pVQWJhLVlIN19JWUdmaUx4NzRPUGZBYXJrb0ZKVEUzU09wbG93V0N3V3JOOXZMN0prc09iS0hkOW1RQjJKOVJmc2RwY2xBWDRUcnl6RlBXZHVkWFpGR1l6TWlsMnl0RjgtYmt1eW54SUVpNmhxcExQTnMzcDBXUDBPZlpfcWFVTGxSc0h0c1JxT3hjQm1Fb2VlWGZqVzN5ZE1lWl9RWXY5WllwRzE4LTlrcDBoX21fYk40WUJCeDQ0NHFHM2VLTklCNnRXQnRlVEtWZ05TUUZuUTFTTnRkMkNrOF9zS25Y?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVFktbGl4LWNHRzl0a3BwYzl3SVBxaThGeGs0VTQ2c2RJdTJhMHRfMEgwSlZBNUxuQ1pqb24wVVV4YjREdTlzY2VQMVdxODhGbmU1UGUwa0ZicGFQUUcycVR0N3FDVGx5RzZORVJ0WnNaWWk4ZjJqNHpHWjdsV1Z4a3dSRXhJanhra2Jib1FxR1EzM1hsNkZXMFYya0ZBOGtfQzdiaDlR?oc=5"
         }
       ],
       "matched_keywords": []
@@ -70,19 +25,6 @@
         {
           "name": "MEDWATCH.no",
           "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB0Q1Z3aDEtQ0E5OXgtWExCR2xoMFplRmluU2tXUFNFSVJ0d2hjVklCSmFTT2hDd21VUWRoU0tLT3J3SjRZUkpudUg2dUZIMjV6YUNGLTJyR1V0WHgxOFY0c2s2dG0?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "324d2c73976d",
-      "title": "Spiser du egg i utlandet? Dette bør du være oppmerksom på",
-      "published": "2026-12-14T21:25:00+00:00",
-      "summary": "Spiser du egg i utlandet? Dette bør du være oppmerksom på&nbsp;&nbsp;Sosialnytt.com",
-      "sources": [
-        {
-          "name": "Sosialnytt.com",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9xTDRhakx2VmRaWmczRVkxVnlnc3MtZzVPQzd4SWdfS1FhSjM5QzRoUDdyelFzTEJxVzJMcXd1MkcyWThVQVhsZWNheWltQ1JvTW5sV29BbktnZXRheHJEYmtuRFpqV2c4MU04?oc=5"
         }
       ],
       "matched_keywords": []
@@ -107,19 +49,6 @@
       ]
     },
     {
-      "id": "c8de7403bba1",
-      "title": "Hyppige allergiske reaksjoner ved oppvåkning: Synderen kan være rett i sengen din.",
-      "published": "2026-12-14T11:03:16+00:00",
-      "summary": "Hyppige allergiske reaksjoner ved oppvåkning: Synderen kan være rett i sengen din.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdHZESVF5bHpRRFU0Ny1ZdWs0OExHX0ZoUWUyZmp1YlJ3UG1yLS1DWWZNZlhrdko5dE9CVjAwcS1uTHdnRXZ2ZXp4U2xwaGRmWFFGSXhSR29rOVdyMGJnRUxUdF9USk1GeVFYMXVnT25ObFlMOGlXcFZBdkhVRUpENUNId2o0QTRjNWlCUURMQlkwaHlEazRR?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "22938695a314",
       "title": "Akutt pankreatitt forårsaket av gallestein; ytterligere ovariecyste oppdaget hos ung jente.",
       "published": "2026-12-14T10:11:09+00:00",
@@ -139,14 +68,14 @@
       ]
     },
     {
-      "id": "a7b79c4db5a3",
-      "title": "(+) Privat helsetjeneste klager på DMP-vedtak om ulovlig reklame - Dagens Medisin",
-      "published": "2026-12-14T10:08:02+00:00",
-      "summary": "",
+      "id": "73e9a7bef760",
+      "title": "Vaksine mot helvetesild – effekt, bivirkninger og anbefalinger",
+      "published": "2026-12-14T09:54:51+00:00",
+      "summary": "Vaksine mot helvetesild – effekt, bivirkninger og anbefalinger&nbsp;&nbsp;NHI.no",
       "sources": [
         {
-          "name": "Dagens Medisin",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNMkVkbTlIVzBvWTNjVkZnZ000VTRJQjFYajBVTE45V2VjUGhqcDQ5bXE0VU5Xd2haTG9PamdJMWhUTHhVS0UycEhnOEJQUGtuQjA4ejIwQzNkSlFzdWJEMzJlQzAwSVBja3hoU3ZiX0tlUG1raXNUbEVTR0FvQmp1SXR6X0Z5c29CamlHZDhXWUdpQk1aSnNFSGt6aFAwV1BLNTlOQkUwdmNwLUNOMnRjMlhHQTl6Mi12RHVWMTE5RjlOdTkzSVhtUk5TUFBGZ2M4VHc4bXJSUi1URmJILVFpS2F5VQ?oc=5"
+          "name": "NHI.no",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOc2N4bWpIV244MEVwLW9qMzVPTjZhZHZCNlR2d2dvVkpOVXA1X28xSWFQOFExZG5jMHl0cWRabzh2RldPT0p2Z1JBU2NLVXVqZ2c4QlNzczNzM1lPM2ROaHRVYUxBelpWdU9TNkFkSEZ2WUVHci1UOHVCd0NzTG5NR1BUZ00xTHZnaU94dWxnUUtqTjBSQm41SmFXb2RGZ2VsY0FnWWxDeDdxTmZiUkQ5RHFn?oc=5"
         }
       ],
       "matched_keywords": []
@@ -163,25 +92,6 @@
         }
       ],
       "matched_keywords": []
-    },
-    {
-      "id": "5b93532f8aa1",
-      "title": "Salmonella fortsatt en utfordring i EU - NTB Kommunikasjon",
-      "published": "2026-12-14T06:00:00+00:00",
-      "summary": "Salmonella fortsatt en utfordring i EU&nbsp;&nbsp;NTB Kommunikasjon",
-      "sources": [
-        {
-          "name": "NTB Kommunikasjon",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYU9RczJkYVNKenVxeTZ2eW1ZNG92QTZQVTRPUG5lcmQzOXBBNVRaUC00dEFwcUdYX0RscmdfbW1JWEhYeGM4Vk1DaE1QQXFkOUlkcEY0NHlWY2Y1VEtoY2thSjdZVF9Mcmd6TnJxU1ZVcFlLekhROWU0aW8xeURNWkYtZ3dvSGszVkcwNzZzR09zMmVoRlhYTWhTaWxyUXVYNlV1MGZNWU92Y1RVTzZ4ZXZDc2JpWm44OXRv?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonella"
-        }
-      ]
     },
     {
       "id": "3867cbfa266d",
@@ -210,19 +120,6 @@
       "matched_keywords": []
     },
     {
-      "id": "f0b442f9690e",
-      "title": "Behandling av tilstanden «å gråte uten å føle seg trist»",
-      "published": "2026-12-12T08:10:00+00:00",
-      "summary": "Behandling av tilstanden «å gråte uten å føle seg trist»&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE14bnJOSl9XVDEwX3FzLWl6VTgwYl9oNk1PQl9EWEZhMVNRalhMUnY1Y1AwOW5ZYkFlRGZGR1ZmOTJJSDJJaDNQaWVSeUctLVJHbjg4SGUxcnBUUTExR3JVRUhJdw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "90da27a212ec",
       "title": "MS-rammede må sjekke dette",
       "published": "2026-12-11T23:34:42+00:00",
@@ -236,38 +133,6 @@
       "matched_keywords": []
     },
     {
-      "id": "d29fa4fc67ff",
-      "title": "Regelverket for legemiddelreklame er strengt. Men Novos kampanje er ikke nødvendigvis ulovlig.",
-      "published": "2026-12-11T12:51:03+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Aftenposten",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONHJaYmlFd0hYQ0FfNFZ0RnlPbmV5U2FzMmVxTWxvQ2tXVW9WMGFJWVMtbnV5eXFzVlZXc3hBS3h6RDh0dWwzUUtsYkR1MFNaMjRwRkZCOExxQ2NOTkNIRTVISl9pQWlLOGNyX3hjVjdLckFpYjV2TjE0UWdFX0djWU1vSWVCLUF1YUZnbGNjSTJIUGhqRlVOMkpEUEE4S2JXa1h3WnFPaXNCX2d5OVFYOEFjZEhQQ29BZTNSTk1HTXVidjBjc0p6TmdadUFfNTZDUFRfUmFqVG5KVW9TWmc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "30119157b1ac",
-      "title": "Salmonella, Egg | Egg største årsak til matsmitte i EU",
-      "published": "2026-12-11T11:13:57+00:00",
-      "summary": "Salmonella, Egg | Egg største årsak til matsmitte i EU&nbsp;&nbsp;Nationen",
-      "sources": [
-        {
-          "name": "Nationen",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcWhKLTJkT0RGRk1VMEpwUFF0S0VWdVUySTBVSnRNMk9RQWNfNUlWb01pTGdRZ19oTmMxU0xSWmlGb0dNS214S2Zfdzlvbmw3WUt6eUN4aEw2eHFnU19mWE9ibFlKa1ZzUnhFa1FWYkxaSEtMNEx6dXNKZWNmX3ZVVQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonella"
-        }
-      ]
-    },
-    {
       "id": "6052ee67169c",
       "title": "Ber om 19 års forvaring for Hønefoss-drapet",
       "published": "2026-12-11T10:35:59+00:00",
@@ -276,6 +141,19 @@
         {
           "name": "NRK",
           "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbkk1RVRkQWxVLUxKeUd1TUdOVzRENEx3Y09fcjB1UnR0Y21pNDkyRmVWMHp2a3A2Z2tYTDRCZXZLZjhCMnRpanhCX2U5M1BuaGdtSkctdDdOdzRNVzJZelNnUUd5RWp1VHlsVjl5dW1LMFV2VVlDaTZTYl9WaXNQdW4zOA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "61e57c06c04d",
+      "title": "Direktestrømming for salg av medisiner er forbudt for å beskytte pasienters helse.",
+      "published": "2026-12-11T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTm96blZqVnhkbmpTU0FvM1Exdno1QkpFa2JXc1dBNWZkZVRzSzhKcVBzdFJNZU91eE12ZzZVcHYySkx1WEwyUzFUWjFFWkg3RGw1Z0hXdTV6UlZBTlRXbDNnNXVhbmJQUG55ckVoLUNRTmFud2VLX0tPeHhOcFJaTUJUX0Z0X1k?oc=5"
         }
       ],
       "matched_keywords": []
@@ -354,19 +232,6 @@
         {
           "name": "Vietnam.vn",
           "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdGNHb05JVUJBcTFzeUt6dThYOTZPc0NBRVJ6Njc0aV9pdXUyal9TYzQxdGotZVp4eWJQVmJXNTR5cVdmNnRxdS12Z3dPdF9uUm9qY3ZMYVNtQnpFUU05YjEzVkR2LU5HS0hxUnlLQW5tcS1xaHdZOGdpU3psZnFsLVU4Rk1TY29NbWFZU0RQMUdJc05IbUtSMlgwMnFVNTZITWJMRXdzMlJQcktYdzk5b01lSQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "f850474171b9",
-      "title": "Myndighetene i Can Tho grep raskt inn hos en 17 måneder gammel gutt med en sjelden Galen-vaskulær misdannelse.",
-      "published": "2026-12-09T08:00:00+00:00",
-      "summary": "Myndighetene i Can Tho grep raskt inn hos en 17 måneder gammel gutt med en sjelden Galen-vaskulær misdannelse.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYzAtZ2RvWXNmd1ZLMHFLOWpGdW5wdXp4WXRkLTY4TU13dnBTeU1EMVI3MUx6QlhQU1F5Y2NCUlpvZG5GRGZwNE9fXzlWMjJqTkdHUUlVQ0ItNFQ4X210Smh3OFA2cE1HSzVCV0JEMHJOMTNmNEFkNVdjZWhmOHhnYzdZYkVjTWxyUXgyZm84QnV3bmozeXhkOHRYcm12Umw5UEJSejF3THp4UQ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -469,17 +334,61 @@
       "matched_keywords": []
     },
     {
-      "id": "5a3d98d166f4",
-      "title": "(+) Grønt lys for fire medisiner - Dagens Medisin",
-      "published": "2026-11-16T08:00:00+00:00",
-      "summary": "",
+      "id": "b87d03e8f6f1",
+      "title": "Salmonella fortsatt en utfordring i EU",
+      "published": "2026-12-15T11:45:23+00:00",
+      "summary": "Salmonella fortsatt en utfordring i EU&nbsp;&nbsp;MatvareWatch",
       "sources": [
         {
-          "name": "Dagens Medisin",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVEFld1piMUt4Sm9yX1BRYmpSRFpWc25FRzNKVlZQUGQwZER6MTlXc1VlSTFGejI2NXV1MWtxek1xcGxfcExhTWJrZUlGT0tLWjVWdjhrbE82SWFjdEVuWjFJeHAwOGlYYVI4TkVLVEdEX2I2cTc2VndnQUcwb0NWQzdHM2RKYVoySWxMRC1rYVhIS0pUS0RWSlpfS3BweW01UGlRUlZvWHc?oc=5"
+          "name": "MatvareWatch",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE40YkZCaUdvdGpSTUxWWEtqeDVWeVRCRDMxTlZCX1JGaDgxdmE2MWs4N3BPbEhXczlCTHlNRXF1Z0ZZdXdCa1dXTW1RTWxERU1uellYRldpd3YzX0M1TXpZdGNCRnFjUQ?oc=5"
         }
       ],
-      "matched_keywords": []
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonella"
+        }
+      ]
+    },
+    {
+      "id": "5b93532f8aa1",
+      "title": "Salmonella fortsatt en utfordring i EU - NTB Kommunikasjon",
+      "published": "2026-12-14T06:00:00+00:00",
+      "summary": "Salmonella fortsatt en utfordring i EU&nbsp;&nbsp;NTB Kommunikasjon",
+      "sources": [
+        {
+          "name": "NTB Kommunikasjon",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYU9RczJkYVNKenVxeTZ2eW1ZNG92QTZQVTRPUG5lcmQzOXBBNVRaUC00dEFwcUdYX0RscmdfbW1JWEhYeGM4Vk1DaE1QQXFkOUlkcEY0NHlWY2Y1VEtoY2thSjdZVF9Mcmd6TnJxU1ZVcFlLekhROWU0aW8xeURNWkYtZ3dvSGszVkcwNzZzR09zMmVoRlhYTWhTaWxyUXVYNlV1MGZNWU92Y1RVTzZ4ZXZDc2JpWm44OXRv?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonella"
+        }
+      ]
+    },
+    {
+      "id": "30119157b1ac",
+      "title": "Salmonella, Egg | Egg største årsak til matsmitte i EU",
+      "published": "2026-12-11T11:13:57+00:00",
+      "summary": "Salmonella, Egg | Egg største årsak til matsmitte i EU&nbsp;&nbsp;Nationen",
+      "sources": [
+        {
+          "name": "Nationen",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcWhKLTJkT0RGRk1VMEpwUFF0S0VWdVUySTBVSnRNMk9RQWNfNUlWb01pTGdRZ19oTmMxU0xSWmlGb0dNS214S2Zfdzlvbmw3WUt6eUN4aEw2eHFnU19mWE9ibFlKa1ZzUnhFa1FWYkxaSEtMNEx6dXNKZWNmX3ZVVQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonella"
+        }
+      ]
     },
     {
       "id": "b7551a99d964",

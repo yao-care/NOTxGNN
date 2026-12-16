@@ -1,8 +1,23 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-15T13:51:55.555842+00:00",
-  "count": 22,
+  "fetched_at": "2026-12-16T00:45:32.860628+00:00",
+  "count": 13,
   "queries": [
+    "myofascielt smertesyndrom",
+    "myokardiskemi",
+    "myositt",
+    "månebarn",
+    "nefrogen diabetes insipidus",
+    "nefrotisk syndrom",
+    "neonatal hemokromatose",
+    "neovaskulært glaukom",
+    "nesehulesykdom",
+    "netthinnebetennelse",
+    "nevralgi",
+    "nevroblastom",
+    "nevrose",
+    "nevrotrofisk keratopati",
+    "normal brystlignende subtype av brystkarsinom",
     "nyrebekkenbetennelse",
     "nyrebekkenkreft",
     "nyrecellekarsinom",
@@ -47,25 +62,23 @@
     "pseudoakondroplasi",
     "pseudoallergi",
     "pulmonal arteriovenøs malformasjon",
-    "pulmonal hypertensjon",
-    "pulmonalklaffesykdom",
-    "pulsåreutvidelse i hjernen",
-    "pyruvatkinasemangel",
-    "rastløse bein",
-    "relapsing-remitting MS",
-    "renal osteodystrofi",
-    "rennende øyne",
-    "restless legs",
-    "retinitt",
-    "rhesusimmunisering",
-    "rhesussykdom",
-    "rhinitt",
-    "ringorm",
-    "salmonella",
-    "salmonellainfeksjon"
+    "pulmonal hypertensjon"
   ],
-  "failed": 0,
+  "failed": 9,
   "news": [
+    {
+      "id": "73e9a7bef760",
+      "title": "Vaksine mot helvetesild – effekt, bivirkninger og anbefalinger - NHI.no",
+      "published": "2026-12-14T09:54:51+00:00",
+      "summary": "Vaksine mot helvetesild – effekt, bivirkninger og anbefalinger&nbsp;&nbsp;NHI.no",
+      "sources": [
+        {
+          "name": "NHI.no",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOc2N4bWpIV244MEVwLW9qMzVPTjZhZHZCNlR2d2dvVkpOVXA1X28xSWFQOFExZG5jMHl0cWRabzh2RldPT0p2Z1JBU2NLVXVqZ2c4QlNzczNzM1lPM2ROaHRVYUxBelpWdU9TNkFkSEZ2WUVHci1UOHVCd0NzTG5NR1BUZ00xTHZnaU94dWxnUUtqTjBSQm41SmFXb2RGZ2VsY0FnWWxDeDdxTmZiUkQ5RHFn?oc=5"
+        }
+      ],
+      "query": "nevralgi"
+    },
     {
       "id": "531dd4a01c7e",
       "title": "Forskning: Nytt AI-verktøy hjelper med å oppdage nyrekreft gjennom CT-skanning. - Vietnam.vn",
@@ -197,45 +210,6 @@
       "query": "paranoid personlighetsforstyrrelse"
     },
     {
-      "id": "664cbba8a215",
-      "title": "Helsedirektoratet publiserer nye råd om utmattelse etter infeksjon og ME/CFS - Helsedirektoratet",
-      "published": "2026-12-15T06:24:41+00:00",
-      "summary": "Helsedirektoratet publiserer nye råd om utmattelse etter infeksjon og ME/CFS&nbsp;&nbsp;Helsedirektoratet",
-      "sources": [
-        {
-          "name": "Helsedirektoratet",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNV3Z3Qmo3VmJjeTBmTm1IWkRvdjRBUTRmVVJGNm90S3dLaUxkOTZSVXZvVzl6ZVk0c3VCYmJKTXlXeHZ6WnpUSHVlUkh2N1NOUjVCd3lFWTdwNEp4YTdNblpwY3B5M1dlUHNsVHNRQlBnVFY5M3Z6QUExU3lJR0tveG44TFhmRnNnaFdQYWEwU1U2THRhWERuandjNDM3clNSeXRqZHd3d05BUVRmeERJbXZkYWJhMm5W?oc=5"
-        }
-      ],
-      "query": "postinfeksiøs utmattelse"
-    },
-    {
-      "id": "401720f3ce47",
-      "title": "Slik skal ME behandles - NRK",
-      "published": "2026-12-15T06:00:00+00:00",
-      "summary": "Slik skal ME behandles&nbsp;&nbsp;NRK",
-      "sources": [
-        {
-          "name": "NRK",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMnEzS0dzLTBHNFFVWjM3c2QtYUJoNXhSV1FYS1FNc2ZCRGVQV3RLM0ZaemdObVBXTE4tWXBmeVBxVzR3cjFVTUJKRTBrQ2lJYjFka2FpNW1NV1hrUENJMlJVbE9GUzJHNGE5VUZxWUlEMWZnM3F4dXBIdG1QOWZ3NXFkLVg3WlZoNDRYN0VyT1ZuUkNEMlV4Qk5DS3hsUGZQWlVtbThsQ0dvdWI3dkM4MTRsSmpxdWp6MnpZZUNCc2ZpRWFtTWtlSU9qMjlVNjQ?oc=5"
-        }
-      ],
-      "query": "postinfeksiøs utmattelse"
-    },
-    {
-      "id": "b3f84d10ebc1",
-      "title": "(+) Ny retningslinje for utmattelse: – I denne saken har noen gått over streken - Dagens Medisin",
-      "published": "2026-12-15T06:00:00+00:00",
-      "summary": "(+) Ny retningslinje for utmattelse: – I denne saken har noen gått over streken&nbsp;&nbsp;Dagens Medisin",
-      "sources": [
-        {
-          "name": "Dagens Medisin",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZ1pVQWJhLVlIN19JWUdmaUx4NzRPUGZBYXJrb0ZKVEUzU09wbG93V0N3V3JOOXZMN0prc09iS0hkOW1RQjJKOVJmc2RwY2xBWDRUcnl6RlBXZHVkWFpGR1l6TWlsMnl0RjgtYmt1eW54SUVpNmhxcExQTnMzcDBXUDBPZlpfcWFVTGxSc0h0c1JxT3hjQm1Fb2VlWGZqVzN5ZE1lWl9RWXY5WllwRzE4LTlrcDBoX21fYk40WUJCeDQ0NHFHM2VLTklCNnRXQnRlVEtWZ05TUUZuUTFTTnRkMkNrOF9zS25Y?oc=5"
-        }
-      ],
-      "query": "postinfeksiøs utmattelse"
-    },
-    {
       "id": "e09ce50a6387",
       "title": "Galens vaskulære misdannelse: 17 måneder gammel baby gjennomgår spesiell intervensjon. - Vietnam.vn",
       "published": "2026-12-11T08:00:00+00:00",
@@ -260,97 +234,6 @@
         }
       ],
       "query": "pulmonal hypertensjon"
-    },
-    {
-      "id": "f850474171b9",
-      "title": "Myndighetene i Can Tho grep raskt inn hos en 17 måneder gammel gutt med en sjelden Galen-vaskulær misdannelse. - Vietnam.vn",
-      "published": "2026-12-09T08:00:00+00:00",
-      "summary": "Myndighetene i Can Tho grep raskt inn hos en 17 måneder gammel gutt med en sjelden Galen-vaskulær misdannelse.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYzAtZ2RvWXNmd1ZLMHFLOWpGdW5wdXp4WXRkLTY4TU13dnBTeU1EMVI3MUx6QlhQU1F5Y2NCUlpvZG5GRGZwNE9fXzlWMjJqTkdHUUlVQ0ItNFQ4X210Smh3OFA2cE1HSzVCV0JEMHJOMTNmNEFkNVdjZWhmOHhnYzdZYkVjTWxyUXgyZm84QnV3bmozeXhkOHRYcm12Umw5UEJSejF3THp4UQ?oc=5"
-        }
-      ],
-      "query": "pulmonal hypertensjon"
-    },
-    {
-      "id": "f0b442f9690e",
-      "title": "Behandling av tilstanden «å gråte uten å føle seg trist» - Vietnam.vn",
-      "published": "2026-12-12T08:10:00+00:00",
-      "summary": "Behandling av tilstanden «å gråte uten å føle seg trist»&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE14bnJOSl9XVDEwX3FzLWl6VTgwYl9oNk1PQl9EWEZhMVNRalhMUnY1Y1AwOW5ZYkFlRGZGR1ZmOTJJSDJJaDNQaWVSeUctLVJHbjg4SGUxcnBUUTExR3JVRUhJdw?oc=5"
-        }
-      ],
-      "query": "rennende øyne"
-    },
-    {
-      "id": "c8de7403bba1",
-      "title": "Hyppige allergiske reaksjoner ved oppvåkning: Synderen kan være rett i sengen din. - Vietnam.vn",
-      "published": "2026-12-14T11:03:16+00:00",
-      "summary": "Hyppige allergiske reaksjoner ved oppvåkning: Synderen kan være rett i sengen din.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdHZESVF5bHpRRFU0Ny1ZdWs0OExHX0ZoUWUyZmp1YlJ3UG1yLS1DWWZNZlhrdko5dE9CVjAwcS1uTHdnRXZ2ZXp4U2xwaGRmWFFGSXhSR29rOVdyMGJnRUxUdF9USk1GeVFYMXVnT25ObFlMOGlXcFZBdkhVRUpENUNId2o0QTRjNWlCUURMQlkwaHlEazRR?oc=5"
-        }
-      ],
-      "query": "rhinitt"
-    },
-    {
-      "id": "b87d03e8f6f1",
-      "title": "Salmonella fortsatt en utfordring i EU - MatvareWatch",
-      "published": "2026-12-15T11:45:23+00:00",
-      "summary": "Salmonella fortsatt en utfordring i EU&nbsp;&nbsp;MatvareWatch",
-      "sources": [
-        {
-          "name": "MatvareWatch",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE40YkZCaUdvdGpSTUxWWEtqeDVWeVRCRDMxTlZCX1JGaDgxdmE2MWs4N3BPbEhXczlCTHlNRXF1Z0ZZdXdCa1dXTW1RTWxERU1uellYRldpd3YzX0M1TXpZdGNCRnFjUQ?oc=5"
-        }
-      ],
-      "query": "salmonella"
-    },
-    {
-      "id": "324d2c73976d",
-      "title": "Spiser du egg i utlandet? Dette bør du være oppmerksom på - Sosialnytt.com",
-      "published": "2026-12-14T21:25:00+00:00",
-      "summary": "Spiser du egg i utlandet? Dette bør du være oppmerksom på&nbsp;&nbsp;Sosialnytt.com",
-      "sources": [
-        {
-          "name": "Sosialnytt.com",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9xTDRhakx2VmRaWmczRVkxVnlnc3MtZzVPQzd4SWdfS1FhSjM5QzRoUDdyelFzTEJxVzJMcXd1MkcyWThVQVhsZWNheWltQ1JvTW5sV29BbktnZXRheHJEYmtuRFpqV2c4MU04?oc=5"
-        }
-      ],
-      "query": "salmonella"
-    },
-    {
-      "id": "5b93532f8aa1",
-      "title": "Salmonella fortsatt en utfordring i EU - NTB Kommunikasjon",
-      "published": "2026-12-14T06:00:00+00:00",
-      "summary": "Salmonella fortsatt en utfordring i EU&nbsp;&nbsp;NTB Kommunikasjon",
-      "sources": [
-        {
-          "name": "NTB Kommunikasjon",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYU9RczJkYVNKenVxeTZ2eW1ZNG92QTZQVTRPUG5lcmQzOXBBNVRaUC00dEFwcUdYX0RscmdfbW1JWEhYeGM4Vk1DaE1QQXFkOUlkcEY0NHlWY2Y1VEtoY2thSjdZVF9Mcmd6TnJxU1ZVcFlLekhROWU0aW8xeURNWkYtZ3dvSGszVkcwNzZzR09zMmVoRlhYTWhTaWxyUXVYNlV1MGZNWU92Y1RVTzZ4ZXZDc2JpWm44OXRv?oc=5"
-        }
-      ],
-      "query": "salmonella"
-    },
-    {
-      "id": "30119157b1ac",
-      "title": "Salmonella, Egg | Egg største årsak til matsmitte i EU - Nationen",
-      "published": "2026-12-11T11:13:57+00:00",
-      "summary": "Salmonella, Egg | Egg største årsak til matsmitte i EU&nbsp;&nbsp;Nationen",
-      "sources": [
-        {
-          "name": "Nationen",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcWhKLTJkT0RGRk1VMEpwUFF0S0VWdVUySTBVSnRNMk9RQWNfNUlWb01pTGdRZ19oTmMxU0xSWmlGb0dNS214S2Zfdzlvbmw3WUt6eUN4aEw2eHFnU19mWE9ibFlKa1ZzUnhFa1FWYkxaSEtMNEx6dXNKZWNmX3ZVVQ?oc=5"
-        }
-      ],
-      "query": "salmonella"
     }
   ]
 }
