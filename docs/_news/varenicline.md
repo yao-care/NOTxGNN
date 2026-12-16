@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Varenicline. 10 predikerte indikasjoner."
 permalink: /news/varenicline/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
 # Nyheter om Varenicline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Varenicline?">
-<strong>Varenicline</strong> har for tiden <strong>4 nyhetssaker</strong> og 10 predikerte indikasjoner.
+<strong>Varenicline</strong> har for tiden <strong>5 nyhetssaker</strong> og 10 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Varenicline med de sis
 <p><a href="{{ '/drugs/varenicline/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (4)
+## Relaterte nyheter (5)
+
+### [Spørsmål om migrene: Svar fra Martin Mykland](https://news.google.com/rss/articles/CBMimgFBVV95cUxNR1h1dl9PbXNuZmljNGJRVnRqVWR0NUJSUzg2RzF4TnlHWWhWYzMxVW1OVS00d0lZRkdXdVI1ZEVHZTU3bUVMTHhtdE5XOTY4ZmVOUzlIanczcndCVy01VVBDU2VlSUVsakFuaF93TG9aZWp3ZVdmd3FhZmFnOWctNVNpRWF4aFVYUkdzWHhhSmx5U2doMGJicENR?oc=5)
+
+2026-12-16 <span class="news-indication-tag">migrene</span>
+
+<span class="news-basis">Sammenheng: “migrene” → predikert indikasjon «migrene (migraine disorder)» (L5)</span>
+
+Kilde: [NHI.no](https://news.google.com/rss/articles/CBMimgFBVV95cUxNR1h1dl9PbXNuZmljNGJRVnRqVWR0NUJSUzg2RzF4TnlHWWhWYzMxVW1OVS00d0lZRkdXdVI1ZEVHZTU3bUVMTHhtdE5XOTY4ZmVOUzlIanczcndCVy01VVBDU2VlSUVsakFuaF93TG9aZWp3ZVdmd3FhZmFnOWctNVNpRWF4aFVYUkdzWHhhSmx5U2doMGJicENR?oc=5)
+
+---
 
 ### [Ikke skjedd siden 1960-tallet: – Revolusjonerende behandling av hårtap - KRS - Avisen Kristiansand](https://news.google.com/rss/articles/CBMiowFBVV95cUxPTktSd3BRWDNjUG8xOWtBdmFXTUxXclRCNUhxTzA3Z251OGVhOW5ha25jbUNMRFJyRDVYRnF5dkRDUFN4QmNaODA2Z3ZWTFNaR0xzLURKVlBhQ1RHZ0FBbFJ2TUItUUNfeWYwY2xvS19fTTBNSUVYLTV2MnRiQnpCSk5uV3pfbmhyVllaUmlTWmZ5UzNCNUR6SF9GR0tHVHUxVl9R?oc=5)
 

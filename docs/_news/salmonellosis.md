@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om salmonella (salmonellosis). 5 saker, 3 relaterte legemidler."
 permalink: /news/salmonellosis/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Nyheter om salmonella (salmonellosis)
@@ -38,7 +38,7 @@ Denne siden samler de siste helsenyhetene om «salmonella» og viser separat leg
 
 2026-12-15
 
-Kilde: [MatvareWatch](https://news.google.com/rss/articles/CBMiZkFVX3lxTE40YkZCaUdvdGpSTUxWWEtqeDVWeVRCRDMxTlZCX1JGaDgxdmE2MWs4N3BPbEhXczlCTHlNRXF1Z0ZZdXdCa1dXTW1RTWxERU1uellYRldpd3YzX0M1TXpZdGNCRnFjUQ?oc=5)
+Kilde: [Matvarewatch.no](https://news.google.com/rss/articles/CBMiZkFVX3lxTE40YkZCaUdvdGpSTUxWWEtqeDVWeVRCRDMxTlZCX1JGaDgxdmE2MWs4N3BPbEhXczlCTHlNRXF1Z0ZZdXdCa1dXTW1RTWxERU1uellYRldpd3YzX0M1TXpZdGNCRnFjUQ?oc=5)
 
 ---
 

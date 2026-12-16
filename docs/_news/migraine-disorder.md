@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om migrene (migraine disorder)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om migrene (migraine disorder). 2 saker, 16 relaterte legemidler."
+description: "Helsenyheter om migrene (migraine disorder). 3 saker, 16 relaterte legemidler."
 permalink: /news/migraine-disorder/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-16
 ---
 
 # Nyheter om migrene (migraine disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-06
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om migrene (migraine disorder)?">
-<strong>migrene (migraine disorder)</strong> har for tiden <strong>2 nyhetssaker</strong> og 16 relaterte legemidler.
+<strong>migrene (migraine disorder)</strong> har for tiden <strong>3 nyhetssaker</strong> og 16 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">
@@ -49,7 +49,15 @@ Denne siden samler de siste helsenyhetene om «migrene» og viser separat legemi
 </ul>
 </div>
 
-## Relaterte nyheter (2)
+## Relaterte nyheter (3)
+
+### [Spørsmål om migrene: Svar fra Martin Mykland](https://news.google.com/rss/articles/CBMimgFBVV95cUxNR1h1dl9PbXNuZmljNGJRVnRqVWR0NUJSUzg2RzF4TnlHWWhWYzMxVW1OVS00d0lZRkdXdVI1ZEVHZTU3bUVMTHhtdE5XOTY4ZmVOUzlIanczcndCVy01VVBDU2VlSUVsakFuaF93TG9aZWp3ZVdmd3FhZmFnOWctNVNpRWF4aFVYUkdzWHhhSmx5U2doMGJicENR?oc=5)
+
+2026-12-16
+
+Kilde: [NHI.no](https://news.google.com/rss/articles/CBMimgFBVV95cUxNR1h1dl9PbXNuZmljNGJRVnRqVWR0NUJSUzg2RzF4TnlHWWhWYzMxVW1OVS00d0lZRkdXdVI1ZEVHZTU3bUVMTHhtdE5XOTY4ZmVOUzlIanczcndCVy01VVBDU2VlSUVsakFuaF93TG9aZWp3ZVdmd3FhZmFnOWctNVNpRWF4aFVYUkdzWHhhSmx5U2doMGJicENR?oc=5)
+
+---
 
 ### [Migrene: Færre dårlige dager og mindre smerter med ny app](https://news.google.com/rss/articles/CBMijgFBVV95cUxNUkVEakNkbVhkZFpYMF9FTHpHemJlNFBYTFlCMWoxeDVvOE1sSXVZU2RjZGFFV0RMdlc0S1hmRktmQ0dCOFJISExkWk9oajJmLTktZGxnUWxrbUFCeV9qM3pFNXFvVlp2b0Mxdlp2aDQ4ZUR5SG9ZOHNPOHUzcTYwTElpaEdhYkhVdzZUc01n?oc=5)
 

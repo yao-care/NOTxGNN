@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Prilocaine. 10 predikerte indikasjoner."
 permalink: /news/prilocaine/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-16
 ---
 
 # Nyheter om Prilocaine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Prilocaine?">
-<strong>Prilocaine</strong> har for tiden <strong>4 nyhetssaker</strong> og 10 predikerte indikasjoner.
+<strong>Prilocaine</strong> har for tiden <strong>5 nyhetssaker</strong> og 10 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Prilocaine med de sist
 <p><a href="{{ '/drugs/prilocaine/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (4)
+## Relaterte nyheter (5)
+
+### [Spørsmål om migrene: Svar fra Martin Mykland](https://news.google.com/rss/articles/CBMimgFBVV95cUxNR1h1dl9PbXNuZmljNGJRVnRqVWR0NUJSUzg2RzF4TnlHWWhWYzMxVW1OVS00d0lZRkdXdVI1ZEVHZTU3bUVMTHhtdE5XOTY4ZmVOUzlIanczcndCVy01VVBDU2VlSUVsakFuaF93TG9aZWp3ZVdmd3FhZmFnOWctNVNpRWF4aFVYUkdzWHhhSmx5U2doMGJicENR?oc=5)
+
+2026-12-16 <span class="news-indication-tag">migrene</span>
+
+<span class="news-basis">Sammenheng: “migrene” → predikert indikasjon «migrene (migraine disorder)» (L5)</span>
+
+Kilde: [NHI.no](https://news.google.com/rss/articles/CBMimgFBVV95cUxNR1h1dl9PbXNuZmljNGJRVnRqVWR0NUJSUzg2RzF4TnlHWWhWYzMxVW1OVS00d0lZRkdXdVI1ZEVHZTU3bUVMTHhtdE5XOTY4ZmVOUzlIanczcndCVy01VVBDU2VlSUVsakFuaF93TG9aZWp3ZVdmd3FhZmFnOWctNVNpRWF4aFVYUkdzWHhhSmx5U2doMGJicENR?oc=5)
+
+---
 
 ### [– Kanskje julaften bare er en stor manisk episode for julenissen](https://news.google.com/rss/articles/CBMihwFBVV95cUxQQjQwVy1HUWYtVmxHZEVncVVNM0VpNlA3VTMyUDJEaHNLWl9QNzY1R3hHSmJMVnJfeU0zRGZERjI2VEpHQ1FRQW02Nnp4QUNPMFZ0bWE1OXllVktFRFJ5WjBFcjhacUtuRTk3N0YwUEcyeWZLMVhZcXdxRmhvN3VTcUwzYVllN1k?oc=5)
 

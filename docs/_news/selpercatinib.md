@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Selpercatinib. 3 predikerte indikasjoner."
 permalink: /news/selpercatinib/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-16
 ---
 
 # Nyheter om Selpercatinib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Selpercatinib?">
-<strong>Selpercatinib</strong> har for tiden <strong>3 nyhetssaker</strong> og 3 predikerte indikasjoner.
+<strong>Selpercatinib</strong> har for tiden <strong>4 nyhetssaker</strong> og 3 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Selpercatinib med de s
 <p><a href="{{ '/drugs/selpercatinib/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (3)
+## Relaterte nyheter (4)
+
+### [Spørsmål om migrene: Svar fra Martin Mykland](https://news.google.com/rss/articles/CBMimgFBVV95cUxNR1h1dl9PbXNuZmljNGJRVnRqVWR0NUJSUzg2RzF4TnlHWWhWYzMxVW1OVS00d0lZRkdXdVI1ZEVHZTU3bUVMTHhtdE5XOTY4ZmVOUzlIanczcndCVy01VVBDU2VlSUVsakFuaF93TG9aZWp3ZVdmd3FhZmFnOWctNVNpRWF4aFVYUkdzWHhhSmx5U2doMGJicENR?oc=5)
+
+2026-12-16 <span class="news-indication-tag">migrene</span>
+
+<span class="news-basis">Sammenheng: “migrene” → predikert indikasjon «migrene (migraine disorder)» (L5)</span>
+
+Kilde: [NHI.no](https://news.google.com/rss/articles/CBMimgFBVV95cUxNR1h1dl9PbXNuZmljNGJRVnRqVWR0NUJSUzg2RzF4TnlHWWhWYzMxVW1OVS00d0lZRkdXdVI1ZEVHZTU3bUVMTHhtdE5XOTY4ZmVOUzlIanczcndCVy01VVBDU2VlSUVsakFuaF93TG9aZWp3ZVdmd3FhZmFnOWctNVNpRWF4aFVYUkdzWHhhSmx5U2doMGJicENR?oc=5)
+
+---
 
 ### [Ny studie på behandling av småcellet lungekreft](https://news.google.com/rss/articles/CBMibkFVX3lxTE9vVWx4by13TTNmbmN3NWdaOUdlcmlUbm9UNWdiOGp5ZER1bnVUeHF2Z0paSjE1aUZPeVF2Rm93VmowRGVlMWhmbVJoV2d0OHU0UE9CTFl5ay1Qam53ZGgxcjQ2ZjRJNjdjQS1GWE13?oc=5)
 

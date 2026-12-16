@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Cilastatin. 9 predikerte indikasjoner."
 permalink: /news/cilastatin/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-16
 ---
 
 # Nyheter om Cilastatin
@@ -49,7 +49,7 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Cilastatin med de sist
 
 <span class="news-basis">Sammenheng: “salmonella” → predikert indikasjon «salmonellosis» (L5)</span>
 
-Kilde: [MatvareWatch](https://news.google.com/rss/articles/CBMiZkFVX3lxTE40YkZCaUdvdGpSTUxWWEtqeDVWeVRCRDMxTlZCX1JGaDgxdmE2MWs4N3BPbEhXczlCTHlNRXF1Z0ZZdXdCa1dXTW1RTWxERU1uellYRldpd3YzX0M1TXpZdGNCRnFjUQ?oc=5)
+Kilde: [Matvarewatch.no](https://news.google.com/rss/articles/CBMiZkFVX3lxTE40YkZCaUdvdGpSTUxWWEtqeDVWeVRCRDMxTlZCX1JGaDgxdmE2MWs4N3BPbEhXczlCTHlNRXF1Z0ZZdXdCa1dXTW1RTWxERU1uellYRldpd3YzX0M1TXpZdGNCRnFjUQ?oc=5)
 
 ---
 
