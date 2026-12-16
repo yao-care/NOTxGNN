@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nyheter om kreft (cancer)"
+title: "Nyheter om svulst (cancer)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om kreft (cancer). 20 saker, 20 relaterte legemidler."
+description: "Helsenyheter om svulst (cancer). 21 saker, 20 relaterte legemidler."
 permalink: /news/cancer/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-16
 ---
 
-# Nyheter om kreft (cancer)
+# Nyheter om svulst (cancer)
 
 [← Tilbake til nyhetsoversikten]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Hvilke nyheter finnes om kreft (cancer)?">
-<strong>kreft (cancer)</strong> har for tiden <strong>20 nyhetssaker</strong> og 20 relaterte legemidler.
+<p class="key-answer" data-question="Hvilke nyheter finnes om svulst (cancer)?">
+<strong>svulst (cancer)</strong> har for tiden <strong>21 nyhetssaker</strong> og 20 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">
-Denne siden samler de siste helsenyhetene om «kreft» og viser separat legemidlene i NOTxGNN-databasen der de predikerte indikasjonene omfatter denne sykdommen, og dem der den opprinnelige indikasjonen nevner den.
+Denne siden samler de siste helsenyhetene om «svulst» og viser separat legemidlene i NOTxGNN-databasen der de predikerte indikasjonene omfatter denne sykdommen, og dem der den opprinnelige indikasjonen nevner den.
 </div>
 
 <div class="related-drugs-card">
@@ -48,7 +48,15 @@ Denne siden samler de siste helsenyhetene om «kreft» og viser separat legemidl
 </ul>
 </div>
 
-## Relaterte nyheter (20)
+## Relaterte nyheter (21)
+
+### [En nesten 10 cm stor svulst sprakk i magen til en 6 måneder gammel gutt.](https://news.google.com/rss/articles/CBMigwFBVV95cUxQTVlIQThKU3JMX3ZQa1ZJZ2gzeGZRVVMzaGtielM5eVg2TUc0ZllQbW0zSlpNTUktMExreTlpY2FzMWVySXU2TTBkV1VYdDIxV2lNNWhkcWlZLUlxTWxHRnBudEFIX0kyUi0tN0VkenZMM3VNa2dHaTRRYnppZ284bjRoWQ?oc=5)
+
+2026-12-16
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxQTVlIQThKU3JMX3ZQa1ZJZ2gzeGZRVVMzaGtielM5eVg2TUc0ZllQbW0zSlpNTUktMExreTlpY2FzMWVySXU2TTBkV1VYdDIxV2lNNWhkcWlZLUlxTWxHRnBudEFIX0kyUi0tN0VkenZMM3VNa2dHaTRRYnppZ284bjRoWQ?oc=5)
+
+---
 
 ### [Operert for kreft](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ILXZHU1pyWU55aTlLYU95Z0QxNlNYNTJtalgwd0ZOd3lZUWFmVVo4RXdrT0xKZVNtRlRPaVZoRzQ3NURTX1NsNmY0VTBTUHNDb0w1MjNDNVVkTlBJc0owTFFJSm5LR25x?oc=5)
 

@@ -1,39 +1,143 @@
 {
-  "last_updated": "2026-12-16T06:58:05.479160+00:00",
-  "total_count": 147,
-  "matched_count": 132,
+  "last_updated": "2026-12-16T13:45:46.429302+00:00",
+  "total_count": 159,
+  "matched_count": 133,
   "news": [
     {
-      "id": "8093b5992961",
-      "title": "– Dette er ein rapport eg gler meg til og gruar meg til kvart einaste år",
-      "published": "2026-12-15T15:00:00+00:00",
-      "summary": "– Dette er ein rapport eg gler meg til og gruar meg til kvart einaste år&nbsp;&nbsp;vikebladet.no",
+      "id": "e45a1c978055",
+      "title": "(+) Ny løsning for rapportering av pasientskader er forsinket - Dagens Medisin",
+      "published": "2026-12-16T12:35:24+00:00",
+      "summary": "",
       "sources": [
         {
-          "name": "vikebladet.no",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ2RSRzQwV2ZhcU42ajJBemRyR0ppd05XQjJqYUloRFhldUptWGRCcU4wZ3VyNjdneE9CRWI1YVZCa2xPZFc1VkdlanFBNjVBUElZRGVqbmQ5ZHBaeG9JM1BZZzFoa3F3am1abU9rRV81MWx4elhhT2lLckNITHBSSjliVF9xWUdOZWU1a0NRVk5aaFp1S1NJZ21jeVlmalpSVnFnZVZwN2l3a1JLcFBET2F3UEE?oc=5"
+          "name": "Dagens Medisin",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdlBzY0dOUjR5ZDQ0X1d5LWp2SExydWRyemZYT0FRZHBPT3RkQkM4TFp1Z3ZkcmNoM0otOGVYaVlTNmt5ejczdmhwYUFtcUUxVENBYVhyRkVOcG41blpSemRZZVdHaFl1cHNaSTR3S2NwR01pdENQalFPRnF5UVdubWFyeUZfdy1VVWNvWFVGZ1kyV1JtNWMxMlY3QXIxaGhYRE5PUDZaX1JuZDdXVkRwOVFZRk54OHBJcDJTOUlHQkVPcFpsNHN1YW1MNngzTC0yT2Jjc3NGU0hUOTRJTTdz?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "ca75ea699d78",
-      "title": "Eldre mann får alvorlig anafylaktisk sjokk etter å ha blitt stukket av en bie.",
-      "published": "2026-12-15T13:31:09+00:00",
-      "summary": "Eldre mann får alvorlig anafylaktisk sjokk etter å ha blitt stukket av en bie.&nbsp;&nbsp;Vietnam.vn",
+      "id": "92010c5e8cdf",
+      "title": "En nesten 10 cm stor svulst sprakk i magen til en 6 måneder gammel gutt.",
+      "published": "2026-12-16T11:37:00+00:00",
+      "summary": "En nesten 10 cm stor svulst sprakk i magen til en 6 måneder gammel gutt.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBKc1A1RDgtaVd3bWVUeVVwbkJsbFV2c05KNlFKd3lrODlibHdUeXVPLXE2VGxhZ0NqU3N5cER6MkxaZU1vQXBsU0FEZXQtT2RKek1aM3FrUXBrUjMxNWIyUTJKR2Uzd3p2XzhtVGFhdUNvNVJzMngw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTVlIQThKU3JMX3ZQa1ZJZ2gzeGZRVVMzaGtielM5eVg2TUc0ZllQbW0zSlpNTUktMExreTlpY2FzMWVySXU2TTBkV1VYdDIxV2lNNWhkcWlZLUlxTWxHRnBudEFIX0kyUi0tN0VkenZMM3VNa2dHaTRRYnppZ284bjRoWQ?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "anafylaktisk sjokk"
+          "name": "cancer",
+          "keyword": "svulst"
         }
       ]
+    },
+    {
+      "id": "76dbc1d82872",
+      "title": "Nye legemidler gir håp – men tilgangen er usikker",
+      "published": "2026-12-16T11:09:33+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "HealthTalk",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVE14bHR0OW52SVI5Y0ZLWXV3MU81aHM0T0drSGttbHMyMnlIQ1RIS2MwWTloellqV0JnYXVyWUlCYjdZTXVBUk5RSDVoS3dqZmVzMEVhLUx2MHpoTVpYdmtnTEl0YzB4SVFsQnlib0xSWDJQQmxPd25Md3k2d1FzYURVdzAzS3VrWEpINl81bGlrVTQ5bEQyVjNFSEpkamRrcFR5TzlrMDhiNFB5dVFON3g5R3M3Y1I2anRYRThIWQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "d26b459c577f",
+      "title": "Den 47 år gamle kvinnen hadde en livmorfibrom som veide nesten 5 kg.",
+      "published": "2026-12-16T09:38:38+00:00",
+      "summary": "Den 47 år gamle kvinnen hadde en livmorfibrom som veide nesten 5 kg.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRnZsLTc5cGR1MmlCZEVaeWdJc2tHMXM1aGxPLXFMcl9aZmpLMUNqR3FMRmg3NENMdWw0REFPcWN3eWZOTTFDMEtNS0hCeGtmaVhlUXlXQklDNnRwZFd4b0d2c055aGRvNmJwYmJoM0J0SFBLYTBvVjR4cng0cHp1Zmk5TDdXR1RsaVE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "56254bb17b94",
+      "title": "Helse Midt-Norge har fått bedre styring på legemiddelarbeidet - Dagens Medisin",
+      "published": "2026-12-16T07:37:10+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Dagens Medisin",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUllDaXFGczFQMGg4bmYyeFBsc1FlclJleUtxVFNPajVhUUFtdDN1YnA1Vk9PZ1hUaUdHcjVySnNPaGRma3lkRTlmc1daQlRMelJ5YnlndTd5c3pUQ01vT28tcm1uOUpWMHo1ODdPUFNraUNfZ0Y5VC1vbDRBcU51anBBdk9uczJHbC1RVXJONXlzYUsxMGpqT0ZQQTQxcFBhOHpORU9RNGtTeUZBLVpnbWNyMnhZb1FYbGFXSVZsQzZUQ2F1aDhQcnZCMkpCSkJGdnFFc2FRT0s0dw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "dbb6193f65bb",
+      "title": "En 29 år gammel kvinne holdt nesten på å bli blind på grunn av en vanlig vane.",
+      "published": "2026-12-16T01:28:00+00:00",
+      "summary": "En 29 år gammel kvinne holdt nesten på å bli blind på grunn av en vanlig vane.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNLW1aMFJ2VkFLSUUzNnI1VVFaWHJQbnpnVWdlaVNBa3otREtiLXZjS0lqZjFXeUV1WUs0b1B3WHFSSkVrRTNSOW1pazFZbzlPcmpfSkVIOWswQWFlVVNxajlaYUk3dkdYMjZ3MnhOSVRvTjVGR0IzQnJRWW03aW1GSTVBQjUtNy1L?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "fdba6b971560",
+      "title": "Robert hevder han tilbrakte 44 timer i himmelen – dette var beskjeden han fikk med seg tilbake",
+      "published": "2026-12-15T21:02:00+00:00",
+      "summary": "Robert hevder han tilbrakte 44 timer i himmelen – dette var beskjeden han fikk med seg tilbake&nbsp;&nbsp;Sosialnytt.com",
+      "sources": [
+        {
+          "name": "Sosialnytt.com",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBScXZTb21JRlVSSVBHQklKSVNIdjd5UlZhM0FiQmRfVTJuOW81dXA3Rmk3dkJMWTIwdWVwUDNsSFkxR0w4YnJQR2NhLXNBanpYZ3BwTVRJeU41Z3ZWMXRaWUhvTWQ5cTdU?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "32bfb3ab6d2e",
+      "title": "Interoptik Holvik øker sitt engasjement i Jerv - FK Jerv",
+      "published": "2026-12-15T13:36:25+00:00",
+      "summary": "Interoptik Holvik øker sitt engasjement i Jerv&nbsp;&nbsp;FK Jerv",
+      "sources": [
+        {
+          "name": "FK Jerv",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeGJPSnFBWjFuTDF2VzJlRC1qTXBPWXhtU1NXdHRqR1MwQjVod0U5eDR6cGlXQzN5OGl2eVkxQi1yRUtiaVliSWxkT2NMWnc5X2NoZUhsb0ZCU21LUnQwSjY0clZLS2doRzN2RC1kallGSWdlQTE2aUdGVjh6ZjJGTVJ3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "136dd7b4dcb0",
+      "title": "Dong Nai: Laparoskopisk kirurgi fjerner vellykket 6 kg tung eggstokksvulst.",
+      "published": "2026-12-15T12:28:37+00:00",
+      "summary": "Dong Nai: Laparoskopisk kirurgi fjerner vellykket 6 kg tung eggstokksvulst.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbEdaUUozb0pFcXFQazV0dTBCUnhnNjlKaDFjUEx4V19GM2JTUzlOS3l6eS1UZWVPVXpfdTM0ZGl3OW5aMExsLS1PRzdTYVpWekhXSUlGRU5mWFpQalZvR0RmVDZnVjdleEtpNk1vTHJjaUtqS0hramlDY29DdzlXWUNsOVhoQ2hoc1pEVEU2WEZaS2VyNGxBTTJSNA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "e5e226474a4a",
+      "title": "Oddvar Stenstrøm er kreftfri",
+      "published": "2026-12-15T12:22:36+00:00",
+      "summary": "Oddvar Stenstrøm er kreftfri&nbsp;&nbsp;Nettavisen",
+      "sources": [
+        {
+          "name": "Nettavisen",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOV0dOb3dIUERZRlNKeWN1ZGVZRDBKQnFVdEhYaEFnVmlzUVBKVlRMZEdnUjZSNlpUQjFpUFdqcFROSGl6eUhqZnhmd2xaZDFVZ0F5ZVJ1Z3MxeTNQVmNtWEo0ZXpZNUZocnVvNGRISnVObjdFNTlNSFg5SXNWS2JYcTZoMA?oc=5"
+        }
+      ],
+      "matched_keywords": []
     },
     {
       "id": "60d46e4c939b",
@@ -49,27 +153,92 @@
       "matched_keywords": []
     },
     {
-      "id": "c8de7403bba1",
-      "title": "Hyppige allergiske reaksjoner ved oppvåkning: Synderen kan være rett i sengen din.",
-      "published": "2026-12-14T11:03:16+00:00",
-      "summary": "Hyppige allergiske reaksjoner ved oppvåkning: Synderen kan være rett i sengen din.&nbsp;&nbsp;Vietnam.vn",
+      "id": "d1491f53ad68",
+      "title": "Laparoskopisk kirurgi fjernet en 6 kg tung eggstokksvulst med hell.",
+      "published": "2026-12-15T06:25:37+00:00",
+      "summary": "Laparoskopisk kirurgi fjernet en 6 kg tung eggstokksvulst med hell.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdHZESVF5bHpRRFU0Ny1ZdWs0OExHX0ZoUWUyZmp1YlJ3UG1yLS1DWWZNZlhrdko5dE9CVjAwcS1uTHdnRXZ2ZXp4U2xwaGRmWFFGSXhSR29rOVdyMGJnRUxUdF9USk1GeVFYMXVnT25ObFlMOGlXcFZBdkhVRUpENUNId2o0QTRjNWlCUURMQlkwaHlEazRR?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPanpVN2tHb1JOQ0hDbG5PMFFGVWxvakJaeDRTQTNmWHROb2ZYOW4yTlBvbHV4NzZHRng5OTU0Z1hfem90YXZLYUM5N3B3MnF5RzBiWEpJSjNlV0xRMmZBaGtqM2RSQmRibTVHMTRITXpldHVtTzIta1lvanBncHdsTWJKY3JSRFBUcC1yVVp2Y2k?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "272de5a0dc92",
-      "title": "Sangerinnen Phuong My Chi, skuespillerinne fra «Human Trafficking Camp», ble hedret.",
-      "published": "2026-12-12T07:14:05+00:00",
-      "summary": "Sangerinnen Phuong My Chi, skuespillerinne fra «Human Trafficking Camp», ble hedret.&nbsp;&nbsp;Vietnam.vn",
+      "id": "1d54c74cfe89",
+      "title": "Celler som klemmes flate, kan kjenne det og tilpasse seg",
+      "published": "2026-12-14T13:47:50+00:00",
+      "summary": "Celler som klemmes flate, kan kjenne det og tilpasse seg&nbsp;&nbsp;Titan.uio.no",
+      "sources": [
+        {
+          "name": "Titan.uio.no",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbFpoS0twMm5fU2tKbzJ6ekxFWUhkdWxGY1gyaVZJRmpSLUdmMGVQSWNkNzJuLWxqLVlrbHJBUEhnWjN1Y2x2T1RUVzBfa0s5dExNTFVKZWlxZkJHTnVpYWdMT2kyLU9DdnE1b0xVdTlRU3ZYaUZ5bjZNZU1lUVNsbHEwUHgwUlk5VmhJQWpGV2NBaXhqWGlNSkk4YnhrNFQw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "5e8cc8b5990e",
+      "title": "Blind BBC-jour­na­list fjer­net beg­ge øy­ne­ne: – En be­fri­el­se",
+      "published": "2026-12-14T12:40:33+00:00",
+      "summary": "Blind BBC-jour­na­list fjer­net beg­ge øy­ne­ne: – En be­fri­el­se&nbsp;&nbsp;Nettavisen",
+      "sources": [
+        {
+          "name": "Nettavisen",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOclB0YUlSVENBdTk4M0dublVMQVEySlJCMTdpSTlvVDlRS2ppeURtZDc0MGEwYW42My1YTTZ1bmZsdmE5bk5iaVNsZGtib19weXVxVlVFaW5vZWxhd01aYVRqT0otRzIyR0xtRE9JekZIOFFaSGV5NG9rSHJVMlVPTUpxUFVJamh6ZG5HYUFtQTRGd0pzZFozQ1lkNnI5T3YtVm1VcXA2amlGRW5yZmNpOW1XcVkydw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "578d3d50b79c",
+      "title": "Vietnamesiske landbruksprodukter og matvarer tiltrekker seg kunder på Hong Kong Consumer Goods Fair.",
+      "published": "2026-12-12T21:32:27+00:00",
+      "summary": "Vietnamesiske landbruksprodukter og matvarer tiltrekker seg kunder på Hong Kong Consumer Goods Fair.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSnhfb1RxcXhXRWtqbVpCYThEYlBUZ2FXVG5mdmNyMkJMOGg0V3B6Zk1xOWdMZG9kYVVIanAzdjJ3eGJqQUpwWUtPVzVmb3RCZl8tVWJwUXJ3MFRhbDdELXhtQWp1Y2U5S1RKS0UzRkdyaWg1NllJUXZoRjY0d3I1cTZGeEdZMlBIb2hYeF9ZSQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObGx1aWFHVWJiUFFla1lLdkxqQ3pVQWd3cmR3X1dpOGpVcGY0X0g2bndQMy1lMW9rQ2tuSFpIaEVfSHZfT0tBdnMtU1JqODRJZGxCai1IY0hSd1hXRFA4TjBlYnNxVmNhLVN6Vkd1Ml9NRXN6cjdndE5oa1FKZGUwYmxfNzc4R1Q0WF9XRmM0STd4OTJEOGJKZXpwUTVEWjFpX2c?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "be49ccd1ea3a",
+      "title": "Mann oppdager blæresvulst etter å ha urinert blod uten smerte.",
+      "published": "2026-12-12T17:01:17+00:00",
+      "summary": "Mann oppdager blæresvulst etter å ha urinert blod uten smerte.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbkJiRnJ2WkIwODdySXh5NEIwUEJ6WnF2SWlva0c1SmR5R2hIeU5GTkQ3MUNWTVN4TFdpSVprY00zbnZ3eXRFY1owX3BQUEpsS3E3T1hqaUt0YjlNNWxfX250NlNwNjRmb2tDeGVlMy1pdHVvVklMN2FJSzJfUVFjMU9HZ0lpalFMemplbWszM2d0NDQxS0NN?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "f0b442f9690e",
+      "title": "Behandling av tilstanden «å gråte uten å føle seg trist»",
+      "published": "2026-12-12T08:10:00+00:00",
+      "summary": "Behandling av tilstanden «å gråte uten å føle seg trist»&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE14bnJOSl9XVDEwX3FzLWl6VTgwYl9oNk1PQl9EWEZhMVNRalhMUnY1Y1AwOW5ZYkFlRGZGR1ZmOTJJSDJJaDNQaWVSeUctLVJHbjg4SGUxcnBUUTExR3JVRUhJdw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "5cb4b0934dd7",
+      "title": "«Alle» får disse tvangstankene, ifølge psykolog. Likevel snakker få om dem.",
+      "published": "2026-12-12T07:00:00+00:00",
+      "summary": "«Alle» får disse tvangstankene, ifølge psykolog. Likevel snakker få om dem.&nbsp;&nbsp;Aftenposten",
+      "sources": [
+        {
+          "name": "Aftenposten",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQUVhYkNqVUxkbU9XMzl4Q0NVdlFVaGtsc3BXb1p0ZW4taGVPWmgtOUlyelM1SkJGY1dBcnlLZURHbWR1aWNDNlNPTWNYal94ZlNXWVdXbkhSZFRlUENGM0pEUURLa3N4dVoyaTVUclhxZWxVeW40NGJBaUVyc0xXTHNQTENrRVlPNlE5YTlhLVNuSmg5Q1N2c3F4SHdqOVJPYXBhUjF4bFFwd0lCSDRCTElickhJX0xlVndNMmRzZ0V0VnhnY3dXNWczOWo3endh?oc=5"
         }
       ],
       "matched_keywords": []
@@ -101,25 +270,6 @@
       "matched_keywords": []
     },
     {
-      "id": "4d8ed504f493",
-      "title": "Ikke skjedd siden 1960-tallet: – Revolusjonerende behandling av hårtap",
-      "published": "2026-12-11T04:39:46+00:00",
-      "summary": "Ikke skjedd siden 1960-tallet: – Revolusjonerende behandling av hårtap&nbsp;&nbsp;Nettavisen",
-      "sources": [
-        {
-          "name": "Nettavisen",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLWZmZ2QyX2F0dmJpbE13OGplV1FFTHpvMEJxQ3VadG5mMlFlR21uZzU3LXFuVzVONExvbWRTbkVCcU1XSG43RHV3VGZuZXgzSzFBYlpMb0o5NFFFWVVmXzVqMmZYanIwNW9FZmFBRWhNbFFaZFRvU3paaDBLUklpZkdFZnYyaWVwVGFVQ0ZFQnVodWRXNXRNZjIzNUlfSndUNThZMFNEdTRkQk1xRy1Pb2xnaw?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "hårtap"
-        }
-      ]
-    },
-    {
       "id": "3f0ea11e15fb",
       "title": "(+) – Et detektivarbeid å finne ut hvilke legemidler en pasient faktisk bruker - Dagens Medisin",
       "published": "2026-12-11T02:55:00+00:00",
@@ -133,27 +283,27 @@
       "matched_keywords": []
     },
     {
-      "id": "26db15f1ed81",
-      "title": "Ikke lov å le på julaften",
-      "published": "2026-12-09T22:59:18+00:00",
-      "summary": "Ikke lov å le på julaften&nbsp;&nbsp;VGTV",
+      "id": "0b610b846e8f",
+      "title": "Durek ble hasteoperert: Intense smerter",
+      "published": "2026-12-10T18:59:43+00:00",
+      "summary": "Durek ble hasteoperert: Intense smerter&nbsp;&nbsp;VG",
       "sources": [
         {
-          "name": "VGTV",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40ajhMTEpGRjAwMk9iQmlJZW5QRDhiQVpCMmtuT2VOR1BmZ3lBanBRX1ZpS3k0WGNPOWcteENycDYteUNTY1JjcUhZRUlvVUQ1YkZYNkd6ZHBmM0ZLRzFmTTVDcS1FV1Y2VU9Z?oc=5"
+          "name": "VG",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1LR3diMEtyT21nRzJSZ3dsX2l2Wmp4RVBSa2tYYzRDQ0E4aTNaRi1FYmkyOXlXMi1wLXphVU44WVlhcnN2YVkyTFJ4R3V3M0Q0eDNvLVN2Q2VfQ1FjWmpTT3dUSEppUlR2SjZEcHFrZGZRakQ0WG1MY2JNTkhRcms?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "ca698bdc3a7b",
-      "title": "Nyhet, Helse | Skulle fjerne fillers i leppene – havnet på sykehus - Drammens Tidende",
-      "published": "2026-12-09T10:29:36+00:00",
-      "summary": "Nyhet, Helse | Skulle fjerne fillers i leppene – havnet på sykehus&nbsp;&nbsp;Drammens Tidende",
+      "id": "9661deb23fb7",
+      "title": "Einar Hedegart avslører sykdom etter seier: – Koster mer enn man tror",
+      "published": "2026-12-09T14:58:09+00:00",
+      "summary": "Einar Hedegart avslører sykdom etter seier: – Koster mer enn man tror&nbsp;&nbsp;NRK",
       "sources": [
         {
-          "name": "Drammens Tidende",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQnQzZGtfRlBrM0U5clRxR1Fxa3dGUnZBSEVvU04xTldtbEVtWE5qdWk3d2REM1BZS2xHTThzNVc1X0t2ejYxNGJPampnVXR4emVhTmQtY0R5MktqZGEyVDJQUUVwaEhmUW9KMURwY1pBT2kwQk5RbkNYWGw3RkcxUUF4XzJwV1ky?oc=5"
+          "name": "NRK",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRWY1d1BrNHZ3c1hiSHhFQkF3bWQ4bWNVN0hrNWVUZjVybzUzcG16ZEFpdW12NE1CS0xVMEg1c215bkdKb1UwR3ZDNHFJS1JNRkFBcG4wMXYwU2dReDQ0cHhKcjlnbG5kazNXcU90LUV6c0REdExVWUNtc1VkbE9wa0lPeEtMaXY0dGpkMXAzQjJkdmJwX3IxZjJCYXhBNUZ5ZVMtdF82QlQ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -204,19 +354,6 @@
       "matched_keywords": []
     },
     {
-      "id": "35d7f37985d1",
-      "title": "Persontilpasset medisin",
-      "published": "2026-11-20T10:25:40+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "SINTEF",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9UVEJXVnZJMThObzZwM1RsRUhFa2Q5NHZHME91dlh2Z29iMFZYTTh0RXR6Z0VRenRoSnhPTFdNdUJBSC1xN0ItMXhaa0RHX2VaVTNybHRQU2VrMWplRmhrU0MzQnhJc2lkRERFU0ZNZF9tcjVXMVRVQmhQMzdZdw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "79910d53ff5f",
       "title": "Mangel på reseptbelagt medisin hele vinteren - Oppland Arbeiderblad",
       "published": "2026-11-20T08:00:00+00:00",
@@ -243,17 +380,42 @@
       "matched_keywords": []
     },
     {
-      "id": "9b068a8f5bb9",
-      "title": "Genterapi mot epilepsi",
-      "published": "2026-11-16T08:00:00+00:00",
-      "summary": "",
+      "id": "ca75ea699d78",
+      "title": "Eldre mann får alvorlig anafylaktisk sjokk etter å ha blitt stukket av en bie.",
+      "published": "2026-12-15T13:31:09+00:00",
+      "summary": "Eldre mann får alvorlig anafylaktisk sjokk etter å ha blitt stukket av en bie.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "NHI.no",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1IQXV3b0dJOE9NT2hISzlBV2xoNGV1WURkVm53RTUwVVEzdF91bGRta2FVSjl4dkxGdmttSW9rbW1FRWExSWlVZkc2R0V5TUxnZ25GQjExVU5uVDgyWWJocmZRa0Fuc3ZMU09CV19IdkNTbHR1NGJocG5zcDI?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBKc1A1RDgtaVd3bWVUeVVwbkJsbFV2c05KNlFKd3lrODlibHdUeXVPLXE2VGxhZ0NqU3N5cER6MkxaZU1vQXBsU0FEZXQtT2RKek1aM3FrUXBrUjMxNWIyUTJKR2Uzd3p2XzhtVGFhdUNvNVJzMngw?oc=5"
         }
       ],
-      "matched_keywords": []
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anafylaktisk sjokk"
+        }
+      ]
+    },
+    {
+      "id": "4d8ed504f493",
+      "title": "Ikke skjedd siden 1960-tallet: – Revolusjonerende behandling av hårtap",
+      "published": "2026-12-11T04:39:46+00:00",
+      "summary": "Ikke skjedd siden 1960-tallet: – Revolusjonerende behandling av hårtap&nbsp;&nbsp;Nettavisen",
+      "sources": [
+        {
+          "name": "Nettavisen",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLWZmZ2QyX2F0dmJpbE13OGplV1FFTHpvMEJxQ3VadG5mMlFlR21uZzU3LXFuVzVONExvbWRTbkVCcU1XSG43RHV3VGZuZXgzSzFBYlpMb0o5NFFFWVVmXzVqMmZYanIwNW9FZmFBRWhNbFFaZFRvU3paaDBLUklpZkdFZnYyaWVwVGFVQ0ZFQnVodWRXNXRNZjIzNUlfSndUNThZMFNEdTRkQk1xRy1Pb2xnaw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hårtap"
+        }
+      ]
     },
     {
       "id": "531dd4a01c7e",
