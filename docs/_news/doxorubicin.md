@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Doxorubicin. 8 predikerte indikasjoner."
 permalink: /news/doxorubicin/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
 # Nyheter om Doxorubicin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Doxorubicin?">
-<strong>Doxorubicin</strong> har for tiden <strong>21 nyhetssaker</strong> og 8 predikerte indikasjoner.
+<strong>Doxorubicin</strong> har for tiden <strong>22 nyhetssaker</strong> og 8 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,17 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Doxorubicin med de sis
 <p><a href="{{ '/drugs/doxorubicin/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (21)
+## Relaterte nyheter (22)
+
+### [Når bildene er klare, men tumor-DNA fortsatt er til stede](https://news.google.com/rss/articles/CBMieEFVX3lxTE9RZWdHSnc0NmtNSXJkNWZzdWNDRmFjSVNMTkRMMTVhdEM5b2JtVWRmWWFzalBDMDJKbDJfdDRaS2QybFQyQmtGUlkwN1A4ZEdGdk5SU3gyOGRiTWpWci05MTZrd055Y3dWc0VuY19fbVZmeGloOVNBUA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Sammenheng: “tumor” → predikert indikasjon «Ewing-sarkom (Ewing sarcoma)» (L1)</span>
+
+Kilde: [Securities.io](https://news.google.com/rss/articles/CBMieEFVX3lxTE9RZWdHSnc0NmtNSXJkNWZzdWNDRmFjSVNMTkRMMTVhdEM5b2JtVWRmWWFzalBDMDJKbDJfdDRaS2QybFQyQmtGUlkwN1A4ZEdGdk5SU3gyOGRiTWpWci05MTZrd055Y3dWc0VuY19fbVZmeGloOVNBUA?oc=5)
+
+---
 
 ### [En nesten 10 cm stor svulst sprakk i magen til en 6 måneder gammel gutt.](https://news.google.com/rss/articles/CBMigwFBVV95cUxQTVlIQThKU3JMX3ZQa1ZJZ2gzeGZRVVMzaGtielM5eVg2TUc0ZllQbW0zSlpNTUktMExreTlpY2FzMWVySXU2TTBkV1VYdDIxV2lNNWhkcWlZLUlxTWxHRnBudEFIX0kyUi0tN0VkenZMM3VNa2dHaTRRYnppZ284bjRoWQ?oc=5)
 

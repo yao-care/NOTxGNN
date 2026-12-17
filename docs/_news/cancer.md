@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nyheter om svulst (cancer)"
+title: "Nyheter om tumor (cancer)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om svulst (cancer). 21 saker, 20 relaterte legemidler."
+description: "Helsenyheter om tumor (cancer). 22 saker, 20 relaterte legemidler."
 permalink: /news/cancer/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-17
 ---
 
-# Nyheter om svulst (cancer)
+# Nyheter om tumor (cancer)
 
 [← Tilbake til nyhetsoversikten]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Hvilke nyheter finnes om svulst (cancer)?">
-<strong>svulst (cancer)</strong> har for tiden <strong>21 nyhetssaker</strong> og 20 relaterte legemidler.
+<p class="key-answer" data-question="Hvilke nyheter finnes om tumor (cancer)?">
+<strong>tumor (cancer)</strong> har for tiden <strong>22 nyhetssaker</strong> og 20 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">
-Denne siden samler de siste helsenyhetene om «svulst» og viser separat legemidlene i NOTxGNN-databasen der de predikerte indikasjonene omfatter denne sykdommen, og dem der den opprinnelige indikasjonen nevner den.
+Denne siden samler de siste helsenyhetene om «tumor» og viser separat legemidlene i NOTxGNN-databasen der de predikerte indikasjonene omfatter denne sykdommen, og dem der den opprinnelige indikasjonen nevner den.
 </div>
 
 <div class="related-drugs-card">
@@ -48,7 +48,15 @@ Denne siden samler de siste helsenyhetene om «svulst» og viser separat legemid
 </ul>
 </div>
 
-## Relaterte nyheter (21)
+## Relaterte nyheter (22)
+
+### [Når bildene er klare, men tumor-DNA fortsatt er til stede](https://news.google.com/rss/articles/CBMieEFVX3lxTE9RZWdHSnc0NmtNSXJkNWZzdWNDRmFjSVNMTkRMMTVhdEM5b2JtVWRmWWFzalBDMDJKbDJfdDRaS2QybFQyQmtGUlkwN1A4ZEdGdk5SU3gyOGRiTWpWci05MTZrd055Y3dWc0VuY19fbVZmeGloOVNBUA?oc=5)
+
+2026-12-16
+
+Kilde: [Securities.io](https://news.google.com/rss/articles/CBMieEFVX3lxTE9RZWdHSnc0NmtNSXJkNWZzdWNDRmFjSVNMTkRMMTVhdEM5b2JtVWRmWWFzalBDMDJKbDJfdDRaS2QybFQyQmtGUlkwN1A4ZEdGdk5SU3gyOGRiTWpWci05MTZrd055Y3dWc0VuY19fbVZmeGloOVNBUA?oc=5)
+
+---
 
 ### [En nesten 10 cm stor svulst sprakk i magen til en 6 måneder gammel gutt.](https://news.google.com/rss/articles/CBMigwFBVV95cUxQTVlIQThKU3JMX3ZQa1ZJZ2gzeGZRVVMzaGtielM5eVg2TUc0ZllQbW0zSlpNTUktMExreTlpY2FzMWVySXU2TTBkV1VYdDIxV2lNNWhkcWlZLUlxTWxHRnBudEFIX0kyUi0tN0VkenZMM3VNa2dHaTRRYnppZ284bjRoWQ?oc=5)
 
