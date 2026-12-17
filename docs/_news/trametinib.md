@@ -1,16 +1,122 @@
 ---
-layout: id_redirect
-permalink: /news/trametinib/
-sitemap: false
-search_exclude: true
+layout: default
+title: "Nyheter om Trametinib"
+parent: Helsenyheter
 nav_exclude: true
+description: "Helsenyheter om Trametinib. 1 predikerte indikasjoner."
+permalink: /news/trametinib/
+last_modified_at: 2026-12-17
 ---
-<!DOCTYPE html>
-<html>
-<meta charset="utf-8">
-<title>Redirecting&hellip;</title>
-<link rel="canonical" href="{{ site.url }}/drugs/trametinib/">
-<meta http-equiv="refresh" content="0; url=/drugs/trametinib/">
-<script>location="/drugs/trametinib/"</script>
-<a href="/drugs/trametinib/">/drugs/trametinib/</a>
-</html>
+
+# Nyheter om Trametinib
+
+[← Tilbake til nyhetsoversikten]({{ '/news/' | relative_url }})
+
+---
+
+<p class="key-answer" data-question="Hvilke nyheter finnes om Trametinib?">
+<strong>Trametinib</strong> har for tiden <strong>4 nyhetssaker</strong> og 1 predikerte indikasjoner.
+</p>
+
+<div class="key-takeaway">
+Denne siden kombinerer de AI-predikerte indikasjonene for Trametinib med de siste helsenyhetene. Indikasjoner merket med oransje har vært omtalt i nyhetene nylig.
+</div>
+
+<div class="drug-info-card">
+<strong>Legemiddelinformasjon</strong>
+<ul>
+<li><strong>Evidensnivå</strong>: L5</li>
+<li><strong>Predikerte indikasjoner (1)</strong>:<ul>
+<li>Choroideremi (choroideremia)</li>
+</ul></li>
+</ul>
+<p><a href="{{ '/drugs/trametinib/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
+</div>
+
+## Relaterte nyheter (4)
+
+### [Camilla (26) døde av føflekkreft – foreldrene jubler for strengere solariumsregler](https://news.google.com/rss/articles/CBMidEFVX3lxTE1VNEg2VmhnMl8tODRWS1ZTVGptZ0ZFU3F3WldyVU5jNDNOMXlhYlhoUExQWWw4VkRpakhyc0RFUVlValR1NzdHSlR6Zzh2SmlCTHZJNUN1QVozc0hRYWpBUXNhZElCZmVKX2ZmdWl2WE0xVnZG?oc=5)
+
+2026-12-15 <span class="news-indication-tag">føflekkreft</span>
+
+<span class="news-basis">Sammenheng: “føflekkreft” → opprinnelig indikasjon</span>
+
+Kilde: [VG](https://news.google.com/rss/articles/CBMidEFVX3lxTE1VNEg2VmhnMl8tODRWS1ZTVGptZ0ZFU3F3WldyVU5jNDNOMXlhYlhoUExQWWw4VkRpakhyc0RFUVlValR1NzdHSlR6Zzh2SmlCTHZJNUN1QVozc0hRYWpBUXNhZElCZmVKX2ZmdWl2WE0xVnZG?oc=5)
+
+---
+
+### [Lytix Biopharma: Ruxotemitide og pembrolizumab ga komplett patologisk respons hos 59,1 % av pasientene med operabelt melanom](https://news.google.com/rss/articles/CBMitgJBVV95cUxPYXg5U3BpQUpMLU1xTllkcVNtWUtQQW54eDhMS19hTTJsc3gxMFBMd0VKVmpJZ05rYk9FNlItOXU0dHRqSEcyWlhFZk1ZV1d4cXk1X29RX1kwU3dIekhZNjVpQ0hlUFYxdEJUWFl1TGxkVlpLM3BkTGhfT0RZR2NoakVOOEo4QnNUb3p1V1hEQ1haLUhjVjg0enhtTktWWXB1VWJCeFBCYk9mWm9KTklmQjVXZWhnNmdkWV9hclZIWU9JQ3JCM3dxejgzc1RrRmNhMll0dDBpd1pmQkVlakpuUnVxTEpmRnpfTmRxODhlUlB3WkxBOTBTcHZNYUVTTklmZGozU2V2X3RON3ZzUEw3NmFmTWc3R0lLNXQwdUJuelI1UDIxOWR5MWZMaU9yTVJxSG4zeldn?oc=5)
+
+2026-12-14 <span class="news-drug-tag">Pembrolizumab</span> <span class="news-indication-tag">melanom</span>
+
+<span class="news-basis">Sammenheng: “melanom” → opprinnelig indikasjon</span>
+
+Kilde: [Finansavisen](https://news.google.com/rss/articles/CBMitgJBVV95cUxPYXg5U3BpQUpMLU1xTllkcVNtWUtQQW54eDhMS19hTTJsc3gxMFBMd0VKVmpJZ05rYk9FNlItOXU0dHRqSEcyWlhFZk1ZV1d4cXk1X29RX1kwU3dIekhZNjVpQ0hlUFYxdEJUWFl1TGxkVlpLM3BkTGhfT0RZR2NoakVOOEo4QnNUb3p1V1hEQ1haLUhjVjg0enhtTktWWXB1VWJCeFBCYk9mWm9KTklmQjVXZWhnNmdkWV9hclZIWU9JQ3JCM3dxejgzc1RrRmNhMll0dDBpd1pmQkVlakpuUnVxTEpmRnpfTmRxODhlUlB3WkxBOTBTcHZNYUVTTklmZGozU2V2X3RON3ZzUEw3NmFmTWc3R0lLNXQwdUJuelI1UDIxOWR5MWZMaU9yTVJxSG4zeldn?oc=5)
+
+---
+
+### [Lytix Biopharma legger frem nye resultater fra studie på føflekkreft](https://news.google.com/rss/articles/CBMic0FVX3lxTE9lWWU4Z2RYM3lUUTZSVEp4MVpEc1R5VjhqUUVLdUZxRXNMZmpEQjBFd0EyOVlaUzdVWTdqWWxyWi1DdUY0cmZhWjI4ZDZwU2dKZGhoSFM1bllPdHNUMm9qblRuSnhQV1JiT0tUOWJsMjVRWDg?oc=5)
+
+2026-12-14 <span class="news-indication-tag">føflekkreft</span>
+
+<span class="news-basis">Sammenheng: “føflekkreft” → opprinnelig indikasjon</span>
+
+Kilde: [MEDWATCH.no](https://news.google.com/rss/articles/CBMic0FVX3lxTE9lWWU4Z2RYM3lUUTZSVEp4MVpEc1R5VjhqUUVLdUZxRXNMZmpEQjBFd0EyOVlaUzdVWTdqWWxyWi1DdUY0cmZhWjI4ZDZwU2dKZGhoSFM1bllPdHNUMm9qblRuSnhQV1JiT0tUOWJsMjVRWDg?oc=5)
+
+---
+
+### [LYTIX: POSITIVE RESULTATER FRA FASE 2-STUDIE INNEN FØFLEKKREFT](https://news.google.com/rss/articles/CBMiswFBVV95cUxNUjhOLTNqeHFXVVI3VFEyelN5eVNjXzVqTWliblpRaS1QMmJJUlYyWDVHSXBNam9CVG9LNF9wN3NET1U0TUx5ZS1hQXMwMGtEYXVjam93NHVLNlFTYWlvbnhGMEVZQldjUVJrSUJYNDNjTndNOVFBZnJHekQ2ckRUTzk2VjNPYjRtQ25oR29QTmhqSGtRQmd1ODVPNmJPTjNiRF9IbWtKWGd2ckpvcDhVaWV5NA?oc=5)
+
+2026-12-14 <span class="news-indication-tag">føflekkreft</span>
+
+<span class="news-basis">Sammenheng: “føflekkreft” → opprinnelig indikasjon</span>
+
+Kilde: [Finansavisen](https://news.google.com/rss/articles/CBMiswFBVV95cUxNUjhOLTNqeHFXVVI3VFEyelN5eVNjXzVqTWliblpRaS1QMmJJUlYyWDVHSXBNam9CVG9LNF9wN3NET1U0TUx5ZS1hQXMwMGtEYXVjam93NHVLNlFTYWlvbnhGMEVZQldjUVJrSUJYNDNjTndNOVFBZnJHekQ2ckRUTzk2VjNPYjRtQ25oR29QTmhqSGtRQmd1ODVPNmJPTjNiRF9IbWtKWGd2ckpvcDhVaWV5NA?oc=5)
+
+---
+
+
+<div class="disclaimer">
+<strong>Ansvarsfraskrivelse</strong>: Nyhetene på denne siden samles inn automatisk og er kun ment som forskningsreferanse; de utgjør ikke medisinsk rådgivning.
+</div>
+
+<style>
+.indication-matched {
+  background: #fff3e0;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border-left: 3px solid #ff9800;
+}
+.indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  margin-left: 8px;
+}
+.news-indication-tag {
+  display: inline-block;
+  background: #ff9800;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+.news-basis {
+  display: block;
+  font-size: 0.9em;
+  color: #555;
+}
+.news-drug-tag {
+  display: inline-block;
+  background: #1565c0;
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 0.85em;
+  margin-left: 4px;
+}
+</style>

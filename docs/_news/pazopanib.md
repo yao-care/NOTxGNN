@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Pazopanib?">
-<strong>Pazopanib</strong> har for tiden <strong>22 nyhetssaker</strong> og 6 predikerte indikasjoner.
+<strong>Pazopanib</strong> har for tiden <strong>23 nyhetssaker</strong> og 6 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Pazopanib med de siste
 <p><a href="{{ '/drugs/pazopanib/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (22)
+## Relaterte nyheter (23)
 
 ### [Når bildene er klare, men tumor-DNA fortsatt er til stede](https://news.google.com/rss/articles/CBMieEFVX3lxTE9RZWdHSnc0NmtNSXJkNWZzdWNDRmFjSVNMTkRMMTVhdEM5b2JtVWRmWWFzalBDMDJKbDJfdDRaS2QybFQyQmtGUlkwN1A4ZEdGdk5SU3gyOGRiTWpWci05MTZrd055Y3dWc0VuY19fbVZmeGloOVNBUA?oc=5)
 
@@ -57,6 +57,16 @@ Kilde: [Securities.io](https://news.google.com/rss/articles/CBMieEFVX3lxTE9RZWdH
 <span class="news-basis">Sammenheng: “svulst” → predikert indikasjon «Liposarkom (liposarcoma)» (L2)</span>
 
 Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxQTVlIQThKU3JMX3ZQa1ZJZ2gzeGZRVVMzaGtielM5eVg2TUc0ZllQbW0zSlpNTUktMExreTlpY2FzMWVySXU2TTBkV1VYdDIxV2lNNWhkcWlZLUlxTWxHRnBudEFIX0kyUi0tN0VkenZMM3VNa2dHaTRRYnppZ284bjRoWQ?oc=5)
+
+---
+
+### [Daglige vaner kan bidra til å redusere risikoen for kreft.](https://news.google.com/rss/articles/CBMijwFBVV95cUxNSFFsTTQ3RExLN29zN0JMeTRZdDA1enZ0a2Y4WXhrZGVaQVJ3QVBSYTNfblh3bjAzWVdfTjRleUpUWnpURGNvdDVWekFKNDltN2szMHIyUDRESjdhSHV2LWV4aC01ZFI1Y2s5TE11clhHTjRaN1RQSkhmdzhiRGNQMERHX0VRRkNwc3BkVHotUQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Liposarkom (liposarcoma)» (L2)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxNSFFsTTQ3RExLN29zN0JMeTRZdDA1enZ0a2Y4WXhrZGVaQVJ3QVBSYTNfblh3bjAzWVdfTjRleUpUWnpURGNvdDVWekFKNDltN2szMHIyUDRESjdhSHV2LWV4aC01ZFI1Y2s5TE11clhHTjRaN1RQSkhmdzhiRGNQMERHX0VRRkNwc3BkVHotUQ?oc=5)
 
 ---
 

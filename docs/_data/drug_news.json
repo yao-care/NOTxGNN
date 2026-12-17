@@ -233,6 +233,18 @@
       "count": 19
     }
   ],
+  "/drugs/carfilzomib/": [
+    {
+      "url": "/news/melanoma/",
+      "title": "Nyheter om føflekkreft (melanoma)",
+      "count": 4
+    },
+    {
+      "url": "/news/carfilzomib/",
+      "title": "Nyheter om Carfilzomib",
+      "count": 3
+    }
+  ],
   "/drugs/catumaxomab/": [
     {
       "url": "/news/catumaxomab/",
@@ -278,12 +290,12 @@
     {
       "url": "/news/clofarabine/",
       "title": "Nyheter om Clofarabine",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumor (cancer)",
-      "count": 22
+      "count": 23
     }
   ],
   "/drugs/clopidogrel/": [
@@ -303,6 +315,18 @@
       "count": 3
     }
   ],
+  "/drugs/cobimetinib/": [
+    {
+      "url": "/news/cobimetinib/",
+      "title": "Nyheter om Cobimetinib",
+      "count": 4
+    },
+    {
+      "url": "/news/melanoma/",
+      "title": "Nyheter om føflekkreft (melanoma)",
+      "count": 4
+    }
+  ],
   "/drugs/crizotinib/": [
     {
       "url": "/news/crizotinib/",
@@ -319,12 +343,12 @@
     {
       "url": "/news/cytarabine/",
       "title": "Nyheter om Cytarabine",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumor (cancer)",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
@@ -348,24 +372,24 @@
     {
       "url": "/news/dasatinib/",
       "title": "Nyheter om Dasatinib",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumor (cancer)",
-      "count": 22
+      "count": 23
     }
   ],
   "/drugs/daunorubicin/": [
     {
       "url": "/news/daunorubicin/",
       "title": "Nyheter om Daunorubicin",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumor (cancer)",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
@@ -401,36 +425,36 @@
     {
       "url": "/news/docetaxel/",
       "title": "Nyheter om Docetaxel",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumor (cancer)",
-      "count": 22
+      "count": 23
     }
   ],
   "/drugs/doxorubicin/": [
     {
       "url": "/news/doxorubicin/",
       "title": "Nyheter om Doxorubicin",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumor (cancer)",
-      "count": 22
+      "count": 23
     }
   ],
   "/drugs/dronedarone/": [
     {
       "url": "/news/dronedarone/",
       "title": "Nyheter om Dronedarone",
-      "count": 4
+      "count": 12
     },
     {
       "url": "/news/stroke/",
-      "title": "Nyheter om slag (stroke)",
-      "count": 4
+      "title": "Nyheter om hjerneslag (stroke)",
+      "count": 12
     }
   ],
   "/drugs/dupilumab/": [
@@ -538,12 +562,12 @@
     {
       "url": "/news/everolimus/",
       "title": "Nyheter om Everolimus",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumor (cancer)",
-      "count": 22
+      "count": 23
     }
   ],
   "/drugs/fosaprepitant/": [
@@ -694,12 +718,12 @@
     {
       "url": "/news/idelalisib/",
       "title": "Nyheter om Idelalisib",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumor (cancer)",
-      "count": 22
+      "count": 23
     }
   ],
   "/drugs/iloprost/": [
@@ -718,12 +742,12 @@
     {
       "url": "/news/imatinib/",
       "title": "Nyheter om Imatinib",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumor (cancer)",
-      "count": 22
+      "count": 23
     }
   ],
   "/drugs/imipenem/": [
@@ -770,6 +794,18 @@
       "url": "/news/obstructive-lung-disease/",
       "title": "Nyheter om Obstruktiv lungesykdom (obstructive lung disease)",
       "count": 3
+    }
+  ],
+  "/drugs/ipilimumab/": [
+    {
+      "url": "/news/ipilimumab/",
+      "title": "Nyheter om Ipilimumab",
+      "count": 4
+    },
+    {
+      "url": "/news/melanoma/",
+      "title": "Nyheter om føflekkreft (melanoma)",
+      "count": 4
     }
   ],
   "/drugs/irbesartan/": [
@@ -846,24 +882,24 @@
     {
       "url": "/news/lenalidomide/",
       "title": "Nyheter om Lenalidomide",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumor (cancer)",
-      "count": 22
+      "count": 23
     }
   ],
   "/drugs/lenvatinib/": [
     {
       "url": "/news/lenvatinib/",
       "title": "Nyheter om Lenvatinib",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumor (cancer)",
-      "count": 22
+      "count": 23
     }
   ],
   "/drugs/lipegfilgrastim/": [
@@ -983,12 +1019,12 @@
     {
       "url": "/news/mercaptopurine/",
       "title": "Nyheter om Mercaptopurine",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumor (cancer)",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
@@ -1060,12 +1096,12 @@
     {
       "url": "/news/ofatumumab/",
       "title": "Nyheter om Ofatumumab",
-      "count": 28
+      "count": 29
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumor (cancer)",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/metastatic-neoplasm/",
@@ -1135,36 +1171,36 @@
     {
       "url": "/news/panobinostat/",
       "title": "Nyheter om Panobinostat",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumor (cancer)",
-      "count": 22
+      "count": 23
     }
   ],
   "/drugs/pazopanib/": [
     {
       "url": "/news/pazopanib/",
       "title": "Nyheter om Pazopanib",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumor (cancer)",
-      "count": 22
+      "count": 23
     }
   ],
   "/drugs/pegaspargase/": [
     {
       "url": "/news/pegaspargase/",
       "title": "Nyheter om Pegaspargase",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumor (cancer)",
-      "count": 22
+      "count": 23
     }
   ],
   "/drugs/pegfilgrastim/": [
@@ -1189,6 +1225,18 @@
       "url": "/news/diabetic-retinopathy/",
       "title": "Nyheter om Diabetisk retinopati (diabetic retinopathy)",
       "count": 1
+    }
+  ],
+  "/drugs/pembrolizumab/": [
+    {
+      "url": "/news/pembrolizumab/",
+      "title": "Nyheter om Pembrolizumab",
+      "count": 4
+    },
+    {
+      "url": "/news/melanoma/",
+      "title": "Nyheter om føflekkreft (melanoma)",
+      "count": 4
     }
   ],
   "/drugs/pibrentasvir/": [
@@ -1359,12 +1407,12 @@
     {
       "url": "/news/regorafenib/",
       "title": "Nyheter om Regorafenib",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumor (cancer)",
-      "count": 22
+      "count": 23
     }
   ],
   "/drugs/reslizumab/": [
@@ -1523,12 +1571,12 @@
     {
       "url": "/news/sunitinib/",
       "title": "Nyheter om Sunitinib",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumor (cancer)",
-      "count": 22
+      "count": 23
     }
   ],
   "/drugs/tacrolimus/": [
@@ -1675,6 +1723,18 @@
       "count": 1
     }
   ],
+  "/drugs/trametinib/": [
+    {
+      "url": "/news/trametinib/",
+      "title": "Nyheter om Trametinib",
+      "count": 4
+    },
+    {
+      "url": "/news/melanoma/",
+      "title": "Nyheter om føflekkreft (melanoma)",
+      "count": 4
+    }
+  ],
   "/drugs/travoprost/": [
     {
       "url": "/news/travoprost/",
@@ -1737,12 +1797,12 @@
     {
       "url": "/news/vandetanib/",
       "title": "Nyheter om Vandetanib",
-      "count": 23
+      "count": 24
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om tumor (cancer)",
-      "count": 22
+      "count": 23
     },
     {
       "url": "/news/renal-carcinoma/",
