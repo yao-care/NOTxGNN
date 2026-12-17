@@ -497,17 +497,17 @@
     {
       "url": "/news/epinephrine/",
       "title": "Nyheter om Epinephrine",
-      "count": 5
+      "count": 6
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "Nyheter om anafylaktisk sjokk (anaphylaxis)",
+      "count": 3
     },
     {
       "url": "/news/obstructive-lung-disease/",
       "title": "Nyheter om Obstruktiv lungesykdom (obstructive lung disease)",
       "count": 3
-    },
-    {
-      "url": "/news/anaphylaxis/",
-      "title": "Nyheter om anafylaktisk sjokk (anaphylaxis)",
-      "count": 2
     }
   ],
   "/drugs/esketamine/": [
@@ -747,17 +747,17 @@
     {
       "url": "/news/indacaterol/",
       "title": "Nyheter om Indacaterol",
-      "count": 5
+      "count": 6
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "Nyheter om anafylaktisk sjokk (anaphylaxis)",
+      "count": 3
     },
     {
       "url": "/news/obstructive-lung-disease/",
       "title": "Nyheter om Obstruktiv lungesykdom (obstructive lung disease)",
       "count": 3
-    },
-    {
-      "url": "/news/anaphylaxis/",
-      "title": "Nyheter om anafylaktisk sjokk (anaphylaxis)",
-      "count": 2
     }
   ],
   "/drugs/irbesartan/": [
@@ -1299,12 +1299,12 @@
     {
       "url": "/news/regadenoson/",
       "title": "Nyheter om Regadenoson",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "Nyheter om anafylaktisk sjokk (anaphylaxis)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/regorafenib/": [

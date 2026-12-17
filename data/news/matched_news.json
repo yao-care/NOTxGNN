@@ -1,36 +1,43 @@
 {
-  "last_updated": "2026-12-16T23:58:35.371658+00:00",
-  "total_count": 161,
-  "matched_count": 135,
+  "last_updated": "2026-12-17T05:40:23.381100+00:00",
+  "total_count": 158,
+  "matched_count": 136,
   "news": [
     {
-      "id": "41bf8b66931a",
-      "title": "En linje uten retning: Kommentar til de nye retnings­linjene for postinfeksiøs utmattelse og ME/CFS",
-      "published": "2026-12-16T17:33:24+00:00",
-      "summary": "En linje uten retning: Kommentar til de nye retnings­linjene for postinfeksiøs utmattelse og ME/CFS&nbsp;&nbsp;Psykologisk.no",
-      "sources": [
-        {
-          "name": "Psykologisk.no",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWmhIVHFSZzZ1bjVqeVR2MlJpSTJiSDNrZ2lObi1XLThRVWw2alZHUk5fQllVMmgwMlJJNzY0V3JEYVlfSFRSRFBMU3NJamd1WUZvWEtudUhfZDlLWVZ1T2RzS2RYM29rOG9OeHJSOTFMQ1ZYcHM4TEl5dkZHRmd3anpEUy1mX0laTnk5al90OFJUMVRVcVhlQXVrenlURmM0dGt5TzMtY3pSMVVJTy1iak9mZE1GTmc2R2ZFUTJDaXJVN2hGcW1faXpISlpySDIwXzU0cFZObw?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "post-infectious syndrome",
-          "keyword": "postinfeksiøs utmattelse"
-        }
-      ]
-    },
-    {
-      "id": "6bf416efd5a5",
-      "title": "Et 6 år gammelt barn er i kritisk tilstand med alvorlig lungeskade på grunn av influensa A.",
-      "published": "2026-12-16T15:16:53+00:00",
-      "summary": "Et 6 år gammelt barn er i kritisk tilstand med alvorlig lungeskade på grunn av influensa A.&nbsp;&nbsp;Vietnam.vn",
+      "id": "47f6bb7dceba",
+      "title": "Helsedepartementet har utpekt et sentralsykehus som skal gi faglig veiledning over hele landet.",
+      "published": "2026-12-16T12:21:44+00:00",
+      "summary": "Helsedepartementet har utpekt et sentralsykehus som skal gi faglig veiledning over hele landet.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWEMxVmdSc1VjUmpvNklreU1KdzIyS0FtT3YySFVMMEpMcTZZX0RwT0FoNGJMYnZoSjE2Q3pxMUtKR2N5UVY3YVIwdklITFBKLUFOb0RNQzBzSjRjamY3T3JOV29Tam8wTmhWX2hhR1NzbXp5NW5QTUMwVGYwMmFkeA?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaHYxb3NWSlRmNkRVanhVRTVxeV9WcVUxS29kV1FUSUVRTHJoMmlyYzdaZmZiWktRVDRyeUNQamhRTmNwUnVQM0FHeUJPbWZLODFUNWRRNlZpSjlOLVBNOEpYbXlLM2pZdUlWNDl4WDNDLVNFSjlCTExqWU5KUFdKTTNtdkhQeXVCZm10V3RzMHM1SFhhd3NYTVVnTQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "3a281010526c",
+      "title": "13 år gammel jente reddet etter å ha blitt forgiftet av rottegift, falt i koma og fått anfall",
+      "published": "2026-12-16T12:03:34+00:00",
+      "summary": "13 år gammel jente reddet etter å ha blitt forgiftet av rottegift, falt i koma og fått anfall&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOelhEbHp0VmZEV19jUUdBMFBINmtMUC1Db0RLV0tsR2xFN0VtUkhBOXd5dzJweVlTSHJYRkRQVjN1WWRUci16UmxQakJ0YXpoczY0dDAwY3BUeDZjQVlCN0R3eFNCWGM1QVlrdWMweHRZdFg0RUxNMHBIX3JETFJFdjNFSUdySWNCczZ4bGtRM1RFSEZER0Y4?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "bc46f626aa36",
+      "title": "Nghe An søker løsninger for å bygge et trygt og humant helsemiljø.",
+      "published": "2026-12-16T11:53:03+00:00",
+      "summary": "Nghe An søker løsninger for å bygge et trygt og humant helsemiljø.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZ3NPWVhvaDZnUkNPUnBTb21YUHphTnNROEN4ZmZZV2Zackx6Y0lFVUZvdGd3M1dHLWRkamZNMVJOUEhNSzM2UG5laFh1T2NxZXJuODQ3c2VvRzNDMWM3SGxQdlp6eDgyY1pTeVFqQW9iMk9wRWVqX0VtWnZYUVpoYjk0c0VxVFA1a0dWS1JrQjF4Y0k?oc=5"
         }
       ],
       "matched_keywords": []
@@ -49,6 +56,25 @@
       "matched_keywords": []
     },
     {
+      "id": "92010c5e8cdf",
+      "title": "En nesten 10 cm stor svulst sprakk i magen til en 6 måneder gammel gutt.",
+      "published": "2026-12-16T11:37:00+00:00",
+      "summary": "En nesten 10 cm stor svulst sprakk i magen til en 6 måneder gammel gutt.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTVlIQThKU3JMX3ZQa1ZJZ2gzeGZRVVMzaGtielM5eVg2TUc0ZllQbW0zSlpNTUktMExreTlpY2FzMWVySXU2TTBkV1VYdDIxV2lNNWhkcWlZLUlxTWxHRnBudEFIX0kyUi0tN0VkenZMM3VNa2dHaTRRYnppZ284bjRoWQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "svulst"
+        }
+      ]
+    },
+    {
       "id": "76dbc1d82872",
       "title": "Nye legemidler gir håp – men tilgangen er usikker",
       "published": "2026-12-16T11:09:33+00:00",
@@ -62,33 +88,46 @@
       "matched_keywords": []
     },
     {
-      "id": "5744868caa8d",
-      "title": "Spørsmål om migrene: Svar fra Martin Mykland",
-      "published": "2026-12-16T10:27:45+00:00",
-      "summary": "Spørsmål om migrene: Svar fra Martin Mykland&nbsp;&nbsp;NHI.no",
+      "id": "d95ef099102a",
+      "title": "Tu Du Hospital avliver misoppfatninger om helseforsikringsdekning for medisinske undersøkelser og behandlinger.",
+      "published": "2026-12-16T10:27:38+00:00",
+      "summary": "Tu Du Hospital avliver misoppfatninger om helseforsikringsdekning for medisinske undersøkelser og behandlinger.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "NHI.no",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNR1h1dl9PbXNuZmljNGJRVnRqVWR0NUJSUzg2RzF4TnlHWWhWYzMxVW1OVS00d0lZRkdXdVI1ZEVHZTU3bUVMTHhtdE5XOTY4ZmVOUzlIanczcndCVy01VVBDU2VlSUVsakFuaF93TG9aZWp3ZVdmd3FhZmFnOWctNVNpRWF4aFVYUkdzWHhhSmx5U2doMGJicENR?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeW1rUlk4dVBWQTNiQ3RxbklwZnlTLWF4VXlvb056NnhLOEV4SFVwUGg5TjdLRS1ZdUdwYWUxVXlRN1hkVlhqYjJIUElVamNHcnBBbG1pYXp4Rm8tYTlFQVBvUVA3NGVqVWVCUHYwZEpmWUFHblBXbGRsX1ppZmprdEdneWJ0VmNU?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "e4da40189e41",
+      "title": "Et biestikk forårsaket anafylaktisk sjokk hos en 91 år gammel mann.",
+      "published": "2026-12-16T08:48:36+00:00",
+      "summary": "Et biestikk forårsaket anafylaktisk sjokk hos en 91 år gammel mann.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDUlMwRHFfWm5NMVhhTXp0M2JHXzFZVVVnOURmQzhPSHl6MEdjdTY2bC1TZXBObTFQY3BYa2lUSkE0dGw2QjVRaVYwWVJZRnYwYkpmT2o3VDl5ZDZtQWh6c2QtZ1VOdlk4a1hnWFZZVC13dGF4THRpZkVpU3hIMkE?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "migraine disorder",
-          "keyword": "migrene"
+          "name": "anaphylaxis",
+          "keyword": "anafylaktisk sjokk"
         }
       ]
     },
     {
-      "id": "8263d83ee851",
-      "title": "(+) – Kjempebra at direktoratet er så tydelig på en helhetlig biopsykososial forståelse - Dagens Medisin",
-      "published": "2026-12-16T07:59:35+00:00",
-      "summary": "(+) – Kjempebra at direktoratet er så tydelig på en helhetlig biopsykososial forståelse&nbsp;&nbsp;Dagens Medisin",
+      "id": "28422b7c9190",
+      "title": "Nyutgivelse, Julesanger | Gråt i bilen på fredag – sang inn julelåt på søndag: Nå kjemper Eva om gjev pris",
+      "published": "2026-12-16T08:14:28+00:00",
+      "summary": "Nyutgivelse, Julesanger | Gråt i bilen på fredag – sang inn julelåt på søndag: Nå kjemper Eva om gjev pris&nbsp;&nbsp;Karmøynytt",
       "sources": [
         {
-          "name": "Dagens Medisin",
-          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQQThLekVXT3Y5alY4NXFJYnNzWGVObXdJZzhkZ0RCY1h0ZGdKSzE4akVDc2NEVGpMcXdURU5IQmdtbFF4aFJ1b0ZaaURaaG55eVRtOG85N3NNUmxJcHpCZzNGeDVmQmcyNW9zdXNSLWxIWkM2RTNUVU0ybnlBX005d0YxeUlTNUE0MWtaa3RPQzFWVVJaRXdDWjBPYlFmc25KSWFfYW5MVERISVVBbzRmczNMVVFaSUZmMFN6dV9ocTRtdDdWZ1AzbG5zN0duX2xnamc2cFJVV0dMQVU1UTFlRTBwOUtCd0tJN0hSek52djdkWDBG?oc=5"
+          "name": "Karmøynytt",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVjJHdkZ5cE0tUFJiWklSTGpKa2ZTbXpkNnJBNHZnY0lPVTY2d2Nud1NQWDFDZ2tLYm5iQ29yRlotRHI0MVhYeDVaV0JBcFNFRDVqU2dRR3AzdE4ydXFNNHIwcEVYNHhaeUhFV01wUUdQSmsydVcySEJ5Z2RVQ3VTcUFWZnVDd0Y2Z1VxT3JmUVBUZF9QbVRKQ09sQl9uUGY4SzN5VTI2aUdjYUdPVDk3WFdiNEFpaDMyekE?oc=5"
         }
       ],
       "matched_keywords": []
@@ -107,34 +146,34 @@
       "matched_keywords": []
     },
     {
-      "id": "ade46d5dd667",
-      "title": "Barnesykehus 2 redder kritisk sykt barn med influensa A ved hjelp av ECMO-teknikk.",
-      "published": "2026-12-16T04:45:50+00:00",
-      "summary": "Barnesykehus 2 redder kritisk sykt barn med influensa A ved hjelp av ECMO-teknikk.&nbsp;&nbsp;Vietnam.vn",
+      "id": "dbb6193f65bb",
+      "title": "En 29 år gammel kvinne holdt nesten på å bli blind på grunn av en vanlig vane.",
+      "published": "2026-12-16T01:28:00+00:00",
+      "summary": "En 29 år gammel kvinne holdt nesten på å bli blind på grunn av en vanlig vane.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYjYxYy02SU43amtDVDF2MHF6SHhlSHBPTTIxMmVLTFBfXzhTMUJ0cGZ2UTZtUGdVQ2NUQ3ZoTGFNcnZiTzVCZzZlLVNtVkpraE5mdlZCR0QwdlU0czRHWGp1WlpiYmJnY3p6b3dwWWlack55NVBjYlJCTGpPWDkwZzgwZWtuLXJrWlBwaWlzQThNTnhiVGI3WDdoVDk2RXduc2xTMg?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNLW1aMFJ2VkFLSUUzNnI1VVFaWHJQbnpnVWdlaVNBa3otREtiLXZjS0lqZjFXeUV1WUs0b1B3WHFSSkVrRTNSOW1pazFZbzlPcmpfSkVIOWswQWFlVVNxajlaYUk3dkdYMjZ3MnhOSVRvTjVGR0IzQnJRWW03aW1GSTVBQjUtNy1L?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "bd191ae16c8a",
-      "title": "Salmonella fortsatt en utfordring i EU",
-      "published": "2026-12-15T11:45:23+00:00",
-      "summary": "Salmonella fortsatt en utfordring i EU&nbsp;&nbsp;Matvarewatch.no",
+      "id": "ca75ea699d78",
+      "title": "Eldre mann får alvorlig anafylaktisk sjokk etter å ha blitt stukket av en bie.",
+      "published": "2026-12-15T13:31:09+00:00",
+      "summary": "Eldre mann får alvorlig anafylaktisk sjokk etter å ha blitt stukket av en bie.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Matvarewatch.no",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE40YkZCaUdvdGpSTUxWWEtqeDVWeVRCRDMxTlZCX1JGaDgxdmE2MWs4N3BPbEhXczlCTHlNRXF1Z0ZZdXdCa1dXTW1RTWxERU1uellYRldpd3YzX0M1TXpZdGNCRnFjUQ?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBKc1A1RDgtaVd3bWVUeVVwbkJsbFV2c05KNlFKd3lrODlibHdUeXVPLXE2VGxhZ0NqU3N5cER6MkxaZU1vQXBsU0FEZXQtT2RKek1aM3FrUXBrUjMxNWIyUTJKR2Uzd3p2XzhtVGFhdUNvNVJzMngw?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonella"
+          "name": "anaphylaxis",
+          "keyword": "anafylaktisk sjokk"
         }
       ]
     },
@@ -147,71 +186,6 @@
         {
           "name": "Dagens Medisin",
           "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVFktbGl4LWNHRzl0a3BwYzl3SVBxaThGeGs0VTQ2c2RJdTJhMHRfMEgwSlZBNUxuQ1pqb24wVVV4YjREdTlzY2VQMVdxODhGbmU1UGUwa0ZicGFQUUcycVR0N3FDVGx5RzZORVJ0WnNaWWk4ZjJqNHpHWjdsV1Z4a3dSRXhJanhra2Jib1FxR1EzM1hsNkZXMFYya0ZBOGtfQzdiaDlR?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "664cbba8a215",
-      "title": "Helsedirektoratet publiserer nye råd om utmattelse etter infeksjon og ME/CFS",
-      "published": "2026-12-15T06:24:41+00:00",
-      "summary": "Helsedirektoratet publiserer nye råd om utmattelse etter infeksjon og ME/CFS&nbsp;&nbsp;Helsedirektoratet",
-      "sources": [
-        {
-          "name": "Helsedirektoratet",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNV3Z3Qmo3VmJjeTBmTm1IWkRvdjRBUTRmVVJGNm90S3dLaUxkOTZSVXZvVzl6ZVk0c3VCYmJKTXlXeHZ6WnpUSHVlUkh2N1NOUjVCd3lFWTdwNEp4YTdNblpwY3B5M1dlUHNsVHNRQlBnVFY5M3Z6QUExU3lJR0tveG44TFhmRnNnaFdQYWEwU1U2THRhWERuandjNDM3clNSeXRqZHd3d05BUVRmeERJbXZkYWJhMm5W?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "401720f3ce47",
-      "title": "Slik skal ME behandles",
-      "published": "2026-12-15T06:00:00+00:00",
-      "summary": "Slik skal ME behandles&nbsp;&nbsp;NRK",
-      "sources": [
-        {
-          "name": "NRK",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMnEzS0dzLTBHNFFVWjM3c2QtYUJoNXhSV1FYS1FNc2ZCRGVQV3RLM0ZaemdObVBXTE4tWXBmeVBxVzR3cjFVTUJKRTBrQ2lJYjFka2FpNW1NV1hrUENJMlJVbE9GUzJHNGE5VUZxWUlEMWZnM3F4dXBIdG1QOWZ3NXFkLVg3WlZoNDRYN0VyT1ZuUkNEMlV4Qk5DS3hsUGZQWlVtbThsQ0dvdWI3dkM4MTRsSmpxdWp6MnpZZUNCc2ZpRWFtTWtlSU9qMjlVNjQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "b3f84d10ebc1",
-      "title": "(+) Ny retningslinje for utmattelse: – I denne saken har noen gått over streken - Dagens Medisin",
-      "published": "2026-12-15T06:00:00+00:00",
-      "summary": "(+) Ny retningslinje for utmattelse: – I denne saken har noen gått over streken&nbsp;&nbsp;Dagens Medisin",
-      "sources": [
-        {
-          "name": "Dagens Medisin",
-          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZ1pVQWJhLVlIN19JWUdmaUx4NzRPUGZBYXJrb0ZKVEUzU09wbG93V0N3V3JOOXZMN0prc09iS0hkOW1RQjJKOVJmc2RwY2xBWDRUcnl6RlBXZHVkWFpGR1l6TWlsMnl0RjgtYmt1eW54SUVpNmhxcExQTnMzcDBXUDBPZlpfcWFVTGxSc0h0c1JxT3hjQm1Fb2VlWGZqVzN5ZE1lWl9RWXY5WllwRzE4LTlrcDBoX21fYk40WUJCeDQ0NHFHM2VLTklCNnRXQnRlVEtWZ05TUUZuUTFTTnRkMkNrOF9zS25Y?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "324d2c73976d",
-      "title": "Spiser du egg i utlandet? Dette bør du være oppmerksom på",
-      "published": "2026-12-14T21:25:00+00:00",
-      "summary": "Spiser du egg i utlandet? Dette bør du være oppmerksom på&nbsp;&nbsp;Sosialnytt.com",
-      "sources": [
-        {
-          "name": "Sosialnytt.com",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9xTDRhakx2VmRaWmczRVkxVnlnc3MtZzVPQzd4SWdfS1FhSjM5QzRoUDdyelFzTEJxVzJMcXd1MkcyWThVQVhsZWNheWltQ1JvTW5sV29BbktnZXRheHJEYmtuRFpqV2c4MU04?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "fa57f02b569c",
-      "title": "Hogrefe arrangerer sertifiseringskurs i NRDLS og TRIBUS",
-      "published": "2026-12-14T15:07:22+00:00",
-      "summary": "Hogrefe arrangerer sertifiseringskurs i NRDLS og TRIBUS&nbsp;&nbsp;Psykologisk.no",
-      "sources": [
-        {
-          "name": "Psykologisk.no",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUHNDZHdrV3hsVWpIeGI5S3ptMG4zQjh2MWp3ZkgzWS1uTWl1bDNaMVFRakUtVE84U240TnZWSm9sUDdCLXBGckdFVkxMN2VEYjl6NkhTZm1KcXlmWmgwTlpBR010T2JZS2ctSjd3N1BUVEdHcUxkSW5qZ1RnN3Z1ZHZsbFVGSWNfbDRjT0VqaV9DSDM4T2o4ako3c1JwRFdsZExacDBKYnlpMGxYa0E?oc=5"
         }
       ],
       "matched_keywords": []
@@ -230,85 +204,14 @@
       "matched_keywords": []
     },
     {
-      "id": "5b93532f8aa1",
-      "title": "Salmonella fortsatt en utfordring i EU - NTB Kommunikasjon",
-      "published": "2026-12-14T06:00:00+00:00",
-      "summary": "Salmonella fortsatt en utfordring i EU&nbsp;&nbsp;NTB Kommunikasjon",
+      "id": "aca44f60048d",
+      "title": "Han held kvardagen oppe - VTB framside",
+      "published": "2026-12-13T04:30:00+00:00",
+      "summary": "Han held kvardagen oppe&nbsp;&nbsp;VTB framside",
       "sources": [
         {
-          "name": "NTB Kommunikasjon",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYU9RczJkYVNKenVxeTZ2eW1ZNG92QTZQVTRPUG5lcmQzOXBBNVRaUC00dEFwcUdYX0RscmdfbW1JWEhYeGM4Vk1DaE1QQXFkOUlkcEY0NHlWY2Y1VEtoY2thSjdZVF9Mcmd6TnJxU1ZVcFlLekhROWU0aW8xeURNWkYtZ3dvSGszVkcwNzZzR09zMmVoRlhYTWhTaWxyUXVYNlV1MGZNWU92Y1RVTzZ4ZXZDc2JpWm44OXRv?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonella"
-        }
-      ]
-    },
-    {
-      "id": "132391df11ef",
-      "title": "CStone oppnår enighet med FDA om to foreslåtte CS2009-studier ved lungekreft",
-      "published": "2026-12-14T04:33:09+00:00",
-      "summary": "CStone oppnår enighet med FDA om to foreslåtte CS2009-studier ved lungekreft&nbsp;&nbsp;Securities.io",
-      "sources": [
-        {
-          "name": "Securities.io",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaFlWMnltS1RRS2Nxc3hCTHAtUk1sc0FjV2xQaklEWDgtTk9oYThmMzU1NUFGb1dNMkQwMUtGM2FzMnlqajByUDBtSzFINllxeFNLOUNSdU5qSHpERTF3TzlCZU9xb3NXTDMyb2JXNVRyRHB2SGVKSlA3NUtSVlFMQnNhUE9YYTZLcE9kUzBTTWRoX2FJbzJaSjhB?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "79e3eb86062a",
-      "title": "Hva er de vanlige skadene nybegynnere i pickleball opplever?",
-      "published": "2026-12-13T07:09:48+00:00",
-      "summary": "Hva er de vanlige skadene nybegynnere i pickleball opplever?&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOWFSU0dlZmkycl9Ic0Y5LVRtNUJ6cG40LTQ0YkpJUEw4bE94ZlVDbm5tYmVsTTExMUtLd3FYYVp0aERDQ0tVR2hmRlBHZGt0UjhhYTRpOEdxMl9ORFZPT2N6QXloaHZwYUdsVGRsUkNEc0JjNzFjVDVzckU5OGlvZ0wwZDNINnBSbEw3VA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "f0b442f9690e",
-      "title": "Behandling av tilstanden «å gråte uten å føle seg trist»",
-      "published": "2026-12-12T08:10:00+00:00",
-      "summary": "Behandling av tilstanden «å gråte uten å føle seg trist»&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE14bnJOSl9XVDEwX3FzLWl6VTgwYl9oNk1PQl9EWEZhMVNRalhMUnY1Y1AwOW5ZYkFlRGZGR1ZmOTJJSDJJaDNQaWVSeUctLVJHbjg4SGUxcnBUUTExR3JVRUhJdw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "97aef1ef5c0c",
-      "title": "Kosthold ved lav ferritin: Matvarer som kan øke ferritinprøver - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-12T08:00:00+00:00",
-      "summary": "Kosthold ved lav ferritin: Matvarer som kan øke ferritinprøver&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZHZvVHpHYXBSSGpvVnlrMDBQN3N2TV82UWxUTk9tdUZ0Sk0tZzhqY3VVOVJJZ2FoLVRlN3lZTEVGcXpjU3hLbmUxUFN5dGJJRnNfS3lNSzE4U25EZVJwbWMzeUw2UGVTN1RnTnM2THh4V0F4dk1Bd3MwR2QtSG82WmhlZXJKazFp?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "39cba385bc0c",
-      "title": "(+) Derfor kan familiekonflikter bli mer betente i julen",
-      "published": "2026-12-12T05:00:00+00:00",
-      "summary": "(+) Derfor kan familiekonflikter bli mer betente i julen&nbsp;&nbsp;Psykologisk.no",
-      "sources": [
-        {
-          "name": "Psykologisk.no",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUHczYnc2OU9rNXVyaWt0WUxENmRua2JUdG1PNGVMRDBuOGx1Ui1xam9GbFhJVEhhSTdZNExTQkxZVGFfOXhyekV6eGt1NjRCakh1dWctTzNSRTVWdTlRdVlMa2s0Y3pJRTF5VVY2LTVWUklIc3VGUTlEbmt6TlQwYml2eHlIeFJ0X1hPdmdhWFBtbWRCNzgyRF9R?oc=5"
+          "name": "VTB framside",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94c2RuUVZiSzJ6ZlowUG9CSm43b0FuVG5jVDFaMUo3ZFltalh1R3U4UnQ1TTNYc0NpQ1NlUUFYSW9fQW9WcFRBVGlJSVZHVGs1ZHZEVE84OXVTblB1ZkpyNHlTNndSRnBR?oc=5"
         }
       ],
       "matched_keywords": []
@@ -317,7 +220,7 @@
       "id": "90da27a212ec",
       "title": "MS-rammede må sjekke dette",
       "published": "2026-12-11T23:34:42+00:00",
-      "summary": "",
+      "summary": "MS-rammede må sjekke dette&nbsp;&nbsp;Dagbladet",
       "sources": [
         {
           "name": "Dagbladet",
@@ -327,33 +230,27 @@
       "matched_keywords": []
     },
     {
-      "id": "30119157b1ac",
-      "title": "Salmonella, Egg | Egg største årsak til matsmitte i EU",
-      "published": "2026-12-11T11:13:57+00:00",
-      "summary": "Salmonella, Egg | Egg største årsak til matsmitte i EU&nbsp;&nbsp;Nationen",
-      "sources": [
-        {
-          "name": "Nationen",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcWhKLTJkT0RGRk1VMEpwUFF0S0VWdVUySTBVSnRNMk9RQWNfNUlWb01pTGdRZ19oTmMxU0xSWmlGb0dNS214S2Zfdzlvbmw3WUt6eUN4aEw2eHFnU19mWE9ibFlKa1ZzUnhFa1FWYkxaSEtMNEx6dXNKZWNmX3ZVVQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonella"
-        }
-      ]
-    },
-    {
-      "id": "e09ce50a6387",
-      "title": "Galens vaskulære misdannelse: 17 måneder gammel baby gjennomgår spesiell intervensjon.",
+      "id": "ec8f5c5f5c81",
+      "title": "Arbeidet med å skape et røykfritt sykehusmiljø.",
       "published": "2026-12-11T08:00:00+00:00",
-      "summary": "Galens vaskulære misdannelse: 17 måneder gammel baby gjennomgår spesiell intervensjon.&nbsp;&nbsp;Vietnam.vn",
+      "summary": "Arbeidet med å skape et røykfritt sykehusmiljø.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUTdFOThoS1ZtSWc4YnFOYnBOOFdmLW5MT2E2eFR3Znd5YXJBUUd0WGFpRW9GdXFHX0xXMVBuZW50SWJJMkdkOVVfalZFb3BjT1ZJd3VkbThHMUhjQzBmZ0tVdVF2cS1JRDh4Y3JjQmc4WngxeWE2bEhneGdReUxBTXhTWVBNYk54by1mekt3b3hYS1lnRGpFbXVJRnZTZXc?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY05oSDFUVm5wNEZoVjJaRHZ4bDZvOXc1RXk4WWY1eEdxalgyRVN6Q0E1Ql9nYV9iWGV5ZGthTThETTNsQWNVV0ExZDBFWktMYnF6cHZaaEVXdVFFcVpqaFNuX2x4M2czd3ZNd0NYSWdVODc4YjRQODE1Rzc5eFZscElBeTBRVTNuWnc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "e57b92285aca",
+      "title": "Røde dråper, et symbol på hengivenhet.",
+      "published": "2026-12-11T08:00:00+00:00",
+      "summary": "Røde dråper, et symbol på hengivenhet.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8tU0wwdTRNWmJXd05yTkdOTWp5OEtfLTllZGJocXgtVUg4R1NwRzVWNFhjamphSzZQVzVCQzd6QmVDTHBBZ3I2WEZaMFhjRFdnREVKOUJaVHhEQ3pfSHh1dERn?oc=5"
         }
       ],
       "matched_keywords": []
@@ -372,6 +269,25 @@
       "matched_keywords": []
     },
     {
+      "id": "4d8ed504f493",
+      "title": "Ikke skjedd siden 1960-tallet: – Revolusjonerende behandling av hårtap",
+      "published": "2026-12-11T04:39:46+00:00",
+      "summary": "Ikke skjedd siden 1960-tallet: – Revolusjonerende behandling av hårtap&nbsp;&nbsp;Nettavisen",
+      "sources": [
+        {
+          "name": "Nettavisen",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLWZmZ2QyX2F0dmJpbE13OGplV1FFTHpvMEJxQ3VadG5mMlFlR21uZzU3LXFuVzVONExvbWRTbkVCcU1XSG43RHV3VGZuZXgzSzFBYlpMb0o5NFFFWVVmXzVqMmZYanIwNW9FZmFBRWhNbFFaZFRvU3paaDBLUklpZkdFZnYyaWVwVGFVQ0ZFQnVodWRXNXRNZjIzNUlfSndUNThZMFNEdTRkQk1xRy1Pb2xnaw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hårtap"
+        }
+      ]
+    },
+    {
       "id": "3f0ea11e15fb",
       "title": "(+) – Et detektivarbeid å finne ut hvilke legemidler en pasient faktisk bruker - Dagens Medisin",
       "published": "2026-12-11T02:55:00+00:00",
@@ -380,6 +296,19 @@
         {
           "name": "Dagens Medisin",
           "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPYjVIVzU1WXMxWlBiMkhQQzFhU3MxZnRweFd6VXBLSmNZNEFraDNiaGZYZUZiN25XNmgxNVA1X2lUYy1JR25pTnNKdklublpUNFBYdHBkYWFuLVQ4enh1bnNOUmlxbmV2Z1pKajJLcTAtWlJpTkJBbDJGVlZXRzJKeUs4eUIyVnI3NWF6NnlDZVA1Nnh2Sm1yelNzQmNaSFM2dmZxWFFwRkVaN1k4YUotc3F5M0l6clJEYjMwbzNDMjZoa3NkZ1VSMHVGVG9nalJYN2JzTER4XzQ0UQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "5dec3cb384e4",
+      "title": "269 millioner kroner til norske toppforskere - Norges forskningsråd",
+      "published": "2026-12-10T08:50:45+00:00",
+      "summary": "269 millioner kroner til norske toppforskere&nbsp;&nbsp;Norges forskningsråd",
+      "sources": [
+        {
+          "name": "Norges forskningsråd",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObGVKdjVzNk1NZjdmVUtQVUpnd0M4S0xwM3hpemR5XzhuLVZfU1VFNEZrNnJPajRVZ0tvTlZHOTNjQ3h5WHM2eW1tY2VqSnZnUXgtVk9nRU9vRVRzUDVWY0VNSjVDeThOM3hGVTR2b2ZhU05kU1Zza2J6SU1va21fWVdreVVwT0pvcUYzdkZR?oc=5"
         }
       ],
       "matched_keywords": []
@@ -456,59 +385,97 @@
       "matched_keywords": []
     },
     {
-      "id": "92010c5e8cdf",
-      "title": "En nesten 10 cm stor svulst sprakk i magen til en 6 måneder gammel gutt.",
-      "published": "2026-12-16T11:37:00+00:00",
-      "summary": "En nesten 10 cm stor svulst sprakk i magen til en 6 måneder gammel gutt.&nbsp;&nbsp;Vietnam.vn",
+      "id": "41bf8b66931a",
+      "title": "En linje uten retning: Kommentar til de nye retnings­linjene for postinfeksiøs utmattelse og ME/CFS",
+      "published": "2026-12-16T17:33:24+00:00",
+      "summary": "En linje uten retning: Kommentar til de nye retnings­linjene for postinfeksiøs utmattelse og ME/CFS&nbsp;&nbsp;Psykologisk.no",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTVlIQThKU3JMX3ZQa1ZJZ2gzeGZRVVMzaGtielM5eVg2TUc0ZllQbW0zSlpNTUktMExreTlpY2FzMWVySXU2TTBkV1VYdDIxV2lNNWhkcWlZLUlxTWxHRnBudEFIX0kyUi0tN0VkenZMM3VNa2dHaTRRYnppZ284bjRoWQ?oc=5"
+          "name": "Psykologisk.no",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWmhIVHFSZzZ1bjVqeVR2MlJpSTJiSDNrZ2lObi1XLThRVWw2alZHUk5fQllVMmgwMlJJNzY0V3JEYVlfSFRSRFBMU3NJamd1WUZvWEtudUhfZDlLWVZ1T2RzS2RYM29rOG9OeHJSOTFMQ1ZYcHM4TEl5dkZHRmd3anpEUy1mX0laTnk5al90OFJUMVRVcVhlQXVrenlURmM0dGt5TzMtY3pSMVVJTy1iak9mZE1GTmc2R2ZFUTJDaXJVN2hGcW1faXpISlpySDIwXzU0cFZObw?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "cancer",
-          "keyword": "svulst"
+          "name": "post-infectious syndrome",
+          "keyword": "postinfeksiøs utmattelse"
         }
       ]
     },
     {
-      "id": "ca75ea699d78",
-      "title": "Eldre mann får alvorlig anafylaktisk sjokk etter å ha blitt stukket av en bie.",
-      "published": "2026-12-15T13:31:09+00:00",
-      "summary": "Eldre mann får alvorlig anafylaktisk sjokk etter å ha blitt stukket av en bie.&nbsp;&nbsp;Vietnam.vn",
+      "id": "5744868caa8d",
+      "title": "Spørsmål om migrene: Svar fra Martin Mykland",
+      "published": "2026-12-16T10:27:45+00:00",
+      "summary": "Spørsmål om migrene: Svar fra Martin Mykland&nbsp;&nbsp;NHI.no",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBKc1A1RDgtaVd3bWVUeVVwbkJsbFV2c05KNlFKd3lrODlibHdUeXVPLXE2VGxhZ0NqU3N5cER6MkxaZU1vQXBsU0FEZXQtT2RKek1aM3FrUXBrUjMxNWIyUTJKR2Uzd3p2XzhtVGFhdUNvNVJzMngw?oc=5"
+          "name": "NHI.no",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNR1h1dl9PbXNuZmljNGJRVnRqVWR0NUJSUzg2RzF4TnlHWWhWYzMxVW1OVS00d0lZRkdXdVI1ZEVHZTU3bUVMTHhtdE5XOTY4ZmVOUzlIanczcndCVy01VVBDU2VlSUVsakFuaF93TG9aZWp3ZVdmd3FhZmFnOWctNVNpRWF4aFVYUkdzWHhhSmx5U2doMGJicENR?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "anafylaktisk sjokk"
+          "name": "migraine disorder",
+          "keyword": "migrene"
         }
       ]
     },
     {
-      "id": "4d8ed504f493",
-      "title": "Ikke skjedd siden 1960-tallet: – Revolusjonerende behandling av hårtap",
-      "published": "2026-12-11T04:39:46+00:00",
-      "summary": "Ikke skjedd siden 1960-tallet: – Revolusjonerende behandling av hårtap&nbsp;&nbsp;Nettavisen",
+      "id": "bd191ae16c8a",
+      "title": "Salmonella fortsatt en utfordring i EU",
+      "published": "2026-12-15T11:45:23+00:00",
+      "summary": "Salmonella fortsatt en utfordring i EU&nbsp;&nbsp;Matvarewatch.no",
       "sources": [
         {
-          "name": "Nettavisen",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLWZmZ2QyX2F0dmJpbE13OGplV1FFTHpvMEJxQ3VadG5mMlFlR21uZzU3LXFuVzVONExvbWRTbkVCcU1XSG43RHV3VGZuZXgzSzFBYlpMb0o5NFFFWVVmXzVqMmZYanIwNW9FZmFBRWhNbFFaZFRvU3paaDBLUklpZkdFZnYyaWVwVGFVQ0ZFQnVodWRXNXRNZjIzNUlfSndUNThZMFNEdTRkQk1xRy1Pb2xnaw?oc=5"
+          "name": "Matvarewatch.no",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE40YkZCaUdvdGpSTUxWWEtqeDVWeVRCRDMxTlZCX1JGaDgxdmE2MWs4N3BPbEhXczlCTHlNRXF1Z0ZZdXdCa1dXTW1RTWxERU1uellYRldpd3YzX0M1TXpZdGNCRnFjUQ?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "alopecia",
-          "keyword": "hårtap"
+          "name": "salmonellosis",
+          "keyword": "salmonella"
+        }
+      ]
+    },
+    {
+      "id": "5b93532f8aa1",
+      "title": "Salmonella fortsatt en utfordring i EU - NTB Kommunikasjon",
+      "published": "2026-12-14T06:00:00+00:00",
+      "summary": "Salmonella fortsatt en utfordring i EU&nbsp;&nbsp;NTB Kommunikasjon",
+      "sources": [
+        {
+          "name": "NTB Kommunikasjon",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYU9RczJkYVNKenVxeTZ2eW1ZNG92QTZQVTRPUG5lcmQzOXBBNVRaUC00dEFwcUdYX0RscmdfbW1JWEhYeGM4Vk1DaE1QQXFkOUlkcEY0NHlWY2Y1VEtoY2thSjdZVF9Mcmd6TnJxU1ZVcFlLekhROWU0aW8xeURNWkYtZ3dvSGszVkcwNzZzR09zMmVoRlhYTWhTaWxyUXVYNlV1MGZNWU92Y1RVTzZ4ZXZDc2JpWm44OXRv?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonella"
+        }
+      ]
+    },
+    {
+      "id": "30119157b1ac",
+      "title": "Salmonella, Egg | Egg største årsak til matsmitte i EU",
+      "published": "2026-12-11T11:13:57+00:00",
+      "summary": "Salmonella, Egg | Egg største årsak til matsmitte i EU&nbsp;&nbsp;Nationen",
+      "sources": [
+        {
+          "name": "Nationen",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcWhKLTJkT0RGRk1VMEpwUFF0S0VWdVUySTBVSnRNMk9RQWNfNUlWb01pTGdRZ19oTmMxU0xSWmlGb0dNS214S2Zfdzlvbmw3WUt6eUN4aEw2eHFnU19mWE9ibFlKa1ZzUnhFa1FWYkxaSEtMNEx6dXNKZWNmX3ZVVQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonella"
         }
       ]
     },
