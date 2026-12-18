@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Cilastatin. 9 predikerte indikasjoner."
 permalink: /news/cilastatin/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # Nyheter om Cilastatin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Cilastatin?">
-<strong>Cilastatin</strong> har for tiden <strong>6 nyhetssaker</strong> og 9 predikerte indikasjoner.
+<strong>Cilastatin</strong> har for tiden <strong>8 nyhetssaker</strong> og 9 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Cilastatin med de sist
 <p><a href="{{ '/drugs/cilastatin/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (6)
+## Relaterte nyheter (8)
+
+### [Svineprodusent: – Overraskende at vi ikke har hatt flere MRSA-utbrudd](https://news.google.com/rss/articles/CBMirgFBVV95cUxQWThMUWVLbVRSSnQ2bFo5QXpuNGR5MGlZZVoxZUZNa1U3Q3oxd3J0SHlqcUswM0NxTndqNFN0MGV1WWZXTElPOU9PQWlnelFYYzhyVlR5bDlyU1VUbktWZldEQlVwWjB5ZHd2V2N2NU41SHFYUHBpWDRIbzhMeENxMTlkSkxIUlU0cnVNU1hROUVMM2YyaGtyRnd5QXNqUy1uSzR0QmFoMGFNRXlMSXc?oc=5)
+
+2026-12-16 <span class="news-indication-tag">MRSA</span>
+
+<span class="news-basis">Sammenheng: “MRSA” → predikert indikasjon «Staphylococcus aureus-infeksjon (staphylococcus aureus infection)» (L3)</span>
+
+Kilde: [Bondebladet](https://news.google.com/rss/articles/CBMirgFBVV95cUxQWThMUWVLbVRSSnQ2bFo5QXpuNGR5MGlZZVoxZUZNa1U3Q3oxd3J0SHlqcUswM0NxTndqNFN0MGV1WWZXTElPOU9PQWlnelFYYzhyVlR5bDlyU1VUbktWZldEQlVwWjB5ZHd2V2N2NU41SHFYUHBpWDRIbzhMeENxMTlkSkxIUlU0cnVNU1hROUVMM2YyaGtyRnd5QXNqUy1uSzR0QmFoMGFNRXlMSXc?oc=5)
+
+---
+
+### [Roser svinebøndene for Norges særstilling på MRSA](https://news.google.com/rss/articles/CBMisgFBVV95cUxOU3JNM09MNFJmSmUtXzMwUGZTbWdtSURVUGE0QThwb3hsbmt0ZEh4TGZNclNYSVg1Sm1BSlU1WlZZMDZKUmd2dURzOGEyNWZyNFFMMExMdEZoTVhUa2VHcG5NRGFvdGtOSlQyc0xPWXFiWm5WYTNiajU0Y1FUT3V5V1M5Q3lFWGM2cDQ5NnRTakpheEQ0NzhnUEhEeEZ5ZjlteVBVdUhyNDc0UkZVVWRNY1F3?oc=5)
+
+2026-12-15 <span class="news-indication-tag">MRSA</span>
+
+<span class="news-basis">Sammenheng: “MRSA” → predikert indikasjon «Staphylococcus aureus-infeksjon (staphylococcus aureus infection)» (L3)</span>
+
+Kilde: [Bondebladet](https://news.google.com/rss/articles/CBMisgFBVV95cUxOU3JNM09MNFJmSmUtXzMwUGZTbWdtSURVUGE0QThwb3hsbmt0ZEh4TGZNclNYSVg1Sm1BSlU1WlZZMDZKUmd2dURzOGEyNWZyNFFMMExMdEZoTVhUa2VHcG5NRGFvdGtOSlQyc0xPWXFiWm5WYTNiajU0Y1FUT3V5V1M5Q3lFWGM2cDQ5NnRTakpheEQ0NzhnUEhEeEZ5ZjlteVBVdUhyNDc0UkZVVWRNY1F3?oc=5)
+
+---
 
 ### [Salmonella fortsatt en utfordring i EU](https://news.google.com/rss/articles/CBMiZkFVX3lxTE40YkZCaUdvdGpSTUxWWEtqeDVWeVRCRDMxTlZCX1JGaDgxdmE2MWs4N3BPbEhXczlCTHlNRXF1Z0ZZdXdCa1dXTW1RTWxERU1uellYRldpd3YzX0M1TXpZdGNCRnFjUQ?oc=5)
 

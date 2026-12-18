@@ -1,8 +1,526 @@
 {
-  "last_updated": "2026-12-17T22:53:38.556665+00:00",
-  "total_count": 155,
-  "matched_count": 155,
+  "last_updated": "2026-12-18T02:09:24.826470+00:00",
+  "total_count": 188,
+  "matched_count": 166,
   "news": [
+    {
+      "id": "3519680e24c0",
+      "title": "Må grave vekk 1800 kubikk i Slemmestad: – Store deler av området vil være forurenset - Røyken og Hurums Avis",
+      "published": "2026-12-18T01:16:00+00:00",
+      "summary": "Må grave vekk 1800 kubikk i Slemmestad: – Store deler av området vil være forurenset&nbsp;&nbsp;Røyken og Hurums Avis",
+      "sources": [
+        {
+          "name": "Røyken og Hurums Avis",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdVlCTG4wQzNZRTU5ZmFUWVRNYVhtTkRZenFpSzMyZjIyMjkwSmpmb1dieU4tSlhsbEdEQl9NcXR3TkJLUVc3UzM1WVBKaVB3c1p4Q0FFZHdfVXBVWnlzNHhOYkd6MzItYW9ZclpmTTRwbGNqaGh5R0tJbVdoSldBdkxXMlprRVNaRmNpc0k1WnJCeDJlOEgxcDVkVE53SjBCMHBQQUFCYlhfdGpmQmtTTUxGdng?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "4cdcca1d29ea",
+      "title": "Jul, Juletresalg | Har solgt juletrær på Møhlenpris i 14 år: – Morfar hadde en plan",
+      "published": "2026-12-17T23:00:23+00:00",
+      "summary": "Jul, Juletresalg | Har solgt juletrær på Møhlenpris i 14 år: – Morfar hadde en plan&nbsp;&nbsp;Bergensavisen",
+      "sources": [
+        {
+          "name": "Bergensavisen",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZERfWmJuYkM0MzFRbk14N1hxa3lBYTRxS1RCeHl1T1hTNVBSc2NIa0JFdGF2Qm5zWGVKUldRTHJ5YXBWdV9SU1dSODhoTlBBdTh2andUeWxrQlZlLV9LZ1RlUWwzZGZpSldDR2JGZVZzVTBRTWZiV3E4QmxRTGVBWGl0TUR1b09VMlNwcDdhT2ZnbzRiSFc4Mg?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN"
+        }
+      ]
+    },
+    {
+      "id": "c3619e889144",
+      "title": "Kurt Nilsen avslører: – Sover hele romjulen",
+      "published": "2026-12-17T20:16:10+00:00",
+      "summary": "Kurt Nilsen avslører: – Sover hele romjulen&nbsp;&nbsp;Nettavisen",
+      "sources": [
+        {
+          "name": "Nettavisen",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObVk2SWJ5N3ZtZmdrb19WRlhRSmI2ZHU2V2NyZUdyWHhrN2otLVNiVk16NFMtWWxGTEkteTR1czZGdWt4VV8tMEs5eTJhbzhzczh2VVRPYVF6eW5jRExQMWpCUG5qYXdIbmlvaVNUN2tLUVpCeGpaaWtEaVpsOU82b0M0Zkdyc3FqeXotOEdYMWl0d0pHMUp0Q0ZlcXNENk1RREtj?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "906de19ab3f5",
+      "title": "Burnham kunngjør plan om å legge ned Overhuset",
+      "published": "2026-12-17T12:35:47+00:00",
+      "summary": "Burnham kunngjør plan om å legge ned Overhuset&nbsp;&nbsp;Dagbladet",
+      "sources": [
+        {
+          "name": "Dagbladet",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPN0FKYWdvZ21BRnVJS2R2WHRfYWpIbHRoVkw3WFB4clUxRlByTzh1RUh6a19kYjNOWnFJWUl0RlB0SVp1UndFaWRSSl90bnllNUlOOGg1MWZPSFlSelZGSnFtUjB6RmtCMGJwWDJuZVo2OHQtZXp6M1hRTEljZTd3ODZSTXFmQUdqZHNnZ2ZyNDRBN29WMzNYNDZnaDhCUFEyblBzcWhKWGhSTFZiLXNZbHV6OEsxRjg?oc=5"
+        },
+        {
+          "name": "Finansavisen",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ3RfS0ZNSkc3Sk5FRWhFa1VscGsweWhUS0xocS0zVFFIeHpxLWtSRUdWMDlPQTdvZWlxRUw2VFVGWXlYZVlXOHVoSnhSaFFmT19ra1huWloxOVdQLVFTZzBnVnBKbTF2VnFfSGltZmJwV01Qb1ctOVM3eUk4MmpqNUI3VTcxWmluSWJkU3BxZC1fTkkxZU1SMUE3YmRYTGszYlYxaQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN"
+        }
+      ]
+    },
+    {
+      "id": "1895b0af1320",
+      "title": "Skeptisk til plan – fryktar konsekvensar for dyra",
+      "published": "2026-12-17T19:37:09+00:00",
+      "summary": "Skeptisk til plan – fryktar konsekvensar for dyra&nbsp;&nbsp;rbnett.no",
+      "sources": [
+        {
+          "name": "rbnett.no",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUENnYW9MRGl6bk9FejFTcURISUNvYVlhVksxMnUzXzhubTlLc2xjVVZhQkxDMmVwQUNac25JdHlyQjZrTmQzcU44OXdzQnV2SjliUnpVV2F1Y2IycXdvM2hOb3F3MzlsVElQTzlGOHpRR19aWjdKNFNBUE9jd3VMaVlwaC1DcGtiajhRYmNyWQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN"
+        }
+      ]
+    },
+    {
+      "id": "1956b80043df",
+      "title": "Ulovlighetssak, Plan- og bygningsetaten | Skrekksyn utenfor ambassaden. Varsler svimlende straff: – Drillet i stykker - Sagene Avis",
+      "published": "2026-12-17T18:48:25+00:00",
+      "summary": "Ulovlighetssak, Plan- og bygningsetaten | Skrekksyn utenfor ambassaden. Varsler svimlende straff: – Drillet i stykker&nbsp;&nbsp;Sagene Avis",
+      "sources": [
+        {
+          "name": "Sagene Avis",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWUhNVVFockFLU2ZwWjk3XzUtd3JFRzJ0NDZQSXMxeWFNQXBzcmZCR0lMa0EwallKWlBIU0tJa0JyNmFxTkNIcFNVSFd5cmpuOHhPcm1IT1ZCeDdKU01aaktlcGpYNU1pbUlROHhjamF1MVBSZDRKMk11MzBIbnEtUmhPQTBPeHNwQ096NWdSY2dMTnFTZktxdVBZaVM5Z3VIRHBybGhVLUxfZGlYQUtjZ1hB?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN"
+        }
+      ]
+    },
+    {
+      "id": "0ab10d5400e5",
+      "title": "Ville ha lengre høringsfrist for plan om beredskapshus: – Faller midt i julefeiringen - Hardanger Folkeblad",
+      "published": "2026-12-17T15:15:00+00:00",
+      "summary": "Ville ha lengre høringsfrist for plan om beredskapshus: – Faller midt i julefeiringen&nbsp;&nbsp;Hardanger Folkeblad",
+      "sources": [
+        {
+          "name": "Hardanger Folkeblad",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNODRjTG1mYmttakIxUURwNmV6OXhkOHdYOEJIbkF3U2xud1FzZnhXRFRJM0hpV3hBRzVOZXZKS1NJa1czQWM0T2UtWkNDSGU3cUIxRVhDdjNud3RsWGg3SUE2NUZmV213VUdZYlFwUHhuZkQ4QlBPbTlHZE9uNkVvRU9MTlAzUWkteTZ4ZmdaT01Vb1h3QW9CQXZVUE1Lam9QZ1Fnakp3ZjZORnU5eTBTYThQWW5SamE4RV9nOFllX1M1TkZPREJRUzdTaw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN"
+        }
+      ]
+    },
+    {
+      "id": "3652fc47c713",
+      "title": "Arealplan, Planarbeid | Vedtok ny plan etter lang dragkamp: – Dette er ikke bare streker på et kart! - Avisen Agder",
+      "published": "2026-12-17T14:56:00+00:00",
+      "summary": "Arealplan, Planarbeid | Vedtok ny plan etter lang dragkamp: – Dette er ikke bare streker på et kart!&nbsp;&nbsp;Avisen Agder",
+      "sources": [
+        {
+          "name": "Avisen Agder",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS01XdmZFR2hjNjUyVW43LTNWNkFBSU0wRDJJbzczZkw5UkNUM2VUTzVpTDNlbUZjUG9wNXBHdkNwVUNIQUJGLWdsVUFBeXBUUXBOemZSYXNyYzl5VzRIV1lyQk0tdUNKWUlaLURXWS1TUnR4aXRUbnZtakE1LU1CWTl0akVXdmVsNWwzSUU2VGtaSEZQRVZidHNEZWx0RS1yMXhqektyOXBMTkh3aFBUakNPcw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN"
+        }
+      ]
+    },
+    {
+      "id": "2de76be35397",
+      "title": "Long Châu vinner konsekvent stort på prestisjetunge ESG-priser i toppklasse.",
+      "published": "2026-12-17T13:45:58+00:00",
+      "summary": "Long Châu vinner konsekvent stort på prestisjetunge ESG-priser i toppklasse.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOUtaYlpSbHZNQVZwcGYzdnNMYmZPVldiTHQ1d3pCdGxzUkxiVmtQWUl2RmFuYjhzQ2NpNXllem5VWk9aRWdvWFNXZGcwX3dIQ09mZXNMeDd3WXk1N29iY1BsbGZvQnplUnVIRHRpOVN3OU94TVRwaFE4cTRmQmp5VFpOY0lFWlpCUlV2OXNKY1FtVV9fWE5EZXh3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "87a6f1bff41d",
+      "title": "Nghe An-provinsen implementerer en plan for å støtte tjenestemenn på kommunenivå i 13 fjell- og grensekommuner.",
+      "published": "2026-12-17T12:46:23+00:00",
+      "summary": "Nghe An-provinsen implementerer en plan for å støtte tjenestemenn på kommunenivå i 13 fjell- og grensekommuner.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUnhqZ3BWSmFQNG1UMm5jcDJtOC1Kb1F0NzgzLTlDeFJIaVJoOHlZTVluYzAyc2l0RGtyU2pHSS1SOHFnZHZwRXR0LW9uejRMSXdzM1JIN3hNSmItWnBtQkRVVHA2SXlvQ3ZlSmZYUG1CTkZsTEthYm9nNmRCdjhJRC1DclFrUXF5U2VCYW5RcnYyemlZSlZRSXdQbWJoMUgxOC1wQ093?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN"
+        }
+      ]
+    },
+    {
+      "id": "591e0bb4d013",
+      "title": "Forbedre behandlingseffektiviteten og redusere kostnader for personer med kronisk lungesykdom.",
+      "published": "2026-12-17T12:37:12+00:00",
+      "summary": "Forbedre behandlingseffektiviteten og redusere kostnader for personer med kronisk lungesykdom.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNR2U2UC1wVkdNMEJTYy15MlExN1BnalhVakZtNWdyczdLOTJfckV2R0dMS213QkxGVllNLVJ0MXQzMUY2dGNnd19RWVlKWTJjNkRFdnhNV21xYTlGMHhLeHNxWEwzbDJjb0Z1Y1dHdTBQS1hRNE9mNzFJTkdQczhiT3ZwczRCbVRKWlJsUHVPdjBUZWptVnl4UFR1eXBndDA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "fe8c1966bbf9",
+      "title": "(+) Helseplattformen: Skanning av pasientarmbånd kunne vise feil pasient - Dagens Medisin",
+      "published": "2026-12-17T10:19:42+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Dagens Medisin",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMDlldzVQQXhoYnVhT2dQc3pyRkZRU0dreWlsNEltMEt3V3pXYnNYOFhqWEZwWU1xbk81XzVLN2g5TlZJTnVHX0VBellObkRWc2FxOHM2T25iVE90YmdmaThacUJ4UkIxRE9CdEs5Q0tRcHBaZENCVjlQaFFvWG5lNmFfNnRuODBNa3pfVFZPd3VOUW9tdEVXeXFnRmd3MmdCbEN4TzhyMEl3YjZQRmMzdlVPWFhMRnh4MzZJQ2k4eTIwOE8zb3pEbklaSWZnUlBRZVFEZ1VrQmNJZXM?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "e9ecca5f99b9",
+      "title": "Forskere fant nytt antibiotikum mot tuberkulose i kanadisk åker - Teknisk Ukeblad",
+      "published": "2026-12-17T06:25:39+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Teknisk Ukeblad",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeTJOeGtzbnhGRVdUcWVzc3RNVjJJOUJSZFRqUVFXYzJINDBRTC1xejRUSTVCTTB5ZGVOMjRTX0JURjFDTUJfN1ZOaURsRWpvc1docXp0VUxIcnBhaVUtSldBdWctOUtldWQtMXBhNUxhY21OWGV2YkdoeHRyZktCeXp5Tk0xb3licGpWRHNzZEJJc1hBd2ZDbFNGUQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "9cdb75429a8f",
+      "title": "Nesten 100 % av eldre har helsejournaler.",
+      "published": "2026-12-17T05:33:32+00:00",
+      "summary": "Nesten 100 % av eldre har helsejournaler.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRVJXLTQ2U0ZHTmZiTElEZGtRQ3N1d1JUUm0xdVFVTkVRODBKdXBiaTdfRmZMVnhTbFJzaUNYMldFc3dfc2JjdUYtSkZqbGRhUWhwTlVFX3pBdVh4ZlFKaVpmZDcxRjJfTVBndkpqV2ZKVUN6Z1JsLVRiajAtWGktcXE4WXE0alk?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "8ce702b96cbe",
+      "title": "Svineprodusent: – Overraskende at vi ikke har hatt flere MRSA-utbrudd",
+      "published": "2026-12-16T13:57:32+00:00",
+      "summary": "Svineprodusent: – Overraskende at vi ikke har hatt flere MRSA-utbrudd&nbsp;&nbsp;Bondebladet",
+      "sources": [
+        {
+          "name": "Bondebladet",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWThMUWVLbVRSSnQ2bFo5QXpuNGR5MGlZZVoxZUZNa1U3Q3oxd3J0SHlqcUswM0NxTndqNFN0MGV1WWZXTElPOU9PQWlnelFYYzhyVlR5bDlyU1VUbktWZldEQlVwWjB5ZHd2V2N2NU41SHFYUHBpWDRIbzhMeENxMTlkSkxIUlU0cnVNU1hROUVMM2YyaGtyRnd5QXNqUy1uSzR0QmFoMGFNRXlMSXc?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "staphylococcus aureus infection",
+          "keyword": "MRSA"
+        }
+      ]
+    },
+    {
+      "id": "56254bb17b94",
+      "title": "Helse Midt-Norge har fått bedre styring på legemiddelarbeidet - Dagens Medisin",
+      "published": "2026-12-16T07:37:10+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Dagens Medisin",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUllDaXFGczFQMGg4bmYyeFBsc1FlclJleUtxVFNPajVhUUFtdDN1YnA1Vk9PZ1hUaUdHcjVySnNPaGRma3lkRTlmc1daQlRMelJ5YnlndTd5c3pUQ01vT28tcm1uOUpWMHo1ODdPUFNraUNfZ0Y5VC1vbDRBcU51anBBdk9uczJHbC1RVXJONXlzYUsxMGpqT0ZQQTQxcFBhOHpORU9RNGtTeUZBLVpnbWNyMnhZb1FYbGFXSVZsQzZUQ2F1aDhQcnZCMkpCSkJGdnFFc2FRT0s0dw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "7a5722772298",
+      "title": "Lederen for onkologisk avdeling ved Bach Mai sykehus listet opp fem grupper av mennesker som burde screenes for lungekreft.",
+      "published": "2026-12-15T13:33:56+00:00",
+      "summary": "Lederen for onkologisk avdeling ved Bach Mai sykehus listet opp fem grupper av mennesker som burde screenes for lungekreft.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdFZVV1VJSFZBcmwtQ3lONGdpREduY21VeERjcGdqbnZQanQ3Y2lkMHI1YlQ5dEoyQWhJMzdMRGxLcS0tQnNTSUlkVEVacHFnMm5hZEczenl2dmN6V2RfTDk1NlhZb0VPRk0zcEs2bUtxNEZNRm1qaDBycGxITnUwVW1OVzBMTDlFVk5HaU9zVFZUbGk5ZE8ySmhjektKSzRDRTFHUXBXbk82WkEtZWY4?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "c1fbcb87e6c3",
+      "title": "Roser svinebøndene for Norges særstilling på MRSA",
+      "published": "2026-12-15T13:08:42+00:00",
+      "summary": "Roser svinebøndene for Norges særstilling på MRSA&nbsp;&nbsp;Bondebladet",
+      "sources": [
+        {
+          "name": "Bondebladet",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOU3JNM09MNFJmSmUtXzMwUGZTbWdtSURVUGE0QThwb3hsbmt0ZEh4TGZNclNYSVg1Sm1BSlU1WlZZMDZKUmd2dURzOGEyNWZyNFFMMExMdEZoTVhUa2VHcG5NRGFvdGtOSlQyc0xPWXFiWm5WYTNiajU0Y1FUT3V5V1M5Q3lFWGM2cDQ5NnRTakpheEQ0NzhnUEhEeEZ5ZjlteVBVdUhyNDc0UkZVVWRNY1F3?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "staphylococcus aureus infection",
+          "keyword": "MRSA"
+        }
+      ]
+    },
+    {
+      "id": "60d46e4c939b",
+      "title": "Vaksinering: Hvor vanskelig kan det være? - Dagens Medisin",
+      "published": "2026-12-15T07:41:06+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Dagens Medisin",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVFktbGl4LWNHRzl0a3BwYzl3SVBxaThGeGs0VTQ2c2RJdTJhMHRfMEgwSlZBNUxuQ1pqb24wVVV4YjREdTlzY2VQMVdxODhGbmU1UGUwa0ZicGFQUUcycVR0N3FDVGx5RzZORVJ0WnNaWWk4ZjJqNHpHWjdsV1Z4a3dSRXhJanhra2Jib1FxR1EzM1hsNkZXMFYya0ZBOGtfQzdiaDlR?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "9d7c961cb0a8",
+      "title": "Disse lymfompasientene ville Riise tilbudt cellegiftfri behandling",
+      "published": "2026-12-15T06:38:16+00:00",
+      "summary": "Disse lymfompasientene ville Riise tilbudt cellegiftfri behandling&nbsp;&nbsp;HealthTalk",
+      "sources": [
+        {
+          "name": "HealthTalk",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOb09NRFl1Qkp4LXh6aDNqbW9oLWJOSXJLZ2ZvWU9kelJkMUgtZkxEYUVIUk5nTnc0emxtRF91SE5Sc1ZEclZwRTNSeHFGSDJXazV1Um5Ic3F2d29pMUV6TlRJcldqUjMxMEVMejJWY2duRkl2Nkg5dHd0b0tqMVpRN3dQYTlfR08wZ2ZiTy1hbjBrLU9hR0N2QmVueHUzQVd2QVBjdVVyUDU5Qk5NQ3c?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "3c0953de68cb",
+      "title": "Da Nang tilbyr gratis medisinske undersøkelser for over 700 laotiske borgere.",
+      "published": "2026-12-15T05:27:28+00:00",
+      "summary": "Da Nang tilbyr gratis medisinske undersøkelser for over 700 laotiske borgere.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSU9teVlPQlpnMXhlODBmVnJNeldFNW5sZWpXelNYdVpMUlpNSE1obmhPbGNPSlN0eE9Pd0FLcl9qbV8xWG9PbEx2V2FpQkliMWNYYm9JR1N0QWxibDRPcWhRY3k5bWNWV2dSSVppYXdvOE5yVE5YVmZ3MUZ3OV9URDBhQVdvTjJrVlhN?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b1c5500ea60f",
+      "title": "Vil gjøre cellegiftfri behandling til «en ny global standard»",
+      "published": "2026-12-14T08:40:15+00:00",
+      "summary": "Vil gjøre cellegiftfri behandling til «en ny global standard»&nbsp;&nbsp;HealthTalk",
+      "sources": [
+        {
+          "name": "HealthTalk",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcFZZZGpmaXEwc3FxX0Y0WWppUnR5aHVnYlptZGExaWhTU2tlZVZqQjlhcmM3NDR0a0JtS3BUM3EzNlh2bGx5SmtJQ2xCZmlUQWw0VDBidWdhOVlYZDdyZW9ub1VpUV9sV3NqWTZNZXg5QlJ3YmxvQl9uTXE3dnQ0blRBZUJ3dFVJSC00UmJvd3VZNXRrNko3YU9ibVljUQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "42a9ef7a2e3e",
+      "title": "Normalområde for alkalisk fosfatase | ALP-veiledning - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-14T08:00:00+00:00",
+      "summary": "Normalområde for alkalisk fosfatase | ALP-veiledning&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaFpvR1NRLW9BU2VRWW1OMzdZWEtpN0hRU3VmdFRZbHREMEdMbU9VTXZiZTREQWxQZ2stSW40dnZOc1hySmxiTUVoRFFRMXlZVVRVTzIxNnpULTVuZGRwQzFkczlLeE5DOVdVaGNJQmpzenBoLUtXMTFVWlFSVEpSaGtn?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "2cb095ecdeea",
+      "title": "Åtte dager etter å ha vunnet en sølvmedalje i den globale konkurransen, oppdaget den unge mannen at han hadde leukemi.",
+      "published": "2026-12-14T04:01:17+00:00",
+      "summary": "Åtte dager etter å ha vunnet en sølvmedalje i den globale konkurransen, oppdaget den unge mannen at han hadde leukemi.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYjMzOThacGlUYVliLTVEUUpMbTlySnlBZzBsNHRGUDh0SnY4Q3ZTTnFvQkZ4LW5TNmFEc1N2NXQ4YkJKN01wb1B4bnVrekNNQm4xR1BFUDlZQTZKR0xvVS0wN2JHMXdNbXFFT2s5MnZsWUUxNUZ5dGJYTmY1ektVRV8xcFB3WHpsaDdwRDZZS3ZwcGtYSFRrdW0wdGR4dENJWl8xLXRB?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "c4c73b4c65ec",
+      "title": "Medisinsk nyhetsoppdatering 13. desember: Begrense gapet i behandling av slag, styrke tidlig forebygging.",
+      "published": "2026-12-13T06:36:30+00:00",
+      "summary": "Medisinsk nyhetsoppdatering 13. desember: Begrense gapet i behandling av slag, styrke tidlig forebygging.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQUZMTGhBeXRVeGdZVzBwOVlRN2tKYklsY2hDQU0zYWhaRlROb0xHTEpBR0VMZGdHdW0xY3pYU3ZneGwwUnBMQ011SXlLRmFMbGhGeTJLNDhWSGhNQ3JPajdSWEk4U21DZ3U0azZQOERVZ1V2UTNFQm5OWDZNcDJwN29jdFJPS0RnYkI0c0FDRDNobk9fdDRXcnQtX2Jub1NSYUhoaGNyVHlIMFJDLW8tVWktNA?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "slag"
+        }
+      ]
+    },
+    {
+      "id": "3f2f7d9b1d2f",
+      "title": "Ingen etniske minoritetspersoner skal miste helsetrygdkortene sine når området ikke lenger er klassifisert som et vanskeligstilt område.",
+      "published": "2026-12-12T15:29:30+00:00",
+      "summary": "Ingen etniske minoritetspersoner skal miste helsetrygdkortene sine når området ikke lenger er klassifisert som et vanskeligstilt område.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPc1BJclF2TnpPQUVfdnFDLS01bDN5SWpPSXlOR1MyemdYbWxOTEUxN2s5UUQwN3BCTVB1bnRnZFNhdUxiZjR0eWdnUGJsbnh2Ukxhay1HdVdfLXBIUjNPQU5ad192Z29VZGdSV01kOHNUWUwtMWoxb1hWZW5IbkhYZV9jTHBlcUZScVhrQnc5ZFpkX0ZDZjJOV1NIT0JfT29QTFd3b0V6OFNEeHFLSXVnTVNQdTY?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "90da27a212ec",
+      "title": "MS-rammede må sjekke dette",
+      "published": "2026-12-11T23:34:42+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Dagbladet",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5vUGlQLUloWi1sdVJBSlh2Vk5HdXlPcTliaVgzVUxDeDFDcjNFWVZyN1NucENGWC1KNFB0UlFPU21KaVlud19RbkRaWlRNYkxoNUJZSmhYYnZtR3VSRmFRWEhPMVU4UXQ3NXlRcE1CZUhKTGs?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "e84832db32bc",
+      "title": "Kronisk obstruktiv lungesykdom (KOLS) er en betydelig belastning for kroppen, og de fleste pasienter får diagnosen sent.",
+      "published": "2026-12-11T08:00:00+00:00",
+      "summary": "Kronisk obstruktiv lungesykdom (KOLS) er en betydelig belastning for kroppen, og de fleste pasienter får diagnosen sent.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMGlzMWV4cDlFc2hOd0NPYUhURGk0V3BHZTB3RWpsdVVUcXhNWjhyTVhwc001QW9PT0Zlelh5czRFZHBnRThpNXNvMy1SSjdnR1Jkb3JQLUxkN1V5UklneXVvNFV6MlVMN3UtY1ludEVrWVk0Q0FyajY0OTktdndxUFdMWWh1UDUwOTA4cm05QnBCMS1taXBaLWlkV2xTWmFiaVRKNkRYRXc1UER3S1pDOA?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "Obstruktiv lungesykdom"
+        }
+      ]
+    },
+    {
+      "id": "61e57c06c04d",
+      "title": "Direktestrømming for salg av medisiner er forbudt for å beskytte pasienters helse.",
+      "published": "2026-12-11T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTm96blZqVnhkbmpTU0FvM1Exdno1QkpFa2JXc1dBNWZkZVRzSzhKcVBzdFJNZU91eE12ZzZVcHYySkx1WEwyUzFUWjFFWkg3RGw1Z0hXdTV6UlZBTlRXbDNnNXVhbmJQUG55ckVoLUNRTmFud2VLX0tPeHhOcFJaTUJUX0Z0X1k?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "3f0ea11e15fb",
+      "title": "(+) – Et detektivarbeid å finne ut hvilke legemidler en pasient faktisk bruker - Dagens Medisin",
+      "published": "2026-12-11T02:55:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Dagens Medisin",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPYjVIVzU1WXMxWlBiMkhQQzFhU3MxZnRweFd6VXBLSmNZNEFraDNiaGZYZUZiN25XNmgxNVA1X2lUYy1JR25pTnNKdklublpUNFBYdHBkYWFuLVQ4enh1bnNOUmlxbmV2Z1pKajJLcTAtWlJpTkJBbDJGVlZXRzJKeUs4eUIyVnI3NWF6NnlDZVA1Nnh2Sm1yelNzQmNaSFM2dmZxWFFwRkVaN1k4YUotc3F5M0l6clJEYjMwbzNDMjZoa3NkZ1VSMHVGVG9nalJYN2JzTER4XzQ0UQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "4801cf59399e",
+      "title": "Ny stor studie om ADHD-medisiner: – Jeg skulle ønske at jeg visste",
+      "published": "2026-12-07T17:26:06+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Aftenposten",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS3pUeXR0MXpMVWhyMW1BRTdhRzFQaWgydWN3UDFWX2pWLW80OWdPN01WeGhNYkJ4OXlvOHFUMWJTU3Naa19Walh5MWlKTUN4bExpU2pxaFBVWTdGY1Q5ZlBPaVJmRlF3cGEwVm8zUUZsblZSS2lFc2JIVXNNOFZNX2lZa25DVDhxa0tNMkV6R1NUOFljT3c?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD"
+        }
+      ]
+    },
+    {
+      "id": "1775cd443365",
+      "title": "Ny forskning: Eldre kan trenge lavere doser av antipsykotiske legemidler - Rådet for psykisk helse",
+      "published": "2026-11-24T13:55:03+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Rådet for psykisk helse",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZkhzSjlZdzVkakVoTUgtNWt6cWJPQ1l0ZnMzSW5zbEZKUGdCUS1HX1JZa1NhMVdialkxQmJhajJJYXJ6bWRsa191dk9tRGFsM3FVTXlrVVVZQmJlQy13RlpGbE5KSkdMUmRyN2xGQmpHcDhkbXVnLU9EU2FpUHN1R0JXYzJzOFNPYXJtUHduS2d2Ymo5WFp2WTdZTW4?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "35d7f37985d1",
+      "title": "Persontilpasset medisin",
+      "published": "2026-11-20T10:25:40+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "SINTEF",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9UVEJXVnZJMThObzZwM1RsRUhFa2Q5NHZHME91dlh2Z29iMFZYTTh0RXR6Z0VRenRoSnhPTFdNdUJBSC1xN0ItMXhaa0RHX2VaVTNybHRQU2VrMWplRmhrU0MzQnhJc2lkRERFU0ZNZF9tcjVXMVRVQmhQMzdZdw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "79910d53ff5f",
+      "title": "Mangel på reseptbelagt medisin hele vinteren - Oppland Arbeiderblad",
+      "published": "2026-11-20T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Oppland Arbeiderblad",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYTE3RW5UQ0FkRlpwZHpzdUY2UkVWRVhUVXQwR0N2VFpfenAtdmZUenJadUdJS21lVVo4TkVMamR1ZlZ6blFKVFNOSG5HNlVzNlBxclBIYTMwNnFqVldvZ2JDQU9iMHRicWxuQjVfV2pZa0thQ0dfdl8zb28yMmNGYUJ3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
     {
       "id": "5d3b607d1c12",
       "title": "Kombinerer tradisjonell og moderne medisin i behandlingen av gikt og hjerneslag.",
@@ -273,25 +791,6 @@
           "type": "indication",
           "name": "hepatitis b virus infection",
           "keyword": "hepatitt B"
-        }
-      ]
-    },
-    {
-      "id": "4801cf59399e",
-      "title": "Ny stor studie om ADHD-medisiner: – Jeg skulle ønske at jeg visste",
-      "published": "2026-12-07T17:26:06+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Aftenposten",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS3pUeXR0MXpMVWhyMW1BRTdhRzFQaWgydWN3UDFWX2pWLW80OWdPN01WeGhNYkJ4OXlvOHFUMWJTU3Naa19Walh5MWlKTUN4bExpU2pxaFBVWTdGY1Q5ZlBPaVJmRlF3cGEwVm8zUUZsblZSS2lFc2JIVXNNOFZNX2lZa25DVDhxa0tNMkV6R1NUOFljT3c?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD"
         }
       ]
     },

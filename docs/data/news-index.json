@@ -1,7 +1,431 @@
 {
-  "generated": "2026-12-17T22:53:38.598938+00:00",
-  "count": 155,
+  "generated": "2026-12-18T02:09:24.869335+00:00",
+  "count": 166,
   "news": [
+    {
+      "id": "4cdcca1d29ea",
+      "title": "Jul, Juletresalg | Har solgt juletrær på Møhlenpris i 14 år: – Morfar hadde en plan",
+      "published": "2026-12-17T23:00:23+00:00",
+      "sources": [
+        {
+          "name": "Bergensavisen",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZERfWmJuYkM0MzFRbk14N1hxa3lBYTRxS1RCeHl1T1hTNVBSc2NIa0JFdGF2Qm5zWGVKUldRTHJ5YXBWdV9SU1dSODhoTlBBdTh2andUeWxrQlZlLV9LZ1RlUWwzZGZpSldDR2JGZVZzVTBRTWZiV3E4QmxRTGVBWGl0TUR1b09VMlNwcDdhT2ZnbzRiSFc4Mg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "906de19ab3f5",
+      "title": "Burnham kunngjør plan om å legge ned Overhuset",
+      "published": "2026-12-17T12:35:47+00:00",
+      "sources": [
+        {
+          "name": "Dagbladet",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPN0FKYWdvZ21BRnVJS2R2WHRfYWpIbHRoVkw3WFB4clUxRlByTzh1RUh6a19kYjNOWnFJWUl0RlB0SVp1UndFaWRSSl90bnllNUlOOGg1MWZPSFlSelZGSnFtUjB6RmtCMGJwWDJuZVo2OHQtZXp6M1hRTEljZTd3ODZSTXFmQUdqZHNnZ2ZyNDRBN29WMzNYNDZnaDhCUFEyblBzcWhKWGhSTFZiLXNZbHV6OEsxRjg?oc=5"
+        },
+        {
+          "name": "Finansavisen",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ3RfS0ZNSkc3Sk5FRWhFa1VscGsweWhUS0xocS0zVFFIeHpxLWtSRUdWMDlPQTdvZWlxRUw2VFVGWXlYZVlXOHVoSnhSaFFmT19ra1huWloxOVdQLVFTZzBnVnBKbTF2VnFfSGltZmJwV01Qb1ctOVM3eUk4MmpqNUI3VTcxWmluSWJkU3BxZC1fTkkxZU1SMUE3YmRYTGszYlYxaQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1895b0af1320",
+      "title": "Skeptisk til plan – fryktar konsekvensar for dyra",
+      "published": "2026-12-17T19:37:09+00:00",
+      "sources": [
+        {
+          "name": "rbnett.no",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUENnYW9MRGl6bk9FejFTcURISUNvYVlhVksxMnUzXzhubTlLc2xjVVZhQkxDMmVwQUNac25JdHlyQjZrTmQzcU44OXdzQnV2SjliUnpVV2F1Y2IycXdvM2hOb3F3MzlsVElQTzlGOHpRR19aWjdKNFNBUE9jd3VMaVlwaC1DcGtiajhRYmNyWQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1956b80043df",
+      "title": "Ulovlighetssak, Plan- og bygningsetaten | Skrekksyn utenfor ambassaden. Varsler svimlende straff: – Drillet i stykker - Sagene Avis",
+      "published": "2026-12-17T18:48:25+00:00",
+      "sources": [
+        {
+          "name": "Sagene Avis",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWUhNVVFockFLU2ZwWjk3XzUtd3JFRzJ0NDZQSXMxeWFNQXBzcmZCR0lMa0EwallKWlBIU0tJa0JyNmFxTkNIcFNVSFd5cmpuOHhPcm1IT1ZCeDdKU01aaktlcGpYNU1pbUlROHhjamF1MVBSZDRKMk11MzBIbnEtUmhPQTBPeHNwQ096NWdSY2dMTnFTZktxdVBZaVM5Z3VIRHBybGhVLUxfZGlYQUtjZ1hB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0ab10d5400e5",
+      "title": "Ville ha lengre høringsfrist for plan om beredskapshus: – Faller midt i julefeiringen - Hardanger Folkeblad",
+      "published": "2026-12-17T15:15:00+00:00",
+      "sources": [
+        {
+          "name": "Hardanger Folkeblad",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNODRjTG1mYmttakIxUURwNmV6OXhkOHdYOEJIbkF3U2xud1FzZnhXRFRJM0hpV3hBRzVOZXZKS1NJa1czQWM0T2UtWkNDSGU3cUIxRVhDdjNud3RsWGg3SUE2NUZmV213VUdZYlFwUHhuZkQ4QlBPbTlHZE9uNkVvRU9MTlAzUWkteTZ4ZmdaT01Vb1h3QW9CQXZVUE1Lam9QZ1Fnakp3ZjZORnU5eTBTYThQWW5SamE4RV9nOFllX1M1TkZPREJRUzdTaw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3652fc47c713",
+      "title": "Arealplan, Planarbeid | Vedtok ny plan etter lang dragkamp: – Dette er ikke bare streker på et kart! - Avisen Agder",
+      "published": "2026-12-17T14:56:00+00:00",
+      "sources": [
+        {
+          "name": "Avisen Agder",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS01XdmZFR2hjNjUyVW43LTNWNkFBSU0wRDJJbzczZkw5UkNUM2VUTzVpTDNlbUZjUG9wNXBHdkNwVUNIQUJGLWdsVUFBeXBUUXBOemZSYXNyYzl5VzRIV1lyQk0tdUNKWUlaLURXWS1TUnR4aXRUbnZtakE1LU1CWTl0akVXdmVsNWwzSUU2VGtaSEZQRVZidHNEZWx0RS1yMXhqektyOXBMTkh3aFBUakNPcw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "87a6f1bff41d",
+      "title": "Nghe An-provinsen implementerer en plan for å støtte tjenestemenn på kommunenivå i 13 fjell- og grensekommuner.",
+      "published": "2026-12-17T12:46:23+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUnhqZ3BWSmFQNG1UMm5jcDJtOC1Kb1F0NzgzLTlDeFJIaVJoOHlZTVluYzAyc2l0RGtyU2pHSS1SOHFnZHZwRXR0LW9uejRMSXdzM1JIN3hNSmItWnBtQkRVVHA2SXlvQ3ZlSmZYUG1CTkZsTEthYm9nNmRCdjhJRC1DclFrUXF5U2VCYW5RcnYyemlZSlZRSXdQbWJoMUgxOC1wQ093?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pla2g6-associated neurodegeneration",
+          "keyword": "PLAN",
+          "related_drugs": [
+            {
+              "slug": "entacapone",
+              "name": "Entacapone",
+              "url": "/drugs/entacapone/"
+            },
+            {
+              "slug": "rasagiline",
+              "name": "Rasagiline",
+              "url": "/drugs/rasagiline/"
+            },
+            {
+              "slug": "safinamide",
+              "name": "Safinamide",
+              "url": "/drugs/safinamide/"
+            },
+            {
+              "slug": "tolcapone",
+              "name": "Tolcapone",
+              "url": "/drugs/tolcapone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8ce702b96cbe",
+      "title": "Svineprodusent: – Overraskende at vi ikke har hatt flere MRSA-utbrudd",
+      "published": "2026-12-16T13:57:32+00:00",
+      "sources": [
+        {
+          "name": "Bondebladet",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWThMUWVLbVRSSnQ2bFo5QXpuNGR5MGlZZVoxZUZNa1U3Q3oxd3J0SHlqcUswM0NxTndqNFN0MGV1WWZXTElPOU9PQWlnelFYYzhyVlR5bDlyU1VUbktWZldEQlVwWjB5ZHd2V2N2NU41SHFYUHBpWDRIbzhMeENxMTlkSkxIUlU0cnVNU1hROUVMM2YyaGtyRnd5QXNqUy1uSzR0QmFoMGFNRXlMSXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "staphylococcus aureus infection",
+          "keyword": "MRSA",
+          "related_drugs": [
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c1fbcb87e6c3",
+      "title": "Roser svinebøndene for Norges særstilling på MRSA",
+      "published": "2026-12-15T13:08:42+00:00",
+      "sources": [
+        {
+          "name": "Bondebladet",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOU3JNM09MNFJmSmUtXzMwUGZTbWdtSURVUGE0QThwb3hsbmt0ZEh4TGZNclNYSVg1Sm1BSlU1WlZZMDZKUmd2dURzOGEyNWZyNFFMMExMdEZoTVhUa2VHcG5NRGFvdGtOSlQyc0xPWXFiWm5WYTNiajU0Y1FUT3V5V1M5Q3lFWGM2cDQ5NnRTakpheEQ0NzhnUEhEeEZ5ZjlteVBVdUhyNDc0UkZVVWRNY1F3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "staphylococcus aureus infection",
+          "keyword": "MRSA",
+          "related_drugs": [
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c4c73b4c65ec",
+      "title": "Medisinsk nyhetsoppdatering 13. desember: Begrense gapet i behandling av slag, styrke tidlig forebygging.",
+      "published": "2026-12-13T06:36:30+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQUZMTGhBeXRVeGdZVzBwOVlRN2tKYklsY2hDQU0zYWhaRlROb0xHTEpBR0VMZGdHdW0xY3pYU3ZneGwwUnBMQ011SXlLRmFMbGhGeTJLNDhWSGhNQ3JPajdSWEk4U21DZ3U0azZQOERVZ1V2UTNFQm5OWDZNcDJwN29jdFJPS0RnYkI0c0FDRDNobk9fdDRXcnQtX2Jub1NSYUhoaGNyVHlIMFJDLW8tVWktNA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "slag",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e84832db32bc",
+      "title": "Kronisk obstruktiv lungesykdom (KOLS) er en betydelig belastning for kroppen, og de fleste pasienter får diagnosen sent.",
+      "published": "2026-12-11T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMGlzMWV4cDlFc2hOd0NPYUhURGk0V3BHZTB3RWpsdVVUcXhNWjhyTVhwc001QW9PT0Zlelh5czRFZHBnRThpNXNvMy1SSjdnR1Jkb3JQLUxkN1V5UklneXVvNFV6MlVMN3UtY1ludEVrWVk0Q0FyajY0OTktdndxUFdMWWh1UDUwOTA4cm05QnBCMS1taXBaLWlkV2xTWmFiaVRKNkRYRXc1UER3S1pDOA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "obstructive lung disease",
+          "keyword": "Obstruktiv lungesykdom",
+          "related_drugs": [
+            {
+              "slug": "epinephrine",
+              "name": "Epinephrine",
+              "url": "/drugs/epinephrine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4801cf59399e",
+      "title": "Ny stor studie om ADHD-medisiner: – Jeg skulle ønske at jeg visste",
+      "published": "2026-12-07T17:26:06+00:00",
+      "sources": [
+        {
+          "name": "Aftenposten",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS3pUeXR0MXpMVWhyMW1BRTdhRzFQaWgydWN3UDFWX2pWLW80OWdPN01WeGhNYkJ4OXlvOHFUMWJTU3Naa19Walh5MWlKTUN4bExpU2pxaFBVWTdGY1Q5ZlBPaVJmRlF3cGEwVm8zUUZsblZSS2lFc2JIVXNNOFZNX2lZa25DVDhxa0tNMkV6R1NUOFljT3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "5d3b607d1c12",
       "title": "Kombinerer tradisjonell og moderne medisin i behandlingen av gikt og hjerneslag.",
@@ -473,46 +897,6 @@
               "slug": "voxilaprevir",
               "name": "Voxilaprevir",
               "url": "/drugs/voxilaprevir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4801cf59399e",
-      "title": "Ny stor studie om ADHD-medisiner: – Jeg skulle ønske at jeg visste",
-      "published": "2026-12-07T17:26:06+00:00",
-      "sources": [
-        {
-          "name": "Aftenposten",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS3pUeXR0MXpMVWhyMW1BRTdhRzFQaWgydWN3UDFWX2pWLW80OWdPN01WeGhNYkJ4OXlvOHFUMWJTU3Naa19Walh5MWlKTUN4bExpU2pxaFBVWTdGY1Q5ZlBPaVJmRlF3cGEwVm8zUUZsblZSS2lFc2JIVXNNOFZNX2lZa25DVDhxa0tNMkV6R1NUOFljT3c?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "pitolisant",
-              "name": "Pitolisant",
-              "url": "/drugs/pitolisant/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "solriamfetol",
-              "name": "Solriamfetol",
-              "url": "/drugs/solriamfetol/"
             }
           ]
         }

@@ -273,12 +273,17 @@
     {
       "url": "/news/cilastatin/",
       "title": "Nyheter om Cilastatin",
-      "count": 6
+      "count": 8
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Nyheter om salmonella (salmonellosis)",
       "count": 5
+    },
+    {
+      "url": "/news/staphylococcus-aureus-infection/",
+      "title": "Nyheter om MRSA (staphylococcus aureus infection)",
+      "count": 2
     },
     {
       "url": "/news/sinusitis/",
@@ -449,12 +454,12 @@
     {
       "url": "/news/dronedarone/",
       "title": "Nyheter om Dronedarone",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/stroke/",
       "title": "Nyheter om hjerneslag (stroke)",
-      "count": 12
+      "count": 13
     }
   ],
   "/drugs/dupilumab/": [
@@ -509,28 +514,28 @@
     {
       "url": "/news/entacapone/",
       "title": "Nyheter om Entacapone",
-      "count": 32
+      "count": 39
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Nyheter om PLAN (pla2g6-associated neurodegeneration)",
-      "count": 32
+      "count": 39
     }
   ],
   "/drugs/epinephrine/": [
     {
       "url": "/news/epinephrine/",
       "title": "Nyheter om Epinephrine",
-      "count": 6
-    },
-    {
-      "url": "/news/anaphylaxis/",
-      "title": "Nyheter om anafylaktisk sjokk (anaphylaxis)",
-      "count": 3
+      "count": 7
     },
     {
       "url": "/news/obstructive-lung-disease/",
       "title": "Nyheter om Obstruktiv lungesykdom (obstructive lung disease)",
+      "count": 4
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "Nyheter om anafylaktisk sjokk (anaphylaxis)",
       "count": 3
     }
   ],
@@ -783,16 +788,16 @@
     {
       "url": "/news/indacaterol/",
       "title": "Nyheter om Indacaterol",
-      "count": 6
-    },
-    {
-      "url": "/news/anaphylaxis/",
-      "title": "Nyheter om anafylaktisk sjokk (anaphylaxis)",
-      "count": 3
+      "count": 7
     },
     {
       "url": "/news/obstructive-lung-disease/",
       "title": "Nyheter om Obstruktiv lungesykdom (obstructive lung disease)",
+      "count": 4
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "Nyheter om anafylaktisk sjokk (anaphylaxis)",
       "count": 3
     }
   ],
@@ -1383,12 +1388,12 @@
     {
       "url": "/news/rasagiline/",
       "title": "Nyheter om Rasagiline",
-      "count": 32
+      "count": 39
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Nyheter om PLAN (pla2g6-associated neurodegeneration)",
-      "count": 32
+      "count": 39
     }
   ],
   "/drugs/regadenoson/": [
@@ -1496,12 +1501,12 @@
     {
       "url": "/news/safinamide/",
       "title": "Nyheter om Safinamide",
-      "count": 32
+      "count": 39
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Nyheter om PLAN (pla2g6-associated neurodegeneration)",
-      "count": 32
+      "count": 39
     }
   ],
   "/drugs/selpercatinib/": [
@@ -1703,12 +1708,12 @@
     {
       "url": "/news/tolcapone/",
       "title": "Nyheter om Tolcapone",
-      "count": 32
+      "count": 39
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Nyheter om PLAN (pla2g6-associated neurodegeneration)",
-      "count": 32
+      "count": 39
     }
   ],
   "/drugs/topotecan/": [

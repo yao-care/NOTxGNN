@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om PLAN (pla2g6-associated neurodegeneration)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om PLAN (pla2g6-associated neurodegeneration). 32 saker, 4 relaterte legemidler."
+description: "Helsenyheter om PLAN (pla2g6-associated neurodegeneration). 39 saker, 4 relaterte legemidler."
 permalink: /news/pla2g6-associated-neurodegeneration/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-18
 ---
 
 # Nyheter om PLAN (pla2g6-associated neurodegeneration)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om PLAN (pla2g6-associated neurodegeneration)?">
-<strong>PLAN (pla2g6-associated neurodegeneration)</strong> har for tiden <strong>32 nyhetssaker</strong> og 4 relaterte legemidler.
+<strong>PLAN (pla2g6-associated neurodegeneration)</strong> har for tiden <strong>39 nyhetssaker</strong> og 4 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,63 @@ Denne siden samler de siste helsenyhetene om «PLAN» og viser separat legemidle
 </ul>
 </div>
 
-## Relaterte nyheter (32)
+## Relaterte nyheter (39)
+
+### [Jul, Juletresalg | Har solgt juletrær på Møhlenpris i 14 år: – Morfar hadde en plan](https://news.google.com/rss/articles/CBMimAFBVV95cUxPZERfWmJuYkM0MzFRbk14N1hxa3lBYTRxS1RCeHl1T1hTNVBSc2NIa0JFdGF2Qm5zWGVKUldRTHJ5YXBWdV9SU1dSODhoTlBBdTh2andUeWxrQlZlLV9LZ1RlUWwzZGZpSldDR2JGZVZzVTBRTWZiV3E4QmxRTGVBWGl0TUR1b09VMlNwcDdhT2ZnbzRiSFc4Mg?oc=5)
+
+2026-12-17
+
+Kilde: [Bergensavisen](https://news.google.com/rss/articles/CBMimAFBVV95cUxPZERfWmJuYkM0MzFRbk14N1hxa3lBYTRxS1RCeHl1T1hTNVBSc2NIa0JFdGF2Qm5zWGVKUldRTHJ5YXBWdV9SU1dSODhoTlBBdTh2andUeWxrQlZlLV9LZ1RlUWwzZGZpSldDR2JGZVZzVTBRTWZiV3E4QmxRTGVBWGl0TUR1b09VMlNwcDdhT2ZnbzRiSFc4Mg?oc=5)
+
+---
+
+### [Skeptisk til plan – fryktar konsekvensar for dyra](https://news.google.com/rss/articles/CBMijwFBVV95cUxPUENnYW9MRGl6bk9FejFTcURISUNvYVlhVksxMnUzXzhubTlLc2xjVVZhQkxDMmVwQUNac25JdHlyQjZrTmQzcU44OXdzQnV2SjliUnpVV2F1Y2IycXdvM2hOb3F3MzlsVElQTzlGOHpRR19aWjdKNFNBUE9jd3VMaVlwaC1DcGtiajhRYmNyWQ?oc=5)
+
+2026-12-17
+
+Kilde: [rbnett.no](https://news.google.com/rss/articles/CBMijwFBVV95cUxPUENnYW9MRGl6bk9FejFTcURISUNvYVlhVksxMnUzXzhubTlLc2xjVVZhQkxDMmVwQUNac25JdHlyQjZrTmQzcU44OXdzQnV2SjliUnpVV2F1Y2IycXdvM2hOb3F3MzlsVElQTzlGOHpRR19aWjdKNFNBUE9jd3VMaVlwaC1DcGtiajhRYmNyWQ?oc=5)
+
+---
+
+### [Ulovlighetssak, Plan- og bygningsetaten | Skrekksyn utenfor ambassaden. Varsler svimlende straff: – Drillet i stykker - Sagene Avis](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWUhNVVFockFLU2ZwWjk3XzUtd3JFRzJ0NDZQSXMxeWFNQXBzcmZCR0lMa0EwallKWlBIU0tJa0JyNmFxTkNIcFNVSFd5cmpuOHhPcm1IT1ZCeDdKU01aaktlcGpYNU1pbUlROHhjamF1MVBSZDRKMk11MzBIbnEtUmhPQTBPeHNwQ096NWdSY2dMTnFTZktxdVBZaVM5Z3VIRHBybGhVLUxfZGlYQUtjZ1hB?oc=5)
+
+2026-12-17
+
+Kilde: [Sagene Avis](https://news.google.com/rss/articles/CBMisgFBVV95cUxOWUhNVVFockFLU2ZwWjk3XzUtd3JFRzJ0NDZQSXMxeWFNQXBzcmZCR0lMa0EwallKWlBIU0tJa0JyNmFxTkNIcFNVSFd5cmpuOHhPcm1IT1ZCeDdKU01aaktlcGpYNU1pbUlROHhjamF1MVBSZDRKMk11MzBIbnEtUmhPQTBPeHNwQ096NWdSY2dMTnFTZktxdVBZaVM5Z3VIRHBybGhVLUxfZGlYQUtjZ1hB?oc=5)
+
+---
+
+### [Ville ha lengre høringsfrist for plan om beredskapshus: – Faller midt i julefeiringen - Hardanger Folkeblad](https://news.google.com/rss/articles/CBMiywFBVV95cUxNODRjTG1mYmttakIxUURwNmV6OXhkOHdYOEJIbkF3U2xud1FzZnhXRFRJM0hpV3hBRzVOZXZKS1NJa1czQWM0T2UtWkNDSGU3cUIxRVhDdjNud3RsWGg3SUE2NUZmV213VUdZYlFwUHhuZkQ4QlBPbTlHZE9uNkVvRU9MTlAzUWkteTZ4ZmdaT01Vb1h3QW9CQXZVUE1Lam9QZ1Fnakp3ZjZORnU5eTBTYThQWW5SamE4RV9nOFllX1M1TkZPREJRUzdTaw?oc=5)
+
+2026-12-17
+
+Kilde: [Hardanger Folkeblad](https://news.google.com/rss/articles/CBMiywFBVV95cUxNODRjTG1mYmttakIxUURwNmV6OXhkOHdYOEJIbkF3U2xud1FzZnhXRFRJM0hpV3hBRzVOZXZKS1NJa1czQWM0T2UtWkNDSGU3cUIxRVhDdjNud3RsWGg3SUE2NUZmV213VUdZYlFwUHhuZkQ4QlBPbTlHZE9uNkVvRU9MTlAzUWkteTZ4ZmdaT01Vb1h3QW9CQXZVUE1Lam9QZ1Fnakp3ZjZORnU5eTBTYThQWW5SamE4RV9nOFllX1M1TkZPREJRUzdTaw?oc=5)
+
+---
+
+### [Arealplan, Planarbeid | Vedtok ny plan etter lang dragkamp: – Dette er ikke bare streker på et kart! - Avisen Agder](https://news.google.com/rss/articles/CBMiswFBVV95cUxPS01XdmZFR2hjNjUyVW43LTNWNkFBSU0wRDJJbzczZkw5UkNUM2VUTzVpTDNlbUZjUG9wNXBHdkNwVUNIQUJGLWdsVUFBeXBUUXBOemZSYXNyYzl5VzRIV1lyQk0tdUNKWUlaLURXWS1TUnR4aXRUbnZtakE1LU1CWTl0akVXdmVsNWwzSUU2VGtaSEZQRVZidHNEZWx0RS1yMXhqektyOXBMTkh3aFBUakNPcw?oc=5)
+
+2026-12-17
+
+Kilde: [Avisen Agder](https://news.google.com/rss/articles/CBMiswFBVV95cUxPS01XdmZFR2hjNjUyVW43LTNWNkFBSU0wRDJJbzczZkw5UkNUM2VUTzVpTDNlbUZjUG9wNXBHdkNwVUNIQUJGLWdsVUFBeXBUUXBOemZSYXNyYzl5VzRIV1lyQk0tdUNKWUlaLURXWS1TUnR4aXRUbnZtakE1LU1CWTl0akVXdmVsNWwzSUU2VGtaSEZQRVZidHNEZWx0RS1yMXhqektyOXBMTkh3aFBUakNPcw?oc=5)
+
+---
+
+### [Nghe An-provinsen implementerer en plan for å støtte tjenestemenn på kommunenivå i 13 fjell- og grensekommuner.](https://news.google.com/rss/articles/CBMipgFBVV95cUxPUnhqZ3BWSmFQNG1UMm5jcDJtOC1Kb1F0NzgzLTlDeFJIaVJoOHlZTVluYzAyc2l0RGtyU2pHSS1SOHFnZHZwRXR0LW9uejRMSXdzM1JIN3hNSmItWnBtQkRVVHA2SXlvQ3ZlSmZYUG1CTkZsTEthYm9nNmRCdjhJRC1DclFrUXF5U2VCYW5RcnYyemlZSlZRSXdQbWJoMUgxOC1wQ093?oc=5)
+
+2026-12-17
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxPUnhqZ3BWSmFQNG1UMm5jcDJtOC1Kb1F0NzgzLTlDeFJIaVJoOHlZTVluYzAyc2l0RGtyU2pHSS1SOHFnZHZwRXR0LW9uejRMSXdzM1JIN3hNSmItWnBtQkRVVHA2SXlvQ3ZlSmZYUG1CTkZsTEthYm9nNmRCdjhJRC1DclFrUXF5U2VCYW5RcnYyemlZSlZRSXdQbWJoMUgxOC1wQ093?oc=5)
+
+---
+
+### [Burnham kunngjør plan om å legge ned Overhuset](https://news.google.com/rss/articles/CBMitwFBVV95cUxPN0FKYWdvZ21BRnVJS2R2WHRfYWpIbHRoVkw3WFB4clUxRlByTzh1RUh6a19kYjNOWnFJWUl0RlB0SVp1UndFaWRSSl90bnllNUlOOGg1MWZPSFlSelZGSnFtUjB6RmtCMGJwWDJuZVo2OHQtZXp6M1hRTEljZTd3ODZSTXFmQUdqZHNnZ2ZyNDRBN29WMzNYNDZnaDhCUFEyblBzcWhKWGhSTFZiLXNZbHV6OEsxRjg?oc=5)
+
+2026-12-17
+
+Kilde: [Dagbladet](https://news.google.com/rss/articles/CBMitwFBVV95cUxPN0FKYWdvZ21BRnVJS2R2WHRfYWpIbHRoVkw3WFB4clUxRlByTzh1RUh6a19kYjNOWnFJWUl0RlB0SVp1UndFaWRSSl90bnllNUlOOGg1MWZPSFlSelZGSnFtUjB6RmtCMGJwWDJuZVo2OHQtZXp6M1hRTEljZTd3ODZSTXFmQUdqZHNnZ2ZyNDRBN29WMzNYNDZnaDhCUFEyblBzcWhKWGhSTFZiLXNZbHV6OEsxRjg?oc=5) · [Finansavisen](https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ3RfS0ZNSkc3Sk5FRWhFa1VscGsweWhUS0xocS0zVFFIeHpxLWtSRUdWMDlPQTdvZWlxRUw2VFVGWXlYZVlXOHVoSnhSaFFmT19ra1huWloxOVdQLVFTZzBnVnBKbTF2VnFfSGltZmJwV01Qb1ctOVM3eUk4MmpqNUI3VTcxWmluSWJkU3BxZC1fTkkxZU1SMUE3YmRYTGszYlYxaQ?oc=5)
+
+---
 
 ### [Reagerer på idrettskutt: – Forlenga nettopp plan som seier noko heilt anna](https://news.google.com/rss/articles/CBMitgFBVV95cUxQbktVRTQ1NHZQRUl4R2g0WTRfNzBvaDh1cmJjdkNuYldoZWlMQ2trajUwS2VYVThEbVUxVTNXY1pvdnFqYTRzQ0xXQWdDNFVwUUtYWG9OODcwd3JycXlDcHpPQUhaMl8xcFZ3cFNJeVc5S3VFNEg0UVZTNlFjT2tqaGw3QWRMaUREME5fSGMxcDZVYzE0QmRtc1h6bzBwdlJjbHRmQVNqZS1uSlp1RFkyTENZQU1SQQ?oc=5)
 
