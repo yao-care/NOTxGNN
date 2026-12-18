@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nyheter om tumor (cancer)"
+title: "Nyheter om onkologi (cancer)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om tumor (cancer). 23 saker, 20 relaterte legemidler."
+description: "Helsenyheter om onkologi (cancer). 25 saker, 20 relaterte legemidler."
 permalink: /news/cancer/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
-# Nyheter om tumor (cancer)
+# Nyheter om onkologi (cancer)
 
 [← Tilbake til nyhetsoversikten]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Hvilke nyheter finnes om tumor (cancer)?">
-<strong>tumor (cancer)</strong> har for tiden <strong>23 nyhetssaker</strong> og 20 relaterte legemidler.
+<p class="key-answer" data-question="Hvilke nyheter finnes om onkologi (cancer)?">
+<strong>onkologi (cancer)</strong> har for tiden <strong>25 nyhetssaker</strong> og 20 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">
-Denne siden samler de siste helsenyhetene om «tumor» og viser separat legemidlene i NOTxGNN-databasen der de predikerte indikasjonene omfatter denne sykdommen, og dem der den opprinnelige indikasjonen nevner den.
+Denne siden samler de siste helsenyhetene om «onkologi» og viser separat legemidlene i NOTxGNN-databasen der de predikerte indikasjonene omfatter denne sykdommen, og dem der den opprinnelige indikasjonen nevner den.
 </div>
 
 <div class="related-drugs-card">
@@ -48,7 +48,15 @@ Denne siden samler de siste helsenyhetene om «tumor» og viser separat legemidl
 </ul>
 </div>
 
-## Relaterte nyheter (23)
+## Relaterte nyheter (25)
+
+### [Case45 henter inn 7,4 millioner dollar i såkornfinansiering for å utvide nullskuddsbasert KI innen onkologi](https://news.google.com/rss/articles/CBMihwFBVV95cUxOaC1wd2RGSzJhUkctY0g3TVFneHk1dzNHOC1vYUJCR18xc3cySzlWYUVfcnVCVHlqTlFRVHJOaWdXZnpSQ3dPcW1QLTdlYzZYQU9MUmswYnQ2bEdvaUZuWURQLU1XZmlPZm40TC04QTZEbkkyaXJybUxMRTBVYjdRUDhYNkZDbU0?oc=5)
+
+2026-12-17
+
+Kilde: [Unite.AI](https://news.google.com/rss/articles/CBMihwFBVV95cUxOaC1wd2RGSzJhUkctY0g3TVFneHk1dzNHOC1vYUJCR18xc3cySzlWYUVfcnVCVHlqTlFRVHJOaWdXZnpSQ3dPcW1QLTdlYzZYQU9MUmswYnQ2bEdvaUZuWURQLU1XZmlPZm40TC04QTZEbkkyaXJybUxMRTBVYjdRUDhYNkZDbU0?oc=5)
+
+---
 
 ### [Når bildene er klare, men tumor-DNA fortsatt er til stede](https://news.google.com/rss/articles/CBMieEFVX3lxTE9RZWdHSnc0NmtNSXJkNWZzdWNDRmFjSVNMTkRMMTVhdEM5b2JtVWRmWWFzalBDMDJKbDJfdDRaS2QybFQyQmtGUlkwN1A4ZEdGdk5SU3gyOGRiTWpWci05MTZrd055Y3dWc0VuY19fbVZmeGloOVNBUA?oc=5)
 
@@ -63,6 +71,14 @@ Kilde: [Securities.io](https://news.google.com/rss/articles/CBMieEFVX3lxTE9RZWdH
 2026-12-16
 
 Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxQTVlIQThKU3JMX3ZQa1ZJZ2gzeGZRVVMzaGtielM5eVg2TUc0ZllQbW0zSlpNTUktMExreTlpY2FzMWVySXU2TTBkV1VYdDIxV2lNNWhkcWlZLUlxTWxHRnBudEFIX0kyUi0tN0VkenZMM3VNa2dHaTRRYnppZ284bjRoWQ?oc=5)
+
+---
+
+### [Avslører kreft før symptomene kommer - ABC Nyheter](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVUdpZmxJMkVYWEVsdzVYSXoxSmR0Y0U2amRaR0tndlkzUXJsbGZCYUlMWndpb3A4Q3F0eWt6U2pKX3l3My1Zd2NhVW9sM2VqTTJIN213d1I2QUZSTjVKWVFwX0Y5Mm5lQUx6MTNheUpLV0p1V1QxTXVlRHU0c3lyajE2V2thTFBjcGIzTThtUFpHaDhfa2gzbUQ3X183Zjd4YkI2SENwZzdjQQ?oc=5)
+
+2026-12-16
+
+Kilde: [ABC Nyheter](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVUdpZmxJMkVYWEVsdzVYSXoxSmR0Y0U2amRaR0tndlkzUXJsbGZCYUlMWndpb3A4Q3F0eWt6U2pKX3l3My1Zd2NhVW9sM2VqTTJIN213d1I2QUZSTjVKWVFwX0Y5Mm5lQUx6MTNheUpLV0p1V1QxTXVlRHU0c3lyajE2V2thTFBjcGIzTThtUFpHaDhfa2gzbUQ3X183Zjd4YkI2SENwZzdjQQ?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om migrene (migraine disorder)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om migrene (migraine disorder). 3 saker, 16 relaterte legemidler."
+description: "Helsenyheter om migrene (migraine disorder). 5 saker, 16 relaterte legemidler."
 permalink: /news/migraine-disorder/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # Nyheter om migrene (migraine disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om migrene (migraine disorder)?">
-<strong>migrene (migraine disorder)</strong> har for tiden <strong>3 nyhetssaker</strong> og 16 relaterte legemidler.
+<strong>migrene (migraine disorder)</strong> har for tiden <strong>5 nyhetssaker</strong> og 16 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">
@@ -49,13 +49,29 @@ Denne siden samler de siste helsenyhetene om «migrene» og viser separat legemi
 </ul>
 </div>
 
-## Relaterte nyheter (3)
+## Relaterte nyheter (5)
 
 ### [Spørsmål om migrene: Svar fra Martin Mykland](https://news.google.com/rss/articles/CBMimgFBVV95cUxNR1h1dl9PbXNuZmljNGJRVnRqVWR0NUJSUzg2RzF4TnlHWWhWYzMxVW1OVS00d0lZRkdXdVI1ZEVHZTU3bUVMTHhtdE5XOTY4ZmVOUzlIanczcndCVy01VVBDU2VlSUVsakFuaF93TG9aZWp3ZVdmd3FhZmFnOWctNVNpRWF4aFVYUkdzWHhhSmx5U2doMGJicENR?oc=5)
 
 2026-12-16
 
 Kilde: [NHI.no](https://news.google.com/rss/articles/CBMimgFBVV95cUxNR1h1dl9PbXNuZmljNGJRVnRqVWR0NUJSUzg2RzF4TnlHWWhWYzMxVW1OVS00d0lZRkdXdVI1ZEVHZTU3bUVMTHhtdE5XOTY4ZmVOUzlIanczcndCVy01VVBDU2VlSUVsakFuaF93TG9aZWp3ZVdmd3FhZmFnOWctNVNpRWF4aFVYUkdzWHhhSmx5U2doMGJicENR?oc=5)
+
+---
+
+### [Mental Helse Fjordane, Sosial møteplass | Julebord for alle: – Eg avlyste migrene i dag](https://news.google.com/rss/articles/CBMigwFBVV95cUxPN0tOWnBBYUdEUzQteENXSy0tYzJFdG9DOW1nbjY1dG5GVm5ZbUo0UzlCSUM3WmsyT29Pci1zZlFvU2d3OVo4dmxmOWZOUlZHekVRZEFjY1FLWDVJWXRuNnpHdjVHQXVJcFFmTGtvYUJSa05kQTZqNnZEdkR3MzN2dFYyVQ?oc=5)
+
+2026-12-13
+
+Kilde: [Firda](https://news.google.com/rss/articles/CBMigwFBVV95cUxPN0tOWnBBYUdEUzQteENXSy0tYzJFdG9DOW1nbjY1dG5GVm5ZbUo0UzlCSUM3WmsyT29Pci1zZlFvU2d3OVo4dmxmOWZOUlZHekVRZEFjY1FLWDVJWXRuNnpHdjVHQXVJcFFmTGtvYUJSa05kQTZqNnZEdkR3MzN2dFYyVQ?oc=5)
+
+---
+
+### [Nytt håp for kvinner med menstruell migrene](https://news.google.com/rss/articles/CBMixAFBVV95cUxQV2VtV3IxY0E1bFhoa0toYTV2c2NWU0hTYkNpM1pXMHo3blNRMXgzcGlseEIwaWh0VkN5Z0RubHVvcElQeUREUXRwMldMWUh1TjVncDBsYTRlUXl2b2R0UFFjRHNJcXZFNloyR2U0RlotanZBVVp1TmZtazlNLWprMFFidGtfbW54S3NoVnNOTGtkMFBFdjB5dzRlcmF5SGt5R2gycUJiQjdRMWFxRkRBck5QUzBVYjdkVC0zbjVVX0FyZ2Y5?oc=5)
+
+2026-12-11
+
+Kilde: [HealthTalk](https://news.google.com/rss/articles/CBMixAFBVV95cUxQV2VtV3IxY0E1bFhoa0toYTV2c2NWU0hTYkNpM1pXMHo3blNRMXgzcGlseEIwaWh0VkN5Z0RubHVvcElQeUREUXRwMldMWUh1TjVncDBsYTRlUXl2b2R0UFFjRHNJcXZFNloyR2U0RlotanZBVVp1TmZtazlNLWprMFFidGtfbW54S3NoVnNOTGtkMFBFdjB5dzRlcmF5SGt5R2gycUJiQjdRMWFxRkRBck5QUzBVYjdkVC0zbjVVX0FyZ2Y5?oc=5)
 
 ---
 

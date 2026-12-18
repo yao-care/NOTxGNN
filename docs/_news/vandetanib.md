@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Vandetanib. 10 predikerte indikasjoner."
 permalink: /news/vandetanib/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Nyheter om Vandetanib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Vandetanib?">
-<strong>Vandetanib</strong> har for tiden <strong>24 nyhetssaker</strong> og 10 predikerte indikasjoner.
+<strong>Vandetanib</strong> har for tiden <strong>26 nyhetssaker</strong> og 10 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Vandetanib med de sist
 <p><a href="{{ '/drugs/vandetanib/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (24)
+## Relaterte nyheter (26)
+
+### [Case45 henter inn 7,4 millioner dollar i såkornfinansiering for å utvide nullskuddsbasert KI innen onkologi](https://news.google.com/rss/articles/CBMihwFBVV95cUxOaC1wd2RGSzJhUkctY0g3TVFneHk1dzNHOC1vYUJCR18xc3cySzlWYUVfcnVCVHlqTlFRVHJOaWdXZnpSQ3dPcW1QLTdlYzZYQU9MUmswYnQ2bEdvaUZuWURQLU1XZmlPZm40TC04QTZEbkkyaXJybUxMRTBVYjdRUDhYNkZDbU0?oc=5)
+
+2026-12-17 <span class="news-indication-tag">onkologi</span>
+
+<span class="news-basis">Sammenheng: “onkologi” → predikert indikasjon «nyrecellekarsinom (renal cell carcinoma (disease))» (L3)</span>
+
+Kilde: [Unite.AI](https://news.google.com/rss/articles/CBMihwFBVV95cUxOaC1wd2RGSzJhUkctY0g3TVFneHk1dzNHOC1vYUJCR18xc3cySzlWYUVfcnVCVHlqTlFRVHJOaWdXZnpSQ3dPcW1QLTdlYzZYQU9MUmswYnQ2bEdvaUZuWURQLU1XZmlPZm40TC04QTZEbkkyaXJybUxMRTBVYjdRUDhYNkZDbU0?oc=5)
+
+---
 
 ### [Når bildene er klare, men tumor-DNA fortsatt er til stede](https://news.google.com/rss/articles/CBMieEFVX3lxTE9RZWdHSnc0NmtNSXJkNWZzdWNDRmFjSVNMTkRMMTVhdEM5b2JtVWRmWWFzalBDMDJKbDJfdDRaS2QybFQyQmtGUlkwN1A4ZEdGdk5SU3gyOGRiTWpWci05MTZrd055Y3dWc0VuY19fbVZmeGloOVNBUA?oc=5)
 
@@ -61,6 +71,16 @@ Kilde: [Securities.io](https://news.google.com/rss/articles/CBMieEFVX3lxTE9RZWdH
 <span class="news-basis">Sammenheng: “svulst” → predikert indikasjon «nyrecellekarsinom (renal cell carcinoma (disease))» (L3)</span>
 
 Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxQTVlIQThKU3JMX3ZQa1ZJZ2gzeGZRVVMzaGtielM5eVg2TUc0ZllQbW0zSlpNTUktMExreTlpY2FzMWVySXU2TTBkV1VYdDIxV2lNNWhkcWlZLUlxTWxHRnBudEFIX0kyUi0tN0VkenZMM3VNa2dHaTRRYnppZ284bjRoWQ?oc=5)
+
+---
+
+### [Avslører kreft før symptomene kommer - ABC Nyheter](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVUdpZmxJMkVYWEVsdzVYSXoxSmR0Y0U2amRaR0tndlkzUXJsbGZCYUlMWndpb3A4Q3F0eWt6U2pKX3l3My1Zd2NhVW9sM2VqTTJIN213d1I2QUZSTjVKWVFwX0Y5Mm5lQUx6MTNheUpLV0p1V1QxTXVlRHU0c3lyajE2V2thTFBjcGIzTThtUFpHaDhfa2gzbUQ3X183Zjd4YkI2SENwZzdjQQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «nyrecellekarsinom (renal cell carcinoma (disease))» (L3)</span>
+
+Kilde: [ABC Nyheter](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVUdpZmxJMkVYWEVsdzVYSXoxSmR0Y0U2amRaR0tndlkzUXJsbGZCYUlMWndpb3A4Q3F0eWt6U2pKX3l3My1Zd2NhVW9sM2VqTTJIN213d1I2QUZSTjVKWVFwX0Y5Mm5lQUx6MTNheUpLV0p1V1QxTXVlRHU0c3lyajE2V2thTFBjcGIzTThtUFpHaDhfa2gzbUQ3X183Zjd4YkI2SENwZzdjQQ?oc=5)
 
 ---
 

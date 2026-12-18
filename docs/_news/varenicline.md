@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Varenicline. 10 predikerte indikasjoner."
 permalink: /news/varenicline/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-18
 ---
 
 # Nyheter om Varenicline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Varenicline?">
-<strong>Varenicline</strong> har for tiden <strong>5 nyhetssaker</strong> og 10 predikerte indikasjoner.
+<strong>Varenicline</strong> har for tiden <strong>7 nyhetssaker</strong> og 10 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Varenicline med de sis
 <p><a href="{{ '/drugs/varenicline/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (5)
+## Relaterte nyheter (7)
 
 ### [Spørsmål om migrene: Svar fra Martin Mykland](https://news.google.com/rss/articles/CBMimgFBVV95cUxNR1h1dl9PbXNuZmljNGJRVnRqVWR0NUJSUzg2RzF4TnlHWWhWYzMxVW1OVS00d0lZRkdXdVI1ZEVHZTU3bUVMTHhtdE5XOTY4ZmVOUzlIanczcndCVy01VVBDU2VlSUVsakFuaF93TG9aZWp3ZVdmd3FhZmFnOWctNVNpRWF4aFVYUkdzWHhhSmx5U2doMGJicENR?oc=5)
 
@@ -61,6 +61,26 @@ Kilde: [NHI.no](https://news.google.com/rss/articles/CBMimgFBVV95cUxNR1h1dl9PbXN
 <span class="news-basis">Sammenheng: “hårtap” → predikert indikasjon «alopecia» (L5)</span>
 
 Kilde: [KRS - Avisen Kristiansand](https://news.google.com/rss/articles/CBMiowFBVV95cUxPTktSd3BRWDNjUG8xOWtBdmFXTUxXclRCNUhxTzA3Z251OGVhOW5ha25jbUNMRFJyRDVYRnF5dkRDUFN4QmNaODA2Z3ZWTFNaR0xzLURKVlBhQ1RHZ0FBbFJ2TUItUUNfeWYwY2xvS19fTTBNSUVYLTV2MnRiQnpCSk5uV3pfbmhyVllaUmlTWmZ5UzNCNUR6SF9GR0tHVHUxVl9R?oc=5)
+
+---
+
+### [Mental Helse Fjordane, Sosial møteplass | Julebord for alle: – Eg avlyste migrene i dag](https://news.google.com/rss/articles/CBMigwFBVV95cUxPN0tOWnBBYUdEUzQteENXSy0tYzJFdG9DOW1nbjY1dG5GVm5ZbUo0UzlCSUM3WmsyT29Pci1zZlFvU2d3OVo4dmxmOWZOUlZHekVRZEFjY1FLWDVJWXRuNnpHdjVHQXVJcFFmTGtvYUJSa05kQTZqNnZEdkR3MzN2dFYyVQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">migrene</span>
+
+<span class="news-basis">Sammenheng: “migrene” → predikert indikasjon «migrene (migraine disorder)» (L5)</span>
+
+Kilde: [Firda](https://news.google.com/rss/articles/CBMigwFBVV95cUxPN0tOWnBBYUdEUzQteENXSy0tYzJFdG9DOW1nbjY1dG5GVm5ZbUo0UzlCSUM3WmsyT29Pci1zZlFvU2d3OVo4dmxmOWZOUlZHekVRZEFjY1FLWDVJWXRuNnpHdjVHQXVJcFFmTGtvYUJSa05kQTZqNnZEdkR3MzN2dFYyVQ?oc=5)
+
+---
+
+### [Nytt håp for kvinner med menstruell migrene](https://news.google.com/rss/articles/CBMixAFBVV95cUxQV2VtV3IxY0E1bFhoa0toYTV2c2NWU0hTYkNpM1pXMHo3blNRMXgzcGlseEIwaWh0VkN5Z0RubHVvcElQeUREUXRwMldMWUh1TjVncDBsYTRlUXl2b2R0UFFjRHNJcXZFNloyR2U0RlotanZBVVp1TmZtazlNLWprMFFidGtfbW54S3NoVnNOTGtkMFBFdjB5dzRlcmF5SGt5R2gycUJiQjdRMWFxRkRBck5QUzBVYjdkVC0zbjVVX0FyZ2Y5?oc=5)
+
+2026-12-11 <span class="news-indication-tag">migrene</span>
+
+<span class="news-basis">Sammenheng: “migrene” → predikert indikasjon «migrene (migraine disorder)» (L5)</span>
+
+Kilde: [HealthTalk](https://news.google.com/rss/articles/CBMixAFBVV95cUxQV2VtV3IxY0E1bFhoa0toYTV2c2NWU0hTYkNpM1pXMHo3blNRMXgzcGlseEIwaWh0VkN5Z0RubHVvcElQeUREUXRwMldMWUh1TjVncDBsYTRlUXl2b2R0UFFjRHNJcXZFNloyR2U0RlotanZBVVp1TmZtazlNLWprMFFidGtfbW54S3NoVnNOTGtkMFBFdjB5dzRlcmF5SGt5R2gycUJiQjdRMWFxRkRBck5QUzBVYjdkVC0zbjVVX0FyZ2Y5?oc=5)
 
 ---
 

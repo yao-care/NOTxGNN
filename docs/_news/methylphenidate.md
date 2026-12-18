@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Methylphenidate. 4 predikerte indikasjoner."
 permalink: /news/methylphenidate/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-18
 ---
 
 # Nyheter om Methylphenidate
@@ -130,7 +130,7 @@ Kilde: [Psykologisk.no](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRlM
 
 ### [Ny stor studie om ADHD-medisiner: – Jeg skulle ønske at jeg visste](https://news.google.com/rss/articles/CBMilgFBVV95cUxPS3pUeXR0MXpMVWhyMW1BRTdhRzFQaWgydWN3UDFWX2pWLW80OWdPN01WeGhNYkJ4OXlvOHFUMWJTU3Naa19Walh5MWlKTUN4bExpU2pxaFBVWTdGY1Q5ZlBPaVJmRlF3cGEwVm8zUUZsblZSS2lFc2JIVXNNOFZNX2lZa25DVDhxa0tNMkV6R1NUOFljT3c?oc=5)
 
-2026-12-07 <span class="news-indication-tag">ADHD</span>
+2026-12-08 <span class="news-indication-tag">ADHD</span>
 
 <span class="news-basis">Sammenheng: “ADHD” → opprinnelig indikasjon</span>
 
