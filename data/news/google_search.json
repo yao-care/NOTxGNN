@@ -1,629 +1,213 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-18T19:41:56.622940+00:00",
-  "count": 43,
+  "fetched_at": "2026-12-18T23:35:53.122326+00:00",
+  "count": 11,
   "queries": [
-    "magesår",
-    "magesårsykdom",
-    "malaria tropica",
-    "malign nefrosklerose",
-    "malignt glaukom",
-    "malignt melanom",
-    "manisk bipolar lidelse",
-    "manisk episode",
-    "medial halscyste",
-    "median arcuate ligament-syndrom",
-    "melanom",
-    "meningokokksepsis",
-    "meningokokksykdom",
-    "mesoteliom i lungehinnen",
-    "metakromatisk leukodystrofi",
-    "metastaser",
-    "metastatisk kreft",
-    "methemoglobinemi",
-    "migrene",
-    "moderat multiminicore-sykdom med håndaffeksjon",
-    "monocyttleukemi",
-    "monoklonal gammopati",
-    "mononukleose",
-    "multippel sklerose",
-    "multippel systematrofi",
-    "munnsopp",
-    "mycosis fungoides",
-    "myelitt",
-    "mykoplasma",
-    "mykoplasmalungebetennelse",
-    "myofascielt smertesyndrom",
-    "myokardiskemi",
-    "myositt",
-    "månebarn",
-    "nefrogen diabetes insipidus",
-    "nefrotisk syndrom",
-    "neonatal hemokromatose",
-    "neovaskulært glaukom",
-    "nesehulesykdom",
-    "netthinnebetennelse",
-    "nevralgi",
-    "nevroblastom",
-    "nevrose",
-    "nevrotrofisk keratopati",
-    "normal brystlignende subtype av brystkarsinom",
-    "nyrebekkenbetennelse",
-    "nyrebekkenkreft",
-    "nyrecellekarsinom",
-    "nyrecellekreft",
-    "nyrekreft",
-    "okulær rosacea",
-    "onkologi",
-    "optikusnevritt",
-    "orbitacellulitt",
-    "osteitis deformans",
-    "overaktiv skjoldbruskkjertel",
-    "pankreatitt",
-    "parameningeal embryonal rabdomyosarkom",
-    "paranoid personlighetsforstyrrelse",
-    "paratyfoidfeber"
+    "Brenner-tumor",
+    "Bronkitt",
+    "Brystkreft hos kvinner",
+    "Bulbær polio",
+    "C1-hemmermangel",
+    "CETP-mangel",
+    "CMV-infeksjon",
+    "CSWS",
+    "Cauda equina-syndrom",
+    "Chagas kardiomyopati",
+    "Choroideremi",
+    "Dermatitt",
+    "Diabetisk katarakt",
+    "Diabetisk nefropati",
+    "Diabetisk retinopati",
+    "Diffus kutan leishmaniasis",
+    "Diffus sklerodermi",
+    "Duodenalt sår",
+    "E coli-infeksjon",
+    "E coli-smitte",
+    "ESES",
+    "Eksposjonskeratitt",
+    "Ekstrakutant mastocytom",
+    "Endocervikalt karsinom",
+    "Epiglottisneoplasme",
+    "Esotropi",
+    "Ewing-sarkom",
+    "Ewings sarkom",
+    "FNAIT",
+    "Familiær generalisert lentiginose",
+    "Familiær visceral myopati",
+    "Follikulært lymfom",
+    "Gastroduodenitt",
+    "Gastroparese",
+    "Gaucher sykdom",
+    "Gauchers sykdom",
+    "Gingival fibromatose",
+    "Glanzmanns trombasteni",
+    "Glaukom",
+    "Godartede skjelveanfall",
+    "Griscellis syndrom",
+    "HER2-positiv brystkreft",
+    "HIV-infeksjon",
+    "Hemoglobinopati",
+    "Heparinkofaktor 2-mangel",
+    "Hirayamas sykdom",
+    "Hjernestamme-infarkt",
+    "Hjernestamme­infarkt",
+    "Hjertefibrosarkom",
+    "Hodgkin lymfom",
+    "Hodgkins lymfom",
+    "Homozygot familiær hyperkolesterolemi",
+    "Humant herpesvirus 8-relatert svulst",
+    "Hurler syndrom",
+    "Hurlers syndrom",
+    "Hyperamylasemi",
+    "Hyperfosfatemi",
+    "Hypermobilitet av coccyx",
+    "Hypertrikose",
+    "Hypervitaminose"
   ],
-  "failed": 0,
+  "failed": 5,
   "news": [
     {
-      "id": "2d69427c06fd",
-      "title": "Åreknuter: En stille sykdom med høy risiko for farlige komplikasjoner. - Vietnam.vn",
-      "published": "2026-12-14T10:39:28+00:00",
-      "summary": "Åreknuter: En stille sykdom med høy risiko for farlige komplikasjoner.&nbsp;&nbsp;Vietnam.vn",
+      "id": "d06ad0e6ea00",
+      "title": "Når Tet (vietnamesisk nyttår) nærmer seg, anbefaler leger at du legger til disse kjente matvarene i kostholdet ditt. - Vietnam.vn",
+      "published": "2026-12-17T10:33:35+00:00",
+      "summary": "Når Tet (vietnamesisk nyttår) nærmer seg, anbefaler leger at du legger til disse kjente matvarene i kostholdet ditt.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORjFJaldxbGs4MzJaLURaOTJ5aWtFNVh5TVJmX1QxaU1DVlp4dGY1ZTRhWVNJTXNxc3FuOHhtb2dGTjRha0htRW5hcGdMcDZOZTNZMmV3eF9WU1RCbTFnOTRoZnFvUERkc3MyaWlLRTlOM2pfZzVlWjZ4WGtsMkcyVmQzV3BHV3R0c2RUVHZDSjdMYUx0?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPR2E1S2NjUmtQSFp0UjNkSDNQWHItVllkREdPZHFRV21FaDVnS0pkVFpwSm9XdU1QenRZQTIyckdWMjFyMU45RXpKWUV0eXRQdjdKX0laeDY1T0tYRm0ydEk5VTIxR1pCcnlscVFkdGpBeTRBb0hBelppSW1UZVdzZWVtRm5ucTJCZDgweWh0OA?oc=5"
         }
       ],
-      "query": "magesår"
+      "query": "Bronkitt"
     },
     {
-      "id": "51f6f5aacf35",
-      "title": "Solarier er for huden som tobakksrøyk for lungene - Tidsskrift for Den norske legeforening",
-      "published": "2026-12-18T10:26:27+00:00",
-      "summary": "Solarier er for huden som tobakksrøyk for lungene&nbsp;&nbsp;Tidsskrift for Den norske legeforening",
-      "sources": [
-        {
-          "name": "Tidsskrift for Den norske legeforening",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdDZSTE1vTDhWZWJTTVYzV2x4aFlFX3hzY0tQN3d1V3AzallpWlhCaFItbmhPZHdqTlZlc3BwQ0xheGU5NWtWX1NnX2RDM0tEY2JNTW1pVUwza3lfNklUWGc4ZEVoUzg3OTdyRnlxX0tNUXJFNjBZc0RDZ1lvZU5uVkV3QzVYNUlx?oc=5"
-        }
-      ],
-      "query": "melanom"
-    },
-    {
-      "id": "ce4bf67b1243",
-      "title": "Hvorfor stiger Moderna-aksjen 22 % før børsåpning torsdag? - Invezz",
-      "published": "2026-12-17T13:15:11+00:00",
-      "summary": "Hvorfor stiger Moderna-aksjen 22 % før børsåpning torsdag?&nbsp;&nbsp;Invezz",
-      "sources": [
-        {
-          "name": "Invezz",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd1hwT29Fb3NudUstcVd6V19KWVprREpOcHpfdFFqYUpZWnBTQjVlcHhZMkx3d1FXMEJWUEJ4WkdJRnpfTS1keEY5WUliRmhKQ2JzMnB2WklRanNybnJHck9GSFRMdk1iV0w0RW9aQmRiYlEzbURNUV9pYWtydzhwb1QtbXdPbUE0MUFHMHRXMXF1UHROeERBbm41cUJBSnY1eHlRRmhsM0Y?oc=5"
-        }
-      ],
-      "query": "melanom"
-    },
-    {
-      "id": "ad61f6558140",
-      "title": "BIOTEK: LOVENDE INTERIMRESULTATER FRA MERCK OG MODERNAS KREFTSTUDIE - Finansavisen",
-      "published": "2026-12-17T12:16:22+00:00",
-      "summary": "BIOTEK: LOVENDE INTERIMRESULTATER FRA MERCK OG MODERNAS KREFTSTUDIE&nbsp;&nbsp;Finansavisen",
-      "sources": [
-        {
-          "name": "Finansavisen",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNjk4YkRWc2NBMUJMSVZIek91V2traFk5V0pJeGtuUVg5ZC14aU5ZVGJWVEF2d2J3TUNFVHlxREM1WTB3U3ZOckRFMUR4bFF1UHpyN3UycnQtVWk1YUV1S2I5OU1FNmRDaTVlSW4yLTg4d19xSDF1aVZlZGljLV8yOGwzekdDUm5KcVhfSWg2aVBxWjNrNTFCclBoTVVaazY4MUttM1J3WGp3dWtyQmdFUzQ1Z3dzTDR4Y0E?oc=5"
-        }
-      ],
-      "query": "melanom"
-    },
-    {
-      "id": "567da5af48e6",
-      "title": "Norsk kreftmedisin leverte: Nå jakter de storebror - Finansavisen",
-      "published": "2026-12-15T15:49:58+00:00",
-      "summary": "Norsk kreftmedisin leverte: Nå jakter de storebror&nbsp;&nbsp;Finansavisen",
-      "sources": [
-        {
-          "name": "Finansavisen",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcHM0dmJvdWY0M0Jmc3YxZ0ZqRkJHODc2dDEzcWdyZnRBallPV2tHWjhpcVVXQ0VMWmpZaDF3NDViSC0ybjFHUXhxQ2hRejhQUzQtRThEd3Nram5fU0dOWlRPaDhpN0ZLVGp2NmpvNS1oeGR2T01UTzRTYVpFVVRNS0p6SlJnZHl4dGlyb2xaTWFmWjBsUXpQZEtYdlluX1RyZ3RMRA?oc=5"
-        }
-      ],
-      "query": "melanom"
-    },
-    {
-      "id": "6cc1a15e16af",
-      "title": "Lytix Biopharma: Ruxotemitide og pembrolizumab ga komplett patologisk respons hos 59,1 % av pasientene med operabelt melanom - Finansavisen",
-      "published": "2026-12-14T11:18:39+00:00",
-      "summary": "Lytix Biopharma: Ruxotemitide og pembrolizumab ga komplett patologisk respons hos 59,1 % av pasientene med operabelt melanom&nbsp;&nbsp;Finansavisen",
-      "sources": [
-        {
-          "name": "Finansavisen",
-          "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPYXg5U3BpQUpMLU1xTllkcVNtWUtQQW54eDhMS19hTTJsc3gxMFBMd0VKVmpJZ05rYk9FNlItOXU0dHRqSEcyWlhFZk1ZV1d4cXk1X29RX1kwU3dIekhZNjVpQ0hlUFYxdEJUWFl1TGxkVlpLM3BkTGhfT0RZR2NoakVOOEo4QnNUb3p1V1hEQ1haLUhjVjg0enhtTktWWXB1VWJCeFBCYk9mWm9KTklmQjVXZWhnNmdkWV9hclZIWU9JQ3JCM3dxejgzc1RrRmNhMll0dDBpd1pmQkVlakpuUnVxTEpmRnpfTmRxODhlUlB3WkxBOTBTcHZNYUVTTklmZGozU2V2X3RON3ZzUEw3NmFmTWc3R0lLNXQwdUJuelI1UDIxOWR5MWZMaU9yTVJxSG4zeldn?oc=5"
-        }
-      ],
-      "query": "melanom"
-    },
-    {
-      "id": "409a27dfe6bb",
-      "title": "Lytix Biopharma legger frem nye resultater fra studie på føflekkreft - MEDWATCH.no",
-      "published": "2026-12-14T06:38:50+00:00",
-      "summary": "Lytix Biopharma legger frem nye resultater fra studie på føflekkreft&nbsp;&nbsp;MEDWATCH.no",
-      "sources": [
-        {
-          "name": "MEDWATCH.no",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9lWWU4Z2RYM3lUUTZSVEp4MVpEc1R5VjhqUUVLdUZxRXNMZmpEQjBFd0EyOVlaUzdVWTdqWWxyWi1DdUY0cmZhWjI4ZDZwU2dKZGhoSFM1bllPdHNUMm9qblRuSnhQV1JiT0tUOWJsMjVRWDg?oc=5"
-        }
-      ],
-      "query": "melanom"
-    },
-    {
-      "id": "d1539d3ab554",
-      "title": "Mange smittsomme sykdommer har potensial til å utvikle seg til komplekse tilstander. - Vietnam.vn",
-      "published": "2026-12-18T13:42:59+00:00",
-      "summary": "Mange smittsomme sykdommer har potensial til å utvikle seg til komplekse tilstander.&nbsp;&nbsp;Vietnam.vn",
+      "id": "70f858d0a2a3",
+      "title": "Hai Phong barnesykehus åpner en spesialistklinikk for hudpleie. - Vietnam.vn",
+      "published": "2026-12-14T14:09:49+00:00",
+      "summary": "Hai Phong barnesykehus åpner en spesialistklinikk for hudpleie.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSVpBdGl2cXpjajU2azI2elo2Z1Y0TVU4RnZhSlZrVk92NHlxeVlIV1RCc3dLMVVrSWtuSURjekhZLTk3TXR6S0ZqTzhVZEh0V3FuNFVtNzV6dkY5Y2RzRWxOdXhtbVpZWXI1ZllBTEFmSkRSZVpTNWRyMkNtMFE3NVlRam9kNnUwTXhqdQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQa01hYzk2aXpYXy1SQl9Tckd0OFZPclBfY0V4Q1g0UHhqQ1h1X0FLam9tdVhaUncwLXBGbEJ0aktHMDNfMmJyc0Y3VVR6R2IxMmJJTE0tX1I0Ymx3OGphNWZPWE5UTGFGNGNYdEFHYlY1Q0FEcUcxWnQ4RVhRZVg0X3k1aVQzSk1wbnhN?oc=5"
         }
       ],
-      "query": "meningokokksykdom"
+      "query": "Dermatitt"
     },
     {
-      "id": "f958d6924a48",
-      "title": "Proaktiv forebygging og kontroll av risikoen for spredning av meningokokksykdom. - Vietnam.vn",
-      "published": "2026-12-18T10:05:08+00:00",
-      "summary": "Proaktiv forebygging og kontroll av risikoen for spredning av meningokokksykdom.&nbsp;&nbsp;Vietnam.vn",
+      "id": "a5e60edbf8e3",
+      "title": "Diabetes kan skade øynene dine lenge før du merker det - Universitetet i Oslo",
+      "published": "2026-12-18T07:32:15+00:00",
+      "summary": "Diabetes kan skade øynene dine lenge før du merker det&nbsp;&nbsp;Universitetet i Oslo",
+      "sources": [
+        {
+          "name": "Universitetet i Oslo",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUE16SkFvQXBPTGtFM1hqcHUzTE9pVG03RUxjS3VUZldTdHlmWDZPVHlkVVlkdUotNnkybFgxQUoxbVZpeHF4bWUwQWxYOTlwU1BqeEFsbTJMbDVZNm1nZDd0NmFmOERNN1F4aEtHQy1sSURHRERQYzVLMzF6eWJEeGlZbmJBakM5VlFleHVqRlVLNHEzODhjdDdzQzNyUk9ISVBSNVl5SThvWGRrTkVNeFB3?oc=5"
+        }
+      ],
+      "query": "Diabetisk retinopati"
+    },
+    {
+      "id": "8e51e09761a0",
+      "title": "Tobakksrøyk påvirker øynene. - Vietnam.vn",
+      "published": "2026-12-18T00:37:24+00:00",
+      "summary": "Tobakksrøyk påvirker øynene.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOODV5WXEwMTVnRjByc2I2ZFNxV0V2Z2k0U1VEUlFBbXpUck1mUGdEcDA3enJfeF9MTTM5aVFsSWFOZmp3VW5hekpSWUYtcW1tWlg3ZHU3REVsQXJLTFJNbmFHSmJXWVJCRnFUV05lUUpUaE9FUnVJYy1saUhEOVZmZWQzZEJ0UFdPWC12bnBXSl8?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrel9lM0pwTUhSTjRtc0Rwa2dsT0tRSHdua1FOZHRrczRIODJJWUlOcU91clNxQng5czdhUnFhMFVyTU5SdWV1Zm8zcnZ4VnVDakZFWWwtQkQ0MkpLTDZMMW1ESTdvUmxPWlE?oc=5"
         }
       ],
-      "query": "meningokokksykdom"
+      "query": "Diabetisk retinopati"
     },
     {
-      "id": "1ad32c883054",
-      "title": "Proaktiv vaksinasjon: Skape et «skjold» mot sykdommen og minimere de uheldige konsekvensene av meningokokkinfeksjon. - Vietnam.vn",
-      "published": "2026-12-17T14:55:14+00:00",
-      "summary": "Proaktiv vaksinasjon: Skape et «skjold» mot sykdommen og minimere de uheldige konsekvensene av meningokokkinfeksjon.&nbsp;&nbsp;Vietnam.vn",
+      "id": "ea083e4e7839",
+      "title": "Kim (49) var småbarnsfar da han «ble blind på et kvarter»: – Jeg tenkte: Hva faen er det som skjer? - Drammens Tidende",
+      "published": "2026-12-13T02:55:00+00:00",
+      "summary": "Kim (49) var småbarnsfar da han «ble blind på et kvarter»: – Jeg tenkte: Hva faen er det som skjer?&nbsp;&nbsp;Drammens Tidende",
+      "sources": [
+        {
+          "name": "Drammens Tidende",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQV3FkcnREcmdURlJBbXhVckp4a2RKMUJqeERvQ2ttbTdOaFpVM1BtY3Ruc0VQck1RZUF0UDMzUGROVTJpMmRqek5LcVZab3d1NWplbDFyMmN0QnprUVFaeFJ3ek4yc3puSVc3SzZTQlF0WkwyTEVMcEx6TlhvYmU4eHVoQlhMU3BQdUhhRXhkYXB2a3MzRzJfSzY1MEY5a0ptQ0hoSnpLdmwzY1B3RW1Dbi1uelZzNldCWjE5QnYtUQ?oc=5"
+        }
+      ],
+      "query": "Diabetisk retinopati"
+    },
+    {
+      "id": "6875d038065c",
+      "title": "Helsenyhetsoppdatering 17. desember: Investering i sykdomsforebygging og styrking av helsesystemets robusthet. - Vietnam.vn",
+      "published": "2026-12-17T04:26:58+00:00",
+      "summary": "Helsenyhetsoppdatering 17. desember: Investering i sykdomsforebygging og styrking av helsesystemets robusthet.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQenZLTzVudDRrVXgwR3Z1WDlralY1NnBUempjYUFlTzNJUm1PY2FfeXdsa3JWbGh0U0RRS1o0NWdSR2NaNlBKdlRoVTJBcGZzSy1nSFd6cktNdERRNUg3ZFc1T1E1UnRPd0JzTXJHNGw3Y2dQbDRFM3IydkEyMTVBeGZHeERUclZ2dlJKZ1FldEVrTU5fMEVqbXJNeVJKZkExTXhUdlY5bkRLdzFwMzQzNHM1bw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPc2JZWHRoX2d2UWRtLUdiZ0o0akQzRUlmX3B5eHhhMElBY0dCZVdYeEhqWGVSZDRWWEJ2QjdoQ3VqVEtSQTU3ZnZtRW9DRlNyaXFVeG02Q1RRSmZJTlNHQS1tUVFNb0R5cWoxaTdGOXI4UW0zanZjOVZtYi0zbjJ5S1d5X1c0ZHU1NC13amluTXZiNEhLVi1RMlM5OHU0TjdQS2VZektkdTczekNXYnV3TldkcUd6X2xLM1E?oc=5"
         }
       ],
-      "query": "meningokokksykdom"
+      "query": "E coli-infeksjon"
     },
     {
-      "id": "d7e73e2a59a4",
-      "title": "Proaktivt bygge immunitet mot risikoen for sykdomsutbrudd i 2027. - Vietnam.vn",
-      "published": "2026-12-16T16:14:20+00:00",
-      "summary": "Proaktivt bygge immunitet mot risikoen for sykdomsutbrudd i 2027.&nbsp;&nbsp;Vietnam.vn",
+      "id": "85e98ee71ac4",
+      "title": "Kan ett legemiddel erstatte fire før brystkreftoperasjonen? - HealthTalk",
+      "published": "2026-12-16T06:43:06+00:00",
+      "summary": "Kan ett legemiddel erstatte fire før brystkreftoperasjonen?&nbsp;&nbsp;HealthTalk",
+      "sources": [
+        {
+          "name": "HealthTalk",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaUlXd2tfem0ybVFRMUdnMU52UGNiRWhRQ281YzhvelQ5b05RN2hLUVV5NHpTcVJDTmlXZWFMcHU3VFpaSkFJaEoyXzRTZW1Oa1N6QXlfa0U2RVdnSVE4QU5CeUdVc0RzYm15WGpvU0QxN0dTbDhjQ21vZV9IM2FCRWItcHhucWVnelRSQmU2VGZsand4VDdYUmtsVXVBUTlEOTZucQ?oc=5"
+        }
+      ],
+      "query": "HER2-positiv brystkreft"
+    },
+    {
+      "id": "75413484640f",
+      "title": "\"Å få slutt på AIDS starter med tilgang.\" - Vietnam.vn",
+      "published": "2026-12-17T05:32:10+00:00",
+      "summary": "\"Å få slutt på AIDS starter med tilgang.\"&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUlk5S3lEbU5IM2JjejRrMzZHRWxiZmtVcW1SeFl6bVVMMllUa0xOMEhWTlF1b2FvMERtbTZuYnpoWU93RXFRanZCV2JBVFctZWh4bVJ0S3RXSGpfMlRfTDNjcnAtTHBndGVNeEdJZW5XV2hsNFQzTTF0V2p5M2JwMmtVVGhWMkg2?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBrOUJzcTBESG13RnZ1U25rTVNpYUVhUDRaMXVKemQ2NUd5WTNhOTd4ZkNmRExNUHBqUWpHUDNGblRvVWdqTWNza29yNTZxUFhMdS1COW9IR0tDcEhhb3I3Q2l1N0l2eVdjMFN0d1dJTW05VXdZUTVZ?oc=5"
         }
       ],
-      "query": "meningokokksykdom"
+      "query": "HIV-infeksjon"
     },
     {
-      "id": "82b985eb5a8c",
-      "title": "Beskytt barn proaktivt mot risikoen for meningokokksykdom. - Vietnam.vn",
-      "published": "2026-12-15T22:22:32+00:00",
-      "summary": "Beskytt barn proaktivt mot risikoen for meningokokksykdom.&nbsp;&nbsp;Vietnam.vn",
+      "id": "ae16e2e5d4a0",
+      "title": "Må betale flere millioner i erstatning - 730.no",
+      "published": "2026-12-17T10:29:20+00:00",
+      "summary": "Må betale flere millioner i erstatning&nbsp;&nbsp;730.no",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWnlqRGF1dTFMd2FJWVNBYUNid2xvRGppSHoyYVF2R3lyN01xVXVrNDM5M2pqYkl1VkZpZlpZeHktTkVNTjRFRmNsRjQwOGhGbGxPd0lPOFZwMWhOaUJua3ZNcWpFcXBveVRoTzVrd0RtVWI5MzJoTzVuQV9oVUo4MDVVNE5aZw?oc=5"
+          "name": "730.no",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE54MnZ1eUZmLW5CTkw4eHh1S0hwOUVyajR0R2JFUmJhVngwLXZwbDBJY2xkejV1dE1mdTVwb3RWLUx5OXhxLXhJS2JNdEp5N05MV1VCMkJSNDdZY2NLX2ZTVm1NQQ?oc=5"
         }
       ],
-      "query": "meningokokksykdom"
+      "query": "Hodgkins lymfom"
     },
     {
-      "id": "0358a6023433",
-      "title": "Hvorfor advarer eksperter om at «selv ett tilfelle av meningokokksykdom er for mye»? - Vietnam.vn",
-      "published": "2026-12-15T06:25:30+00:00",
-      "summary": "Hvorfor advarer eksperter om at «selv ett tilfelle av meningokokksykdom er for mye»?&nbsp;&nbsp;Vietnam.vn",
+      "id": "6ed9123c2916",
+      "title": "Khloé Kardashians selskap må betale 9 millioner dollar - VG",
+      "published": "2026-12-17T06:55:12+00:00",
+      "summary": "Khloé Kardashians selskap må betale 9 millioner dollar&nbsp;&nbsp;VG",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeW1iVUo1SkdnNG5IU1FxLXhxM2xOa1liV1lEN3ZyRWZWX0ltLXZlOXVnNERWTUlxSUpJZTYwMzdGdE5EbFFKcDNDNVlwQkN6QXZ4Vm1vRHpPVUIzZTJpcFhjVGFlYjd6UGppc0hHeUN3SmNmUUpvdFluYWZQY2JOS1RwR3hKQ3JBLXE5M2RwSkxra2RiazdZUmtB?oc=5"
+          "name": "VG",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLUxLWkpTNFFTQlZZaTdMS0pURkEtSVpncGFZSnlyVGVYWXoyZTcyeEdiQXh2VmNnemY5UkJabVpqVjI1SGxwZ2M0N1gwc01QQklfeDdLX0xqSFVubGh3c0NsM2pjT1FLb0hWdTIwaXNnZVAtYkpZelRHdnFkMnhOcTAtbVZQY3Y5bzV2aWxHd1ZhcENHeVE?oc=5"
         }
       ],
-      "query": "meningokokksykdom"
+      "query": "Hodgkins lymfom"
     },
     {
-      "id": "2c0e71018cf4",
-      "title": "Meningokokksykdom: Ikke undervurder risikoen for å få denne sykdommen i alle aldre. - Vietnam.vn",
-      "published": "2026-12-15T06:16:08+00:00",
-      "summary": "Meningokokksykdom: Ikke undervurder risikoen for å få denne sykdommen i alle aldre.&nbsp;&nbsp;Vietnam.vn",
+      "id": "b1c5500ea60f",
+      "title": "Vil gjøre cellegiftfri behandling til «en ny global standard» - HealthTalk",
+      "published": "2026-12-14T08:40:15+00:00",
+      "summary": "Vil gjøre cellegiftfri behandling til «en ny global standard»&nbsp;&nbsp;HealthTalk",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWGZId1A2ektpdGNQTndkOGswQnBVRFk3dlQ4Z2J6dGRfSk04Si1nWVRZaTEyMGFmd1dMcDVXZjN4VlRGZ2wwcl8yQTN1dWM3SHdKaWhSOEhlbDR6R1pnS29pSjFaeGZJNEtrNWI3bXJ6Qk5obC0taTVXX0c3SWdOdFVPR1V3N21JTzVnV1JfcUl3X1k?oc=5"
+          "name": "HealthTalk",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcFZZZGpmaXEwc3FxX0Y0WWppUnR5aHVnYlptZGExaWhTU2tlZVZqQjlhcmM3NDR0a0JtS3BUM3EzNlh2bGx5SmtJQ2xCZmlUQWw0VDBidWdhOVlYZDdyZW9ub1VpUV9sV3NqWTZNZXg5QlJ3YmxvQl9uTXE3dnQ0blRBZUJ3dFVJSC00UmJvd3VZNXRrNko3YU9ibVljUQ?oc=5"
         }
       ],
-      "query": "meningokokksykdom"
-    },
-    {
-      "id": "67e00cb3a9d0",
-      "title": "Forhindre spredning av sykdom i samfunnet. - Vietnam.vn",
-      "published": "2026-12-13T06:42:10+00:00",
-      "summary": "Forhindre spredning av sykdom i samfunnet.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1PcjAxc09jT2V6a0x2bkZzOXBrNVZESjlzTkJIbDNzVkJpemN4emFicWFoWGxNOXoxNzhpZFkxXzRiaThmSy1LMjVQNE01M0pWR3RYNG5wTEpFbTQ4bjdTS1VFcDlIRjNHaE1jV0JMQlZyMG1WdVlr?oc=5"
-        }
-      ],
-      "query": "meningokokksykdom"
-    },
-    {
-      "id": "97102224b343",
-      "title": "LUKE 12: Per Gunnar (56) måtte ta farvel med sin fem år gamle datter: – Vi mistet henne flere ganger - Avisa Gaula",
-      "published": "2026-12-12T07:22:27+00:00",
-      "summary": "LUKE 12: Per Gunnar (56) måtte ta farvel med sin fem år gamle datter: – Vi mistet henne flere ganger&nbsp;&nbsp;Avisa Gaula",
-      "sources": [
-        {
-          "name": "Avisa Gaula",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNkhTVWktekhuQVN5OVR1Znlwa2ZLWk1mMS1ORlMxQmJfdkFmQTRtRWNzOWdJbXNRSUJWVldHeWU2NHpJTWhUNTNRUTJ2OFYtOXM5RUJMNXFGUnE2eVdjVk16WVJzZ280V2dnZ1lSaGY4VnNzcFVRRGoyclppZ0FfUllFdFI3WUZNLThqcjk1bWFra1lIMmRxRXlZdWZtTGJsbVhoWDd1cmpaZFJyajJOamxxQi1sY1FaXzFvakpuOFM1aHdKUmc?oc=5"
-        }
-      ],
-      "query": "metakromatisk leukodystrofi"
-    },
-    {
-      "id": "1dc24aeb27de",
-      "title": "– Jeg var jo ekstremt lei meg over at jeg mistet tilbudet - gat.no",
-      "published": "2026-12-17T04:00:00+00:00",
-      "summary": "– Jeg var jo ekstremt lei meg over at jeg mistet tilbudet&nbsp;&nbsp;gat.no",
-      "sources": [
-        {
-          "name": "gat.no",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOS2cxYXo0aXRiczhmMlJUeXVBbHBjTm51bUJZQUd3c2VPcGFPSDBUb3VsX1pBa2lGSWREek5iRU1FNTBJTUV5cGdZNXExWDNhVXRMcjZmUldjREpjb3BFbGR2WHRTUE1YQ0xIclpiWUVMTnVNQkhVSUdqWnJJMV9kWWhsTlc3cmdVaTBxYUtKM1luTFFH?oc=5"
-        }
-      ],
-      "query": "migrene"
-    },
-    {
-      "id": "5744868caa8d",
-      "title": "Spørsmål om migrene: Svar fra Martin Mykland - NHI.no",
-      "published": "2026-12-16T10:27:45+00:00",
-      "summary": "Spørsmål om migrene: Svar fra Martin Mykland&nbsp;&nbsp;NHI.no",
-      "sources": [
-        {
-          "name": "NHI.no",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNR1h1dl9PbXNuZmljNGJRVnRqVWR0NUJSUzg2RzF4TnlHWWhWYzMxVW1OVS00d0lZRkdXdVI1ZEVHZTU3bUVMTHhtdE5XOTY4ZmVOUzlIanczcndCVy01VVBDU2VlSUVsakFuaF93TG9aZWp3ZVdmd3FhZmFnOWctNVNpRWF4aFVYUkdzWHhhSmx5U2doMGJicENR?oc=5"
-        }
-      ],
-      "query": "migrene"
-    },
-    {
-      "id": "7a3cc8d3a122",
-      "title": "Mental Helse Fjordane, Sosial møteplass | Julebord for alle: – Eg avlyste migrene i dag - Firda",
-      "published": "2026-12-13T14:11:15+00:00",
-      "summary": "Mental Helse Fjordane, Sosial møteplass | Julebord for alle: – Eg avlyste migrene i dag&nbsp;&nbsp;Firda",
-      "sources": [
-        {
-          "name": "Firda",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPN0tOWnBBYUdEUzQteENXSy0tYzJFdG9DOW1nbjY1dG5GVm5ZbUo0UzlCSUM3WmsyT29Pci1zZlFvU2d3OVo4dmxmOWZOUlZHekVRZEFjY1FLWDVJWXRuNnpHdjVHQXVJcFFmTGtvYUJSa05kQTZqNnZEdkR3MzN2dFYyVQ?oc=5"
-        }
-      ],
-      "query": "migrene"
-    },
-    {
-      "id": "574dc6f017d3",
-      "title": "KOMMENTAR: Vedum og Senterpartiet - Stavanger Aftenblad",
-      "published": "2026-12-18T19:07:04+00:00",
-      "summary": "KOMMENTAR: Vedum og Senterpartiet&nbsp;&nbsp;Stavanger Aftenblad",
-      "sources": [
-        {
-          "name": "Stavanger Aftenblad",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUkluR0RBa0hEVW1QZzlQOTJpeU9ma2hJQTY3T21SSFZ2bWkxdndnLUpDV0ZKZ2ZsWTZEdmJYSGpidXlNWGlaVHN3MU9PTGNFWEs1UFgzTUtVT21zWlh6VHB2Vy1FODhxeDJYcHFPTDM0aVJBSUNPWnd4dHhoSEhQY2FrMURrLTd6SFJWeEUtS3M?oc=5"
-        }
-      ],
-      "query": "multippel sklerose"
-    },
-    {
-      "id": "b9c7a9ebc9f9",
-      "title": "Trygve Slagsvold Vedum gir seg som Sp-leder - rbnett.no",
-      "published": "2026-12-18T18:09:37+00:00",
-      "summary": "Trygve Slagsvold Vedum gir seg som Sp-leder&nbsp;&nbsp;rbnett.no",
-      "sources": [
-        {
-          "name": "rbnett.no",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUkFMSmZRXzZEbzNMZVVxbXRoZE12cFZHcWpnYms5SEhYWHhqa1JyeHBMakhnZnZUYzNhbzd3X1FZR3llZDJtd3hYRUx4RWNqaF9xeDRFbVNpRUt3Ymc0enRXaEFjSkMzWkNJdTc5V01vOGxjaVR0Q3RTRnJ1X0JKWlBsUGhBWmsxMGc1ZFM1RUhuNzRqR1kySEE5ZkZldw?oc=5"
-        }
-      ],
-      "query": "multippel sklerose"
-    },
-    {
-      "id": "2567d3ce2c61",
-      "title": "Vedum gir seg som partileder i Senterpartiet - Finansavisen",
-      "published": "2026-12-18T17:58:41+00:00",
-      "summary": "Vedum gir seg som partileder i Senterpartiet&nbsp;&nbsp;Finansavisen",
-      "sources": [
-        {
-          "name": "Finansavisen",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNEdHU08tVzhpNGRrVktVbVJrRk9pRTI5LTV4WXBDamVFNUVlalYxN2FUN2RMaTA1cUpubTlFTXhYblhwR0pHY3k4SVdqV09Ka19KbVN3OFpHMm1IV3VrLS1SY1ByM2tDWmZBYmY4LWNVRzJDLWYtbmVkMFdsX09XSEVmeEZuSHA0VjlnaWlYcWh4eXNwc0UxeHB2dFFEQjBU?oc=5"
-        }
-      ],
-      "query": "multippel sklerose"
-    },
-    {
-      "id": "b4e1d61233d9",
-      "title": "Vant mot staten om erstatning for koronavaksine: Ung sykepleier fikk livet ødelagt - Document.no",
-      "published": "2026-12-17T20:52:50+00:00",
-      "summary": "Vant mot staten om erstatning for koronavaksine: Ung sykepleier fikk livet ødelagt&nbsp;&nbsp;Document.no",
-      "sources": [
-        {
-          "name": "Document.no",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNWpXQ0loaVdiaS01d2tOS0N3UnF5cFpEZzJVZXI2SHFyOE90eExFcV9paGFPWmk2X0h0eWRTZmpCVGtBai11U0pwS0RUYkJCUE5pTmI4WFMxcGJZRVY4VEhiNW1CcThqcG1DWTk0a2tqVl9fcW9jOWM2bFpGXzVvcEhkMi1GaXdOVkRKdGkwRGlHOURRRlJYb3Qyd3Rxel9zcHZ5b3dBUFBENkN1S2ZjWF9YWVpsRHc?oc=5"
-        }
-      ],
-      "query": "multippel sklerose"
-    },
-    {
-      "id": "7e44658aa521",
-      "title": "Å leve med NMOSD: – Den største kampen er mot den usynlige utmattelsen - NHI.no",
-      "published": "2026-12-17T08:12:46+00:00",
-      "summary": "Å leve med NMOSD: – Den største kampen er mot den usynlige utmattelsen&nbsp;&nbsp;NHI.no",
-      "sources": [
-        {
-          "name": "NHI.no",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPc0RqSkJEUnhuZUNhSGxmSkMxZl9YYXhDOWpHWVFrQXN5NHFETXY0emtsS0RiMi1zNVpaMVNjRXZiZ2dwSXNOZEZGcEFBd0tLNy1ZTC1CckNPanhPb2VjSmZNTzByVkgwNDV6R3BLTUNxaW5naXcwQ0w1YWpUZFp5WDZDYmxTWUFtenVPLUtHOGxZWFlubWE3eA?oc=5"
-        }
-      ],
-      "query": "multippel sklerose"
-    },
-    {
-      "id": "3d2dfd83a057",
-      "title": "- Skriker av smerte - Seoghør.no",
-      "published": "2026-12-17T07:01:59+00:00",
-      "summary": "- Skriker av smerte&nbsp;&nbsp;Seoghør.no",
-      "sources": [
-        {
-          "name": "Seoghør.no",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1QXY3VmM2WXFicTU5UWl4Sy1BTVBhYlFYaHYwUUFLYUFYaWk5U0ktMHk5ZFpfV21pOHNXVHIxbFljaWQxU3kyY2xpa1ZHYUtBUlFUV0xDWnZ1Sjd2Mmp4NHFVcW1PZw?oc=5"
-        }
-      ],
-      "query": "multippel sklerose"
-    },
-    {
-      "id": "aca44f60048d",
-      "title": "Han held kvardagen oppe - VTB framside",
-      "published": "2026-12-13T04:30:00+00:00",
-      "summary": "Han held kvardagen oppe&nbsp;&nbsp;VTB framside",
-      "sources": [
-        {
-          "name": "VTB framside",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94c2RuUVZiSzJ6ZlowUG9CSm43b0FuVG5jVDFaMUo3ZFltalh1R3U4UnQ1TTNYc0NpQ1NlUUFYSW9fQW9WcFRBVGlJSVZHVGs1ZHZEVE84OXVTblB1ZkpyNHlTNndSRnBR?oc=5"
-        }
-      ],
-      "query": "multippel sklerose"
-    },
-    {
-      "id": "90da27a212ec",
-      "title": "MS-rammede må sjekke dette - Dagbladet",
-      "published": "2026-12-11T23:34:42+00:00",
-      "summary": "MS-rammede må sjekke dette&nbsp;&nbsp;Dagbladet",
-      "sources": [
-        {
-          "name": "Dagbladet",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5vUGlQLUloWi1sdVJBSlh2Vk5HdXlPcTliaVgzVUxDeDFDcjNFWVZyN1NucENGWC1KNFB0UlFPU21KaVlud19RbkRaWlRNYkxoNUJZSmhYYnZtR3VSRmFRWEhPMVU4UXQ3NXlRcE1CZUhKTGs?oc=5"
-        }
-      ],
-      "query": "multippel sklerose"
-    },
-    {
-      "id": "10c3812cafd7",
-      "title": "Med magesmerter og generalisert ødem fikk en ung jente diagnosen nyretrombose på grunn av lupus. - Vietnam.vn",
-      "published": "2026-12-17T10:21:56+00:00",
-      "summary": "Med magesmerter og generalisert ødem fikk en ung jente diagnosen nyretrombose på grunn av lupus.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNd04yNm15UXlLZ3BDN1MySTQzQVdnS011d2o1VVhWTXR1RmhSNWdweGl0aDh1Rll5VnpCUUhiTXktQ1NuSmFhREU4UF92SWhzU2ItSkl2TFNzdkdqTFRiMi1LRVlQTHllcHZXZnczX3BjZ2tjYmotMThiMDQ4OXhCZ2Y1cUlzamRlZF9FdDVJRXhGejhock9KQmYtdWNzckRfZ3c?oc=5"
-        }
-      ],
-      "query": "nefrotisk syndrom"
-    },
-    {
-      "id": "fcec85c66b04",
-      "title": "Med magesmerter og generalisert hevelse fikk en 14 år gammel jente diagnosen den farlige sykdommen lupus erythematosus. - Vietnam.vn",
-      "published": "2026-12-17T07:03:04+00:00",
-      "summary": "Med magesmerter og generalisert hevelse fikk en 14 år gammel jente diagnosen den farlige sykdommen lupus erythematosus.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUE1ncTZ4SXY0TjlvY1hXU3RnRGR5dTdfcVQ1eTZ3MFFkOG1BVVJYWGhEcDl3dnR2UEM5elhFN1JuenpsdjNEWDMxYWlENEI2aWFGdkFZSFZpNHlWenJ3MWJQaTZYb0NNOHNtMlB5WkZBaUJKNEpPZE5jdUg2bG5WeVpsQTBNZ0I4ZlZtSnhmYUk5bDJ3ZVVCbXlXdldXeko2TkE?oc=5"
-        }
-      ],
-      "query": "nefrotisk syndrom"
-    },
-    {
-      "id": "73e9a7bef760",
-      "title": "Vaksine mot helvetesild – effekt, bivirkninger og anbefalinger - NHI.no",
-      "published": "2026-12-14T09:54:51+00:00",
-      "summary": "Vaksine mot helvetesild – effekt, bivirkninger og anbefalinger&nbsp;&nbsp;NHI.no",
-      "sources": [
-        {
-          "name": "NHI.no",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOc2N4bWpIV244MEVwLW9qMzVPTjZhZHZCNlR2d2dvVkpOVXA1X28xSWFQOFExZG5jMHl0cWRabzh2RldPT0p2Z1JBU2NLVXVqZ2c4QlNzczNzM1lPM2ROaHRVYUxBelpWdU9TNkFkSEZ2WUVHci1UOHVCd0NzTG5NR1BUZ00xTHZnaU94dWxnUUtqTjBSQm41SmFXb2RGZ2VsY0FnWWxDeDdxTmZiUkQ5RHFn?oc=5"
-        }
-      ],
-      "query": "nevralgi"
-    },
-    {
-      "id": "5eeac4b9faca",
-      "title": "Ny teknologi kan avsløre nyrekreft før symptomene kommer: – Lovende - ABC Nyheter",
-      "published": "2026-12-16T04:42:28+00:00",
-      "summary": "Ny teknologi kan avsløre nyrekreft før symptomene kommer: – Lovende&nbsp;&nbsp;ABC Nyheter",
-      "sources": [
-        {
-          "name": "ABC Nyheter",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVUdpZmxJMkVYWEVsdzVYSXoxSmR0Y0U2amRaR0tndlkzUXJsbGZCYUlMWndpb3A4Q3F0eWt6U2pKX3l3My1Zd2NhVW9sM2VqTTJIN213d1I2QUZSTjVKWVFwX0Y5Mm5lQUx6MTNheUpLV0p1V1QxTXVlRHU0c3lyajE2V2thTFBjcGIzTThtUFpHaDhfa2gzbUQ3X183Zjd4YkI2SENwZzdjQQ?oc=5"
-        }
-      ],
-      "query": "nyrekreft"
-    },
-    {
-      "id": "531dd4a01c7e",
-      "title": "Forskning: Nytt AI-verktøy hjelper med å oppdage nyrekreft gjennom CT-skanning. - Vietnam.vn",
-      "published": "2026-12-14T16:23:40+00:00",
-      "summary": "Forskning: Nytt AI-verktøy hjelper med å oppdage nyrekreft gjennom CT-skanning.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZDVMY0NnVzRUTkdmeGdwT1VDTjZQeDB5cm9lZ1JDcWNfQ0N2aHk3SzdLb2JJaG5NWEZLbTNVLTVrNU5NSmVpM3FySlc1SGtIc09hQi1mbkhWdnBWRUJhcVAzQkhSOWhVUmVidWQ2MlRsUy1Gb0QwZXRoLUx0MFRTcG1DcFprMldpb3VrZ1hQdVkzRVZiZ2VLNWY1bXRpdw?oc=5"
-        }
-      ],
-      "query": "nyrekreft"
-    },
-    {
-      "id": "870c30db7a52",
-      "title": "Fremme bruken av nye teknikker i behandlingen av gynekologiske og obstetriske sykdommer. - Vietnam.vn",
-      "published": "2026-12-18T08:58:06+00:00",
-      "summary": "Fremme bruken av nye teknikker i behandlingen av gynekologiske og obstetriske sykdommer.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUWk1Rjd3eDBqMW1wQnY3ZmZiV0M4cnZlTGJnTkJQSEpPUTdCeUZNNzlFWE5EWjY2SWtUY1RjN3B2My1qXzAxaS16RFM2Z1hIcnZ0cG1kUWlRSnRDT0RaeWpuM1hrWkxuM19GV3RnbEdFT3JBU0JHb0V6aWZ1WnJVTWpQVW9Dd0REUWRTd09lTFpzb3N3eFhPYkFYQmo?oc=5"
-        }
-      ],
-      "query": "onkologi"
-    },
-    {
-      "id": "c39510d2a187",
-      "title": "Sjefen for onkologi ved Bach Mai sykehus skisserer gruppene av mennesker som trenger screening for leverkreft. - Vietnam.vn",
-      "published": "2026-12-18T02:59:13+00:00",
-      "summary": "Sjefen for onkologi ved Bach Mai sykehus skisserer gruppene av mennesker som trenger screening for leverkreft.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYmt5N1k5ak4wakpnbTFfejk2XzVtX29GeVJGQTlVUzZDbU1qRVhYSUVqTHRwYjBLcG9KNkhGa3I4MmZoYkozYjR1ZmJpMUJLTGUwS0VqTlYzNzMxbGdibjFqVzQwM2NlRkdHYzZhc1duWW9aeGtYa1FVdkE3OWlkX0N3dlE4RjJNOFFoZllKWVdtNGJqbkVOc1ZxaWZSSnZJNGZkT3BMUG1UNTQ?oc=5"
-        }
-      ],
-      "query": "onkologi"
-    },
-    {
-      "id": "fde9fce4799f",
-      "title": "Seks grupper av mennesker har høyere risiko for å utvikle leukemi. - Vietnam.vn",
-      "published": "2026-12-18T02:30:14+00:00",
-      "summary": "Seks grupper av mennesker har høyere risiko for å utvikle leukemi.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9yb3JoMHJBekNzNzNTdWZBanB5VDFDenNfQTNYY0tVVWhwdmU2eXRNZTl2dGw0Z21kcVpOeUVUS2R2ckNOWUYtZzRIY2F3Mkg5dXVmSkVJNF9XejgyVXFwdXBOaVZROVNYNFpzLTdiQVQ1VjJZQkQtdlVSSkh4Zw?oc=5"
-        }
-      ],
-      "query": "onkologi"
-    },
-    {
-      "id": "c32da6dd8771",
-      "title": "Kreftgjennombrudd vekker gigantenes interesse - Finansavisen",
-      "published": "2026-12-17T13:55:55+00:00",
-      "summary": "Kreftgjennombrudd vekker gigantenes interesse&nbsp;&nbsp;Finansavisen",
-      "sources": [
-        {
-          "name": "Finansavisen",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOU0FGS0R2V0lXc3NFVVQ5YkxtMm5DUk4xcEI1VllySVBGaFk3bWFrenY3bjJ0SG5TLUc2MUo4a2JKcG9tT3lZVkpWVmhMYktNd0pmODJQT1hybkxGV2lLUnVHUmpMYlVKcU4yUjFFZE5EMGZHMmhKZVJRZ3dqdW5tZmZDdVFicENnVzVlX3dLTU5fSTlhVUItbTZOalpsM0E?oc=5"
-        }
-      ],
-      "query": "onkologi"
-    },
-    {
-      "id": "b29a7aaad735",
-      "title": "Case45 henter inn 7,4 millioner dollar i såkornfinansiering for å utvide nullskuddsbasert KI innen onkologi - Unite.AI",
-      "published": "2026-12-17T13:39:08+00:00",
-      "summary": "Case45 henter inn 7,4 millioner dollar i såkornfinansiering for å utvide nullskuddsbasert KI innen onkologi&nbsp;&nbsp;Unite.AI",
-      "sources": [
-        {
-          "name": "Unite.AI",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaC1wd2RGSzJhUkctY0g3TVFneHk1dzNHOC1vYUJCR18xc3cySzlWYUVfcnVCVHlqTlFRVHJOaWdXZnpSQ3dPcW1QLTdlYzZYQU9MUmswYnQ2bEdvaUZuWURQLU1XZmlPZm40TC04QTZEbkkyaXJybUxMRTBVYjdRUDhYNkZDbU0?oc=5"
-        }
-      ],
-      "query": "onkologi"
-    },
-    {
-      "id": "b5caea231265",
-      "title": "Mange ledende sykehus har fått i oppgave å ha ansvaret for spesialiserte tjenester i Ha Tinh. - Vietnam.vn",
-      "published": "2026-12-17T01:46:15+00:00",
-      "summary": "Mange ledende sykehus har fått i oppgave å ha ansvaret for spesialiserte tjenester i Ha Tinh.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOX1VCeEU0aXo3d05lQ01iWXAyZDUtX1RHbU9GcVk3RVo0U1hoTHd0Mkl1SklsbDR4NEFqa0tPRHYtcUU0VUhsTmhjakFKTGtfWTA1RGJnNTVHTDlOY1FCOFp3cUVRNjRkeEx3bkpLUE0tZ29MYlQtR3F3QlZSTnVGdEtlQkZ1OEw4MGVTbU8tUXJkanQyUlVvd0lR?oc=5"
-        }
-      ],
-      "query": "onkologi"
-    },
-    {
-      "id": "979db51676ba",
-      "title": "Omda får svensk avtale med varighet på opptil ti år - MEDWATCH.no",
-      "published": "2026-12-15T05:02:00+00:00",
-      "summary": "Omda får svensk avtale med varighet på opptil ti år&nbsp;&nbsp;MEDWATCH.no",
-      "sources": [
-        {
-          "name": "MEDWATCH.no",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB0Q1Z3aDEtQ0E5OXgtWExCR2xoMFplRmluU2tXUFNFSVJ0d2hjVklCSmFTT2hDd21VUWRoU0tLT3J3SjRZUkpudUg2dUZIMjV6YUNGLTJyR1V0WHgxOFY0c2s2dG0?oc=5"
-        }
-      ],
-      "query": "onkologi"
-    },
-    {
-      "id": "ef7d78f68824",
-      "title": "Abbvie blir partner med KI-selskap - MEDWATCH.no",
-      "published": "2026-12-14T06:18:22+00:00",
-      "summary": "Abbvie blir partner med KI-selskap&nbsp;&nbsp;MEDWATCH.no",
-      "sources": [
-        {
-          "name": "MEDWATCH.no",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1mSUMwM1pWVkVUbEFSbVVYRlRVcE1ScGs2THZBZE13bDhSMW5LTXFKUHdtaDNZSUprTC1LVWVMUE42TE9sX1F6aC1MbTRBOWViQ0FhMFA5eDJrY3dibWswTUxseFY?oc=5"
-        }
-      ],
-      "query": "onkologi"
-    },
-    {
-      "id": "3867cbfa266d",
-      "title": "På vakt og sørger for helsen og sikkerheten til over en halv million besøkende på Forsvarsutstillingen. - Vietnam.vn",
-      "published": "2026-12-13T13:57:34+00:00",
-      "summary": "På vakt og sørger for helsen og sikkerheten til over en halv million besøkende på Forsvarsutstillingen.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZ1YtYi12NjFBbnF0S2pENE1sbURVUmtETHp4U2ZuLU8xazRSVjBBRVZPTm5IcjZZcTFSRDBEWWF1WUN4dGxZNjBwUjVrQnhqQ0ZDc0ROVmppMWxWVllfbXM5SjFMalBjc1d5a19TU3NEekZRQlNHcnNnWkZmX2lKNVZRVEoya0VFZHlVNnBYb1RGbVFYN0RESUtVaEpOSV92Qks3Sg?oc=5"
-        }
-      ],
-      "query": "onkologi"
-    },
-    {
-      "id": "ea999213f7cb",
-      "title": "Gir du hunden rester fra julemiddagen? Nå kommer Norsk Kennel Klub med en advarsel - Sosialnytt.com",
-      "published": "2026-12-17T07:43:01+00:00",
-      "summary": "Gir du hunden rester fra julemiddagen? Nå kommer Norsk Kennel Klub med en advarsel&nbsp;&nbsp;Sosialnytt.com",
-      "sources": [
-        {
-          "name": "Sosialnytt.com",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zdVZXRDBleXB5cXEwcXRrckNUNFlGRDBqUlBNQTZmX1F1QnlTZDlsbWFqNnNSdVpHTXR1bzVuNW9GdWFsaHg0TjBNQ3dYTW9FaXhCSFJSZ193cmxqQURBNXMtTjhOZFJFVUI3UU1xYw?oc=5"
-        }
-      ],
-      "query": "pankreatitt"
-    },
-    {
-      "id": "6eaac9c58131",
-      "title": "Lipemisk blodprøve: Betydning, feil og tidspunkt for ny prøve - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-15T08:00:00+00:00",
-      "summary": "Lipemisk blodprøve: Betydning, feil og tidspunkt for ny prøve&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBMQ3ZIY1dwVTRsamU5N3pZeE9SZmE5YTIwWmJveFRoMmJGeE5yYXltMHVMWm4yNDh3ZW9na3FxMHJCNFVfdVRjWEVFTGpFT196S3dJV0VxWkFONlVWa3lVanAwb2JyQWpUV1R1VGpkS0Jsa01qcjd0Mjh3?oc=5"
-        }
-      ],
-      "query": "pankreatitt"
+      "query": "Hodgkins lymfom"
     }
   ]
 }
