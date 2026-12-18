@@ -1,42 +1,159 @@
 {
-  "generated": "2026-12-18T14:56:40.556321+00:00",
-  "count": 170,
+  "generated": "2026-12-18T19:43:06.050862+00:00",
+  "count": 176,
   "news": [
     {
-      "id": "4801cf59399e",
-      "title": "Ny stor studie om ADHD-medisiner: – Jeg skulle ønske at jeg visste",
-      "published": "2026-12-08T08:00:00+00:00",
+      "id": "f958d6924a48",
+      "title": "Proaktiv forebygging og kontroll av risikoen for spredning av meningokokksykdom.",
+      "published": "2026-12-18T10:05:08+00:00",
       "sources": [
         {
-          "name": "Aftenposten",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS3pUeXR0MXpMVWhyMW1BRTdhRzFQaWgydWN3UDFWX2pWLW80OWdPN01WeGhNYkJ4OXlvOHFUMWJTU3Naa19Walh5MWlKTUN4bExpU2pxaFBVWTdGY1Q5ZlBPaVJmRlF3cGEwVm8zUUZsblZSS2lFc2JIVXNNOFZNX2lZa25DVDhxa0tNMkV6R1NUOFljT3c?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOODV5WXEwMTVnRjByc2I2ZFNxV0V2Z2k0U1VEUlFBbXpUck1mUGdEcDA3enJfeF9MTTM5aVFsSWFOZmp3VW5hekpSWUYtcW1tWlg3ZHU3REVsQXJLTFJNbmFHSmJXWVJCRnFUV05lUUpUaE9FUnVJYy1saUhEOVZmZWQzZEJ0UFdPWC12bnBXSl8?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
+          "name": "meningococcemia",
+          "keyword": "meningokokksykdom",
           "related_drugs": [
             {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "metastatic neoplasm",
+          "keyword": "spredning",
+          "related_drugs": [
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
             },
             {
-              "slug": "pitolisant",
-              "name": "Pitolisant",
-              "url": "/drugs/pitolisant/"
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c39510d2a187",
+      "title": "Sjefen for onkologi ved Bach Mai sykehus skisserer gruppene av mennesker som trenger screening for leverkreft.",
+      "published": "2026-12-18T02:59:13+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYmt5N1k5ak4wakpnbTFfejk2XzVtX29GeVJGQTlVUzZDbU1qRVhYSUVqTHRwYjBLcG9KNkhGa3I4MmZoYkozYjR1ZmJpMUJLTGUwS0VqTlYzNzMxbGdibjFqVzQwM2NlRkdHYzZhc1duWW9aeGtYa1FVdkE3OWlkX0N3dlE4RjJNOFFoZllKWVdtNGJqbkVOc1ZxaWZSSnZJNGZkT3BMUG1UNTQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "onkologi",
+          "related_drugs": [
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
             },
             {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
             },
             {
-              "slug": "solriamfetol",
-              "name": "Solriamfetol",
-              "url": "/drugs/solriamfetol/"
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "imatinib",
+              "name": "Imatinib",
+              "url": "/drugs/imatinib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "pegaspargase",
+              "name": "Pegaspargase",
+              "url": "/drugs/pegaspargase/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
             }
           ]
         }
@@ -158,36 +275,6 @@
       ]
     },
     {
-      "id": "41bf8b66931a",
-      "title": "En linje uten retning: Kommentar til de nye retnings­linjene for postinfeksiøs utmattelse og ME/CFS",
-      "published": "2026-12-16T17:33:24+00:00",
-      "sources": [
-        {
-          "name": "Psykologisk.no",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWmhIVHFSZzZ1bjVqeVR2MlJpSTJiSDNrZ2lObi1XLThRVWw2alZHUk5fQllVMmgwMlJJNzY0V3JEYVlfSFRSRFBMU3NJamd1WUZvWEtudUhfZDlLWVZ1T2RzS2RYM29rOG9OeHJSOTFMQ1ZYcHM4TEl5dkZHRmd3anpEUy1mX0laTnk5al90OFJUMVRVcVhlQXVrenlURmM0dGt5TzMtY3pSMVVJTy1iak9mZE1GTmc2R2ZFUTJDaXJVN2hGcW1faXpISlpySDIwXzU0cFZObw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "post-infectious syndrome",
-          "keyword": "postinfeksiøs utmattelse",
-          "related_drugs": [
-            {
-              "slug": "dalbavancin",
-              "name": "Dalbavancin",
-              "url": "/drugs/dalbavancin/"
-            },
-            {
-              "slug": "tobramycin",
-              "name": "Tobramycin",
-              "url": "/drugs/tobramycin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "5744868caa8d",
       "title": "Spørsmål om migrene: Svar fra Martin Mykland",
       "published": "2026-12-16T10:27:45+00:00",
@@ -268,8 +355,8 @@
       ]
     },
     {
-      "id": "e7f609461fa3",
-      "title": "Avslører kreft før symptomene kommer - ABC Nyheter",
+      "id": "5eeac4b9faca",
+      "title": "Ny teknologi kan avsløre nyrekreft før symptomene kommer: – Lovende - ABC Nyheter",
       "published": "2026-12-16T04:42:28+00:00",
       "sources": [
         {
@@ -280,103 +367,88 @@
       "keywords": [
         {
           "type": "indication",
-          "name": "cancer",
-          "keyword": "kreft",
+          "name": "renal carcinoma",
+          "keyword": "nyrekreft",
           "related_drugs": [
-            {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "daunorubicin",
-              "name": "Daunorubicin",
-              "url": "/drugs/daunorubicin/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "idelalisib",
-              "name": "Idelalisib",
-              "url": "/drugs/idelalisib/"
-            },
-            {
-              "slug": "imatinib",
-              "name": "Imatinib",
-              "url": "/drugs/imatinib/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "ofatumumab",
-              "name": "Ofatumumab",
-              "url": "/drugs/ofatumumab/"
-            },
-            {
-              "slug": "panobinostat",
-              "name": "Panobinostat",
-              "url": "/drugs/panobinostat/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "pegaspargase",
-              "name": "Pegaspargase",
-              "url": "/drugs/pegaspargase/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
             {
               "slug": "vandetanib",
               "name": "Vandetanib",
               "url": "/drugs/vandetanib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "82b985eb5a8c",
+      "title": "Beskytt barn proaktivt mot risikoen for meningokokksykdom.",
+      "published": "2026-12-15T22:22:32+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWnlqRGF1dTFMd2FJWVNBYUNid2xvRGppSHoyYVF2R3lyN01xVXVrNDM5M2pqYkl1VkZpZlpZeHktTkVNTjRFRmNsRjQwOGhGbGxPd0lPOFZwMWhOaUJua3ZNcWpFcXBveVRoTzVrd0RtVWI5MzJoTzVuQV9oVUo4MDVVNE5aZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "meningococcemia",
+          "keyword": "meningokokksykdom",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "0358a6023433",
+      "title": "Hvorfor advarer eksperter om at «selv ett tilfelle av meningokokksykdom er for mye»?",
+      "published": "2026-12-15T06:25:30+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeW1iVUo1SkdnNG5IU1FxLXhxM2xOa1liV1lEN3ZyRWZWX0ltLXZlOXVnNERWTUlxSUpJZTYwMzdGdE5EbFFKcDNDNVlwQkN6QXZ4Vm1vRHpPVUIzZTJpcFhjVGFlYjd6UGppc0hHeUN3SmNmUUpvdFluYWZQY2JOS1RwR3hKQ3JBLXE5M2RwSkxra2RiazdZUmtB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "meningococcemia",
+          "keyword": "meningokokksykdom",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2c0e71018cf4",
+      "title": "Meningokokksykdom: Ikke undervurder risikoen for å få denne sykdommen i alle aldre.",
+      "published": "2026-12-15T06:16:08+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWGZId1A2ektpdGNQTndkOGswQnBVRFk3dlQ4Z2J6dGRfSk04Si1nWVRZaTEyMGFmd1dMcDVXZjN4VlRGZ2wwcl8yQTN1dWM3SHdKaWhSOEhlbDR6R1pnS29pSjFaeGZJNEtrNWI3bXJ6Qk5obC0taTVXX0c3SWdOdFVPR1V3N21JTzVnV1JfcUl3X1k?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "meningococcemia",
+          "keyword": "meningokokksykdom",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
             }
           ]
         }
@@ -408,25 +480,81 @@
       ]
     },
     {
-      "id": "22938695a314",
-      "title": "Akutt pankreatitt forårsaket av gallestein; ytterligere ovariecyste oppdaget hos ung jente.",
-      "published": "2026-12-14T10:11:09+00:00",
+      "id": "6cc1a15e16af",
+      "title": "Lytix Biopharma: Ruxotemitide og pembrolizumab ga komplett patologisk respons hos 59,1 % av pasientene med operabelt melanom",
+      "published": "2026-12-14T11:18:39+00:00",
+      "sources": [
+        {
+          "name": "Finansavisen",
+          "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPYXg5U3BpQUpMLU1xTllkcVNtWUtQQW54eDhMS19hTTJsc3gxMFBMd0VKVmpJZ05rYk9FNlItOXU0dHRqSEcyWlhFZk1ZV1d4cXk1X29RX1kwU3dIekhZNjVpQ0hlUFYxdEJUWFl1TGxkVlpLM3BkTGhfT0RZR2NoakVOOEo4QnNUb3p1V1hEQ1haLUhjVjg0enhtTktWWXB1VWJCeFBCYk9mWm9KTklmQjVXZWhnNmdkWV9hclZIWU9JQ3JCM3dxejgzc1RrRmNhMll0dDBpd1pmQkVlakpuUnVxTEpmRnpfTmRxODhlUlB3WkxBOTBTcHZNYUVTTklmZGozU2V2X3RON3ZzUEw3NmFmTWc3R0lLNXQwdUJuelI1UDIxOWR5MWZMaU9yTVJxSG4zeldn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "drug",
+          "keyword": "pembrolizumab",
+          "name": "Pembrolizumab",
+          "slug": "pembrolizumab",
+          "url": "/drugs/pembrolizumab/"
+        },
+        {
+          "type": "indication",
+          "name": "melanoma",
+          "keyword": "melanom",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "2d69427c06fd",
+      "title": "Åreknuter: En stille sykdom med høy risiko for farlige komplikasjoner.",
+      "published": "2026-12-14T10:39:28+00:00",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMmdNUDlIektVY0xzaGk5OWV6SGtFMEFneXRUOG1oUXVaQlpMRmRwc25NalhBZ2VneXZrQlNvOExGY1gxQ092eHZmczdaSEJ4REctem03eDlzb0lsaXRTdHBZU2lHVFZvZ0tmbHloUEp0ajhhSFJkdDRLcFI0eWZpQjVNMm0tU1pET3FlTFhsRm80OVdQY2NwbEtB?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORjFJaldxbGs4MzJaLURaOTJ5aWtFNVh5TVJmX1QxaU1DVlp4dGY1ZTRhWVNJTXNxc3FuOHhtb2dGTjRha0htRW5hcGdMcDZOZTNZMmV3eF9WU1RCbTFnOTRoZnFvUERkc3MyaWlLRTlOM2pfZzVlWjZ4WGtsMkcyVmQzV3BHV3R0c2RUVHZDSjdMYUx0?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "pancreatitis",
-          "keyword": "pankreatitt",
+          "name": "varicose disease",
+          "keyword": "åreknuter",
           "related_drugs": [
             {
-              "slug": "lanadelumab",
-              "name": "Lanadelumab",
-              "url": "/drugs/lanadelumab/"
+              "slug": "etelcalcetide",
+              "name": "Etelcalcetide",
+              "url": "/drugs/etelcalcetide/"
+            },
+            {
+              "slug": "teprotumumab",
+              "name": "Teprotumumab",
+              "url": "/drugs/teprotumumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "409a27dfe6bb",
+      "title": "Lytix Biopharma legger frem nye resultater fra studie på føflekkreft",
+      "published": "2026-12-14T06:38:50+00:00",
+      "sources": [
+        {
+          "name": "MEDWATCH.no",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9lWWU4Z2RYM3lUUTZSVEp4MVpEc1R5VjhqUUVLdUZxRXNMZmpEQjBFd0EyOVlaUzdVWTdqWWxyWi1DdUY0cmZhWjI4ZDZwU2dKZGhoSFM1bllPdHNUMm9qblRuSnhQV1JiT0tUOWJsMjVRWDg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "melanoma",
+          "keyword": "føflekkreft",
+          "related_drugs": [
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
             }
           ]
         }
@@ -507,6 +635,131 @@
               "slug": "ziconotide",
               "name": "Ziconotide",
               "url": "/drugs/ziconotide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "67e00cb3a9d0",
+      "title": "Forhindre spredning av sykdom i samfunnet.",
+      "published": "2026-12-13T06:42:10+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1PcjAxc09jT2V6a0x2bkZzOXBrNVZESjlzTkJIbDNzVkJpemN4emFicWFoWGxNOXoxNzhpZFkxXzRiaThmSy1LMjVQNE01M0pWR3RYNG5wTEpFbTQ4bjdTS1VFcDlIRjNHaE1jV0JMQlZyMG1WdVlr?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "metastatic neoplasm",
+          "keyword": "spredning",
+          "related_drugs": [
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4801cf59399e",
+      "title": "Ny stor studie om ADHD-medisiner: – Jeg skulle ønske at jeg visste",
+      "published": "2026-12-08T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Aftenposten",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS3pUeXR0MXpMVWhyMW1BRTdhRzFQaWgydWN3UDFWX2pWLW80OWdPN01WeGhNYkJ4OXlvOHFUMWJTU3Naa19Walh5MWlKTUN4bExpU2pxaFBVWTdGY1Q5ZlBPaVJmRlF3cGEwVm8zUUZsblZSS2lFc2JIVXNNOFZNX2lZa25DVDhxa0tNMkV6R1NUOFljT3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "41bf8b66931a",
+      "title": "En linje uten retning: Kommentar til de nye retnings­linjene for postinfeksiøs utmattelse og ME/CFS",
+      "published": "2026-12-16T17:33:24+00:00",
+      "sources": [
+        {
+          "name": "Psykologisk.no",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWmhIVHFSZzZ1bjVqeVR2MlJpSTJiSDNrZ2lObi1XLThRVWw2alZHUk5fQllVMmgwMlJJNzY0V3JEYVlfSFRSRFBMU3NJamd1WUZvWEtudUhfZDlLWVZ1T2RzS2RYM29rOG9OeHJSOTFMQ1ZYcHM4TEl5dkZHRmd3anpEUy1mX0laTnk5al90OFJUMVRVcVhlQXVrenlURmM0dGt5TzMtY3pSMVVJTy1iak9mZE1GTmc2R2ZFUTJDaXJVN2hGcW1faXpISlpySDIwXzU0cFZObw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "post-infectious syndrome",
+          "keyword": "postinfeksiøs utmattelse",
+          "related_drugs": [
+            {
+              "slug": "dalbavancin",
+              "name": "Dalbavancin",
+              "url": "/drugs/dalbavancin/"
+            },
+            {
+              "slug": "tobramycin",
+              "name": "Tobramycin",
+              "url": "/drugs/tobramycin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "22938695a314",
+      "title": "Akutt pankreatitt forårsaket av gallestein; ytterligere ovariecyste oppdaget hos ung jente.",
+      "published": "2026-12-14T10:11:09+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMmdNUDlIektVY0xzaGk5OWV6SGtFMEFneXRUOG1oUXVaQlpMRmRwc25NalhBZ2VneXZrQlNvOExGY1gxQ092eHZmczdaSEJ4REctem03eDlzb0lsaXRTdHBZU2lHVFZvZ0tmbHloUEp0ajhhSFJkdDRLcFI0eWZpQjVNMm0tU1pET3FlTFhsRm80OVdQY2NwbEtB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "pancreatitis",
+          "keyword": "pankreatitt",
+          "related_drugs": [
+            {
+              "slug": "lanadelumab",
+              "name": "Lanadelumab",
+              "url": "/drugs/lanadelumab/"
             }
           ]
         }
@@ -1292,57 +1545,6 @@
       ]
     },
     {
-      "id": "6cc1a15e16af",
-      "title": "Lytix Biopharma: Ruxotemitide og pembrolizumab ga komplett patologisk respons hos 59,1 % av pasientene med operabelt melanom",
-      "published": "2026-12-14T11:18:39+00:00",
-      "sources": [
-        {
-          "name": "Finansavisen",
-          "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPYXg5U3BpQUpMLU1xTllkcVNtWUtQQW54eDhMS19hTTJsc3gxMFBMd0VKVmpJZ05rYk9FNlItOXU0dHRqSEcyWlhFZk1ZV1d4cXk1X29RX1kwU3dIekhZNjVpQ0hlUFYxdEJUWFl1TGxkVlpLM3BkTGhfT0RZR2NoakVOOEo4QnNUb3p1V1hEQ1haLUhjVjg0enhtTktWWXB1VWJCeFBCYk9mWm9KTklmQjVXZWhnNmdkWV9hclZIWU9JQ3JCM3dxejgzc1RrRmNhMll0dDBpd1pmQkVlakpuUnVxTEpmRnpfTmRxODhlUlB3WkxBOTBTcHZNYUVTTklmZGozU2V2X3RON3ZzUEw3NmFmTWc3R0lLNXQwdUJuelI1UDIxOWR5MWZMaU9yTVJxSG4zeldn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "drug",
-          "keyword": "pembrolizumab",
-          "name": "Pembrolizumab",
-          "slug": "pembrolizumab",
-          "url": "/drugs/pembrolizumab/"
-        },
-        {
-          "type": "indication",
-          "name": "melanoma",
-          "keyword": "melanom",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "409a27dfe6bb",
-      "title": "Lytix Biopharma legger frem nye resultater fra studie på føflekkreft",
-      "published": "2026-12-14T06:38:50+00:00",
-      "sources": [
-        {
-          "name": "MEDWATCH.no",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9lWWU4Z2RYM3lUUTZSVEp4MVpEc1R5VjhqUUVLdUZxRXNMZmpEQjBFd0EyOVlaUzdVWTdqWWxyWi1DdUY0cmZhWjI4ZDZwU2dKZGhoSFM1bllPdHNUMm9qblRuSnhQV1JiT0tUOWJsMjVRWDg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "melanoma",
-          "keyword": "føflekkreft",
-          "related_drugs": [
-            {
-              "slug": "carfilzomib",
-              "name": "Carfilzomib",
-              "url": "/drugs/carfilzomib/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "6043476f723e",
       "title": "LYTIX: POSITIVE RESULTATER FRA FASE 2-STUDIE INNEN FØFLEKKREFT",
       "published": "2026-12-14T06:17:29+00:00",
@@ -1812,36 +2014,6 @@
               "slug": "solriamfetol",
               "name": "Solriamfetol",
               "url": "/drugs/solriamfetol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2d69427c06fd",
-      "title": "Åreknuter: En stille sykdom med høy risiko for farlige komplikasjoner.",
-      "published": "2026-12-14T10:39:28+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORjFJaldxbGs4MzJaLURaOTJ5aWtFNVh5TVJmX1QxaU1DVlp4dGY1ZTRhWVNJTXNxc3FuOHhtb2dGTjRha0htRW5hcGdMcDZOZTNZMmV3eF9WU1RCbTFnOTRoZnFvUERkc3MyaWlLRTlOM2pfZzVlWjZ4WGtsMkcyVmQzV3BHV3R0c2RUVHZDSjdMYUx0?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "varicose disease",
-          "keyword": "åreknuter",
-          "related_drugs": [
-            {
-              "slug": "etelcalcetide",
-              "name": "Etelcalcetide",
-              "url": "/drugs/etelcalcetide/"
-            },
-            {
-              "slug": "teprotumumab",
-              "name": "Teprotumumab",
-              "url": "/drugs/teprotumumab/"
             }
           ]
         }

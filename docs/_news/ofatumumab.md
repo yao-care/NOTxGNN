@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Ofatumumab?">
-<strong>Ofatumumab</strong> har for tiden <strong>31 nyhetssaker</strong> og 4 predikerte indikasjoner.
+<strong>Ofatumumab</strong> har for tiden <strong>33 nyhetssaker</strong> og 4 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,27 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Ofatumumab med de sist
 <p><a href="{{ '/drugs/ofatumumab/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (31)
+## Relaterte nyheter (33)
+
+### [Proaktiv forebygging og kontroll av risikoen for spredning av meningokokksykdom.](https://news.google.com/rss/articles/CBMikAFBVV95cUxOODV5WXEwMTVnRjByc2I2ZFNxV0V2Z2k0U1VEUlFBbXpUck1mUGdEcDA3enJfeF9MTTM5aVFsSWFOZmp3VW5hekpSWUYtcW1tWlg3ZHU3REVsQXJLTFJNbmFHSmJXWVJCRnFUV05lUUpUaE9FUnVJYy1saUhEOVZmZWQzZEJ0UFdPWC12bnBXSl8?oc=5)
+
+2026-12-18 <span class="news-indication-tag">meningokokksykdom</span> <span class="news-indication-tag">spredning</span>
+
+<span class="news-basis">Sammenheng: “spredning” → predikert indikasjon «metastatic neoplasm» (L5)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxOODV5WXEwMTVnRjByc2I2ZFNxV0V2Z2k0U1VEUlFBbXpUck1mUGdEcDA3enJfeF9MTTM5aVFsSWFOZmp3VW5hekpSWUYtcW1tWlg3ZHU3REVsQXJLTFJNbmFHSmJXWVJCRnFUV05lUUpUaE9FUnVJYy1saUhEOVZmZWQzZEJ0UFdPWC12bnBXSl8?oc=5)
+
+---
+
+### [Sjefen for onkologi ved Bach Mai sykehus skisserer gruppene av mennesker som trenger screening for leverkreft.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYmt5N1k5ak4wakpnbTFfejk2XzVtX29GeVJGQTlVUzZDbU1qRVhYSUVqTHRwYjBLcG9KNkhGa3I4MmZoYkozYjR1ZmJpMUJLTGUwS0VqTlYzNzMxbGdibjFqVzQwM2NlRkdHYzZhc1duWW9aeGtYa1FVdkE3OWlkX0N3dlE4RjJNOFFoZllKWVdtNGJqbkVOc1ZxaWZSSnZJNGZkT3BMUG1UNTQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">onkologi</span>
+
+<span class="news-basis">Sammenheng: “onkologi” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYmt5N1k5ak4wakpnbTFfejk2XzVtX29GeVJGQTlVUzZDbU1qRVhYSUVqTHRwYjBLcG9KNkhGa3I4MmZoYkozYjR1ZmJpMUJLTGUwS0VqTlYzNzMxbGdibjFqVzQwM2NlRkdHYzZhc1duWW9aeGtYa1FVdkE3OWlkX0N3dlE4RjJNOFFoZllKWVdtNGJqbkVOc1ZxaWZSSnZJNGZkT3BMUG1UNTQ?oc=5)
+
+---
 
 ### [Case45 henter inn 7,4 millioner dollar i såkornfinansiering for å utvide nullskuddsbasert KI innen onkologi](https://news.google.com/rss/articles/CBMihwFBVV95cUxOaC1wd2RGSzJhUkctY0g3TVFneHk1dzNHOC1vYUJCR18xc3cySzlWYUVfcnVCVHlqTlFRVHJOaWdXZnpSQ3dPcW1QLTdlYzZYQU9MUmswYnQ2bEdvaUZuWURQLU1XZmlPZm40TC04QTZEbkkyaXJybUxMRTBVYjdRUDhYNkZDbU0?oc=5)
 
@@ -68,16 +88,6 @@ Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxQTVlIQTh
 
 ---
 
-### [Avslører kreft før symptomene kommer - ABC Nyheter](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVUdpZmxJMkVYWEVsdzVYSXoxSmR0Y0U2amRaR0tndlkzUXJsbGZCYUlMWndpb3A4Q3F0eWt6U2pKX3l3My1Zd2NhVW9sM2VqTTJIN213d1I2QUZSTjVKWVFwX0Y5Mm5lQUx6MTNheUpLV0p1V1QxTXVlRHU0c3lyajE2V2thTFBjcGIzTThtUFpHaDhfa2gzbUQ3X183Zjd4YkI2SENwZzdjQQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">kreft</span>
-
-<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
-
-Kilde: [ABC Nyheter](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVUdpZmxJMkVYWEVsdzVYSXoxSmR0Y0U2amRaR0tndlkzUXJsbGZCYUlMWndpb3A4Q3F0eWt6U2pKX3l3My1Zd2NhVW9sM2VqTTJIN213d1I2QUZSTjVKWVFwX0Y5Mm5lQUx6MTNheUpLV0p1V1QxTXVlRHU0c3lyajE2V2thTFBjcGIzTThtUFpHaDhfa2gzbUQ3X183Zjd4YkI2SENwZzdjQQ?oc=5)
-
----
-
 ### [Daglige vaner kan bidra til å redusere risikoen for kreft.](https://news.google.com/rss/articles/CBMijwFBVV95cUxNSFFsTTQ3RExLN29zN0JMeTRZdDA1enZ0a2Y4WXhrZGVaQVJ3QVBSYTNfblh3bjAzWVdfTjRleUpUWnpURGNvdDVWekFKNDltN2szMHIyUDRESjdhSHV2LWV4aC01ZFI1Y2s5TE11clhHTjRaN1RQSkhmdzhiRGNQMERHX0VRRkNwc3BkVHotUQ?oc=5)
 
 2026-12-16 <span class="news-indication-tag">kreft</span>
@@ -95,6 +105,16 @@ Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxNSFFsTTQ
 <span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
 
 Kilde: [Dagbladet](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ILXZHU1pyWU55aTlLYU95Z0QxNlNYNTJtalgwd0ZOd3lZUWFmVVo4RXdrT0xKZVNtRlRPaVZoRzQ3NURTX1NsNmY0VTBTUHNDb0w1MjNDNVVkTlBJc0owTFFJSm5LR25x?oc=5)
+
+---
+
+### [Forhindre spredning av sykdom i samfunnet.](https://news.google.com/rss/articles/CBMid0FVX3lxTE1PcjAxc09jT2V6a0x2bkZzOXBrNVZESjlzTkJIbDNzVkJpemN4emFicWFoWGxNOXoxNzhpZFkxXzRiaThmSy1LMjVQNE01M0pWR3RYNG5wTEpFbTQ4bjdTS1VFcDlIRjNHaE1jV0JMQlZyMG1WdVlr?oc=5)
+
+2026-12-13 <span class="news-indication-tag">spredning</span>
+
+<span class="news-basis">Sammenheng: “spredning” → predikert indikasjon «metastatic neoplasm» (L5)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE1PcjAxc09jT2V6a0x2bkZzOXBrNVZESjlzTkJIbDNzVkJpemN4emFicWFoWGxNOXoxNzhpZFkxXzRiaThmSy1LMjVQNE01M0pWR3RYNG5wTEpFbTQ4bjdTS1VFcDlIRjNHaE1jV0JMQlZyMG1WdVlr?oc=5)
 
 ---
 

@@ -56,16 +56,16 @@
     {
       "url": "/news/amikacin/",
       "title": "Nyheter om Amikacin",
-      "count": 10
-    },
-    {
-      "url": "/news/salmonellosis/",
-      "title": "Nyheter om salmonella (salmonellosis)",
-      "count": 5
+      "count": 14
     },
     {
       "url": "/news/meningococcemia/",
       "title": "Nyheter om meningokokksykdom (meningococcemia)",
+      "count": 9
+    },
+    {
+      "url": "/news/salmonellosis/",
+      "title": "Nyheter om salmonella (salmonellosis)",
       "count": 5
     }
   ],
@@ -1101,7 +1101,7 @@
     {
       "url": "/news/ofatumumab/",
       "title": "Nyheter om Ofatumumab",
-      "count": 31
+      "count": 33
     },
     {
       "url": "/news/cancer/",
@@ -1111,7 +1111,7 @@
     {
       "url": "/news/metastatic-neoplasm/",
       "title": "Nyheter om spredning (metastatic neoplasm)",
-      "count": 7
+      "count": 9
     }
   ],
   "/drugs/olanzapine/": [
@@ -1802,7 +1802,7 @@
     {
       "url": "/news/vandetanib/",
       "title": "Nyheter om Vandetanib",
-      "count": 26
+      "count": 27
     },
     {
       "url": "/news/cancer/",
@@ -1812,7 +1812,7 @@
     {
       "url": "/news/renal-carcinoma/",
       "title": "Nyheter om nyrekreft (renal carcinoma)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/varenicline/": [
@@ -1848,12 +1848,12 @@
     {
       "url": "/news/venetoclax/",
       "title": "Nyheter om Venetoclax",
-      "count": 7
+      "count": 9
     },
     {
       "url": "/news/metastatic-neoplasm/",
       "title": "Nyheter om spredning (metastatic neoplasm)",
-      "count": 7
+      "count": 9
     }
   ],
   "/drugs/vildagliptin/": [

@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Venetoclax. 6 predikerte indikasjoner."
 permalink: /news/venetoclax/
-last_modified_at: 2026-12-12
+last_modified_at: 2026-12-18
 ---
 
 # Nyheter om Venetoclax
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-12
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Venetoclax?">
-<strong>Venetoclax</strong> har for tiden <strong>7 nyhetssaker</strong> og 6 predikerte indikasjoner.
+<strong>Venetoclax</strong> har for tiden <strong>9 nyhetssaker</strong> og 6 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Venetoclax med de sist
 <p><a href="{{ '/drugs/venetoclax/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (7)
+## Relaterte nyheter (9)
+
+### [Proaktiv forebygging og kontroll av risikoen for spredning av meningokokksykdom.](https://news.google.com/rss/articles/CBMikAFBVV95cUxOODV5WXEwMTVnRjByc2I2ZFNxV0V2Z2k0U1VEUlFBbXpUck1mUGdEcDA3enJfeF9MTTM5aVFsSWFOZmp3VW5hekpSWUYtcW1tWlg3ZHU3REVsQXJLTFJNbmFHSmJXWVJCRnFUV05lUUpUaE9FUnVJYy1saUhEOVZmZWQzZEJ0UFdPWC12bnBXSl8?oc=5)
+
+2026-12-18 <span class="news-indication-tag">meningokokksykdom</span> <span class="news-indication-tag">spredning</span>
+
+<span class="news-basis">Sammenheng: “spredning” → predikert indikasjon «metastatic neoplasm» (L5)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxOODV5WXEwMTVnRjByc2I2ZFNxV0V2Z2k0U1VEUlFBbXpUck1mUGdEcDA3enJfeF9MTTM5aVFsSWFOZmp3VW5hekpSWUYtcW1tWlg3ZHU3REVsQXJLTFJNbmFHSmJXWVJCRnFUV05lUUpUaE9FUnVJYy1saUhEOVZmZWQzZEJ0UFdPWC12bnBXSl8?oc=5)
+
+---
+
+### [Forhindre spredning av sykdom i samfunnet.](https://news.google.com/rss/articles/CBMid0FVX3lxTE1PcjAxc09jT2V6a0x2bkZzOXBrNVZESjlzTkJIbDNzVkJpemN4emFicWFoWGxNOXoxNzhpZFkxXzRiaThmSy1LMjVQNE01M0pWR3RYNG5wTEpFbTQ4bjdTS1VFcDlIRjNHaE1jV0JMQlZyMG1WdVlr?oc=5)
+
+2026-12-13 <span class="news-indication-tag">spredning</span>
+
+<span class="news-basis">Sammenheng: “spredning” → predikert indikasjon «metastatic neoplasm» (L5)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE1PcjAxc09jT2V6a0x2bkZzOXBrNVZESjlzTkJIbDNzVkJpemN4emFicWFoWGxNOXoxNzhpZFkxXzRiaThmSy1LMjVQNE01M0pWR3RYNG5wTEpFbTQ4bjdTS1VFcDlIRjNHaE1jV0JMQlZyMG1WdVlr?oc=5)
+
+---
 
 ### [Proaktivt forhindre spredning av meningokokksykdom.](https://news.google.com/rss/articles/CBMihgFBVV95cUxOWEFNQkVFc25jWjFCdllUZDJxLUx5V2w3Nm5wa0t6Mms3WnZFaHJORV8xalRsUHlXNWtoRzFtQzBHdHpGODRzMFJ6ZXI0SkNWRFgtOEpJUXdUTklKdTc1V1dUWkVxaE5kb3FDbmNTNFRLY2xYWUJBckd1Znp1bEgtVTlvMWRjZw?oc=5)
 

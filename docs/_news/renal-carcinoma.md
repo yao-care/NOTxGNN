@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om nyrekreft (renal carcinoma)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om nyrekreft (renal carcinoma). 1 saker, 1 relaterte legemidler."
+description: "Helsenyheter om nyrekreft (renal carcinoma). 2 saker, 1 relaterte legemidler."
 permalink: /news/renal-carcinoma/
-last_modified_at: 2026-12-15
+last_modified_at: 2026-12-18
 ---
 
 # Nyheter om nyrekreft (renal carcinoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-15
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om nyrekreft (renal carcinoma)?">
-<strong>nyrekreft (renal carcinoma)</strong> har for tiden <strong>1 nyhetssaker</strong> og 1 relaterte legemidler.
+<strong>nyrekreft (renal carcinoma)</strong> har for tiden <strong>2 nyhetssaker</strong> og 1 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Denne siden samler de siste helsenyhetene om «nyrekreft» og viser separat lege
 </ul>
 </div>
 
-## Relaterte nyheter (1)
+## Relaterte nyheter (2)
+
+### [Ny teknologi kan avsløre nyrekreft før symptomene kommer: – Lovende - ABC Nyheter](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVUdpZmxJMkVYWEVsdzVYSXoxSmR0Y0U2amRaR0tndlkzUXJsbGZCYUlMWndpb3A4Q3F0eWt6U2pKX3l3My1Zd2NhVW9sM2VqTTJIN213d1I2QUZSTjVKWVFwX0Y5Mm5lQUx6MTNheUpLV0p1V1QxTXVlRHU0c3lyajE2V2thTFBjcGIzTThtUFpHaDhfa2gzbUQ3X183Zjd4YkI2SENwZzdjQQ?oc=5)
+
+2026-12-16
+
+Kilde: [ABC Nyheter](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVUdpZmxJMkVYWEVsdzVYSXoxSmR0Y0U2amRaR0tndlkzUXJsbGZCYUlMWndpb3A4Q3F0eWt6U2pKX3l3My1Zd2NhVW9sM2VqTTJIN213d1I2QUZSTjVKWVFwX0Y5Mm5lQUx6MTNheUpLV0p1V1QxTXVlRHU0c3lyajE2V2thTFBjcGIzTThtUFpHaDhfa2gzbUQ3X183Zjd4YkI2SENwZzdjQQ?oc=5)
+
+---
 
 ### [Forskning: Nytt AI-verktøy hjelper med å oppdage nyrekreft gjennom CT-skanning.](https://news.google.com/rss/articles/CBMingFBVV95cUxQZDVMY0NnVzRUTkdmeGdwT1VDTjZQeDB5cm9lZ1JDcWNfQ0N2aHk3SzdLb2JJaG5NWEZLbTNVLTVrNU5NSmVpM3FySlc1SGtIc09hQi1mbkhWdnBWRUJhcVAzQkhSOWhVUmVidWQ2MlRsUy1Gb0QwZXRoLUx0MFRTcG1DcFprMldpb3VrZ1hQdVkzRVZiZ2VLNWY1bXRpdw?oc=5)
 
