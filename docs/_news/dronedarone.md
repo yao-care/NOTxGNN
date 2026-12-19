@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Dronedarone?">
-<strong>Dronedarone</strong> har for tiden <strong>14 nyhetssaker</strong> og 9 predikerte indikasjoner.
+<strong>Dronedarone</strong> har for tiden <strong>17 nyhetssaker</strong> og 9 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,37 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Dronedarone med de sis
 <p><a href="{{ '/drugs/dronedarone/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (14)
+## Relaterte nyheter (17)
+
+### [VM#7: Norsk taktikk, merkelig pynt og slag](https://news.google.com/rss/articles/CBMihgFBVV95cUxNd1djVHlkY3pyaElZNU54S3N0VWFKNkNLRGxjMnZXN0V6UTZDdWJOS3VKVzBEc0g1SFBoc1lFOVJFSjJSR2lXS0ZTbFVyTkFURi1OaWhQT3FjNkNZOU55WFNCNUZHMExpSDNwT0VNWW5ZVmIyWWlvbU96TWphcFJ0OGpzMU9fdw?oc=5)
+
+2026-12-19 <span class="news-indication-tag">slag</span>
+
+<span class="news-basis">Sammenheng: “slag” → predikert indikasjon «hjerneslag (stroke disorder)» (L4)</span>
+
+Kilde: [Dagbladet](https://news.google.com/rss/articles/CBMihgFBVV95cUxNd1djVHlkY3pyaElZNU54S3N0VWFKNkNLRGxjMnZXN0V6UTZDdWJOS3VKVzBEc0g1SFBoc1lFOVJFSjJSR2lXS0ZTbFVyTkFURi1OaWhQT3FjNkNZOU55WFNCNUZHMExpSDNwT0VNWW5ZVmIyWWlvbU96TWphcFJ0OGpzMU9fdw?oc=5)
+
+---
+
+### [Martin Ødegaard: «Det er fort meg som har fått flest slag i trynet»](https://news.google.com/rss/articles/CBMicEFVX3lxTE8ydDZmLWo3aGhTQU1xc1Z2RGdDVnlMaWMtcVFvTGs0clhwTkdUejZkYVR4OUxRenNpY2d3OGMtSlBsTjl2SEdoS1E3RW1FdGR1c1U4bHI0T2pfQVNpM0t5U3QtVHNvVEJXckRsMGtlUy0?oc=5)
+
+2026-12-19 <span class="news-indication-tag">slag</span>
+
+<span class="news-basis">Sammenheng: “slag” → predikert indikasjon «hjerneslag (stroke disorder)» (L4)</span>
+
+Kilde: [VG](https://news.google.com/rss/articles/CBMicEFVX3lxTE8ydDZmLWo3aGhTQU1xc1Z2RGdDVnlMaWMtcVFvTGs0clhwTkdUejZkYVR4OUxRenNpY2d3OGMtSlBsTjl2SEdoS1E3RW1FdGR1c1U4bHI0T2pfQVNpM0t5U3QtVHNvVEJXckRsMGtlUy0?oc=5)
+
+---
+
+### [Slåssing utenfor kebabsjappe: – Utdelte slag](https://news.google.com/rss/articles/CBMijwFBVV95cUxOZWlwZDRpRFlHa2U5T0hLb01TMjRlcWh1WEZCQnM5MXpQM0R6aDlxY3BUNTFDUXEyMjZIaVlJLXNfOUJfREQxTWJIdUNGTGpScmxmU2NJdGppLWpSaHpLVUpsYlo1X3hfWmF5OUVQUlFFNlVlMDlTSUltc3JpRUNiY2dTV2dEaE1ydG1VdUxxbw?oc=5)
+
+2026-12-18 <span class="news-indication-tag">slag</span>
+
+<span class="news-basis">Sammenheng: “slag” → predikert indikasjon «hjerneslag (stroke disorder)» (L4)</span>
+
+Kilde: [adressa.no](https://news.google.com/rss/articles/CBMijwFBVV95cUxOZWlwZDRpRFlHa2U5T0hLb01TMjRlcWh1WEZCQnM5MXpQM0R6aDlxY3BUNTFDUXEyMjZIaVlJLXNfOUJfREQxTWJIdUNGTGpScmxmU2NJdGppLWpSaHpLVUpsYlo1X3hfWmF5OUVQUlFFNlVlMDlTSUltc3JpRUNiY2dTV2dEaE1ydG1VdUxxbw?oc=5)
+
+---
 
 ### [Etter å ha fått et hjerneslag i det kalde været, ble mannen hjemme i tre dager og smurte seg inn med mentolbalsam.](https://news.google.com/rss/articles/CBMikgFBVV95cUxOMGN2TjNiak1jRFYxZ3E5RmVGU0N0VzZHa1ZBcU02dUpHbHVBOUh1VzlzaEFjdkJRNUIwMXQ3WlVLNGx6Tmt2RHh6NFhQTWJFOWc4eE41QklVMHBTbGdyWHVnMVgzUks0QlNQWE5NZnNNaUhzQjBxcFZHNTl5aFFiY3VkQTdGYkRYenJISjZaUDdfZw?oc=5)
 

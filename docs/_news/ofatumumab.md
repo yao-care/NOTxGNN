@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Ofatumumab. 4 predikerte indikasjoner."
 permalink: /news/ofatumumab/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Nyheter om Ofatumumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Ofatumumab?">
-<strong>Ofatumumab</strong> har for tiden <strong>33 nyhetssaker</strong> og 4 predikerte indikasjoner.
+<strong>Ofatumumab</strong> har for tiden <strong>36 nyhetssaker</strong> og 4 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,27 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Ofatumumab med de sist
 <p><a href="{{ '/drugs/ofatumumab/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (33)
+## Relaterte nyheter (36)
+
+### [Thanh Tri kommune: Spredning av idrettsopplæringsbevegelsen fra alle familier og boligområder.](https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ3BKRFhGRzZ2aDJydUVQOEdGenpOMFdyeklCeEp6SWdNZkVpNlVfMUZfMU9BTnl1a3J6ZnM3bFdRZ3ZqLXdOX3Itb3p5cFdDODhwQzVLSzVFVWt4MDJUcENJaXhnYVR6bm1lUDM5RjZuSldoUnVtcjBtV1c5U09mQVZ4OUlhVzNVb3FrY2tKcjVvZDltcTV6OEJqZWREbkphbHQySzNB?oc=5)
+
+2026-12-19 <span class="news-indication-tag">spredning</span>
+
+<span class="news-basis">Sammenheng: “spredning” → predikert indikasjon «metastatic neoplasm» (L5)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ3BKRFhGRzZ2aDJydUVQOEdGenpOMFdyeklCeEp6SWdNZkVpNlVfMUZfMU9BTnl1a3J6ZnM3bFdRZ3ZqLXdOX3Itb3p5cFdDODhwQzVLSzVFVWt4MDJUcENJaXhnYVR6bm1lUDM5RjZuSldoUnVtcjBtV1c5U09mQVZ4OUlhVzNVb3FrY2tKcjVvZDltcTV6OEJqZWREbkphbHQySzNB?oc=5)
+
+---
+
+### [Kirurgi for å fjerne en 11 cm stor svulst som var godt festet til bekkenbenet, «hard som betong».](https://news.google.com/rss/articles/CBMimwFBVV95cUxPc01QeGd5aTJKNno0OVRoc0lZN3o0MXZOeE9Jd0gwOGtTcGstTWR4Zm1NZDREdFBLdy1OTGE4dlljZ1MxMGNma0NwMnd5d3FjOVpzYWFXTFNBRVEtYVFCa2o0Nnh6a01CakZ5RkFJSXJSMkJfbVI1RmRrWDB0ckNiQ0V0cjBEV1UzUFdpTkhjWEdoalFtZ3BkY3B0TQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">svulst</span>
+
+<span class="news-basis">Sammenheng: “svulst” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxPc01QeGd5aTJKNno0OVRoc0lZN3o0MXZOeE9Jd0gwOGtTcGstTWR4Zm1NZDREdFBLdy1OTGE4dlljZ1MxMGNma0NwMnd5d3FjOVpzYWFXTFNBRVEtYVFCa2o0Nnh6a01CakZ5RkFJSXJSMkJfbVI1RmRrWDB0ckNiQ0V0cjBEV1UzUFdpTkhjWEdoalFtZ3BkY3B0TQ?oc=5)
+
+---
 
 ### [Proaktiv forebygging og kontroll av risikoen for spredning av meningokokksykdom.](https://news.google.com/rss/articles/CBMikAFBVV95cUxOODV5WXEwMTVnRjByc2I2ZFNxV0V2Z2k0U1VEUlFBbXpUck1mUGdEcDA3enJfeF9MTTM5aVFsSWFOZmp3VW5hekpSWUYtcW1tWlg3ZHU3REVsQXJLTFJNbmFHSmJXWVJCRnFUV05lUUpUaE9FUnVJYy1saUhEOVZmZWQzZEJ0UFdPWC12bnBXSl8?oc=5)
 
@@ -45,6 +65,16 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Ofatumumab med de sist
 <span class="news-basis">Sammenheng: “spredning” → predikert indikasjon «metastatic neoplasm» (L5)</span>
 
 Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxOODV5WXEwMTVnRjByc2I2ZFNxV0V2Z2k0U1VEUlFBbXpUck1mUGdEcDA3enJfeF9MTTM5aVFsSWFOZmp3VW5hekpSWUYtcW1tWlg3ZHU3REVsQXJLTFJNbmFHSmJXWVJCRnFUV05lUUpUaE9FUnVJYy1saUhEOVZmZWQzZEJ0UFdPWC12bnBXSl8?oc=5)
+
+---
+
+### [Med en mage like stor som om hun var ni måneder gravid, oppdaget kvinnen en svulst på 6 kg.](https://news.google.com/rss/articles/CBMikwFBVV95cUxOUEhoalhnQXNGaGdIYWNVZFF4bjloLUd1TjRSNW1YQ2xqUC1DbS13dEFGemlwSzhSS2RJSDJGWF9May14RDFLRVJtM2NLZXBrbXRCQTZkSngxcTdLWmFHb0pVTnYzTXowTE1JNERCUlVjUTlVUDZzYzRFVkEwU1FKdGFxcUItbDRXWGtqbTdZWUU4QlU?oc=5)
+
+2026-12-18 <span class="news-indication-tag">svulst</span>
+
+<span class="news-basis">Sammenheng: “svulst” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOUEhoalhnQXNGaGdIYWNVZFF4bjloLUd1TjRSNW1YQ2xqUC1DbS13dEFGemlwSzhSS2RJSDJGWF9May14RDFLRVJtM2NLZXBrbXRCQTZkSngxcTdLWmFHb0pVTnYzTXowTE1JNERCUlVjUTlVUDZzYzRFVkEwU1FKdGFxcUItbDRXWGtqbTdZWUU4QlU?oc=5)
 
 ---
 

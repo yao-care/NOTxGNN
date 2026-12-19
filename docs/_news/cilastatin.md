@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Cilastatin. 9 predikerte indikasjoner."
 permalink: /news/cilastatin/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-19
 ---
 
 # Nyheter om Cilastatin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Cilastatin?">
-<strong>Cilastatin</strong> har for tiden <strong>8 nyhetssaker</strong> og 9 predikerte indikasjoner.
+<strong>Cilastatin</strong> har for tiden <strong>11 nyhetssaker</strong> og 9 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,37 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Cilastatin med de sist
 <p><a href="{{ '/drugs/cilastatin/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (8)
+## Relaterte nyheter (11)
+
+### [Nyheter, Salmonella | Kastet flere tonn med kebabkjøtt etter salmonellafunn - Moss Avis](https://news.google.com/rss/articles/CBMilwFBVV95cUxQMGVvMnNLR0ltYVU2SmdIQ0diTVc5U2tWaWd6cTFpVHh6SHc1X0Vod2FRc0o4eXcweVk5WUNnT3lsbmtzVm16ci1LRGtISGRTeDY1Tk5zblVHSk1MRXhOcF9nWURKbVd0SjBqRTZBTDVjbXlyUTRRZ0N2bEZzMm5Rc3QtVE5PTm1HekdadlRMWUM1MU1LRkM0?oc=5)
+
+2026-12-18 <span class="news-indication-tag">salmonella</span>
+
+<span class="news-basis">Sammenheng: “salmonella” → predikert indikasjon «salmonellosis» (L5)</span>
+
+Kilde: [Moss Avis](https://news.google.com/rss/articles/CBMilwFBVV95cUxQMGVvMnNLR0ltYVU2SmdIQ0diTVc5U2tWaWd6cTFpVHh6SHc1X0Vod2FRc0o4eXcweVk5WUNnT3lsbmtzVm16ci1LRGtISGRTeDY1Tk5zblVHSk1MRXhOcF9nWURKbVd0SjBqRTZBTDVjbXlyUTRRZ0N2bEZzMm5Rc3QtVE5PTm1HekdadlRMWUM1MU1LRkM0?oc=5)
+
+---
+
+### [Funn av salmonella i kebab: Nå reagerer Mattilsynet](https://news.google.com/rss/articles/CBMihwFBVV95cUxQZjQ4WkIxMWI3SEZVZ0hEZ2lQNnRTYnBsYkQyZEVkUlJYRy1CeUdBemVaN0g0NklSVEZjN3VTN0lFVVdmUldpTGYtUGZTNmNtYjZXdVUzZGdndlVET043ZEdoZ0xaMlhKaVpvMzRIckN6UjhyNFRVREhWNXdYX2JDcEhGM1FNVGs?oc=5)
+
+2026-12-18 <span class="news-indication-tag">salmonella</span>
+
+<span class="news-basis">Sammenheng: “salmonella” → predikert indikasjon «salmonellosis» (L5)</span>
+
+Kilde: [Dagens.no](https://news.google.com/rss/articles/CBMihwFBVV95cUxQZjQ4WkIxMWI3SEZVZ0hEZ2lQNnRTYnBsYkQyZEVkUlJYRy1CeUdBemVaN0g0NklSVEZjN3VTN0lFVVdmUldpTGYtUGZTNmNtYjZXdVUzZGdndlVET043ZEdoZ0xaMlhKaVpvMzRIckN6UjhyNFRVREhWNXdYX2JDcEhGM1FNVGs?oc=5)
+
+---
+
+### [Måtte avlive 38.000 kyllinger på grunn av salmonella](https://news.google.com/rss/articles/CBMilwFBVV95cUxQamNqNHRmUGJqaTNoWVA3ZTVYZzVFT0JySUdLS2lEdHlna3dtVkVrRHdERm1PWGxYMmZGcVk0ajdHOVFub1dRQzFqZ1AzdmZ4bENVQnA0c0ROUlRuNmd6Q1l2LVRPWjFsU1N3UHhkM3NUOVVMT2NQUUtuT200N1pmQWF5S2VxMWRMSXI2TXdTZ1VXME9HdEtJ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">salmonella</span>
+
+<span class="news-basis">Sammenheng: “salmonella” → predikert indikasjon «salmonellosis» (L5)</span>
+
+Kilde: [Nationen](https://news.google.com/rss/articles/CBMilwFBVV95cUxQamNqNHRmUGJqaTNoWVA3ZTVYZzVFT0JySUdLS2lEdHlna3dtVkVrRHdERm1PWGxYMmZGcVk0ajdHOVFub1dRQzFqZ1AzdmZ4bENVQnA0c0ROUlRuNmd6Q1l2LVRPWjFsU1N3UHhkM3NUOVVMT2NQUUtuT200N1pmQWF5S2VxMWRMSXI2TXdTZ1VXME9HdEtJ?oc=5)
+
+---
 
 ### [Svineprodusent: – Overraskende at vi ikke har hatt flere MRSA-utbrudd](https://news.google.com/rss/articles/CBMirgFBVV95cUxQWThMUWVLbVRSSnQ2bFo5QXpuNGR5MGlZZVoxZUZNa1U3Q3oxd3J0SHlqcUswM0NxTndqNFN0MGV1WWZXTElPOU9PQWlnelFYYzhyVlR5bDlyU1VUbktWZldEQlVwWjB5ZHd2V2N2NU41SHFYUHBpWDRIbzhMeENxMTlkSkxIUlU0cnVNU1hROUVMM2YyaGtyRnd5QXNqUy1uSzR0QmFoMGFNRXlMSXc?oc=5)
 
