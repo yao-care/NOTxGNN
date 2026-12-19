@@ -1,7 +1,96 @@
 {
-  "generated": "2026-12-19T04:58:17.769083+00:00",
+  "generated": "2026-12-19T10:40:25.762996+00:00",
   "count": 183,
   "news": [
+    {
+      "id": "a5e60edbf8e3",
+      "title": "Diabetes kan skade øynene dine lenge før du merker det - Universitetet i Oslo",
+      "published": "2026-12-18T07:32:15+00:00",
+      "sources": [
+        {
+          "name": "Universitetet i Oslo",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUE16SkFvQXBPTGtFM1hqcHUzTE9pVG03RUxjS3VUZldTdHlmWDZPVHlkVVlkdUotNnkybFgxQUoxbVZpeHF4bWUwQWxYOTlwU1BqeEFsbTJMbDVZNm1nZDd0NmFmOERNN1F4aEtHQy1sSURHRERQYzVLMzF6eWJEeGlZbmJBakM5VlFleHVqRlVLNHEzODhjdDdzQzNyUk9ISVBSNVl5SThvWGRrTkVNeFB3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "e4da40189e41",
+      "title": "Et biestikk forårsaket anafylaktisk sjokk hos en 91 år gammel mann.",
+      "published": "2026-12-16T08:48:36+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDUlMwRHFfWm5NMVhhTXp0M2JHXzFZVVVnOURmQzhPSHl6MEdjdTY2bC1TZXBObTFQY3BYa2lUSkE0dGw2QjVRaVYwWVJZRnYwYkpmT2o3VDl5ZDZtQWh6c2QtZ1VOdlk4a1hnWFZZVC13dGF4THRpZkVpU3hIMkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anafylaktisk sjokk",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "regadenoson",
+              "name": "Regadenoson",
+              "url": "/drugs/regadenoson/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4801cf59399e",
+      "title": "Ny stor studie om ADHD-medisiner: – Jeg skulle ønske at jeg visste",
+      "published": "2026-12-08T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Aftenposten",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS3pUeXR0MXpMVWhyMW1BRTdhRzFQaWgydWN3UDFWX2pWLW80OWdPN01WeGhNYkJ4OXlvOHFUMWJTU3Naa19Walh5MWlKTUN4bExpU2pxaFBVWTdGY1Q5ZlBPaVJmRlF3cGEwVm8zUUZsblZSS2lFc2JIVXNNOFZNX2lZa25DVDhxa0tNMkV6R1NUOFljT3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "997ea96772c1",
       "title": "Kan skiftarbeid påvirke risikoen for hjerte- og karsykdom?",
@@ -712,65 +801,6 @@
               "url": "/drugs/carfilzomib/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "id": "4801cf59399e",
-      "title": "Ny stor studie om ADHD-medisiner: – Jeg skulle ønske at jeg visste",
-      "published": "2026-12-08T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Aftenposten",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS3pUeXR0MXpMVWhyMW1BRTdhRzFQaWgydWN3UDFWX2pWLW80OWdPN01WeGhNYkJ4OXlvOHFUMWJTU3Naa19Walh5MWlKTUN4bExpU2pxaFBVWTdGY1Q5ZlBPaVJmRlF3cGEwVm8zUUZsblZSS2lFc2JIVXNNOFZNX2lZa25DVDhxa0tNMkV6R1NUOFljT3c?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "pitolisant",
-              "name": "Pitolisant",
-              "url": "/drugs/pitolisant/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "solriamfetol",
-              "name": "Solriamfetol",
-              "url": "/drugs/solriamfetol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a5e60edbf8e3",
-      "title": "Diabetes kan skade øynene dine lenge før du merker det - Universitetet i Oslo",
-      "published": "2026-12-18T07:32:15+00:00",
-      "sources": [
-        {
-          "name": "Universitetet i Oslo",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUE16SkFvQXBPTGtFM1hqcHUzTE9pVG03RUxjS3VUZldTdHlmWDZPVHlkVVlkdUotNnkybFgxQUoxbVZpeHF4bWUwQWxYOTlwU1BqeEFsbTJMbDVZNm1nZDd0NmFmOERNN1F4aEtHQy1sSURHRERQYzVLMzF6eWJEeGlZbmJBakM5VlFleHVqRlVLNHEzODhjdDdzQzNyUk9ISVBSNVl5SThvWGRrTkVNeFB3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetes",
-          "related_drugs": []
         }
       ]
     },
@@ -2440,36 +2470,6 @@
               "slug": "varenicline",
               "name": "Varenicline",
               "url": "/drugs/varenicline/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "e4da40189e41",
-      "title": "Et biestikk forårsaket anafylaktisk sjokk hos en 91 år gammel mann.",
-      "published": "2026-12-16T08:48:36+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDUlMwRHFfWm5NMVhhTXp0M2JHXzFZVVVnOURmQzhPSHl6MEdjdTY2bC1TZXBObTFQY3BYa2lUSkE0dGw2QjVRaVYwWVJZRnYwYkpmT2o3VDl5ZDZtQWh6c2QtZ1VOdlk4a1hnWFZZVC13dGF4THRpZkVpU3hIMkE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "anafylaktisk sjokk",
-          "related_drugs": [
-            {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
-            },
-            {
-              "slug": "regadenoson",
-              "name": "Regadenoson",
-              "url": "/drugs/regadenoson/"
             }
           ]
         }
