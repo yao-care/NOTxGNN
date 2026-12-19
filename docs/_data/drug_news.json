@@ -121,17 +121,17 @@
     {
       "url": "/news/atosiban/",
       "title": "Nyheter om Atosiban",
-      "count": 7
+      "count": 10
     },
     {
       "url": "/news/vascular-disease/",
-      "title": "Nyheter om karsykdommer (vascular disease)",
-      "count": 5
+      "title": "Nyheter om karsykdom (vascular disease)",
+      "count": 6
     },
     {
       "url": "/news/alopecia/",
       "title": "Nyheter om hårtap (alopecia)",
-      "count": 2
+      "count": 4
     }
   ],
   "/drugs/benralizumab/": [
@@ -167,12 +167,12 @@
     {
       "url": "/news/bimatoprost/",
       "title": "Nyheter om Bimatoprost",
-      "count": 3
+      "count": 5
     },
     {
       "url": "/news/alopecia/",
       "title": "Nyheter om hårtap (alopecia)",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/hypertension/",
@@ -307,16 +307,16 @@
     {
       "url": "/news/clopidogrel/",
       "title": "Nyheter om Clopidogrel",
-      "count": 10
+      "count": 11
+    },
+    {
+      "url": "/news/vascular-disease/",
+      "title": "Nyheter om karsykdom (vascular disease)",
+      "count": 6
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Nyheter om migrene (migraine disorder)",
-      "count": 5
-    },
-    {
-      "url": "/news/vascular-disease/",
-      "title": "Nyheter om karsykdommer (vascular disease)",
       "count": 5
     }
   ],
@@ -454,12 +454,12 @@
     {
       "url": "/news/dronedarone/",
       "title": "Nyheter om Dronedarone",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/stroke/",
       "title": "Nyheter om hjerneslag (stroke)",
-      "count": 13
+      "count": 14
     }
   ],
   "/drugs/dupilumab/": [
@@ -490,12 +490,12 @@
     {
       "url": "/news/elbasvir/",
       "title": "Nyheter om Elbasvir",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nyheter om hepatitt B (hepatitis b virus infection)",
-      "count": 2
+      "count": 4
     }
   ],
   "/drugs/empagliflozin/": [
@@ -639,12 +639,12 @@
     {
       "url": "/news/glecaprevir/",
       "title": "Nyheter om Glecaprevir",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nyheter om hepatitt B (hepatitis b virus infection)",
-      "count": 2
+      "count": 4
     }
   ],
   "/drugs/glimepiride/": [
@@ -699,12 +699,12 @@
     {
       "url": "/news/grazoprevir/",
       "title": "Nyheter om Grazoprevir",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nyheter om hepatitt B (hepatitis b virus infection)",
-      "count": 2
+      "count": 4
     }
   ],
   "/drugs/guanfacine/": [
@@ -870,12 +870,12 @@
     {
       "url": "/news/ledipasvir/",
       "title": "Nyheter om Ledipasvir",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nyheter om hepatitt B (hepatitis b virus infection)",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/chronic-hepatitis-b-virus-infection/",
@@ -1248,12 +1248,12 @@
     {
       "url": "/news/pibrentasvir/",
       "title": "Nyheter om Pibrentasvir",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nyheter om hepatitt B (hepatitis b virus infection)",
-      "count": 2
+      "count": 4
     }
   ],
   "/drugs/pioglitazone/": [
@@ -1530,12 +1530,12 @@
     {
       "url": "/news/sofosbuvir/",
       "title": "Nyheter om Sofosbuvir",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nyheter om hepatitt B (hepatitis b virus infection)",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/chronic-hepatitis-b-virus-infection/",
@@ -1660,12 +1660,12 @@
     {
       "url": "/news/ticagrelor/",
       "title": "Nyheter om Ticagrelor",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/vascular-disease/",
-      "title": "Nyheter om karsykdommer (vascular disease)",
-      "count": 5
+      "title": "Nyheter om karsykdom (vascular disease)",
+      "count": 6
     }
   ],
   "/drugs/tildrakizumab/": [
@@ -1744,12 +1744,12 @@
     {
       "url": "/news/travoprost/",
       "title": "Nyheter om Travoprost",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/vascular-disease/",
-      "title": "Nyheter om karsykdommer (vascular disease)",
-      "count": 5
+      "title": "Nyheter om karsykdom (vascular disease)",
+      "count": 6
     },
     {
       "url": "/news/hypertension/",
@@ -1785,12 +1785,12 @@
     {
       "url": "/news/valsartan/",
       "title": "Nyheter om Valsartan",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/heart-disease/",
-      "title": "Nyheter om hjertesvikt (heart disease)",
-      "count": 6
+      "title": "Nyheter om hjerte- og karsykdom (heart disease)",
+      "count": 7
     },
     {
       "url": "/news/hypertension/",
@@ -1819,7 +1819,7 @@
     {
       "url": "/news/varenicline/",
       "title": "Nyheter om Varenicline",
-      "count": 7
+      "count": 9
     },
     {
       "url": "/news/migraine-disorder/",
@@ -1829,19 +1829,19 @@
     {
       "url": "/news/alopecia/",
       "title": "Nyheter om hårtap (alopecia)",
-      "count": 2
+      "count": 4
     }
   ],
   "/drugs/velpatasvir/": [
     {
       "url": "/news/velpatasvir/",
       "title": "Nyheter om Velpatasvir",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nyheter om hepatitt B (hepatitis b virus infection)",
-      "count": 2
+      "count": 4
     }
   ],
   "/drugs/venetoclax/": [
@@ -1889,12 +1889,12 @@
     {
       "url": "/news/voxilaprevir/",
       "title": "Nyheter om Voxilaprevir",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nyheter om hepatitt B (hepatitis b virus infection)",
-      "count": 2
+      "count": 4
     },
     {
       "url": "/news/chronic-hepatitis-b-virus-infection/",

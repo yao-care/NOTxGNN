@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om hepatitt B (hepatitis b virus infection)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om hepatitt B (hepatitis b virus infection). 2 saker, 8 relaterte legemidler."
+description: "Helsenyheter om hepatitt B (hepatitis b virus infection). 4 saker, 8 relaterte legemidler."
 permalink: /news/hepatitis-b-virus-infection/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-19
 ---
 
 # Nyheter om hepatitt B (hepatitis b virus infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om hepatitt B (hepatitis b virus infection)?">
-<strong>hepatitt B (hepatitis b virus infection)</strong> har for tiden <strong>2 nyhetssaker</strong> og 8 relaterte legemidler.
+<strong>hepatitt B (hepatitis b virus infection)</strong> har for tiden <strong>4 nyhetssaker</strong> og 8 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,23 @@ Denne siden samler de siste helsenyhetene om «hepatitt B» og viser separat leg
 </ul>
 </div>
 
-## Relaterte nyheter (2)
+## Relaterte nyheter (4)
+
+### [Leverkreft kan utvikle seg selv uten skrumplever; ikke vær selvtilfreds hvis du bærer hepatitt B-viruset.](https://news.google.com/rss/articles/CBMinwFBVV95cUxNSmlDa3AtSFMwZXRnU1lmY1lxbGJZZmV5eE1ZNzVRcE5JN3RhMF9oVXVVaWJlVXlXVnNydXJUWTVEbXFOcVdySlZpUjI2TWdBbEpNSFZ5Z0M1MmxpN2wyVFh2dTZyWDFXN0h3andWX2psUXpzQkZpYUNaR2hCZ2NFLU5PX0V3NVlUcGZBRHBZQXZ0RHNEeEZiTktNYXkzYlE?oc=5)
+
+2026-12-18
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNSmlDa3AtSFMwZXRnU1lmY1lxbGJZZmV5eE1ZNzVRcE5JN3RhMF9oVXVVaWJlVXlXVnNydXJUWTVEbXFOcVdySlZpUjI2TWdBbEpNSFZ5Z0M1MmxpN2wyVFh2dTZyWDFXN0h3andWX2psUXpzQkZpYUNaR2hCZ2NFLU5PX0V3NVlUcGZBRHBZQXZ0RHNEeEZiTktNYXkzYlE?oc=5)
+
+---
+
+### [Bør gravide kvinner med HIV, syfilis og hepatitt B avbryte svangerskapet?](https://news.google.com/rss/articles/CBMilAFBVV95cUxQc1pqeW5ydEYyUUkyOFpWVVduUGtsR1Y2aWNqUFhjRzhHanlqbGU2RDhMN0QzaGZMNUtaTDlEX0Q5dzdGM2toWmRpV3dJbEsweTFBYXlRZFVHZllhcjIxaHJ0WDNoUXZOLUNoMFJTcENkRGJGYXJUVmp3bFdRSHRkSjdJVlNCdEp1WEtkMHJobmdRU2xT?oc=5)
+
+2026-12-18
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxQc1pqeW5ydEYyUUkyOFpWVVduUGtsR1Y2aWNqUFhjRzhHanlqbGU2RDhMN0QzaGZMNUtaTDlEX0Q5dzdGM2toWmRpV3dJbEsweTFBYXlRZFVHZllhcjIxaHJ0WDNoUXZOLUNoMFJTcENkRGJGYXJUVmp3bFdRSHRkSjdJVlNCdEp1WEtkMHJobmdRU2xT?oc=5)
+
+---
 
 ### [Positiv HBsAg etter hepatitt B-vaksine: Når skal man teste på nytt? - Kantesti - AI Blood Test Analyzer](https://news.google.com/rss/articles/CBMikgFBVV95cUxON2dUeHNfY25adzFjUUR4SF9lQWg3X1VKbGlSZ1dIZk00XzFSM2pmbTB4ak9vQXQ1WVJGZFA2RmZvRXZ1cl9hOUhkRjRnUi0yV2labmh1Wm9vVVlUeEp2NWV1Nkg0ZmJpbjRWRW4wbXYtdjJoMlI1M0gwSGo2bmcwdkRKR2FyaFFmbHJjaXg3YTltZw?oc=5)
 

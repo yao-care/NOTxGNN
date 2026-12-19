@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Travoprost. 10 predikerte indikasjoner."
 permalink: /news/travoprost/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-19
 ---
 
 # Nyheter om Travoprost
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Travoprost?">
-<strong>Travoprost</strong> har for tiden <strong>6 nyhetssaker</strong> og 10 predikerte indikasjoner.
+<strong>Travoprost</strong> har for tiden <strong>7 nyhetssaker</strong> og 10 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Travoprost med de sist
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (6)
+## Relaterte nyheter (7)
+
+### [Kan skiftarbeid påvirke risikoen for hjerte- og karsykdom?](https://news.google.com/rss/articles/CBMiugFBVV95cUxPNmJvNnp1WE9laktzY2ZqOUs0SENwaXVCMUlfRHZjcllZUjhJRlNWbWpraTZHN3ZKMmtxZlBHWl9YUFFoWW5RWnBLN3drN1JxREtZcWN3LXBjWllISVM3Q0lmLV9KZ29TVUMwUm5MX1MzREJxSUw2M01CTUFLckxzbm9nNWhFZjJRT1lVRUZZNjhUVmhYZ3ppWERvUll5ak5QemdxeXZ2THZ4cldMZGxoV0w2Qm9JSDMwUGc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hjerte- og karsykdom</span> <span class="news-indication-tag">karsykdom</span>
+
+<span class="news-basis">Sammenheng: “karsykdom” → predikert indikasjon «vascular disease» (L5)</span>
+
+Kilde: [Forskning.no](https://news.google.com/rss/articles/CBMiugFBVV95cUxPNmJvNnp1WE9laktzY2ZqOUs0SENwaXVCMUlfRHZjcllZUjhJRlNWbWpraTZHN3ZKMmtxZlBHWl9YUFFoWW5RWnBLN3drN1JxREtZcWN3LXBjWllISVM3Q0lmLV9KZ29TVUMwUm5MX1MzREJxSUw2M01CTUFLckxzbm9nNWhFZjJRT1lVRUZZNjhUVmhYZ3ppWERvUll5ak5QemdxeXZ2THZ4cldMZGxoV0w2Qm9JSDMwUGc?oc=5)
+
+---
 
 ### [Ninh Thuan General Hospital arrangerte et vitenskapelig seminar om hjerte- og karsykdommer, nyresykdommer og metabolske sykdommer.](https://news.google.com/rss/articles/CBMitwFBVV95cUxNT0JKZnczYlRxZ0VtUXJQb25lNHc0emR1UTlSeUZxM2c5TGNaM2s5UXZBbVJMbGpmdEVfRUhCNlExdDhaRDFQOE41UWI1VDZodE9zdGtieENOb3hPUjlrQ0h3bGVNNFZLWHRjN1lBbEw0WWVvM0hwVHA5bTkyTWNVclQ0bDVBWnZWdnlFSjlsV0FBam1BdFhlb0pGa1Z2Y0dyX2gxdmp4ZUxqZm1wcnVfcDROMkJwWjA?oc=5)
 
