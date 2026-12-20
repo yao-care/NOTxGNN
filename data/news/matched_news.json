@@ -1,17 +1,140 @@
 {
-  "last_updated": "2026-12-20T01:50:11.295922+00:00",
-  "total_count": 211,
-  "matched_count": 193,
+  "last_updated": "2026-12-20T07:57:11.994541+00:00",
+  "total_count": 226,
+  "matched_count": 194,
   "news": [
     {
-      "id": "4b365c19a497",
-      "title": "Annonsørinnhold: Nå er influensavaksinen her",
-      "published": "2026-12-18T19:46:04+00:00",
-      "summary": "Annonsørinnhold: Nå er influensavaksinen her&nbsp;&nbsp;Aftenposten",
+      "id": "216fb133e9d9",
+      "title": "Ansiktslammelse i kaldt vær: Vær forsiktig med nerveskader.",
+      "published": "2026-12-20T05:16:23+00:00",
+      "summary": "Ansiktslammelse i kaldt vær: Vær forsiktig med nerveskader.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Aftenposten",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNa19lQ2wybnFVTDZmcmMtY0RrcW8zZmZJZkxBNFJOeHA3TUdwZzllb09GTVVTUVBYSktMR19SQzkwLWJidHN0ZHFPUHFGSjcwd0VmVEJ4YXBKcllFVmZaVjd1LURabVJLLXI0a0JLVkZ3UE1UMEtiUE9yTEVxd25Vb00wUnI2NGo0YURPaE53?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQXdreEJiOFV2V0hPYmk5eGxDekZpYndYb1UwUDd2OVBPdjBSU3JZQmVqY2dYd3pjZDVOenl1ckxiakpsbVMzZjZQRjFpc0VYTDhmZG9yUjVwVkNlMHVQTVJ3SUFMdFdHTWVCZU5hTDF1ZThHcUFSWDVaa2VvQkZvR2NqS2ZZRGZ6T09VUzdn?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "a4be63717ec6",
+      "title": "Fjernet begge øynene – nå deler han nye bilder",
+      "published": "2026-12-19T19:58:27+00:00",
+      "summary": "Fjernet begge øynene – nå deler han nye bilder&nbsp;&nbsp;Nettavisen",
+      "sources": [
+        {
+          "name": "Nettavisen",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNR3BxY1Njb0Uxa01FaWhyRmlOSXlwcW9WY0RJRVI4bmpvUlpMUXRCeVhDR3FmNmxaNHpYeEx3S25seWU2Z3liaHFnckJ3TnM5aTJFUHF5LWQ0eWtYdjAtakdCTWEwREthZDRjT3NWQ2kwQ1hwUndCRWV0eEZEUnFDczZJeG9rZnVYQzJyZnVRWlhiZDB1TkNrQw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "3d89f5fb429c",
+      "title": "Først reagerte kona, så fikk de beskjeden: – Pappa som ordner alt, klarer det ikke lenger",
+      "published": "2026-12-19T14:00:00+00:00",
+      "summary": "Først reagerte kona, så fikk de beskjeden: – Pappa som ordner alt, klarer det ikke lenger&nbsp;&nbsp;fosna-folket.no",
+      "sources": [
+        {
+          "name": "fosna-folket.no",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdURDaTllNW85LVQxN0VValYtYkNhYV9WcnJmX00xVFJrSVBnbzhhaEE1RDZmZi1HZ0lUZzVmZVlZUEctdndjNTh0N0V2d1N5anRjenA5VjdLemItU0dXLW1QOWdBNzAxbk1HSzlZaEwyOXl4YVJOdzVoZEdVR0c1bVVraVVkYVhzM2dPaXFCd3B5c0otWVc2VDI2VmhfbEk?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "475fd7004dac",
+      "title": "Skrur ned vaksineprisen etter avsløring",
+      "published": "2026-12-19T13:45:05+00:00",
+      "summary": "Skrur ned vaksineprisen etter avsløring&nbsp;&nbsp;Universitas",
+      "sources": [
+        {
+          "name": "Universitas",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYzBnZUphd21WX3ltT01nWC1VRTJRT1M1Q0s5Szg5UDZOTTIzRGN0VmNpeGRfZlZaNTU1WGUyMk5NVHp3enJPM0x2clkwVDJieFBJeFBld2p4LUZTMmR3dDNfN2gxLVQ1LXRyZGp4MzNWWVVUZFRJdWhtakxOVXFuaWhpd2xycWpGbjlxa3VScnJpeEJHMV9NU1NfWldQaGo1MlFyOU4tNkE4enJlNzFycHN0ejF6TmRjOFE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "7507178ff74c",
+      "title": "Respiratorisk syncytialvirus (RSV)-infeksjon hos små barn og dens implikasjoner som krever oppmerksomhet.",
+      "published": "2026-12-19T13:29:35+00:00",
+      "summary": "Respiratorisk syncytialvirus (RSV)-infeksjon hos små barn og dens implikasjoner som krever oppmerksomhet.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeU83M3NJSlVxTHF3ZGhZamVhTnBOZGdwem9IVDA0RTVJY1NRT0I2ejJMc0M3Z1hUck5DTWxtTURnWWg1cU94YmZkanZ5bDduMTlzUWFKM05VaDZYQkpFWmdHaGtRMzA3UDBnVm5Hdy1xSHZEOTVwVlJLWlNOMGpscVdhZUJKQ0hmNXhfQUFkNDRtdW0xTGVtMzFZSWxMc2pyVVE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "4cdab0eb191f",
+      "title": "En 42 år gammel kvinne mistet 3 liter blod under fødselen; legene reddet både mor og barn.",
+      "published": "2026-12-19T02:25:04+00:00",
+      "summary": "En 42 år gammel kvinne mistet 3 liter blod under fødselen; legene reddet både mor og barn.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYTllTEgxd05Qa3lURjlkN2NyWmV0ZUlIZWdMdS1wS3Q2emVoSEJTRFZJWk5Qd29kdlhzUXRlazN1T3B4R2lZRmhWTnNFMDJZUWJkaXNTRmZYalU2MjByVkdtY0xqeXlIZXhUUVo4QVMwdHVZb3pKUksyeWd4am15QmpwbkxoOF9NQXEydng1Um8zVzM0?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "4c628a87cd0c",
+      "title": "Nyheter, Fritid | I fjor smakte julematen forferdelig. Så tok Mari Ann en skje saus - Eidsvoll Ullensaker Blad",
+      "published": "2026-12-18T20:00:00+00:00",
+      "summary": "Nyheter, Fritid | I fjor smakte julematen forferdelig. Så tok Mari Ann en skje saus&nbsp;&nbsp;Eidsvoll Ullensaker Blad",
+      "sources": [
+        {
+          "name": "Eidsvoll Ullensaker Blad",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZ2hSSXhwdWVxa3FFdzRsWGlsbEJSZnRmVzd6Q1BtMEpSUFNpRDZndDVyOG1yX25aa042aG5LU1NPa1I3M1c0NFN0MUNvSHVSWFVuWmZ6RFp2UG1SYmh4SzdpdWkyY1BnTjNOZEhMVTV6c2l5SUV2ZzZZX1FMWnlkTG5LWnY3UEE0OHpfaHp6cFBxV0ZIbFd2M1dpX3hhYlE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "047f1680fbb2",
+      "title": "Kirurgi for å fjerne en 11 cm stor svulst som var godt festet til bekkenbenet, «hard som betong».",
+      "published": "2026-12-18T16:38:37+00:00",
+      "summary": "Kirurgi for å fjerne en 11 cm stor svulst som var godt festet til bekkenbenet, «hard som betong».&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPc01QeGd5aTJKNno0OVRoc0lZN3o0MXZOeE9Jd0gwOGtTcGstTWR4Zm1NZDREdFBLdy1OTGE4dlljZ1MxMGNma0NwMnd5d3FjOVpzYWFXTFNBRVEtYVFCa2o0Nnh6a01CakZ5RkFJSXJSMkJfbVI1RmRrWDB0ckNiQ0V0cjBEV1UzUFdpTkhjWEdoalFtZ3BkY3B0TQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "svulst"
+        }
+      ]
+    },
+    {
+      "id": "df078de4c6e1",
+      "title": "Leger advarer om bekymringsfulle risikoer fra symptomer som ligner på forkjølelse.",
+      "published": "2026-12-18T14:21:09+00:00",
+      "summary": "Leger advarer om bekymringsfulle risikoer fra symptomer som ligner på forkjølelse.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNzhmcHFOVkhPSDJicVAyY09reERnQXlub0VuVnNqZ1hoNDdVbHNybllFVHVROWFXXzNoSHJNVmVEU2N6TERvMU1RVFRrXzAyNDRXYl9DaHpfNmNNYnhYQ1RBdkR3T0p2T3Jmck9ub245VHZCeTVKSkIwWnZ2TTZxNE1KcFp0NHhLVXRIX1JOdWNOempTREJqcXpFSWdpZl9PamgwMnV3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "1d37f803ff15",
+      "title": "Den 42 år gamle kvinnen mistet 3 liter blod i løpet av et nesten 6 timer langt keisersnitt.",
+      "published": "2026-12-18T11:50:37+00:00",
+      "summary": "Den 42 år gamle kvinnen mistet 3 liter blod i løpet av et nesten 6 timer langt keisersnitt.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOem9YTmxoYm13eGxwUGtod3JFbWhBdXd5NFY5d29RTmYxeGJFRjR5TGJ0Z0lCNzlwdWh0dW8tSzN4MDlWbTZmLUZhaXRaWVJDN1pDcThWbnU3U0YtSXljNWFhN0NOR0x4WDZUREJySjFiUzBKRTdYSXFRc0hHTjJZV3ZEZkxLVEVubXpPTnpxdW1mbkJHOU04NFh3?oc=5"
         }
       ],
       "matched_keywords": []
@@ -30,14 +153,150 @@
       "matched_keywords": []
     },
     {
-      "id": "dfc99b7b0350",
-      "title": "Brennpunkt om botox - Tidsskrift for Den norske legeforening",
-      "published": "2026-12-17T15:17:59+00:00",
-      "summary": "Brennpunkt om botox&nbsp;&nbsp;Tidsskrift for Den norske legeforening",
+      "id": "7501cc8c340b",
+      "title": "Ny variant: Forkjølelses-symptomene som er corona",
+      "published": "2026-12-18T09:50:35+00:00",
+      "summary": "Ny variant: Forkjølelses-symptomene som er corona&nbsp;&nbsp;DinSide",
       "sources": [
         {
-          "name": "Tidsskrift for Den norske legeforening",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfNTVITEtGeDExUnBzUXZBdjM5UllUcFRiT1FWMFBZdmdSUnJpbmdfREJEX0lEM0NHeHVkTGowSTlLN0VVY0h5QlJtZU1Eckd6TlBsbkJ5amNKSzFZbGhBeGY2c2xrNEZMMnBTLXZtamwyOUNXR0xvU0FoWXBmX3M?oc=5"
+          "name": "DinSide",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOTBuLUFRM1F1N212cFNYR2NzYkUyQVFCM2RrVVRxUUtrVFB3aFl1ZG9ZTnoyVlZXT3pmV2JmRGVwUEgtaGMwSFFFVnItWmFMV3NCQ3YtekhJbDQ5M1E2OTNkU0xobWJWSUxNbWZtUE90RVM3QmJ4ZmM4ZTcyOE11ZzBvcHVna3dwOXUtNW8xMGlfT240UkE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "cbc6f0afcccb",
+      "title": "Slipper ut rødøyde bier for å beskytte 350 hektar med kokosplantasjer.",
+      "published": "2026-12-18T07:04:41+00:00",
+      "summary": "Slipper ut rødøyde bier for å beskytte 350 hektar med kokosplantasjer.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ydV9XWUdKd0dvdlo2SHd2YlNrY0pPa0JnaTJPRXpVd2RETTd6NTZTM3l0TTRwZW82U3h1MW5IbEpCVkQ5aVVJVTAxMGIzempNTDJqMFlQUUpGVFdoSFRoYmlGLS1Xb2NXSy1jRUFHektVSmVLTk9YUXNKRXdEbmM?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "291584abbef8",
+      "title": "Hoan My Cuu Long sykehus bruker sjokkbølgebehandling for å behandle alvorlig forkalkning av koronararteriene.",
+      "published": "2026-12-18T06:41:13+00:00",
+      "summary": "Hoan My Cuu Long sykehus bruker sjokkbølgebehandling for å behandle alvorlig forkalkning av koronararteriene.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRktuWFRhZWNmak1Wamh5eEtnN2hib29oYnplZGhLNUVXZm1tTEc3dGpUR1JmRDI3SDc5Ri1CN0RSekgwQnpDN0ZSWHhoVlZjSVJoMllVbHFfeUlnZ3R3TWFPWHo5YlhuN19uTzNDY19sX29fSkJKdVV4T1hnQmVpdUNqbHQ2RkFUWEZUaEhzZFFncTBWeWJHZ0hrdFhiMVhHdGR3OWFqUWllZDR5?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "51f4460d0515",
+      "title": "Over 120 milliarder VND samlet inn til utdanningsstøtteprogrammer.",
+      "published": "2026-12-18T06:37:31+00:00",
+      "summary": "Over 120 milliarder VND samlet inn til utdanningsstøtteprogrammer.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pdGtTS0lVYkxaQXZhbTY4aUp0V1JKek9tWDB4c0d5VmRWZzlDdFduMWRrdXpxNFVkWXM3X2Y0M29pQ25yX0Vtc2NYeUNSMFdEd2NfM1ZuOHRJU29rZDJ6V29RYWhmaGo0UVd2MXZtdFNiZ1BWb0JqMllud21CVkE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "a87da7b298c8",
+      "title": "Delegater fra det 11. provinsielle folkerådet møter velgerne i Chau Hoa kommune.",
+      "published": "2026-12-18T05:33:14+00:00",
+      "summary": "Delegater fra det 11. provinsielle folkerådet møter velgerne i Chau Hoa kommune.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOX0FOSkdXaVppTmczUlJ4aFNWdDFjTEM5MHBENnQ1anJrSTB5Q25jQ1NNR3A1Vk15U2ZhcHVqOFo0dkUtbHpkbjV2czBwY05QcjhfQi1lUHdMZ2JuNXgzNWdSV2piNU1rRTE5ZnVONE54MVZGYVN0VnlxSlVGcVFIdlV6VFJxeGFLTzk1dQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "8e51e09761a0",
+      "title": "Tobakksrøyk påvirker øynene.",
+      "published": "2026-12-18T00:37:24+00:00",
+      "summary": "Tobakksrøyk påvirker øynene.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrel9lM0pwTUhSTjRtc0Rwa2dsT0tRSHdua1FOZHRrczRIODJJWUlOcU91clNxQng5czdhUnFhMFVyTU5SdWV1Zm8zcnZ4VnVDakZFWWwtQkQ0MkpLTDZMMW1ESTdvUmxPWlE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "c399fff81091",
+      "title": "Feil du bør unngå når du tar en varm dusj i kaldt vær.",
+      "published": "2026-12-17T22:42:11+00:00",
+      "summary": "Feil du bør unngå når du tar en varm dusj i kaldt vær.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMVlRUmxfd2NuN0MyN2RuMlFhdlJGUDVKMzUtTzR5VVJ4RkpESHFIR1UxOHAzUkEtVTVrUjZRVjlkbTlZWkhlUmxNS0dFZFFNRUJJbkFDNnJWRG1YRVRNdWFCbGRIZjVoSEg0YlpnQXVaSmRHSG9vN2k0NUJYYUNTaERn?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "c07a28b4148b",
+      "title": "Tarmkreft øker blant unge: Dette sier forskerne",
+      "published": "2026-12-17T15:32:44+00:00",
+      "summary": "Tarmkreft øker blant unge: Dette sier forskerne&nbsp;&nbsp;Nettavisen",
+      "sources": [
+        {
+          "name": "Nettavisen",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMUNWa1RqcHNOYjRGdVozWkliVmJrMXY1ZldsM1lfc0x3eG9nOHRyUGpYNlN3ZkdVQUdURnA5S1Joa0lPYmt5bmoyZ3NZMG5UMjNNZUxRdXJFZkNXdVNXREVvTWdRdXZBVlUzcC0xd3FaYW0yUVhubDN1N3lUMXloa1JNWXVfRmNDRXkyLWs0TWtDaERUXzN5SWUxaEEtUjFDVExyMkQ5ZGNBa21BN2Vr?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "ca8a7eeb782e",
+      "title": "Mikrokirurgi for å rekonstruere tungen til en 36 år gammel kreftpasient.",
+      "published": "2026-12-17T11:41:32+00:00",
+      "summary": "Mikrokirurgi for å rekonstruere tungen til en 36 år gammel kreftpasient.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbVV0UDFFUjNpbHNXWGFqMHhGajB3LTJCUHVMN1dKVl9fOEQ0TmNXalpGMXZEMjMzN0NwakpXMnpnZkZ6T3ZqQ0JkNXo4S2xYQlJELVpSUlJJS2FXcUk4N1FYeUlOS2hiWlpMcWFzMGdpZXF1S2NpanM5RFNVOGFzQWQwQVhRUQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "2bf50dc13e27",
+      "title": "En 20 år gammel mann oppdager en sjelden ondartet svulst etter flere dager med brystsmerter.",
+      "published": "2026-12-17T08:30:59+00:00",
+      "summary": "En 20 år gammel mann oppdager en sjelden ondartet svulst etter flere dager med brystsmerter.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQTBVNGZvOHA2WUR5TDhVV2JHUmllcTcwSUgzeklEQXdkTGhCckdOY25nRnlpelN0ZkxORUxmNzY1TW51UUdTLTZXdGhHNmJFXzY5WlNIcmZzMjdzVGJuTHBVeDNWY1pJVWMzMGdwc19zQ3FqT29hSXZVcUlZNVRHRUtfalpnU0VLZWVxaGphYVJ0WWVwR2t6SjAxSkx0QQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "svulst"
+        }
+      ]
+    },
+    {
+      "id": "87c6c1e1ebcb",
+      "title": "Skummende urin årsaker: Når bobler trenger testing - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-17T08:00:00+00:00",
+      "summary": "Skummende urin årsaker: Når bobler trenger testing&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcnI5cnZPdVpWQl9fT1ZVR0g1VEdqd214TUh0bEt5anhrdXdoeEdSY2JVR1JNdVNyRWZDTktSRXZsTWxxVWI5N184V29EZlozcnFscWxxT1RrdWFRdnpEMkFzd1ZTYzFQazBmUzFxaXFRUTdQUnVjZUFqTUU5ZXpjZDRtcFc2YmpTMWg4aw?oc=5"
         }
       ],
       "matched_keywords": []
@@ -56,30 +315,23 @@
       "matched_keywords": []
     },
     {
-      "id": "28422b7c9190",
-      "title": "Nyutgivelse, Julesanger | Gråt i bilen på fredag – sang inn julelåt på søndag: Nå kjemper Eva om gjev pris",
-      "published": "2026-12-16T08:14:28+00:00",
-      "summary": "Nyutgivelse, Julesanger | Gråt i bilen på fredag – sang inn julelåt på søndag: Nå kjemper Eva om gjev pris&nbsp;&nbsp;Karmøynytt",
+      "id": "5ca2bc99f5e4",
+      "title": "Når bildene er klare, men tumor-DNA fortsatt er til stede",
+      "published": "2026-12-16T12:36:45+00:00",
+      "summary": "Når bildene er klare, men tumor-DNA fortsatt er til stede&nbsp;&nbsp;Securities.io",
       "sources": [
         {
-          "name": "Karmøynytt",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVjJHdkZ5cE0tUFJiWklSTGpKa2ZTbXpkNnJBNHZnY0lPVTY2d2Nud1NQWDFDZ2tLYm5iQ29yRlotRHI0MVhYeDVaV0JBcFNFRDVqU2dRR3AzdE4ydXFNNHIwcEVYNHhaeUhFV01wUUdQSmsydVcySEJ5Z2RVQ3VTcUFWZnVDd0Y2Z1VxT3JmUVBUZF9QbVRKQ09sQl9uUGY4SzN5VTI2aUdjYUdPVDk3WFdiNEFpaDMyekE?oc=5"
+          "name": "Securities.io",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9RZWdHSnc0NmtNSXJkNWZzdWNDRmFjSVNMTkRMMTVhdEM5b2JtVWRmWWFzalBDMDJKbDJfdDRaS2QybFQyQmtGUlkwN1A4ZEdGdk5SU3gyOGRiTWpWci05MTZrd055Y3dWc0VuY19fbVZmeGloOVNBUA?oc=5"
         }
       ],
-      "matched_keywords": []
-    },
-    {
-      "id": "1b6560a8b9dd",
-      "title": "Hva betyr lavt albumin? Lever-, nyre- og ødemtegn - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-16T08:00:00+00:00",
-      "summary": "Hva betyr lavt albumin? Lever-, nyre- og ødemtegn&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
+      "matched_keywords": [
         {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRDhzdF9nRHNQOFJpaWxwZlFZUWw1LTc1MEo3QzZIQ1k4alNTODJ3X25GMTVudklUOWtQMURjaVJOT3JrelB2Qno3SUxjSmF3Y2NQdVBNXzUzNFhnUTZGS2dRZ0tPdGlsMmhFM0E3elYyOGYyZHh0TWMyeEJybVl1UU9YRFJrV1Bo?oc=5"
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumor"
         }
-      ],
-      "matched_keywords": []
+      ]
     },
     {
       "id": "dbb6193f65bb",
@@ -95,53 +347,40 @@
       "matched_keywords": []
     },
     {
-      "id": "9b10a6b37210",
-      "title": "ANNONSØRINNHOLD:På vakt for våre beste venner",
-      "published": "2026-12-14T16:43:36+00:00",
-      "summary": "ANNONSØRINNHOLD:På vakt for våre beste venner&nbsp;&nbsp;Nettavisen",
+      "id": "fdba6b971560",
+      "title": "Robert hevder han tilbrakte 44 timer i himmelen – dette var beskjeden han fikk med seg tilbake",
+      "published": "2026-12-15T21:02:00+00:00",
+      "summary": "Robert hevder han tilbrakte 44 timer i himmelen – dette var beskjeden han fikk med seg tilbake&nbsp;&nbsp;Sosialnytt.com",
+      "sources": [
+        {
+          "name": "Sosialnytt.com",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBScXZTb21JRlVSSVBHQklKSVNIdjd5UlZhM0FiQmRfVTJuOW81dXA3Rmk3dkJMWTIwdWVwUDNsSFkxR0w4YnJQR2NhLXNBanpYZ3BwTVRJeU41Z3ZWMXRaWUhvTWQ5cTdU?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "32bfb3ab6d2e",
+      "title": "Interoptik Holvik øker sitt engasjement i Jerv - FK Jerv",
+      "published": "2026-12-15T13:36:25+00:00",
+      "summary": "Interoptik Holvik øker sitt engasjement i Jerv&nbsp;&nbsp;FK Jerv",
+      "sources": [
+        {
+          "name": "FK Jerv",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeGJPSnFBWjFuTDF2VzJlRC1qTXBPWXhtU1NXdHRqR1MwQjVod0U5eDR6cGlXQzN5OGl2eVkxQi1yRUtiaVliSWxkT2NMWnc5X2NoZUhsb0ZCU21LUnQwSjY0clZLS2doRzN2RC1kallGSWdlQTE2aUdGVjh6ZjJGTVJ3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "5e8cc8b5990e",
+      "title": "Blind BBC-jour­na­list fjer­net beg­ge øy­ne­ne: – En be­fri­el­se",
+      "published": "2026-12-14T12:40:33+00:00",
+      "summary": "Blind BBC-jour­na­list fjer­net beg­ge øy­ne­ne: – En be­fri­el­se&nbsp;&nbsp;Nettavisen",
       "sources": [
         {
           "name": "Nettavisen",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcG9KSHRTaVlSZ1lOUmEtSW9kb1ZSZFZrMnlyaVBVRjdiRzR5MUpnNUl2UTlKT2VzRUVYZ1ZlWVZKVHRnbHNrdnNWYUU0TVNsWnRTTWRwNGozYzU3enl5bkpFN1F6QzVVTE5qZjd2cXNnbzBFM3ZzNmIxWDhLYlpSN2g3Y0NNZjZuTW1YXw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "5aa91bd7d54c",
-      "title": "Urobilinogen i urintest: komplett guide for urinanalyse 2026 - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-14T08:00:00+00:00",
-      "summary": "Urobilinogen i urintest: komplett guide for urinanalyse 2026&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
-      "sources": [
-        {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE96RW1NQWw1TFdBOEk3ck0wdHR1Y2ZDbzFMaWV4N2NUSjZwWUxtTHJ4TjVTWktJSk1TLTdXNG9maU5SN2dqRGQxQ1JqWnh6YTBHdWVTY0thSGZIWG1pbXlSRTh2dVk1anR0d1VRTTBrSWJIUQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "e194421aef20",
-      "title": "Dyrlegen: – Vi får inn mange dyr når det nærmer seg jul",
-      "published": "2026-12-14T05:05:48+00:00",
-      "summary": "Dyrlegen: – Vi får inn mange dyr når det nærmer seg jul&nbsp;&nbsp;adressa.no",
-      "sources": [
-        {
-          "name": "adressa.no",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSkhjam4yZkg4M1kxbHg5VlNGMHcyM2xEUGEzaUdwRk1IakhjQlNjUGthZ3I5Q29veXEzOGpYSFhIdW1ZeDA4TWFYR19ha2xZYVlFQUh2T1NLUk5LYzBBQTFST1BJbUk0dDd5THFnSm5vSC1YbG1oY1hUSHQzY2JEUExhZmtkQ1BVejM1a2FGMjdQd25DTGdaTw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "aca44f60048d",
-      "title": "Han held kvardagen oppe - VTB framside",
-      "published": "2026-12-13T04:30:00+00:00",
-      "summary": "Han held kvardagen oppe&nbsp;&nbsp;VTB framside",
-      "sources": [
-        {
-          "name": "VTB framside",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94c2RuUVZiSzJ6ZlowUG9CSm43b0FuVG5jVDFaMUo3ZFltalh1R3U4UnQ1TTNYc0NpQ1NlUUFYSW9fQW9WcFRBVGlJSVZHVGs1ZHZEVE84OXVTblB1ZkpyNHlTNndSRnBR?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOclB0YUlSVENBdTk4M0dublVMQVEySlJCMTdpSTlvVDlRS2ppeURtZDc0MGEwYW42My1YTTZ1bmZsdmE5bk5iaVNsZGtib19weXVxVlVFaW5vZWxhd01aYVRqT0otRzIyR0xtRE9JekZIOFFaSGV5NG9rSHJVMlVPTUpxUFVJamh6ZG5HYUFtQTRGd0pzZFozQ1lkNnI5T3YtVm1VcXA2amlGRW5yZmNpOW1XcVkydw?oc=5"
         }
       ],
       "matched_keywords": []
@@ -160,6 +399,19 @@
       "matched_keywords": []
     },
     {
+      "id": "3f0ea11e15fb",
+      "title": "(+) – Et detektivarbeid å finne ut hvilke legemidler en pasient faktisk bruker - Dagens Medisin",
+      "published": "2026-12-11T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Dagens Medisin",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPYjVIVzU1WXMxWlBiMkhQQzFhU3MxZnRweFd6VXBLSmNZNEFraDNiaGZYZUZiN25XNmgxNVA1X2lUYy1JR25pTnNKdklublpUNFBYdHBkYWFuLVQ4enh1bnNOUmlxbmV2Z1pKajJLcTAtWlJpTkJBbDJGVlZXRzJKeUs4eUIyVnI3NWF6NnlDZVA1Nnh2Sm1yelNzQmNaSFM2dmZxWFFwRkVaN1k4YUotc3F5M0l6clJEYjMwbzNDMjZoa3NkZ1VSMHVGVG9nalJYN2JzTER4XzQ0UQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "61e57c06c04d",
       "title": "Direktestrømming for salg av medisiner er forbudt for å beskytte pasienters helse.",
       "published": "2026-12-11T08:00:00+00:00",
@@ -168,19 +420,6 @@
         {
           "name": "Vietnam.vn",
           "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTm96blZqVnhkbmpTU0FvM1Exdno1QkpFa2JXc1dBNWZkZVRzSzhKcVBzdFJNZU91eE12ZzZVcHYySkx1WEwyUzFUWjFFWkg3RGw1Z0hXdTV6UlZBTlRXbDNnNXVhbmJQUG55ckVoLUNRTmFud2VLX0tPeHhOcFJaTUJUX0Z0X1k?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "3f0ea11e15fb",
-      "title": "(+) – Et detektivarbeid å finne ut hvilke legemidler en pasient faktisk bruker - Dagens Medisin",
-      "published": "2026-12-11T02:55:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Dagens Medisin",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPYjVIVzU1WXMxWlBiMkhQQzFhU3MxZnRweFd6VXBLSmNZNEFraDNiaGZYZUZiN25XNmgxNVA1X2lUYy1JR25pTnNKdklublpUNFBYdHBkYWFuLVQ4enh1bnNOUmlxbmV2Z1pKajJLcTAtWlJpTkJBbDJGVlZXRzJKeUs4eUIyVnI3NWF6NnlDZVA1Nnh2Sm1yelNzQmNaSFM2dmZxWFFwRkVaN1k4YUotc3F5M0l6clJEYjMwbzNDMjZoa3NkZ1VSMHVGVG9nalJYN2JzTER4XzQ0UQ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -310,25 +549,6 @@
           "type": "indication",
           "name": "stroke",
           "keyword": "slag"
-        }
-      ]
-    },
-    {
-      "id": "047f1680fbb2",
-      "title": "Kirurgi for å fjerne en 11 cm stor svulst som var godt festet til bekkenbenet, «hard som betong».",
-      "published": "2026-12-18T16:38:37+00:00",
-      "summary": "Kirurgi for å fjerne en 11 cm stor svulst som var godt festet til bekkenbenet, «hard som betong».&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPc01QeGd5aTJKNno0OVRoc0lZN3o0MXZOeE9Jd0gwOGtTcGstTWR4Zm1NZDREdFBLdy1OTGE4dlljZ1MxMGNma0NwMnd5d3FjOVpzYWFXTFNBRVEtYVFCa2o0Nnh6a01CakZ5RkFJSXJSMkJfbVI1RmRrWDB0ckNiQ0V0cjBEV1UzUFdpTkhjWEdoalFtZ3BkY3B0TQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "svulst"
         }
       ]
     },
@@ -1452,25 +1672,6 @@
           "type": "indication",
           "name": "attention deficit-hyperactivity disorder",
           "keyword": "ADHD"
-        }
-      ]
-    },
-    {
-      "id": "5ca2bc99f5e4",
-      "title": "Når bildene er klare, men tumor-DNA fortsatt er til stede",
-      "published": "2026-12-16T12:36:45+00:00",
-      "summary": "Når bildene er klare, men tumor-DNA fortsatt er til stede&nbsp;&nbsp;Securities.io",
-      "sources": [
-        {
-          "name": "Securities.io",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9RZWdHSnc0NmtNSXJkNWZzdWNDRmFjSVNMTkRMMTVhdEM5b2JtVWRmWWFzalBDMDJKbDJfdDRaS2QybFQyQmtGUlkwN1A4ZEdGdk5SU3gyOGRiTWpWci05MTZrd055Y3dWc0VuY19fbVZmeGloOVNBUA?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "tumor"
         }
       ]
     },
