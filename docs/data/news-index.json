@@ -1,27 +1,32 @@
 {
-  "generated": "2026-12-20T14:24:28.612770+00:00",
-  "count": 201,
+  "generated": "2026-12-20T19:16:24.221204+00:00",
+  "count": 202,
   "news": [
     {
-      "id": "b9cb6ab7d795",
-      "title": "USA: Eieren får hjerneslag, hunden sitter fast i bil i fem dager, hjertevarmende slutt.",
-      "published": "2026-12-20T12:28:40+00:00",
+      "id": "e99612f9231c",
+      "title": "Loppa lever med kronisk øyesykdom: – Relativt vanlig",
+      "published": "2026-12-20T11:55:27+00:00",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPenF0VGpCZTBGNzFacUpFUjFnOTVaVzZuVGdLdDVKTWdhU1NlVVoxbmp3Sk80a0VlY0Z0SjJuY0huOGdOaFdiaHcyVGduTTh6VVRmdDVjNG5iazdtWU1Ma0JyX29QRW9kMGtHS2pYemJia2U5UnRHcjVwdko4RzVJS1BNVXBhaE8zOGtzQlJHYWdIQVpSMlE?oc=5"
+          "name": "Hest.no",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZzVkV1R6S21qbVBBQm5wYVUwdnVEQ0IweWJXWXBkS2QxU1VfMDlGZ1JOdzM3UFZVVEpwWVJFeHB1Z3lCN3dBSlctMXR0Vl9MVGRWNWEtNng2bUMxX2NlVk5QeTE0SGIweDdUSElHZmx2ZU5icENISlJJeDJHcUJqaUFR?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "stroke",
-          "keyword": "hjerneslag",
+          "name": "eye disease",
+          "keyword": "Øyesykdom",
           "related_drugs": [
             {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
+              "slug": "brodalumab",
+              "name": "Brodalumab",
+              "url": "/drugs/brodalumab/"
+            },
+            {
+              "slug": "nepafenac",
+              "name": "Nepafenac",
+              "url": "/drugs/nepafenac/"
             }
           ]
         }
@@ -150,6 +155,330 @@
         {
           "name": "Vietnam.vn",
           "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUEtxU0Z2bE9rQ1dHT0h1NTNWbEdZUXBtSC05bkJKODE3TUhYejZvTzlOSWR6UWdUa0ZNU0hxT2ZCcVNqc2pHbUF1MTVEVmtzbExaay14a1YwdVdrWTZoOEhKV1Znek1kclYyZ0dMT2k4SUsxWVUyTVc4akdyQmE3MU51SlllQnFLbVJHbmZTM3RjQ21NNThmczFrdXg1U2FEUGFxTA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "hjerneslag",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a5e60edbf8e3",
+      "title": "Diabetes kan skade øynene dine lenge før du merker det - Universitetet i Oslo",
+      "published": "2026-12-18T07:32:15+00:00",
+      "sources": [
+        {
+          "name": "Universitetet i Oslo",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUE16SkFvQXBPTGtFM1hqcHUzTE9pVG03RUxjS3VUZldTdHlmWDZPVHlkVVlkdUotNnkybFgxQUoxbVZpeHF4bWUwQWxYOTlwU1BqeEFsbTJMbDVZNm1nZDd0NmFmOERNN1F4aEtHQy1sSURHRERQYzVLMzF6eWJEeGlZbmJBakM5VlFleHVqRlVLNHEzODhjdDdzQzNyUk9ISVBSNVl5SThvWGRrTkVNeFB3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "1bb29e0b2849",
+      "title": "Scoringsglede blir til støtte for ADHD Norge / Aalesund",
+      "published": "2026-12-16T17:48:44+00:00",
+      "sources": [
+        {
+          "name": "Aalesund",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAxRTZlQTJZbGhUcjJSWjlsVE1EUUZubkZNOVhNTkdEYy05eVp3eE1lUmN5d25tQU5OY1VyMlNTX0MzbG4wQ2lOVW5BYXdJZXFncGI0ZmpXbEh0MGx3X0tDU2U5WFA2TWtTcS0wVElDZmxxM2dDbDV6M1Jrd2E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f368c0b272b5",
+      "title": "Ga scoringsbonus på 96.000,- til lokal ADHD-avdeling",
+      "published": "2026-12-16T16:14:17+00:00",
+      "sources": [
+        {
+          "name": "Bypatrioten",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSDBOYzJsczk2WkZza3JPTi1QWWVNTkpTMUZtOWNXWURvQ1Eta3lZaW5HZTBVNHBIakhiSWE1Q0ZKU0d6a2FSSlEwakJhSHVIUVVDdTQ0anBkOVNOVVZJV0hYYW1IaDQwVXdhMThGcUdrc1hLLUlZbUEtVHFVci1xTFU1aTY0NHJpZFVN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fcf9665e0f59",
+      "title": "Jannes ADHD-jul: Fem grep mot kaoset",
+      "published": "2026-12-16T09:10:51+00:00",
+      "sources": [
+        {
+          "name": "VG",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMUpIN0VlV3JtTGtjN0JtWUc1aW9NenZ5STUwVVpxYXBCRVFsSlVJaTRVX0EtTTlpTEh4X0d1Qk9WWUNBYUVZSGNvMjRidU0zZEtScjR1bXNVd1Y1R0N1aWRrQkVvY0tFV1l6czhlaVRNS2dRUHdVdTZZUGlEWXpPS0tXR3pCVDVpOUpLS25Pc04?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e4da40189e41",
+      "title": "Et biestikk forårsaket anafylaktisk sjokk hos en 91 år gammel mann.",
+      "published": "2026-12-16T08:48:36+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDUlMwRHFfWm5NMVhhTXp0M2JHXzFZVVVnOURmQzhPSHl6MEdjdTY2bC1TZXBObTFQY3BYa2lUSkE0dGw2QjVRaVYwWVJZRnYwYkpmT2o3VDl5ZDZtQWh6c2QtZ1VOdlk4a1hnWFZZVC13dGF4THRpZkVpU3hIMkE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anafylaktisk sjokk",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "regadenoson",
+              "name": "Regadenoson",
+              "url": "/drugs/regadenoson/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4aa47a62b8db",
+      "title": "4 trinn til omfattende hudpleie for akne med Trioderma kosmeceutical-eksperter.",
+      "published": "2026-12-16T03:47:59+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQalRYSUdqdmI1cGFRVlBZSURwSkoydWxzdEkyc1JvbjliTEJ5QndyY1pKWHd1RmZvQWVyQ3lMMG9mTExneXRQbnlhVXk3VTlEV0tzbkVZZlZPSFRFYlhoVGpMcnFLRUlaNGdHVW5kNmN2eHktdmJYZF95MTJzdTRLVTNOM282N2E2OWpIN1F1bjZJMmZYVzRQbHItWDhsUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "acne",
+          "keyword": "Akne",
+          "related_drugs": [
+            {
+              "slug": "fulvestrant",
+              "name": "Fulvestrant",
+              "url": "/drugs/fulvestrant/"
+            },
+            {
+              "slug": "ketoconazole",
+              "name": "Ketoconazole",
+              "url": "/drugs/ketoconazole/"
+            },
+            {
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            },
+            {
+              "slug": "methionine",
+              "name": "Methionine",
+              "url": "/drugs/methionine/"
+            },
+            {
+              "slug": "risdiplam",
+              "name": "Risdiplam",
+              "url": "/drugs/risdiplam/"
+            },
+            {
+              "slug": "tocofersolan",
+              "name": "Tocofersolan",
+              "url": "/drugs/tocofersolan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fa9e280f454b",
+      "title": "Er det for lett å få en ADHD-diagnose? | UiO - Det utdanningsvitenskapelige fakultet - NTB Kommunikasjon",
+      "published": "2026-12-15T09:29:34+00:00",
+      "sources": [
+        {
+          "name": "NTB Kommunikasjon",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTlVvLTN3OUxZTUFwTnhKYXRHRUFvX1I2RDBVSjAtbnh4cTEzbW1BdWJpWUg3TDh5R2FRekpMZnkzTmoyX2x3NmRfRmRHWVYtNmZsQlJ3WWRNd0JYQ0ZjWnhZWlNoVkNkQ19kclpDRGh2dHNvVkJZNmczblhUY3NhVndWS0pNNzFSREhOTjJEOFlUUjk5dV9PMlV6RjZrTUNfUS1ROHhRMWljbVJudzdweGJoOU5paUtN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b7551a99d964",
+      "title": "Mener FHI at det plutselig er trygt for gravide å ta ADHD-medisiner?",
+      "published": "2026-12-14T15:00:00+00:00",
+      "sources": [
+        {
+          "name": "Aftenposten",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQmN5OE5ieVBFam5aejNHaUpRbnNHNUxNRktzUHdQTXAzN284cjJGcDhhTnFIeVNseTZWc2lTQ2E1OHNMc0xyYkFnZmM1UlNBdUFGYy0zXzJVZXJydnpfazBqU3pBMWkxRXI3V0lJNWZUM2k1NDRqSHdtbGZsY1ZhQndDU2xxMndkNy1xbzJoUjZsZGQ5TTV2Nm1qRm0tc0ZnNHl2NHJJeG45cmNLV0MxYmE3MENqTzRHQzVLMkR1cTJ2MGpBTDA3cGNlUXZKdER4VGFaWA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b9cb6ab7d795",
+      "title": "USA: Eieren får hjerneslag, hunden sitter fast i bil i fem dager, hjertevarmende slutt.",
+      "published": "2026-12-20T12:28:40+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPenF0VGpCZTBGNzFacUpFUjFnOTVaVzZuVGdLdDVKTWdhU1NlVVoxbmp3Sk80a0VlY0Z0SjJuY0huOGdOaFdiaHcyVGduTTh6VVRmdDVjNG5iazdtWU1Ma0JyX29QRW9kMGtHS2pYemJia2U5UnRHcjVwdko4RzVJS1BNVXBhaE8zOGtzQlJHYWdIQVpSMlE?oc=5"
         }
       ],
       "keywords": [
@@ -1922,55 +2251,6 @@
       ]
     },
     {
-      "id": "a5e60edbf8e3",
-      "title": "Diabetes kan skade øynene dine lenge før du merker det - Universitetet i Oslo",
-      "published": "2026-12-18T07:32:15+00:00",
-      "sources": [
-        {
-          "name": "Universitetet i Oslo",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUE16SkFvQXBPTGtFM1hqcHUzTE9pVG03RUxjS3VUZldTdHlmWDZPVHlkVVlkdUotNnkybFgxQUoxbVZpeHF4bWUwQWxYOTlwU1BqeEFsbTJMbDVZNm1nZDd0NmFmOERNN1F4aEtHQy1sSURHRERQYzVLMzF6eWJEeGlZbmJBakM5VlFleHVqRlVLNHEzODhjdDdzQzNyUk9ISVBSNVl5SThvWGRrTkVNeFB3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetes",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "e4da40189e41",
-      "title": "Et biestikk forårsaket anafylaktisk sjokk hos en 91 år gammel mann.",
-      "published": "2026-12-16T08:48:36+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDUlMwRHFfWm5NMVhhTXp0M2JHXzFZVVVnOURmQzhPSHl6MEdjdTY2bC1TZXBObTFQY3BYa2lUSkE0dGw2QjVRaVYwWVJZRnYwYkpmT2o3VDl5ZDZtQWh6c2QtZ1VOdlk4a1hnWFZZVC13dGF4THRpZkVpU3hIMkE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "anafylaktisk sjokk",
-          "related_drugs": [
-            {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
-            },
-            {
-              "slug": "regadenoson",
-              "name": "Regadenoson",
-              "url": "/drugs/regadenoson/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "38455892a173",
       "title": "ChatGPT oppdaget tegn på hjerneslag hos en mann gjennom noen få tekstmeldinger.",
       "published": "2026-12-15T09:09:36+00:00",
@@ -3156,256 +3436,6 @@
               "slug": "voxilaprevir",
               "name": "Voxilaprevir",
               "url": "/drugs/voxilaprevir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "1bb29e0b2849",
-      "title": "Scoringsglede blir til støtte for ADHD Norge / Aalesund",
-      "published": "2026-12-16T17:48:44+00:00",
-      "sources": [
-        {
-          "name": "Aalesund",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAxRTZlQTJZbGhUcjJSWjlsVE1EUUZubkZNOVhNTkdEYy05eVp3eE1lUmN5d25tQU5OY1VyMlNTX0MzbG4wQ2lOVW5BYXdJZXFncGI0ZmpXbEh0MGx3X0tDU2U5WFA2TWtTcS0wVElDZmxxM2dDbDV6M1Jrd2E?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "pitolisant",
-              "name": "Pitolisant",
-              "url": "/drugs/pitolisant/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "solriamfetol",
-              "name": "Solriamfetol",
-              "url": "/drugs/solriamfetol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f368c0b272b5",
-      "title": "Ga scoringsbonus på 96.000,- til lokal ADHD-avdeling",
-      "published": "2026-12-16T16:14:17+00:00",
-      "sources": [
-        {
-          "name": "Bypatrioten",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSDBOYzJsczk2WkZza3JPTi1QWWVNTkpTMUZtOWNXWURvQ1Eta3lZaW5HZTBVNHBIakhiSWE1Q0ZKU0d6a2FSSlEwakJhSHVIUVVDdTQ0anBkOVNOVVZJV0hYYW1IaDQwVXdhMThGcUdrc1hLLUlZbUEtVHFVci1xTFU1aTY0NHJpZFVN?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "pitolisant",
-              "name": "Pitolisant",
-              "url": "/drugs/pitolisant/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "solriamfetol",
-              "name": "Solriamfetol",
-              "url": "/drugs/solriamfetol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "fcf9665e0f59",
-      "title": "Jannes ADHD-jul: Fem grep mot kaoset",
-      "published": "2026-12-16T09:10:51+00:00",
-      "sources": [
-        {
-          "name": "VG",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMUpIN0VlV3JtTGtjN0JtWUc1aW9NenZ5STUwVVpxYXBCRVFsSlVJaTRVX0EtTTlpTEh4X0d1Qk9WWUNBYUVZSGNvMjRidU0zZEtScjR1bXNVd1Y1R0N1aWRrQkVvY0tFV1l6czhlaVRNS2dRUHdVdTZZUGlEWXpPS0tXR3pCVDVpOUpLS25Pc04?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "pitolisant",
-              "name": "Pitolisant",
-              "url": "/drugs/pitolisant/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "solriamfetol",
-              "name": "Solriamfetol",
-              "url": "/drugs/solriamfetol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4aa47a62b8db",
-      "title": "4 trinn til omfattende hudpleie for akne med Trioderma kosmeceutical-eksperter.",
-      "published": "2026-12-16T03:47:59+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQalRYSUdqdmI1cGFRVlBZSURwSkoydWxzdEkyc1JvbjliTEJ5QndyY1pKWHd1RmZvQWVyQ3lMMG9mTExneXRQbnlhVXk3VTlEV0tzbkVZZlZPSFRFYlhoVGpMcnFLRUlaNGdHVW5kNmN2eHktdmJYZF95MTJzdTRLVTNOM282N2E2OWpIN1F1bjZJMmZYVzRQbHItWDhsUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "acne",
-          "keyword": "Akne",
-          "related_drugs": [
-            {
-              "slug": "fulvestrant",
-              "name": "Fulvestrant",
-              "url": "/drugs/fulvestrant/"
-            },
-            {
-              "slug": "ketoconazole",
-              "name": "Ketoconazole",
-              "url": "/drugs/ketoconazole/"
-            },
-            {
-              "slug": "maraviroc",
-              "name": "Maraviroc",
-              "url": "/drugs/maraviroc/"
-            },
-            {
-              "slug": "methionine",
-              "name": "Methionine",
-              "url": "/drugs/methionine/"
-            },
-            {
-              "slug": "risdiplam",
-              "name": "Risdiplam",
-              "url": "/drugs/risdiplam/"
-            },
-            {
-              "slug": "tocofersolan",
-              "name": "Tocofersolan",
-              "url": "/drugs/tocofersolan/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "fa9e280f454b",
-      "title": "Er det for lett å få en ADHD-diagnose? | UiO - Det utdanningsvitenskapelige fakultet - NTB Kommunikasjon",
-      "published": "2026-12-15T09:29:34+00:00",
-      "sources": [
-        {
-          "name": "NTB Kommunikasjon",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTlVvLTN3OUxZTUFwTnhKYXRHRUFvX1I2RDBVSjAtbnh4cTEzbW1BdWJpWUg3TDh5R2FRekpMZnkzTmoyX2x3NmRfRmRHWVYtNmZsQlJ3WWRNd0JYQ0ZjWnhZWlNoVkNkQ19kclpDRGh2dHNvVkJZNmczblhUY3NhVndWS0pNNzFSREhOTjJEOFlUUjk5dV9PMlV6RjZrTUNfUS1ROHhRMWljbVJudzdweGJoOU5paUtN?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "pitolisant",
-              "name": "Pitolisant",
-              "url": "/drugs/pitolisant/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "solriamfetol",
-              "name": "Solriamfetol",
-              "url": "/drugs/solriamfetol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b7551a99d964",
-      "title": "Mener FHI at det plutselig er trygt for gravide å ta ADHD-medisiner?",
-      "published": "2026-12-14T15:00:00+00:00",
-      "sources": [
-        {
-          "name": "Aftenposten",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQmN5OE5ieVBFam5aejNHaUpRbnNHNUxNRktzUHdQTXAzN284cjJGcDhhTnFIeVNseTZWc2lTQ2E1OHNMc0xyYkFnZmM1UlNBdUFGYy0zXzJVZXJydnpfazBqU3pBMWkxRXI3V0lJNWZUM2k1NDRqSHdtbGZsY1ZhQndDU2xxMndkNy1xbzJoUjZsZGQ5TTV2Nm1qRm0tc0ZnNHl2NHJJeG45cmNLV0MxYmE3MENqTzRHQzVLMkR1cTJ2MGpBTDA3cGNlUXZKdER4VGFaWA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "pitolisant",
-              "name": "Pitolisant",
-              "url": "/drugs/pitolisant/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "solriamfetol",
-              "name": "Solriamfetol",
-              "url": "/drugs/solriamfetol/"
             }
           ]
         }
