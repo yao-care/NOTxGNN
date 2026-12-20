@@ -1,161 +1,187 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-19T22:56:55.024256+00:00",
-  "count": 7,
+  "fetched_at": "2026-12-20T01:49:14.527412+00:00",
+  "count": 9,
   "queries": [
-    "Familiær visceral myopati",
-    "Follikulært lymfom",
-    "Gastroduodenitt",
-    "Gastroparese",
-    "Gaucher sykdom",
-    "Gauchers sykdom",
-    "Gingival fibromatose",
-    "Glanzmanns trombasteni",
-    "Glaukom",
-    "Godartede skjelveanfall",
-    "Griscellis syndrom",
-    "HER2-positiv brystkreft",
-    "HIV-infeksjon",
-    "Hemoglobinopati",
-    "Heparinkofaktor 2-mangel",
-    "Hirayamas sykdom",
-    "Hjernestamme-infarkt",
-    "Hjernestamme­infarkt",
-    "Hjertefibrosarkom",
-    "Hodgkin lymfom",
-    "Hodgkins lymfom",
-    "Homozygot familiær hyperkolesterolemi",
-    "Humant herpesvirus 8-relatert svulst",
-    "Hurler syndrom",
-    "Hurlers syndrom",
-    "Hyperamylasemi",
-    "Hyperfosfatemi",
-    "Hypermobilitet av coccyx",
-    "Hypertrikose",
-    "Hypervitaminose",
-    "Hypoalfalipoproteinemi",
-    "Hypotrichosis simplex i hodebunnen",
-    "INAD",
-    "Intrakraniell arteriosklerose",
-    "K-vitaminmangelblødning",
-    "Kaliummangelsykdom",
-    "Kolobomatøs mikroftalmi-rhizomelisk dysplasi-syndrom",
-    "Korsakoffs syndrom",
-    "Kostmanns syndrom",
-    "Krabbe sykdom",
-    "Krabbes sykdom",
-    "Kronisk hepatitt C-virusinfeksjon",
-    "LAL-mangel",
-    "Langerhans celle histiocytose",
-    "Laubry-Pezzi syndrom",
-    "Legemiddelindusert osteoporose",
-    "Lepra",
-    "Lesch-Nyhan syndrom",
-    "Lesch-Nyhans syndrom",
-    "Leverinfarkt",
-    "Leverporfyri",
-    "Lewy body demens",
-    "Liposarkom",
-    "Luftveismisdannelse",
-    "Lungeblastom",
-    "Lyme borreliose",
-    "Lysosomal lagringssykdom med skjelettaffeksjon",
-    "MALS",
-    "MEN1",
-    "MEN2"
+    "angioødem",
+    "anstrengelsesutløst anafylaksi",
+    "antisyntetasesyndrom",
+    "arbeidsrelatert eksem",
+    "argininemi",
+    "arvelig angioødem",
+    "arvelig blodproppfare",
+    "arvelig hemokromatose",
+    "arvelig håravfall",
+    "arvelig trombocytopeni med normale blodplater",
+    "attakkvis MS",
+    "autosomal recessiv familiær Middelhavsfeber",
+    "autosomalt ikthyosesyndrom med dødelig sykdomsforløp",
+    "badeører",
+    "barnelupus",
+    "basilarismigrene",
+    "bekkenperitonitt",
+    "bekkenvaricer",
+    "beta-ketotiolase-mangel",
+    "bihulebetennelse",
+    "bilateral parasagittal parieto-oksipital polymikrogyri",
+    "binyreadenom",
+    "blodplatemangel",
+    "blodpropp i hjernen",
+    "blodpropp i venene",
+    "blodproppsykdom",
+    "blodtypeimmunisering",
+    "blodtypeuforlikelighet",
+    "blåtåsyndrom",
+    "blærebilharzia",
+    "blærekatarr",
+    "blødende åreknuter i spiserøret",
+    "blødende øsofagusvaricer",
+    "blødersykdom",
+    "borreliose",
+    "botulisme",
+    "brennende munn-syndrom",
+    "brennkopper",
+    "brysttumor luminal A eller B",
+    "bukhinnekreft",
+    "bukhulesvangerskap",
+    "bukspyttkjertelbetennelse",
+    "bukspyttkjertelsvikt",
+    "bulløs impetigo",
+    "candidainfeksjon",
+    "central core-myopati",
+    "cerebrovaskulær sykdom",
+    "cor pulmonale",
+    "cystinose",
+    "cytomegalovirus",
+    "cøkal villøst adenom",
+    "delirium tremens",
+    "demens med lewylegemer",
+    "dermatofibrosarkom",
+    "diabetesretinopati",
+    "diabetisk nyresykdom",
+    "diffus systemisk sklerose",
+    "duodenalobstruksjon",
+    "duodenalsår",
+    "dystymi"
   ],
   "failed": 0,
   "news": [
     {
-      "id": "85e98ee71ac4",
-      "title": "Kan ett legemiddel erstatte fire før brystkreftoperasjonen? - HealthTalk",
-      "published": "2026-12-16T06:43:06+00:00",
-      "summary": "Kan ett legemiddel erstatte fire før brystkreftoperasjonen?&nbsp;&nbsp;HealthTalk",
+      "id": "aca44f60048d",
+      "title": "Han held kvardagen oppe - VTB framside",
+      "published": "2026-12-13T04:30:00+00:00",
+      "summary": "Han held kvardagen oppe&nbsp;&nbsp;VTB framside",
       "sources": [
         {
-          "name": "HealthTalk",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaUlXd2tfem0ybVFRMUdnMU52UGNiRWhRQ281YzhvelQ5b05RN2hLUVV5NHpTcVJDTmlXZWFMcHU3VFpaSkFJaEoyXzRTZW1Oa1N6QXlfa0U2RVdnSVE4QU5CeUdVc0RzYm15WGpvU0QxN0dTbDhjQ21vZV9IM2FCRWItcHhucWVnelRSQmU2VGZsand4VDdYUmtsVXVBUTlEOTZucQ?oc=5"
+          "name": "VTB framside",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94c2RuUVZiSzJ6ZlowUG9CSm43b0FuVG5jVDFaMUo3ZFltalh1R3U4UnQ1TTNYc0NpQ1NlUUFYSW9fQW9WcFRBVGlJSVZHVGs1ZHZEVE84OXVTblB1ZkpyNHlTNndSRnBR?oc=5"
         }
       ],
-      "query": "HER2-positiv brystkreft"
+      "query": "attakkvis MS"
     },
     {
-      "id": "b28937d83ba4",
-      "title": "Antallet nye HIV-infeksjoner i Hai Phong har sunket. - Vietnam.vn",
-      "published": "2026-12-19T15:28:51+00:00",
-      "summary": "Antallet nye HIV-infeksjoner i Hai Phong har sunket.&nbsp;&nbsp;Vietnam.vn",
+      "id": "28422b7c9190",
+      "title": "Nyutgivelse, Julesanger | Gråt i bilen på fredag – sang inn julelåt på søndag: Nå kjemper Eva om gjev pris - Karmøynytt",
+      "published": "2026-12-16T08:14:28+00:00",
+      "summary": "Nyutgivelse, Julesanger | Gråt i bilen på fredag – sang inn julelåt på søndag: Nå kjemper Eva om gjev pris&nbsp;&nbsp;Karmøynytt",
+      "sources": [
+        {
+          "name": "Karmøynytt",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVjJHdkZ5cE0tUFJiWklSTGpKa2ZTbXpkNnJBNHZnY0lPVTY2d2Nud1NQWDFDZ2tLYm5iQ29yRlotRHI0MVhYeDVaV0JBcFNFRDVqU2dRR3AzdE4ydXFNNHIwcEVYNHhaeUhFV01wUUdQSmsydVcySEJ5Z2RVQ3VTcUFWZnVDd0Y2Z1VxT3JmUVBUZF9QbVRKQ09sQl9uUGY4SzN5VTI2aUdjYUdPVDk3WFdiNEFpaDMyekE?oc=5"
+        }
+      ],
+      "query": "bihulebetennelse"
+    },
+    {
+      "id": "dbb6193f65bb",
+      "title": "En 29 år gammel kvinne holdt nesten på å bli blind på grunn av en vanlig vane. - Vietnam.vn",
+      "published": "2026-12-16T01:28:00+00:00",
+      "summary": "En 29 år gammel kvinne holdt nesten på å bli blind på grunn av en vanlig vane.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1sSTBJdnZEUW8tZDhISndXSVFzY1pDRFV0OERLT2gzc0FPSlRvcU52UVdxbkdXazdPZFRLWmltRjBVZTBhN2pmbFdSdVdkb1hoSTF6X0lvV2VMRlV5cVdlVlJCeDV2bGVfbWY1bUUyTVV2UQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNLW1aMFJ2VkFLSUUzNnI1VVFaWHJQbnpnVWdlaVNBa3otREtiLXZjS0lqZjFXeUV1WUs0b1B3WHFSSkVrRTNSOW1pazFZbzlPcmpfSkVIOWswQWFlVVNxajlaYUk3dkdYMjZ3MnhOSVRvTjVGR0IzQnJRWW03aW1GSTVBQjUtNy1L?oc=5"
         }
       ],
-      "query": "HIV-infeksjon"
+      "query": "bihulebetennelse"
     },
     {
-      "id": "ae16e2e5d4a0",
-      "title": "Må betale flere millioner i erstatning - 730.no",
-      "published": "2026-12-17T10:29:20+00:00",
-      "summary": "Må betale flere millioner i erstatning&nbsp;&nbsp;730.no",
+      "id": "4b365c19a497",
+      "title": "Annonsørinnhold: Nå er influensavaksinen her - Aftenposten",
+      "published": "2026-12-18T19:46:04+00:00",
+      "summary": "Annonsørinnhold: Nå er influensavaksinen her&nbsp;&nbsp;Aftenposten",
       "sources": [
         {
-          "name": "730.no",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE54MnZ1eUZmLW5CTkw4eHh1S0hwOUVyajR0R2JFUmJhVngwLXZwbDBJY2xkejV1dE1mdTVwb3RWLUx5OXhxLXhJS2JNdEp5N05MV1VCMkJSNDdZY2NLX2ZTVm1NQQ?oc=5"
+          "name": "Aftenposten",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNa19lQ2wybnFVTDZmcmMtY0RrcW8zZmZJZkxBNFJOeHA3TUdwZzllb09GTVVTUVBYSktMR19SQzkwLWJidHN0ZHFPUHFGSjcwd0VmVEJ4YXBKcllFVmZaVjd1LURabVJLLXI0a0JLVkZ3UE1UMEtiUE9yTEVxd25Vb00wUnI2NGo0YURPaE53?oc=5"
         }
       ],
-      "query": "Hodgkins lymfom"
+      "query": "blødersykdom"
     },
     {
-      "id": "6ed9123c2916",
-      "title": "Khloé Kardashians selskap må betale 9 millioner dollar - VG",
-      "published": "2026-12-17T06:55:12+00:00",
-      "summary": "Khloé Kardashians selskap må betale 9 millioner dollar&nbsp;&nbsp;VG",
+      "id": "dfc99b7b0350",
+      "title": "Brennpunkt om botox - Tidsskrift for Den norske legeforening",
+      "published": "2026-12-17T15:17:59+00:00",
+      "summary": "Brennpunkt om botox&nbsp;&nbsp;Tidsskrift for Den norske legeforening",
       "sources": [
         {
-          "name": "VG",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLUxLWkpTNFFTQlZZaTdMS0pURkEtSVpncGFZSnlyVGVYWXoyZTcyeEdiQXh2VmNnemY5UkJabVpqVjI1SGxwZ2M0N1gwc01QQklfeDdLX0xqSFVubGh3c0NsM2pjT1FLb0hWdTIwaXNnZVAtYkpZelRHdnFkMnhOcTAtbVZQY3Y5bzV2aWxHd1ZhcENHeVE?oc=5"
+          "name": "Tidsskrift for Den norske legeforening",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfNTVITEtGeDExUnBzUXZBdjM5UllUcFRiT1FWMFBZdmdSUnJpbmdfREJEX0lEM0NHeHVkTGowSTlLN0VVY0h5QlJtZU1Eckd6TlBsbkJ5amNKSzFZbGhBeGY2c2xrNEZMMnBTLXZtamwyOUNXR0xvU0FoWXBmX3M?oc=5"
         }
       ],
-      "query": "Hodgkins lymfom"
+      "query": "botulisme"
     },
     {
-      "id": "b1c5500ea60f",
-      "title": "Vil gjøre cellegiftfri behandling til «en ny global standard» - HealthTalk",
-      "published": "2026-12-14T08:40:15+00:00",
-      "summary": "Vil gjøre cellegiftfri behandling til «en ny global standard»&nbsp;&nbsp;HealthTalk",
+      "id": "9b10a6b37210",
+      "title": "ANNONSØRINNHOLD:På vakt for våre beste venner - Nettavisen",
+      "published": "2026-12-14T16:43:36+00:00",
+      "summary": "ANNONSØRINNHOLD:På vakt for våre beste venner&nbsp;&nbsp;Nettavisen",
       "sources": [
         {
-          "name": "HealthTalk",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcFZZZGpmaXEwc3FxX0Y0WWppUnR5aHVnYlptZGExaWhTU2tlZVZqQjlhcmM3NDR0a0JtS3BUM3EzNlh2bGx5SmtJQ2xCZmlUQWw0VDBidWdhOVlYZDdyZW9ub1VpUV9sV3NqWTZNZXg5QlJ3YmxvQl9uTXE3dnQ0blRBZUJ3dFVJSC00UmJvd3VZNXRrNko3YU9ibVljUQ?oc=5"
+          "name": "Nettavisen",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcG9KSHRTaVlSZ1lOUmEtSW9kb1ZSZFZrMnlyaVBVRjdiRzR5MUpnNUl2UTlKT2VzRUVYZ1ZlWVZKVHRnbHNrdnNWYUU0TVNsWnRTTWRwNGozYzU3enl5bkpFN1F6QzVVTE5qZjd2cXNnbzBFM3ZzNmIxWDhLYlpSN2g3Y0NNZjZuTW1YXw?oc=5"
         }
       ],
-      "query": "Hodgkins lymfom"
+      "query": "bukspyttkjertelbetennelse"
     },
     {
-      "id": "3d38d38f8b5d",
-      "title": "(+) Anders Hegseth får kulturprisen og Vrakpant mottar kulturstipendet - Fjell-Ljom",
-      "published": "2026-12-14T08:09:00+00:00",
-      "summary": "(+) Anders Hegseth får kulturprisen og Vrakpant mottar kulturstipendet&nbsp;&nbsp;Fjell-Ljom",
+      "id": "e194421aef20",
+      "title": "Dyrlegen: – Vi får inn mange dyr når det nærmer seg jul - adressa.no",
+      "published": "2026-12-14T05:05:48+00:00",
+      "summary": "Dyrlegen: – Vi får inn mange dyr når det nærmer seg jul&nbsp;&nbsp;adressa.no",
       "sources": [
         {
-          "name": "Fjell-Ljom",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNV1RtakZoUUstWHVId2pXcWdHUmxyQU5lOUVKWTVTTTNTV2Vja2pnalp1Zi1lcW1DQUtlLTk1YWxJd3F4bkIxTlJQZ1dVVVMyU3A4anpDNWlyMTZmYkpDaE5LUGx0X0JEQ01RNTlXdUtWTUdGRE1EcW5JWFVpc09tblhkSGo5YXVTY3BvWjZJNUNJc29uVGxhTnpldXpIbmJWRnVvaFliQkVMNExYZTBleS1yX0pudS11LS1UVi1kLTdDdTQ3V1dHX3ltZEthRXFZTFIyNWNR?oc=5"
+          "name": "adressa.no",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSkhjam4yZkg4M1kxbHg5VlNGMHcyM2xEUGEzaUdwRk1IakhjQlNjUGthZ3I5Q29veXEzOGpYSFhIdW1ZeDA4TWFYR19ha2xZYVlFQUh2T1NLUk5LYzBBQTFST1BJbUk0dDd5THFnSm5vSC1YbG1oY1hUSHQzY2JEUExhZmtkQ1BVejM1a2FGMjdQd25DTGdaTw?oc=5"
         }
       ],
-      "query": "Lewy body demens"
+      "query": "bukspyttkjertelbetennelse"
     },
     {
-      "id": "52c781a15460",
-      "title": "Holtålen, Kultur | Fem tiår med dugnad i Hessdalen og Ålen: Anders fikk gjev pris - Arbeidets Rett",
-      "published": "2026-12-13T19:16:00+00:00",
-      "summary": "Holtålen, Kultur | Fem tiår med dugnad i Hessdalen og Ålen: Anders fikk gjev pris&nbsp;&nbsp;Arbeidets Rett",
+      "id": "1b6560a8b9dd",
+      "title": "Hva betyr lavt albumin? Lever-, nyre- og ødemtegn - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-16T08:00:00+00:00",
+      "summary": "Hva betyr lavt albumin? Lever-, nyre- og ødemtegn&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
       "sources": [
         {
-          "name": "Arbeidets Rett",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdFI2QXhSNV91Q0cwaWQ5OFc3OWNtSnZTc3BOTHg1M2hPNkwwUnUtNDllVWF2VzJMdTRsVkxmallBeHlOQ013WE1ob0t3MmNUUGxqc25ubklIcDhPbVpzWl9FOGFNdFVGUXl4N3drMnhaWU1wb0RpeURrcDQ5ZlJhN3FBeG9VSTN4b0ZTR0xRWkw3VEF4cXpCQ092ZS1VUQ?oc=5"
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRDhzdF9nRHNQOFJpaWxwZlFZUWw1LTc1MEo3QzZIQ1k4alNTODJ3X25GMTVudklUOWtQMURjaVJOT3JrelB2Qno3SUxjSmF3Y2NQdVBNXzUzNFhnUTZGS2dRZ0tPdGlsMmhFM0E3elYyOGYyZHh0TWMyeEJybVl1UU9YRFJrV1Bo?oc=5"
         }
       ],
-      "query": "Lewy body demens"
+      "query": "diabetisk nyresykdom"
+    },
+    {
+      "id": "5aa91bd7d54c",
+      "title": "Urobilinogen i urintest: komplett guide for urinanalyse 2026 - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-14T08:00:00+00:00",
+      "summary": "Urobilinogen i urintest: komplett guide for urinanalyse 2026&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "sources": [
+        {
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE96RW1NQWw1TFdBOEk3ck0wdHR1Y2ZDbzFMaWV4N2NUSjZwWUxtTHJ4TjVTWktJSk1TLTdXNG9maU5SN2dqRGQxQ1JqWnh6YTBHdWVTY0thSGZIWG1pbXlSRTh2dVk1anR0d1VRTTBrSWJIUQ?oc=5"
+        }
+      ],
+      "query": "diabetisk nyresykdom"
     }
   ]
 }
