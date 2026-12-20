@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nyheter om slag (stroke)"
+title: "Nyheter om hjerneslag (stroke)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om slag (stroke). 17 saker, 1 relaterte legemidler."
+description: "Helsenyheter om hjerneslag (stroke). 20 saker, 1 relaterte legemidler."
 permalink: /news/stroke/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
-# Nyheter om slag (stroke)
+# Nyheter om hjerneslag (stroke)
 
 [← Tilbake til nyhetsoversikten]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Hvilke nyheter finnes om slag (stroke)?">
-<strong>slag (stroke)</strong> har for tiden <strong>17 nyhetssaker</strong> og 1 relaterte legemidler.
+<p class="key-answer" data-question="Hvilke nyheter finnes om hjerneslag (stroke)?">
+<strong>hjerneslag (stroke)</strong> har for tiden <strong>20 nyhetssaker</strong> og 1 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">
-Denne siden samler de siste helsenyhetene om «slag» og viser separat legemidlene i NOTxGNN-databasen der de predikerte indikasjonene omfatter denne sykdommen, og dem der den opprinnelige indikasjonen nevner den.
+Denne siden samler de siste helsenyhetene om «hjerneslag» og viser separat legemidlene i NOTxGNN-databasen der de predikerte indikasjonene omfatter denne sykdommen, og dem der den opprinnelige indikasjonen nevner den.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,31 @@ Denne siden samler de siste helsenyhetene om «slag» og viser separat legemidle
 </ul>
 </div>
 
-## Relaterte nyheter (17)
+## Relaterte nyheter (20)
+
+### [USA: Eieren får hjerneslag, hunden sitter fast i bil i fem dager, hjertevarmende slutt.](https://news.google.com/rss/articles/CBMilgFBVV95cUxPenF0VGpCZTBGNzFacUpFUjFnOTVaVzZuVGdLdDVKTWdhU1NlVVoxbmp3Sk80a0VlY0Z0SjJuY0huOGdOaFdiaHcyVGduTTh6VVRmdDVjNG5iazdtWU1Ma0JyX29QRW9kMGtHS2pYemJia2U5UnRHcjVwdko4RzVJS1BNVXBhaE8zOGtzQlJHYWdIQVpSMlE?oc=5)
+
+2026-12-20
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxPenF0VGpCZTBGNzFacUpFUjFnOTVaVzZuVGdLdDVKTWdhU1NlVVoxbmp3Sk80a0VlY0Z0SjJuY0huOGdOaFdiaHcyVGduTTh6VVRmdDVjNG5iazdtWU1Ma0JyX29QRW9kMGtHS2pYemJia2U5UnRHcjVwdko4RzVJS1BNVXBhaE8zOGtzQlJHYWdIQVpSMlE?oc=5)
+
+---
+
+### [Med temperaturene som stuper, advarer leger om fem prinsipper for å beskytte kardiovaskulær helse og forhindre hjerneslag.](https://news.google.com/rss/articles/CBMipAFBVV95cUxQUEtxU0Z2bE9rQ1dHT0h1NTNWbEdZUXBtSC05bkJKODE3TUhYejZvTzlOSWR6UWdUa0ZNU0hxT2ZCcVNqc2pHbUF1MTVEVmtzbExaay14a1YwdVdrWTZoOEhKV1Znek1kclYyZ0dMT2k4SUsxWVUyTVc4akdyQmE3MU51SlllQnFLbVJHbmZTM3RjQ21NNThmczFrdXg1U2FEUGFxTA?oc=5)
+
+2026-12-20
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxQUEtxU0Z2bE9rQ1dHT0h1NTNWbEdZUXBtSC05bkJKODE3TUhYejZvTzlOSWR6UWdUa0ZNU0hxT2ZCcVNqc2pHbUF1MTVEVmtzbExaay14a1YwdVdrWTZoOEhKV1Znek1kclYyZ0dMT2k4SUsxWVUyTVc4akdyQmE3MU51SlllQnFLbVJHbmZTM3RjQ21NNThmczFrdXg1U2FEUGFxTA?oc=5)
+
+---
+
+### [Sliter med hukommelsen etter hjerneslag - TV 2](https://news.google.com/rss/articles/CBMiigFBVV95cUxPOTJBMG9HNGluaEtHVkhZbmlHQTRIS3Byd2tSSUtIbko3a2J2ejBWUTJrQ0pwc0VOZ0hSVWRBYWFsa2h4el9pODRLVGpFZFdVbnZ2UzZwaEZXR3VVMVhxdGlieEF4MHZZVG84ek9yVjR4OWt6Zjd2UV9VblNQV0d5WDdFRlZYVHFTS0E?oc=5)
+
+2026-12-19
+
+Kilde: [TV 2](https://news.google.com/rss/articles/CBMiigFBVV95cUxPOTJBMG9HNGluaEtHVkhZbmlHQTRIS3Byd2tSSUtIbko3a2J2ejBWUTJrQ0pwc0VOZ0hSVWRBYWFsa2h4el9pODRLVGpFZFdVbnZ2UzZwaEZXR3VVMVhxdGlieEF4MHZZVG84ek9yVjR4OWt6Zjd2UV9VblNQV0d5WDdFRlZYVHFTS0E?oc=5)
+
+---
 
 ### [VM#7: Norsk taktikk, merkelig pynt og slag](https://news.google.com/rss/articles/CBMihgFBVV95cUxNd1djVHlkY3pyaElZNU54S3N0VWFKNkNLRGxjMnZXN0V6UTZDdWJOS3VKVzBEc0g1SFBoc1lFOVJFSjJSR2lXS0ZTbFVyTkFURi1OaWhQT3FjNkNZOU55WFNCNUZHMExpSDNwT0VNWW5ZVmIyWWlvbU96TWphcFJ0OGpzMU9fdw?oc=5)
 

@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Vandetanib?">
-<strong>Vandetanib</strong> har for tiden <strong>30 nyhetssaker</strong> og 10 predikerte indikasjoner.
+<strong>Vandetanib</strong> har for tiden <strong>31 nyhetssaker</strong> og 10 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Vandetanib med de sist
 <p><a href="{{ '/drugs/vandetanib/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (30)
+## Relaterte nyheter (31)
+
+### [Å forstå målrettede legemidler riktig | HTV vinner mot kreft](https://news.google.com/rss/articles/CBMijAFBVV95cUxOa0JyYk1hQ2xRT0RWLWx2Njc2RE95QTVQckJwcC1QSHhBQ3ZzbW82QWQ2aVIzcHdwLVJVZk1jV1RFbDdJZzE4eVdGSGZZTVpLRzJmOXBxQnBpSTZoNmQ5OUk4ZFlBNVRtRkZCd1M0ZjE2bDNMTHkyWERjY19qRGVCU2xGOFczTDFueVZuZw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «nyrecellekarsinom (renal cell carcinoma (disease))» (L3)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxOa0JyYk1hQ2xRT0RWLWx2Njc2RE95QTVQckJwcC1QSHhBQ3ZzbW82QWQ2aVIzcHdwLVJVZk1jV1RFbDdJZzE4eVdGSGZZTVpLRzJmOXBxQnBpSTZoNmQ5OUk4ZFlBNVRtRkZCd1M0ZjE2bDNMTHkyWERjY19qRGVCU2xGOFczTDFueVZuZw?oc=5)
+
+---
 
 ### [Kirurgi for å fjerne en 11 cm stor svulst som var godt festet til bekkenbenet, «hard som betong».](https://news.google.com/rss/articles/CBMimwFBVV95cUxPc01QeGd5aTJKNno0OVRoc0lZN3o0MXZOeE9Jd0gwOGtTcGstTWR4Zm1NZDREdFBLdy1OTGE4dlljZ1MxMGNma0NwMnd5d3FjOVpzYWFXTFNBRVEtYVFCa2o0Nnh6a01CakZ5RkFJSXJSMkJfbVI1RmRrWDB0ckNiQ0V0cjBEV1UzUFdpTkhjWEdoalFtZ3BkY3B0TQ?oc=5)
 

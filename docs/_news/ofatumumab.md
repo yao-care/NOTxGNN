@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Ofatumumab?">
-<strong>Ofatumumab</strong> har for tiden <strong>37 nyhetssaker</strong> og 4 predikerte indikasjoner.
+<strong>Ofatumumab</strong> har for tiden <strong>38 nyhetssaker</strong> og 4 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Ofatumumab med de sist
 <p><a href="{{ '/drugs/ofatumumab/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (37)
+## Relaterte nyheter (38)
+
+### [Å forstå målrettede legemidler riktig | HTV vinner mot kreft](https://news.google.com/rss/articles/CBMijAFBVV95cUxOa0JyYk1hQ2xRT0RWLWx2Njc2RE95QTVQckJwcC1QSHhBQ3ZzbW82QWQ2aVIzcHdwLVJVZk1jV1RFbDdJZzE4eVdGSGZZTVpLRzJmOXBxQnBpSTZoNmQ5OUk4ZFlBNVRtRkZCd1M0ZjE2bDNMTHkyWERjY19qRGVCU2xGOFczTDFueVZuZw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxOa0JyYk1hQ2xRT0RWLWx2Njc2RE95QTVQckJwcC1QSHhBQ3ZzbW82QWQ2aVIzcHdwLVJVZk1jV1RFbDdJZzE4eVdGSGZZTVpLRzJmOXBxQnBpSTZoNmQ5OUk4ZFlBNVRtRkZCd1M0ZjE2bDNMTHkyWERjY19qRGVCU2xGOFczTDFueVZuZw?oc=5)
+
+---
 
 ### [Thanh Tri kommune: Spredning av idrettsopplæringsbevegelsen fra alle familier og boligområder.](https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ3BKRFhGRzZ2aDJydUVQOEdGenpOMFdyeklCeEp6SWdNZkVpNlVfMUZfMU9BTnl1a3J6ZnM3bFdRZ3ZqLXdOX3Itb3p5cFdDODhwQzVLSzVFVWt4MDJUcENJaXhnYVR6bm1lUDM5RjZuSldoUnVtcjBtV1c5U09mQVZ4OUlhVzNVb3FrY2tKcjVvZDltcTV6OEJqZWREbkphbHQySzNB?oc=5)
 

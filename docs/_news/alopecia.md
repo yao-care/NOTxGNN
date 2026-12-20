@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om hårtap (alopecia)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om hårtap (alopecia). 4 saker, 3 relaterte legemidler."
+description: "Helsenyheter om hårtap (alopecia). 5 saker, 3 relaterte legemidler."
 permalink: /news/alopecia/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Nyheter om hårtap (alopecia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om hårtap (alopecia)?">
-<strong>hårtap (alopecia)</strong> har for tiden <strong>4 nyhetssaker</strong> og 3 relaterte legemidler.
+<strong>hårtap (alopecia)</strong> har for tiden <strong>5 nyhetssaker</strong> og 3 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ Denne siden samler de siste helsenyhetene om «hårtap» og viser separat legemi
 </ul>
 </div>
 
-## Relaterte nyheter (4)
+## Relaterte nyheter (5)
+
+### [Christian har gjort et snedig triks for å «fjerne» vikene, men klarer Ingeborg Heldal å se hva det er? Se hele episode 3 av Hårtap nå!](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPZHdaYXN6LTJEcFZoV21qREpmT3VFVnVEbmotcS1FeXdiVGZlNWFVNWttM2ZLRmwtTHJOcFdKMXV4ZFg5N0tTSlJYSkktM3A1SHg5WEZpQ19ZNFNqYjl1TzZQTkpCX3ltQXhISDh4Y2FMMGJUWFl3ZnU2OEZWUE9hNlZYVmkzLVJ2ZjR0NFR3cUJmUnlEV2hmWkZQN0hPTTJTVF8yZlZibnVwdjBidDFEeXJLNHA4VG1ORFJZVEItUXVNX0pEa0FwTnZLMnVWcWp5emJfVVJXbDF3U2FqTDhFSzlRTFNpbGFpd0ZXVnhjM0trMDJDdkxkakxOZUpXdw?oc=5)
+
+2026-12-19
+
+Kilde: [Dagbladet](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPZHdaYXN6LTJEcFZoV21qREpmT3VFVnVEbmotcS1FeXdiVGZlNWFVNWttM2ZLRmwtTHJOcFdKMXV4ZFg5N0tTSlJYSkktM3A1SHg5WEZpQ19ZNFNqYjl1TzZQTkpCX3ltQXhISDh4Y2FMMGJUWFl3ZnU2OEZWUE9hNlZYVmkzLVJ2ZjR0NFR3cUJmUnlEV2hmWkZQN0hPTTJTVF8yZlZibnVwdjBidDFEeXJLNHA4VG1ORFJZVEItUXVNX0pEa0FwTnZLMnVWcWp5emJfVVJXbDF3U2FqTDhFSzlRTFNpbGFpd0ZXVnhjM0trMDJDdkxkakxOZUpXdw?oc=5)
+
+---
 
 ### [Annonsørinnhold: Søvn, søtsug eller hårtap? 7 kosttilskudd fra Norwegian Lab](https://news.google.com/rss/articles/CBMimAFBVV95cUxOMVZkSDBmNlRYNDg2SkdXcjBUSmlRWjVYYzFndTZ2dGc4bnJGX0Uwd1NMT2hzLVBGUUkwWWFsWVBzWDFkS1IycHFiMmlNckNlN1dSbEFQWTk1c0pOZ0ZxNGVXX3d5ZnFUTlF6aW5YNTZGMlFyanQ2end3dUtfMndVcVNtOERoZ3ppQmdhUWJGcGo4SmJYanJ3TQ?oc=5)
 

@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Elbasvir. 10 predikerte indikasjoner."
 permalink: /news/elbasvir/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Nyheter om Elbasvir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Elbasvir?">
-<strong>Elbasvir</strong> har for tiden <strong>5 nyhetssaker</strong> og 10 predikerte indikasjoner.
+<strong>Elbasvir</strong> har for tiden <strong>6 nyhetssaker</strong> og 10 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Elbasvir med de siste 
 <p><a href="{{ '/drugs/elbasvir/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (5)
+## Relaterte nyheter (6)
 
 ### [Mange trenger levertransplantasjoner fordi de undervurderer risikoen for hepatitt B.](https://news.google.com/rss/articles/CBMihAFBVV95cUxQb09JSlpWRFRROTl6WUQzNUpITWxILUNIMzNUa2FncGhteHNmNzZMblhsTmkxakMza2xrQlBfODFzRVVuYUdyRUdCYVJFck5QUDdLb01YcjZ4aklGNDBaQ3l2RW9rYkRnUC1Ra2k1RURRdlUweGpsVHNwRHZ5ZFVMTHpmZ2M?oc=5)
 
@@ -51,6 +51,16 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Elbasvir med de siste 
 <span class="news-basis">Sammenheng: “hepatitt B” → predikert indikasjon «hepatitt B-virusinfeksjon (hepatitis B virus infection)» (L5)</span>
 
 Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxQb09JSlpWRFRROTl6WUQzNUpITWxILUNIMzNUa2FncGhteHNmNzZMblhsTmkxakMza2xrQlBfODFzRVVuYUdyRUdCYVJFck5QUDdLb01YcjZ4aklGNDBaQ3l2RW9rYkRnUC1Ra2k1RURRdlUweGpsVHNwRHZ5ZFVMTHpmZ2M?oc=5)
+
+---
+
+### [Å bringe håndtering og behandling av hepatitt B og C til primærhelsetjenestenivå: Fra pilotprosjekter til oppskalering.](https://news.google.com/rss/articles/CBMirgFBVV95cUxPZWQ4YlB2eW1ZYVNGUWZXYkFlanpvN1B1ZEctZGxyeGp4alBsRkx0X3RnVGJLQ2h0Snh2QWExaW4xTzBDTjJEelZvdll1bG8xa2kyVk5jYzVEajl0Qy1ENy1zcGtDOHJSWVc4VFhDbzZjME1BRVJreVhJd2M4WHJIejVicjRwcmM4RmlPQWVTeWFCRHZvbkVUdjZad1c3RERDaFdUT2VvS3MzM1l2UXc?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hepatitt B</span>
+
+<span class="news-basis">Sammenheng: “hepatitt B” → predikert indikasjon «hepatitt B-virusinfeksjon (hepatitis B virus infection)» (L5)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxPZWQ4YlB2eW1ZYVNGUWZXYkFlanpvN1B1ZEctZGxyeGp4alBsRkx0X3RnVGJLQ2h0Snh2QWExaW4xTzBDTjJEelZvdll1bG8xa2kyVk5jYzVEajl0Qy1ENy1zcGtDOHJSWVc4VFhDbzZjME1BRVJreVhJd2M4WHJIejVicjRwcmM4RmlPQWVTeWFCRHZvbkVUdjZad1c3RERDaFdUT2VvS3MzM1l2UXc?oc=5)
 
 ---
 

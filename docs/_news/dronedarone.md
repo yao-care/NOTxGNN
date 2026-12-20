@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Dronedarone. 9 predikerte indikasjoner."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-20
 ---
 
 # Nyheter om Dronedarone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Dronedarone?">
-<strong>Dronedarone</strong> har for tiden <strong>17 nyhetssaker</strong> og 9 predikerte indikasjoner.
+<strong>Dronedarone</strong> har for tiden <strong>20 nyhetssaker</strong> og 9 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,37 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Dronedarone med de sis
 <p><a href="{{ '/drugs/dronedarone/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (17)
+## Relaterte nyheter (20)
+
+### [USA: Eieren får hjerneslag, hunden sitter fast i bil i fem dager, hjertevarmende slutt.](https://news.google.com/rss/articles/CBMilgFBVV95cUxPenF0VGpCZTBGNzFacUpFUjFnOTVaVzZuVGdLdDVKTWdhU1NlVVoxbmp3Sk80a0VlY0Z0SjJuY0huOGdOaFdiaHcyVGduTTh6VVRmdDVjNG5iazdtWU1Ma0JyX29QRW9kMGtHS2pYemJia2U5UnRHcjVwdko4RzVJS1BNVXBhaE8zOGtzQlJHYWdIQVpSMlE?oc=5)
+
+2026-12-20 <span class="news-indication-tag">hjerneslag</span>
+
+<span class="news-basis">Sammenheng: “hjerneslag” → predikert indikasjon «hjerneslag (stroke disorder)» (L4)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxPenF0VGpCZTBGNzFacUpFUjFnOTVaVzZuVGdLdDVKTWdhU1NlVVoxbmp3Sk80a0VlY0Z0SjJuY0huOGdOaFdiaHcyVGduTTh6VVRmdDVjNG5iazdtWU1Ma0JyX29QRW9kMGtHS2pYemJia2U5UnRHcjVwdko4RzVJS1BNVXBhaE8zOGtzQlJHYWdIQVpSMlE?oc=5)
+
+---
+
+### [Med temperaturene som stuper, advarer leger om fem prinsipper for å beskytte kardiovaskulær helse og forhindre hjerneslag.](https://news.google.com/rss/articles/CBMipAFBVV95cUxQUEtxU0Z2bE9rQ1dHT0h1NTNWbEdZUXBtSC05bkJKODE3TUhYejZvTzlOSWR6UWdUa0ZNU0hxT2ZCcVNqc2pHbUF1MTVEVmtzbExaay14a1YwdVdrWTZoOEhKV1Znek1kclYyZ0dMT2k4SUsxWVUyTVc4akdyQmE3MU51SlllQnFLbVJHbmZTM3RjQ21NNThmczFrdXg1U2FEUGFxTA?oc=5)
+
+2026-12-20 <span class="news-indication-tag">hjerneslag</span>
+
+<span class="news-basis">Sammenheng: “hjerneslag” → predikert indikasjon «hjerneslag (stroke disorder)» (L4)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxQUEtxU0Z2bE9rQ1dHT0h1NTNWbEdZUXBtSC05bkJKODE3TUhYejZvTzlOSWR6UWdUa0ZNU0hxT2ZCcVNqc2pHbUF1MTVEVmtzbExaay14a1YwdVdrWTZoOEhKV1Znek1kclYyZ0dMT2k4SUsxWVUyTVc4akdyQmE3MU51SlllQnFLbVJHbmZTM3RjQ21NNThmczFrdXg1U2FEUGFxTA?oc=5)
+
+---
+
+### [Sliter med hukommelsen etter hjerneslag - TV 2](https://news.google.com/rss/articles/CBMiigFBVV95cUxPOTJBMG9HNGluaEtHVkhZbmlHQTRIS3Byd2tSSUtIbko3a2J2ejBWUTJrQ0pwc0VOZ0hSVWRBYWFsa2h4el9pODRLVGpFZFdVbnZ2UzZwaEZXR3VVMVhxdGlieEF4MHZZVG84ek9yVjR4OWt6Zjd2UV9VblNQV0d5WDdFRlZYVHFTS0E?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hjerneslag</span>
+
+<span class="news-basis">Sammenheng: “hjerneslag” → predikert indikasjon «hjerneslag (stroke disorder)» (L4)</span>
+
+Kilde: [TV 2](https://news.google.com/rss/articles/CBMiigFBVV95cUxPOTJBMG9HNGluaEtHVkhZbmlHQTRIS3Byd2tSSUtIbko3a2J2ejBWUTJrQ0pwc0VOZ0hSVWRBYWFsa2h4el9pODRLVGpFZFdVbnZ2UzZwaEZXR3VVMVhxdGlieEF4MHZZVG84ek9yVjR4OWt6Zjd2UV9VblNQV0d5WDdFRlZYVHFTS0E?oc=5)
+
+---
 
 ### [VM#7: Norsk taktikk, merkelig pynt og slag](https://news.google.com/rss/articles/CBMihgFBVV95cUxNd1djVHlkY3pyaElZNU54S3N0VWFKNkNLRGxjMnZXN0V6UTZDdWJOS3VKVzBEc0g1SFBoc1lFOVJFSjJSR2lXS0ZTbFVyTkFURi1OaWhQT3FjNkNZOU55WFNCNUZHMExpSDNwT0VNWW5ZVmIyWWlvbU96TWphcFJ0OGpzMU9fdw?oc=5)
 
