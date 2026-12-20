@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Brodalumab. 10 predikerte indikasjoner."
 permalink: /news/brodalumab/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-14
 ---
 
 # Nyheter om Brodalumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-03
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Brodalumab?">
-<strong>Brodalumab</strong> har for tiden <strong>1 nyhetssaker</strong> og 10 predikerte indikasjoner.
+<strong>Brodalumab</strong> har for tiden <strong>2 nyhetssaker</strong> og 10 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Brodalumab med de sist
 <p><a href="{{ '/drugs/brodalumab/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (1)
+## Relaterte nyheter (2)
+
+### [Marit (51) lever med arvelig øyesykdom: – Avlysning skaper uro](https://news.google.com/rss/articles/CBMixwFBVV95cUxPaFVPQU5GMzEyYTg3MVYzWXUzTWRwTG1DTXVIMDFmeWNFTDlkZ0hKSUl4bEhhUzgxZHRrSUo3X2FLeVRZRHVkcTg4VVJsY01sdHlZNjluTzVTdlYyMTRTejRkSTZVUWIxU0NjX0lsdGVJUUNPQVExN1oyVHd6d292Q0lubnUyRXlxRklidlMtaERadVZMNjhSYUNHQnVPWHFERnFHM3h5ZmFmaXhHZ1lUckRCQ3RmSWl1M0lJc3hrRnJPZE8tNU5R?oc=5)
+
+2026-12-08 <span class="news-indication-tag">Øyesykdom</span>
+
+<span class="news-basis">Sammenheng: “Øyesykdom” → predikert indikasjon «Øyesykdom (eye disease)» (L5)</span>
+
+Kilde: [Bergensavisen](https://news.google.com/rss/articles/CBMixwFBVV95cUxPaFVPQU5GMzEyYTg3MVYzWXUzTWRwTG1DTXVIMDFmeWNFTDlkZ0hKSUl4bEhhUzgxZHRrSUo3X2FLeVRZRHVkcTg4VVJsY01sdHlZNjluTzVTdlYyMTRTejRkSTZVUWIxU0NjX0lsdGVJUUNPQVExN1oyVHd6d292Q0lubnUyRXlxRklidlMtaERadVZMNjhSYUNHQnVPWHFERnFHM3h5ZmFmaXhHZ1lUckRCQ3RmSWl1M0lJc3hrRnJPZE8tNU5R?oc=5)
+
+---
 
 ### [Mange tror de er i overgangsalderen eller har vitaminmangel, men nevrobiologen ser ofte en helt annen årsak](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPai12ZjAyYUFnZGxhb0ZIRHIxdmxPUlB1SXl4SDd2TDM3SU5XUWpwVmNLUkJpMUdMTGNUNlgxMWJUYXJzSHVsbFpCckpabEZXZlhaQUhYVms1V2ZqSldmSHdELWdOVEwzeDEzOHJlaWh2XzlHakhPMm40RllIZlRuZ002WnRzT0p0bDVQTFRBSDBMY0Vzb3pVdFpadXYxbTctc09GOU15UGxWcHdNMFVQTG9HMFgzencxT3p3QjlhdmMxMlByVjA1d1U5aEtmSENYNFhWenFn?oc=5)
 

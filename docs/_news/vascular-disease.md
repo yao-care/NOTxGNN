@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nyheter om karsykdommer (vascular disease)"
+title: "Nyheter om karsykdom (vascular disease)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om karsykdommer (vascular disease). 5 saker, 4 relaterte legemidler."
+description: "Helsenyheter om karsykdom (vascular disease). 6 saker, 4 relaterte legemidler."
 permalink: /news/vascular-disease/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-19
 ---
 
-# Nyheter om karsykdommer (vascular disease)
+# Nyheter om karsykdom (vascular disease)
 
 [← Tilbake til nyhetsoversikten]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Hvilke nyheter finnes om karsykdommer (vascular disease)?">
-<strong>karsykdommer (vascular disease)</strong> har for tiden <strong>5 nyhetssaker</strong> og 4 relaterte legemidler.
+<p class="key-answer" data-question="Hvilke nyheter finnes om karsykdom (vascular disease)?">
+<strong>karsykdom (vascular disease)</strong> har for tiden <strong>6 nyhetssaker</strong> og 4 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">
-Denne siden samler de siste helsenyhetene om «karsykdommer» og viser separat legemidlene i NOTxGNN-databasen der de predikerte indikasjonene omfatter denne sykdommen, og dem der den opprinnelige indikasjonen nevner den.
+Denne siden samler de siste helsenyhetene om «karsykdom» og viser separat legemidlene i NOTxGNN-databasen der de predikerte indikasjonene omfatter denne sykdommen, og dem der den opprinnelige indikasjonen nevner den.
 </div>
 
 <div class="related-drugs-card">
@@ -40,7 +40,15 @@ Denne siden samler de siste helsenyhetene om «karsykdommer» og viser separat l
 </ul>
 </div>
 
-## Relaterte nyheter (5)
+## Relaterte nyheter (6)
+
+### [Kan skiftarbeid påvirke risikoen for hjerte- og karsykdom?](https://news.google.com/rss/articles/CBMiugFBVV95cUxPNmJvNnp1WE9laktzY2ZqOUs0SENwaXVCMUlfRHZjcllZUjhJRlNWbWpraTZHN3ZKMmtxZlBHWl9YUFFoWW5RWnBLN3drN1JxREtZcWN3LXBjWllISVM3Q0lmLV9KZ29TVUMwUm5MX1MzREJxSUw2M01CTUFLckxzbm9nNWhFZjJRT1lVRUZZNjhUVmhYZ3ppWERvUll5ak5QemdxeXZ2THZ4cldMZGxoV0w2Qm9JSDMwUGc?oc=5)
+
+2026-12-18
+
+Kilde: [Forskning.no](https://news.google.com/rss/articles/CBMiugFBVV95cUxPNmJvNnp1WE9laktzY2ZqOUs0SENwaXVCMUlfRHZjcllZUjhJRlNWbWpraTZHN3ZKMmtxZlBHWl9YUFFoWW5RWnBLN3drN1JxREtZcWN3LXBjWllISVM3Q0lmLV9KZ29TVUMwUm5MX1MzREJxSUw2M01CTUFLckxzbm9nNWhFZjJRT1lVRUZZNjhUVmhYZ3ppWERvUll5ak5QemdxeXZ2THZ4cldMZGxoV0w2Qm9JSDMwUGc?oc=5)
+
+---
 
 ### [Ninh Thuan General Hospital arrangerte et vitenskapelig seminar om hjerte- og karsykdommer, nyresykdommer og metabolske sykdommer.](https://news.google.com/rss/articles/CBMitwFBVV95cUxNT0JKZnczYlRxZ0VtUXJQb25lNHc0emR1UTlSeUZxM2c5TGNaM2s5UXZBbVJMbGpmdEVfRUhCNlExdDhaRDFQOE41UWI1VDZodE9zdGtieENOb3hPUjlrQ0h3bGVNNFZLWHRjN1lBbEw0WWVvM0hwVHA5bTkyTWNVclQ0bDVBWnZWdnlFSjlsV0FBam1BdFhlb0pGa1Z2Y0dyX2gxdmp4ZUxqZm1wcnVfcDROMkJwWjA?oc=5)
 

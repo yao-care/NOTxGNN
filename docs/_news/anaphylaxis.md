@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nyheter om Anafylaksi (anaphylaxis)"
+title: "Nyheter om anafylaktisk sjokk (anaphylaxis)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om Anafylaksi (anaphylaxis). 1 saker, 3 relaterte legemidler."
+description: "Helsenyheter om anafylaktisk sjokk (anaphylaxis). 3 saker, 3 relaterte legemidler."
 permalink: /news/anaphylaxis/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-17
 ---
 
-# Nyheter om Anafylaksi (anaphylaxis)
+# Nyheter om anafylaktisk sjokk (anaphylaxis)
 
 [← Tilbake til nyhetsoversikten]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Hvilke nyheter finnes om Anafylaksi (anaphylaxis)?">
-<strong>Anafylaksi (anaphylaxis)</strong> har for tiden <strong>1 nyhetssaker</strong> og 3 relaterte legemidler.
+<p class="key-answer" data-question="Hvilke nyheter finnes om anafylaktisk sjokk (anaphylaxis)?">
+<strong>anafylaktisk sjokk (anaphylaxis)</strong> har for tiden <strong>3 nyhetssaker</strong> og 3 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">
-Denne siden samler de siste helsenyhetene om «Anafylaksi» og viser separat legemidlene i NOTxGNN-databasen der de predikerte indikasjonene omfatter denne sykdommen, og dem der den opprinnelige indikasjonen nevner den.
+Denne siden samler de siste helsenyhetene om «anafylaktisk sjokk» og viser separat legemidlene i NOTxGNN-databasen der de predikerte indikasjonene omfatter denne sykdommen, og dem der den opprinnelige indikasjonen nevner den.
 </div>
 
 <div class="related-drugs-card">
@@ -39,7 +39,23 @@ Denne siden samler de siste helsenyhetene om «Anafylaksi» og viser separat leg
 </ul>
 </div>
 
-## Relaterte nyheter (1)
+## Relaterte nyheter (3)
+
+### [Et biestikk forårsaket anafylaktisk sjokk hos en 91 år gammel mann.](https://news.google.com/rss/articles/CBMif0FVX3lxTFBDUlMwRHFfWm5NMVhhTXp0M2JHXzFZVVVnOURmQzhPSHl6MEdjdTY2bC1TZXBObTFQY3BYa2lUSkE0dGw2QjVRaVYwWVJZRnYwYkpmT2o3VDl5ZDZtQWh6c2QtZ1VOdlk4a1hnWFZZVC13dGF4THRpZkVpU3hIMkE?oc=5)
+
+2026-12-16
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTFBDUlMwRHFfWm5NMVhhTXp0M2JHXzFZVVVnOURmQzhPSHl6MEdjdTY2bC1TZXBObTFQY3BYa2lUSkE0dGw2QjVRaVYwWVJZRnYwYkpmT2o3VDl5ZDZtQWh6c2QtZ1VOdlk4a1hnWFZZVC13dGF4THRpZkVpU3hIMkE?oc=5)
+
+---
+
+### [Eldre mann får alvorlig anafylaktisk sjokk etter å ha blitt stukket av en bie.](https://news.google.com/rss/articles/CBMid0FVX3lxTFBKc1A1RDgtaVd3bWVUeVVwbkJsbFV2c05KNlFKd3lrODlibHdUeXVPLXE2VGxhZ0NqU3N5cER6MkxaZU1vQXBsU0FEZXQtT2RKek1aM3FrUXBrUjMxNWIyUTJKR2Uzd3p2XzhtVGFhdUNvNVJzMngw?oc=5)
+
+2026-12-15
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTFBKc1A1RDgtaVd3bWVUeVVwbkJsbFV2c05KNlFKd3lrODlibHdUeXVPLXE2VGxhZ0NqU3N5cER6MkxaZU1vQXBsU0FEZXQtT2RKek1aM3FrUXBrUjMxNWIyUTJKR2Uzd3p2XzhtVGFhdUNvNVJzMngw?oc=5)
+
+---
 
 ### [Ny plakat: Når skal man sette adrenalin ved anafylaksi?](https://news.google.com/rss/articles/CBMigAFBVV95cUxPNHhCajVGSTdBWHhZdzZQdDhrNDk5NzgxMVUtZjdudHVqMnhlRW0tWlJReTIzejhIbXlPOVMtNlNfd1d5RTQxQUI4UEFUWTBfNl9uWEpCYm5PT0liZ1ozaHVVMlJ4RWNsZE9UM1A1OTV6X2U1dWZqU21HNkZGbjRtdA?oc=5)
 

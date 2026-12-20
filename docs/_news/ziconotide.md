@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Ziconotide. 9 predikerte indikasjoner."
 permalink: /news/ziconotide/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-18
 ---
 
 # Nyheter om Ziconotide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Ziconotide?">
-<strong>Ziconotide</strong> har for tiden <strong>3 nyhetssaker</strong> og 9 predikerte indikasjoner.
+<strong>Ziconotide</strong> har for tiden <strong>6 nyhetssaker</strong> og 9 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,37 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Ziconotide med de sist
 <p><a href="{{ '/drugs/ziconotide/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (3)
+## Relaterte nyheter (6)
+
+### [Spørsmål om migrene: Svar fra Martin Mykland](https://news.google.com/rss/articles/CBMimgFBVV95cUxNR1h1dl9PbXNuZmljNGJRVnRqVWR0NUJSUzg2RzF4TnlHWWhWYzMxVW1OVS00d0lZRkdXdVI1ZEVHZTU3bUVMTHhtdE5XOTY4ZmVOUzlIanczcndCVy01VVBDU2VlSUVsakFuaF93TG9aZWp3ZVdmd3FhZmFnOWctNVNpRWF4aFVYUkdzWHhhSmx5U2doMGJicENR?oc=5)
+
+2026-12-16 <span class="news-indication-tag">migrene</span>
+
+<span class="news-basis">Sammenheng: “migrene” → predikert indikasjon «migrene (migraine disorder)» (L4)</span>
+
+Kilde: [NHI.no](https://news.google.com/rss/articles/CBMimgFBVV95cUxNR1h1dl9PbXNuZmljNGJRVnRqVWR0NUJSUzg2RzF4TnlHWWhWYzMxVW1OVS00d0lZRkdXdVI1ZEVHZTU3bUVMTHhtdE5XOTY4ZmVOUzlIanczcndCVy01VVBDU2VlSUVsakFuaF93TG9aZWp3ZVdmd3FhZmFnOWctNVNpRWF4aFVYUkdzWHhhSmx5U2doMGJicENR?oc=5)
+
+---
+
+### [Mental Helse Fjordane, Sosial møteplass | Julebord for alle: – Eg avlyste migrene i dag](https://news.google.com/rss/articles/CBMigwFBVV95cUxPN0tOWnBBYUdEUzQteENXSy0tYzJFdG9DOW1nbjY1dG5GVm5ZbUo0UzlCSUM3WmsyT29Pci1zZlFvU2d3OVo4dmxmOWZOUlZHekVRZEFjY1FLWDVJWXRuNnpHdjVHQXVJcFFmTGtvYUJSa05kQTZqNnZEdkR3MzN2dFYyVQ?oc=5)
+
+2026-12-13 <span class="news-indication-tag">migrene</span>
+
+<span class="news-basis">Sammenheng: “migrene” → predikert indikasjon «migrene (migraine disorder)» (L4)</span>
+
+Kilde: [Firda](https://news.google.com/rss/articles/CBMigwFBVV95cUxPN0tOWnBBYUdEUzQteENXSy0tYzJFdG9DOW1nbjY1dG5GVm5ZbUo0UzlCSUM3WmsyT29Pci1zZlFvU2d3OVo4dmxmOWZOUlZHekVRZEFjY1FLWDVJWXRuNnpHdjVHQXVJcFFmTGtvYUJSa05kQTZqNnZEdkR3MzN2dFYyVQ?oc=5)
+
+---
+
+### [Nytt håp for kvinner med menstruell migrene](https://news.google.com/rss/articles/CBMixAFBVV95cUxQV2VtV3IxY0E1bFhoa0toYTV2c2NWU0hTYkNpM1pXMHo3blNRMXgzcGlseEIwaWh0VkN5Z0RubHVvcElQeUREUXRwMldMWUh1TjVncDBsYTRlUXl2b2R0UFFjRHNJcXZFNloyR2U0RlotanZBVVp1TmZtazlNLWprMFFidGtfbW54S3NoVnNOTGtkMFBFdjB5dzRlcmF5SGt5R2gycUJiQjdRMWFxRkRBck5QUzBVYjdkVC0zbjVVX0FyZ2Y5?oc=5)
+
+2026-12-11 <span class="news-indication-tag">migrene</span>
+
+<span class="news-basis">Sammenheng: “migrene” → predikert indikasjon «migrene (migraine disorder)» (L4)</span>
+
+Kilde: [HealthTalk](https://news.google.com/rss/articles/CBMixAFBVV95cUxQV2VtV3IxY0E1bFhoa0toYTV2c2NWU0hTYkNpM1pXMHo3blNRMXgzcGlseEIwaWh0VkN5Z0RubHVvcElQeUREUXRwMldMWUh1TjVncDBsYTRlUXl2b2R0UFFjRHNJcXZFNloyR2U0RlotanZBVVp1TmZtazlNLWprMFFidGtfbW54S3NoVnNOTGtkMFBFdjB5dzRlcmF5SGt5R2gycUJiQjdRMWFxRkRBck5QUzBVYjdkVC0zbjVVX0FyZ2Y5?oc=5)
+
+---
 
 ### [Migrene: Færre dårlige dager og mindre smerter med ny app](https://news.google.com/rss/articles/CBMijgFBVV95cUxNUkVEakNkbVhkZFpYMF9FTHpHemJlNFBYTFlCMWoxeDVvOE1sSXVZU2RjZGFFV0RMdlc0S1hmRktmQ0dCOFJISExkWk9oajJmLTktZGxnUWxrbUFCeV9qM3pFNXFvVlp2b0Mxdlp2aDQ4ZUR5SG9ZOHNPOHUzcTYwTElpaEdhYkhVdzZUc01n?oc=5)
 

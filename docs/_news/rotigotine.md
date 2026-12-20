@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Rotigotine. 10 predikerte indikasjoner."
 permalink: /news/rotigotine/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-18
 ---
 
 # Nyheter om Rotigotine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Rotigotine?">
-<strong>Rotigotine</strong> har for tiden <strong>12 nyhetssaker</strong> og 10 predikerte indikasjoner.
+<strong>Rotigotine</strong> har for tiden <strong>21 nyhetssaker</strong> og 10 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -42,11 +42,101 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Rotigotine med de sist
 <p><a href="{{ '/drugs/rotigotine/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (12)
+## Relaterte nyheter (21)
+
+### [Scoringsglede blir til støtte for ADHD Norge / Aalesund](https://news.google.com/rss/articles/CBMifEFVX3lxTFAxRTZlQTJZbGhUcjJSWjlsVE1EUUZubkZNOVhNTkdEYy05eVp3eE1lUmN5d25tQU5OY1VyMlNTX0MzbG4wQ2lOVW5BYXdJZXFncGI0ZmpXbEh0MGx3X0tDU2U5WFA2TWtTcS0wVElDZmxxM2dDbDV6M1Jrd2E?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Sammenheng: “ADHD” → predikert indikasjon «ADHD (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Kilde: [Aalesund](https://news.google.com/rss/articles/CBMifEFVX3lxTFAxRTZlQTJZbGhUcjJSWjlsVE1EUUZubkZNOVhNTkdEYy05eVp3eE1lUmN5d25tQU5OY1VyMlNTX0MzbG4wQ2lOVW5BYXdJZXFncGI0ZmpXbEh0MGx3X0tDU2U5WFA2TWtTcS0wVElDZmxxM2dDbDV6M1Jrd2E?oc=5)
+
+---
+
+### [Ga scoringsbonus på 96.000,- til lokal ADHD-avdeling](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSDBOYzJsczk2WkZza3JPTi1QWWVNTkpTMUZtOWNXWURvQ1Eta3lZaW5HZTBVNHBIakhiSWE1Q0ZKU0d6a2FSSlEwakJhSHVIUVVDdTQ0anBkOVNOVVZJV0hYYW1IaDQwVXdhMThGcUdrc1hLLUlZbUEtVHFVci1xTFU1aTY0NHJpZFVN?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Sammenheng: “ADHD” → predikert indikasjon «ADHD (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Kilde: [Bypatrioten](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSDBOYzJsczk2WkZza3JPTi1QWWVNTkpTMUZtOWNXWURvQ1Eta3lZaW5HZTBVNHBIakhiSWE1Q0ZKU0d6a2FSSlEwakJhSHVIUVVDdTQ0anBkOVNOVVZJV0hYYW1IaDQwVXdhMThGcUdrc1hLLUlZbUEtVHFVci1xTFU1aTY0NHJpZFVN?oc=5)
+
+---
+
+### [Jannes ADHD-jul: Fem grep mot kaoset](https://news.google.com/rss/articles/CBMikAFBVV95cUxQMUpIN0VlV3JtTGtjN0JtWUc1aW9NenZ5STUwVVpxYXBCRVFsSlVJaTRVX0EtTTlpTEh4X0d1Qk9WWUNBYUVZSGNvMjRidU0zZEtScjR1bXNVd1Y1R0N1aWRrQkVvY0tFV1l6czhlaVRNS2dRUHdVdTZZUGlEWXpPS0tXR3pCVDVpOUpLS25Pc04?oc=5)
+
+2026-12-16 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Sammenheng: “ADHD” → predikert indikasjon «ADHD (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Kilde: [VG](https://news.google.com/rss/articles/CBMikAFBVV95cUxQMUpIN0VlV3JtTGtjN0JtWUc1aW9NenZ5STUwVVpxYXBCRVFsSlVJaTRVX0EtTTlpTEh4X0d1Qk9WWUNBYUVZSGNvMjRidU0zZEtScjR1bXNVd1Y1R0N1aWRrQkVvY0tFV1l6czhlaVRNS2dRUHdVdTZZUGlEWXpPS0tXR3pCVDVpOUpLS25Pc04?oc=5)
+
+---
+
+### [Er det for lett å få en ADHD-diagnose? | UiO - Det utdanningsvitenskapelige fakultet - NTB Kommunikasjon](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTlVvLTN3OUxZTUFwTnhKYXRHRUFvX1I2RDBVSjAtbnh4cTEzbW1BdWJpWUg3TDh5R2FRekpMZnkzTmoyX2x3NmRfRmRHWVYtNmZsQlJ3WWRNd0JYQ0ZjWnhZWlNoVkNkQ19kclpDRGh2dHNvVkJZNmczblhUY3NhVndWS0pNNzFSREhOTjJEOFlUUjk5dV9PMlV6RjZrTUNfUS1ROHhRMWljbVJudzdweGJoOU5paUtN?oc=5)
+
+2026-12-15 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Sammenheng: “ADHD” → predikert indikasjon «ADHD (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Kilde: [NTB Kommunikasjon](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTlVvLTN3OUxZTUFwTnhKYXRHRUFvX1I2RDBVSjAtbnh4cTEzbW1BdWJpWUg3TDh5R2FRekpMZnkzTmoyX2x3NmRfRmRHWVYtNmZsQlJ3WWRNd0JYQ0ZjWnhZWlNoVkNkQ19kclpDRGh2dHNvVkJZNmczblhUY3NhVndWS0pNNzFSREhOTjJEOFlUUjk5dV9PMlV6RjZrTUNfUS1ROHhRMWljbVJudzdweGJoOU5paUtN?oc=5)
+
+---
+
+### [Mener FHI at det plutselig er trygt for gravide å ta ADHD-medisiner?](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQmN5OE5ieVBFam5aejNHaUpRbnNHNUxNRktzUHdQTXAzN284cjJGcDhhTnFIeVNseTZWc2lTQ2E1OHNMc0xyYkFnZmM1UlNBdUFGYy0zXzJVZXJydnpfazBqU3pBMWkxRXI3V0lJNWZUM2k1NDRqSHdtbGZsY1ZhQndDU2xxMndkNy1xbzJoUjZsZGQ5TTV2Nm1qRm0tc0ZnNHl2NHJJeG45cmNLV0MxYmE3MENqTzRHQzVLMkR1cTJ2MGpBTDA3cGNlUXZKdER4VGFaWA?oc=5)
+
+2026-12-14 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Sammenheng: “ADHD” → predikert indikasjon «ADHD (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Kilde: [Aftenposten](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQmN5OE5ieVBFam5aejNHaUpRbnNHNUxNRktzUHdQTXAzN284cjJGcDhhTnFIeVNseTZWc2lTQ2E1OHNMc0xyYkFnZmM1UlNBdUFGYy0zXzJVZXJydnpfazBqU3pBMWkxRXI3V0lJNWZUM2k1NDRqSHdtbGZsY1ZhQndDU2xxMndkNy1xbzJoUjZsZGQ5TTV2Nm1qRm0tc0ZnNHl2NHJJeG45cmNLV0MxYmE3MENqTzRHQzVLMkR1cTJ2MGpBTDA3cGNlUXZKdER4VGFaWA?oc=5)
+
+---
+
+### [Medisinering for ADHD](https://news.google.com/rss/articles/CBMic0FVX3lxTE9Ya1otMjNxU04zZVVGampqeExRcGJjdmtHaEFfYXUzV05wRXdTaU5ZVzN1NjRVeGFvUFk0bFJ6dGN6ZUtjejgzZlByXzlSV2NaUHhCNWl0QW41Nl9XRUI0N0lBcDRTRjFTUkhKb2p4UGdwTlU?oc=5)
+
+2026-12-13 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Sammenheng: “ADHD” → predikert indikasjon «ADHD (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Kilde: [altaposten.no](https://news.google.com/rss/articles/CBMic0FVX3lxTE9Ya1otMjNxU04zZVVGampqeExRcGJjdmtHaEFfYXUzV05wRXdTaU5ZVzN1NjRVeGFvUFk0bFJ6dGN6ZUtjejgzZlByXzlSV2NaUHhCNWl0QW41Nl9XRUI0N0lBcDRTRjFTUkhKb2p4UGdwTlU?oc=5)
+
+---
+
+### [Tre ganger så mange får ADHD-diagnose i Brønnøysund som i Sandnessjøen - Helgelands Blad](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLUFseWI1Y3A2WkdUcmRLNERJcnVYMjNpZ3pLMnRlYm9uVzltZkRYXzhjS2JNMlFZdFBjVFFsXzlqNGc0TW41eUpUa0NuU2M1eFlENkpLb3dXZFk0X0I1MGp5dEl4Z2JUR0I4WDlaRG9QRXdNR0hoYW5Bd3plclNXT1dHakROWVR6NkwtZ2N2VjFHd2ZOdGU2di1fQVJ6QVJ5b211bVM2OU0?oc=5)
+
+2026-12-11 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Sammenheng: “ADHD” → predikert indikasjon «ADHD (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Kilde: [Helgelands Blad](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQLUFseWI1Y3A2WkdUcmRLNERJcnVYMjNpZ3pLMnRlYm9uVzltZkRYXzhjS2JNMlFZdFBjVFFsXzlqNGc0TW41eUpUa0NuU2M1eFlENkpLb3dXZFk0X0I1MGp5dEl4Z2JUR0I4WDlaRG9QRXdNR0hoYW5Bd3plclNXT1dHakROWVR6NkwtZ2N2VjFHd2ZOdGU2di1fQVJ6QVJ5b211bVM2OU0?oc=5) · [banett.no](https://news.google.com/rss/articles/CBMitAFBVV95cUxPYXVERVZrUE5iclkzQTdORUlfV1lzQzhndjg0cUgxS09vMU5uVE0tdG9sdFNGZUhUSXNGVGV2T3hleGtFdEVaWWh3Zm9rbkhnUTJUYmxyNzRQa1g3ZFowNktHZTJvd3V1dS1wZTdCVTh0Ymk4ZkRDZW1MVzhmdXJPYlllYVZjU2dlb1RSU0tKcDNSMUJQVGpOeElMeUpvZWN2cDE3SEtBclRLandCUFd3QzVWSEs?oc=5)
+
+---
+
+### [Hvordan inkludere medarbeidere med ADHD og andre nevrodivergente på arbeidsplassen - Dagens Perspektiv](https://news.google.com/rss/articles/CBMiygFBVV95cUxOOXdmQ3FkdW5vcFQ3V01CaVB4dDRZbUtWWmNhMjhaeGVIdXE1ZG5CU0ZuMFlDRlpoMmd5STRiN3I0eXRkZkt1a3BUSVU4X0o2MWNyOFNJYlFaXzV0QmhRd25pdDdYQUxMTFFXME5faHdmZ3NRVnNILU8xbXFVUGFZd0VBOHRYUzVGUS1rWVlkSlhhVk5OdWJuQnBiN0lSMDJNQk0tYWtZZFFkR045UWpuQ3E0Nm9tNHNmT3dBM0pxcjZmLVRyakNVWGxB?oc=5)
+
+2026-12-10 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Sammenheng: “ADHD” → predikert indikasjon «ADHD (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Kilde: [Dagens Perspektiv](https://news.google.com/rss/articles/CBMiygFBVV95cUxOOXdmQ3FkdW5vcFQ3V01CaVB4dDRZbUtWWmNhMjhaeGVIdXE1ZG5CU0ZuMFlDRlpoMmd5STRiN3I0eXRkZkt1a3BUSVU4X0o2MWNyOFNJYlFaXzV0QmhRd25pdDdYQUxMTFFXME5faHdmZ3NRVnNILU8xbXFVUGFZd0VBOHRYUzVGUS1rWVlkSlhhVk5OdWJuQnBiN0lSMDJNQk0tYWtZZFFkR045UWpuQ3E0Nm9tNHNmT3dBM0pxcjZmLVRyakNVWGxB?oc=5)
+
+---
+
+### [(+) Vi har oversett en hel gruppe med ADHD og autisme](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRlM2bUIwNGFDYlRHT2YyemJUOEg4MWdwV2VWU3lmYmRvZnZkUW9YVHVGMFRYRVlmN2M0VDZvMEhDa0RtejlvN3V0QWpRWlB3ZWp3bjY3Q2N1Q0VXNW1XdExobUNDb3lma0p1dUFoVkdWTXRnWVNQclA3Y3VNWTZPQzA4b1J3QUxNOHhGRlM5cWNiQ3BsSXZQOEIyUk1hQ0pscGRaY21aa1lBZXBwaklmLUdiVlB3NjlYV2tITkxtTXota1BqWm5sXw?oc=5)
+
+2026-12-09 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Sammenheng: “ADHD” → predikert indikasjon «ADHD (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Kilde: [Psykologisk.no](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRlM2bUIwNGFDYlRHT2YyemJUOEg4MWdwV2VWU3lmYmRvZnZkUW9YVHVGMFRYRVlmN2M0VDZvMEhDa0RtejlvN3V0QWpRWlB3ZWp3bjY3Q2N1Q0VXNW1XdExobUNDb3lma0p1dUFoVkdWTXRnWVNQclA3Y3VNWTZPQzA4b1J3QUxNOHhGRlM5cWNiQ3BsSXZQOEIyUk1hQ0pscGRaY21aa1lBZXBwaklmLUdiVlB3NjlYV2tITkxtTXota1BqWm5sXw?oc=5)
+
+---
 
 ### [Ny stor studie om ADHD-medisiner: – Jeg skulle ønske at jeg visste](https://news.google.com/rss/articles/CBMilgFBVV95cUxPS3pUeXR0MXpMVWhyMW1BRTdhRzFQaWgydWN3UDFWX2pWLW80OWdPN01WeGhNYkJ4OXlvOHFUMWJTU3Naa19Walh5MWlKTUN4bExpU2pxaFBVWTdGY1Q5ZlBPaVJmRlF3cGEwVm8zUUZsblZSS2lFc2JIVXNNOFZNX2lZa25DVDhxa0tNMkV6R1NUOFljT3c?oc=5)
 
-2026-12-07 <span class="news-indication-tag">ADHD</span>
+2026-12-08 <span class="news-indication-tag">ADHD</span>
 
 <span class="news-basis">Sammenheng: “ADHD” → predikert indikasjon «ADHD (attention deficit-hyperactivity disorder)» (L5)</span>
 

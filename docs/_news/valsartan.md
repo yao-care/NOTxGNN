@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Valsartan. 6 predikerte indikasjoner."
 permalink: /news/valsartan/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-19
 ---
 
 # Nyheter om Valsartan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Valsartan?">
-<strong>Valsartan</strong> har for tiden <strong>6 nyhetssaker</strong> og 6 predikerte indikasjoner.
+<strong>Valsartan</strong> har for tiden <strong>7 nyhetssaker</strong> og 6 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Valsartan med de siste
 <p><a href="{{ '/drugs/valsartan/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (6)
+## Relaterte nyheter (7)
+
+### [Kan skiftarbeid påvirke risikoen for hjerte- og karsykdom?](https://news.google.com/rss/articles/CBMiugFBVV95cUxPNmJvNnp1WE9laktzY2ZqOUs0SENwaXVCMUlfRHZjcllZUjhJRlNWbWpraTZHN3ZKMmtxZlBHWl9YUFFoWW5RWnBLN3drN1JxREtZcWN3LXBjWllISVM3Q0lmLV9KZ29TVUMwUm5MX1MzREJxSUw2M01CTUFLckxzbm9nNWhFZjJRT1lVRUZZNjhUVmhYZ3ppWERvUll5ak5QemdxeXZ2THZ4cldMZGxoV0w2Qm9JSDMwUGc?oc=5)
+
+2026-12-18 <span class="news-indication-tag">hjerte- og karsykdom</span> <span class="news-indication-tag">karsykdom</span>
+
+<span class="news-basis">Sammenheng: “hjerte- og karsykdom” → predikert indikasjon «chronic pulmonary heart disease» (L4)</span>
+
+Kilde: [Forskning.no](https://news.google.com/rss/articles/CBMiugFBVV95cUxPNmJvNnp1WE9laktzY2ZqOUs0SENwaXVCMUlfRHZjcllZUjhJRlNWbWpraTZHN3ZKMmtxZlBHWl9YUFFoWW5RWnBLN3drN1JxREtZcWN3LXBjWllISVM3Q0lmLV9KZ29TVUMwUm5MX1MzREJxSUw2M01CTUFLckxzbm9nNWhFZjJRT1lVRUZZNjhUVmhYZ3ppWERvUll5ak5QemdxeXZ2THZ4cldMZGxoV0w2Qm9JSDMwUGc?oc=5)
+
+---
 
 ### [For en med hjertesvikt og lungesykdom kan et busstopp for lite bety mye - Drammens Tidende](https://news.google.com/rss/articles/CBMipgFBVV95cUxPaDdvMm40UGFuUnVWbC1YNWlCeGVfZ0F2RWo1eXplS0hiQ0dmekpHbTF3eW5mQ1g5V2FsWEJ3WjV2WU1qX25PSG1vb2c5cTc4Ri02Z1pqTTNTRlRXcGRpbEgwemp1SXhPRGpPZmgtbEtZUnQ0Qm1EVmE0UVRhX0hVNjAyUEZVVDZyam95X3pwMVlJTURRSEpzeHg5RkVCUWd3cUd0c3R3?oc=5)
 

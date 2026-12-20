@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Vandetanib. 10 predikerte indikasjoner."
 permalink: /news/vandetanib/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-20
 ---
 
 # Nyheter om Vandetanib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Vandetanib?">
-<strong>Vandetanib</strong> har for tiden <strong>20 nyhetssaker</strong> og 10 predikerte indikasjoner.
+<strong>Vandetanib</strong> har for tiden <strong>30 nyhetssaker</strong> og 10 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,7 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Vandetanib med de sist
 <li>renal pelvis carcinoma</li>
 <li>clear cell renal carcinoma</li>
 <li>childhood kidney cell carcinoma</li>
-<li>renal carcinoma</li>
+<li class="indication-matched">renal carcinoma<span class="indication-tag">📰 nyrekreft</span></li>
 <li>angiolipoma</li>
 <li>familial spontaneous pneumothorax</li>
 </ul></li>
@@ -42,7 +42,107 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Vandetanib med de sist
 <p><a href="{{ '/drugs/vandetanib/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (20)
+## Relaterte nyheter (30)
+
+### [Kirurgi for å fjerne en 11 cm stor svulst som var godt festet til bekkenbenet, «hard som betong».](https://news.google.com/rss/articles/CBMimwFBVV95cUxPc01QeGd5aTJKNno0OVRoc0lZN3o0MXZOeE9Jd0gwOGtTcGstTWR4Zm1NZDREdFBLdy1OTGE4dlljZ1MxMGNma0NwMnd5d3FjOVpzYWFXTFNBRVEtYVFCa2o0Nnh6a01CakZ5RkFJSXJSMkJfbVI1RmRrWDB0ckNiQ0V0cjBEV1UzUFdpTkhjWEdoalFtZ3BkY3B0TQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">svulst</span>
+
+<span class="news-basis">Sammenheng: “svulst” → predikert indikasjon «nyrecellekarsinom (renal cell carcinoma (disease))» (L3)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxPc01QeGd5aTJKNno0OVRoc0lZN3o0MXZOeE9Jd0gwOGtTcGstTWR4Zm1NZDREdFBLdy1OTGE4dlljZ1MxMGNma0NwMnd5d3FjOVpzYWFXTFNBRVEtYVFCa2o0Nnh6a01CakZ5RkFJSXJSMkJfbVI1RmRrWDB0ckNiQ0V0cjBEV1UzUFdpTkhjWEdoalFtZ3BkY3B0TQ?oc=5)
+
+---
+
+### [Med en mage like stor som om hun var ni måneder gravid, oppdaget kvinnen en svulst på 6 kg.](https://news.google.com/rss/articles/CBMikwFBVV95cUxOUEhoalhnQXNGaGdIYWNVZFF4bjloLUd1TjRSNW1YQ2xqUC1DbS13dEFGemlwSzhSS2RJSDJGWF9May14RDFLRVJtM2NLZXBrbXRCQTZkSngxcTdLWmFHb0pVTnYzTXowTE1JNERCUlVjUTlVUDZzYzRFVkEwU1FKdGFxcUItbDRXWGtqbTdZWUU4QlU?oc=5)
+
+2026-12-18 <span class="news-indication-tag">svulst</span>
+
+<span class="news-basis">Sammenheng: “svulst” → predikert indikasjon «nyrecellekarsinom (renal cell carcinoma (disease))» (L3)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOUEhoalhnQXNGaGdIYWNVZFF4bjloLUd1TjRSNW1YQ2xqUC1DbS13dEFGemlwSzhSS2RJSDJGWF9May14RDFLRVJtM2NLZXBrbXRCQTZkSngxcTdLWmFHb0pVTnYzTXowTE1JNERCUlVjUTlVUDZzYzRFVkEwU1FKdGFxcUItbDRXWGtqbTdZWUU4QlU?oc=5)
+
+---
+
+### [Sjefen for onkologi ved Bach Mai sykehus skisserer gruppene av mennesker som trenger screening for leverkreft.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYmt5N1k5ak4wakpnbTFfejk2XzVtX29GeVJGQTlVUzZDbU1qRVhYSUVqTHRwYjBLcG9KNkhGa3I4MmZoYkozYjR1ZmJpMUJLTGUwS0VqTlYzNzMxbGdibjFqVzQwM2NlRkdHYzZhc1duWW9aeGtYa1FVdkE3OWlkX0N3dlE4RjJNOFFoZllKWVdtNGJqbkVOc1ZxaWZSSnZJNGZkT3BMUG1UNTQ?oc=5)
+
+2026-12-18 <span class="news-indication-tag">onkologi</span>
+
+<span class="news-basis">Sammenheng: “onkologi” → predikert indikasjon «nyrecellekarsinom (renal cell carcinoma (disease))» (L3)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYmt5N1k5ak4wakpnbTFfejk2XzVtX29GeVJGQTlVUzZDbU1qRVhYSUVqTHRwYjBLcG9KNkhGa3I4MmZoYkozYjR1ZmJpMUJLTGUwS0VqTlYzNzMxbGdibjFqVzQwM2NlRkdHYzZhc1duWW9aeGtYa1FVdkE3OWlkX0N3dlE4RjJNOFFoZllKWVdtNGJqbkVOc1ZxaWZSSnZJNGZkT3BMUG1UNTQ?oc=5)
+
+---
+
+### [Case45 henter inn 7,4 millioner dollar i såkornfinansiering for å utvide nullskuddsbasert KI innen onkologi](https://news.google.com/rss/articles/CBMihwFBVV95cUxOaC1wd2RGSzJhUkctY0g3TVFneHk1dzNHOC1vYUJCR18xc3cySzlWYUVfcnVCVHlqTlFRVHJOaWdXZnpSQ3dPcW1QLTdlYzZYQU9MUmswYnQ2bEdvaUZuWURQLU1XZmlPZm40TC04QTZEbkkyaXJybUxMRTBVYjdRUDhYNkZDbU0?oc=5)
+
+2026-12-17 <span class="news-indication-tag">onkologi</span>
+
+<span class="news-basis">Sammenheng: “onkologi” → predikert indikasjon «nyrecellekarsinom (renal cell carcinoma (disease))» (L3)</span>
+
+Kilde: [Unite.AI](https://news.google.com/rss/articles/CBMihwFBVV95cUxOaC1wd2RGSzJhUkctY0g3TVFneHk1dzNHOC1vYUJCR18xc3cySzlWYUVfcnVCVHlqTlFRVHJOaWdXZnpSQ3dPcW1QLTdlYzZYQU9MUmswYnQ2bEdvaUZuWURQLU1XZmlPZm40TC04QTZEbkkyaXJybUxMRTBVYjdRUDhYNkZDbU0?oc=5)
+
+---
+
+### [En 20 år gammel mann oppdager en sjelden ondartet svulst etter flere dager med brystsmerter.](https://news.google.com/rss/articles/CBMingFBVV95cUxOQTBVNGZvOHA2WUR5TDhVV2JHUmllcTcwSUgzeklEQXdkTGhCckdOY25nRnlpelN0ZkxORUxmNzY1TW51UUdTLTZXdGhHNmJFXzY5WlNIcmZzMjdzVGJuTHBVeDNWY1pJVWMzMGdwc19zQ3FqT29hSXZVcUlZNVRHRUtfalpnU0VLZWVxaGphYVJ0WWVwR2t6SjAxSkx0QQ?oc=5)
+
+2026-12-17 <span class="news-indication-tag">svulst</span>
+
+<span class="news-basis">Sammenheng: “svulst” → predikert indikasjon «nyrecellekarsinom (renal cell carcinoma (disease))» (L3)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxOQTBVNGZvOHA2WUR5TDhVV2JHUmllcTcwSUgzeklEQXdkTGhCckdOY25nRnlpelN0ZkxORUxmNzY1TW51UUdTLTZXdGhHNmJFXzY5WlNIcmZzMjdzVGJuTHBVeDNWY1pJVWMzMGdwc19zQ3FqT29hSXZVcUlZNVRHRUtfalpnU0VLZWVxaGphYVJ0WWVwR2t6SjAxSkx0QQ?oc=5)
+
+---
+
+### [Når bildene er klare, men tumor-DNA fortsatt er til stede](https://news.google.com/rss/articles/CBMieEFVX3lxTE9RZWdHSnc0NmtNSXJkNWZzdWNDRmFjSVNMTkRMMTVhdEM5b2JtVWRmWWFzalBDMDJKbDJfdDRaS2QybFQyQmtGUlkwN1A4ZEdGdk5SU3gyOGRiTWpWci05MTZrd055Y3dWc0VuY19fbVZmeGloOVNBUA?oc=5)
+
+2026-12-16 <span class="news-indication-tag">tumor</span>
+
+<span class="news-basis">Sammenheng: “tumor” → predikert indikasjon «nyrecellekarsinom (renal cell carcinoma (disease))» (L3)</span>
+
+Kilde: [Securities.io](https://news.google.com/rss/articles/CBMieEFVX3lxTE9RZWdHSnc0NmtNSXJkNWZzdWNDRmFjSVNMTkRMMTVhdEM5b2JtVWRmWWFzalBDMDJKbDJfdDRaS2QybFQyQmtGUlkwN1A4ZEdGdk5SU3gyOGRiTWpWci05MTZrd055Y3dWc0VuY19fbVZmeGloOVNBUA?oc=5)
+
+---
+
+### [En nesten 10 cm stor svulst sprakk i magen til en 6 måneder gammel gutt.](https://news.google.com/rss/articles/CBMigwFBVV95cUxQTVlIQThKU3JMX3ZQa1ZJZ2gzeGZRVVMzaGtielM5eVg2TUc0ZllQbW0zSlpNTUktMExreTlpY2FzMWVySXU2TTBkV1VYdDIxV2lNNWhkcWlZLUlxTWxHRnBudEFIX0kyUi0tN0VkenZMM3VNa2dHaTRRYnppZ284bjRoWQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">svulst</span>
+
+<span class="news-basis">Sammenheng: “svulst” → predikert indikasjon «nyrecellekarsinom (renal cell carcinoma (disease))» (L3)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxQTVlIQThKU3JMX3ZQa1ZJZ2gzeGZRVVMzaGtielM5eVg2TUc0ZllQbW0zSlpNTUktMExreTlpY2FzMWVySXU2TTBkV1VYdDIxV2lNNWhkcWlZLUlxTWxHRnBudEFIX0kyUi0tN0VkenZMM3VNa2dHaTRRYnppZ284bjRoWQ?oc=5)
+
+---
+
+### [Ny teknologi kan avsløre nyrekreft før symptomene kommer: – Lovende - ABC Nyheter](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVUdpZmxJMkVYWEVsdzVYSXoxSmR0Y0U2amRaR0tndlkzUXJsbGZCYUlMWndpb3A4Q3F0eWt6U2pKX3l3My1Zd2NhVW9sM2VqTTJIN213d1I2QUZSTjVKWVFwX0Y5Mm5lQUx6MTNheUpLV0p1V1QxTXVlRHU0c3lyajE2V2thTFBjcGIzTThtUFpHaDhfa2gzbUQ3X183Zjd4YkI2SENwZzdjQQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">nyrekreft</span>
+
+<span class="news-basis">Sammenheng: “nyrekreft” → predikert indikasjon «renal carcinoma» (L5)</span>
+
+Kilde: [ABC Nyheter](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVUdpZmxJMkVYWEVsdzVYSXoxSmR0Y0U2amRaR0tndlkzUXJsbGZCYUlMWndpb3A4Q3F0eWt6U2pKX3l3My1Zd2NhVW9sM2VqTTJIN213d1I2QUZSTjVKWVFwX0Y5Mm5lQUx6MTNheUpLV0p1V1QxTXVlRHU0c3lyajE2V2thTFBjcGIzTThtUFpHaDhfa2gzbUQ3X183Zjd4YkI2SENwZzdjQQ?oc=5)
+
+---
+
+### [Daglige vaner kan bidra til å redusere risikoen for kreft.](https://news.google.com/rss/articles/CBMijwFBVV95cUxNSFFsTTQ3RExLN29zN0JMeTRZdDA1enZ0a2Y4WXhrZGVaQVJ3QVBSYTNfblh3bjAzWVdfTjRleUpUWnpURGNvdDVWekFKNDltN2szMHIyUDRESjdhSHV2LWV4aC01ZFI1Y2s5TE11clhHTjRaN1RQSkhmdzhiRGNQMERHX0VRRkNwc3BkVHotUQ?oc=5)
+
+2026-12-16 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «nyrecellekarsinom (renal cell carcinoma (disease))» (L3)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxNSFFsTTQ3RExLN29zN0JMeTRZdDA1enZ0a2Y4WXhrZGVaQVJ3QVBSYTNfblh3bjAzWVdfTjRleUpUWnpURGNvdDVWekFKNDltN2szMHIyUDRESjdhSHV2LWV4aC01ZFI1Y2s5TE11clhHTjRaN1RQSkhmdzhiRGNQMERHX0VRRkNwc3BkVHotUQ?oc=5)
+
+---
+
+### [Forskning: Nytt AI-verktøy hjelper med å oppdage nyrekreft gjennom CT-skanning.](https://news.google.com/rss/articles/CBMingFBVV95cUxQZDVMY0NnVzRUTkdmeGdwT1VDTjZQeDB5cm9lZ1JDcWNfQ0N2aHk3SzdLb2JJaG5NWEZLbTNVLTVrNU5NSmVpM3FySlc1SGtIc09hQi1mbkhWdnBWRUJhcVAzQkhSOWhVUmVidWQ2MlRsUy1Gb0QwZXRoLUx0MFRTcG1DcFprMldpb3VrZ1hQdVkzRVZiZ2VLNWY1bXRpdw?oc=5)
+
+2026-12-14 <span class="news-indication-tag">nyrekreft</span>
+
+<span class="news-basis">Sammenheng: “nyrekreft” → predikert indikasjon «renal carcinoma» (L5)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQZDVMY0NnVzRUTkdmeGdwT1VDTjZQeDB5cm9lZ1JDcWNfQ0N2aHk3SzdLb2JJaG5NWEZLbTNVLTVrNU5NSmVpM3FySlc1SGtIc09hQi1mbkhWdnBWRUJhcVAzQkhSOWhVUmVidWQ2MlRsUy1Gb0QwZXRoLUx0MFRTcG1DcFprMldpb3VrZ1hQdVkzRVZiZ2VLNWY1bXRpdw?oc=5)
+
+---
 
 ### [Operert for kreft](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ILXZHU1pyWU55aTlLYU95Z0QxNlNYNTJtalgwd0ZOd3lZUWFmVVo4RXdrT0xKZVNtRlRPaVZoRzQ3NURTX1NsNmY0VTBTUHNDb0w1MjNDNVVkTlBJc0owTFFJSm5LR25x?oc=5)
 

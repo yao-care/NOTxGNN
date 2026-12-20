@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 346
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-15
 monitor_inn: "RANIBIZUMAB"
 predicted_indications: ["immature cataract", "mature cataract", "diabetes mellitus type 2 associated cataract", "tetanic cataract", "craniostenosis cataract", "nuclear senile cataract", "cortical cataract", "senile cataract", "hemorrhagic disease of newborn"]
 description: "Ranibizumab: predikert ny indikasjon Immature cataract (evidensnivå L5). Opprinnelig indikasjon: Wet Macular Degeneration"
@@ -52,8 +52,8 @@ Dette støttes av **19 publikasjoner** (blant annet RCT-baserte analyser fra RID
 | Predikert ny indikasjon | Immature cataract |
 | TxGNN-prediksjonsscore | 0.9999 |
 | Evidensnivå | L5 (bør verifiseres mot fullstendige publikasjoner, se under) |
-| Markedsstatus i Norge | Markedsført (gyldige tillatelser: 10 av 10) |
-| Antall godkjenninger | 10 (gyldige: 10) |
+| Markedsstatus i Norge | Markedsført (gyldige tillatelser: 11 av 11) |
+| Antall godkjenninger | 11 (gyldige: 11) |
 | Anbefalt beslutning | Proceed with Guardrails (fortsett med sikkerhetstiltak) |
 
 ---
@@ -115,6 +115,7 @@ Oppdaterte antall og statuser for godkjenningene står i hurtigoversikten og i l
 | EMEA/H/C/006528 | Epruvy (previously Ranibizumab Midas) | ranibizumab | Wet Macular Degeneration; Macular Edema; Choroidal Neovascularization; Diabetes Complications | Gyldig |
 | EMEA/H/C/006634 | Rexatilux | ranibizumab | Wet Macular Degeneration | Gyldig |
 | EMEA/H/C/006926 | Vislyfa | ranibizumab | Wet Macular Degeneration; Macular Edema; Diabetes Complications; Retinal Vein Occlusion; Choroidal Neovascula… | Gyldig |
+| EMEA/H/C/006940 | Fovlussea | ranibizumab | Wet Macular Degeneration; Macular Edema; Diabetes Complications; Choroidal Neovascularization | Gyldig |
 
 Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); preparatnavn, virkestoffer og terapeutisk område er gjengitt i engelsk original. Nasjonale markedsføringstillatelser (DMP) og veterinærpreparater er ikke med i disse dataene.
 

@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Empagliflozin. 3 predikerte indikasjoner."
 permalink: /news/empagliflozin/
-last_modified_at: 2026-12-13
+last_modified_at: 2026-12-18
 ---
 
 # Nyheter om Empagliflozin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-13
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Empagliflozin?">
-<strong>Empagliflozin</strong> har for tiden <strong>4 nyhetssaker</strong> og 3 predikerte indikasjoner.
+<strong>Empagliflozin</strong> har for tiden <strong>5 nyhetssaker</strong> og 3 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Empagliflozin med de s
 <p><a href="{{ '/drugs/empagliflozin/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (4)
+## Relaterte nyheter (5)
+
+### [Diabetes kan skade øynene dine lenge før du merker det - Universitetet i Oslo](https://news.google.com/rss/articles/CBMisgFBVV95cUxOUE16SkFvQXBPTGtFM1hqcHUzTE9pVG03RUxjS3VUZldTdHlmWDZPVHlkVVlkdUotNnkybFgxQUoxbVZpeHF4bWUwQWxYOTlwU1BqeEFsbTJMbDVZNm1nZDd0NmFmOERNN1F4aEtHQy1sSURHRERQYzVLMzF6eWJEeGlZbmJBakM5VlFleHVqRlVLNHEzODhjdDdzQzNyUk9ISVBSNVl5SThvWGRrTkVNeFB3?oc=5)
+
+2026-12-18 <span class="news-indication-tag">diabetes</span>
+
+<span class="news-basis">Sammenheng: “diabetes” → opprinnelig indikasjon</span>
+
+Kilde: [Universitetet i Oslo](https://news.google.com/rss/articles/CBMisgFBVV95cUxOUE16SkFvQXBPTGtFM1hqcHUzTE9pVG03RUxjS3VUZldTdHlmWDZPVHlkVVlkdUotNnkybFgxQUoxbVZpeHF4bWUwQWxYOTlwU1BqeEFsbTJMbDVZNm1nZDd0NmFmOERNN1F4aEtHQy1sSURHRERQYzVLMzF6eWJEeGlZbmJBakM5VlFleHVqRlVLNHEzODhjdDdzQzNyUk9ISVBSNVl5SThvWGRrTkVNeFB3?oc=5)
+
+---
 
 ### [Personer med diabetes kan oppleve uventede beinbrudd hvis de ignorerer disse tingene.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOXRvNlFfVnV3X1JrYTZXcWZNQmlhcGliQ1pHX1lfSzRrNlNDT2VBQ0ZwWDlqdURUeEItbDRiSWN4VTk4TWRXLXZPYzJrRV95TEpfTjMtd3VzVG1RamJPcEpTZTVjcVZSR3RERU9ib1B4QmFSOHRQTWJNbjFNd3lFbzFuMmc0VF9DLXhwV0NPOHJVSTQ2eDVGR2dLTUZlQ2JHX0luZzMzcXM?oc=5)
 
