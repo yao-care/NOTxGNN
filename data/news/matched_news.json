@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-20T19:16:24.088980+00:00",
-  "total_count": 218,
+  "last_updated": "2026-12-20T23:25:00.866695+00:00",
+  "total_count": 219,
   "matched_count": 202,
   "news": [
     {
@@ -17,6 +17,32 @@
       "matched_keywords": []
     },
     {
+      "id": "91d3f2f004a3",
+      "title": "Våknet døv på det ene øret - TV 2",
+      "published": "2026-12-20T13:56:49+00:00",
+      "summary": "Våknet døv på det ene øret&nbsp;&nbsp;TV 2",
+      "sources": [
+        {
+          "name": "TV 2",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA0OU90SHp5SXdQZ3A0eHROSm1hNUZBN0xLcnBBMERUMV90S1hodlpVcFdSUDg2eVJtVTBlLTJsZ29Va0tveklpSUI3RDNhTFlwVXZrbDRjS19ZX2EwZlJmaEVTdXJtSWZZNkRjT1Z5S1lGWUNSOUl5TQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b448986994d8",
+      "title": "Kokosbille: Den skader ikke bare kokospalmer, men den utgjør også en potensiell helserisiko.",
+      "published": "2026-12-20T12:12:34+00:00",
+      "summary": "Kokosbille: Den skader ikke bare kokospalmer, men den utgjør også en potensiell helserisiko.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWWVxanhkd1lWNjVXd21jRHBHV1BIRXhNdGhHVXJndk5yMjZCNFVLODJNTHFBVTJsLV96VVNvdFBBcGYwcE9TUXdvS1VseDRCRmExVDRfU2V5STR1djI2UG45ZTJtY0lYdXR2VkZCaC1makV3MWh0dWQ4UjlwN211a2RoRmNEOFhvLXRma2h0UkpGX205OUlCaVZDWQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "702fea2f0b59",
       "title": "Derfor er apotekene i Harstad tomme: – Norge er et lite marked",
       "published": "2026-12-20T11:59:28+00:00",
@@ -25,6 +51,194 @@
         {
           "name": "iHarstad",
           "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9IYzNKQ2l1Y3VtT0dScERVZTZaal9fSTRrS0NPcVJIclBxa0daYVBKTUhldGFLNktaWGpjZFFlV3VfMmlvQko1b3Q3WmlNajNiMmhUOEd1Q1VZTXR4UFU2VjI5LXgtdThSTWZlQk1yQQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "94b8ab635a3e",
+      "title": "Å forstå målrettede legemidler riktig | HTV vinner mot kreft",
+      "published": "2026-12-20T11:29:05+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOa0JyYk1hQ2xRT0RWLWx2Njc2RE95QTVQckJwcC1QSHhBQ3ZzbW82QWQ2aVIzcHdwLVJVZk1jV1RFbDdJZzE4eVdGSGZZTVpLRzJmOXBxQnBpSTZoNmQ5OUk4ZFlBNVRtRkZCd1M0ZjE2bDNMTHkyWERjY19qRGVCU2xGOFczTDFueVZuZw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kreft"
+        }
+      ]
+    },
+    {
+      "id": "84156ec366ee",
+      "title": "Naturen spår betydelige vitenskapelige gjennombrudd i 2027.",
+      "published": "2026-12-20T02:48:56+00:00",
+      "summary": "Naturen spår betydelige vitenskapelige gjennombrudd i 2027.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaV9CVGJjR0d1dGNSZnhISWdSaGs0bmkwYXU2OEhRN1A3dl9WNHZwWURmYjdhZUNIMVU2ancxV1lNMmVmbGVYTXFVeldZSGVWZVg4eEVZUVBuaGRUSG4yWEktQXNLS2lCOVU2azlvSWx0RUdOWFZzQ0dXUDJGWXlVZkc5Z2s3WUtCVU5rV21heGNjUQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "2ab372cfaae0",
+      "title": "Long Chau har blitt rangert blant de «beste arbeidsstedene i Vietnam» i helsevesenet i tre år på rad.",
+      "published": "2026-12-20T02:48:52+00:00",
+      "summary": "Long Chau har blitt rangert blant de «beste arbeidsstedene i Vietnam» i helsevesenet i tre år på rad.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPS2dZZUx0cXpyUlpIZ1RQYjd4c1FUS09lZDNMS21EdERWTk84Nnl5YlZfQ3V1ZjBTNG5fZ3RUbTBJMVZNVUhFVy1Dc0tzQkp0TWJnTFdFR3l6Nms2SmJvMThfcWtGY0dEYnEtVlo0TGdMcF9VMS1Ld0dXOTZrSEtwTGs2MEthenZjZkYwa1JNYVBKVER6T29JWUJKaWJUMks0SlN2VmhaemVsSExuaXZV?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "3561de7d0516",
+      "title": "Medisinmangel, Helse | Nesten tomme for viktig medisin: – Forstår godt at det urovekkende - Indre Akershus Blad",
+      "published": "2026-12-18T10:10:23+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Indre Akershus Blad",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZU8tMDlUN0x5SUhhRGtaWnlPVUNMdmotNjdxX2FtSlczQ29XaDEwS2ptY0RtdmwtV0lsWkJueFctTkt5ejh4YjRlQi03c3RtTUJPd1YtbjNGRmp5TFphMVdxWVBGamlwQkZ4djkwSFhBZGFmT3ZOQ1VFc0JtbjRrYUU5ZDU0bC1ZQldlMFNlUFpWaHlDWW1YQzFobVdzYTQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "e9ecca5f99b9",
+      "title": "Forskere fant nytt antibiotikum mot tuberkulose i kanadisk åker - Teknisk Ukeblad",
+      "published": "2026-12-17T06:25:39+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Teknisk Ukeblad",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeTJOeGtzbnhGRVdUcWVzc3RNVjJJOUJSZFRqUVFXYzJINDBRTC1xejRUSTVCTTB5ZGVOMjRTX0JURjFDTUJfN1ZOaURsRWpvc1docXp0VUxIcnBhaVUtSldBdWctOUtldWQtMXBhNUxhY21OWGV2YkdoeHRyZktCeXp5Tk0xb3licGpWRHNzZEJJc1hBd2ZDbFNGUQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "3a281010526c",
+      "title": "13 år gammel jente reddet etter å ha blitt forgiftet av rottegift, falt i koma og fått anfall",
+      "published": "2026-12-16T12:03:34+00:00",
+      "summary": "13 år gammel jente reddet etter å ha blitt forgiftet av rottegift, falt i koma og fått anfall&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOelhEbHp0VmZEV19jUUdBMFBINmtMUC1Db0RLV0tsR2xFN0VtUkhBOXd5dzJweVlTSHJYRkRQVjN1WWRUci16UmxQakJ0YXpoczY0dDAwY3BUeDZjQVlCN0R3eFNCWGM1QVlrdWMweHRZdFg0RUxNMHBIX3JETFJFdjNFSUdySWNCczZ4bGtRM1RFSEZER0Y4?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "bc46f626aa36",
+      "title": "Nghe An søker løsninger for å bygge et trygt og humant helsemiljø.",
+      "published": "2026-12-16T11:53:03+00:00",
+      "summary": "Nghe An søker løsninger for å bygge et trygt og humant helsemiljø.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZ3NPWVhvaDZnUkNPUnBTb21YUHphTnNROEN4ZmZZV2Zackx6Y0lFVUZvdGd3M1dHLWRkamZNMVJOUEhNSzM2UG5laFh1T2NxZXJuODQ3c2VvRzNDMWM3SGxQdlp6eDgyY1pTeVFqQW9iMk9wRWVqX0VtWnZYUVpoYjk0c0VxVFA1a0dWS1JrQjF4Y0k?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "fdb37c01b1f9",
+      "title": "Det som man trodde bare var en vanlig influensa, ble til en 38-dagers ECMO-behandling for en 6 år gammel gutt.",
+      "published": "2026-12-16T11:45:09+00:00",
+      "summary": "Det som man trodde bare var en vanlig influensa, ble til en 38-dagers ECMO-behandling for en 6 år gammel gutt.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQS3lDTkdNLWxzYnZTWEgxQUJEdkVsSnBaWThBa0xlMHNGSHdoMFZjVnpXMDZLYWowSE51MzF3Q2t4YUlINEFibTM2WmNha1RGVzdFU29IZVhlZGVSU2Z2MzMyaUxpOUZGMGNGN05PQjBZS055bjlpQWV4RXlEVm03LVBKQWdycHpwNjhRQVVQNTdOelQwN0NGRWhB?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "28422b7c9190",
+      "title": "Nyutgivelse, Julesanger | Gråt i bilen på fredag – sang inn julelåt på søndag: Nå kjemper Eva om gjev pris",
+      "published": "2026-12-16T08:14:28+00:00",
+      "summary": "Nyutgivelse, Julesanger | Gråt i bilen på fredag – sang inn julelåt på søndag: Nå kjemper Eva om gjev pris&nbsp;&nbsp;Karmøynytt",
+      "sources": [
+        {
+          "name": "Karmøynytt",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVjJHdkZ5cE0tUFJiWklSTGpKa2ZTbXpkNnJBNHZnY0lPVTY2d2Nud1NQWDFDZ2tLYm5iQ29yRlotRHI0MVhYeDVaV0JBcFNFRDVqU2dRR3AzdE4ydXFNNHIwcEVYNHhaeUhFV01wUUdQSmsydVcySEJ5Z2RVQ3VTcUFWZnVDd0Y2Z1VxT3JmUVBUZF9QbVRKQ09sQl9uUGY4SzN5VTI2aUdjYUdPVDk3WFdiNEFpaDMyekE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "dbb6193f65bb",
+      "title": "En 29 år gammel kvinne holdt nesten på å bli blind på grunn av en vanlig vane.",
+      "published": "2026-12-16T01:28:00+00:00",
+      "summary": "En 29 år gammel kvinne holdt nesten på å bli blind på grunn av en vanlig vane.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNLW1aMFJ2VkFLSUUzNnI1VVFaWHJQbnpnVWdlaVNBa3otREtiLXZjS0lqZjFXeUV1WUs0b1B3WHFSSkVrRTNSOW1pazFZbzlPcmpfSkVIOWswQWFlVVNxajlaYUk3dkdYMjZ3MnhOSVRvTjVGR0IzQnJRWW03aW1GSTVBQjUtNy1L?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "3f0ea11e15fb",
+      "title": "(+) – Et detektivarbeid å finne ut hvilke legemidler en pasient faktisk bruker - Dagens Medisin",
+      "published": "2026-12-11T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Dagens Medisin",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPYjVIVzU1WXMxWlBiMkhQQzFhU3MxZnRweFd6VXBLSmNZNEFraDNiaGZYZUZiN25XNmgxNVA1X2lUYy1JR25pTnNKdklublpUNFBYdHBkYWFuLVQ4enh1bnNOUmlxbmV2Z1pKajJLcTAtWlJpTkJBbDJGVlZXRzJKeUs4eUIyVnI3NWF6NnlDZVA1Nnh2Sm1yelNzQmNaSFM2dmZxWFFwRkVaN1k4YUotc3F5M0l6clJEYjMwbzNDMjZoa3NkZ1VSMHVGVG9nalJYN2JzTER4XzQ0UQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "61e57c06c04d",
+      "title": "Direktestrømming for salg av medisiner er forbudt for å beskytte pasienters helse.",
+      "published": "2026-12-11T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTm96blZqVnhkbmpTU0FvM1Exdno1QkpFa2JXc1dBNWZkZVRzSzhKcVBzdFJNZU91eE12ZzZVcHYySkx1WEwyUzFUWjFFWkg3RGw1Z0hXdTV6UlZBTlRXbDNnNXVhbmJQUG55ckVoLUNRTmFud2VLX0tPeHhOcFJaTUJUX0Z0X1k?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "a0cb45659221",
+      "title": "Kronikk : Norge bør satse på legemidler fra havet",
+      "published": "2026-12-07T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "MEDWATCH.no",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE10SlJBbFhMOEt1SS1IUHEwUHB6dHVtZENEU0dNY3J1Ym5aal8zRHdBNGVlMW9xSk5ldUh4U3l3RENlZkZqSFlGbHU4ZV9zdlpBZlJoci1ZMTBZS1B6aWxoTWpQUS0?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "1775cd443365",
+      "title": "Ny forskning: Eldre kan trenge lavere doser av antipsykotiske legemidler - Rådet for psykisk helse",
+      "published": "2026-11-24T13:55:03+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Rådet for psykisk helse",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZkhzSjlZdzVkakVoTUgtNWt6cWJPQ1l0ZnMzSW5zbEZKUGdCUS1HX1JZa1NhMVdialkxQmJhajJJYXJ6bWRsa191dk9tRGFsM3FVTXlrVVVZQmJlQy13RlpGbE5KSkdMUmRyN2xGQmpHcDhkbXVnLU9EU2FpUHN1R0JXYzJzOFNPYXJtUHduS2d2Ymo5WFp2WTdZTW4?oc=5"
         }
       ],
       "matched_keywords": []
@@ -49,25 +263,6 @@
       ]
     },
     {
-      "id": "94b8ab635a3e",
-      "title": "Å forstå målrettede legemidler riktig | HTV vinner mot kreft",
-      "published": "2026-12-20T11:29:05+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOa0JyYk1hQ2xRT0RWLWx2Njc2RE95QTVQckJwcC1QSHhBQ3ZzbW82QWQ2aVIzcHdwLVJVZk1jV1RFbDdJZzE4eVdGSGZZTVpLRzJmOXBxQnBpSTZoNmQ5OUk4ZFlBNVRtRkZCd1M0ZjE2bDNMTHkyWERjY19qRGVCU2xGOFczTDFueVZuZw?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "kreft"
-        }
-      ]
-    },
-    {
       "id": "f7b236e34628",
       "title": "Med temperaturene som stuper, advarer leger om fem prinsipper for å beskytte kardiovaskulær helse og forhindre hjerneslag.",
       "published": "2026-12-20T07:57:23+00:00",
@@ -87,58 +282,6 @@
       ]
     },
     {
-      "id": "e01ebe972784",
-      "title": "Bygge et grunnlag for universell helseforvaltning.",
-      "published": "2026-12-19T12:43:52+00:00",
-      "summary": "Bygge et grunnlag for universell helseforvaltning.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB0MTFPb0xxM0tRaWI5S2UzSzJPMTkydkMyb0NXVnp0cF9XQVJzd2gyc3ZGSUc3MFZHU3J5eWJCRmJXSGx0LTU0emVIVHhkNW5vUUFUQzJnRFZudDBTVm9pOXpfWVpVMWVNV2c5MVJlOGNCSzhaSHY0RQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "6d12cca95fd0",
-      "title": "Overvåking av implementeringen av pneumokokkvaksinasjon i fire kommuner: Quang Trung, Doai Duong, Dam Thuy og Trung Khanh.",
-      "published": "2026-12-18T16:23:55+00:00",
-      "summary": "Overvåking av implementeringen av pneumokokkvaksinasjon i fire kommuner: Quang Trung, Doai Duong, Dam Thuy og Trung Khanh.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTUhhREpfdDBadkdPSW9SWW5sUzhlRWlNTUM0cVFKclVpdjVoVW1qSWk2YUdIUmlpOW90Y1MtdEtLQTNIZm9vanluODN6eEYzVzVOZHlaczk3R2Vmb19TVGJHNkNaUFpjNUZXdkZfRGxGUjJ3cEtIV09yVmVzSGt5YlpRb0xjUFktUjlRenNTZXFtWTBRZWlfUmNPeGNucWlFeUtiNVFxVWRZTnFobDNSXzV3SXhpMkI2Zjk0Snd4TQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "ebfd4df49f9b",
-      "title": "Hjelper pillene? Medikamentell behandling av samtidige lidelser ved personlighetsforstyrrelser - Oslo universitetssykehus",
-      "published": "2026-12-18T16:20:11+00:00",
-      "summary": "Hjelper pillene? Medikamentell behandling av samtidige lidelser ved personlighetsforstyrrelser&nbsp;&nbsp;Oslo universitetssykehus",
-      "sources": [
-        {
-          "name": "Oslo universitetssykehus",
-          "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPdlZfQjROX1liWnFlbHo5MnEwR3k0VkM2STcwUm44cW5xNzRZN3Bqdl9NX1A0dUh5YS0yQlBpRWM2dUkzMXVBUGlqdVZuZjV5YXhuc1htdnd3SGtGR0M3TGVFalh6Sk9KeERqaTJpTGgycU1QalZIdnl0Z0xPdXYtMk1GYm10NURNV1phZ1hTcEFlR2ZFLUt1bThLS1FyY3hXaTNiaVNUTE14VENKV2FBMmZpNFpsd3Vvc2RnTWNaYTZwZUtGeVRIMkp0M3dwWVR3TFNUY3hHUXpDc1U0d1FpN1J3VFRhSF9ZRGhZWUptWmhCcS1Cbzl3TndCUGctZGJuRGc3RC1wR05TTUZxdjhj?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "3561de7d0516",
-      "title": "Medisinmangel, Helse | Nesten tomme for viktig medisin: – Forstår godt at det urovekkende - Indre Akershus Blad",
-      "published": "2026-12-18T10:10:23+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Indre Akershus Blad",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZU8tMDlUN0x5SUhhRGtaWnlPVUNMdmotNjdxX2FtSlczQ29XaDEwS2ptY0RtdmwtV0lsWkJueFctTkt5ejh4YjRlQi03c3RtTUJPd1YtbjNGRmp5TFphMVdxWVBGamlwQkZ4djkwSFhBZGFmT3ZOQ1VFc0JtbjRrYUU5ZDU0bC1ZQldlMFNlUFpWaHlDWW1YQzFobVdzYTQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "a5e60edbf8e3",
       "title": "Diabetes kan skade øynene dine lenge før du merker det - Universitetet i Oslo",
       "published": "2026-12-18T07:32:15+00:00",
@@ -156,45 +299,6 @@
           "keyword": "diabetes"
         }
       ]
-    },
-    {
-      "id": "4aff3c441f89",
-      "title": "Annonsørinnhold: Akademiet VGS Bergen til topps i elevundersøkelsen - Stavanger Aftenblad",
-      "published": "2026-12-18T04:32:08+00:00",
-      "summary": "Annonsørinnhold: Akademiet VGS Bergen til topps i elevundersøkelsen&nbsp;&nbsp;Stavanger Aftenblad",
-      "sources": [
-        {
-          "name": "Stavanger Aftenblad",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUUpBTFVBN3M3QTI1Z0JFNHAzMFdOdVNFV0sxaU9ab0JobVgxaVFvOEZOV0ZIU0d1SWNEZm4yR3ZBVVc1alhyV3VaSUFrYS1wSWpxekFVUFZrbHNEMHMtcVZwWHVqZjNReE92OGdjSFVabmRfX1hyamNac19Sc3JiWVNGUXdBU0JnUFhCZTZTVnJrMWF1U3d2WGtMUzdYS1FianBF?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "e9ecca5f99b9",
-      "title": "Forskere fant nytt antibiotikum mot tuberkulose i kanadisk åker - Teknisk Ukeblad",
-      "published": "2026-12-17T06:25:39+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Teknisk Ukeblad",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeTJOeGtzbnhGRVdUcWVzc3RNVjJJOUJSZFRqUVFXYzJINDBRTC1xejRUSTVCTTB5ZGVOMjRTX0JURjFDTUJfN1ZOaURsRWpvc1docXp0VUxIcnBhaVUtSldBdWctOUtldWQtMXBhNUxhY21OWGV2YkdoeHRyZktCeXp5Tk0xb3licGpWRHNzZEJJc1hBd2ZDbFNGUQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "e8e3ad5b449e",
-      "title": "Jobben gir Linn følelsen av å være verdifull",
-      "published": "2026-12-17T05:38:22+00:00",
-      "summary": "Jobben gir Linn følelsen av å være verdifull&nbsp;&nbsp;Telemarksavisa",
-      "sources": [
-        {
-          "name": "Telemarksavisa",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNclFTT25UTnh0UW9XWU5MVUxGbkI0ekJBaWQ3TDBCRjhrcFlYMm04cFVwSnZGMXhzOXNVclZCMXJzbjJnWkVCRjg4emZVQkNCYU9BQi1iV1hLcnVGTVA1ektMaDRzWlZWWFpWNHo1YzZZSm50cXBNSFAwSFMyVDJYYURwaVlTaHl6RWppUnRYZ2JnWkxtTWhsSmFjQjNXU2JyZ0FwTw?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "1bb29e0b2849",
@@ -233,32 +337,6 @@
           "keyword": "ADHD"
         }
       ]
-    },
-    {
-      "id": "062c5ca79501",
-      "title": "Profil ga bort bonus: – Et viktig tema for meg",
-      "published": "2026-12-16T15:32:01+00:00",
-      "summary": "Profil ga bort bonus: – Et viktig tema for meg&nbsp;&nbsp;smp.no",
-      "sources": [
-        {
-          "name": "smp.no",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOem85UC1JQXY3TmkxQVVxd21UdE1GOTJvdFluTHZyZ0tBTEIxV1JxSjlZdU9qcWJmYXhCUjBQb0JHLUVtS0tEbkpNWEx4NkxyUFFTNGE1Znp5NjhaOXJkNG9uRmI0WTMxX3FyTmJkNDIzZlhpdmJ1T2JYYVYxMU5BcWt1OHVOWVV3SEhZYnpxNUowNHdFdnRTUUZUUFNJQQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "4062b37777be",
-      "title": "Når psykisk uhelse blir inngangsbilletten til hjelp",
-      "published": "2026-12-16T13:10:25+00:00",
-      "summary": "Når psykisk uhelse blir inngangsbilletten til hjelp&nbsp;&nbsp;Psykologisk.no",
-      "sources": [
-        {
-          "name": "Psykologisk.no",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQN1dYT21ma1IwRFlBWXhBWXNhY0RCRXZmU3RXZzBsZmlPZUJkeVR2RWZxSEpxYURpMHZrdkFuSm1SV0pyZnJlZWJLMEV0WTMzV2lUYnFJMWZzNTd0enk3c3hxN1dkUlJBeU5qSm1FNWk4NTJXZ21WWEdxbWoxZ0R5LW4zN1JMQWdwUHFIa2xOSXRLQm93S0lLbURkM1ljYWd4YmEtMl95WHRITlgwSnpzYmNhbWJBYnZudnBJTA?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "fcf9665e0f59",
@@ -318,19 +396,6 @@
       ]
     },
     {
-      "id": "6b8641fbe865",
-      "title": "Hogrefe arrangerer sertifiserings­kurs i ABAS-3",
-      "published": "2026-12-15T13:18:06+00:00",
-      "summary": "Hogrefe arrangerer sertifiserings­kurs i ABAS-3&nbsp;&nbsp;Psykologisk.no",
-      "sources": [
-        {
-          "name": "Psykologisk.no",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZXBwU1pDVW91QTBISzJ6bGZRZlczSkVWamYtYmExeEMxRmhmRE03MGpmWTcyWERDT0tyblJiZXdaT01VMG9BcnU0UkRxZ0RtRHZpbjJuSXlnZVZFWTAyUGNaaXJXMUhfOHAxaWFCM3ZyaDMxMWo2NWktSkgxdVpCMGZ6NEdWTTA4ZW5KNmFvcjlLa09fWWdVNTBiMWpfbFlOTnc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "fa9e280f454b",
       "title": "Er det for lett å få en ADHD-diagnose? | UiO - Det utdanningsvitenskapelige fakultet - NTB Kommunikasjon",
       "published": "2026-12-15T09:29:34+00:00",
@@ -367,58 +432,6 @@
           "keyword": "ADHD"
         }
       ]
-    },
-    {
-      "id": "3f0ea11e15fb",
-      "title": "(+) – Et detektivarbeid å finne ut hvilke legemidler en pasient faktisk bruker - Dagens Medisin",
-      "published": "2026-12-11T08:00:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Dagens Medisin",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPYjVIVzU1WXMxWlBiMkhQQzFhU3MxZnRweFd6VXBLSmNZNEFraDNiaGZYZUZiN25XNmgxNVA1X2lUYy1JR25pTnNKdklublpUNFBYdHBkYWFuLVQ4enh1bnNOUmlxbmV2Z1pKajJLcTAtWlJpTkJBbDJGVlZXRzJKeUs4eUIyVnI3NWF6NnlDZVA1Nnh2Sm1yelNzQmNaSFM2dmZxWFFwRkVaN1k4YUotc3F5M0l6clJEYjMwbzNDMjZoa3NkZ1VSMHVGVG9nalJYN2JzTER4XzQ0UQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "61e57c06c04d",
-      "title": "Direktestrømming for salg av medisiner er forbudt for å beskytte pasienters helse.",
-      "published": "2026-12-11T08:00:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTm96blZqVnhkbmpTU0FvM1Exdno1QkpFa2JXc1dBNWZkZVRzSzhKcVBzdFJNZU91eE12ZzZVcHYySkx1WEwyUzFUWjFFWkg3RGw1Z0hXdTV6UlZBTlRXbDNnNXVhbmJQUG55ckVoLUNRTmFud2VLX0tPeHhOcFJaTUJUX0Z0X1k?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "a0cb45659221",
-      "title": "Kronikk : Norge bør satse på legemidler fra havet",
-      "published": "2026-12-07T08:00:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "MEDWATCH.no",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE10SlJBbFhMOEt1SS1IUHEwUHB6dHVtZENEU0dNY3J1Ym5aal8zRHdBNGVlMW9xSk5ldUh4U3l3RENlZkZqSFlGbHU4ZV9zdlpBZlJoci1ZMTBZS1B6aWxoTWpQUS0?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "1775cd443365",
-      "title": "Ny forskning: Eldre kan trenge lavere doser av antipsykotiske legemidler - Rådet for psykisk helse",
-      "published": "2026-11-24T13:55:03+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Rådet for psykisk helse",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZkhzSjlZdzVkakVoTUgtNWt6cWJPQ1l0ZnMzSW5zbEZKUGdCUS1HX1JZa1NhMVdialkxQmJhajJJYXJ6bWRsa191dk9tRGFsM3FVTXlrVVVZQmJlQy13RlpGbE5KSkdMUmRyN2xGQmpHcDhkbXVnLU9EU2FpUHN1R0JXYzJzOFNPYXJtUHduS2d2Ymo5WFp2WTdZTW4?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "b9cb6ab7d795",

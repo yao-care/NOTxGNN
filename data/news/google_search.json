@@ -1,304 +1,187 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-20T19:15:24.501843+00:00",
-  "count": 18,
+  "fetched_at": "2026-12-20T23:23:59.304762+00:00",
+  "count": 9,
   "queries": [
-    "ureasyklusdefekt",
-    "ureasyklussykdom",
-    "urinsyregikt",
-    "urogenital schistosomiasis",
-    "urogenital tuberkulose",
-    "urolige bein",
-    "urotelialt karsinom",
-    "urotelkreft",
-    "uteblitt menstruasjon",
-    "vaginal candidiasis",
-    "vaginal soppinfeksjon",
-    "varicer",
-    "vasospastisk angina",
-    "venesykdom",
-    "venookklusiv leversykdom",
-    "ventrikkelseptumdefekt",
-    "venøs tromboembolisme",
-    "vibrio",
-    "vibrioinfeksjon",
-    "vitaminmangel",
-    "von Gierkes sykdom",
-    "yrkesrelatert eksem",
-    "ytre øregangsbetennelse",
-    "Øyesykdom",
-    "åpenvinkelglaukom",
-    "åreknuter",
-    "åreknuter i bekkenet",
-    "øsofaguskandidiasis",
-    "øsofagussår",
-    "øsofagusvaricer uten blødning",
-    "16p11.2-mikrodelesjonssyndrom",
-    "22q13-deletjonssyndrom",
-    "ADA-mangel",
-    "ADHD",
-    "AL-amyloidose",
-    "ALCAPA",
-    "Aarskog-Scott-syndrom",
-    "Aarskogs syndrom",
-    "Abnormal gastrinsekresjon",
-    "Agorafobi",
-    "Akne",
-    "Akrodermatitis chronica atrophicans",
-    "Akutt intermitterende porfyri",
-    "Alvorlig ikke-proliferativ diabetisk retinopati",
-    "Amenoré",
-    "Amyotrofisk lateral sklerose",
-    "Anafylaksi",
-    "Ankyloserende spondylitt",
-    "Atrofoderma vermiculata",
-    "Autoimmun oofoitt",
-    "Autosomal trombocytopeni med normale blodplater",
-    "Bacteroidaceae-infeksjon",
-    "Bakteriell artritt",
-    "Bekhterev",
-    "Bekhterevs sykdom",
-    "Benign paroksysmal torticollis hos spedbarn",
-    "Bilateral parasagittal parieto-occipital polymikrogyri",
-    "Blau syndrom",
-    "Blaus syndrom",
-    "Brakydaktyli-syndaktyli-syndrom"
+    "Wernicke-Korsakoffs syndrom",
+    "Wernickes encefalopati",
+    "Willis-Ekboms sykdom",
+    "X-bundet iktyose",
+    "abdominalt svangerskap",
+    "abstinensdelirium",
+    "acne keloidalis",
+    "adenosarkom",
+    "adenosindeaminasemangel",
+    "aggressiv systemisk mastocytose",
+    "aksial spondylometafysær dysplasi",
+    "akutt cor pulmonale",
+    "akutt glaukom",
+    "akutt hepatisk porfyri",
+    "akutt kvinnelig bekkenperitonitt",
+    "akutt monocyttleukemi",
+    "aldersbetinget grå stær",
+    "alderspletter",
+    "aldersrelatert katarakt",
+    "aldersvorter",
+    "allergisk astma",
+    "allergisk elveblest",
+    "allergisk urticaria",
+    "alopesi",
+    "alvorlig medfødt nøytropeni",
+    "anafylaktisk reaksjon",
+    "anafylaktisk sjokk",
+    "aneurisme i hjernen",
+    "angiodysplasi",
+    "angiolipom",
+    "angioødem",
+    "anstrengelsesutløst anafylaksi",
+    "antisyntetasesyndrom",
+    "arbeidsrelatert eksem",
+    "argininemi",
+    "arvelig angioødem",
+    "arvelig blodproppfare",
+    "arvelig hemokromatose",
+    "arvelig håravfall",
+    "arvelig trombocytopeni med normale blodplater",
+    "attakkvis MS",
+    "autosomal recessiv familiær Middelhavsfeber",
+    "autosomalt ikthyosesyndrom med dødelig sykdomsforløp",
+    "badeører",
+    "barnelupus",
+    "basilarismigrene",
+    "bekkenperitonitt",
+    "bekkenvaricer",
+    "beta-ketotiolase-mangel",
+    "bihulebetennelse",
+    "bilateral parasagittal parieto-oksipital polymikrogyri",
+    "binyreadenom",
+    "blodplatemangel",
+    "blodpropp i hjernen",
+    "blodpropp i venene",
+    "blodproppsykdom",
+    "blodtypeimmunisering",
+    "blodtypeuforlikelighet",
+    "blåtåsyndrom",
+    "blærebilharzia"
   ],
-  "failed": 1,
+  "failed": 0,
   "news": [
     {
-      "id": "e99612f9231c",
-      "title": "Loppa lever med kronisk øyesykdom: – Relativt vanlig - Hest.no",
-      "published": "2026-12-20T11:55:27+00:00",
-      "summary": "Loppa lever med kronisk øyesykdom: – Relativt vanlig&nbsp;&nbsp;Hest.no",
-      "sources": [
-        {
-          "name": "Hest.no",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZzVkV1R6S21qbVBBQm5wYVUwdnVEQ0IweWJXWXBkS2QxU1VfMDlGZ1JOdzM3UFZVVEpwWVJFeHB1Z3lCN3dBSlctMXR0Vl9MVGRWNWEtNng2bUMxX2NlVk5QeTE0SGIweDdUSElHZmx2ZU5icENISlJJeDJHcUJqaUFR?oc=5"
-        }
-      ],
-      "query": "Øyesykdom"
-    },
-    {
-      "id": "e01ebe972784",
-      "title": "Bygge et grunnlag for universell helseforvaltning. - Vietnam.vn",
-      "published": "2026-12-19T12:43:52+00:00",
-      "summary": "Bygge et grunnlag for universell helseforvaltning.&nbsp;&nbsp;Vietnam.vn",
+      "id": "b448986994d8",
+      "title": "Kokosbille: Den skader ikke bare kokospalmer, men den utgjør også en potensiell helserisiko. - Vietnam.vn",
+      "published": "2026-12-20T12:12:34+00:00",
+      "summary": "Kokosbille: Den skader ikke bare kokospalmer, men den utgjør også en potensiell helserisiko.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB0MTFPb0xxM0tRaWI5S2UzSzJPMTkydkMyb0NXVnp0cF9XQVJzd2gyc3ZGSUc3MFZHU3J5eWJCRmJXSGx0LTU0emVIVHhkNW5vUUFUQzJnRFZudDBTVm9pOXpfWVpVMWVNV2c5MVJlOGNCSzhaSHY0RQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWWVxanhkd1lWNjVXd21jRHBHV1BIRXhNdGhHVXJndk5yMjZCNFVLODJNTHFBVTJsLV96VVNvdFBBcGYwcE9TUXdvS1VseDRCRmExVDRfU2V5STR1djI2UG45ZTJtY0lYdXR2VkZCaC1makV3MWh0dWQ4UjlwN211a2RoRmNEOFhvLXRma2h0UkpGX205OUlCaVZDWQ?oc=5"
         }
       ],
-      "query": "Øyesykdom"
+      "query": "anafylaktisk sjokk"
     },
     {
-      "id": "a5e60edbf8e3",
-      "title": "Diabetes kan skade øynene dine lenge før du merker det - Universitetet i Oslo",
-      "published": "2026-12-18T07:32:15+00:00",
-      "summary": "Diabetes kan skade øynene dine lenge før du merker det&nbsp;&nbsp;Universitetet i Oslo",
-      "sources": [
-        {
-          "name": "Universitetet i Oslo",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUE16SkFvQXBPTGtFM1hqcHUzTE9pVG03RUxjS3VUZldTdHlmWDZPVHlkVVlkdUotNnkybFgxQUoxbVZpeHF4bWUwQWxYOTlwU1BqeEFsbTJMbDVZNm1nZDd0NmFmOERNN1F4aEtHQy1sSURHRERQYzVLMzF6eWJEeGlZbmJBakM5VlFleHVqRlVLNHEzODhjdDdzQzNyUk9ISVBSNVl5SThvWGRrTkVNeFB3?oc=5"
-        }
-      ],
-      "query": "Øyesykdom"
-    },
-    {
-      "id": "4aff3c441f89",
-      "title": "Annonsørinnhold: Akademiet VGS Bergen til topps i elevundersøkelsen - Stavanger Aftenblad",
-      "published": "2026-12-18T04:32:08+00:00",
-      "summary": "Annonsørinnhold: Akademiet VGS Bergen til topps i elevundersøkelsen&nbsp;&nbsp;Stavanger Aftenblad",
-      "sources": [
-        {
-          "name": "Stavanger Aftenblad",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUUpBTFVBN3M3QTI1Z0JFNHAzMFdOdVNFV0sxaU9ab0JobVgxaVFvOEZOV0ZIU0d1SWNEZm4yR3ZBVVc1alhyV3VaSUFrYS1wSWpxekFVUFZrbHNEMHMtcVZwWHVqZjNReE92OGdjSFVabmRfX1hyamNac19Sc3JiWVNGUXdBU0JnUFhCZTZTVnJrMWF1U3d2WGtMUzdYS1FianBF?oc=5"
-        }
-      ],
-      "query": "Øyesykdom"
-    },
-    {
-      "id": "f7b236e34628",
-      "title": "Med temperaturene som stuper, advarer leger om fem prinsipper for å beskytte kardiovaskulær helse og forhindre hjerneslag. - Vietnam.vn",
-      "published": "2026-12-20T07:57:23+00:00",
-      "summary": "Med temperaturene som stuper, advarer leger om fem prinsipper for å beskytte kardiovaskulær helse og forhindre hjerneslag.&nbsp;&nbsp;Vietnam.vn",
+      "id": "2ab372cfaae0",
+      "title": "Long Chau har blitt rangert blant de «beste arbeidsstedene i Vietnam» i helsevesenet i tre år på rad. - Vietnam.vn",
+      "published": "2026-12-20T02:48:52+00:00",
+      "summary": "Long Chau har blitt rangert blant de «beste arbeidsstedene i Vietnam» i helsevesenet i tre år på rad.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUEtxU0Z2bE9rQ1dHT0h1NTNWbEdZUXBtSC05bkJKODE3TUhYejZvTzlOSWR6UWdUa0ZNU0hxT2ZCcVNqc2pHbUF1MTVEVmtzbExaay14a1YwdVdrWTZoOEhKV1Znek1kclYyZ0dMT2k4SUsxWVUyTVc4akdyQmE3MU51SlllQnFLbVJHbmZTM3RjQ21NNThmczFrdXg1U2FEUGFxTA?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPS2dZZUx0cXpyUlpIZ1RQYjd4c1FUS09lZDNMS21EdERWTk84Nnl5YlZfQ3V1ZjBTNG5fZ3RUbTBJMVZNVUhFVy1Dc0tzQkp0TWJnTFdFR3l6Nms2SmJvMThfcWtGY0dEYnEtVlo0TGdMcF9VMS1Ld0dXOTZrSEtwTGs2MEthenZjZkYwa1JNYVBKVER6T29JWUJKaWJUMks0SlN2VmhaemVsSExuaXZV?oc=5"
         }
       ],
-      "query": "åreknuter"
+      "query": "anafylaktisk sjokk"
     },
     {
-      "id": "ebfd4df49f9b",
-      "title": "Hjelper pillene? Medikamentell behandling av samtidige lidelser ved personlighetsforstyrrelser - Oslo universitetssykehus",
-      "published": "2026-12-18T16:20:11+00:00",
-      "summary": "Hjelper pillene? Medikamentell behandling av samtidige lidelser ved personlighetsforstyrrelser&nbsp;&nbsp;Oslo universitetssykehus",
-      "sources": [
-        {
-          "name": "Oslo universitetssykehus",
-          "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPdlZfQjROX1liWnFlbHo5MnEwR3k0VkM2STcwUm44cW5xNzRZN3Bqdl9NX1A0dUh5YS0yQlBpRWM2dUkzMXVBUGlqdVZuZjV5YXhuc1htdnd3SGtGR0M3TGVFalh6Sk9KeERqaTJpTGgycU1QalZIdnl0Z0xPdXYtMk1GYm10NURNV1phZ1hTcEFlR2ZFLUt1bThLS1FyY3hXaTNiaVNUTE14VENKV2FBMmZpNFpsd3Vvc2RnTWNaYTZwZUtGeVRIMkp0M3dwWVR3TFNUY3hHUXpDc1U0d1FpN1J3VFRhSF9ZRGhZWUptWmhCcS1Cbzl3TndCUGctZGJuRGc3RC1wR05TTUZxdjhj?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "e8e3ad5b449e",
-      "title": "Jobben gir Linn følelsen av å være verdifull - Telemarksavisa",
-      "published": "2026-12-17T05:38:22+00:00",
-      "summary": "Jobben gir Linn følelsen av å være verdifull&nbsp;&nbsp;Telemarksavisa",
-      "sources": [
-        {
-          "name": "Telemarksavisa",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNclFTT25UTnh0UW9XWU5MVUxGbkI0ekJBaWQ3TDBCRjhrcFlYMm04cFVwSnZGMXhzOXNVclZCMXJzbjJnWkVCRjg4emZVQkNCYU9BQi1iV1hLcnVGTVA1ektMaDRzWlZWWFpWNHo1YzZZSm50cXBNSFAwSFMyVDJYYURwaVlTaHl6RWppUnRYZ2JnWkxtTWhsSmFjQjNXU2JyZ0FwTw?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "1bb29e0b2849",
-      "title": "Scoringsglede blir til støtte for ADHD Norge / Aalesund - Aalesund",
-      "published": "2026-12-16T17:48:44+00:00",
-      "summary": "Scoringsglede blir til støtte for ADHD Norge / Aalesund&nbsp;&nbsp;Aalesund",
-      "sources": [
-        {
-          "name": "Aalesund",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAxRTZlQTJZbGhUcjJSWjlsVE1EUUZubkZNOVhNTkdEYy05eVp3eE1lUmN5d25tQU5OY1VyMlNTX0MzbG4wQ2lOVW5BYXdJZXFncGI0ZmpXbEh0MGx3X0tDU2U5WFA2TWtTcS0wVElDZmxxM2dDbDV6M1Jrd2E?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "f368c0b272b5",
-      "title": "Ga scoringsbonus på 96.000,- til lokal ADHD-avdeling - Bypatrioten",
-      "published": "2026-12-16T16:14:17+00:00",
-      "summary": "Ga scoringsbonus på 96.000,- til lokal ADHD-avdeling&nbsp;&nbsp;Bypatrioten",
-      "sources": [
-        {
-          "name": "Bypatrioten",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSDBOYzJsczk2WkZza3JPTi1QWWVNTkpTMUZtOWNXWURvQ1Eta3lZaW5HZTBVNHBIakhiSWE1Q0ZKU0d6a2FSSlEwakJhSHVIUVVDdTQ0anBkOVNOVVZJV0hYYW1IaDQwVXdhMThGcUdrc1hLLUlZbUEtVHFVci1xTFU1aTY0NHJpZFVN?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "062c5ca79501",
-      "title": "Profil ga bort bonus: – Et viktig tema for meg - smp.no",
-      "published": "2026-12-16T15:32:01+00:00",
-      "summary": "Profil ga bort bonus: – Et viktig tema for meg&nbsp;&nbsp;smp.no",
-      "sources": [
-        {
-          "name": "smp.no",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOem85UC1JQXY3TmkxQVVxd21UdE1GOTJvdFluTHZyZ0tBTEIxV1JxSjlZdU9qcWJmYXhCUjBQb0JHLUVtS0tEbkpNWEx4NkxyUFFTNGE1Znp5NjhaOXJkNG9uRmI0WTMxX3FyTmJkNDIzZlhpdmJ1T2JYYVYxMU5BcWt1OHVOWVV3SEhZYnpxNUowNHdFdnRTUUZUUFNJQQ?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "4062b37777be",
-      "title": "Når psykisk uhelse blir inngangsbilletten til hjelp - Psykologisk.no",
-      "published": "2026-12-16T13:10:25+00:00",
-      "summary": "Når psykisk uhelse blir inngangsbilletten til hjelp&nbsp;&nbsp;Psykologisk.no",
-      "sources": [
-        {
-          "name": "Psykologisk.no",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQN1dYT21ma1IwRFlBWXhBWXNhY0RCRXZmU3RXZzBsZmlPZUJkeVR2RWZxSEpxYURpMHZrdkFuSm1SV0pyZnJlZWJLMEV0WTMzV2lUYnFJMWZzNTd0enk3c3hxN1dkUlJBeU5qSm1FNWk4NTJXZ21WWEdxbWoxZ0R5LW4zN1JMQWdwUHFIa2xOSXRLQm93S0lLbURkM1ljYWd4YmEtMl95WHRITlgwSnpzYmNhbWJBYnZudnBJTA?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "fcf9665e0f59",
-      "title": "Jannes ADHD-jul: Fem grep mot kaoset - VG",
-      "published": "2026-12-16T09:10:51+00:00",
-      "summary": "Jannes ADHD-jul: Fem grep mot kaoset&nbsp;&nbsp;VG",
-      "sources": [
-        {
-          "name": "VG",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMUpIN0VlV3JtTGtjN0JtWUc1aW9NenZ5STUwVVpxYXBCRVFsSlVJaTRVX0EtTTlpTEh4X0d1Qk9WWUNBYUVZSGNvMjRidU0zZEtScjR1bXNVd1Y1R0N1aWRrQkVvY0tFV1l6czhlaVRNS2dRUHdVdTZZUGlEWXpPS0tXR3pCVDVpOUpLS25Pc04?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "6b8641fbe865",
-      "title": "Hogrefe arrangerer sertifiserings­kurs i ABAS-3 - Psykologisk.no",
-      "published": "2026-12-15T13:18:06+00:00",
-      "summary": "Hogrefe arrangerer sertifiserings­kurs i ABAS-3&nbsp;&nbsp;Psykologisk.no",
-      "sources": [
-        {
-          "name": "Psykologisk.no",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZXBwU1pDVW91QTBISzJ6bGZRZlczSkVWamYtYmExeEMxRmhmRE03MGpmWTcyWERDT0tyblJiZXdaT01VMG9BcnU0UkRxZ0RtRHZpbjJuSXlnZVZFWTAyUGNaaXJXMUhfOHAxaWFCM3ZyaDMxMWo2NWktSkgxdVpCMGZ6NEdWTTA4ZW5KNmFvcjlLa09fWWdVNTBiMWpfbFlOTnc?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "fa9e280f454b",
-      "title": "Er det for lett å få en ADHD-diagnose? | UiO - Det utdanningsvitenskapelige fakultet - NTB Kommunikasjon",
-      "published": "2026-12-15T09:29:34+00:00",
-      "summary": "Er det for lett å få en ADHD-diagnose? | UiO - Det utdanningsvitenskapelige fakultet&nbsp;&nbsp;NTB Kommunikasjon",
-      "sources": [
-        {
-          "name": "NTB Kommunikasjon",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTlVvLTN3OUxZTUFwTnhKYXRHRUFvX1I2RDBVSjAtbnh4cTEzbW1BdWJpWUg3TDh5R2FRekpMZnkzTmoyX2x3NmRfRmRHWVYtNmZsQlJ3WWRNd0JYQ0ZjWnhZWlNoVkNkQ19kclpDRGh2dHNvVkJZNmczblhUY3NhVndWS0pNNzFSREhOTjJEOFlUUjk5dV9PMlV6RjZrTUNfUS1ROHhRMWljbVJudzdweGJoOU5paUtN?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "b7551a99d964",
-      "title": "Mener FHI at det plutselig er trygt for gravide å ta ADHD-medisiner? - Aftenposten",
-      "published": "2026-12-14T15:00:00+00:00",
-      "summary": "Mener FHI at det plutselig er trygt for gravide å ta ADHD-medisiner?&nbsp;&nbsp;Aftenposten",
-      "sources": [
-        {
-          "name": "Aftenposten",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQmN5OE5ieVBFam5aejNHaUpRbnNHNUxNRktzUHdQTXAzN284cjJGcDhhTnFIeVNseTZWc2lTQ2E1OHNMc0xyYkFnZmM1UlNBdUFGYy0zXzJVZXJydnpfazBqU3pBMWkxRXI3V0lJNWZUM2k1NDRqSHdtbGZsY1ZhQndDU2xxMndkNy1xbzJoUjZsZGQ5TTV2Nm1qRm0tc0ZnNHl2NHJJeG45cmNLV0MxYmE3MENqTzRHQzVLMkR1cTJ2MGpBTDA3cGNlUXZKdER4VGFaWA?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "4aa47a62b8db",
-      "title": "4 trinn til omfattende hudpleie for akne med Trioderma kosmeceutical-eksperter. - Vietnam.vn",
-      "published": "2026-12-16T03:47:59+00:00",
-      "summary": "4 trinn til omfattende hudpleie for akne med Trioderma kosmeceutical-eksperter.&nbsp;&nbsp;Vietnam.vn",
+      "id": "3a281010526c",
+      "title": "13 år gammel jente reddet etter å ha blitt forgiftet av rottegift, falt i koma og fått anfall - Vietnam.vn",
+      "published": "2026-12-16T12:03:34+00:00",
+      "summary": "13 år gammel jente reddet etter å ha blitt forgiftet av rottegift, falt i koma og fått anfall&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQalRYSUdqdmI1cGFRVlBZSURwSkoydWxzdEkyc1JvbjliTEJ5QndyY1pKWHd1RmZvQWVyQ3lMMG9mTExneXRQbnlhVXk3VTlEV0tzbkVZZlZPSFRFYlhoVGpMcnFLRUlaNGdHVW5kNmN2eHktdmJYZF95MTJzdTRLVTNOM282N2E2OWpIN1F1bjZJMmZYVzRQbHItWDhsUQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOelhEbHp0VmZEV19jUUdBMFBINmtMUC1Db0RLV0tsR2xFN0VtUkhBOXd5dzJweVlTSHJYRkRQVjN1WWRUci16UmxQakJ0YXpoczY0dDAwY3BUeDZjQVlCN0R3eFNCWGM1QVlrdWMweHRZdFg0RUxNMHBIX3JETFJFdjNFSUdySWNCczZ4bGtRM1RFSEZER0Y4?oc=5"
         }
       ],
-      "query": "Akne"
+      "query": "anafylaktisk sjokk"
     },
     {
-      "id": "6d12cca95fd0",
-      "title": "Overvåking av implementeringen av pneumokokkvaksinasjon i fire kommuner: Quang Trung, Doai Duong, Dam Thuy og Trung Khanh. - Vietnam.vn",
-      "published": "2026-12-18T16:23:55+00:00",
-      "summary": "Overvåking av implementeringen av pneumokokkvaksinasjon i fire kommuner: Quang Trung, Doai Duong, Dam Thuy og Trung Khanh.&nbsp;&nbsp;Vietnam.vn",
+      "id": "bc46f626aa36",
+      "title": "Nghe An søker løsninger for å bygge et trygt og humant helsemiljø. - Vietnam.vn",
+      "published": "2026-12-16T11:53:03+00:00",
+      "summary": "Nghe An søker løsninger for å bygge et trygt og humant helsemiljø.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTUhhREpfdDBadkdPSW9SWW5sUzhlRWlNTUM0cVFKclVpdjVoVW1qSWk2YUdIUmlpOW90Y1MtdEtLQTNIZm9vanluODN6eEYzVzVOZHlaczk3R2Vmb19TVGJHNkNaUFpjNUZXdkZfRGxGUjJ3cEtIV09yVmVzSGt5YlpRb0xjUFktUjlRenNTZXFtWTBRZWlfUmNPeGNucWlFeUtiNVFxVWRZTnFobDNSXzV3SXhpMkI2Zjk0Snd4TQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZ3NPWVhvaDZnUkNPUnBTb21YUHphTnNROEN4ZmZZV2Zackx6Y0lFVUZvdGd3M1dHLWRkamZNMVJOUEhNSzM2UG5laFh1T2NxZXJuODQ3c2VvRzNDMWM3SGxQdlp6eDgyY1pTeVFqQW9iMk9wRWVqX0VtWnZYUVpoYjk0c0VxVFA1a0dWS1JrQjF4Y0k?oc=5"
         }
       ],
-      "query": "Anafylaksi"
+      "query": "anafylaktisk sjokk"
     },
     {
-      "id": "e4da40189e41",
-      "title": "Et biestikk forårsaket anafylaktisk sjokk hos en 91 år gammel mann. - Vietnam.vn",
-      "published": "2026-12-16T08:48:36+00:00",
-      "summary": "Et biestikk forårsaket anafylaktisk sjokk hos en 91 år gammel mann.&nbsp;&nbsp;Vietnam.vn",
+      "id": "fdb37c01b1f9",
+      "title": "Det som man trodde bare var en vanlig influensa, ble til en 38-dagers ECMO-behandling for en 6 år gammel gutt. - Vietnam.vn",
+      "published": "2026-12-16T11:45:09+00:00",
+      "summary": "Det som man trodde bare var en vanlig influensa, ble til en 38-dagers ECMO-behandling for en 6 år gammel gutt.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDUlMwRHFfWm5NMVhhTXp0M2JHXzFZVVVnOURmQzhPSHl6MEdjdTY2bC1TZXBObTFQY3BYa2lUSkE0dGw2QjVRaVYwWVJZRnYwYkpmT2o3VDl5ZDZtQWh6c2QtZ1VOdlk4a1hnWFZZVC13dGF4THRpZkVpU3hIMkE?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQS3lDTkdNLWxzYnZTWEgxQUJEdkVsSnBaWThBa0xlMHNGSHdoMFZjVnpXMDZLYWowSE51MzF3Q2t4YUlINEFibTM2WmNha1RGVzdFU29IZVhlZGVSU2Z2MzMyaUxpOUZGMGNGN05PQjBZS055bjlpQWV4RXlEVm03LVBKQWdycHpwNjhRQVVQNTdOelQwN0NGRWhB?oc=5"
         }
       ],
-      "query": "Anafylaksi"
+      "query": "anafylaktisk sjokk"
+    },
+    {
+      "id": "84156ec366ee",
+      "title": "Naturen spår betydelige vitenskapelige gjennombrudd i 2027. - Vietnam.vn",
+      "published": "2026-12-20T02:48:56+00:00",
+      "summary": "Naturen spår betydelige vitenskapelige gjennombrudd i 2027.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaV9CVGJjR0d1dGNSZnhISWdSaGs0bmkwYXU2OEhRN1A3dl9WNHZwWURmYjdhZUNIMVU2ancxV1lNMmVmbGVYTXFVeldZSGVWZVg4eEVZUVBuaGRUSG4yWEktQXNLS2lCOVU2azlvSWx0RUdOWFZzQ0dXUDJGWXlVZkc5Z2s3WUtCVU5rV21heGNjUQ?oc=5"
+        }
+      ],
+      "query": "arvelig angioødem"
+    },
+    {
+      "id": "91d3f2f004a3",
+      "title": "Våknet døv på det ene øret - TV 2",
+      "published": "2026-12-20T13:56:49+00:00",
+      "summary": "Våknet døv på det ene øret&nbsp;&nbsp;TV 2",
+      "sources": [
+        {
+          "name": "TV 2",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA0OU90SHp5SXdQZ3A0eHROSm1hNUZBN0xLcnBBMERUMV90S1hodlpVcFdSUDg2eVJtVTBlLTJsZ29Va0tveklpSUI3RDNhTFlwVXZrbDRjS19ZX2EwZlJmaEVTdXJtSWZZNkRjT1Z5S1lGWUNSOUl5TQ?oc=5"
+        }
+      ],
+      "query": "bihulebetennelse"
+    },
+    {
+      "id": "28422b7c9190",
+      "title": "Nyutgivelse, Julesanger | Gråt i bilen på fredag – sang inn julelåt på søndag: Nå kjemper Eva om gjev pris - Karmøynytt",
+      "published": "2026-12-16T08:14:28+00:00",
+      "summary": "Nyutgivelse, Julesanger | Gråt i bilen på fredag – sang inn julelåt på søndag: Nå kjemper Eva om gjev pris&nbsp;&nbsp;Karmøynytt",
+      "sources": [
+        {
+          "name": "Karmøynytt",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVjJHdkZ5cE0tUFJiWklSTGpKa2ZTbXpkNnJBNHZnY0lPVTY2d2Nud1NQWDFDZ2tLYm5iQ29yRlotRHI0MVhYeDVaV0JBcFNFRDVqU2dRR3AzdE4ydXFNNHIwcEVYNHhaeUhFV01wUUdQSmsydVcySEJ5Z2RVQ3VTcUFWZnVDd0Y2Z1VxT3JmUVBUZF9QbVRKQ09sQl9uUGY4SzN5VTI2aUdjYUdPVDk3WFdiNEFpaDMyekE?oc=5"
+        }
+      ],
+      "query": "bihulebetennelse"
+    },
+    {
+      "id": "dbb6193f65bb",
+      "title": "En 29 år gammel kvinne holdt nesten på å bli blind på grunn av en vanlig vane. - Vietnam.vn",
+      "published": "2026-12-16T01:28:00+00:00",
+      "summary": "En 29 år gammel kvinne holdt nesten på å bli blind på grunn av en vanlig vane.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNLW1aMFJ2VkFLSUUzNnI1VVFaWHJQbnpnVWdlaVNBa3otREtiLXZjS0lqZjFXeUV1WUs0b1B3WHFSSkVrRTNSOW1pazFZbzlPcmpfSkVIOWswQWFlVVNxajlaYUk3dkdYMjZ3MnhOSVRvTjVGR0IzQnJRWW03aW1GSTVBQjUtNy1L?oc=5"
+        }
+      ],
+      "query": "bihulebetennelse"
     }
   ]
 }
