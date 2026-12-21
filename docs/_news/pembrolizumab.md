@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Pembrolizumab. 9 predikerte indikasjoner."
 permalink: /news/pembrolizumab/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-21
 ---
 
 # Nyheter om Pembrolizumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Pembrolizumab?">
-<strong>Pembrolizumab</strong> har for tiden <strong>4 nyhetssaker</strong> og 9 predikerte indikasjoner.
+<strong>Pembrolizumab</strong> har for tiden <strong>6 nyhetssaker</strong> og 9 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Pembrolizumab med de s
 <p><a href="{{ '/drugs/pembrolizumab/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (4)
+## Relaterte nyheter (6)
+
+### [En mørk flekk på tåen som varte i 10 år ble diagnostisert som polar melanom.](https://news.google.com/rss/articles/CBMipwFBVV95cUxNLUx2NDNBXzJjUjg3djhIYkVEZGlVRXBmZklRbEhBNlpIZ3E0S2dpaVhmenpic0pqc1B3OFRJUE5JM1RwS3h0alE2X3RQVGZOdUYxV3NxVV9EN1pQT2NsRU5NVTRRbjdDU2MzTzB1elV5MFBHeE1qbFJ5d29jVDN5QllVSi0tMTVkZTA1RmxhVWdqVWpGY25FRTl1emVORHA1OUJMVU93cw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">melanom</span>
+
+<span class="news-basis">Sammenheng: “melanom” → opprinnelig indikasjon</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMipwFBVV95cUxNLUx2NDNBXzJjUjg3djhIYkVEZGlVRXBmZklRbEhBNlpIZ3E0S2dpaVhmenpic0pqc1B3OFRJUE5JM1RwS3h0alE2X3RQVGZOdUYxV3NxVV9EN1pQT2NsRU5NVTRRbjdDU2MzTzB1elV5MFBHeE1qbFJ5d29jVDN5QllVSi0tMTVkZTA1RmxhVWdqVWpGY25FRTl1emVORHA1OUJMVU93cw?oc=5)
+
+---
+
+### [Norsk studie viser lovende resultater for pasienter med føflekkreft (melanom) - Oslo Universitetssykehus](https://news.google.com/rss/articles/CBMijwFBVV95cUxPcUJENGZocWdNLWZ1NmNqN1NnYWJRY0JGN2ZSVUc1Y2IzdTB0YWFBTm04NEJhTzhidHNXYmQwMk1NOUpBdFkyaWc1MnhyUnMzQmkwX1pUcVZUNlZ3MDV3SHZSM1lrTFZHemRyZjV0Si1aRTFrdUE3eGpTTVNtbUJCWEZkNGFKOEtOREhQVThzcw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">føflekkreft</span>
+
+<span class="news-basis">Sammenheng: “føflekkreft” → opprinnelig indikasjon</span>
+
+Kilde: [Oslo Universitetssykehus](https://news.google.com/rss/articles/CBMijwFBVV95cUxPcUJENGZocWdNLWZ1NmNqN1NnYWJRY0JGN2ZSVUc1Y2IzdTB0YWFBTm04NEJhTzhidHNXYmQwMk1NOUpBdFkyaWc1MnhyUnMzQmkwX1pUcVZUNlZ3MDV3SHZSM1lrTFZHemRyZjV0Si1aRTFrdUE3eGpTTVNtbUJCWEZkNGFKOEtOREhQVThzcw?oc=5)
+
+---
 
 ### [Camilla (26) døde av føflekkreft – foreldrene jubler for strengere solariumsregler](https://news.google.com/rss/articles/CBMidEFVX3lxTE1VNEg2VmhnMl8tODRWS1ZTVGptZ0ZFU3F3WldyVU5jNDNOMXlhYlhoUExQWWw4VkRpakhyc0RFUVlValR1NzdHSlR6Zzh2SmlCTHZJNUN1QVozc0hRYWpBUXNhZElCZmVKX2ZmdWl2WE0xVnZG?oc=5)
 

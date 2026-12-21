@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Carfilzomib. 5 predikerte indikasjoner."
 permalink: /news/carfilzomib/
-last_modified_at: 2026-12-17
+last_modified_at: 2026-12-21
 ---
 
 # Nyheter om Carfilzomib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-17
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Carfilzomib?">
-<strong>Carfilzomib</strong> har for tiden <strong>3 nyhetssaker</strong> og 5 predikerte indikasjoner.
+<strong>Carfilzomib</strong> har for tiden <strong>4 nyhetssaker</strong> og 5 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Carfilzomib med de sis
 <p><a href="{{ '/drugs/carfilzomib/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (3)
+## Relaterte nyheter (4)
+
+### [Norsk studie viser lovende resultater for pasienter med føflekkreft (melanom) - Oslo Universitetssykehus](https://news.google.com/rss/articles/CBMijwFBVV95cUxPcUJENGZocWdNLWZ1NmNqN1NnYWJRY0JGN2ZSVUc1Y2IzdTB0YWFBTm04NEJhTzhidHNXYmQwMk1NOUpBdFkyaWc1MnhyUnMzQmkwX1pUcVZUNlZ3MDV3SHZSM1lrTFZHemRyZjV0Si1aRTFrdUE3eGpTTVNtbUJCWEZkNGFKOEtOREhQVThzcw?oc=5)
+
+2026-12-21 <span class="news-indication-tag">føflekkreft</span>
+
+<span class="news-basis">Sammenheng: “føflekkreft” → predikert indikasjon «melanoma» (L5)</span>
+
+Kilde: [Oslo Universitetssykehus](https://news.google.com/rss/articles/CBMijwFBVV95cUxPcUJENGZocWdNLWZ1NmNqN1NnYWJRY0JGN2ZSVUc1Y2IzdTB0YWFBTm04NEJhTzhidHNXYmQwMk1NOUpBdFkyaWc1MnhyUnMzQmkwX1pUcVZUNlZ3MDV3SHZSM1lrTFZHemRyZjV0Si1aRTFrdUE3eGpTTVNtbUJCWEZkNGFKOEtOREhQVThzcw?oc=5)
+
+---
 
 ### [Camilla (26) døde av føflekkreft – foreldrene jubler for strengere solariumsregler](https://news.google.com/rss/articles/CBMidEFVX3lxTE1VNEg2VmhnMl8tODRWS1ZTVGptZ0ZFU3F3WldyVU5jNDNOMXlhYlhoUExQWWw4VkRpakhyc0RFUVlValR1NzdHSlR6Zzh2SmlCTHZJNUN1QVozc0hRYWpBUXNhZElCZmVKX2ZmdWl2WE0xVnZG?oc=5)
 
