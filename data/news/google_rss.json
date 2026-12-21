@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T23:23:56.620596+00:00",
+  "fetched_at": "2026-12-21T05:19:57.469866+00:00",
   "source": "Google News Health RSS",
   "count": 100,
   "articles": [
@@ -64,16 +64,6 @@
       }
     },
     {
-      "id": "94b8ab635a3e",
-      "title": "Å forstå målrettede legemidler riktig | HTV vinner mot kreft - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOa0JyYk1hQ2xRT0RWLWx2Njc2RE95QTVQckJwcC1QSHhBQ3ZzbW82QWQ2aVIzcHdwLVJVZk1jV1RFbDdJZzE4eVdGSGZZTVpLRzJmOXBxQnBpSTZoNmQ5OUk4ZFlBNVRtRkZCd1M0ZjE2bDNMTHkyWERjY19qRGVCU2xGOFczTDFueVZuZw?oc=5",
-      "published": "2026-12-20T11:29:05+00:00",
-      "source": {
-        "name": "Vietnam.vn",
-        "url": "https://www.vietnam.vn"
-      }
-    },
-    {
       "id": "80f4a2769fce",
       "title": "Pasient fikk nesten fire ganger så mye medisin – BUP slår alarm - Trønder-Avisa",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWjVzWllyQ1VNUFBfV2h0MHFoRThpYkRNNnRLT1hsZUVnMkJTd1Jla0Q4Y3VkQkRKOVdDLXpkOVM2VktqRGpaTE9EelAyXzB4TmtweHc3Umh2ai1IMktWR1hTNkF4eThlQ3Z1cnNSYkN3aHUtdmdERS13RU1HOEJHNS1mSVVleEoxZUxoOWlnc2t0eXNaY00xcG90RQ?oc=5",
@@ -84,13 +74,13 @@
       }
     },
     {
-      "id": "e9ecca5f99b9",
-      "title": "Forskere fant nytt antibiotikum mot tuberkulose i kanadisk åker - Teknisk Ukeblad",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeTJOeGtzbnhGRVdUcWVzc3RNVjJJOUJSZFRqUVFXYzJINDBRTC1xejRUSTVCTTB5ZGVOMjRTX0JURjFDTUJfN1ZOaURsRWpvc1docXp0VUxIcnBhaVUtSldBdWctOUtldWQtMXBhNUxhY21OWGV2YkdoeHRyZktCeXp5Tk0xb3licGpWRHNzZEJJc1hBd2ZDbFNGUQ?oc=5",
-      "published": "2026-12-17T06:25:39+00:00",
+      "id": "94b8ab635a3e",
+      "title": "Å forstå målrettede legemidler riktig | HTV vinner mot kreft - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOa0JyYk1hQ2xRT0RWLWx2Njc2RE95QTVQckJwcC1QSHhBQ3ZzbW82QWQ2aVIzcHdwLVJVZk1jV1RFbDdJZzE4eVdGSGZZTVpLRzJmOXBxQnBpSTZoNmQ5OUk4ZFlBNVRtRkZCd1M0ZjE2bDNMTHkyWERjY19qRGVCU2xGOFczTDFueVZuZw?oc=5",
+      "published": "2026-12-20T11:29:05+00:00",
       "source": {
-        "name": "Teknisk Ukeblad",
-        "url": "https://www.tu.no"
+        "name": "Vietnam.vn",
+        "url": "https://www.vietnam.vn"
       }
     },
     {
@@ -174,6 +164,16 @@
       }
     },
     {
+      "id": "725394abdf29",
+      "title": "Vurderer ni nye medisiner - Sykepleien",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EZ2M3X24xdDV4VzVFZS1nM3VkZ2F0VE9UeHUwTmYtRmlucHNHSVZDTl9pMFRzdW45ckhmdHpzRVFUOElMVGRtZV9QMk53MEJ4OFlFZGlZSVFGU2s?oc=5",
+      "published": "2026-10-13T07:00:00+00:00",
+      "source": {
+        "name": "Sykepleien",
+        "url": "https://sykepleien.no"
+      }
+    },
+    {
       "id": "1a09e5514715",
       "title": "Nasjonal fagkonferanse – trening som medisin 2026 - Rådet for psykisk helse",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBOS1RZSDZKaURRRG5Fd1RfNng5VUpNZk1kcHZ0MFRnakc4MDY3aExxYVdxSUNVa0ZFX1pCVG5NaXhXNkk0TXhNQTZVWG5hbXVRekZGeDI2S3cxNWJXTktqenNHS1VaM0wtU3JXcHZhLVFqNVppUlJORkZzRFg?oc=5",
@@ -201,16 +201,6 @@
       "source": {
         "name": "Rådet for psykisk helse",
         "url": "https://psykiskhelse.no"
-      }
-    },
-    {
-      "id": "725394abdf29",
-      "title": "Vurderer ni nye medisiner - Sykepleien",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EZ2M3X24xdDV4VzVFZS1nM3VkZ2F0VE9UeHUwTmYtRmlucHNHSVZDTl9pMFRzdW45ckhmdHpzRVFUOElMVGRtZV9QMk53MEJ4OFlFZGlZSVFGU2s?oc=5",
-      "published": "2026-10-13T07:00:00+00:00",
-      "source": {
-        "name": "Sykepleien",
-        "url": "https://sykepleien.no"
       }
     },
     {
@@ -434,16 +424,6 @@
       }
     },
     {
-      "id": "ffc64f8bfef0",
-      "title": "I disse fylkene bruker de mest legemidler - NTB Kommunikasjon",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYmlkLUY1UFFJVUlzcmtnaV9DblNXaTBIcWYzZzFTVGZRblBhYVAteVF4Q3h5Ym9jMUVzQVlWbk9rcFB5TUhQX2RwWkZ2NVVpTXh5VHZNRlZFbm5uY0JwX1VNWDVweWE1Q2o0SlpSOElWb0RBc0hGRVpGRzIzTEEtRWlJMGxxd3dEWnpVTGhvWVRTWWkybDMwdFJIUXlGV0NkM01vY3l5MzVmNU5OVkxJUWhXVWx3QlNKeGhYUEdfSQ?oc=5",
-      "published": "2026-02-24T08:00:00+00:00",
-      "source": {
-        "name": "NTB Kommunikasjon",
-        "url": "https://kommunikasjon.ntb.no"
-      }
-    },
-    {
       "id": "18180cba806c",
       "title": "Helse, Lege | Flere medisiner fases ut: – Haster med å kontakte lege - Fredriksstad Blad",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMk5reHZuZzg1TnFLZU9PbmVSdmI5bFBBQ1c1WXRBZDFjLXM5dVducVdaOEVQbGQ0SndyemJMay1ObEZlU1IzVk00VDE3b2FpSlF0dUtmN2pXUGZVODFKTGJ1S1o4amVFMkp3OUxyV0FWbEQ1MUtFUkl5Slo1REhBVU00aFF6S0ZRZENGRjZ3?oc=5",
@@ -451,6 +431,16 @@
       "source": {
         "name": "Fredriksstad Blad",
         "url": "https://www.f-b.no"
+      }
+    },
+    {
+      "id": "ffc64f8bfef0",
+      "title": "I disse fylkene bruker de mest legemidler - NTB Kommunikasjon",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYmlkLUY1UFFJVUlzcmtnaV9DblNXaTBIcWYzZzFTVGZRblBhYVAteVF4Q3h5Ym9jMUVzQVlWbk9rcFB5TUhQX2RwWkZ2NVVpTXh5VHZNRlZFbm5uY0JwX1VNWDVweWE1Q2o0SlpSOElWb0RBc0hGRVpGRzIzTEEtRWlJMGxxd3dEWnpVTGhvWVRTWWkybDMwdFJIUXlGV0NkM01vY3l5MzVmNU5OVkxJUWhXVWx3QlNKeGhYUEdfSQ?oc=5",
+      "published": "2026-02-24T08:00:00+00:00",
+      "source": {
+        "name": "NTB Kommunikasjon",
+        "url": "https://kommunikasjon.ntb.no"
       }
     },
     {
@@ -634,16 +624,6 @@
       }
     },
     {
-      "id": "7968f7fadcfa",
-      "title": "Skriftlig spørsmål fra Julia Brännström Nordtug (FrP) til helse- og omsorgsministeren - Stortinget",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSURHODBIN2RFT2NFX2dyZEVtd2JlbWF6NUVDVkZndDRfQzZLNXlidUFiVTktOFpFWW9IUGwzLWsydm5SUGNLbzI3cTlvWFh6c0t1a1cyN3F1ck9COEZPdmR2NkxvVnFNcThiRHlpWkpCaXE5NjJtUEVFVjRMY3czWjRZdHRUR21sNWZHbGE0UEgzc25DLV9HaHEzRlJjTkNMR2xZRXpHR1lGcTRGTXhFazVrblgyYUZ2RDdDLQ?oc=5",
-      "published": "2026-01-08T04:32:46+00:00",
-      "source": {
-        "name": "Stortinget",
-        "url": "https://www.stortinget.no"
-      }
-    },
-    {
       "id": "73451a5edd86",
       "title": "Helse, Ramstad | Medisin til kreftsyke Simon (36) finnes, men staten betaler ikke: Nå må helseministeren svare - Budstikka",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaTJoTDluOS1TclUxRkhQSUN5TEYxWE1lQjhyckVhbHluZXBKU1hJdlR3SVNzd0Y4RUI3UDdTOUhnLWw5SVh4anpZbmh0WktUOUo2LUhfYjNUTndqSGZUTG0yRUQ3UVd3bVZWcTI3RXNPd2ZBVUM2ajlMQm1vWEkyaWZFd25qdmp5dllYcHpSSnczTTVFOW14QXNPemlwQXJjZ3Z4ZmhNM0JPODdqcTBvaVJXOUp3dTN2cnhQUzJhM2kzc0hHUV9seg?oc=5",
@@ -651,6 +631,16 @@
       "source": {
         "name": "Budstikka",
         "url": "https://www.budstikka.no"
+      }
+    },
+    {
+      "id": "deb33fff4a4c",
+      "title": "Skriftlig spørsmål fra Julia Brännström Nordtug (FrP) til helse- og omsorgsministeren - Stortinget.no",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSURHODBIN2RFT2NFX2dyZEVtd2JlbWF6NUVDVkZndDRfQzZLNXlidUFiVTktOFpFWW9IUGwzLWsydm5SUGNLbzI3cTlvWFh6c0t1a1cyN3F1ck9COEZPdmR2NkxvVnFNcThiRHlpWkpCaXE5NjJtUEVFVjRMY3czWjRZdHRUR21sNWZHbGE0UEgzc25DLV9HaHEzRlJjTkNMR2xZRXpHR1lGcTRGTXhFazVrblgyYUZ2RDdDLQ?oc=5",
+      "published": "2026-01-07T08:00:00+00:00",
+      "source": {
+        "name": "Stortinget.no",
+        "url": "https://www.stortinget.no"
       }
     },
     {
@@ -824,6 +814,16 @@
       }
     },
     {
+      "id": "563e4602cd43",
+      "title": "Medisin, Helse | Betaler i dyre dommer fra egen lomme – slankemedisin på topp ti - Sarpsborg Arbeiderblad",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPemlrREhLY0tBT2h1UFpyLXhybTNPUjBrVG5GYUUtbkE5dUQ1VlpDUi1uY2tVTE9tVXhhSFdSekFLbG5vMXhGc2MwdHpSSlZROTBjekt5aXhBZkprUF9ZdVRjeE9KQlMzcjJNSDBJUU5KVUR3azBiLWF6NkxUZENZVUczbXIzNlZVdDVpZ1B6ek5IajVSVGp6TWdR?oc=5",
+      "published": "2026-02-08T08:00:00+00:00",
+      "source": {
+        "name": "Sarpsborg Arbeiderblad",
+        "url": "https://www.sa.no"
+      }
+    },
+    {
       "id": "fd3f8ebd3f42",
       "title": "Helsehjelp og forebygging - Helsedirektoratet",
       "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNYnN6ZFJLd29qRUhBREtrNC1PTHR1X2s1Q3BNRkFCVFRrcTlhT0lleUtWZ2dKWVFvQUV0OFczejNJaXJLckh3WmFWMVRHbVdOOWxOT2N5YWo5SWcxVWtWd2laVW1fVEVacjVrWDVZSU1HYjJnbUhXZUJYV19PdVlUSlBVdkhFNFVYWTJybkJrdHJKdXN3dzdhYmFSOWZXNXk3N3FIQkwwN000YjhJMGRSRGpINFhvVDNVdlhLOEYzZG1jb2JWekdzc1kzbkZYTFJ2aWUtc2N4UUpNeGEyUDBIU2lsVVZuZHYtN1Y3Q0lpWXdvZlNoWmN2ZHFiUXdteEtGR2k5RzRqM1VMRTlSdS03MGExVVZ5MHRxdFE?oc=5",
@@ -994,13 +994,13 @@
       }
     },
     {
-      "id": "279c3f57ee49",
-      "title": "Egenadministrering av legemidler kan fremme mestring i psykisk helsevern - Sykepleien",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZTl2SVRXN1JVdHFYMzV3SXNmeWFac0ViSUR1R21RWTV0ak55MldiWEdfd1lHSVZFWkF0OHFmV1ZBQ1BLQUZHOUxFSGJxajgyZGxIc1M1elRHSnpxaFVpWVR5bDBLSFljWDdTbmVtWVpIVnBqUUpqdWJPck9EUU1LYXpVTENsYlhWMDRXdlFtUWIzUF91TnRsZGFfS1c0YXQtc1R3aXY5ZVRZZw?oc=5",
-      "published": "2023-05-02T07:00:00+00:00",
+      "id": "8809116d3e5f",
+      "title": "Utkast til legemiddelrundskriv må korrigerast - Fagforbundet",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTFRnZ1VvU1BHWmVSWEJlX1dxN0RuZXJJTnVlVjJjNmp4ZnVYMDhoWFYxVTgydnEyQVlTSlBBVnVmT0oxWG14M0FGV3FURzZzRkprVnp3emFrZmdfSHkxcUdwc01Wd09JZFR4U3Bfc0ZyYjJCZU54S3hMZkI0b2hkRE5IaTNDLWNIdUg4?oc=5",
+      "published": "2025-04-08T07:00:00+00:00",
       "source": {
-        "name": "Sykepleien",
-        "url": "https://sykepleien.no"
+        "name": "Fagforbundet",
+        "url": "https://www.fagforbundet.no"
       }
     }
   ]

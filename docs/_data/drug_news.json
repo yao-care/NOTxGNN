@@ -454,12 +454,12 @@
     {
       "url": "/news/dronedarone/",
       "title": "Nyheter om Dronedarone",
-      "count": 20
+      "count": 25
     },
     {
       "url": "/news/stroke/",
-      "title": "Nyheter om hjerneslag (stroke)",
-      "count": 20
+      "title": "Nyheter om slag (stroke)",
+      "count": 25
     }
   ],
   "/drugs/dupilumab/": [
@@ -1101,7 +1101,7 @@
     {
       "url": "/news/ofatumumab/",
       "title": "Nyheter om Ofatumumab",
-      "count": 38
+      "count": 41
     },
     {
       "url": "/news/cancer/",
@@ -1111,7 +1111,7 @@
     {
       "url": "/news/metastatic-neoplasm/",
       "title": "Nyheter om spredning (metastatic neoplasm)",
-      "count": 10
+      "count": 13
     }
   ],
   "/drugs/olanzapine/": [
@@ -1848,12 +1848,12 @@
     {
       "url": "/news/venetoclax/",
       "title": "Nyheter om Venetoclax",
-      "count": 10
+      "count": 13
     },
     {
       "url": "/news/metastatic-neoplasm/",
       "title": "Nyheter om spredning (metastatic neoplasm)",
-      "count": 10
+      "count": 13
     }
   ],
   "/drugs/vildagliptin/": [

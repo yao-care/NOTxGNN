@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nyheter om hjerneslag (stroke)"
+title: "Nyheter om slag (stroke)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om hjerneslag (stroke). 20 saker, 1 relaterte legemidler."
+description: "Helsenyheter om slag (stroke). 25 saker, 1 relaterte legemidler."
 permalink: /news/stroke/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
-# Nyheter om hjerneslag (stroke)
+# Nyheter om slag (stroke)
 
 [← Tilbake til nyhetsoversikten]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Hvilke nyheter finnes om hjerneslag (stroke)?">
-<strong>hjerneslag (stroke)</strong> har for tiden <strong>20 nyhetssaker</strong> og 1 relaterte legemidler.
+<p class="key-answer" data-question="Hvilke nyheter finnes om slag (stroke)?">
+<strong>slag (stroke)</strong> har for tiden <strong>25 nyhetssaker</strong> og 1 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">
-Denne siden samler de siste helsenyhetene om «hjerneslag» og viser separat legemidlene i NOTxGNN-databasen der de predikerte indikasjonene omfatter denne sykdommen, og dem der den opprinnelige indikasjonen nevner den.
+Denne siden samler de siste helsenyhetene om «slag» og viser separat legemidlene i NOTxGNN-databasen der de predikerte indikasjonene omfatter denne sykdommen, og dem der den opprinnelige indikasjonen nevner den.
 </div>
 
 <div class="related-drugs-card">
@@ -30,13 +30,53 @@ Denne siden samler de siste helsenyhetene om «hjerneslag» og viser separat leg
 </ul>
 </div>
 
-## Relaterte nyheter (20)
+## Relaterte nyheter (25)
+
+### [Slutten var akkurat som i Rocky: Begge krigerne falt i bakken i et gjensidig ødeleggende slag.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbmRDazQ4NlhQeFkyc2hVeUVnTHlHRjBwazhQZHhpbEt6UDZUSmdtS2ZMSFotOXdVVnc4cXhTazFQMkpjTXAyemhsem1MUlQ4VFFTdEMwVHlyN2duaFJ2RVM4X3pzVTlzcVdPME5seFJLWV9JMG1jUVlDRFQ1RTk2TGdseFlGRms3MFF4TFZmUmNwZUQtT0RXckhrUWhfTW9lcVZsWHJzTng?oc=5)
+
+2026-12-21
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbmRDazQ4NlhQeFkyc2hVeUVnTHlHRjBwazhQZHhpbEt6UDZUSmdtS2ZMSFotOXdVVnc4cXhTazFQMkpjTXAyemhsem1MUlQ4VFFTdEMwVHlyN2duaFJ2RVM4X3pzVTlzcVdPME5seFJLWV9JMG1jUVlDRFQ1RTk2TGdseFlGRms3MFF4TFZmUmNwZUQtT0RXckhrUWhfTW9lcVZsWHJzTng?oc=5)
+
+---
+
+### [- Jeg som har fått flest slag i trynet](https://news.google.com/rss/articles/CBMif0FVX3lxTE1wejRGUFhkWmNHeFA4WWZuckZObmE5SWdvNVBUU0R5OTdjaEhnNm5oWWhGRzQzNko5bnFXVzBpNnBYdDR3ZDJZcUZBcUhrcHRUWl9BQmlEbkJRZWhzOUlLT1JjcmNXT1M0U1c3Q1NWUUszVGxNeVdRb2NNaFVYdG8?oc=5)
+
+2026-12-20
+
+Kilde: [Seoghør.no](https://news.google.com/rss/articles/CBMif0FVX3lxTE1wejRGUFhkWmNHeFA4WWZuckZObmE5SWdvNVBUU0R5OTdjaEhnNm5oWWhGRzQzNko5bnFXVzBpNnBYdDR3ZDJZcUZBcUhrcHRUWl9BQmlEbkJRZWhzOUlLT1JjcmNXT1M0U1c3Q1NWUUszVGxNeVdRb2NNaFVYdG8?oc=5)
+
+---
+
+### [Sandnes, Rogaland Arboret | Første av sitt slag i Norge: – Ganske kult](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMmMwVjlHVjlKUGpkdUJrQWlJUzJXSExPVnIyOVZtRWtrbVhVZ3VSWThDVmNWdnZjQUZFSGxVM2lZbU1QU0o4Q0hydkcxWTFIajd2T0t3eXlPOEhQUHl3cmIyc29IUDd6QmNLMkJUdlZPVXc5TTB1SEEzNEJpMl9NWEl4Y2ZOWkl3Mlo0?oc=5)
+
+2026-12-20
+
+Kilde: [Sandnesposten](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMmMwVjlHVjlKUGpkdUJrQWlJUzJXSExPVnIyOVZtRWtrbVhVZ3VSWThDVmNWdnZjQUZFSGxVM2lZbU1QU0o4Q0hydkcxWTFIajd2T0t3eXlPOEhQUHl3cmIyc29IUDd6QmNLMkJUdlZPVXc5TTB1SEEzNEJpMl9NWEl4Y2ZOWkl3Mlo0?oc=5)
+
+---
+
+### [Nyheter, Hendelser | Personran i Sandviken: – Slag og trusler med kniv](https://news.google.com/rss/articles/CBMib0FVX3lxTE5JWE1ScV9SZ3lLZ09XQUYwdmdpMkVLRDVVUW1kemR1VWs0dXhZcUtUcGJ6enp6TTR4SjBMUXRuaWZ2TDUyNlEzRURMU1pUNlltbDhZSldfN0lobDdQMlJYMUtRX0xXLXFycGxDcWNidw?oc=5)
+
+2026-12-20
+
+Kilde: [Bergensavisen](https://news.google.com/rss/articles/CBMib0FVX3lxTE5JWE1ScV9SZ3lLZ09XQUYwdmdpMkVLRDVVUW1kemR1VWs0dXhZcUtUcGJ6enp6TTR4SjBMUXRuaWZ2TDUyNlEzRURMU1pUNlltbDhZSldfN0lobDdQMlJYMUtRX0xXLXFycGxDcWNidw?oc=5)
+
+---
 
 ### [USA: Eieren får hjerneslag, hunden sitter fast i bil i fem dager, hjertevarmende slutt.](https://news.google.com/rss/articles/CBMilgFBVV95cUxPenF0VGpCZTBGNzFacUpFUjFnOTVaVzZuVGdLdDVKTWdhU1NlVVoxbmp3Sk80a0VlY0Z0SjJuY0huOGdOaFdiaHcyVGduTTh6VVRmdDVjNG5iazdtWU1Ma0JyX29QRW9kMGtHS2pYemJia2U5UnRHcjVwdko4RzVJS1BNVXBhaE8zOGtzQlJHYWdIQVpSMlE?oc=5)
 
 2026-12-20
 
 Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxPenF0VGpCZTBGNzFacUpFUjFnOTVaVzZuVGdLdDVKTWdhU1NlVVoxbmp3Sk80a0VlY0Z0SjJuY0huOGdOaFdiaHcyVGduTTh6VVRmdDVjNG5iazdtWU1Ma0JyX29QRW9kMGtHS2pYemJia2U5UnRHcjVwdko4RzVJS1BNVXBhaE8zOGtzQlJHYWdIQVpSMlE?oc=5)
+
+---
+
+### [Ukrainsk etterretning: - Smertefullt slag](https://news.google.com/rss/articles/CBMihAFBVV95cUxPaHJuVkhtRWVmalFoM2VvY0tUOUc5YTBXYWNTaUJ5NUJGa2pjSmtTcXRmMTdEQ3c5YldjRDY3LThRcTRILTdqcHJmSkVDV1R5SFQ1eVFZN1ZodzJqQVFiZXQ4R1RDVHdLY2ZHSkVRbG1QcGljUTlvTVdMN2RVWWNRUTU5Z0w?oc=5)
+
+2026-12-20
+
+Kilde: [Dagbladet](https://news.google.com/rss/articles/CBMihAFBVV95cUxPaHJuVkhtRWVmalFoM2VvY0tUOUc5YTBXYWNTaUJ5NUJGa2pjSmtTcXRmMTdEQ3c5YldjRDY3LThRcTRILTdqcHJmSkVDV1R5SFQ1eVFZN1ZodzJqQVFiZXQ4R1RDVHdLY2ZHSkVRbG1QcGljUTlvTVdMN2RVWWNRUTU5Z0w?oc=5)
 
 ---
 
