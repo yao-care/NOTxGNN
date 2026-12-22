@@ -1,6 +1,6 @@
 {
   "generated": "2026-12-22",
-  "total_count": 527,
+  "total_count": 520,
   "source": "NOTxGNN",
   "drugs": [
     {
@@ -1254,16 +1254,6 @@
       "url": "/drugs/degarelix/"
     },
     {
-      "slug": "degarelix-acetate",
-      "name": "Degarelix Acetate",
-      "evidence_level": "L5",
-      "indication_count": 10,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/degarelix-acetate/"
-    },
-    {
       "slug": "delamanid",
       "name": "Delamanid",
       "evidence_level": "L5",
@@ -1914,16 +1904,6 @@
       "url": "/drugs/fentanyl/"
     },
     {
-      "slug": "fentanyl-citrate",
-      "name": "Fentanyl Citrate",
-      "evidence_level": "L5",
-      "indication_count": 2,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/fentanyl-citrate/"
-    },
-    {
       "slug": "ferric-maltol",
       "name": "Ferric Maltol",
       "evidence_level": "L5",
@@ -2042,16 +2022,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/ganirelix/"
-    },
-    {
-      "slug": "ganirelix-acetate",
-      "name": "Ganirelix Acetate",
-      "evidence_level": "L5",
-      "indication_count": 10,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/ganirelix-acetate/"
     },
     {
       "slug": "gefitinib",
@@ -2384,16 +2354,6 @@
       "url": "/drugs/indacaterol/"
     },
     {
-      "slug": "indacaterol-acetate",
-      "name": "Indacaterol Acetate",
-      "evidence_level": "L5",
-      "indication_count": 10,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/indacaterol-acetate/"
-    },
-    {
       "slug": "inotersen-sodium",
       "name": "Inotersen Sodium",
       "evidence_level": "L5",
@@ -2522,16 +2482,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/ivabradine/"
-    },
-    {
-      "slug": "ivabradine-hydrochloride",
-      "name": "Ivabradine Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 6,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/ivabradine-hydrochloride/"
     },
     {
       "slug": "ivosidenib",
@@ -2952,16 +2902,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/memantine/"
-    },
-    {
-      "slug": "memantine-hydrochloride",
-      "name": "Memantine Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 4,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/memantine-hydrochloride/"
     },
     {
       "slug": "mepolizumab",
@@ -3512,16 +3452,6 @@
       "predicted_indication": "",
       "txgnn_score": "",
       "url": "/drugs/palonosetron/"
-    },
-    {
-      "slug": "palonosetron-hydrochloride",
-      "name": "Palonosetron Hydrochloride",
-      "evidence_level": "L5",
-      "indication_count": 4,
-      "original_indication": "",
-      "predicted_indication": "",
-      "txgnn_score": "",
-      "url": "/drugs/palonosetron-hydrochloride/"
     },
     {
       "slug": "panitumumab",

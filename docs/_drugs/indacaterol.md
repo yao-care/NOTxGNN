@@ -5,6 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 214
 evidence_level: L5
 indication_count: 10
+drugbank_id: DB05039
 last_modified_at: 2026-11-24
 description: "Indacaterol: predikert ny indikasjon Nefrogent syndrom med uhensiktsmessig antidiurese (evidensnivå L5). Opprinnelig indikasjon: Kronisk obstruktiv lungesykdom (KOLS)"
 monitor_inn: "INDACATEROL"

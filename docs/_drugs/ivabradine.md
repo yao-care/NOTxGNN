@@ -5,6 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 225
 evidence_level: L5
 indication_count: 6
+drugbank_id: DB09083
 monitor_inn: "IVABRADINE"
 predicted_indications: ["hypertrichosis (disease)", "Ambras type hypertrichosis universalis congenita", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "nephrogenic syndrome of inappropriate antidiuresis"]
 last_modified_at: 2026-11-24

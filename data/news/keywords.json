@@ -1,6 +1,6 @@
 {
   "generated": "2026-03-29",
-  "drug_count": 527,
+  "drug_count": 520,
   "drugs": [
     {
       "slug": "abacavir",
@@ -1378,17 +1378,6 @@
       "url": "/drugs/degarelix/"
     },
     {
-      "slug": "degarelix-acetate",
-      "name": "Degarelix Acetate",
-      "keywords": {
-        "en": [
-          "degarelix acetate"
-        ],
-        "no": []
-      },
-      "url": "/drugs/degarelix-acetate/"
-    },
-    {
       "slug": "delamanid",
       "name": "Delamanid",
       "keywords": {
@@ -2104,17 +2093,6 @@
       "url": "/drugs/fentanyl/"
     },
     {
-      "slug": "fentanyl-citrate",
-      "name": "Fentanyl Citrate",
-      "keywords": {
-        "en": [
-          "fentanyl citrate"
-        ],
-        "no": []
-      },
-      "url": "/drugs/fentanyl-citrate/"
-    },
-    {
       "slug": "ferric-maltol",
       "name": "Ferric Maltol",
       "keywords": {
@@ -2245,17 +2223,6 @@
         "no": []
       },
       "url": "/drugs/ganirelix/"
-    },
-    {
-      "slug": "ganirelix-acetate",
-      "name": "Ganirelix Acetate",
-      "keywords": {
-        "en": [
-          "ganirelix acetate"
-        ],
-        "no": []
-      },
-      "url": "/drugs/ganirelix-acetate/"
     },
     {
       "slug": "gefitinib",
@@ -2621,17 +2588,6 @@
       "url": "/drugs/indacaterol/"
     },
     {
-      "slug": "indacaterol-acetate",
-      "name": "Indacaterol Acetate",
-      "keywords": {
-        "en": [
-          "indacaterol acetate"
-        ],
-        "no": []
-      },
-      "url": "/drugs/indacaterol-acetate/"
-    },
-    {
       "slug": "inotersen-sodium",
       "name": "Inotersen Sodium",
       "keywords": {
@@ -2773,17 +2729,6 @@
         "no": []
       },
       "url": "/drugs/ivabradine/"
-    },
-    {
-      "slug": "ivabradine-hydrochloride",
-      "name": "Ivabradine Hydrochloride",
-      "keywords": {
-        "en": [
-          "ivabradine hydrochloride"
-        ],
-        "no": []
-      },
-      "url": "/drugs/ivabradine-hydrochloride/"
     },
     {
       "slug": "ivosidenib",
@@ -3246,17 +3191,6 @@
         "no": []
       },
       "url": "/drugs/memantine/"
-    },
-    {
-      "slug": "memantine-hydrochloride",
-      "name": "Memantine Hydrochloride",
-      "keywords": {
-        "en": [
-          "memantine hydrochloride"
-        ],
-        "no": []
-      },
-      "url": "/drugs/memantine-hydrochloride/"
     },
     {
       "slug": "mepolizumab",
@@ -3862,17 +3796,6 @@
         "no": []
       },
       "url": "/drugs/palonosetron/"
-    },
-    {
-      "slug": "palonosetron-hydrochloride",
-      "name": "Palonosetron Hydrochloride",
-      "keywords": {
-        "en": [
-          "palonosetron hydrochloride"
-        ],
-        "no": []
-      },
-      "url": "/drugs/palonosetron-hydrochloride/"
     },
     {
       "slug": "panitumumab",
@@ -6248,7 +6171,6 @@
       "related_basis": {},
       "original_drugs": [
         "memantine",
-        "memantine-hydrochloride",
         "rivastigmine"
       ]
     },
@@ -7853,7 +7775,6 @@
         "lasmiditan",
         "lasmiditan-succinate",
         "palonosetron",
-        "palonosetron-hydrochloride",
         "parathyroid-hormone",
         "rimegepant",
         "thyrotropin-alfa"
@@ -7886,12 +7807,6 @@
         "palonosetron": [
           {
             "name": "atrofoderma vermiculata (atrophoderma vermiculata)",
-            "level": "L5"
-          }
-        ],
-        "palonosetron-hydrochloride": [
-          {
-            "name": "atrophoderma vermiculata",
             "level": "L5"
           }
         ],
@@ -7929,7 +7844,6 @@
         "lasmiditan",
         "lasmiditan-succinate",
         "palonosetron",
-        "palonosetron-hydrochloride",
         "parathyroid-hormone",
         "rimegepant",
         "thyrotropin-alfa"
@@ -7954,12 +7868,6 @@
           }
         ],
         "palonosetron": [
-          {
-            "name": "ulerythema ophryogenesis",
-            "level": "L5"
-          }
-        ],
-        "palonosetron-hydrochloride": [
           {
             "name": "ulerythema ophryogenesis",
             "level": "L5"
@@ -8171,7 +8079,6 @@
         "caffeine-citrate",
         "dexmedetomidine-hydrochloride",
         "indacaterol",
-        "indacaterol-acetate",
         "ketorolac",
         "phenylephrine"
       ],
@@ -8201,12 +8108,6 @@
           }
         ],
         "indacaterol": [
-          {
-            "name": "trigeminal autonomic cephalalgia",
-            "level": "L5"
-          }
-        ],
-        "indacaterol-acetate": [
           {
             "name": "trigeminal autonomic cephalalgia",
             "level": "L5"
@@ -11084,7 +10985,6 @@
         "corifollitropin-alfa",
         "erdafitinib",
         "memantine",
-        "memantine-hydrochloride",
         "mexiletine-hydrochloride",
         "parecoxib-sodium",
         "prasugrel",
@@ -11120,12 +11020,6 @@
         "memantine": [
           {
             "name": "pulmonal hypertensjon (pulmonary hypertension)",
-            "level": "L5"
-          }
-        ],
-        "memantine-hydrochloride": [
-          {
-            "name": "Pulmonal hypertensjon (pulmonary hypertension)",
             "level": "L5"
           }
         ],
@@ -11248,11 +11142,8 @@
         "bimatoprost",
         "cetrorelix",
         "degarelix",
-        "degarelix-acetate",
         "ganirelix",
-        "ganirelix-acetate",
         "ivabradine",
-        "ivabradine-hydrochloride",
         "mexiletine-hydrochloride",
         "nitric-oxide",
         "silodosin",
@@ -11292,33 +11183,15 @@
             "level": "L5"
           }
         ],
-        "degarelix-acetate": [
-          {
-            "name": "malformation syndrome with odontal and/or periodontal component",
-            "level": "L5"
-          }
-        ],
         "ganirelix": [
           {
             "name": "Malformasjonssyndrom med tann- og/eller tannkjøttkomponent (malformation syndrome with odontal and/or periodontal component)",
             "level": "L5"
           }
         ],
-        "ganirelix-acetate": [
-          {
-            "name": "malformation syndrome with odontal and/or periodontal component",
-            "level": "L5"
-          }
-        ],
         "ivabradine": [
           {
             "name": "Malformasjonssyndrom med tann- og/eller tannkjøttkomponent (malformation syndrome with odontal and/or periodontal component)",
-            "level": "L5"
-          }
-        ],
-        "ivabradine-hydrochloride": [
-          {
-            "name": "malformation syndrome with odontal and/or periodontal component",
             "level": "L5"
           }
         ],
@@ -11475,12 +11348,9 @@
         "bosentan",
         "cetrorelix",
         "degarelix",
-        "degarelix-acetate",
         "ganirelix",
-        "ganirelix-acetate",
         "indacaterol",
         "ivabradine",
-        "ivabradine-hydrochloride",
         "mexiletine-hydrochloride",
         "nitric-oxide",
         "silodosin",
@@ -11518,19 +11388,7 @@
             "level": "L5"
           }
         ],
-        "degarelix-acetate": [
-          {
-            "name": "Hypertrikose (hypertrichosis (disease))",
-            "level": "L5"
-          }
-        ],
         "ganirelix": [
-          {
-            "name": "Hypertrikose (hypertrichosis (disease))",
-            "level": "L5"
-          }
-        ],
-        "ganirelix-acetate": [
           {
             "name": "Hypertrikose (hypertrichosis (disease))",
             "level": "L5"
@@ -11543,12 +11401,6 @@
           }
         ],
         "ivabradine": [
-          {
-            "name": "Hypertrikose (hypertrichosis (disease))",
-            "level": "L5"
-          }
-        ],
-        "ivabradine-hydrochloride": [
           {
             "name": "Hypertrikose (hypertrichosis (disease))",
             "level": "L5"
@@ -11601,11 +11453,8 @@
         "bimatoprost",
         "cetrorelix",
         "degarelix",
-        "degarelix-acetate",
         "ganirelix",
-        "ganirelix-acetate",
         "ivabradine",
-        "ivabradine-hydrochloride",
         "mexiletine-hydrochloride",
         "nitric-oxide",
         "silodosin",
@@ -11643,31 +11492,13 @@
             "level": "L5"
           }
         ],
-        "degarelix-acetate": [
-          {
-            "name": "syndrome with a Dandy-Walker malformation as major feature",
-            "level": "L5"
-          }
-        ],
         "ganirelix": [
           {
             "name": "syndrome with a Dandy-Walker malformation as major feature",
             "level": "L5"
           }
         ],
-        "ganirelix-acetate": [
-          {
-            "name": "syndrome with a Dandy-Walker malformation as major feature",
-            "level": "L5"
-          }
-        ],
         "ivabradine": [
-          {
-            "name": "syndrome with a Dandy-Walker malformation as major feature",
-            "level": "L5"
-          }
-        ],
-        "ivabradine-hydrochloride": [
           {
             "name": "syndrome with a Dandy-Walker malformation as major feature",
             "level": "L5"
@@ -13159,10 +12990,8 @@
         "inclisiran",
         "lacosamide",
         "memantine",
-        "memantine-hydrochloride",
         "mexiletine-hydrochloride",
         "palonosetron",
-        "palonosetron-hydrochloride",
         "parathyroid-hormone",
         "parecoxib-sodium",
         "prasugrel",
@@ -13228,12 +13057,6 @@
             "level": "L5"
           }
         ],
-        "memantine-hydrochloride": [
-          {
-            "name": "migraine disorder",
-            "level": "L5"
-          }
-        ],
         "mexiletine-hydrochloride": [
           {
             "name": "migraine disorder",
@@ -13243,12 +13066,6 @@
         "palonosetron": [
           {
             "name": "migrene (migraine disorder)",
-            "level": "L5"
-          }
-        ],
-        "palonosetron-hydrochloride": [
-          {
-            "name": "Migrene (migraine disorder)",
             "level": "L5"
           }
         ],
@@ -13328,13 +13145,10 @@
         "aprepitant",
         "dexmedetomidine-hydrochloride",
         "fentanyl",
-        "fentanyl-citrate",
         "fosaprepitant",
         "granisetron",
         "indacaterol",
-        "indacaterol-acetate",
         "ivabradine",
-        "ivabradine-hydrochloride",
         "lacosamide",
         "mannitol",
         "mexiletine-hydrochloride",
@@ -13359,12 +13173,6 @@
             "level": "L5"
           }
         ],
-        "fentanyl-citrate": [
-          {
-            "name": "Nefrogent syndrom med uhensiktsmessig antidiurese (nephrogenic syndrome of inappropriate antidiuresis)",
-            "level": "L5"
-          }
-        ],
         "fosaprepitant": [
           {
             "name": "Nefrogent syndrom med uhensiktsmessig antidiurese (nephrogenic syndrome of inappropriate antidiuresis)",
@@ -13383,21 +13191,9 @@
             "level": "L5"
           }
         ],
-        "indacaterol-acetate": [
-          {
-            "name": "Nefrogent syndrom med uhensiktsmessig antidiurese (nephrogenic syndrome of inappropriate antidiuresis)",
-            "level": "L5"
-          }
-        ],
         "ivabradine": [
           {
             "name": "Nefrogent syndrom med uhensiktsmessig antidiurese (nephrogenic syndrome of inappropriate antidiuresis)",
-            "level": "L5"
-          }
-        ],
-        "ivabradine-hydrochloride": [
-          {
-            "name": "nephrogenic syndrome of inappropriate antidiuresis",
             "level": "L5"
           }
         ],
@@ -13518,13 +13314,9 @@
         "bimatoprost",
         "cetrorelix",
         "degarelix",
-        "degarelix-acetate",
         "ganirelix",
-        "ganirelix-acetate",
         "indacaterol",
-        "indacaterol-acetate",
         "ivabradine",
-        "ivabradine-hydrochloride",
         "mexiletine-hydrochloride",
         "nitric-oxide",
         "silodosin",
@@ -13558,19 +13350,7 @@
             "level": "L5"
           }
         ],
-        "degarelix-acetate": [
-          {
-            "name": "Ambras type hypertrichosis universalis congenita",
-            "level": "L5"
-          }
-        ],
         "ganirelix": [
-          {
-            "name": "Ambras type hypertrichosis universalis congenita",
-            "level": "L5"
-          }
-        ],
-        "ganirelix-acetate": [
           {
             "name": "Ambras type hypertrichosis universalis congenita",
             "level": "L5"
@@ -13582,19 +13362,7 @@
             "level": "L5"
           }
         ],
-        "indacaterol-acetate": [
-          {
-            "name": "Ambras type hypertrichosis universalis congenita",
-            "level": "L5"
-          }
-        ],
         "ivabradine": [
-          {
-            "name": "Ambras type hypertrichosis universalis congenita",
-            "level": "L5"
-          }
-        ],
-        "ivabradine-hydrochloride": [
           {
             "name": "Ambras type hypertrichosis universalis congenita",
             "level": "L5"
@@ -13659,7 +13427,6 @@
         "corifollitropin-alfa",
         "erdafitinib",
         "memantine",
-        "memantine-hydrochloride",
         "prasugrel",
         "tadalafil",
         "thyrotropin-alfa"
@@ -13690,12 +13457,6 @@
           }
         ],
         "memantine": [
-          {
-            "name": "kyphoscoliotic heart disease",
-            "level": "L5"
-          }
-        ],
-        "memantine-hydrochloride": [
           {
             "name": "kyphoscoliotic heart disease",
             "level": "L5"
@@ -13735,11 +13496,8 @@
         "bimatoprost",
         "cetrorelix",
         "degarelix",
-        "degarelix-acetate",
         "ganirelix",
-        "ganirelix-acetate",
         "ivabradine",
-        "ivabradine-hydrochloride",
         "mexiletine-hydrochloride",
         "nitric-oxide",
         "silodosin",
@@ -13770,31 +13528,13 @@
             "level": "L5"
           }
         ],
-        "degarelix-acetate": [
-          {
-            "name": "isolated genetic hair shaft abnormality",
-            "level": "L5"
-          }
-        ],
         "ganirelix": [
           {
             "name": "isolated genetic hair shaft abnormality",
             "level": "L5"
           }
         ],
-        "ganirelix-acetate": [
-          {
-            "name": "isolated genetic hair shaft abnormality",
-            "level": "L5"
-          }
-        ],
         "ivabradine": [
-          {
-            "name": "isolated genetic hair shaft abnormality",
-            "level": "L5"
-          }
-        ],
-        "ivabradine-hydrochloride": [
           {
             "name": "isolated genetic hair shaft abnormality",
             "level": "L5"
@@ -16548,10 +16288,8 @@
         "inclisiran",
         "lacosamide",
         "memantine",
-        "memantine-hydrochloride",
         "mexiletine-hydrochloride",
         "palonosetron",
-        "palonosetron-hydrochloride",
         "parathyroid-hormone",
         "parecoxib-sodium",
         "prasugrel",
@@ -16612,12 +16350,6 @@
             "level": "L5"
           }
         ],
-        "memantine-hydrochloride": [
-          {
-            "name": "migraine with brainstem aura",
-            "level": "L5"
-          }
-        ],
         "mexiletine-hydrochloride": [
           {
             "name": "migraine with brainstem aura",
@@ -16627,12 +16359,6 @@
         "palonosetron": [
           {
             "name": "Migrene med hjernestammeaura (migraine with brainstem aura)",
-            "level": "L5"
-          }
-        ],
-        "palonosetron-hydrochloride": [
-          {
-            "name": "migraine with brainstem aura",
             "level": "L5"
           }
         ],
@@ -23994,8 +23720,7 @@
       ],
       "related_drugs": [
         "cetrorelix",
-        "ganirelix",
-        "ganirelix-acetate"
+        "ganirelix"
       ],
       "related_basis": {
         "cetrorelix": [
@@ -24005,12 +23730,6 @@
           }
         ],
         "ganirelix": [
-          {
-            "name": "persistent fetal circulation syndrome",
-            "level": "L5"
-          }
-        ],
-        "ganirelix-acetate": [
           {
             "name": "persistent fetal circulation syndrome",
             "level": "L5"
@@ -24030,9 +23749,7 @@
       "related_drugs": [
         "cetrorelix",
         "degarelix",
-        "degarelix-acetate",
         "ganirelix",
-        "ganirelix-acetate",
         "silodosin",
         "tadalafil"
       ],
@@ -24049,19 +23766,7 @@
             "level": "L5"
           }
         ],
-        "degarelix-acetate": [
-          {
-            "name": "familial isolated trichomegaly",
-            "level": "L5"
-          }
-        ],
         "ganirelix": [
-          {
-            "name": "familial isolated trichomegaly",
-            "level": "L5"
-          }
-        ],
-        "ganirelix-acetate": [
           {
             "name": "familial isolated trichomegaly",
             "level": "L5"
@@ -24098,9 +23803,7 @@
       "related_drugs": [
         "cetrorelix",
         "degarelix",
-        "degarelix-acetate",
-        "ganirelix",
-        "ganirelix-acetate"
+        "ganirelix"
       ],
       "related_basis": {
         "cetrorelix": [
@@ -24115,19 +23818,7 @@
             "level": "L5"
           }
         ],
-        "degarelix-acetate": [
-          {
-            "name": "familial male-limited precocious puberty",
-            "level": "L5"
-          }
-        ],
         "ganirelix": [
-          {
-            "name": "familial male-limited precocious puberty",
-            "level": "L5"
-          }
-        ],
-        "ganirelix-acetate": [
           {
             "name": "familial male-limited precocious puberty",
             "level": "L5"
@@ -24146,8 +23837,7 @@
       },
       "related_drugs": [
         "cetrorelix",
-        "ganirelix",
-        "ganirelix-acetate"
+        "ganirelix"
       ],
       "related_basis": {
         "cetrorelix": [
@@ -24157,12 +23847,6 @@
           }
         ],
         "ganirelix": [
-          {
-            "name": "aromatase excess syndrome",
-            "level": "L5"
-          }
-        ],
-        "ganirelix-acetate": [
           {
             "name": "aromatase excess syndrome",
             "level": "L5"
@@ -24182,9 +23866,7 @@
       "related_drugs": [
         "cetrorelix",
         "degarelix",
-        "degarelix-acetate",
-        "ganirelix",
-        "ganirelix-acetate"
+        "ganirelix"
       ],
       "related_basis": {
         "cetrorelix": [
@@ -24199,19 +23881,7 @@
             "level": "L5"
           }
         ],
-        "degarelix-acetate": [
-          {
-            "name": "centra precocious puberty 1",
-            "level": "L5"
-          }
-        ],
         "ganirelix": [
-          {
-            "name": "centra precocious puberty 1",
-            "level": "L5"
-          }
-        ],
-        "ganirelix-acetate": [
           {
             "name": "centra precocious puberty 1",
             "level": "L5"
@@ -27424,7 +27094,6 @@
       ],
       "related_drugs": [
         "degarelix",
-        "degarelix-acetate",
         "delamanid",
         "granisetron",
         "pseudoephedrine"
@@ -27433,12 +27102,6 @@
         "degarelix": [
           {
             "name": "allergisk urticaria (allergic urticaria)",
-            "level": "L5"
-          }
-        ],
-        "degarelix-acetate": [
-          {
-            "name": "allergic urticaria",
             "level": "L5"
           }
         ],
@@ -27480,17 +27143,10 @@
       ],
       "related_drugs": [
         "degarelix",
-        "degarelix-acetate",
         "granisetron"
       ],
       "related_basis": {
         "degarelix": [
-          {
-            "name": "cold urticaria",
-            "level": "L5"
-          }
-        ],
-        "degarelix-acetate": [
           {
             "name": "cold urticaria",
             "level": "L5"
@@ -27855,7 +27511,6 @@
       "related_drugs": [
         "dexmedetomidine-hydrochloride",
         "indacaterol",
-        "indacaterol-acetate",
         "ketorolac",
         "mexiletine-hydrochloride",
         "varenicline"
@@ -27870,12 +27525,6 @@
         "indacaterol": [
           {
             "name": "hodepinelidelse (headache disorder)",
-            "level": "L5"
-          }
-        ],
-        "indacaterol-acetate": [
-          {
-            "name": "headache disorder",
             "level": "L5"
           }
         ],
@@ -27942,7 +27591,8 @@
       },
       "original_drugs": [
         "ciclosporin",
-        "olopatadine"
+        "olopatadine",
+        "olopatadine-hydrochloride"
       ]
     },
     {
@@ -32138,7 +31788,6 @@
       ],
       "related_drugs": [
         "fentanyl",
-        "fentanyl-citrate",
         "granisetron",
         "guanfacine",
         "guanfacine-hydrochloride",
@@ -32149,12 +31798,6 @@
         "fentanyl": [
           {
             "name": "Tourettes syndrom (Tourette syndrome)",
-            "level": "L5"
-          }
-        ],
-        "fentanyl-citrate": [
-          {
-            "name": "Tourette syndrome",
             "level": "L5"
           }
         ],
@@ -34698,17 +34341,10 @@
         "no": []
       },
       "related_drugs": [
-        "indacaterol",
-        "indacaterol-acetate"
+        "indacaterol"
       ],
       "related_basis": {
         "indacaterol": [
-          {
-            "name": "paratenonitis",
-            "level": "L5"
-          }
-        ],
-        "indacaterol-acetate": [
           {
             "name": "paratenonitis",
             "level": "L5"
@@ -34733,17 +34369,10 @@
         "kalsifiserende tendinitt"
       ],
       "related_drugs": [
-        "indacaterol",
-        "indacaterol-acetate"
+        "indacaterol"
       ],
       "related_basis": {
         "indacaterol": [
-          {
-            "name": "calcific tendinitis",
-            "level": "L5"
-          }
-        ],
-        "indacaterol-acetate": [
           {
             "name": "calcific tendinitis",
             "level": "L5"
@@ -34761,17 +34390,10 @@
         "no": []
       },
       "related_drugs": [
-        "indacaterol",
-        "indacaterol-acetate"
+        "indacaterol"
       ],
       "related_basis": {
         "indacaterol": [
-          {
-            "name": "bronchial disease",
-            "level": "L5"
-          }
-        ],
-        "indacaterol-acetate": [
           {
             "name": "bronchial disease",
             "level": "L5"
@@ -34794,17 +34416,10 @@
         "myositt"
       ],
       "related_drugs": [
-        "indacaterol",
-        "indacaterol-acetate"
+        "indacaterol"
       ],
       "related_basis": {
         "indacaterol": [
-          {
-            "name": "myositis",
-            "level": "L5"
-          }
-        ],
-        "indacaterol-acetate": [
           {
             "name": "myositis",
             "level": "L5"
@@ -34832,19 +34447,12 @@
       ],
       "related_drugs": [
         "indacaterol",
-        "indacaterol-acetate",
         "regadenoson"
       ],
       "related_basis": {
         "indacaterol": [
           {
             "name": "Anafylaksi (anaphylaxis)",
-            "level": "L5"
-          }
-        ],
-        "indacaterol-acetate": [
-          {
-            "name": "anaphylaxis",
             "level": "L5"
           }
         ],

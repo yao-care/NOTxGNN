@@ -5,6 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 174
 evidence_level: L5
 indication_count: 2
+drugbank_id: DB00813
 last_modified_at: 2026-11-24
 description: "Fentanyl: predikert ny indikasjon Nefrogent syndrom med uhensiktsmessig antidiurese (evidensnivå L5). Opprinnelig indikasjon: Smerte"
 monitor_inn: "FENTANYL"

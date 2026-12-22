@@ -41,6 +41,7 @@
         "AuTxGNN",
         "CHTxGNN",
         "CaTxGNN",
+        "EuTxGNN",
         "HkTxGNN",
         "KrTxGNN",
         "UkTxGNN"
@@ -214,7 +215,7 @@
       ]
     },
     "db00377": {
-      "page": "palonosetron_hydrochloride",
+      "page": "palonosetron",
       "how": "drugbank_id"
     },
     "db00379": {
@@ -278,7 +279,7 @@
       ]
     },
     "db00813": {
-      "page": "fentanyl_citrate",
+      "page": "fentanyl",
       "how": "drugbank_id"
     },
     "db00852": {
@@ -404,7 +405,7 @@
       ]
     },
     "db01043": {
-      "page": "memantine_hydrochloride",
+      "page": "memantine",
       "how": "drugbank_id"
     },
     "db01219": {
@@ -448,7 +449,7 @@
       ]
     },
     "db05039": {
-      "page": "indacaterol_acetate",
+      "page": "indacaterol",
       "how": "drugbank_id"
     },
     "db05084": {
@@ -588,7 +589,7 @@
       ]
     },
     "db06699": {
-      "page": "degarelix_acetate",
+      "page": "degarelix",
       "how": "drugbank_id"
     },
     "db06713": {
@@ -619,7 +620,7 @@
       ]
     },
     "db06785": {
-      "page": "ganirelix_acetate",
+      "page": "ganirelix",
       "how": "drugbank_id"
     },
     "db06802": {
@@ -650,6 +651,7 @@
       "sources": [
         "CHTxGNN",
         "DkTxGNN",
+        "EuTxGNN",
         "HkTxGNN",
         "KrTxGNN"
       ]
@@ -692,7 +694,7 @@
       ]
     },
     "db09083": {
-      "page": "ivabradine_hydrochloride",
+      "page": "ivabradine",
       "how": "drugbank_id"
     },
     "db09107": {
@@ -897,7 +899,8 @@
       "page": "diroximel_fumarate",
       "sources": [
         "AuTxGNN",
-        "CHTxGNN"
+        "CHTxGNN",
+        "EuTxGNN"
       ]
     },
     "db14901": {

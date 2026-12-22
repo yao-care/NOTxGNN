@@ -3,7 +3,7 @@ layout: default
 title: Kun modellprediksjon (L5)
 nav_order: 23
 permalink: /evidence-low/
-description: "442 legemidler på evidensnivå L5 på dette nettstedet (Norge), f.eks. Denosumab, Metformin, Metformin Hydrochloride, med viktigste predikerte indikasjon, sentrale EU-godkjenninger (EMA) og kontrollogg for hvert."
+description: "435 legemidler på evidensnivå L5 på dette nettstedet (Norge), f.eks. Denosumab, Metformin, Metformin Hydrochloride, med viktigste predikerte indikasjon, sentrale EU-godkjenninger (EMA) og kontrollogg for hvert."
 ---
 
 # Kun modellprediksjon (L5)

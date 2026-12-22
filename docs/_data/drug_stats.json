@@ -1,12 +1,12 @@
 {
   "generated": "2026-12-22",
-  "total_drugs": 527,
+  "total_drugs": 520,
   "level_counts": {
     "L1": 11,
     "L2": 20,
     "L3": 15,
     "L4": 24,
-    "L5": 442
+    "L5": 435
   },
   "all_drugs": [
     {
@@ -760,12 +760,6 @@
       "indication_count": 10
     },
     {
-      "name": "Degarelix Acetate",
-      "slug": "degarelix_acetate",
-      "level": "L5",
-      "indication_count": 10
-    },
-    {
       "name": "Delamanid",
       "slug": "delamanid",
       "level": "L5",
@@ -1156,12 +1150,6 @@
       "indication_count": 2
     },
     {
-      "name": "Fentanyl Citrate",
-      "slug": "fentanyl_citrate",
-      "level": "L5",
-      "indication_count": 2
-    },
-    {
       "name": "Ferric Maltol",
       "slug": "ferric_maltol",
       "level": "L5",
@@ -1230,12 +1218,6 @@
     {
       "name": "Ganirelix",
       "slug": "ganirelix",
-      "level": "L5",
-      "indication_count": 10
-    },
-    {
-      "name": "Ganirelix Acetate",
-      "slug": "ganirelix_acetate",
       "level": "L5",
       "indication_count": 10
     },
@@ -1438,12 +1420,6 @@
       "indication_count": 10
     },
     {
-      "name": "Indacaterol Acetate",
-      "slug": "indacaterol_acetate",
-      "level": "L5",
-      "indication_count": 10
-    },
-    {
       "name": "Inotersen Sodium",
       "slug": "inotersen_sodium",
       "level": "L5",
@@ -1518,12 +1494,6 @@
     {
       "name": "Ivabradine",
       "slug": "ivabradine",
-      "level": "L5",
-      "indication_count": 6
-    },
-    {
-      "name": "Ivabradine Hydrochloride",
-      "slug": "ivabradine_hydrochloride",
       "level": "L5",
       "indication_count": 6
     },
@@ -1776,12 +1746,6 @@
     {
       "name": "Memantine",
       "slug": "memantine",
-      "level": "L5",
-      "indication_count": 4
-    },
-    {
-      "name": "Memantine Hydrochloride",
-      "slug": "memantine_hydrochloride",
       "level": "L5",
       "indication_count": 4
     },
@@ -2113,12 +2077,6 @@
       "name": "Palonosetron",
       "slug": "palonosetron",
       "level": "L4",
-      "indication_count": 4
-    },
-    {
-      "name": "Palonosetron Hydrochloride",
-      "slug": "palonosetron_hydrochloride",
-      "level": "L5",
       "indication_count": 4
     },
     {

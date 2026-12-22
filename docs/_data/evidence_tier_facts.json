@@ -825,14 +825,14 @@
   }
  },
  "low": {
-  "count": 442,
+  "count": 435,
   "by_level": {
-   "L5": 442
+   "L5": 435
   },
-  "with_current": 438,
+  "with_current": 431,
   "none_current": 4,
   "without_data": 1,
-  "with_reviews": 435,
+  "with_reviews": 428,
   "rows": [
    {
     "t": "Denosumab",
@@ -1088,17 +1088,6 @@
     "x": 0
    },
    {
-    "t": "Indacaterol Acetate",
-    "u": "/drugs/indacaterol-acetate/",
-    "l": "L5",
-    "i": "Nefrogent syndrom med uhensiktsmessig antidiurese",
-    "lt": 10,
-    "lv": 8,
-    "r": 2,
-    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra databasen ChEMBL",
-    "x": null
-   },
-   {
     "t": "Memantine",
     "u": "/drugs/memantine/",
     "l": "L5",
@@ -1108,17 +1097,6 @@
     "r": 2,
     "rs": "«markedsført, N av N gyldig» → fjernet (tabellen står rett over)",
     "x": 0
-   },
-   {
-    "t": "Memantine Hydrochloride",
-    "u": "/drugs/memantine-hydrochloride/",
-    "l": "L5",
-    "i": "Pulmonal hypertensjon",
-    "lt": 8,
-    "lv": 8,
-    "r": 2,
-    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
-    "x": null
    },
    {
     "t": "Telmisartan",
@@ -1427,17 +1405,6 @@
     "r": 1,
     "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
     "x": 0
-   },
-   {
-    "t": "Ivabradine Hydrochloride",
-    "u": "/drugs/ivabradine-hydrochloride/",
-    "l": "L5",
-    "i": "Hypertrikose",
-    "lt": 5,
-    "lv": 5,
-    "r": 2,
-    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
-    "x": null
    },
    {
     "t": "Miglustat",
@@ -1781,17 +1748,6 @@
     "x": 0
    },
    {
-    "t": "Fentanyl Citrate",
-    "u": "/drugs/fentanyl-citrate/",
-    "l": "L5",
-    "i": "Nefrogent syndrom med uhensiktsmessig antidiurese",
-    "lt": 3,
-    "lv": 3,
-    "r": 2,
-    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
-    "x": null
-   },
-   {
     "t": "Golimumab",
     "u": "/drugs/golimumab/",
     "l": "L5",
@@ -1823,17 +1779,6 @@
     "r": 1,
     "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
     "x": 0
-   },
-   {
-    "t": "Palonosetron Hydrochloride",
-    "u": "/drugs/palonosetron-hydrochloride/",
-    "l": "L5",
-    "i": "Migrene",
-    "lt": 3,
-    "lv": 3,
-    "r": 2,
-    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
-    "x": null
    },
    {
     "t": "Pantoprazole",
@@ -2188,17 +2133,6 @@
     "x": 0
    },
    {
-    "t": "Degarelix Acetate",
-    "u": "/drugs/degarelix-acetate/",
-    "l": "L5",
-    "i": "Hypertrikose",
-    "lt": 2,
-    "lv": 2,
-    "r": 2,
-    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
-    "x": null
-   },
-   {
     "t": "Dexamethasone",
     "u": "/drugs/dexamethasone/",
     "l": "L5",
@@ -2285,17 +2219,6 @@
     "r": 1,
     "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
     "x": 0
-   },
-   {
-    "t": "Ganirelix Acetate",
-    "u": "/drugs/ganirelix-acetate/",
-    "l": "L5",
-    "i": "Hypertrikose",
-    "lt": 2,
-    "lv": 2,
-    "r": 2,
-    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
-    "x": null
    },
    {
     "t": "Glucagon",

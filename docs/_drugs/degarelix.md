@@ -5,6 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 121
 evidence_level: L5
 indication_count: 10
+drugbank_id: DB06699
 last_modified_at: 2026-11-24
 description: "Degarelix: predikert ny indikasjon Hypertrikose (hypertrichosis) (evidensnivå L5). Opprinnelig indikasjon: Prostatakreft (Prostatic Neoplasms)"
 monitor_inn: "DEGARELIX"

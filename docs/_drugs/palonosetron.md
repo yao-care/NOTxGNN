@@ -5,6 +5,7 @@ parent: Moderat evidens (L3-L4)
 nav_order: 308
 evidence_level: L4
 indication_count: 4
+drugbank_id: DB00377
 last_modified_at: 2026-11-24
 description: "Palonosetron: predikert ny indikasjon Migrene (migraine disorder) (evidensnivå L4). Opprinnelig indikasjon: Oppkast"
 monitor_inn: "PALONOSETRON"
