@@ -8,7 +8,8 @@ indication_count: 1
 drugbank_id: DB00768
 monitor_inn: "Olopatadine"
 predicted_indications: ["rosacea conjunctivitis"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
+description: "Olopatadine Hydrochloride: predikert ny indikasjon Rosacea-konjunktivitt (rosacea conjunctivitis) (evidensnivå L5). Opprinnelig indikasjon: Conjunctivitis, Allergic"
 ---
 
 # Olopatadine Hydrochloride
@@ -33,13 +34,52 @@ Evidensnivå: **L5** | Predikerte indikasjoner: **1** stk.
 
 </div>
 
-我先前的回覆被安全分類器中止了，這並非工具或 API 錯誤。依照系統指示，我不會重新產生那份內容，改寫版本也一樣，因此這次無法提供您要求的報告。
-
-我不知道分類器中止的具體原因。您提供的資料看起來是一般的藥物再利用評估，若您認為這是誤判，建議透過您使用的平台回報。
-## Olopatadine Hydrochloride: Rosacea conjunctivitis
+## Olopatadine Hydrochloride: Rosacea-konjunktivitt (rosacea conjunctivitis)
 {: .text-alpha }
 
-## Markedsinformasjon for Norge
+## Oppsummering i én setning
+
+Olopatadinhydroklorid er en topisk H1-reseptorantagonist med mastcellestabiliserende effekt. TxGNN-modellen forutsier at den kan være aktuell ved **rosacea-konjunktivitt (rosacea conjunctivitis)**. Det finnes foreløpig **ingen kliniske studier** og **ingen publikasjoner** i de samlede dataene som støtter denne retningen, så forutsigelsen er kun modellbasert.
+
+---
+
+## Hurtigoversikt
+
+| Punkt | Innhold |
+|------|------|
+| Opprinnelig indikasjon | Conjunctivitis, Allergic |
+| Forutsagt ny indikasjon | Rosacea-konjunktivitt (rosacea conjunctivitis) |
+| TxGNN-prediksjonsscore | 0.9941 |
+| Evidensnivå | L5 |
+| Markedsstatus i Norge | Markedsført (gyldige tillatelser: 1 av 1) |
+| Antall godkjenninger | 1 (gyldige: 1) |
+| Anbefalt beslutning | Hold |
+
+---
+
+## Hvorfor kan denne prediksjonen være rimelig?
+
+Ifølge avsnittet «Mechanism of Action» i preparatomtalen som er godkjent av amerikanske FDA (Prescribing Information), for Olopatadine Hydrochloride (uoffisiell oversettelse): «Olopatadin er en histamin H 1 -reseptorantagonist. Den antihistaminerge aktiviteten til olopatadin er dokumentert i isolerte vev, dyremodeller og mennesker.» Engelsk originaltekst: "Olopatadine is a histamine H 1 receptor antagonist. The antihistaminic activity of olopatadine has been documented in isolated tissues, animal models, and humans." ([DailyMed: olopatadine hydrochloride prescribing information, Apotex Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3aa27224-7b72-38eb-0c21-b8d73525ee85), versjon av 2026-09-15; hentet 2026-12-22). Ut fra generell farmakologi er olopatadin en histamin H1-reseptorantagonist med mastcellestabiliserende egenskaper, brukt lokalt i øyet.
+
+Okulær rosacea kjennetegnes først og fremst av dysfunksjon i meibomske kjertler, betennelse i øyelokk og øyeoverflate samt mikrobielle faktorer og Demodex. Histamin- og mastcelleavhengig betennelse kan muligens spille en mindre, sekundær rolle. Et mekanistisk overlapp er derfor spekulativt.
+
+Den høye scoren (0,9941) er en beregnet modellprediksjon og er ikke underbygd av kliniske data eller litteratur i de samlede dataene.
+
+---
+
+## Evidens fra kliniske studier
+
+Foreløpig er ingen relaterte kliniske studier registrert.
+
+---
+
+## Litteraturevidens
+
+Foreløpig er ingen relatert litteratur tilgjengelig.
+
+---
+
+## Informasjon om det norske markedet
 
 <!-- licenses:begin -->
 
@@ -50,6 +90,40 @@ Evidensnivå: **L5** | Predikerte indikasjoner: **1** stk.
 Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); preparatnavn, virkestoffer og terapeutisk område er gjengitt i engelsk original. Nasjonale markedsføringstillatelser (DMP) og veterinærpreparater er ikke med i disse dataene.
 
 <!-- licenses:end -->
+
+---
+
+## Sikkerhetsvurderinger
+
+Se pakningsvedlegget for sikkerhetsinformasjon.
+
+---
+
+## Konklusjon og neste steg
+
+**Beslutning: Hold**
+
+**Begrunnelse:**
+Prediksjonen bygger kun på en modellscore uten støtte fra kliniske studier eller publikasjoner, og den mekanistiske koblingen til okulær rosacea er svak og spekulativ. Evidensnivået er derfor L5.
+
+**For å gå videre kreves følgende:**
+- Data om virkningsmekanisme (MOA) fra DrugBank
+- Sikkerhetsopplysninger (advarsler og kontraindikasjoner) fra pakningsvedlegget
+- Kliniske studier eller publikasjoner som direkte undersøker olopatadin ved rosacea-konjunktivitt
+- Vurdering av administrasjonsvei og formulering for okulær rosacea
+
+<!-- review:begin log -->
+
+## Kontrollogg
+
+Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+
+| Kontrolldato | Punkt | Tiltak | Kilde |
+|------|------|------|------|
+| 2026-12-22 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: olopatadine hydrochloride prescribing information, Apotex Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3aa27224-7b72-38eb-0c21-b8d73525ee85) |
+| 2026-12-22 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: olopatadine hydrochloride prescribing information, Apotex Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3aa27224-7b72-38eb-0c21-b8d73525ee85) |
+
+<!-- review:end log -->
 
 ## Ansvarsfraskrivelse
 

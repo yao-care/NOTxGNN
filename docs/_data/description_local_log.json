@@ -31,6 +31,11 @@
       "original": "Opprinnelig indikasjon: Ikke registrert i de lokale dataene",
       "date": "2026-12-22"
     },
+    "ceftolozane_sulfate": {
+      "tail": "Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)",
+      "original": "Opprinnelig indikasjon: Ikke registrert i de lokale dataene",
+      "date": "2026-12-22"
+    },
     "cilastatin_sodium": {
       "tail": "Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)",
       "original": "Opprinnelig indikasjon: Ikke registrert i de lokale dataene",
@@ -640,6 +645,13 @@
       "date": "2026-12-22",
       "from": "\"Tipiracil Hydrochloride: predikert ny indikasjon Cecum villøst adenom (cecum villous adenoma) (evidensnivå L5). Opprinnelig indikasjon: Ikke registrert i de lokale dataene\"",
       "to": "\"Tipiracil Hydrochloride: predikert ny indikasjon Cecum villøst adenom (cecum villous adenoma) (evidensnivå L5). Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/ceftolozane_sulfate.md",
+      "date": "2026-12-22",
+      "from": "\"Ceftolozane Sulfate: predikert ny indikasjon Gonokokkuretritt (gonococcal urethritis) (evidensnivå L5). Opprinnelig indikasjon: Ikke registrert i de lokale dataene\"",
+      "to": "\"Ceftolozane Sulfate: predikert ny indikasjon Gonokokkuretritt (gonococcal urethritis) (evidensnivå L5). Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)\"",
       "tool": ".claude/drug_meta_description.py --apply"
     }
   ]
