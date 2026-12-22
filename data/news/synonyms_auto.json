@@ -1,6 +1,6 @@
 {
   "description": "新聞比對用的預測適應症在地同義詞，由 scripts/build_news_synonyms.py 產生（頁面中文名＋claude CLI，過程式檢查）；人工維護的在 synonyms.json。",
-  "generated": "2026-12-02",
+  "generated": "2026-12-22",
   "synonyms": {
     "abdominal ectopic pregnancy": {
       "terms": [
@@ -58,10 +58,12 @@
     },
     "acute intermittent porphyria": {
       "terms": [
-        "Akutt intermitterende porfyri"
+        "Akutt intermitterende porfyri",
+        "Akutt intermittent porfyri"
       ],
       "sources": {
-        "Akutt intermitterende porfyri": "page"
+        "Akutt intermitterende porfyri": "page",
+        "Akutt intermittent porfyri": "page"
       }
     },
     "acute lichenoid pityriasis": {
@@ -272,6 +274,18 @@
         "antisyntetasesyndrom": "llm"
       }
     },
+    "appendicitis": {
+      "terms": [
+        "blindtarmbetennelse",
+        "appendisitt",
+        "betennelse i blindtarmen"
+      ],
+      "sources": {
+        "blindtarmbetennelse": "llm",
+        "appendisitt": "llm",
+        "betennelse i blindtarmen": "llm"
+      }
+    },
     "aqueous misdirection": {
       "terms": [
         "malignt glaukom"
@@ -290,10 +304,12 @@
     },
     "attention deficit-hyperactivity disorder": {
       "terms": [
-        "ADHD"
+        "ADHD",
+        "Oppmerksomhetssvikt-hyperaktivitetsforstyrrelse"
       ],
       "sources": {
-        "ADHD": "page"
+        "ADHD": "page",
+        "Oppmerksomhetssvikt-hyperaktivitetsforstyrrelse": "page"
       }
     },
     "autoimmune oophoritis": {
@@ -536,10 +552,12 @@
     },
     "bulbar polio": {
       "terms": [
-        "Bulbær polio"
+        "Bulbær polio",
+        "Bulbær poliomyelitt"
       ],
       "sources": {
-        "Bulbær polio": "page"
+        "Bulbær polio": "page",
+        "Bulbær poliomyelitt": "page"
       }
     },
     "bullous impetigo": {
@@ -588,10 +606,12 @@
     },
     "cecum villous adenoma": {
       "terms": [
-        "cøkal villøst adenom"
+        "cøkal villøst adenom",
+        "Cecum villøst adenom"
       ],
       "sources": {
-        "cøkal villøst adenom": "page"
+        "cøkal villøst adenom": "page",
+        "Cecum villøst adenom": "page"
       }
     },
     "celiac trunk compression syndrome": {
@@ -894,6 +914,16 @@
         "cystinose": "llm"
       }
     },
+    "cystitis": {
+      "terms": [
+        "blærebetennelse",
+        "cystitt"
+      ],
+      "sources": {
+        "blærebetennelse": "llm",
+        "cystitt": "llm"
+      }
+    },
     "cytomegalovirus infection": {
       "terms": [
         "cytomegalovirus",
@@ -989,7 +1019,11 @@
         "obsolete neurogenic bladder",
         "congenital Horner syndrome",
         "erectile dysfunction",
-        "obsolete hypertelorism"
+        "obsolete hypertelorism",
+        "insomnia",
+        "duodenal ulcer",
+        "urinary tract infection",
+        "hypertrichosis"
       ],
       "sources": {
         "ganglioneuroblastoma": "page",
@@ -1011,7 +1045,11 @@
         "obsolete neurogenic bladder": "page",
         "congenital Horner syndrome": "page",
         "erectile dysfunction": "page",
-        "obsolete hypertelorism": "page"
+        "obsolete hypertelorism": "page",
+        "insomnia": "page",
+        "duodenal ulcer": "page",
+        "urinary tract infection": "page",
+        "hypertrichosis": "page"
       }
     },
     "drug-induced osteoporosis": {
@@ -1237,11 +1275,15 @@
     "faciodigitogenital syndrome": {
       "terms": [
         "Aarskog-Scott-syndrom",
-        "Aarskogs syndrom"
+        "Aarskogs syndrom",
+        "Faciodigitogenitalt syndrom",
+        "Aarskog-syndrom"
       ],
       "sources": {
         "Aarskog-Scott-syndrom": "page",
-        "Aarskogs syndrom": "llm"
+        "Aarskogs syndrom": "llm",
+        "Faciodigitogenitalt syndrom": "page",
+        "Aarskog-syndrom": "page"
       }
     },
     "factor xi deficiency": {
@@ -1306,10 +1348,12 @@
     },
     "female breast carcinoma": {
       "terms": [
-        "Brystkreft hos kvinner"
+        "Brystkreft hos kvinner",
+        "Kvinnelig brystkarsinom"
       ],
       "sources": {
-        "Brystkreft hos kvinner": "page"
+        "Brystkreft hos kvinner": "page",
+        "Kvinnelig brystkarsinom": "page"
       }
     },
     "fetal and neonatal alloimmune thrombocytopenia": {
@@ -1340,10 +1384,12 @@
     },
     "fibromatosis, gingival": {
       "terms": [
-        "Gingival fibromatose"
+        "Gingival fibromatose",
+        "Tannkjøttfibromatose"
       ],
       "sources": {
-        "Gingival fibromatose": "page"
+        "Gingival fibromatose": "page",
+        "Tannkjøttfibromatose": "page"
       }
     },
     "fibromyalgia": {
@@ -1356,10 +1402,12 @@
     },
     "focal stiff limb syndrome": {
       "terms": [
-        "fokal stiv-lem-syndrom"
+        "fokal stiv-lem-syndrom",
+        "Fokalt stivt lem-syndrom"
       ],
       "sources": {
-        "fokal stiv-lem-syndrom": "page"
+        "fokal stiv-lem-syndrom": "page",
+        "Fokalt stivt lem-syndrom": "page"
       }
     },
     "follicular lymphoma": {
@@ -1932,6 +1980,16 @@
         "hemolytisk uremisk syndrom": "llm"
       }
     },
+    "infectious meningitis": {
+      "terms": [
+        "bakteriell hjernehinnebetennelse",
+        "viral hjernehinnebetennelse"
+      ],
+      "sources": {
+        "bakteriell hjernehinnebetennelse": "llm",
+        "viral hjernehinnebetennelse": "llm"
+      }
+    },
     "infectious mononucleosis": {
       "terms": [
         "kyssesyke",
@@ -2252,6 +2310,16 @@
         "Medulloblastom med utbredt nodularitet": "page"
       }
     },
+    "megaloblastic anemia": {
+      "terms": [
+        "Megaloblastisk anemi",
+        "megaloblastanemi"
+      ],
+      "sources": {
+        "Megaloblastisk anemi": "page",
+        "megaloblastanemi": "llm"
+      }
+    },
     "melanoma": {
       "terms": [
         "melanom",
@@ -2264,14 +2332,22 @@
         "malignt melanom": "llm"
       }
     },
-    "meningococcemia": {
+    "meningococcal infection": {
       "terms": [
-        "meningokokksepsis",
-        "meningokokksykdom"
+        "meningokokkinfeksjon",
+        "meningokokker"
       ],
       "sources": {
-        "meningokokksepsis": "llm",
-        "meningokokksykdom": "llm"
+        "meningokokkinfeksjon": "llm",
+        "meningokokker": "llm"
+      }
+    },
+    "meningococcemia": {
+      "terms": [
+        "meningokokksepsis"
+      ],
+      "sources": {
+        "meningokokksepsis": "llm"
       }
     },
     "metachromatic leukodystrophy": {
@@ -2432,10 +2508,12 @@
     },
     "myeloid leukemia": {
       "terms": [
-        "Myeloid leukemi"
+        "Myeloid leukemi",
+        "Myeloisk leukemi"
       ],
       "sources": {
-        "Myeloid leukemi": "page"
+        "Myeloid leukemi": "page",
+        "Myeloisk leukemi": "page"
       }
     },
     "myocardial ischemia": {
@@ -2612,6 +2690,18 @@
         "tvangstanker": "llm"
       }
     },
+    "obsolete vitamin d deficiency": {
+      "terms": [
+        "vitamin D-mangel",
+        "mangel på vitamin D",
+        "D-vitaminmangel"
+      ],
+      "sources": {
+        "vitamin D-mangel": "llm",
+        "mangel på vitamin D": "llm",
+        "D-vitaminmangel": "llm"
+      }
+    },
     "obstructive lung disease": {
       "terms": [
         "Obstruktiv lungesykdom"
@@ -2732,6 +2822,16 @@
         "paratyfus": "llm"
       }
     },
+    "paroxysmal nocturnal hemoglobinuria": {
+      "terms": [
+        "paroksysmal nattlig hemoglobinuri",
+        "paroksysmal nokturn hemoglobinuri"
+      ],
+      "sources": {
+        "paroksysmal nattlig hemoglobinuri": "llm",
+        "paroksysmal nokturn hemoglobinuri": "llm"
+      }
+    },
     "partial deletion of the long arm of chromosome 22": {
       "terms": [
         "22q13-deletjonssyndrom"
@@ -2768,6 +2868,18 @@
         "magesår": "llm",
         "magesårsykdom": "llm",
         "ulcussykdom": "llm"
+      }
+    },
+    "peritonitis": {
+      "terms": [
+        "bukhinnebetennelse",
+        "peritonitt",
+        "betennelse i bukhinnen"
+      ],
+      "sources": {
+        "bukhinnebetennelse": "llm",
+        "peritonitt": "llm",
+        "betennelse i bukhinnen": "llm"
       }
     },
     "persistent fetal circulation syndrome": {
@@ -2822,6 +2934,14 @@
       "sources": {
         "falciparummalaria": "llm",
         "malaria tropica": "llm"
+      }
+    },
+    "pleural adenomatoid tumor": {
+      "terms": [
+        "Adenomatoid tumor i pleura"
+      ],
+      "sources": {
+        "Adenomatoid tumor i pleura": "page"
       }
     },
     "pleural mesothelioma": {
@@ -3442,6 +3562,16 @@
         "Alvorlig ikke-proliferativ diabetisk retinopati": "page"
       }
     },
+    "sickle cell disease and related diseases": {
+      "terms": [
+        "sigdcellesykdom",
+        "sigdcelleanemi"
+      ],
+      "sources": {
+        "sigdcellesykdom": "llm",
+        "sigdcelleanemi": "llm"
+      }
+    },
     "sickle cell-beta-thalassemia disease syndrome": {
       "terms": [
         "sigdcelle-betatalassemi"
@@ -3460,10 +3590,18 @@
     },
     "simian immunodeficiency virus infection": {
       "terms": [
-        "simianimmunsviktvirusinfeksjon"
+        "simianimmunsviktvirusinfeksjon",
+        "simian immunsviktvirusinfeksjon",
+        "simian immunsviktvirus-infeksjon",
+        "simianimmunsviktvirus-infeksjon",
+        "Simiant immunsviktvirus-infeksjon"
       ],
       "sources": {
-        "simianimmunsviktvirusinfeksjon": "page"
+        "simianimmunsviktvirusinfeksjon": "page",
+        "simian immunsviktvirusinfeksjon": "page",
+        "simian immunsviktvirus-infeksjon": "page",
+        "simianimmunsviktvirus-infeksjon": "page",
+        "Simiant immunsviktvirus-infeksjon": "page"
       }
     },
     "sinusitis": {
@@ -3786,12 +3924,10 @@
     },
     "urinary tract infection": {
       "terms": [
-        "Urinveisinfeksjon",
-        "blærekatarr"
+        "Urinveisinfeksjon"
       ],
       "sources": {
-        "Urinveisinfeksjon": "page",
-        "blærekatarr": "llm"
+        "Urinveisinfeksjon": "page"
       }
     },
     "urogenital tuberculosis": {
@@ -3800,6 +3936,14 @@
       ],
       "sources": {
         "urogenital tuberkulose": "llm"
+      }
+    },
+    "uterine corpus perivascular epithelioid cell tumor": {
+      "terms": [
+        "Livmorkorpus perivaskulært epiteloidcelletumor"
+      ],
+      "sources": {
+        "Livmorkorpus perivaskulært epiteloidcelletumor": "page"
       }
     },
     "uterine ligament adenocarcinoma": {
@@ -3969,7 +4113,8 @@
       "acrodermatitis chronica atrophicans": "跟英文標準名相同（已是比對鍵）"
     },
     "acromesomelic dysplasia, campailla martinelli type": {
-      "akromesomelisk dysplasi, Campailla–Martinelli-type": "含標點（不是單一說法）"
+      "akromesomelisk dysplasi, Campailla–Martinelli-type": "含標點（不是單一說法）",
+      "Akromesomelisk dysplasi, Campailla-Martinelli-type": "含標點（不是單一說法）"
     },
     "acromesomelic dysplasia, hunter-thompson type": {
       "Akromesomelisk dysplasi, Hunter-Thompson-type": "含標點（不是單一說法）"
@@ -4032,6 +4177,9 @@
     "conjunctivitis": {
       "øyekatarr": "同一個詞指到 2 個預測病名（['acute contagious conjunctivitis', 'conjunctivitis']）"
     },
+    "cystitis": {
+      "blærekatarr": "同一個詞指到 2 個預測病名（['cystitis', 'urinary tract infection']）"
+    },
     "cytomegalovirus infection": {
       "CMV": "長度不在 4～60 字或超過 6 個詞"
     },
@@ -4062,7 +4210,8 @@
       "gastrisk adenokarsinom og proksimal polypose i magesekken": "長度不在 4～60 字或超過 6 個詞"
     },
     "granulomatous disease, chronic, autosomal recessive": {
-      "Kronisk granulomatøs sykdom, autosomalt recessiv": "含標點（不是單一說法）"
+      "Kronisk granulomatøs sykdom, autosomalt recessiv": "含標點（不是單一說法）",
+      "Kronisk granulomatøs sykdom, autosomal recessiv": "含標點（不是單一說法）"
     },
     "hiv infectious disease": {
       "hiv": "長度不在 4～60 字或超過 6 個詞"
@@ -4082,6 +4231,9 @@
     "infectious bovine rhinotracheitis": {
       "IBR": "長度不在 4～60 字或超過 6 個詞"
     },
+    "infectious meningitis": {
+      "smittsom hjernehinnebetennelse": "同一個詞指到 2 個預測病名（['infectious meningitis', 'meningococcal infection']）"
+    },
     "insomnia": {
       "Insomni": "同一個詞指到 2 個預測病名（['insomnia', 'sleep disorder, initiating and maintaining sleep']）",
       "søvnløshet": "同一個詞指到 2 個預測病名（['insomnia', 'sleep disorder, initiating and maintaining sleep']）"
@@ -4097,6 +4249,13 @@
     },
     "malformation syndrome with odontal and/or periodontal component": {
       "Malformasjonssyndrom med tann- og/eller tannkjøttkomponent": "含標點（不是單一說法）"
+    },
+    "meningococcal infection": {
+      "meningokokksykdom": "同一個詞指到 2 個預測病名（['meningococcal infection', 'meningococcemia']）",
+      "smittsom hjernehinnebetennelse": "同一個詞指到 2 個預測病名（['infectious meningitis', 'meningococcal infection']）"
+    },
+    "meningococcemia": {
+      "meningokokksykdom": "同一個詞指到 2 個預測病名（['meningococcal infection', 'meningococcemia']）"
     },
     "metachromatic leukodystrophy": {
       "MLD": "長度不在 4～60 字或超過 6 個詞"
@@ -4151,7 +4310,8 @@
       "pulmonal hypertensjon som følge av lungesykdom og/eller hypoksi": "長度不在 4～60 字或超過 6 個詞；含標點（不是單一說法）"
     },
     "retinal dystrophy with or without extraocular anomalies": {
-      "Retinal dystrofi med eller uten ekstraokulære avvik": "長度不在 4～60 字或超過 6 個詞"
+      "Retinal dystrofi med eller uten ekstraokulære avvik": "長度不在 4～60 字或超過 6 個詞",
+      "Retinal dystrofi med eller uten ekstraokulære anomalier": "長度不在 4～60 字或超過 6 個詞"
     },
     "rhabdoid tumor": {
       "rhabdoid tumor": "跟英文標準名相同（已是比對鍵）"
@@ -4181,7 +4341,8 @@
       "ITP": "長度不在 4～60 字或超過 6 個詞；同一個詞指到 2 個預測病名（['autoimmune thrombocytopenic', 'thrombocytopenia due to immune destruction']）"
     },
     "thrombophilia due to protein c deficiency, autosomal recessive": {
-      "Trombofili på grunn av protein C-mangel, autosomal recessiv": "長度不在 4～60 字或超過 6 個詞；含標點（不是單一說法）"
+      "Trombofili på grunn av protein C-mangel, autosomal recessiv": "長度不在 4～60 字或超過 6 個詞；含標點（不是單一說法）",
+      "Trombofili på grunn av protein C-mangel, autosomalt recessiv": "長度不在 4～60 字或超過 6 個詞；含標點（不是單一說法）"
     },
     "thrombotic thrombocytopenic purpura": {
       "TTP": "長度不在 4～60 字或超過 6 個詞"
@@ -4190,6 +4351,7 @@
       "tinea corporis": "跟英文標準名相同（已是比對鍵）"
     },
     "urinary tract infection": {
+      "blærekatarr": "同一個詞指到 2 個預測病名（['cystitis', 'urinary tract infection']）",
       "UVI": "長度不在 4～60 字或超過 6 個詞"
     },
     "venous thromboembolism": {
@@ -5053,6 +5215,21 @@
     "x-linked severe congenital neutropenia": "2026-12-02",
     "xanthogranulomatous pyelonephritis": "2026-12-02",
     "xeroderma pigmentosum": "2026-12-02",
-    "zinc, elevated plasma": "2026-12-02"
+    "zinc, elevated plasma": "2026-12-02",
+    "appendicitis": "2026-12-21",
+    "cystitis": "2026-12-21",
+    "eosinophilic angiocentric fibrosis": "2026-12-21",
+    "igg4-related aortitis": "2026-12-21",
+    "igg4-related mesenteritis": "2026-12-21",
+    "igg4-related pachymeningitis": "2026-12-21",
+    "igg4-related retroperitoneal fibrosis": "2026-12-21",
+    "infectious meningitis": "2026-12-21",
+    "megaloblastic anemia": "2026-12-21",
+    "meningococcal infection": "2026-12-21",
+    "non-infectious meningitis": "2026-12-21",
+    "obsolete vitamin d deficiency": "2026-12-21",
+    "paroxysmal nocturnal hemoglobinuria": "2026-12-21",
+    "peritonitis": "2026-12-21",
+    "sickle cell disease and related diseases": "2026-12-21"
   }
 }

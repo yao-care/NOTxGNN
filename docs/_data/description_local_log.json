@@ -11,15 +11,40 @@
       "original": "Opprinnelig indikasjon: Ikke registrert i de lokale dataene",
       "date": "2026-12-01"
     },
+    "amlodipine_besilate": {
+      "tail": "Sentrale EU-godkjenninger (EMA): 8 (gyldige: 8)",
+      "original": "Opprinnelig indikasjon: Ikke registrert i de lokale dataene",
+      "date": "2026-12-22"
+    },
     "aspartic_acid": {
       "tail": "Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)",
       "original": "Opprinnelig indikasjon: Ikke registrert i de lokale dataene",
       "date": "2026-12-01"
     },
+    "avibactam_sodium": {
+      "tail": "Sentrale EU-godkjenninger (EMA): 2 (gyldige: 2)",
+      "original": "Opprinnelig indikasjon: Ikke registrert i de lokale dataene",
+      "date": "2026-12-22"
+    },
+    "bupropion_hydrochloride": {
+      "tail": "Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)",
+      "original": "Opprinnelig indikasjon: Ikke registrert i de lokale dataene",
+      "date": "2026-12-22"
+    },
+    "cilastatin_sodium": {
+      "tail": "Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)",
+      "original": "Opprinnelig indikasjon: Ikke registrert i de lokale dataene",
+      "date": "2026-12-22"
+    },
     "cytarabine": {
       "tail": "Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)",
       "original": "Opprinnelig indikasjon: Ikke registrert i de lokale dataene",
       "date": "2026-11-19"
+    },
+    "daunorubicin_hydrochloride": {
+      "tail": "Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)",
+      "original": "Opprinnelig indikasjon: Ikke registrert i de lokale dataene",
+      "date": "2026-12-22"
     },
     "elbasvir": {
       "tail": "Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)",
@@ -56,10 +81,30 @@
       "original": "Opprinnelig indikasjon: Ikke registrert i de lokale dataene",
       "date": "2026-12-01"
     },
+    "imipenem_monohydrate": {
+      "tail": "Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)",
+      "original": "Opprinnelig indikasjon: Ikke registrert i de lokale dataene",
+      "date": "2026-12-22"
+    },
+    "l-arginine_hydrochloride": {
+      "tail": "Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)",
+      "original": "Opprinnelig indikasjon: Ikke registrert i de lokale dataene",
+      "date": "2026-12-22"
+    },
+    "l-lysine_hydrochloride": {
+      "tail": "Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)",
+      "original": "Opprinnelig indikasjon: Ikke registrert i de lokale dataene",
+      "date": "2026-12-22"
+    },
     "meropenem": {
       "tail": "Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)",
       "original": "Opprinnelig indikasjon: Ikke registrert i de lokale dataene",
       "date": "2026-11-19"
+    },
+    "metformin_hydrochloride": {
+      "tail": "Sentrale EU-godkjenninger (EMA): 19 (gyldige: 19)",
+      "original": "Opprinnelig indikasjon: Ikke registrert i de lokale dataene",
+      "date": "2026-12-22"
     },
     "methionine": {
       "tail": "Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)",
@@ -75,6 +120,11 @@
       "tail": "Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)",
       "original": "Opprinnelig indikasjon: Ikke registrert i de lokale dataene",
       "date": "2026-12-01"
+    },
+    "relebactam_monohydrate": {
+      "tail": "Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)",
+      "original": "Opprinnelig indikasjon: Ikke registrert i de lokale dataene",
+      "date": "2026-12-22"
     },
     "sacubitril": {
       "tail": "Sentrale EU-godkjenninger (EMA): 2 (gyldige: 2)",
@@ -105,6 +155,11 @@
       "tail": "Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)",
       "original": "Opprinnelig indikasjon: Ikke registrert i de lokale dataene",
       "date": "2026-11-19"
+    },
+    "tipiracil_hydrochloride": {
+      "tail": "Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)",
+      "original": "Opprinnelig indikasjon: Ikke registrert i de lokale dataene",
+      "date": "2026-12-22"
     },
     "tryptophan": {
       "tail": "Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)",
@@ -277,6 +332,314 @@
       "date": "2026-12-01",
       "from": "\"Tyrosine: predikert ny indikasjon Cauda equina-syndrom (evidensnivå L5). Opprinnelig indikasjon: Ikke registrert i de lokale dataene\"",
       "to": "\"Tyrosine: predikert ny indikasjon Cauda equina-syndrom (evidensnivå L5). Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/amlodipine_besilate.md",
+      "date": "2026-12-21",
+      "from": "\"Amlodipine Besilate: predikert ny indikasjon Hjernestammeinfarkt (brain stem infarction) (evidensnivå L5). Opprinnelig indikasjon: Ikke registrert i de lokale dataene\"",
+      "to": "\"Amlodipine Besilate: predikert ny indikasjon Hjernestammeinfarkt (brain stem infarction) (evidensnivå L5). Sentrale EU-godkjenninger (EMA): 8 (gyldige: 8)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/avibactam_sodium.md",
+      "date": "2026-12-21",
+      "from": "\"Avibactam Sodium: predikert ny indikasjon Ureter-tuberkulose (ureter tuberculosis) (evidensnivå L5). Opprinnelig indikasjon: Ikke registrert i de lokale dataene\"",
+      "to": "\"Avibactam Sodium: predikert ny indikasjon Ureter-tuberkulose (ureter tuberculosis) (evidensnivå L5). Sentrale EU-godkjenninger (EMA): 2 (gyldige: 2)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/bupropion_hydrochloride.md",
+      "date": "2026-12-21",
+      "from": "\"Bupropion Hydrochloride: predikert ny indikasjon ADHD (attention deficit-hyperactivity disorder) (evidensnivå L1). Opprinnelig indikasjon: Ikke registrert i de lokale dataene\"",
+      "to": "\"Bupropion Hydrochloride: predikert ny indikasjon ADHD (attention deficit-hyperactivity disorder) (evidensnivå L1). Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cilastatin_sodium.md",
+      "date": "2026-12-21",
+      "from": "\"Cilastatin Sodium: predikert ny indikasjon Staphylococcus aureus-infeksjon (staphylococcus aureus infection) (evidensnivå L5). Opprinnelig indikasjon: Ikke registrert i de lokale dataene\"",
+      "to": "\"Cilastatin Sodium: predikert ny indikasjon Staphylococcus aureus-infeksjon (staphylococcus aureus infection) (evidensnivå L5). Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/daunorubicin_hydrochloride.md",
+      "date": "2026-12-21",
+      "from": "\"Daunorubicin Hydrochloride: predikert ny indikasjon Hodgkins lymfom (Hodgkins lymphoma) (evidensnivå L5). Opprinnelig indikasjon: Ikke registrert i de lokale dataene\"",
+      "to": "\"Daunorubicin Hydrochloride: predikert ny indikasjon Hodgkins lymfom (Hodgkins lymphoma) (evidensnivå L5). Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/imipenem_monohydrate.md",
+      "date": "2026-12-21",
+      "from": "\"Imipenem Monohydrate: predikert ny indikasjon Diffus sklerodermi (diffuse scleroderma) (evidensnivå L5). Opprinnelig indikasjon: Ikke registrert i de lokale dataene\"",
+      "to": "\"Imipenem Monohydrate: predikert ny indikasjon Diffus sklerodermi (diffuse scleroderma) (evidensnivå L5). Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-arginine_hydrochloride.md",
+      "date": "2026-12-21",
+      "from": "\"L-Arginine Hydrochloride: predikert ny indikasjon gastroparese (gastroparesis (disease)) (evidensnivå L5). Opprinnelig indikasjon: Ikke registrert i de lokale dataene\"",
+      "to": "\"L-Arginine Hydrochloride: predikert ny indikasjon gastroparese (gastroparesis (disease)) (evidensnivå L5). Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-lysine_hydrochloride.md",
+      "date": "2026-12-21",
+      "from": "\"L-Lysine Hydrochloride: predikert ny indikasjon Gastroparese (gastroparesis (disease)) (evidensnivå L5). Opprinnelig indikasjon: Ikke registrert i de lokale dataene\"",
+      "to": "\"L-Lysine Hydrochloride: predikert ny indikasjon Gastroparese (gastroparesis (disease)) (evidensnivå L5). Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/metformin_hydrochloride.md",
+      "date": "2026-12-21",
+      "from": "\"Metformin Hydrochloride: predikert ny indikasjon Fokalt stivt lem-syndrom (focal stiff limb syndrome) (evidensnivå L5). Opprinnelig indikasjon: Ikke registrert i de lokale dataene\"",
+      "to": "\"Metformin Hydrochloride: predikert ny indikasjon Fokalt stivt lem-syndrom (focal stiff limb syndrome) (evidensnivå L5). Sentrale EU-godkjenninger (EMA): 19 (gyldige: 19)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/relebactam_monohydrate.md",
+      "date": "2026-12-21",
+      "from": "\"Relebactam Monohydrate: predikert ny indikasjon Hyperamylasemi (hyperamylasemia) (evidensnivå L5). Opprinnelig indikasjon: Ikke registrert i de lokale dataene\"",
+      "to": "\"Relebactam Monohydrate: predikert ny indikasjon Hyperamylasemi (hyperamylasemia) (evidensnivå L5). Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/tipiracil_hydrochloride.md",
+      "date": "2026-12-21",
+      "from": "\"Tipiracil Hydrochloride: predikert ny indikasjon Cecum villøst adenom (cecum villous adenoma) (evidensnivå L5). Opprinnelig indikasjon: Ikke registrert i de lokale dataene\"",
+      "to": "\"Tipiracil Hydrochloride: predikert ny indikasjon Cecum villøst adenom (cecum villous adenoma) (evidensnivå L5). Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/amlodipine_besilate.md",
+      "date": "2026-12-21",
+      "from": "\"Amlodipine Besilate: predikert ny indikasjon Hjernestammeinfarkt (brain stem infarction) (evidensnivå L5). Opprinnelig indikasjon: Ikke registrert i de lokale dataene\"",
+      "to": "\"Amlodipine Besilate: predikert ny indikasjon Hjernestammeinfarkt (brain stem infarction) (evidensnivå L5). Sentrale EU-godkjenninger (EMA): 8 (gyldige: 8)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/avibactam_sodium.md",
+      "date": "2026-12-21",
+      "from": "\"Avibactam Sodium: predikert ny indikasjon Ureter-tuberkulose (ureter tuberculosis) (evidensnivå L5). Opprinnelig indikasjon: Ikke registrert i de lokale dataene\"",
+      "to": "\"Avibactam Sodium: predikert ny indikasjon Ureter-tuberkulose (ureter tuberculosis) (evidensnivå L5). Sentrale EU-godkjenninger (EMA): 2 (gyldige: 2)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/bupropion_hydrochloride.md",
+      "date": "2026-12-21",
+      "from": "\"Bupropion Hydrochloride: predikert ny indikasjon ADHD (attention deficit-hyperactivity disorder) (evidensnivå L1). Opprinnelig indikasjon: Ikke registrert i de lokale dataene\"",
+      "to": "\"Bupropion Hydrochloride: predikert ny indikasjon ADHD (attention deficit-hyperactivity disorder) (evidensnivå L1). Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cilastatin_sodium.md",
+      "date": "2026-12-21",
+      "from": "\"Cilastatin Sodium: predikert ny indikasjon Staphylococcus aureus-infeksjon (staphylococcus aureus infection) (evidensnivå L5). Opprinnelig indikasjon: Ikke registrert i de lokale dataene\"",
+      "to": "\"Cilastatin Sodium: predikert ny indikasjon Staphylococcus aureus-infeksjon (staphylococcus aureus infection) (evidensnivå L5). Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/daunorubicin_hydrochloride.md",
+      "date": "2026-12-21",
+      "from": "\"Daunorubicin Hydrochloride: predikert ny indikasjon Hodgkins lymfom (Hodgkins lymphoma) (evidensnivå L5). Opprinnelig indikasjon: Ikke registrert i de lokale dataene\"",
+      "to": "\"Daunorubicin Hydrochloride: predikert ny indikasjon Hodgkins lymfom (Hodgkins lymphoma) (evidensnivå L5). Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/imipenem_monohydrate.md",
+      "date": "2026-12-21",
+      "from": "\"Imipenem Monohydrate: predikert ny indikasjon Diffus sklerodermi (diffuse scleroderma) (evidensnivå L5). Opprinnelig indikasjon: Ikke registrert i de lokale dataene\"",
+      "to": "\"Imipenem Monohydrate: predikert ny indikasjon Diffus sklerodermi (diffuse scleroderma) (evidensnivå L5). Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-arginine_hydrochloride.md",
+      "date": "2026-12-21",
+      "from": "\"L-Arginine Hydrochloride: predikert ny indikasjon gastroparese (gastroparesis (disease)) (evidensnivå L5). Opprinnelig indikasjon: Ikke registrert i de lokale dataene\"",
+      "to": "\"L-Arginine Hydrochloride: predikert ny indikasjon gastroparese (gastroparesis (disease)) (evidensnivå L5). Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-lysine_hydrochloride.md",
+      "date": "2026-12-21",
+      "from": "\"L-Lysine Hydrochloride: predikert ny indikasjon Gastroparese (gastroparesis (disease)) (evidensnivå L5). Opprinnelig indikasjon: Ikke registrert i de lokale dataene\"",
+      "to": "\"L-Lysine Hydrochloride: predikert ny indikasjon Gastroparese (gastroparesis (disease)) (evidensnivå L5). Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/metformin_hydrochloride.md",
+      "date": "2026-12-21",
+      "from": "\"Metformin Hydrochloride: predikert ny indikasjon Fokalt stivt lem-syndrom (focal stiff limb syndrome) (evidensnivå L5). Opprinnelig indikasjon: Ikke registrert i de lokale dataene\"",
+      "to": "\"Metformin Hydrochloride: predikert ny indikasjon Fokalt stivt lem-syndrom (focal stiff limb syndrome) (evidensnivå L5). Sentrale EU-godkjenninger (EMA): 19 (gyldige: 19)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/relebactam_monohydrate.md",
+      "date": "2026-12-21",
+      "from": "\"Relebactam Monohydrate: predikert ny indikasjon Hyperamylasemi (hyperamylasemia) (evidensnivå L5). Opprinnelig indikasjon: Ikke registrert i de lokale dataene\"",
+      "to": "\"Relebactam Monohydrate: predikert ny indikasjon Hyperamylasemi (hyperamylasemia) (evidensnivå L5). Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/tipiracil_hydrochloride.md",
+      "date": "2026-12-21",
+      "from": "\"Tipiracil Hydrochloride: predikert ny indikasjon Cecum villøst adenom (cecum villous adenoma) (evidensnivå L5). Opprinnelig indikasjon: Ikke registrert i de lokale dataene\"",
+      "to": "\"Tipiracil Hydrochloride: predikert ny indikasjon Cecum villøst adenom (cecum villous adenoma) (evidensnivå L5). Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/amlodipine_besilate.md",
+      "date": "2026-12-21",
+      "from": "\"Amlodipine Besilate: predikert ny indikasjon Hjernestammeinfarkt (brain stem infarction) (evidensnivå L5). Opprinnelig indikasjon: Ikke registrert i de lokale dataene\"",
+      "to": "\"Amlodipine Besilate: predikert ny indikasjon Hjernestammeinfarkt (brain stem infarction) (evidensnivå L5). Sentrale EU-godkjenninger (EMA): 8 (gyldige: 8)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/avibactam_sodium.md",
+      "date": "2026-12-21",
+      "from": "\"Avibactam Sodium: predikert ny indikasjon Ureter-tuberkulose (ureter tuberculosis) (evidensnivå L5). Opprinnelig indikasjon: Ikke registrert i de lokale dataene\"",
+      "to": "\"Avibactam Sodium: predikert ny indikasjon Ureter-tuberkulose (ureter tuberculosis) (evidensnivå L5). Sentrale EU-godkjenninger (EMA): 2 (gyldige: 2)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/bupropion_hydrochloride.md",
+      "date": "2026-12-21",
+      "from": "\"Bupropion Hydrochloride: predikert ny indikasjon ADHD (attention deficit-hyperactivity disorder) (evidensnivå L1). Opprinnelig indikasjon: Ikke registrert i de lokale dataene\"",
+      "to": "\"Bupropion Hydrochloride: predikert ny indikasjon ADHD (attention deficit-hyperactivity disorder) (evidensnivå L1). Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cilastatin_sodium.md",
+      "date": "2026-12-21",
+      "from": "\"Cilastatin Sodium: predikert ny indikasjon Staphylococcus aureus-infeksjon (staphylococcus aureus infection) (evidensnivå L5). Opprinnelig indikasjon: Ikke registrert i de lokale dataene\"",
+      "to": "\"Cilastatin Sodium: predikert ny indikasjon Staphylococcus aureus-infeksjon (staphylococcus aureus infection) (evidensnivå L5). Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/daunorubicin_hydrochloride.md",
+      "date": "2026-12-21",
+      "from": "\"Daunorubicin Hydrochloride: predikert ny indikasjon Hodgkins lymfom (Hodgkins lymphoma) (evidensnivå L5). Opprinnelig indikasjon: Ikke registrert i de lokale dataene\"",
+      "to": "\"Daunorubicin Hydrochloride: predikert ny indikasjon Hodgkins lymfom (Hodgkins lymphoma) (evidensnivå L5). Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/imipenem_monohydrate.md",
+      "date": "2026-12-21",
+      "from": "\"Imipenem Monohydrate: predikert ny indikasjon Diffus sklerodermi (diffuse scleroderma) (evidensnivå L5). Opprinnelig indikasjon: Ikke registrert i de lokale dataene\"",
+      "to": "\"Imipenem Monohydrate: predikert ny indikasjon Diffus sklerodermi (diffuse scleroderma) (evidensnivå L5). Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-arginine_hydrochloride.md",
+      "date": "2026-12-21",
+      "from": "\"L-Arginine Hydrochloride: predikert ny indikasjon gastroparese (gastroparesis (disease)) (evidensnivå L5). Opprinnelig indikasjon: Ikke registrert i de lokale dataene\"",
+      "to": "\"L-Arginine Hydrochloride: predikert ny indikasjon gastroparese (gastroparesis (disease)) (evidensnivå L5). Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-lysine_hydrochloride.md",
+      "date": "2026-12-21",
+      "from": "\"L-Lysine Hydrochloride: predikert ny indikasjon Gastroparese (gastroparesis (disease)) (evidensnivå L5). Opprinnelig indikasjon: Ikke registrert i de lokale dataene\"",
+      "to": "\"L-Lysine Hydrochloride: predikert ny indikasjon Gastroparese (gastroparesis (disease)) (evidensnivå L5). Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/metformin_hydrochloride.md",
+      "date": "2026-12-21",
+      "from": "\"Metformin Hydrochloride: predikert ny indikasjon Fokalt stivt lem-syndrom (focal stiff limb syndrome) (evidensnivå L5). Opprinnelig indikasjon: Ikke registrert i de lokale dataene\"",
+      "to": "\"Metformin Hydrochloride: predikert ny indikasjon Fokalt stivt lem-syndrom (focal stiff limb syndrome) (evidensnivå L5). Sentrale EU-godkjenninger (EMA): 19 (gyldige: 19)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/relebactam_monohydrate.md",
+      "date": "2026-12-21",
+      "from": "\"Relebactam Monohydrate: predikert ny indikasjon Hyperamylasemi (hyperamylasemia) (evidensnivå L5). Opprinnelig indikasjon: Ikke registrert i de lokale dataene\"",
+      "to": "\"Relebactam Monohydrate: predikert ny indikasjon Hyperamylasemi (hyperamylasemia) (evidensnivå L5). Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/tipiracil_hydrochloride.md",
+      "date": "2026-12-21",
+      "from": "\"Tipiracil Hydrochloride: predikert ny indikasjon Cecum villøst adenom (cecum villous adenoma) (evidensnivå L5). Opprinnelig indikasjon: Ikke registrert i de lokale dataene\"",
+      "to": "\"Tipiracil Hydrochloride: predikert ny indikasjon Cecum villøst adenom (cecum villous adenoma) (evidensnivå L5). Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/amlodipine_besilate.md",
+      "date": "2026-12-22",
+      "from": "\"Amlodipine Besilate: predikert ny indikasjon Hjernestammeinfarkt (brain stem infarction) (evidensnivå L5). Opprinnelig indikasjon: Ikke registrert i de lokale dataene\"",
+      "to": "\"Amlodipine Besilate: predikert ny indikasjon Hjernestammeinfarkt (brain stem infarction) (evidensnivå L5). Sentrale EU-godkjenninger (EMA): 8 (gyldige: 8)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/avibactam_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Avibactam Sodium: predikert ny indikasjon Ureter-tuberkulose (ureter tuberculosis) (evidensnivå L5). Opprinnelig indikasjon: Ikke registrert i de lokale dataene\"",
+      "to": "\"Avibactam Sodium: predikert ny indikasjon Ureter-tuberkulose (ureter tuberculosis) (evidensnivå L5). Sentrale EU-godkjenninger (EMA): 2 (gyldige: 2)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/bupropion_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Bupropion Hydrochloride: predikert ny indikasjon ADHD (attention deficit-hyperactivity disorder) (evidensnivå L1). Opprinnelig indikasjon: Ikke registrert i de lokale dataene\"",
+      "to": "\"Bupropion Hydrochloride: predikert ny indikasjon ADHD (attention deficit-hyperactivity disorder) (evidensnivå L1). Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/cilastatin_sodium.md",
+      "date": "2026-12-22",
+      "from": "\"Cilastatin Sodium: predikert ny indikasjon Staphylococcus aureus-infeksjon (staphylococcus aureus infection) (evidensnivå L5). Opprinnelig indikasjon: Ikke registrert i de lokale dataene\"",
+      "to": "\"Cilastatin Sodium: predikert ny indikasjon Staphylococcus aureus-infeksjon (staphylococcus aureus infection) (evidensnivå L5). Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/daunorubicin_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Daunorubicin Hydrochloride: predikert ny indikasjon Hodgkins lymfom (Hodgkins lymphoma) (evidensnivå L5). Opprinnelig indikasjon: Ikke registrert i de lokale dataene\"",
+      "to": "\"Daunorubicin Hydrochloride: predikert ny indikasjon Hodgkins lymfom (Hodgkins lymphoma) (evidensnivå L5). Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/imipenem_monohydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Imipenem Monohydrate: predikert ny indikasjon Diffus sklerodermi (diffuse scleroderma) (evidensnivå L5). Opprinnelig indikasjon: Ikke registrert i de lokale dataene\"",
+      "to": "\"Imipenem Monohydrate: predikert ny indikasjon Diffus sklerodermi (diffuse scleroderma) (evidensnivå L5). Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-arginine_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"L-Arginine Hydrochloride: predikert ny indikasjon gastroparese (gastroparesis (disease)) (evidensnivå L5). Opprinnelig indikasjon: Ikke registrert i de lokale dataene\"",
+      "to": "\"L-Arginine Hydrochloride: predikert ny indikasjon gastroparese (gastroparesis (disease)) (evidensnivå L5). Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/l-lysine_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"L-Lysine Hydrochloride: predikert ny indikasjon Gastroparese (gastroparesis (disease)) (evidensnivå L5). Opprinnelig indikasjon: Ikke registrert i de lokale dataene\"",
+      "to": "\"L-Lysine Hydrochloride: predikert ny indikasjon Gastroparese (gastroparesis (disease)) (evidensnivå L5). Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/metformin_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Metformin Hydrochloride: predikert ny indikasjon Fokalt stivt lem-syndrom (focal stiff limb syndrome) (evidensnivå L5). Opprinnelig indikasjon: Ikke registrert i de lokale dataene\"",
+      "to": "\"Metformin Hydrochloride: predikert ny indikasjon Fokalt stivt lem-syndrom (focal stiff limb syndrome) (evidensnivå L5). Sentrale EU-godkjenninger (EMA): 19 (gyldige: 19)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/relebactam_monohydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Relebactam Monohydrate: predikert ny indikasjon Hyperamylasemi (hyperamylasemia) (evidensnivå L5). Opprinnelig indikasjon: Ikke registrert i de lokale dataene\"",
+      "to": "\"Relebactam Monohydrate: predikert ny indikasjon Hyperamylasemi (hyperamylasemia) (evidensnivå L5). Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/tipiracil_hydrochloride.md",
+      "date": "2026-12-22",
+      "from": "\"Tipiracil Hydrochloride: predikert ny indikasjon Cecum villøst adenom (cecum villous adenoma) (evidensnivå L5). Opprinnelig indikasjon: Ikke registrert i de lokale dataene\"",
+      "to": "\"Tipiracil Hydrochloride: predikert ny indikasjon Cecum villøst adenom (cecum villous adenoma) (evidensnivå L5). Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)\"",
       "tool": ".claude/drug_meta_description.py --apply"
     }
   ]

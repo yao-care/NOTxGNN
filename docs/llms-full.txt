@@ -14,17 +14,17 @@ Evidensnivåene går fra L1 (sterkere klinisk evidens) til L5 (kun modellprediks
 ## Data på nettstedet
 
 - Legemiddeldatasett: EMA Medicines report (legemidler med sentral markedsføringstillatelse i EU; DMPs nasjonale legemiddeldata (FEST) er ikke med) — https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx
-- Evidensnivåer for de 444 legemiddelrapportene: L1 7 · L2 19 · L3 14 · L4 24 · L5 368 · N/A 12 (N/A = Kun kjente bruksområder (ingen nye prediksjoner))
+- Evidensnivåer for de 527 legemiddelrapportene: L1 11 · L2 20 · L3 15 · L4 24 · L5 442 · N/A 15 (N/A = Kun kjente bruksområder (ingen nye prediksjoner))
 <!-- site-data:end -->
 
 ## Hovedinnhold
 
 - `/` Prediksjoner for Legemiddelreposisjonering — Norge — KI-baserte prediksjoner for ny bruk av legemidler i Norge. Evidensbasert analyse av godkjente legemidler for mulige nye bruksområder.
 - `/drugs/` Alle legemidler — Alle valideringsrapporter for legemidler og statistikk over evidensnivåer i NOTxGNN.
-- `/evidence-high/` Høy evidens (L1-L2) — Kandidater for legemiddelreposisjonering på nivå L1-L2 i NOTxGNN, støttet av kliniske studier eller systematiske oversikter.
+- `/evidence-high/` Høy evidens (L1-L2) — 31 legemidler på evidensnivå L1–L2 på dette nettstedet (Norge), f.eks. Bupropion, Bupropion Hydrochloride, Clofarabine, med viktigste predikerte indikasjon, sentrale EU-godkjenninger (EMA) og kontrollogg for hvert.
 - `/clinical-trial-evidence/` Legemidler med studieevidens for en ny indikasjon — Sentralt godkjente EU-legemidler (EMA) der den nye indikasjonen TxGNN har predikert, har evidens fra kliniske studier (L1-L2): indikasjon, nivå, studier.
-- `/evidence-medium/` Moderat evidens (L3-L4) — Kandidater for legemiddelreposisjonering på nivå L3-L4 i NOTxGNN, understøttet av observasjonelle eller prekliniske data.
-- `/evidence-low/` Kun modellprediksjon (L5) — L5-kandidater i NOTxGNN: kun modellprediksjon, uten klinisk evidens eller litteraturevidens så langt.
+- `/evidence-medium/` Moderat evidens (L3-L4) — 39 legemidler på evidensnivå L3–L4 på dette nettstedet (Norge), f.eks. Abatacept, Brentuximab Vedotin, Cilastatin, med viktigste predikerte indikasjon, sentrale EU-godkjenninger (EMA) og kontrollogg for hvert.
+- `/evidence-low/` Kun modellprediksjon (L5) — 440 legemidler på evidensnivå L5 på dette nettstedet (Norge), f.eks. Denosumab, Metformin, Metformin Hydrochloride, med viktigste predikerte indikasjon, sentrale EU-godkjenninger (EMA) og kontrollogg for hvert.
 - `/methodology/` Metodikk — Slik utarbeider og validerer NOTxGNN sine prediksjoner: prediksjon med TxGNN-modellen (dyp læring), evidensinnsamling, gradering L1-L5 og beslutningsanbefalinger.
 - `/guide/` Brukerveiledning — Brukerveiledning for NOTxGNN: hvordan du slår opp legemidler, leser evidensnivåer og tolker anbefalinger.
 - `/sources/` Datakilder — Datakildene bak NOTxGNN: EMAs Medicines report (sentralt godkjente legemidler i EU), TxGNN, ClinicalTrials.gov, PubMed og DrugBank.

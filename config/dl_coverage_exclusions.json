@@ -1,0 +1,10 @@
+{
+  "_note": "證據包的 DL 預測對到別的藥或已有同 DrugBank ID 的公開頁，check_dl_coverage 不檢查（每筆附理由）",
+  "exclusions": {
+    "clopidogrel_hydrogen_sulfate": "同一 DrugBank ID（DB00758）在本批已開 clopidogrel_hydrochloride 一頁（鹽類／劑型寫法），照 2026-11-19 重複頁規則不另開頁；2026-12-21",
+    "indacaterol_maleate": "同一 DrugBank ID（DB05039）在本批已開 indacaterol_acetate 一頁（鹽類／劑型寫法），照 2026-11-19 重複頁規則不另開頁；2026-12-21",
+    "tenofovir_disoproxil_fumarate": "同一 DrugBank ID（DB00300）在本批已開 tenofovir_disoproxil_maleate 一頁（鹽類／劑型寫法），照 2026-11-19 重複頁規則不另開頁；2026-12-21",
+    "tenofovir_disoproxil_phosphate": "同一 DrugBank ID（DB00300）在本批已開 tenofovir_disoproxil_maleate 一頁（鹽類／劑型寫法），照 2026-11-19 重複頁規則不另開頁；2026-12-21",
+    "tenofovir_disoproxil_succinate": "同一 DrugBank ID（DB00300）在本批已開 tenofovir_disoproxil_maleate 一頁（鹽類／劑型寫法），照 2026-11-19 重複頁規則不另開頁；2026-12-21"
+  }
+}

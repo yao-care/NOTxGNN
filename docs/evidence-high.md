@@ -3,7 +3,7 @@ layout: default
 title: Høy evidens (L1-L2)
 nav_order: 21
 permalink: /evidence-high/
-description: "26 legemidler på evidensnivå L1–L2 på dette nettstedet (Norge), f.eks. Bupropion, Clofarabine, Doxorubicin, med viktigste predikerte indikasjon, sentrale EU-godkjenninger (EMA) og kontrollogg for hvert."
+description: "31 legemidler på evidensnivå L1–L2 på dette nettstedet (Norge), f.eks. Bupropion, Bupropion Hydrochloride, Clofarabine, med viktigste predikerte indikasjon, sentrale EU-godkjenninger (EMA) og kontrollogg for hvert."
 ---
 
 # Høy evidens (L1-L2)

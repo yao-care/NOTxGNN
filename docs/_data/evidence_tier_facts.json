@@ -1,15 +1,15 @@
 {
  "_about": "本檔由 scripts/local_facts.py 產生（母目錄 .claude/local_facts_lib.py），勿手改；cross 欄位由母目錄 .claude/gen_local_pages_20261119.py 更新",
  "high": {
-  "count": 26,
+  "count": 31,
   "by_level": {
-   "L1": 7,
-   "L2": 19
+   "L1": 11,
+   "L2": 20
   },
-  "with_current": 25,
+  "with_current": 30,
   "none_current": 1,
   "without_data": 0,
-  "with_reviews": 26,
+  "with_reviews": 31,
   "rows": [
    {
     "t": "Bupropion",
@@ -21,6 +21,17 @@
     "r": 3,
     "rs": "Fjernet: «siden Mysimba-godkjenningen er avregistrert og bupropion-produkter for andre indikasjoner må…",
     "x": 0
+   },
+   {
+    "t": "Bupropion Hydrochloride",
+    "u": "/drugs/bupropion-hydrochloride/",
+    "l": "L1",
+    "i": "ADHD",
+    "lt": 1,
+    "lv": 1,
+    "r": 1,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
    },
    {
     "t": "Clofarabine",
@@ -43,6 +54,17 @@
     "r": 1,
     "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
     "x": 0
+   },
+   {
+    "t": "Doxorubicin Hydrochloride",
+    "u": "/drugs/doxorubicin-hydrochloride/",
+    "l": "L1",
+    "i": "Ewing-sarkom",
+    "lt": 2,
+    "lv": 2,
+    "r": 2,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
    },
    {
     "t": "Ketorolac",
@@ -78,6 +100,17 @@
     "x": 0
    },
    {
+    "t": "Solriamfetol Hydrochloride",
+    "u": "/drugs/solriamfetol-hydrochloride/",
+    "l": "L1",
+    "i": "Oppmerksomhetssvikt-hyperaktivitetsforstyrrelse",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
+   },
+   {
     "t": "Tacrolimus",
     "u": "/drugs/tacrolimus/",
     "l": "L1",
@@ -87,6 +120,17 @@
     "r": 2,
     "rs": "Rettet: «Evidensen for seboreisk dermatitt er imidlertid begrenset til to studier med moderat størrelse, og…",
     "x": 0
+   },
+   {
+    "t": "Tacrolimus Monohydrate",
+    "u": "/drugs/tacrolimus-monohydrate/",
+    "l": "L1",
+    "i": "seboreisk dermatitt",
+    "lt": 5,
+    "lv": 5,
+    "r": 2,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
    },
    {
     "t": "Busulfan",
@@ -109,6 +153,17 @@
     "r": 2,
     "rs": "Fjernet: «Legemidlet er dessuten kun avregistrert på det norske markedet, og sikkerhetsdata fra…",
     "x": 0
+   },
+   {
+    "t": "Dasatinib Monohydrate",
+    "u": "/drugs/dasatinib-monohydrate/",
+    "l": "L2",
+    "i": "Ewing-sarkom",
+    "lt": 2,
+    "lv": 2,
+    "r": 2,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
    },
    {
     "t": "Docetaxel",
@@ -314,15 +369,15 @@
   }
  },
  "medium": {
-  "count": 38,
+  "count": 39,
   "by_level": {
-   "L3": 14,
+   "L3": 15,
    "L4": 24
   },
-  "with_current": 37,
+  "with_current": 38,
   "none_current": 1,
   "without_data": 0,
-  "with_reviews": 38,
+  "with_reviews": 39,
   "rows": [
    {
     "t": "Abatacept",
@@ -433,6 +488,17 @@
     "r": 1,
     "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
     "x": 0
+   },
+   {
+    "t": "Parecoxib Sodium",
+    "u": "/drugs/parecoxib-sodium/",
+    "l": "L3",
+    "i": "migrene",
+    "lt": 1,
+    "lv": 1,
+    "r": 1,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra databasen ChEMBL",
+    "x": null
    },
    {
     "t": "Sofosbuvir",
@@ -759,14 +825,14 @@
   }
  },
  "low": {
-  "count": 368,
+  "count": 442,
   "by_level": {
-   "L5": 368
+   "L5": 442
   },
-  "with_current": 364,
+  "with_current": 438,
   "none_current": 4,
   "without_data": 1,
-  "with_reviews": 366,
+  "with_reviews": 435,
   "rows": [
    {
     "t": "Denosumab",
@@ -791,6 +857,17 @@
     "x": 0
    },
    {
+    "t": "Metformin Hydrochloride",
+    "u": "/drugs/metformin-hydrochloride/",
+    "l": "L5",
+    "i": "Fokalt stivt lem-syndrom",
+    "lt": 19,
+    "lv": 19,
+    "r": 2,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
+   },
+   {
     "t": "Emtricitabine",
     "u": "/drugs/emtricitabine/",
     "l": "L5",
@@ -813,6 +890,17 @@
     "x": 0
    },
    {
+    "t": "Clopidogrel Hydrochloride",
+    "u": "/drugs/clopidogrel-hydrochloride/",
+    "l": "L5",
+    "i": "Migrene med hjernestammeaura",
+    "lt": 16,
+    "lv": 16,
+    "r": 2,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
+   },
+   {
     "t": "Aflibercept",
     "u": "/drugs/aflibercept/",
     "l": "L5",
@@ -822,6 +910,17 @@
     "r": 1,
     "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
     "x": 0
+   },
+   {
+    "t": "Tenofovir Disoproxil Maleate",
+    "u": "/drugs/tenofovir-disoproxil-maleate/",
+    "l": "L5",
+    "i": "Simiant immunsviktvirus-infeksjon",
+    "lt": 14,
+    "lv": 14,
+    "r": 2,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
    },
    {
     "t": "Pegfilgrastim",
@@ -901,6 +1000,17 @@
     "x": 0
    },
    {
+    "t": "Irbesartan Hydrochloride",
+    "u": "/drugs/irbesartan-hydrochloride/",
+    "l": "L5",
+    "i": "Malign hypertensiv nyresykdom",
+    "lt": 10,
+    "lv": 10,
+    "r": 2,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
+   },
+   {
     "t": "Lamivudine",
     "u": "/drugs/lamivudine/",
     "l": "L5",
@@ -945,6 +1055,17 @@
     "x": 0
    },
    {
+    "t": "Amlodipine Besilate",
+    "u": "/drugs/amlodipine-besilate/",
+    "l": "L5",
+    "i": "Hjernestammeinfarkt",
+    "lt": 8,
+    "lv": 8,
+    "r": 2,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
+   },
+   {
     "t": "Desloratadine",
     "u": "/drugs/desloratadine/",
     "l": "L5",
@@ -967,6 +1088,17 @@
     "x": 0
    },
    {
+    "t": "Indacaterol Acetate",
+    "u": "/drugs/indacaterol-acetate/",
+    "l": "L5",
+    "i": "Nefrogent syndrom med uhensiktsmessig antidiurese",
+    "lt": 10,
+    "lv": 8,
+    "r": 2,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra databasen ChEMBL",
+    "x": null
+   },
+   {
     "t": "Memantine",
     "u": "/drugs/memantine/",
     "l": "L5",
@@ -976,6 +1108,17 @@
     "r": 2,
     "rs": "«markedsført, N av N gyldig» → fjernet (tabellen står rett over)",
     "x": 0
+   },
+   {
+    "t": "Memantine Hydrochloride",
+    "u": "/drugs/memantine-hydrochloride/",
+    "l": "L5",
+    "i": "Pulmonal hypertensjon",
+    "lt": 8,
+    "lv": 8,
+    "r": 2,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
    },
    {
     "t": "Telmisartan",
@@ -998,6 +1141,17 @@
     "r": 3,
     "rs": "Fjernet: «Avklaring av hvorfor tillatelsene er avregistrert og om en ny tillatelse er aktuell»",
     "x": 0
+   },
+   {
+    "t": "Tenofovir Alafenamide Fumarate",
+    "u": "/drugs/tenofovir-alafenamide-fumarate/",
+    "l": "L5",
+    "i": "Felint ervervet immunsviktsyndrom",
+    "lt": 8,
+    "lv": 8,
+    "r": 2,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
    },
    {
     "t": "Teriparatide",
@@ -1110,6 +1264,17 @@
     "x": 0
    },
    {
+    "t": "Pioglitazone Hydrochloride",
+    "u": "/drugs/pioglitazone-hydrochloride/",
+    "l": "L5",
+    "i": "opsismodysplasi",
+    "lt": 6,
+    "lv": 6,
+    "r": 2,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
+   },
+   {
     "t": "Pregabalin",
     "u": "/drugs/pregabalin/",
     "l": "L5",
@@ -1130,6 +1295,17 @@
     "r": 2,
     "rs": "Fjernet: «Ytterligere én kansellert godkjenning (…EMEA/H/C/006491) er ikke vist i tabellen»",
     "x": 0
+   },
+   {
+    "t": "Rilpivirine Hydrochloride",
+    "u": "/drugs/rilpivirine-hydrochloride/",
+    "l": "L5",
+    "i": "Felint ervervet immunsviktsyndrom",
+    "lt": 6,
+    "lv": 6,
+    "r": 2,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
    },
    {
     "t": "Rivastigmine",
@@ -1187,6 +1363,17 @@
     "x": 0
    },
    {
+    "t": "Duloxetine Hydrochloride",
+    "u": "/drugs/duloxetine-hydrochloride/",
+    "l": "L5",
+    "i": "Benign paroksysmal torticollis hos spedbarn",
+    "lt": 5,
+    "lv": 5,
+    "r": 2,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
+   },
+   {
     "t": "Entacapone",
     "u": "/drugs/entacapone/",
     "l": "L5",
@@ -1242,6 +1429,17 @@
     "x": 0
    },
    {
+    "t": "Ivabradine Hydrochloride",
+    "u": "/drugs/ivabradine-hydrochloride/",
+    "l": "L5",
+    "i": "Hypertrikose",
+    "lt": 5,
+    "lv": 5,
+    "r": 2,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
+   },
+   {
     "t": "Miglustat",
     "u": "/drugs/miglustat/",
     "l": "L5",
@@ -1284,6 +1482,17 @@
     "r": 1,
     "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
     "x": 0
+   },
+   {
+    "t": "Dolutegravir Sodium",
+    "u": "/drugs/dolutegravir-sodium/",
+    "l": "L5",
+    "i": "Simianimmunsviktvirusinfeksjon",
+    "lt": 4,
+    "lv": 4,
+    "r": 2,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
    },
    {
     "t": "Efavirenz",
@@ -1429,6 +1638,17 @@
     "x": 0
    },
    {
+    "t": "Buprenorphine Hydrochloride",
+    "u": "/drugs/buprenorphine-hydrochloride/",
+    "l": "L5",
+    "i": "Akutt intermittent porfyri",
+    "lt": 4,
+    "lv": 3,
+    "r": 2,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
+   },
+   {
     "t": "Cholecalciferol",
     "u": "/drugs/cholecalciferol/",
     "l": "L5",
@@ -1438,6 +1658,28 @@
     "r": 2,
     "rs": "«… gyldig …, markedsført» → fjernet (tabellen står rett over)",
     "x": 0
+   },
+   {
+    "t": "Ciclosporin",
+    "u": "/drugs/ciclosporin/",
+    "l": "L5",
+    "i": "autosomal recessiv",
+    "lt": 3,
+    "lv": 3,
+    "r": 1,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
+   },
+   {
+    "t": "Colecalciferol",
+    "u": "/drugs/colecalciferol/",
+    "l": "L5",
+    "i": "Campailla-Martinelli-type",
+    "lt": 3,
+    "lv": 3,
+    "r": 1,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra databasen ChEMBL",
+    "x": null
    },
    {
     "t": "Dabigatran Etexilate",
@@ -1484,6 +1726,17 @@
     "x": 0
    },
    {
+    "t": "Entecavir Monohydrate",
+    "u": "/drugs/entecavir-monohydrate/",
+    "l": "L5",
+    "i": "Kronisk hepatitt C-virusinfeksjon",
+    "lt": 3,
+    "lv": 3,
+    "r": 2,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
+   },
+   {
     "t": "Enzalutamide",
     "u": "/drugs/enzalutamide/",
     "l": "L5",
@@ -1506,6 +1759,17 @@
     "x": 0
    },
    {
+    "t": "Eribulin Mesylate",
+    "u": "/drugs/eribulin-mesylate/",
+    "l": "L5",
+    "i": "autosomal recessiv familiær middelhavsfeber",
+    "lt": 3,
+    "lv": 3,
+    "r": 2,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
+   },
+   {
     "t": "Fentanyl",
     "u": "/drugs/fentanyl/",
     "l": "L5",
@@ -1515,6 +1779,17 @@
     "r": 2,
     "rs": "Fjernet: «Fentanyl har dessuten betydelige sikkerhetsrisikoer, mange interaksjoner, og kun avregistrerte…",
     "x": 0
+   },
+   {
+    "t": "Fentanyl Citrate",
+    "u": "/drugs/fentanyl-citrate/",
+    "l": "L5",
+    "i": "Nefrogent syndrom med uhensiktsmessig antidiurese",
+    "lt": 3,
+    "lv": 3,
+    "r": 2,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
    },
    {
     "t": "Golimumab",
@@ -1550,6 +1825,17 @@
     "x": 0
    },
    {
+    "t": "Palonosetron Hydrochloride",
+    "u": "/drugs/palonosetron-hydrochloride/",
+    "l": "L5",
+    "i": "Migrene",
+    "lt": 3,
+    "lv": 3,
+    "r": 2,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
+   },
+   {
     "t": "Pantoprazole",
     "u": "/drugs/pantoprazole/",
     "l": "L5",
@@ -1559,6 +1845,17 @@
     "r": 2,
     "rs": "Fjernet: «(avregistrerte godkjenninger)»",
     "x": 0
+   },
+   {
+    "t": "Pemetrexed Disodium",
+    "u": "/drugs/pemetrexed-disodium/",
+    "l": "L5",
+    "i": "Adenomatoid tumor i pleura",
+    "lt": 4,
+    "lv": 3,
+    "r": 2,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
    },
    {
     "t": "Pirfenidone",
@@ -1581,6 +1878,17 @@
     "r": 3,
     "rs": "«alle/begge gyldige, markedsført» → henvisning til hurtigoversikt og tabell",
     "x": 0
+   },
+   {
+    "t": "Rasagiline Tartrate",
+    "u": "/drugs/rasagiline-tartrate/",
+    "l": "L5",
+    "i": "PLA2G6-associated neurodegeneration",
+    "lt": 3,
+    "lv": 3,
+    "r": 2,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
    },
    {
     "t": "Silodosin",
@@ -1671,6 +1979,28 @@
     "x": 0
    },
    {
+    "t": "Amifampridine Phosphate",
+    "u": "/drugs/amifampridine-phosphate/",
+    "l": "L5",
+    "i": "glaukom",
+    "lt": 2,
+    "lv": 2,
+    "r": 2,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
+   },
+   {
+    "t": "Anagrelide Hydrochloride",
+    "u": "/drugs/anagrelide-hydrochloride/",
+    "l": "L5",
+    "i": "Reaktiv trombocytose",
+    "lt": 2,
+    "lv": 2,
+    "r": 2,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
+   },
+   {
     "t": "Apixaban",
     "u": "/drugs/apixaban/",
     "l": "L5",
@@ -1702,6 +2032,17 @@
     "r": 1,
     "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra databasen ChEMBL",
     "x": 0
+   },
+   {
+    "t": "Avibactam Sodium",
+    "u": "/drugs/avibactam-sodium/",
+    "l": "L5",
+    "i": "Ureter-tuberkulose",
+    "lt": 2,
+    "lv": 2,
+    "r": 2,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra databasen ChEMBL",
+    "x": null
    },
    {
     "t": "Axitinib",
@@ -1781,6 +2122,17 @@
     "x": 0
    },
    {
+    "t": "Caffeine Citrate",
+    "u": "/drugs/caffeine-citrate/",
+    "l": "L5",
+    "i": "nasal cavity disease",
+    "lt": 2,
+    "lv": 2,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Cladribine",
     "u": "/drugs/cladribine/",
     "l": "L5",
@@ -1836,6 +2188,17 @@
     "x": 0
    },
    {
+    "t": "Degarelix Acetate",
+    "u": "/drugs/degarelix-acetate/",
+    "l": "L5",
+    "i": "Hypertrikose",
+    "lt": 2,
+    "lv": 2,
+    "r": 2,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
+   },
+   {
     "t": "Dexamethasone",
     "u": "/drugs/dexamethasone/",
     "l": "L5",
@@ -1880,6 +2243,17 @@
     "x": 0
    },
    {
+    "t": "Ertapenem Sodium",
+    "u": "/drugs/ertapenem-sodium/",
+    "l": "L5",
+    "i": "Bakteriell artritt",
+    "lt": 2,
+    "lv": 2,
+    "r": 2,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
+   },
+   {
     "t": "Ezetimibe",
     "u": "/drugs/ezetimibe/",
     "l": "L5",
@@ -1913,6 +2287,17 @@
     "x": 0
    },
    {
+    "t": "Ganirelix Acetate",
+    "u": "/drugs/ganirelix-acetate/",
+    "l": "L5",
+    "i": "Hypertrikose",
+    "lt": 2,
+    "lv": 2,
+    "r": 2,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
+   },
+   {
     "t": "Glucagon",
     "u": "/drugs/glucagon/",
     "l": "L5",
@@ -1935,6 +2320,17 @@
     "x": 0
    },
    {
+    "t": "Guanfacine Hydrochloride",
+    "u": "/drugs/guanfacine-hydrochloride/",
+    "l": "L5",
+    "i": "Aarskog-syndrom",
+    "lt": 2,
+    "lv": 2,
+    "r": 2,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
+   },
+   {
     "t": "Ibuprofen",
     "u": "/drugs/ibuprofen/",
     "l": "L5",
@@ -1955,6 +2351,17 @@
     "r": 2,
     "rs": "«alle/begge gyldige, markedsført» → henvisning til hurtigoversikt og tabell",
     "x": 0
+   },
+   {
+    "t": "Icatibant Acetate",
+    "u": "/drugs/icatibant-acetate/",
+    "l": "L5",
+    "i": "serpinopati med toksisk serpinpolymerisering",
+    "lt": 2,
+    "lv": 2,
+    "r": 2,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
    },
    {
     "t": "Imiquimod",
@@ -2111,6 +2518,17 @@
     "x": 0
    },
    {
+    "t": "Raloxifene Hydrochloride",
+    "u": "/drugs/raloxifene-hydrochloride/",
+    "l": "L5",
+    "i": "duodenal ulcer (disease)",
+    "lt": 3,
+    "lv": 2,
+    "r": 2,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
+   },
+   {
     "t": "Riluzole",
     "u": "/drugs/riluzole/",
     "l": "L5",
@@ -2131,6 +2549,17 @@
     "r": 2,
     "rs": "Rettet: «Avklaring av regulatorisk status i Norge, siden begge godkjenningene er kansellert» → «Avklaring av…",
     "x": 0
+   },
+   {
+    "t": "Ruxolitinib Phosphate",
+    "u": "/drugs/ruxolitinib-phosphate/",
+    "l": "L5",
+    "i": "Livmorkorpus perivaskulært epiteloidcelletumor",
+    "lt": 2,
+    "lv": 2,
+    "r": 2,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
    },
    {
     "t": "Sacubitril",
@@ -2254,6 +2683,17 @@
     "x": 0
    },
    {
+    "t": "Alectinib Hydrochloride",
+    "u": "/drugs/alectinib-hydrochloride/",
+    "l": "L5",
+    "i": "Tannkjøttfibromatose",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
+   },
+   {
     "t": "Alglucosidase Alfa",
     "u": "/drugs/alglucosidase-alfa/",
     "l": "L5",
@@ -2296,6 +2736,17 @@
     "r": 1,
     "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
     "x": 0
+   },
+   {
+    "t": "Amikacin Sulfate",
+    "u": "/drugs/amikacin-sulfate/",
+    "l": "L5",
+    "i": "Paratyfoidfeber",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
    },
    {
     "t": "Anakinra",
@@ -2342,6 +2793,17 @@
     "x": 0
    },
    {
+    "t": "Asenapine Maleate",
+    "u": "/drugs/asenapine-maleate/",
+    "l": "L5",
+    "i": "Retinal dystrofi med eller uten ekstraokulære anomalier",
+    "lt": 1,
+    "lv": 1,
+    "r": 4,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
+   },
+   {
     "t": "Asfotase Alfa",
     "u": "/drugs/asfotase-alfa/",
     "l": "L5",
@@ -2375,6 +2837,17 @@
     "x": 0
    },
    {
+    "t": "Atropine Sulfate",
+    "u": "/drugs/atropine-sulfate/",
+    "l": "L5",
+    "i": "migrene",
+    "lt": 1,
+    "lv": 1,
+    "r": 1,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
+   },
+   {
     "t": "Avapritinib",
     "u": "/drugs/avapritinib/",
     "l": "L5",
@@ -2395,6 +2868,17 @@
     "r": 1,
     "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra databasen ChEMBL",
     "x": 0
+   },
+   {
+    "t": "Avatrombopag Maleate",
+    "u": "/drugs/avatrombopag-maleate/",
+    "l": "L5",
+    "i": "Makrotrombocytopeni med mitralklaffinsuffisiens",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra databasen ChEMBL",
+    "x": null
    },
    {
     "t": "Avelumab",
@@ -2450,6 +2934,17 @@
     "r": 1,
     "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
     "x": 0
+   },
+   {
+    "t": "Bedaquiline Fumarate",
+    "u": "/drugs/bedaquiline-fumarate/",
+    "l": "L5",
+    "i": "vulvovaginal candidiasis",
+    "lt": 1,
+    "lv": 1,
+    "r": 4,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
    },
    {
     "t": "Belimumab",
@@ -2628,6 +3123,17 @@
     "x": 0
    },
    {
+    "t": "Ceftolozane Sulfate",
+    "u": "/drugs/ceftolozane-sulfate/",
+    "l": "L5",
+    "i": "gonococcal urethritis",
+    "lt": 1,
+    "lv": 1,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Cemiplimab",
     "u": "/drugs/cemiplimab/",
     "l": "L5",
@@ -2705,6 +3211,17 @@
     "x": 0
    },
    {
+    "t": "Cilastatin Sodium",
+    "u": "/drugs/cilastatin-sodium/",
+    "l": "L5",
+    "i": "Staphylococcus aureus-infeksjon",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra databasen ChEMBL",
+    "x": null
+   },
+   {
     "t": "Cobimetinib",
     "u": "/drugs/cobimetinib/",
     "l": "L5",
@@ -2749,6 +3266,17 @@
     "x": 0
    },
    {
+    "t": "Dalbavancin Hydrochloride",
+    "u": "/drugs/dalbavancin-hydrochloride/",
+    "l": "L5",
+    "i": "Postinfeksiøs vaskulitt",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
+   },
+   {
     "t": "Dantrolene",
     "u": "/drugs/dantrolene/",
     "l": "L5",
@@ -2771,6 +3299,17 @@
     "x": 0
    },
    {
+    "t": "Daunorubicin Hydrochloride",
+    "u": "/drugs/daunorubicin-hydrochloride/",
+    "l": "L5",
+    "i": "Hodgkins lymfom",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
+   },
+   {
     "t": "Defibrotide",
     "u": "/drugs/defibrotide/",
     "l": "L5",
@@ -2791,6 +3330,28 @@
     "r": 1,
     "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra databasen ChEMBL",
     "x": 0
+   },
+   {
+    "t": "Dexmedetomidine Hydrochloride",
+    "u": "/drugs/dexmedetomidine-hydrochloride/",
+    "l": "L5",
+    "i": "Nefrogent syndrom med uhensiktsmessig antidiurese",
+    "lt": 1,
+    "lv": 1,
+    "r": 1,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
+   },
+   {
+    "t": "Dexrazoxane Hydrochloride",
+    "u": "/drugs/dexrazoxane-hydrochloride/",
+    "l": "L5",
+    "i": "Skleroserende kolangitt",
+    "lt": 1,
+    "lv": 1,
+    "r": 1,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
    },
    {
     "t": "Dibotermin Alfa",
@@ -2936,6 +3497,17 @@
     "x": 0
    },
    {
+    "t": "Enoxaparin Sodium",
+    "u": "/drugs/enoxaparin-sodium/",
+    "l": "L5",
+    "i": "autosomalt recessiv",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
+   },
+   {
     "t": "Epinephrine",
     "u": "/drugs/epinephrine/",
     "l": "L5",
@@ -2980,6 +3552,17 @@
     "x": 0
    },
    {
+    "t": "Esketamine Hydrochloride",
+    "u": "/drugs/esketamine-hydrochloride/",
+    "l": "L5",
+    "i": "agorafobi",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
+   },
+   {
     "t": "Esomeprazole",
     "u": "/drugs/esomeprazole/",
     "l": "L5",
@@ -2989,6 +3572,17 @@
     "r": 1,
     "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
     "x": 0
+   },
+   {
+    "t": "Etelcalcetide Hydrochloride",
+    "u": "/drugs/etelcalcetide-hydrochloride/",
+    "l": "L5",
+    "i": "Hyperfosfatemi",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
    },
    {
     "t": "Ethinylestradiol",
@@ -3035,6 +3629,17 @@
     "x": 0
    },
    {
+    "t": "Fenfluramine Hydrochloride",
+    "u": "/drugs/fenfluramine-hydrochloride/",
+    "l": "L5",
+    "i": "proximal 16p11.2 microdeletion syndrome",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
+   },
+   {
     "t": "Ferric Maltol",
     "u": "/drugs/ferric-maltol/",
     "l": "L5",
@@ -3079,6 +3684,17 @@
     "x": 0
    },
    {
+    "t": "Fostamatinib Disodium",
+    "u": "/drugs/fostamatinib-disodium/",
+    "l": "L5",
+    "i": "autosomal trombocytopeni med normale blodplater",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
+   },
+   {
     "t": "Fremanezumab",
     "u": "/drugs/fremanezumab/",
     "l": "L5",
@@ -3121,6 +3737,17 @@
     "r": 3,
     "rs": "Rettet: «Avklaring av regulatorisk status, siden den eneste godkjenningen er kansellert» → «Avklaring av…",
     "x": 0
+   },
+   {
+    "t": "Gilteritinib Fumarate",
+    "u": "/drugs/gilteritinib-fumarate/",
+    "l": "L5",
+    "i": "Bulbær poliomyelitt",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
    },
    {
     "t": "Gimeracil",
@@ -3288,6 +3915,17 @@
     "x": 0
    },
    {
+    "t": "Imipenem Monohydrate",
+    "u": "/drugs/imipenem-monohydrate/",
+    "l": "L5",
+    "i": "Diffus sklerodermi",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra databasen ChEMBL",
+    "x": null
+   },
+   {
     "t": "Inclisiran",
     "u": "/drugs/inclisiran/",
     "l": "L5",
@@ -3297,6 +3935,17 @@
     "r": 4,
     "rs": "Fjernet: «siden tillatelsen er avregistrert»",
     "x": 0
+   },
+   {
+    "t": "Inotersen Sodium",
+    "u": "/drugs/inotersen-sodium/",
+    "l": "L5",
+    "i": "akutt intermittent porfyri",
+    "lt": 1,
+    "lv": 1,
+    "r": 1,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra databasen ChEMBL",
+    "x": null
    },
    {
     "t": "Insulin Detemir",
@@ -3354,6 +4003,28 @@
     "x": 0
    },
    {
+    "t": "L-Arginine Hydrochloride",
+    "u": "/drugs/l-arginine-hydrochloride/",
+    "l": "L5",
+    "i": "gastroparese",
+    "lt": 1,
+    "lv": 1,
+    "r": 1,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
+   },
+   {
+    "t": "L-Lysine Hydrochloride",
+    "u": "/drugs/l-lysine-hydrochloride/",
+    "l": "L5",
+    "i": "Gastroparese",
+    "lt": 1,
+    "lv": 1,
+    "r": 0,
+    "rs": "",
+    "x": null
+   },
+   {
     "t": "Lanadelumab",
     "u": "/drugs/lanadelumab/",
     "l": "L5",
@@ -3387,6 +4058,17 @@
     "x": 0
    },
    {
+    "t": "Larotrectinib Sulfate",
+    "u": "/drugs/larotrectinib-sulfate/",
+    "l": "L5",
+    "i": "Multippel endokrin neoplasi",
+    "lt": 1,
+    "lv": 1,
+    "r": 1,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
+   },
+   {
     "t": "Lasmiditan",
     "u": "/drugs/lasmiditan/",
     "l": "L5",
@@ -3398,6 +4080,17 @@
     "x": 0
    },
    {
+    "t": "Lasmiditan Succinate",
+    "u": "/drugs/lasmiditan-succinate/",
+    "l": "L5",
+    "i": "Atrofoderma vermiculata",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
+   },
+   {
     "t": "Lefamulin",
     "u": "/drugs/lefamulin/",
     "l": "L5",
@@ -3407,6 +4100,17 @@
     "r": 3,
     "rs": "«… gyldig …, markedsført» → fjernet (tabellen står rett over)",
     "x": 0
+   },
+   {
+    "t": "Lefamulin Acetate",
+    "u": "/drugs/lefamulin-acetate/",
+    "l": "L5",
+    "i": "diffus kutan leishmaniasis",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra databasen ChEMBL",
+    "x": null
    },
    {
     "t": "Letermovir",
@@ -3585,6 +4289,17 @@
     "x": 0
    },
    {
+    "t": "Melphalan Hydrochloride",
+    "u": "/drugs/melphalan-hydrochloride/",
+    "l": "L5",
+    "i": "Kvinnelig brystkarsinom",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
+   },
+   {
     "t": "Meropenem",
     "u": "/drugs/meropenem/",
     "l": "L5",
@@ -3594,6 +4309,17 @@
     "r": 1,
     "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
     "x": 0
+   },
+   {
+    "t": "Meropenem Trihydrate",
+    "u": "/drugs/meropenem-trihydrate/",
+    "l": "L5",
+    "i": "bacterial arthritis",
+    "lt": 1,
+    "lv": 1,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Methionine",
@@ -3629,6 +4355,17 @@
     "x": 0
    },
    {
+    "t": "Methylphenidate Hydrochloride",
+    "u": "/drugs/methylphenidate-hydrochloride/",
+    "l": "L5",
+    "i": "Faciodigitogenitalt syndrom",
+    "lt": 1,
+    "lv": 1,
+    "r": 1,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
+   },
+   {
     "t": "Metreleptin",
     "u": "/drugs/metreleptin/",
     "l": "L5",
@@ -3638,6 +4375,17 @@
     "r": 3,
     "rs": "Fjernet: «I tillegg er den eneste tillatelsen i Norge avregistrert, og s»",
     "x": 0
+   },
+   {
+    "t": "Mexiletine Hydrochloride",
+    "u": "/drugs/mexiletine-hydrochloride/",
+    "l": "L5",
+    "i": "Hypertrikose",
+    "lt": 1,
+    "lv": 1,
+    "r": 1,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
    },
    {
     "t": "Mogamulizumab",
@@ -3739,6 +4487,17 @@
     "x": 0
    },
    {
+    "t": "Octreotide Hydrochloride",
+    "u": "/drugs/octreotide-hydrochloride/",
+    "l": "L5",
+    "i": "Vulvær inversert follikulær keratose",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
+   },
+   {
     "t": "Olopatadine",
     "u": "/drugs/olopatadine/",
     "l": "L5",
@@ -3748,6 +4507,17 @@
     "r": 4,
     "rs": "«… gyldig …, markedsført» → fjernet (tabellen står rett over)",
     "x": 0
+   },
+   {
+    "t": "Olopatadine Hydrochloride",
+    "u": "/drugs/olopatadine-hydrochloride/",
+    "l": "L5",
+    "i": "rosacea conjunctivitis",
+    "lt": 1,
+    "lv": 1,
+    "r": 0,
+    "rs": "",
+    "x": null
    },
    {
     "t": "Oritavancin",
@@ -3871,6 +4641,17 @@
     "x": 0
    },
    {
+    "t": "Pentosan Polysulfate Sodium",
+    "u": "/drugs/pentosan-polysulfate-sodium/",
+    "l": "L5",
+    "i": "Primær frigjøringsforstyrrelse i blodplater",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
+   },
+   {
     "t": "Perampanel",
     "u": "/drugs/perampanel/",
     "l": "L5",
@@ -3959,6 +4740,17 @@
     "x": 0
    },
    {
+    "t": "Propranolol Hydrochloride",
+    "u": "/drugs/propranolol-hydrochloride/",
+    "l": "L5",
+    "i": "Tateyama-type",
+    "lt": 1,
+    "lv": 1,
+    "r": 1,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
+   },
+   {
     "t": "Prucalopride",
     "u": "/drugs/prucalopride/",
     "l": "L5",
@@ -3968,6 +4760,17 @@
     "r": 3,
     "rs": "«markedsført i Norge, N gyldige av N» → fjernet",
     "x": 0
+   },
+   {
+    "t": "Prucalopride Succinate",
+    "u": "/drugs/prucalopride-succinate/",
+    "l": "L5",
+    "i": "Hypoalfalipoproteinemi",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
    },
    {
     "t": "Pseudoephedrine",
@@ -4058,6 +4861,17 @@
     "x": 0
    },
    {
+    "t": "Relebactam Monohydrate",
+    "u": "/drugs/relebactam-monohydrate/",
+    "l": "L5",
+    "i": "Hyperamylasemi",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra databasen ChEMBL",
+    "x": null
+   },
+   {
     "t": "Remdesivir",
     "u": "/drugs/remdesivir/",
     "l": "L5",
@@ -4089,6 +4903,17 @@
     "r": 3,
     "rs": "«markedsført, N av N gyldig» → fjernet (tabellen står rett over)",
     "x": 0
+   },
+   {
+    "t": "Ribociclib Succinate",
+    "u": "/drugs/ribociclib-succinate/",
+    "l": "L5",
+    "i": "Myeloisk leukemi",
+    "lt": 1,
+    "lv": 1,
+    "r": 1,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
    },
    {
     "t": "Rimegepant",
@@ -4254,6 +5079,17 @@
     "r": 3,
     "rs": "«Norge mangler gyldig tillatelse» → fjernet",
     "x": 0
+   },
+   {
+    "t": "Selumetinib Sulfate",
+    "u": "/drugs/selumetinib-sulfate/",
+    "l": "L5",
+    "i": "Familiær generalisert lentiginose",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
    },
    {
     "t": "Serine",
@@ -4498,6 +5334,17 @@
     "x": 0
    },
    {
+    "t": "Tipiracil Hydrochloride",
+    "u": "/drugs/tipiracil-hydrochloride/",
+    "l": "L5",
+    "i": "Cecum villøst adenom",
+    "lt": 1,
+    "lv": 1,
+    "r": 1,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
+   },
+   {
     "t": "Tipranavir",
     "u": "/drugs/tipranavir/",
     "l": "L5",
@@ -4597,6 +5444,17 @@
     "x": 0
    },
    {
+    "t": "Treprostinil Sodium",
+    "u": "/drugs/treprostinil-sodium/",
+    "l": "L5",
+    "i": "Pulmonal arteriovenøs malformasjon",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk…",
+    "x": null
+   },
+   {
     "t": "Turoctocog Alfa",
     "u": "/drugs/turoctocog-alfa/",
     "l": "L5",
@@ -4674,6 +5532,17 @@
     "x": 0
    },
    {
+    "t": "Vernakalant Hydrochloride",
+    "u": "/drugs/vernakalant-hydrochloride/",
+    "l": "L5",
+    "i": "Hjerneslag",
+    "lt": 1,
+    "lv": 1,
+    "r": 2,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra databasen ChEMBL",
+    "x": null
+   },
+   {
     "t": "Verteporfin",
     "u": "/drugs/verteporfin/",
     "l": "L5",
@@ -4705,6 +5574,17 @@
     "r": 4,
     "rs": "«…, siden markedsført og 1 av 1 gyldig» → bare avklaringen",
     "x": 0
+   },
+   {
+    "t": "Volanesorsen Sodium",
+    "u": "/drugs/volanesorsen-sodium/",
+    "l": "L5",
+    "i": "Megaloblastisk anemi",
+    "lt": 1,
+    "lv": 1,
+    "r": 1,
+    "rs": "Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra databasen ChEMBL",
+    "x": null
    },
    {
     "t": "Vonicog Alfa",

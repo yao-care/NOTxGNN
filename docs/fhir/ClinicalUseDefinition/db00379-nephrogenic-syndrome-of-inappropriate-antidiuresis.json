@@ -1,0 +1,23 @@
+{
+  "resourceType": "ClinicalUseDefinition",
+  "id": "db00379-nephrogenic-syndrome-of-inappropriate-antidiuresis",
+  "type": "indication",
+  "subject": [
+    {
+      "reference": "MedicationKnowledge/db00379"
+    }
+  ],
+  "indication": {
+    "diseaseSymptomProcedure": {
+      "concept": {
+        "text": "nephrogenic syndrome of inappropriate antidiuresis"
+      }
+    }
+  },
+  "extension": [
+    {
+      "url": "https://notxgnn.yao.care/fhir/StructureDefinition/evidence-level",
+      "valueCode": "L5"
+    }
+  ]
+}

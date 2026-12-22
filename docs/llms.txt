@@ -13,7 +13,7 @@
 ## Data på nettstedet
 
 - Legemiddeldatasett: EMA Medicines report (legemidler med sentral markedsføringstillatelse i EU; DMPs nasjonale legemiddeldata (FEST) er ikke med) — https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx
-- Evidensnivåer for de 444 legemiddelrapportene: L1 7 · L2 19 · L3 14 · L4 24 · L5 368 · N/A 12 (N/A = Kun kjente bruksområder (ingen nye prediksjoner))
+- Evidensnivåer for de 527 legemiddelrapportene: L1 11 · L2 20 · L3 15 · L4 24 · L5 442 · N/A 15 (N/A = Kun kjente bruksområder (ingen nye prediksjoner))
 <!-- site-data:end -->
 
 ## Viktige sider

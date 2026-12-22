@@ -3,7 +3,7 @@ layout: default
 title: Moderat evidens (L3-L4)
 nav_order: 22
 permalink: /evidence-medium/
-description: "38 legemidler på evidensnivå L3–L4 på dette nettstedet (Norge), f.eks. Abatacept, Brentuximab Vedotin, Cilastatin, med viktigste predikerte indikasjon, sentrale EU-godkjenninger (EMA) og kontrollogg for hvert."
+description: "39 legemidler på evidensnivå L3–L4 på dette nettstedet (Norge), f.eks. Abatacept, Brentuximab Vedotin, Cilastatin, med viktigste predikerte indikasjon, sentrale EU-godkjenninger (EMA) og kontrollogg for hvert."
 ---
 
 # Moderat evidens (L3-L4)
