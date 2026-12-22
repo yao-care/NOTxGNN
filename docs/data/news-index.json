@@ -1,7 +1,943 @@
 {
-  "generated": "2026-12-20T07:57:12.164809+00:00",
-  "count": 194,
+  "generated": "2026-12-22T03:51:42.488885+00:00",
+  "count": 219,
   "news": [
+    {
+      "id": "f178772df2c4",
+      "title": "Slår et slag for sine julekakefavoritter kontra julens syv slag",
+      "published": "2026-12-21T17:00:00+00:00",
+      "sources": [
+        {
+          "name": "randaberg24.no",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbUdtSkV3RVBMUFY2OFBpR05Zck9uUUF6M3BTUzhuV3UtM2FTY25OYks2dTltTlR2UW1teThfb29TQXBlWnVqbzBrRVRrTHdsemFoQ1NFQVpFRm5TVFYycVBQa1BIcUlkTjg3YXZIVjBteE5sdERjZTFJV1Q2Qi1iandVNExFcmlzbFR0bFZOX2JxOGRZYTFDdllRUGtIVEN0eDhmNWVTRXhEdnBN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "slag",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c79522db7856",
+      "title": "Reportasje, Brårud | Lars og Maj-Britt holder på tradisjonene: I jula står sju slag, sylte og blodklubb på bordet",
+      "published": "2026-12-21T17:00:00+00:00",
+      "sources": [
+        {
+          "name": "Raumnes",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUUZDa2Z6dURnUFpLa1BxS0RseWQyR3QwNFlmbGZtOXZnVUhld29WNW5qQnV0RDNPZ1FWWUVBYjlSUUpXMm1OUHNGUGIyQi1ZMlRkQlRHV0VwNzZyQmtFT1lWTFkzYl9EdkRVNEZhOVJaSVgwVWE5VnNCZ3NSQ0ltTGI5dEVXWndtWFNFRkFNdjhrM0lQcTR4b0NRU0lzXzdjamFGQzdpdEFoN3psdWFpS2RHY2V5aS0xUXpFYS15aTI5RGN4MzY4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "slag",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fd66495106e8",
+      "title": "– Slag, spark og trusler",
+      "published": "2026-12-21T07:25:55+00:00",
+      "sources": [
+        {
+          "name": "Ságat",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1nZkhvdkxrbFFYMFdtS1RVMnI2VHQ2VWI5bEZEZEpucDNCM1hMal9vUlhEUEVxRDJmMS1QTF9wak13N1dsYnpRcVY1SW5qMmVXYkRBbXkwbkhsVFUybEVqMg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "slag",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "75c6784cff57",
+      "title": "Hva er beste behandling av et akutt mindre iskemisk hjerneslag?",
+      "published": "2026-12-21T06:39:07+00:00",
+      "sources": [
+        {
+          "name": "NHI.no",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQY3c1WUg1WXRKNG5ReGIyUk95Qk05LTFnM1BHaC11Rkp6WTZ6U1JuT2xpM2w5WVBfVDdWallFWTAyaG9zS0FrSVZadlYweUhYdGNLNnBZZmlkSHF3VjFBSXcwYVZJWExPNV8zSExYbXE0cVk4WUFyTy1IdFI5NU5CdTBNRFJpdjFaOXlneTQ1d2locVVZYzJqOUxadnI0TzZjQTgzejBqMW51WlQ2dmFreGx3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "hjerneslag",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9c74b03fa62c",
+      "title": "Slutten var akkurat som i Rocky: Begge krigerne falt i bakken i et gjensidig ødeleggende slag.",
+      "published": "2026-12-21T03:39:57+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbmRDazQ4NlhQeFkyc2hVeUVnTHlHRjBwazhQZHhpbEt6UDZUSmdtS2ZMSFotOXdVVnc4cXhTazFQMkpjTXAyemhsem1MUlQ4VFFTdEMwVHlyN2duaFJ2RVM4X3pzVTlzcVdPME5seFJLWV9JMG1jUVlDRFQ1RTk2TGdseFlGRms3MFF4TFZmUmNwZUQtT0RXckhrUWhfTW9lcVZsWHJzTng?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "slag",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4e3deb3ed17d",
+      "title": "Nyheter, Salmonella | Kastet flere tonn med kebabkjøtt etter salmonellafunn - Moss Avis",
+      "published": "2026-12-18T15:55:32+00:00",
+      "sources": [
+        {
+          "name": "Moss Avis",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMGVvMnNLR0ltYVU2SmdIQ0diTVc5U2tWaWd6cTFpVHh6SHc1X0Vod2FRc0o4eXcweVk5WUNnT3lsbmtzVm16ci1LRGtISGRTeDY1Tk5zblVHSk1MRXhOcF9nWURKbVd0SjBqRTZBTDVjbXlyUTRRZ0N2bEZzMm5Rc3QtVE5PTm1HekdadlRMWUM1MU1LRkM0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonella",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8ebf25ba6a70",
+      "title": "Funn av salmonella i kebab: Nå reagerer Mattilsynet",
+      "published": "2026-12-18T15:29:22+00:00",
+      "sources": [
+        {
+          "name": "Dagens.no",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZjQ4WkIxMWI3SEZVZ0hEZ2lQNnRTYnBsYkQyZEVkUlJYRy1CeUdBemVaN0g0NklSVEZjN3VTN0lFVVdmUldpTGYtUGZTNmNtYjZXdVUzZGdndlVET043ZEdoZ0xaMlhKaVpvMzRIckN6UjhyNFRVREhWNXdYX2JDcEhGM1FNVGs?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonella",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c50c83561297",
+      "title": "Måtte avlive 38.000 kyllinger på grunn av salmonella",
+      "published": "2026-12-18T03:30:00+00:00",
+      "sources": [
+        {
+          "name": "Nationen",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQamNqNHRmUGJqaTNoWVA3ZTVYZzVFT0JySUdLS2lEdHlna3dtVkVrRHdERm1PWGxYMmZGcVk0ajdHOVFub1dRQzFqZ1AzdmZ4bENVQnA0c0ROUlRuNmd6Q1l2LVRPWjFsU1N3UHhkM3NUOVVMT2NQUUtuT200N1pmQWF5S2VxMWRMSXI2TXdTZ1VXME9HdEtJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonella",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e108d30f7f4f",
+      "title": "En mørk flekk på tåen som varte i 10 år ble diagnostisert som polar melanom.",
+      "published": "2026-12-21T09:45:35+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLUx2NDNBXzJjUjg3djhIYkVEZGlVRXBmZklRbEhBNlpIZ3E0S2dpaVhmenpic0pqc1B3OFRJUE5JM1RwS3h0alE2X3RQVGZOdUYxV3NxVV9EN1pQT2NsRU5NVTRRbjdDU2MzTzB1elV5MFBHeE1qbFJ5d29jVDN5QllVSi0tMTVkZTA1RmxhVWdqVWpGY25FRTl1emVORHA1OUJMVU93cw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "melanoma",
+          "keyword": "melanom",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "f3dc4de3033a",
+      "title": "En mann med en mørk flekk på tåen som hadde vært der i 10 år, fikk plutselig diagnosen farlig kreft.",
+      "published": "2026-12-21T07:02:21+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSFprdlY1OFJqekFCWVRJMThvUER5anNCT2E3UlZXYklkNGJ1d08xS3lTN3BBcVpEQ0JZN0hoNEt4bEFRM2JPUENRX1Bxb1J6YlBEUEdJVnFQYUVQRmF3X3ZiT3BieTdBTWRiZzUxLWZSX25fNzFMYWMxWU9LSnBHdWFPLVduYWEzeUVRVG9UVUFWYzBSWkk1Qmg0Sk1UUXhlSUdn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kreft",
+          "related_drugs": [
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "imatinib",
+              "name": "Imatinib",
+              "url": "/drugs/imatinib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "pegaspargase",
+              "name": "Pegaspargase",
+              "url": "/drugs/pegaspargase/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c38b33c54cbb",
+      "title": "Norsk studie viser lovende resultater for pasienter med føflekkreft (melanom) - Oslo Universitetssykehus",
+      "published": "2026-12-21T07:00:32+00:00",
+      "sources": [
+        {
+          "name": "Oslo Universitetssykehus",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcUJENGZocWdNLWZ1NmNqN1NnYWJRY0JGN2ZSVUc1Y2IzdTB0YWFBTm04NEJhTzhidHNXYmQwMk1NOUpBdFkyaWc1MnhyUnMzQmkwX1pUcVZUNlZ3MDV3SHZSM1lrTFZHemRyZjV0Si1aRTFrdUE3eGpTTVNtbUJCWEZkNGFKOEtOREhQVThzcw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "melanoma",
+          "keyword": "føflekkreft",
+          "related_drugs": [
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "89edbc0bdfe9",
+      "title": "Meningokokksykdom er farlig fordi symptomene, som feber og hodepine, lett overses.",
+      "published": "2026-12-19T05:03:52+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTWNJcTIwTldId1JhQllkWVJjdGRQYmQwSTNFVnAxVWh1VFpiSFc0cXU3X3BSNk9NZWpqY3JfbHQybGNPakFnS19SdTY3ZEgwckxOcVhpTmR1WVY3SmFjQnFHUWRWWG1UOWRaQTQwNGJhNFhUQVoyVjJWYkRUemlQdF9TMnE4bERnQzNtMW00c09hOXRJNDVHVw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "meningococcemia",
+          "keyword": "meningokokksykdom",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f958d6924a48",
+      "title": "Proaktiv forebygging og kontroll av risikoen for spredning av meningokokksykdom.",
+      "published": "2026-12-18T10:05:08+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOODV5WXEwMTVnRjByc2I2ZFNxV0V2Z2k0U1VEUlFBbXpUck1mUGdEcDA3enJfeF9MTTM5aVFsSWFOZmp3VW5hekpSWUYtcW1tWlg3ZHU3REVsQXJLTFJNbmFHSmJXWVJCRnFUV05lUUpUaE9FUnVJYy1saUhEOVZmZWQzZEJ0UFdPWC12bnBXSl8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "meningococcemia",
+          "keyword": "meningokokksykdom",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "metastatic neoplasm",
+          "keyword": "spredning",
+          "related_drugs": [
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5744868caa8d",
+      "title": "Spørsmål om migrene: Svar fra Martin Mykland",
+      "published": "2026-12-16T10:27:45+00:00",
+      "sources": [
+        {
+          "name": "NHI.no",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNR1h1dl9PbXNuZmljNGJRVnRqVWR0NUJSUzg2RzF4TnlHWWhWYzMxVW1OVS00d0lZRkdXdVI1ZEVHZTU3bUVMTHhtdE5XOTY4ZmVOUzlIanczcndCVy01VVBDU2VlSUVsakFuaF93TG9aZWp3ZVdmd3FhZmFnOWctNVNpRWF4aFVYUkdzWHhhSmx5U2doMGJicENR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "migraine disorder",
+          "keyword": "migrene",
+          "related_drugs": [
+            {
+              "slug": "apixaban",
+              "name": "Apixaban",
+              "url": "/drugs/apixaban/"
+            },
+            {
+              "slug": "clopidogrel",
+              "name": "Clopidogrel",
+              "url": "/drugs/clopidogrel/"
+            },
+            {
+              "slug": "inclisiran",
+              "name": "Inclisiran",
+              "url": "/drugs/inclisiran/"
+            },
+            {
+              "slug": "lacosamide",
+              "name": "Lacosamide",
+              "url": "/drugs/lacosamide/"
+            },
+            {
+              "slug": "memantine",
+              "name": "Memantine",
+              "url": "/drugs/memantine/"
+            },
+            {
+              "slug": "palonosetron",
+              "name": "Palonosetron",
+              "url": "/drugs/palonosetron/"
+            },
+            {
+              "slug": "prasugrel",
+              "name": "Prasugrel",
+              "url": "/drugs/prasugrel/"
+            },
+            {
+              "slug": "pregabalin",
+              "name": "Pregabalin",
+              "url": "/drugs/pregabalin/"
+            },
+            {
+              "slug": "prilocaine",
+              "name": "Prilocaine",
+              "url": "/drugs/prilocaine/"
+            },
+            {
+              "slug": "selpercatinib",
+              "name": "Selpercatinib",
+              "url": "/drugs/selpercatinib/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            },
+            {
+              "slug": "ziconotide",
+              "name": "Ziconotide",
+              "url": "/drugs/ziconotide/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "48c0c7e675ff",
+      "title": "Meningokokksykdom: Tidlig risikogjenkjenning og proaktiv forebygging.",
+      "published": "2026-12-15T13:03:10+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOY3B6N1Rfa0ZxUVdEUDMxZkR3VUJaejdKUnVjYzZtUDN6REtpOHFJUVUwTHpzMzZhdF9IcnV4bXVvbm9rTWFqMmUzQnVaaXlHTk1ycEozemlYa2lTLVYwRmRxOG4xQ1k5NjAwQTd3ZlRveGc5eHdfa3J2UjBTX1Q3LUVsa1MwSEpKTVpieXVPVQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "meningococcemia",
+          "keyword": "meningokokksykdom",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4801cf59399e",
+      "title": "Ny stor studie om ADHD-medisiner: – Jeg skulle ønske at jeg visste",
+      "published": "2026-12-08T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Aftenposten",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS3pUeXR0MXpMVWhyMW1BRTdhRzFQaWgydWN3UDFWX2pWLW80OWdPN01WeGhNYkJ4OXlvOHFUMWJTU3Naa19Walh5MWlKTUN4bExpU2pxaFBVWTdGY1Q5ZlBPaVJmRlF3cGEwVm8zUUZsblZSS2lFc2JIVXNNOFZNX2lZa25DVDhxa0tNMkV6R1NUOFljT3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b455c22f5763",
+      "title": "- Jeg som har fått flest slag i trynet",
+      "published": "2026-12-20T17:59:37+00:00",
+      "sources": [
+        {
+          "name": "Seoghør.no",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1wejRGUFhkWmNHeFA4WWZuckZObmE5SWdvNVBUU0R5OTdjaEhnNm5oWWhGRzQzNko5bnFXVzBpNnBYdDR3ZDJZcUZBcUhrcHRUWl9BQmlEbkJRZWhzOUlLT1JjcmNXT1M0U1c3Q1NWUUszVGxNeVdRb2NNaFVYdG8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "slag",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7279a4359d3e",
+      "title": "Spredning av en edel handling: Etter å ha funnet en lommebok og andre verdisaker, tok beboerne i Bao Lam 3 den med til politiet for å overlevere den.",
+      "published": "2026-12-20T15:01:09+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUms4NUxfS1RhaDZEMVpPcnlENXNGaVNtVHN4Zl9QUER2TW9INXlqRlVfZHpXLUM1bVZ1bGZ2a2dDTURTcjhUM3ZfaGtfam1fTGFHS2pKM0pHNHh2Y1RlZHV1RDkxMkZ6dzFfSVUzQjBHOU5WT2szeWNPclRtZml4RERBdTZDemR3M1pBZldESGw2SEVKbGRUdTBfYnV0TWEtdmtGczNEaHp5RmxBTEpoeG9jaWRTdkFCWldyZG9XWkZVd3dFVDJtbFhacHBKenF4R0ROMXdB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "metastatic neoplasm",
+          "keyword": "spredning",
+          "related_drugs": [
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "23027112d14f",
+      "title": "Sandnes, Rogaland Arboret | Første av sitt slag i Norge: – Ganske kult",
+      "published": "2026-12-20T14:01:17+00:00",
+      "sources": [
+        {
+          "name": "Sandnesposten",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMmMwVjlHVjlKUGpkdUJrQWlJUzJXSExPVnIyOVZtRWtrbVhVZ3VSWThDVmNWdnZjQUZFSGxVM2lZbU1QU0o4Q0hydkcxWTFIajd2T0t3eXlPOEhQUHl3cmIyc29IUDd6QmNLMkJUdlZPVXc5TTB1SEEzNEJpMl9NWEl4Y2ZOWkl3Mlo0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "slag",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d7302334901f",
+      "title": "Nyheter, Hendelser | Personran i Sandviken: – Slag og trusler med kniv",
+      "published": "2026-12-20T13:01:50+00:00",
+      "sources": [
+        {
+          "name": "Bergensavisen",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5JWE1ScV9SZ3lLZ09XQUYwdmdpMkVLRDVVUW1kemR1VWs0dXhZcUtUcGJ6enp6TTR4SjBMUXRuaWZ2TDUyNlEzRURMU1pUNlltbDhZSldfN0lobDdQMlJYMUtRX0xXLXFycGxDcWNidw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "slag",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "94b8ab635a3e",
+      "title": "Å forstå målrettede legemidler riktig | HTV vinner mot kreft",
+      "published": "2026-12-20T11:29:05+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOa0JyYk1hQ2xRT0RWLWx2Njc2RE95QTVQckJwcC1QSHhBQ3ZzbW82QWQ2aVIzcHdwLVJVZk1jV1RFbDdJZzE4eVdGSGZZTVpLRzJmOXBxQnBpSTZoNmQ5OUk4ZFlBNVRtRkZCd1M0ZjE2bDNMTHkyWERjY19qRGVCU2xGOFczTDFueVZuZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kreft",
+          "related_drugs": [
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "imatinib",
+              "name": "Imatinib",
+              "url": "/drugs/imatinib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "pegaspargase",
+              "name": "Pegaspargase",
+              "url": "/drugs/pegaspargase/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "241dd94613e1",
+      "title": "Ukrainsk etterretning: - Smertefullt slag",
+      "published": "2026-12-20T11:18:39+00:00",
+      "sources": [
+        {
+          "name": "Dagbladet",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaHJuVkhtRWVmalFoM2VvY0tUOUc5YTBXYWNTaUJ5NUJGa2pjSmtTcXRmMTdEQ3c5YldjRDY3LThRcTRILTdqcHJmSkVDV1R5SFQ1eVFZN1ZodzJqQVFiZXQ4R1RDVHdLY2ZHSkVRbG1QcGljUTlvTVdMN2RVWWNRUTU5Z0w?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "slag",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bfe7006191f0",
+      "title": "Spredning av sovesalmodellen «Arbeidere sier nei til narkotika» i Dong Thap.",
+      "published": "2026-12-20T05:06:17+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMkpOSUtpRlI1bFFsX3hTVVdyUkVsNUZrZGlWbDhqQTNXbWlVSFJfRGRUdktUTm5wTXoydEZGTE5qZ2NsaXo1b0dnUHVwTV9HUFFiZkgzcnlLR1dvYmdoQmVvN25lV09zUERWclROcE9vcnpWakYtZnlrVnluVjhNXzA0a1ZiaElFVjUyelhlYlVRQTRhdEdPanVLbnJhaFk?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "metastatic neoplasm",
+          "keyword": "spredning",
+          "related_drugs": [
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d4983554dd92",
+      "title": "Vinh Long: Omsorg for velværet og spredning av solidaritet mellom militæret og sivile under Tet 2027.",
+      "published": "2026-12-19T19:21:30+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNR3RtMEJGNEpRSWprTjg3a014SVJJZkxMSmFRNDZnQkV3b045WlRCT3E0bTNJZkVxZmZqa1Y1NGtrQTNhUFJqN3BYVnA4aUh1cTU5eTZKS3JUNmc1Y05Db2lxU1dJTUtDWlFZUUhhLVVjVWlnWnZBY3NSWXYxUHVrTDNhSC1jT2xaS29iSE1lMV9aVnFnU25pMA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "metastatic neoplasm",
+          "keyword": "spredning",
+          "related_drugs": [
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cf8f67a113c7",
+      "title": "Thanh Tri kommune: Spredning av idrettsopplæringsbevegelsen fra alle familier og boligområder.",
+      "published": "2026-12-19T13:54:50+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ3BKRFhGRzZ2aDJydUVQOEdGenpOMFdyeklCeEp6SWdNZkVpNlVfMUZfMU9BTnl1a3J6ZnM3bFdRZ3ZqLXdOX3Itb3p5cFdDODhwQzVLSzVFVWt4MDJUcENJaXhnYVR6bm1lUDM5RjZuSldoUnVtcjBtV1c5U09mQVZ4OUlhVzNVb3FrY2tKcjVvZDltcTV6OEJqZWREbkphbHQySzNB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "metastatic neoplasm",
+          "keyword": "spredning",
+          "related_drugs": [
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "047f1680fbb2",
       "title": "Kirurgi for å fjerne en 11 cm stor svulst som var godt festet til bekkenbenet, «hard som betong».",
@@ -233,128 +1169,87 @@
       ]
     },
     {
-      "id": "5ca2bc99f5e4",
-      "title": "Når bildene er klare, men tumor-DNA fortsatt er til stede",
-      "published": "2026-12-16T12:36:45+00:00",
+      "id": "e99612f9231c",
+      "title": "Loppa lever med kronisk øyesykdom: – Relativt vanlig",
+      "published": "2026-12-20T11:55:27+00:00",
       "sources": [
         {
-          "name": "Securities.io",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9RZWdHSnc0NmtNSXJkNWZzdWNDRmFjSVNMTkRMMTVhdEM5b2JtVWRmWWFzalBDMDJKbDJfdDRaS2QybFQyQmtGUlkwN1A4ZEdGdk5SU3gyOGRiTWpWci05MTZrd055Y3dWc0VuY19fbVZmeGloOVNBUA?oc=5"
+          "name": "Hest.no",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZzVkV1R6S21qbVBBQm5wYVUwdnVEQ0IweWJXWXBkS2QxU1VfMDlGZ1JOdzM3UFZVVEpwWVJFeHB1Z3lCN3dBSlctMXR0Vl9MVGRWNWEtNng2bUMxX2NlVk5QeTE0SGIweDdUSElHZmx2ZU5icENISlJJeDJHcUJqaUFR?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "cancer",
-          "keyword": "tumor",
+          "name": "eye disease",
+          "keyword": "Øyesykdom",
           "related_drugs": [
             {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
+              "slug": "brodalumab",
+              "name": "Brodalumab",
+              "url": "/drugs/brodalumab/"
             },
             {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "daunorubicin",
-              "name": "Daunorubicin",
-              "url": "/drugs/daunorubicin/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "idelalisib",
-              "name": "Idelalisib",
-              "url": "/drugs/idelalisib/"
-            },
-            {
-              "slug": "imatinib",
-              "name": "Imatinib",
-              "url": "/drugs/imatinib/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "ofatumumab",
-              "name": "Ofatumumab",
-              "url": "/drugs/ofatumumab/"
-            },
-            {
-              "slug": "panobinostat",
-              "name": "Panobinostat",
-              "url": "/drugs/panobinostat/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "pegaspargase",
-              "name": "Pegaspargase",
-              "url": "/drugs/pegaspargase/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vandetanib",
-              "name": "Vandetanib",
-              "url": "/drugs/vandetanib/"
+              "slug": "nepafenac",
+              "name": "Nepafenac",
+              "url": "/drugs/nepafenac/"
             }
           ]
         }
       ]
     },
     {
-      "id": "4801cf59399e",
-      "title": "Ny stor studie om ADHD-medisiner: – Jeg skulle ønske at jeg visste",
-      "published": "2026-12-08T08:00:00+00:00",
+      "id": "f7b236e34628",
+      "title": "Med temperaturene som stuper, advarer leger om fem prinsipper for å beskytte kardiovaskulær helse og forhindre hjerneslag.",
+      "published": "2026-12-20T07:57:23+00:00",
       "sources": [
         {
-          "name": "Aftenposten",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS3pUeXR0MXpMVWhyMW1BRTdhRzFQaWgydWN3UDFWX2pWLW80OWdPN01WeGhNYkJ4OXlvOHFUMWJTU3Naa19Walh5MWlKTUN4bExpU2pxaFBVWTdGY1Q5ZlBPaVJmRlF3cGEwVm8zUUZsblZSS2lFc2JIVXNNOFZNX2lZa25DVDhxa0tNMkV6R1NUOFljT3c?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUEtxU0Z2bE9rQ1dHT0h1NTNWbEdZUXBtSC05bkJKODE3TUhYejZvTzlOSWR6UWdUa0ZNU0hxT2ZCcVNqc2pHbUF1MTVEVmtzbExaay14a1YwdVdrWTZoOEhKV1Znek1kclYyZ0dMT2k4SUsxWVUyTVc4akdyQmE3MU51SlllQnFLbVJHbmZTM3RjQ21NNThmczFrdXg1U2FEUGFxTA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "hjerneslag",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a5e60edbf8e3",
+      "title": "Diabetes kan skade øynene dine lenge før du merker det - Universitetet i Oslo",
+      "published": "2026-12-18T07:32:15+00:00",
+      "sources": [
+        {
+          "name": "Universitetet i Oslo",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUE16SkFvQXBPTGtFM1hqcHUzTE9pVG03RUxjS3VUZldTdHlmWDZPVHlkVVlkdUotNnkybFgxQUoxbVZpeHF4bWUwQWxYOTlwU1BqeEFsbTJMbDVZNm1nZDd0NmFmOERNN1F4aEtHQy1sSURHRERQYzVLMzF6eWJEeGlZbmJBakM5VlFleHVqRlVLNHEzODhjdDdzQzNyUk9ISVBSNVl5SThvWGRrTkVNeFB3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "1bb29e0b2849",
+      "title": "Scoringsglede blir til støtte for ADHD Norge / Aalesund",
+      "published": "2026-12-16T17:48:44+00:00",
+      "sources": [
+        {
+          "name": "Aalesund",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAxRTZlQTJZbGhUcjJSWjlsVE1EUUZubkZNOVhNTkdEYy05eVp3eE1lUmN5d25tQU5OY1VyMlNTX0MzbG4wQ2lOVW5BYXdJZXFncGI0ZmpXbEh0MGx3X0tDU2U5WFA2TWtTcS0wVElDZmxxM2dDbDV6M1Jrd2E?oc=5"
         }
       ],
       "keywords": [
@@ -388,440 +1283,326 @@
       ]
     },
     {
-      "id": "cf8f67a113c7",
-      "title": "Thanh Tri kommune: Spredning av idrettsopplæringsbevegelsen fra alle familier og boligområder.",
-      "published": "2026-12-19T13:54:50+00:00",
+      "id": "f368c0b272b5",
+      "title": "Ga scoringsbonus på 96.000,- til lokal ADHD-avdeling",
+      "published": "2026-12-16T16:14:17+00:00",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ3BKRFhGRzZ2aDJydUVQOEdGenpOMFdyeklCeEp6SWdNZkVpNlVfMUZfMU9BTnl1a3J6ZnM3bFdRZ3ZqLXdOX3Itb3p5cFdDODhwQzVLSzVFVWt4MDJUcENJaXhnYVR6bm1lUDM5RjZuSldoUnVtcjBtV1c5U09mQVZ4OUlhVzNVb3FrY2tKcjVvZDltcTV6OEJqZWREbkphbHQySzNB?oc=5"
+          "name": "Bypatrioten",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSDBOYzJsczk2WkZza3JPTi1QWWVNTkpTMUZtOWNXWURvQ1Eta3lZaW5HZTBVNHBIakhiSWE1Q0ZKU0d6a2FSSlEwakJhSHVIUVVDdTQ0anBkOVNOVVZJV0hYYW1IaDQwVXdhMThGcUdrc1hLLUlZbUEtVHFVci1xTFU1aTY0NHJpZFVN?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "metastatic neoplasm",
-          "keyword": "spredning",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
           "related_drugs": [
             {
-              "slug": "ofatumumab",
-              "name": "Ofatumumab",
-              "url": "/drugs/ofatumumab/"
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
             },
             {
-              "slug": "venetoclax",
-              "name": "Venetoclax",
-              "url": "/drugs/venetoclax/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "5ff13c11e762",
-      "title": "VM#7: Norsk taktikk, merkelig pynt og slag",
-      "published": "2026-12-19T11:40:00+00:00",
-      "sources": [
-        {
-          "name": "Dagbladet",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNd1djVHlkY3pyaElZNU54S3N0VWFKNkNLRGxjMnZXN0V6UTZDdWJOS3VKVzBEc0g1SFBoc1lFOVJFSjJSR2lXS0ZTbFVyTkFURi1OaWhQT3FjNkNZOU55WFNCNUZHMExpSDNwT0VNWW5ZVmIyWWlvbU96TWphcFJ0OGpzMU9fdw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "slag",
-          "related_drugs": [
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
             {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
             }
           ]
         }
       ]
     },
     {
-      "id": "b797019bf3c4",
-      "title": "Martin Ødegaard: «Det er fort meg som har fått flest slag i trynet»",
-      "published": "2026-12-19T06:45:57+00:00",
+      "id": "fcf9665e0f59",
+      "title": "Jannes ADHD-jul: Fem grep mot kaoset",
+      "published": "2026-12-16T09:10:51+00:00",
       "sources": [
         {
           "name": "VG",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8ydDZmLWo3aGhTQU1xc1Z2RGdDVnlMaWMtcVFvTGs0clhwTkdUejZkYVR4OUxRenNpY2d3OGMtSlBsTjl2SEdoS1E3RW1FdGR1c1U4bHI0T2pfQVNpM0t5U3QtVHNvVEJXckRsMGtlUy0?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMUpIN0VlV3JtTGtjN0JtWUc1aW9NenZ5STUwVVpxYXBCRVFsSlVJaTRVX0EtTTlpTEh4X0d1Qk9WWUNBYUVZSGNvMjRidU0zZEtScjR1bXNVd1Y1R0N1aWRrQkVvY0tFV1l6czhlaVRNS2dRUHdVdTZZUGlEWXpPS0tXR3pCVDVpOUpLS25Pc04?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "stroke",
-          "keyword": "slag",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
           "related_drugs": [
             {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
             }
           ]
         }
       ]
     },
     {
-      "id": "4e3deb3ed17d",
-      "title": "Nyheter, Salmonella | Kastet flere tonn med kebabkjøtt etter salmonellafunn - Moss Avis",
-      "published": "2026-12-18T15:55:32+00:00",
-      "sources": [
-        {
-          "name": "Moss Avis",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMGVvMnNLR0ltYVU2SmdIQ0diTVc5U2tWaWd6cTFpVHh6SHc1X0Vod2FRc0o4eXcweVk5WUNnT3lsbmtzVm16ci1LRGtISGRTeDY1Tk5zblVHSk1MRXhOcF9nWURKbVd0SjBqRTZBTDVjbXlyUTRRZ0N2bEZzMm5Rc3QtVE5PTm1HekdadlRMWUM1MU1LRkM0?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonella",
-          "related_drugs": [
-            {
-              "slug": "amikacin",
-              "name": "Amikacin",
-              "url": "/drugs/amikacin/"
-            },
-            {
-              "slug": "cilastatin",
-              "name": "Cilastatin",
-              "url": "/drugs/cilastatin/"
-            },
-            {
-              "slug": "imipenem",
-              "name": "Imipenem",
-              "url": "/drugs/imipenem/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "8ebf25ba6a70",
-      "title": "Funn av salmonella i kebab: Nå reagerer Mattilsynet",
-      "published": "2026-12-18T15:29:22+00:00",
-      "sources": [
-        {
-          "name": "Dagens.no",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZjQ4WkIxMWI3SEZVZ0hEZ2lQNnRTYnBsYkQyZEVkUlJYRy1CeUdBemVaN0g0NklSVEZjN3VTN0lFVVdmUldpTGYtUGZTNmNtYjZXdVUzZGdndlVET043ZEdoZ0xaMlhKaVpvMzRIckN6UjhyNFRVREhWNXdYX2JDcEhGM1FNVGs?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonella",
-          "related_drugs": [
-            {
-              "slug": "amikacin",
-              "name": "Amikacin",
-              "url": "/drugs/amikacin/"
-            },
-            {
-              "slug": "cilastatin",
-              "name": "Cilastatin",
-              "url": "/drugs/cilastatin/"
-            },
-            {
-              "slug": "imipenem",
-              "name": "Imipenem",
-              "url": "/drugs/imipenem/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "18e3ad9d0b78",
-      "title": "Slåssing utenfor kebabsjappe: – Utdelte slag",
-      "published": "2026-12-18T05:07:07+00:00",
-      "sources": [
-        {
-          "name": "adressa.no",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZWlwZDRpRFlHa2U5T0hLb01TMjRlcWh1WEZCQnM5MXpQM0R6aDlxY3BUNTFDUXEyMjZIaVlJLXNfOUJfREQxTWJIdUNGTGpScmxmU2NJdGppLWpSaHpLVUpsYlo1X3hfWmF5OUVQUlFFNlVlMDlTSUltc3JpRUNiY2dTV2dEaE1ydG1VdUxxbw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "slag",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "e13b08f64bb9",
-      "title": "Med en mage like stor som om hun var ni måneder gravid, oppdaget kvinnen en svulst på 6 kg.",
-      "published": "2026-12-18T04:45:07+00:00",
+      "id": "e4da40189e41",
+      "title": "Et biestikk forårsaket anafylaktisk sjokk hos en 91 år gammel mann.",
+      "published": "2026-12-16T08:48:36+00:00",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUEhoalhnQXNGaGdIYWNVZFF4bjloLUd1TjRSNW1YQ2xqUC1DbS13dEFGemlwSzhSS2RJSDJGWF9May14RDFLRVJtM2NLZXBrbXRCQTZkSngxcTdLWmFHb0pVTnYzTXowTE1JNERCUlVjUTlVUDZzYzRFVkEwU1FKdGFxcUItbDRXWGtqbTdZWUU4QlU?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDUlMwRHFfWm5NMVhhTXp0M2JHXzFZVVVnOURmQzhPSHl6MEdjdTY2bC1TZXBObTFQY3BYa2lUSkE0dGw2QjVRaVYwWVJZRnYwYkpmT2o3VDl5ZDZtQWh6c2QtZ1VOdlk4a1hnWFZZVC13dGF4THRpZkVpU3hIMkE?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "cancer",
-          "keyword": "svulst",
+          "name": "anaphylaxis",
+          "keyword": "anafylaktisk sjokk",
           "related_drugs": [
             {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
             },
             {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "daunorubicin",
-              "name": "Daunorubicin",
-              "url": "/drugs/daunorubicin/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "idelalisib",
-              "name": "Idelalisib",
-              "url": "/drugs/idelalisib/"
-            },
-            {
-              "slug": "imatinib",
-              "name": "Imatinib",
-              "url": "/drugs/imatinib/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "ofatumumab",
-              "name": "Ofatumumab",
-              "url": "/drugs/ofatumumab/"
-            },
-            {
-              "slug": "panobinostat",
-              "name": "Panobinostat",
-              "url": "/drugs/panobinostat/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "pegaspargase",
-              "name": "Pegaspargase",
-              "url": "/drugs/pegaspargase/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vandetanib",
-              "name": "Vandetanib",
-              "url": "/drugs/vandetanib/"
+              "slug": "regadenoson",
+              "name": "Regadenoson",
+              "url": "/drugs/regadenoson/"
             }
           ]
         }
       ]
     },
     {
-      "id": "c50c83561297",
-      "title": "Måtte avlive 38.000 kyllinger på grunn av salmonella",
-      "published": "2026-12-18T03:30:00+00:00",
+      "id": "4aa47a62b8db",
+      "title": "4 trinn til omfattende hudpleie for akne med Trioderma kosmeceutical-eksperter.",
+      "published": "2026-12-16T03:47:59+00:00",
       "sources": [
         {
-          "name": "Nationen",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQamNqNHRmUGJqaTNoWVA3ZTVYZzVFT0JySUdLS2lEdHlna3dtVkVrRHdERm1PWGxYMmZGcVk0ajdHOVFub1dRQzFqZ1AzdmZ4bENVQnA0c0ROUlRuNmd6Q1l2LVRPWjFsU1N3UHhkM3NUOVVMT2NQUUtuT200N1pmQWF5S2VxMWRMSXI2TXdTZ1VXME9HdEtJ?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQalRYSUdqdmI1cGFRVlBZSURwSkoydWxzdEkyc1JvbjliTEJ5QndyY1pKWHd1RmZvQWVyQ3lMMG9mTExneXRQbnlhVXk3VTlEV0tzbkVZZlZPSFRFYlhoVGpMcnFLRUlaNGdHVW5kNmN2eHktdmJYZF95MTJzdTRLVTNOM282N2E2OWpIN1F1bjZJMmZYVzRQbHItWDhsUQ?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonella",
+          "name": "acne",
+          "keyword": "Akne",
           "related_drugs": [
             {
-              "slug": "amikacin",
-              "name": "Amikacin",
-              "url": "/drugs/amikacin/"
+              "slug": "fulvestrant",
+              "name": "Fulvestrant",
+              "url": "/drugs/fulvestrant/"
             },
             {
-              "slug": "cilastatin",
-              "name": "Cilastatin",
-              "url": "/drugs/cilastatin/"
+              "slug": "ketoconazole",
+              "name": "Ketoconazole",
+              "url": "/drugs/ketoconazole/"
             },
             {
-              "slug": "imipenem",
-              "name": "Imipenem",
-              "url": "/drugs/imipenem/"
+              "slug": "maraviroc",
+              "name": "Maraviroc",
+              "url": "/drugs/maraviroc/"
+            },
+            {
+              "slug": "methionine",
+              "name": "Methionine",
+              "url": "/drugs/methionine/"
+            },
+            {
+              "slug": "risdiplam",
+              "name": "Risdiplam",
+              "url": "/drugs/risdiplam/"
+            },
+            {
+              "slug": "tocofersolan",
+              "name": "Tocofersolan",
+              "url": "/drugs/tocofersolan/"
             }
           ]
         }
       ]
     },
     {
-      "id": "5744868caa8d",
-      "title": "Spørsmål om migrene: Svar fra Martin Mykland",
-      "published": "2026-12-16T10:27:45+00:00",
+      "id": "fa9e280f454b",
+      "title": "Er det for lett å få en ADHD-diagnose? | UiO - Det utdanningsvitenskapelige fakultet - NTB Kommunikasjon",
+      "published": "2026-12-15T09:29:34+00:00",
       "sources": [
         {
-          "name": "NHI.no",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNR1h1dl9PbXNuZmljNGJRVnRqVWR0NUJSUzg2RzF4TnlHWWhWYzMxVW1OVS00d0lZRkdXdVI1ZEVHZTU3bUVMTHhtdE5XOTY4ZmVOUzlIanczcndCVy01VVBDU2VlSUVsakFuaF93TG9aZWp3ZVdmd3FhZmFnOWctNVNpRWF4aFVYUkdzWHhhSmx5U2doMGJicENR?oc=5"
+          "name": "NTB Kommunikasjon",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTlVvLTN3OUxZTUFwTnhKYXRHRUFvX1I2RDBVSjAtbnh4cTEzbW1BdWJpWUg3TDh5R2FRekpMZnkzTmoyX2x3NmRfRmRHWVYtNmZsQlJ3WWRNd0JYQ0ZjWnhZWlNoVkNkQ19kclpDRGh2dHNvVkJZNmczblhUY3NhVndWS0pNNzFSREhOTjJEOFlUUjk5dV9PMlV6RjZrTUNfUS1ROHhRMWljbVJudzdweGJoOU5paUtN?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "migraine disorder",
-          "keyword": "migrene",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
           "related_drugs": [
             {
-              "slug": "apixaban",
-              "name": "Apixaban",
-              "url": "/drugs/apixaban/"
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
             },
             {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
             },
             {
-              "slug": "inclisiran",
-              "name": "Inclisiran",
-              "url": "/drugs/inclisiran/"
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
             },
             {
-              "slug": "lacosamide",
-              "name": "Lacosamide",
-              "url": "/drugs/lacosamide/"
-            },
-            {
-              "slug": "memantine",
-              "name": "Memantine",
-              "url": "/drugs/memantine/"
-            },
-            {
-              "slug": "palonosetron",
-              "name": "Palonosetron",
-              "url": "/drugs/palonosetron/"
-            },
-            {
-              "slug": "prasugrel",
-              "name": "Prasugrel",
-              "url": "/drugs/prasugrel/"
-            },
-            {
-              "slug": "pregabalin",
-              "name": "Pregabalin",
-              "url": "/drugs/pregabalin/"
-            },
-            {
-              "slug": "prilocaine",
-              "name": "Prilocaine",
-              "url": "/drugs/prilocaine/"
-            },
-            {
-              "slug": "selpercatinib",
-              "name": "Selpercatinib",
-              "url": "/drugs/selpercatinib/"
-            },
-            {
-              "slug": "varenicline",
-              "name": "Varenicline",
-              "url": "/drugs/varenicline/"
-            },
-            {
-              "slug": "ziconotide",
-              "name": "Ziconotide",
-              "url": "/drugs/ziconotide/"
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
             }
           ]
         }
       ]
     },
     {
-      "id": "bd191ae16c8a",
-      "title": "Salmonella fortsatt en utfordring i EU",
-      "published": "2026-12-15T11:45:23+00:00",
+      "id": "b7551a99d964",
+      "title": "Mener FHI at det plutselig er trygt for gravide å ta ADHD-medisiner?",
+      "published": "2026-12-14T15:00:00+00:00",
       "sources": [
         {
-          "name": "Matvarewatch.no",
-          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE40YkZCaUdvdGpSTUxWWEtqeDVWeVRCRDMxTlZCX1JGaDgxdmE2MWs4N3BPbEhXczlCTHlNRXF1Z0ZZdXdCa1dXTW1RTWxERU1uellYRldpd3YzX0M1TXpZdGNCRnFjUQ?oc=5"
+          "name": "Aftenposten",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQmN5OE5ieVBFam5aejNHaUpRbnNHNUxNRktzUHdQTXAzN284cjJGcDhhTnFIeVNseTZWc2lTQ2E1OHNMc0xyYkFnZmM1UlNBdUFGYy0zXzJVZXJydnpfazBqU3pBMWkxRXI3V0lJNWZUM2k1NDRqSHdtbGZsY1ZhQndDU2xxMndkNy1xbzJoUjZsZGQ5TTV2Nm1qRm0tc0ZnNHl2NHJJeG45cmNLV0MxYmE3MENqTzRHQzVLMkR1cTJ2MGpBTDA3cGNlUXZKdER4VGFaWA?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonella",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
           "related_drugs": [
             {
-              "slug": "amikacin",
-              "name": "Amikacin",
-              "url": "/drugs/amikacin/"
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
             },
             {
-              "slug": "cilastatin",
-              "name": "Cilastatin",
-              "url": "/drugs/cilastatin/"
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
             },
             {
-              "slug": "imipenem",
-              "name": "Imipenem",
-              "url": "/drugs/imipenem/"
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b9cb6ab7d795",
+      "title": "USA: Eieren får hjerneslag, hunden sitter fast i bil i fem dager, hjertevarmende slutt.",
+      "published": "2026-12-20T12:28:40+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPenF0VGpCZTBGNzFacUpFUjFnOTVaVzZuVGdLdDVKTWdhU1NlVVoxbmp3Sk80a0VlY0Z0SjJuY0huOGdOaFdiaHcyVGduTTh6VVRmdDVjNG5iazdtWU1Ma0JyX29QRW9kMGtHS2pYemJia2U5UnRHcjVwdko4RzVJS1BNVXBhaE8zOGtzQlJHYWdIQVpSMlE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "hjerneslag",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "338e660c7a87",
+      "title": "Sliter med hukommelsen etter hjerneslag - TV 2",
+      "published": "2026-12-19T20:44:41+00:00",
+      "sources": [
+        {
+          "name": "TV 2",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOTJBMG9HNGluaEtHVkhZbmlHQTRIS3Byd2tSSUtIbko3a2J2ejBWUTJrQ0pwc0VOZ0hSVWRBYWFsa2h4el9pODRLVGpFZFdVbnZ2UzZwaEZXR3VVMVhxdGlieEF4MHZZVG84ek9yVjR4OWt6Zjd2UV9VblNQV0d5WDdFRlZYVHFTS0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "hjerneslag",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3ca1825f2742",
+      "title": "Tam Minh Duc General Hospital oppdaterer sin kunnskap om diagnostisk avbildning, hjerte- og karsykdommer og diabetes.",
+      "published": "2026-12-19T15:45:12+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYVRmWnBmTWFwNk5aRnVzM0R2OFJ4VXFfN3lxNnNmWHFQX0l2VExLQjNWLUV4N2Y4WjFHbFJIeWdkbHBxaHZ5UFBPdzNoMlREaGJIQWtpa2FTV2ZGN3Q5NDgwX0trUHU4eEF6bzV3VHRPU1ZQZDBnZGwyUlJoX09Lb3hwQ1ppRUtnLU9Cd01oQUd3ZGVHd1VEZ0otOTlaMEZNcVZNbGJyTk5DcmZDMzl3aGM5eGtZV1NXTjd1RnBPYm9SdnB1WEhlVg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        },
+        {
+          "type": "indication",
+          "name": "vascular disease",
+          "keyword": "karsykdommer",
+          "related_drugs": [
+            {
+              "slug": "atosiban",
+              "name": "Atosiban",
+              "url": "/drugs/atosiban/"
+            },
+            {
+              "slug": "travoprost",
+              "name": "Travoprost",
+              "url": "/drugs/travoprost/"
             }
           ]
         }
@@ -888,6 +1669,101 @@
       ]
     },
     {
+      "id": "1a29a13dbb89",
+      "title": "Å bringe håndtering og behandling av hepatitt B og C til primærhelsetjenestenivå: Fra pilotprosjekter til oppskalering.",
+      "published": "2026-12-19T07:09:32+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZWQ4YlB2eW1ZYVNGUWZXYkFlanpvN1B1ZEctZGxyeGp4alBsRkx0X3RnVGJLQ2h0Snh2QWExaW4xTzBDTjJEelZvdll1bG8xa2kyVk5jYzVEajl0Qy1ENy1zcGtDOHJSWVc4VFhDbzZjME1BRVJreVhJd2M4WHJIejVicjRwcmM4RmlPQWVTeWFCRHZvbkVUdjZad1c3RERDaFdUT2VvS3MzM1l2UXc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hepatitis b virus infection",
+          "keyword": "hepatitt B",
+          "related_drugs": [
+            {
+              "slug": "elbasvir",
+              "name": "Elbasvir",
+              "url": "/drugs/elbasvir/"
+            },
+            {
+              "slug": "glecaprevir",
+              "name": "Glecaprevir",
+              "url": "/drugs/glecaprevir/"
+            },
+            {
+              "slug": "grazoprevir",
+              "name": "Grazoprevir",
+              "url": "/drugs/grazoprevir/"
+            },
+            {
+              "slug": "ledipasvir",
+              "name": "Ledipasvir",
+              "url": "/drugs/ledipasvir/"
+            },
+            {
+              "slug": "pibrentasvir",
+              "name": "Pibrentasvir",
+              "url": "/drugs/pibrentasvir/"
+            },
+            {
+              "slug": "sofosbuvir",
+              "name": "Sofosbuvir",
+              "url": "/drugs/sofosbuvir/"
+            },
+            {
+              "slug": "velpatasvir",
+              "name": "Velpatasvir",
+              "url": "/drugs/velpatasvir/"
+            },
+            {
+              "slug": "voxilaprevir",
+              "name": "Voxilaprevir",
+              "url": "/drugs/voxilaprevir/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8f9bfd04cb5a",
+      "title": "Christian har gjort et snedig triks for å «fjerne» vikene, men klarer Ingeborg Heldal å se hva det er? Se hele episode 3 av Hårtap nå!",
+      "published": "2026-12-19T03:54:54+00:00",
+      "sources": [
+        {
+          "name": "Dagbladet",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPZHdaYXN6LTJEcFZoV21qREpmT3VFVnVEbmotcS1FeXdiVGZlNWFVNWttM2ZLRmwtTHJOcFdKMXV4ZFg5N0tTSlJYSkktM3A1SHg5WEZpQ19ZNFNqYjl1TzZQTkpCX3ltQXhISDh4Y2FMMGJUWFl3ZnU2OEZWUE9hNlZYVmkzLVJ2ZjR0NFR3cUJmUnlEV2hmWkZQN0hPTTJTVF8yZlZibnVwdjBidDFEeXJLNHA4VG1ORFJZVEItUXVNX0pEa0FwTnZLMnVWcWp5emJfVVJXbDF3U2FqTDhFSzlRTFNpbGFpd0ZXVnhjM0trMDJDdkxkakxOZUpXdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hårtap",
+          "related_drugs": [
+            {
+              "slug": "atosiban",
+              "name": "Atosiban",
+              "url": "/drugs/atosiban/"
+            },
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "997ea96772c1",
       "title": "Kan skiftarbeid påvirke risikoen for hjerte- og karsykdom?",
       "published": "2026-12-18T23:01:40+00:00",
@@ -924,6 +1800,41 @@
               "slug": "travoprost",
               "name": "Travoprost",
               "url": "/drugs/travoprost/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8e188049c2b6",
+      "title": "Annonsørinnhold: Søvn, søtsug eller hårtap? 7 kosttilskudd fra Norwegian Lab",
+      "published": "2026-12-18T13:05:15+00:00",
+      "sources": [
+        {
+          "name": "Aftenposten",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMVZkSDBmNlRYNDg2SkdXcjBUSmlRWjVYYzFndTZ2dGc4bnJGX0Uwd1NMT2hzLVBGUUkwWWFsWVBzWDFkS1IycHFiMmlNckNlN1dSbEFQWTk1c0pOZ0ZxNGVXX3d5ZnFUTlF6aW5YNTZGMlFyanQ2end3dUtfMndVcVNtOERoZ3ppQmdhUWJGcGo4SmJYanJ3TQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hårtap",
+          "related_drugs": [
+            {
+              "slug": "atosiban",
+              "name": "Atosiban",
+              "url": "/drugs/atosiban/"
+            },
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
             }
           ]
         }
@@ -1215,6 +2126,496 @@
       ]
     },
     {
+      "id": "92010c5e8cdf",
+      "title": "En nesten 10 cm stor svulst sprakk i magen til en 6 måneder gammel gutt.",
+      "published": "2026-12-16T11:37:00+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTVlIQThKU3JMX3ZQa1ZJZ2gzeGZRVVMzaGtielM5eVg2TUc0ZllQbW0zSlpNTUktMExreTlpY2FzMWVySXU2TTBkV1VYdDIxV2lNNWhkcWlZLUlxTWxHRnBudEFIX0kyUi0tN0VkenZMM3VNa2dHaTRRYnppZ284bjRoWQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "svulst",
+          "related_drugs": [
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "imatinib",
+              "name": "Imatinib",
+              "url": "/drugs/imatinib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "pegaspargase",
+              "name": "Pegaspargase",
+              "url": "/drugs/pegaspargase/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4c9bb951d0c2",
+      "title": "Bare 25 år gammel er han allerede skallet, akkurat som faren sin i 50-årene: Hudleger advarer om for tidlig hårtap hos unge mennesker.",
+      "published": "2026-12-15T09:20:02+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRWY0d0ZBYjZXVjVIQ3VZRkR3eFJadDdWNzZLckZnNHJXOWtocEp6RWZ2aVoxcGxWUWpLeXkxTFY2eTUybUh6T3c0LW40aGt0aGxabDRoM2NNNEowZHNJRkhITFJYNE5LWGl4X05JT2lGQ1V3azVmazJpdEV2VmhqenYyQWNabWRZMTRpM0RVTXZiWUNtaC1zVGdCNm9xVmR0RmlIOHlESmlJd2hJejYzNExoTmYyNFk4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "alopecia",
+          "keyword": "hårtap",
+          "related_drugs": [
+            {
+              "slug": "atosiban",
+              "name": "Atosiban",
+              "url": "/drugs/atosiban/"
+            },
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5ca2bc99f5e4",
+      "title": "Når bildene er klare, men tumor-DNA fortsatt er til stede",
+      "published": "2026-12-16T12:36:45+00:00",
+      "sources": [
+        {
+          "name": "Securities.io",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9RZWdHSnc0NmtNSXJkNWZzdWNDRmFjSVNMTkRMMTVhdEM5b2JtVWRmWWFzalBDMDJKbDJfdDRaS2QybFQyQmtGUlkwN1A4ZEdGdk5SU3gyOGRiTWpWci05MTZrd055Y3dWc0VuY19fbVZmeGloOVNBUA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "tumor",
+          "related_drugs": [
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "imatinib",
+              "name": "Imatinib",
+              "url": "/drugs/imatinib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "pegaspargase",
+              "name": "Pegaspargase",
+              "url": "/drugs/pegaspargase/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5ff13c11e762",
+      "title": "VM#7: Norsk taktikk, merkelig pynt og slag",
+      "published": "2026-12-19T11:40:00+00:00",
+      "sources": [
+        {
+          "name": "Dagbladet",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNd1djVHlkY3pyaElZNU54S3N0VWFKNkNLRGxjMnZXN0V6UTZDdWJOS3VKVzBEc0g1SFBoc1lFOVJFSjJSR2lXS0ZTbFVyTkFURi1OaWhQT3FjNkNZOU55WFNCNUZHMExpSDNwT0VNWW5ZVmIyWWlvbU96TWphcFJ0OGpzMU9fdw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "slag",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b797019bf3c4",
+      "title": "Martin Ødegaard: «Det er fort meg som har fått flest slag i trynet»",
+      "published": "2026-12-19T06:45:57+00:00",
+      "sources": [
+        {
+          "name": "VG",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8ydDZmLWo3aGhTQU1xc1Z2RGdDVnlMaWMtcVFvTGs0clhwTkdUejZkYVR4OUxRenNpY2d3OGMtSlBsTjl2SEdoS1E3RW1FdGR1c1U4bHI0T2pfQVNpM0t5U3QtVHNvVEJXckRsMGtlUy0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "slag",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "18e3ad9d0b78",
+      "title": "Slåssing utenfor kebabsjappe: – Utdelte slag",
+      "published": "2026-12-18T05:07:07+00:00",
+      "sources": [
+        {
+          "name": "adressa.no",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZWlwZDRpRFlHa2U5T0hLb01TMjRlcWh1WEZCQnM5MXpQM0R6aDlxY3BUNTFDUXEyMjZIaVlJLXNfOUJfREQxTWJIdUNGTGpScmxmU2NJdGppLWpSaHpLVUpsYlo1X3hfWmF5OUVQUlFFNlVlMDlTSUltc3JpRUNiY2dTV2dEaE1ydG1VdUxxbw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "slag",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "e13b08f64bb9",
+      "title": "Med en mage like stor som om hun var ni måneder gravid, oppdaget kvinnen en svulst på 6 kg.",
+      "published": "2026-12-18T04:45:07+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUEhoalhnQXNGaGdIYWNVZFF4bjloLUd1TjRSNW1YQ2xqUC1DbS13dEFGemlwSzhSS2RJSDJGWF9May14RDFLRVJtM2NLZXBrbXRCQTZkSngxcTdLWmFHb0pVTnYzTXowTE1JNERCUlVjUTlVUDZzYzRFVkEwU1FKdGFxcUItbDRXWGtqbTdZWUU4QlU?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "svulst",
+          "related_drugs": [
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "imatinib",
+              "name": "Imatinib",
+              "url": "/drugs/imatinib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "pegaspargase",
+              "name": "Pegaspargase",
+              "url": "/drugs/pegaspargase/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bd191ae16c8a",
+      "title": "Salmonella fortsatt en utfordring i EU",
+      "published": "2026-12-15T11:45:23+00:00",
+      "sources": [
+        {
+          "name": "Matvarewatch.no",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE40YkZCaUdvdGpSTUxWWEtqeDVWeVRCRDMxTlZCX1JGaDgxdmE2MWs4N3BPbEhXczlCTHlNRXF1Z0ZZdXdCa1dXTW1RTWxERU1uellYRldpd3YzX0M1TXpZdGNCRnFjUQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonella",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "74bc3dfe7514",
       "title": "To slag førte til at den unge legen bestemte seg for å endre livsstil.",
       "published": "2026-12-17T03:51:17+00:00",
@@ -1416,240 +2817,6 @@
       ]
     },
     {
-      "id": "a5e60edbf8e3",
-      "title": "Diabetes kan skade øynene dine lenge før du merker det - Universitetet i Oslo",
-      "published": "2026-12-18T07:32:15+00:00",
-      "sources": [
-        {
-          "name": "Universitetet i Oslo",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUE16SkFvQXBPTGtFM1hqcHUzTE9pVG03RUxjS3VUZldTdHlmWDZPVHlkVVlkdUotNnkybFgxQUoxbVZpeHF4bWUwQWxYOTlwU1BqeEFsbTJMbDVZNm1nZDd0NmFmOERNN1F4aEtHQy1sSURHRERQYzVLMzF6eWJEeGlZbmJBakM5VlFleHVqRlVLNHEzODhjdDdzQzNyUk9ISVBSNVl5SThvWGRrTkVNeFB3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetes",
-          "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "e4da40189e41",
-      "title": "Et biestikk forårsaket anafylaktisk sjokk hos en 91 år gammel mann.",
-      "published": "2026-12-16T08:48:36+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDUlMwRHFfWm5NMVhhTXp0M2JHXzFZVVVnOURmQzhPSHl6MEdjdTY2bC1TZXBObTFQY3BYa2lUSkE0dGw2QjVRaVYwWVJZRnYwYkpmT2o3VDl5ZDZtQWh6c2QtZ1VOdlk4a1hnWFZZVC13dGF4THRpZkVpU3hIMkE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "anafylaktisk sjokk",
-          "related_drugs": [
-            {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
-            },
-            {
-              "slug": "regadenoson",
-              "name": "Regadenoson",
-              "url": "/drugs/regadenoson/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "8e188049c2b6",
-      "title": "Annonsørinnhold: Søvn, søtsug eller hårtap? 7 kosttilskudd fra Norwegian Lab",
-      "published": "2026-12-18T13:05:15+00:00",
-      "sources": [
-        {
-          "name": "Aftenposten",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMVZkSDBmNlRYNDg2SkdXcjBUSmlRWjVYYzFndTZ2dGc4bnJGX0Uwd1NMT2hzLVBGUUkwWWFsWVBzWDFkS1IycHFiMmlNckNlN1dSbEFQWTk1c0pOZ0ZxNGVXX3d5ZnFUTlF6aW5YNTZGMlFyanQ2end3dUtfMndVcVNtOERoZ3ppQmdhUWJGcGo4SmJYanJ3TQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "hårtap",
-          "related_drugs": [
-            {
-              "slug": "atosiban",
-              "name": "Atosiban",
-              "url": "/drugs/atosiban/"
-            },
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "varenicline",
-              "name": "Varenicline",
-              "url": "/drugs/varenicline/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "92010c5e8cdf",
-      "title": "En nesten 10 cm stor svulst sprakk i magen til en 6 måneder gammel gutt.",
-      "published": "2026-12-16T11:37:00+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTVlIQThKU3JMX3ZQa1ZJZ2gzeGZRVVMzaGtielM5eVg2TUc0ZllQbW0zSlpNTUktMExreTlpY2FzMWVySXU2TTBkV1VYdDIxV2lNNWhkcWlZLUlxTWxHRnBudEFIX0kyUi0tN0VkenZMM3VNa2dHaTRRYnppZ284bjRoWQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "svulst",
-          "related_drugs": [
-            {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "daunorubicin",
-              "name": "Daunorubicin",
-              "url": "/drugs/daunorubicin/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "idelalisib",
-              "name": "Idelalisib",
-              "url": "/drugs/idelalisib/"
-            },
-            {
-              "slug": "imatinib",
-              "name": "Imatinib",
-              "url": "/drugs/imatinib/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "ofatumumab",
-              "name": "Ofatumumab",
-              "url": "/drugs/ofatumumab/"
-            },
-            {
-              "slug": "panobinostat",
-              "name": "Panobinostat",
-              "url": "/drugs/panobinostat/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "pegaspargase",
-              "name": "Pegaspargase",
-              "url": "/drugs/pegaspargase/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vandetanib",
-              "name": "Vandetanib",
-              "url": "/drugs/vandetanib/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4c9bb951d0c2",
-      "title": "Bare 25 år gammel er han allerede skallet, akkurat som faren sin i 50-årene: Hudleger advarer om for tidlig hårtap hos unge mennesker.",
-      "published": "2026-12-15T09:20:02+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRWY0d0ZBYjZXVjVIQ3VZRkR3eFJadDdWNzZLckZnNHJXOWtocEp6RWZ2aVoxcGxWUWpLeXkxTFY2eTUybUh6T3c0LW40aGt0aGxabDRoM2NNNEowZHNJRkhITFJYNE5LWGl4X05JT2lGQ1V3azVmazJpdEV2VmhqenYyQWNabWRZMTRpM0RVTXZiWUNtaC1zVGdCNm9xVmR0RmlIOHlESmlJd2hJejYzNExoTmYyNFk4?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "hårtap",
-          "related_drugs": [
-            {
-              "slug": "atosiban",
-              "name": "Atosiban",
-              "url": "/drugs/atosiban/"
-            },
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "varenicline",
-              "name": "Varenicline",
-              "url": "/drugs/varenicline/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "38455892a173",
       "title": "ChatGPT oppdaget tegn på hjerneslag hos en mann gjennom noen få tekstmeldinger.",
       "published": "2026-12-15T09:09:36+00:00",
@@ -1669,48 +2836,6 @@
               "slug": "dronedarone",
               "name": "Dronedarone",
               "url": "/drugs/dronedarone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f958d6924a48",
-      "title": "Proaktiv forebygging og kontroll av risikoen for spredning av meningokokksykdom.",
-      "published": "2026-12-18T10:05:08+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOODV5WXEwMTVnRjByc2I2ZFNxV0V2Z2k0U1VEUlFBbXpUck1mUGdEcDA3enJfeF9MTTM5aVFsSWFOZmp3VW5hekpSWUYtcW1tWlg3ZHU3REVsQXJLTFJNbmFHSmJXWVJCRnFUV05lUUpUaE9FUnVJYy1saUhEOVZmZWQzZEJ0UFdPWC12bnBXSl8?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "meningococcemia",
-          "keyword": "meningokokksykdom",
-          "related_drugs": [
-            {
-              "slug": "amikacin",
-              "name": "Amikacin",
-              "url": "/drugs/amikacin/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "metastatic neoplasm",
-          "keyword": "spredning",
-          "related_drugs": [
-            {
-              "slug": "ofatumumab",
-              "name": "Ofatumumab",
-              "url": "/drugs/ofatumumab/"
-            },
-            {
-              "slug": "venetoclax",
-              "name": "Venetoclax",
-              "url": "/drugs/venetoclax/"
             }
           ]
         }
@@ -2835,256 +3960,6 @@
               "slug": "voxilaprevir",
               "name": "Voxilaprevir",
               "url": "/drugs/voxilaprevir/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "1bb29e0b2849",
-      "title": "Scoringsglede blir til støtte for ADHD Norge / Aalesund",
-      "published": "2026-12-16T17:48:44+00:00",
-      "sources": [
-        {
-          "name": "Aalesund",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAxRTZlQTJZbGhUcjJSWjlsVE1EUUZubkZNOVhNTkdEYy05eVp3eE1lUmN5d25tQU5OY1VyMlNTX0MzbG4wQ2lOVW5BYXdJZXFncGI0ZmpXbEh0MGx3X0tDU2U5WFA2TWtTcS0wVElDZmxxM2dDbDV6M1Jrd2E?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "pitolisant",
-              "name": "Pitolisant",
-              "url": "/drugs/pitolisant/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "solriamfetol",
-              "name": "Solriamfetol",
-              "url": "/drugs/solriamfetol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f368c0b272b5",
-      "title": "Ga scoringsbonus på 96.000,- til lokal ADHD-avdeling",
-      "published": "2026-12-16T16:14:17+00:00",
-      "sources": [
-        {
-          "name": "Bypatrioten",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSDBOYzJsczk2WkZza3JPTi1QWWVNTkpTMUZtOWNXWURvQ1Eta3lZaW5HZTBVNHBIakhiSWE1Q0ZKU0d6a2FSSlEwakJhSHVIUVVDdTQ0anBkOVNOVVZJV0hYYW1IaDQwVXdhMThGcUdrc1hLLUlZbUEtVHFVci1xTFU1aTY0NHJpZFVN?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "pitolisant",
-              "name": "Pitolisant",
-              "url": "/drugs/pitolisant/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "solriamfetol",
-              "name": "Solriamfetol",
-              "url": "/drugs/solriamfetol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "fcf9665e0f59",
-      "title": "Jannes ADHD-jul: Fem grep mot kaoset",
-      "published": "2026-12-16T09:10:51+00:00",
-      "sources": [
-        {
-          "name": "VG",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMUpIN0VlV3JtTGtjN0JtWUc1aW9NenZ5STUwVVpxYXBCRVFsSlVJaTRVX0EtTTlpTEh4X0d1Qk9WWUNBYUVZSGNvMjRidU0zZEtScjR1bXNVd1Y1R0N1aWRrQkVvY0tFV1l6czhlaVRNS2dRUHdVdTZZUGlEWXpPS0tXR3pCVDVpOUpLS25Pc04?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "pitolisant",
-              "name": "Pitolisant",
-              "url": "/drugs/pitolisant/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "solriamfetol",
-              "name": "Solriamfetol",
-              "url": "/drugs/solriamfetol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4aa47a62b8db",
-      "title": "4 trinn til omfattende hudpleie for akne med Trioderma kosmeceutical-eksperter.",
-      "published": "2026-12-16T03:47:59+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQalRYSUdqdmI1cGFRVlBZSURwSkoydWxzdEkyc1JvbjliTEJ5QndyY1pKWHd1RmZvQWVyQ3lMMG9mTExneXRQbnlhVXk3VTlEV0tzbkVZZlZPSFRFYlhoVGpMcnFLRUlaNGdHVW5kNmN2eHktdmJYZF95MTJzdTRLVTNOM282N2E2OWpIN1F1bjZJMmZYVzRQbHItWDhsUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "acne",
-          "keyword": "Akne",
-          "related_drugs": [
-            {
-              "slug": "fulvestrant",
-              "name": "Fulvestrant",
-              "url": "/drugs/fulvestrant/"
-            },
-            {
-              "slug": "ketoconazole",
-              "name": "Ketoconazole",
-              "url": "/drugs/ketoconazole/"
-            },
-            {
-              "slug": "maraviroc",
-              "name": "Maraviroc",
-              "url": "/drugs/maraviroc/"
-            },
-            {
-              "slug": "methionine",
-              "name": "Methionine",
-              "url": "/drugs/methionine/"
-            },
-            {
-              "slug": "risdiplam",
-              "name": "Risdiplam",
-              "url": "/drugs/risdiplam/"
-            },
-            {
-              "slug": "tocofersolan",
-              "name": "Tocofersolan",
-              "url": "/drugs/tocofersolan/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "fa9e280f454b",
-      "title": "Er det for lett å få en ADHD-diagnose? | UiO - Det utdanningsvitenskapelige fakultet - NTB Kommunikasjon",
-      "published": "2026-12-15T09:29:34+00:00",
-      "sources": [
-        {
-          "name": "NTB Kommunikasjon",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTlVvLTN3OUxZTUFwTnhKYXRHRUFvX1I2RDBVSjAtbnh4cTEzbW1BdWJpWUg3TDh5R2FRekpMZnkzTmoyX2x3NmRfRmRHWVYtNmZsQlJ3WWRNd0JYQ0ZjWnhZWlNoVkNkQ19kclpDRGh2dHNvVkJZNmczblhUY3NhVndWS0pNNzFSREhOTjJEOFlUUjk5dV9PMlV6RjZrTUNfUS1ROHhRMWljbVJudzdweGJoOU5paUtN?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "pitolisant",
-              "name": "Pitolisant",
-              "url": "/drugs/pitolisant/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "solriamfetol",
-              "name": "Solriamfetol",
-              "url": "/drugs/solriamfetol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b7551a99d964",
-      "title": "Mener FHI at det plutselig er trygt for gravide å ta ADHD-medisiner?",
-      "published": "2026-12-14T15:00:00+00:00",
-      "sources": [
-        {
-          "name": "Aftenposten",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQmN5OE5ieVBFam5aejNHaUpRbnNHNUxNRktzUHdQTXAzN284cjJGcDhhTnFIeVNseTZWc2lTQ2E1OHNMc0xyYkFnZmM1UlNBdUFGYy0zXzJVZXJydnpfazBqU3pBMWkxRXI3V0lJNWZUM2k1NDRqSHdtbGZsY1ZhQndDU2xxMndkNy1xbzJoUjZsZGQ5TTV2Nm1qRm0tc0ZnNHl2NHJJeG45cmNLV0MxYmE3MENqTzRHQzVLMkR1cTJ2MGpBTDA3cGNlUXZKdER4VGFaWA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "pitolisant",
-              "name": "Pitolisant",
-              "url": "/drugs/pitolisant/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "solriamfetol",
-              "name": "Solriamfetol",
-              "url": "/drugs/solriamfetol/"
             }
           ]
         }

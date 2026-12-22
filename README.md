@@ -19,7 +19,7 @@ Prediksjoner for legemiddelreposisjonering av legemidler med sentral markedsfør
 
 | Element | Antall |
 |------|------|
-| **Legemiddelrapporter** | 444 |
+| **Legemiddelrapporter** | 527 |
 | **Totale prediksjoner** | 2,539,217 |
 | **Unike legemidler** | 641 |
 | **Unike indikasjoner** | 17,041 |

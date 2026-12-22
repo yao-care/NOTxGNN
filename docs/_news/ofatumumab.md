@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Ofatumumab. 4 predikerte indikasjoner."
 permalink: /news/ofatumumab/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-21
 ---
 
 # Nyheter om Ofatumumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Ofatumumab?">
-<strong>Ofatumumab</strong> har for tiden <strong>37 nyhetssaker</strong> og 4 predikerte indikasjoner.
+<strong>Ofatumumab</strong> har for tiden <strong>42 nyhetssaker</strong> og 4 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,57 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Ofatumumab med de sist
 <p><a href="{{ '/drugs/ofatumumab/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (37)
+## Relaterte nyheter (42)
+
+### [En mann med en mørk flekk på tåen som hadde vært der i 10 år, fikk plutselig diagnosen farlig kreft.](https://news.google.com/rss/articles/CBMiowFBVV95cUxPSFprdlY1OFJqekFCWVRJMThvUER5anNCT2E3UlZXYklkNGJ1d08xS3lTN3BBcVpEQ0JZN0hoNEt4bEFRM2JPUENRX1Bxb1J6YlBEUEdJVnFQYUVQRmF3X3ZiT3BieTdBTWRiZzUxLWZSX25fNzFMYWMxWU9LSnBHdWFPLVduYWEzeUVRVG9UVUFWYzBSWkk1Qmg0Sk1UUXhlSUdn?oc=5)
+
+2026-12-21 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxPSFprdlY1OFJqekFCWVRJMThvUER5anNCT2E3UlZXYklkNGJ1d08xS3lTN3BBcVpEQ0JZN0hoNEt4bEFRM2JPUENRX1Bxb1J6YlBEUEdJVnFQYUVQRmF3X3ZiT3BieTdBTWRiZzUxLWZSX25fNzFMYWMxWU9LSnBHdWFPLVduYWEzeUVRVG9UVUFWYzBSWkk1Qmg0Sk1UUXhlSUdn?oc=5)
+
+---
+
+### [Spredning av en edel handling: Etter å ha funnet en lommebok og andre verdisaker, tok beboerne i Bao Lam 3 den med til politiet for å overlevere den.](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUms4NUxfS1RhaDZEMVpPcnlENXNGaVNtVHN4Zl9QUER2TW9INXlqRlVfZHpXLUM1bVZ1bGZ2a2dDTURTcjhUM3ZfaGtfam1fTGFHS2pKM0pHNHh2Y1RlZHV1RDkxMkZ6dzFfSVUzQjBHOU5WT2szeWNPclRtZml4RERBdTZDemR3M1pBZldESGw2SEVKbGRUdTBfYnV0TWEtdmtGczNEaHp5RmxBTEpoeG9jaWRTdkFCWldyZG9XWkZVd3dFVDJtbFhacHBKenF4R0ROMXdB?oc=5)
+
+2026-12-20 <span class="news-indication-tag">spredning</span>
+
+<span class="news-basis">Sammenheng: “spredning” → predikert indikasjon «metastatic neoplasm» (L5)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUms4NUxfS1RhaDZEMVpPcnlENXNGaVNtVHN4Zl9QUER2TW9INXlqRlVfZHpXLUM1bVZ1bGZ2a2dDTURTcjhUM3ZfaGtfam1fTGFHS2pKM0pHNHh2Y1RlZHV1RDkxMkZ6dzFfSVUzQjBHOU5WT2szeWNPclRtZml4RERBdTZDemR3M1pBZldESGw2SEVKbGRUdTBfYnV0TWEtdmtGczNEaHp5RmxBTEpoeG9jaWRTdkFCWldyZG9XWkZVd3dFVDJtbFhacHBKenF4R0ROMXdB?oc=5)
+
+---
+
+### [Å forstå målrettede legemidler riktig | HTV vinner mot kreft](https://news.google.com/rss/articles/CBMijAFBVV95cUxOa0JyYk1hQ2xRT0RWLWx2Njc2RE95QTVQckJwcC1QSHhBQ3ZzbW82QWQ2aVIzcHdwLVJVZk1jV1RFbDdJZzE4eVdGSGZZTVpLRzJmOXBxQnBpSTZoNmQ5OUk4ZFlBNVRtRkZCd1M0ZjE2bDNMTHkyWERjY19qRGVCU2xGOFczTDFueVZuZw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxOa0JyYk1hQ2xRT0RWLWx2Njc2RE95QTVQckJwcC1QSHhBQ3ZzbW82QWQ2aVIzcHdwLVJVZk1jV1RFbDdJZzE4eVdGSGZZTVpLRzJmOXBxQnBpSTZoNmQ5OUk4ZFlBNVRtRkZCd1M0ZjE2bDNMTHkyWERjY19qRGVCU2xGOFczTDFueVZuZw?oc=5)
+
+---
+
+### [Spredning av sovesalmodellen «Arbeidere sier nei til narkotika» i Dong Thap.](https://news.google.com/rss/articles/CBMinwFBVV95cUxPMkpOSUtpRlI1bFFsX3hTVVdyUkVsNUZrZGlWbDhqQTNXbWlVSFJfRGRUdktUTm5wTXoydEZGTE5qZ2NsaXo1b0dnUHVwTV9HUFFiZkgzcnlLR1dvYmdoQmVvN25lV09zUERWclROcE9vcnpWakYtZnlrVnluVjhNXzA0a1ZiaElFVjUyelhlYlVRQTRhdEdPanVLbnJhaFk?oc=5)
+
+2026-12-20 <span class="news-indication-tag">spredning</span>
+
+<span class="news-basis">Sammenheng: “spredning” → predikert indikasjon «metastatic neoplasm» (L5)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxPMkpOSUtpRlI1bFFsX3hTVVdyUkVsNUZrZGlWbDhqQTNXbWlVSFJfRGRUdktUTm5wTXoydEZGTE5qZ2NsaXo1b0dnUHVwTV9HUFFiZkgzcnlLR1dvYmdoQmVvN25lV09zUERWclROcE9vcnpWakYtZnlrVnluVjhNXzA0a1ZiaElFVjUyelhlYlVRQTRhdEdPanVLbnJhaFk?oc=5)
+
+---
+
+### [Vinh Long: Omsorg for velværet og spredning av solidaritet mellom militæret og sivile under Tet 2027.](https://news.google.com/rss/articles/CBMimAFBVV95cUxNR3RtMEJGNEpRSWprTjg3a014SVJJZkxMSmFRNDZnQkV3b045WlRCT3E0bTNJZkVxZmZqa1Y1NGtrQTNhUFJqN3BYVnA4aUh1cTU5eTZKS3JUNmc1Y05Db2lxU1dJTUtDWlFZUUhhLVVjVWlnWnZBY3NSWXYxUHVrTDNhSC1jT2xaS29iSE1lMV9aVnFnU25pMA?oc=5)
+
+2026-12-19 <span class="news-indication-tag">spredning</span>
+
+<span class="news-basis">Sammenheng: “spredning” → predikert indikasjon «metastatic neoplasm» (L5)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxNR3RtMEJGNEpRSWprTjg3a014SVJJZkxMSmFRNDZnQkV3b045WlRCT3E0bTNJZkVxZmZqa1Y1NGtrQTNhUFJqN3BYVnA4aUh1cTU5eTZKS3JUNmc1Y05Db2lxU1dJTUtDWlFZUUhhLVVjVWlnWnZBY3NSWXYxUHVrTDNhSC1jT2xaS29iSE1lMV9aVnFnU25pMA?oc=5)
+
+---
 
 ### [Thanh Tri kommune: Spredning av idrettsopplæringsbevegelsen fra alle familier og boligområder.](https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ3BKRFhGRzZ2aDJydUVQOEdGenpOMFdyeklCeEp6SWdNZkVpNlVfMUZfMU9BTnl1a3J6ZnM3bFdRZ3ZqLXdOX3Itb3p5cFdDODhwQzVLSzVFVWt4MDJUcENJaXhnYVR6bm1lUDM5RjZuSldoUnVtcjBtV1c5U09mQVZ4OUlhVzNVb3FrY2tKcjVvZDltcTV6OEJqZWREbkphbHQySzNB?oc=5)
 

@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Dronedarone. 9 predikerte indikasjoner."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Nyheter om Dronedarone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Dronedarone?">
-<strong>Dronedarone</strong> har for tiden <strong>17 nyhetssaker</strong> og 9 predikerte indikasjoner.
+<strong>Dronedarone</strong> har for tiden <strong>29 nyhetssaker</strong> og 9 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,127 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Dronedarone med de sis
 <p><a href="{{ '/drugs/dronedarone/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (17)
+## Relaterte nyheter (29)
+
+### [Slår et slag for sine julekakefavoritter kontra julens syv slag](https://news.google.com/rss/articles/CBMirAFBVV95cUxPbUdtSkV3RVBMUFY2OFBpR05Zck9uUUF6M3BTUzhuV3UtM2FTY25OYks2dTltTlR2UW1teThfb29TQXBlWnVqbzBrRVRrTHdsemFoQ1NFQVpFRm5TVFYycVBQa1BIcUlkTjg3YXZIVjBteE5sdERjZTFJV1Q2Qi1iandVNExFcmlzbFR0bFZOX2JxOGRZYTFDdllRUGtIVEN0eDhmNWVTRXhEdnBN?oc=5)
+
+2026-12-21 <span class="news-indication-tag">slag</span>
+
+<span class="news-basis">Sammenheng: “slag” → predikert indikasjon «hjerneslag (stroke disorder)» (L4)</span>
+
+Kilde: [randaberg24.no](https://news.google.com/rss/articles/CBMirAFBVV95cUxPbUdtSkV3RVBMUFY2OFBpR05Zck9uUUF6M3BTUzhuV3UtM2FTY25OYks2dTltTlR2UW1teThfb29TQXBlWnVqbzBrRVRrTHdsemFoQ1NFQVpFRm5TVFYycVBQa1BIcUlkTjg3YXZIVjBteE5sdERjZTFJV1Q2Qi1iandVNExFcmlzbFR0bFZOX2JxOGRZYTFDdllRUGtIVEN0eDhmNWVTRXhEdnBN?oc=5)
+
+---
+
+### [Reportasje, Brårud | Lars og Maj-Britt holder på tradisjonene: I jula står sju slag, sylte og blodklubb på bordet](https://news.google.com/rss/articles/CBMixwFBVV95cUxPUUZDa2Z6dURnUFpLa1BxS0RseWQyR3QwNFlmbGZtOXZnVUhld29WNW5qQnV0RDNPZ1FWWUVBYjlSUUpXMm1OUHNGUGIyQi1ZMlRkQlRHV0VwNzZyQmtFT1lWTFkzYl9EdkRVNEZhOVJaSVgwVWE5VnNCZ3NSQ0ltTGI5dEVXWndtWFNFRkFNdjhrM0lQcTR4b0NRU0lzXzdjamFGQzdpdEFoN3psdWFpS2RHY2V5aS0xUXpFYS15aTI5RGN4MzY4?oc=5)
+
+2026-12-21 <span class="news-indication-tag">slag</span>
+
+<span class="news-basis">Sammenheng: “slag” → predikert indikasjon «hjerneslag (stroke disorder)» (L4)</span>
+
+Kilde: [Raumnes](https://news.google.com/rss/articles/CBMixwFBVV95cUxPUUZDa2Z6dURnUFpLa1BxS0RseWQyR3QwNFlmbGZtOXZnVUhld29WNW5qQnV0RDNPZ1FWWUVBYjlSUUpXMm1OUHNGUGIyQi1ZMlRkQlRHV0VwNzZyQmtFT1lWTFkzYl9EdkRVNEZhOVJaSVgwVWE5VnNCZ3NSQ0ltTGI5dEVXWndtWFNFRkFNdjhrM0lQcTR4b0NRU0lzXzdjamFGQzdpdEFoN3psdWFpS2RHY2V5aS0xUXpFYS15aTI5RGN4MzY4?oc=5)
+
+---
+
+### [– Slag, spark og trusler](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1nZkhvdkxrbFFYMFdtS1RVMnI2VHQ2VWI5bEZEZEpucDNCM1hMal9vUlhEUEVxRDJmMS1QTF9wak13N1dsYnpRcVY1SW5qMmVXYkRBbXkwbkhsVFUybEVqMg?oc=5)
+
+2026-12-21 <span class="news-indication-tag">slag</span>
+
+<span class="news-basis">Sammenheng: “slag” → predikert indikasjon «hjerneslag (stroke disorder)» (L4)</span>
+
+Kilde: [Ságat](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1nZkhvdkxrbFFYMFdtS1RVMnI2VHQ2VWI5bEZEZEpucDNCM1hMal9vUlhEUEVxRDJmMS1QTF9wak13N1dsYnpRcVY1SW5qMmVXYkRBbXkwbkhsVFUybEVqMg?oc=5)
+
+---
+
+### [Hva er beste behandling av et akutt mindre iskemisk hjerneslag?](https://news.google.com/rss/articles/CBMisgFBVV95cUxQY3c1WUg1WXRKNG5ReGIyUk95Qk05LTFnM1BHaC11Rkp6WTZ6U1JuT2xpM2w5WVBfVDdWallFWTAyaG9zS0FrSVZadlYweUhYdGNLNnBZZmlkSHF3VjFBSXcwYVZJWExPNV8zSExYbXE0cVk4WUFyTy1IdFI5NU5CdTBNRFJpdjFaOXlneTQ1d2locVVZYzJqOUxadnI0TzZjQTgzejBqMW51WlQ2dmFreGx3?oc=5)
+
+2026-12-21 <span class="news-indication-tag">hjerneslag</span>
+
+<span class="news-basis">Sammenheng: “hjerneslag” → predikert indikasjon «hjerneslag (stroke disorder)» (L4)</span>
+
+Kilde: [NHI.no](https://news.google.com/rss/articles/CBMisgFBVV95cUxQY3c1WUg1WXRKNG5ReGIyUk95Qk05LTFnM1BHaC11Rkp6WTZ6U1JuT2xpM2w5WVBfVDdWallFWTAyaG9zS0FrSVZadlYweUhYdGNLNnBZZmlkSHF3VjFBSXcwYVZJWExPNV8zSExYbXE0cVk4WUFyTy1IdFI5NU5CdTBNRFJpdjFaOXlneTQ1d2locVVZYzJqOUxadnI0TzZjQTgzejBqMW51WlQ2dmFreGx3?oc=5)
+
+---
+
+### [Slutten var akkurat som i Rocky: Begge krigerne falt i bakken i et gjensidig ødeleggende slag.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbmRDazQ4NlhQeFkyc2hVeUVnTHlHRjBwazhQZHhpbEt6UDZUSmdtS2ZMSFotOXdVVnc4cXhTazFQMkpjTXAyemhsem1MUlQ4VFFTdEMwVHlyN2duaFJ2RVM4X3pzVTlzcVdPME5seFJLWV9JMG1jUVlDRFQ1RTk2TGdseFlGRms3MFF4TFZmUmNwZUQtT0RXckhrUWhfTW9lcVZsWHJzTng?oc=5)
+
+2026-12-21 <span class="news-indication-tag">slag</span>
+
+<span class="news-basis">Sammenheng: “slag” → predikert indikasjon «hjerneslag (stroke disorder)» (L4)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbmRDazQ4NlhQeFkyc2hVeUVnTHlHRjBwazhQZHhpbEt6UDZUSmdtS2ZMSFotOXdVVnc4cXhTazFQMkpjTXAyemhsem1MUlQ4VFFTdEMwVHlyN2duaFJ2RVM4X3pzVTlzcVdPME5seFJLWV9JMG1jUVlDRFQ1RTk2TGdseFlGRms3MFF4TFZmUmNwZUQtT0RXckhrUWhfTW9lcVZsWHJzTng?oc=5)
+
+---
+
+### [- Jeg som har fått flest slag i trynet](https://news.google.com/rss/articles/CBMif0FVX3lxTE1wejRGUFhkWmNHeFA4WWZuckZObmE5SWdvNVBUU0R5OTdjaEhnNm5oWWhGRzQzNko5bnFXVzBpNnBYdDR3ZDJZcUZBcUhrcHRUWl9BQmlEbkJRZWhzOUlLT1JjcmNXT1M0U1c3Q1NWUUszVGxNeVdRb2NNaFVYdG8?oc=5)
+
+2026-12-20 <span class="news-indication-tag">slag</span>
+
+<span class="news-basis">Sammenheng: “slag” → predikert indikasjon «hjerneslag (stroke disorder)» (L4)</span>
+
+Kilde: [Seoghør.no](https://news.google.com/rss/articles/CBMif0FVX3lxTE1wejRGUFhkWmNHeFA4WWZuckZObmE5SWdvNVBUU0R5OTdjaEhnNm5oWWhGRzQzNko5bnFXVzBpNnBYdDR3ZDJZcUZBcUhrcHRUWl9BQmlEbkJRZWhzOUlLT1JjcmNXT1M0U1c3Q1NWUUszVGxNeVdRb2NNaFVYdG8?oc=5)
+
+---
+
+### [Sandnes, Rogaland Arboret | Første av sitt slag i Norge: – Ganske kult](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMmMwVjlHVjlKUGpkdUJrQWlJUzJXSExPVnIyOVZtRWtrbVhVZ3VSWThDVmNWdnZjQUZFSGxVM2lZbU1QU0o4Q0hydkcxWTFIajd2T0t3eXlPOEhQUHl3cmIyc29IUDd6QmNLMkJUdlZPVXc5TTB1SEEzNEJpMl9NWEl4Y2ZOWkl3Mlo0?oc=5)
+
+2026-12-20 <span class="news-indication-tag">slag</span>
+
+<span class="news-basis">Sammenheng: “slag” → predikert indikasjon «hjerneslag (stroke disorder)» (L4)</span>
+
+Kilde: [Sandnesposten](https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMmMwVjlHVjlKUGpkdUJrQWlJUzJXSExPVnIyOVZtRWtrbVhVZ3VSWThDVmNWdnZjQUZFSGxVM2lZbU1QU0o4Q0hydkcxWTFIajd2T0t3eXlPOEhQUHl3cmIyc29IUDd6QmNLMkJUdlZPVXc5TTB1SEEzNEJpMl9NWEl4Y2ZOWkl3Mlo0?oc=5)
+
+---
+
+### [Nyheter, Hendelser | Personran i Sandviken: – Slag og trusler med kniv](https://news.google.com/rss/articles/CBMib0FVX3lxTE5JWE1ScV9SZ3lLZ09XQUYwdmdpMkVLRDVVUW1kemR1VWs0dXhZcUtUcGJ6enp6TTR4SjBMUXRuaWZ2TDUyNlEzRURMU1pUNlltbDhZSldfN0lobDdQMlJYMUtRX0xXLXFycGxDcWNidw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">slag</span>
+
+<span class="news-basis">Sammenheng: “slag” → predikert indikasjon «hjerneslag (stroke disorder)» (L4)</span>
+
+Kilde: [Bergensavisen](https://news.google.com/rss/articles/CBMib0FVX3lxTE5JWE1ScV9SZ3lLZ09XQUYwdmdpMkVLRDVVUW1kemR1VWs0dXhZcUtUcGJ6enp6TTR4SjBMUXRuaWZ2TDUyNlEzRURMU1pUNlltbDhZSldfN0lobDdQMlJYMUtRX0xXLXFycGxDcWNidw?oc=5)
+
+---
+
+### [USA: Eieren får hjerneslag, hunden sitter fast i bil i fem dager, hjertevarmende slutt.](https://news.google.com/rss/articles/CBMilgFBVV95cUxPenF0VGpCZTBGNzFacUpFUjFnOTVaVzZuVGdLdDVKTWdhU1NlVVoxbmp3Sk80a0VlY0Z0SjJuY0huOGdOaFdiaHcyVGduTTh6VVRmdDVjNG5iazdtWU1Ma0JyX29QRW9kMGtHS2pYemJia2U5UnRHcjVwdko4RzVJS1BNVXBhaE8zOGtzQlJHYWdIQVpSMlE?oc=5)
+
+2026-12-20 <span class="news-indication-tag">hjerneslag</span>
+
+<span class="news-basis">Sammenheng: “hjerneslag” → predikert indikasjon «hjerneslag (stroke disorder)» (L4)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxPenF0VGpCZTBGNzFacUpFUjFnOTVaVzZuVGdLdDVKTWdhU1NlVVoxbmp3Sk80a0VlY0Z0SjJuY0huOGdOaFdiaHcyVGduTTh6VVRmdDVjNG5iazdtWU1Ma0JyX29QRW9kMGtHS2pYemJia2U5UnRHcjVwdko4RzVJS1BNVXBhaE8zOGtzQlJHYWdIQVpSMlE?oc=5)
+
+---
+
+### [Ukrainsk etterretning: - Smertefullt slag](https://news.google.com/rss/articles/CBMihAFBVV95cUxPaHJuVkhtRWVmalFoM2VvY0tUOUc5YTBXYWNTaUJ5NUJGa2pjSmtTcXRmMTdEQ3c5YldjRDY3LThRcTRILTdqcHJmSkVDV1R5SFQ1eVFZN1ZodzJqQVFiZXQ4R1RDVHdLY2ZHSkVRbG1QcGljUTlvTVdMN2RVWWNRUTU5Z0w?oc=5)
+
+2026-12-20 <span class="news-indication-tag">slag</span>
+
+<span class="news-basis">Sammenheng: “slag” → predikert indikasjon «hjerneslag (stroke disorder)» (L4)</span>
+
+Kilde: [Dagbladet](https://news.google.com/rss/articles/CBMihAFBVV95cUxPaHJuVkhtRWVmalFoM2VvY0tUOUc5YTBXYWNTaUJ5NUJGa2pjSmtTcXRmMTdEQ3c5YldjRDY3LThRcTRILTdqcHJmSkVDV1R5SFQ1eVFZN1ZodzJqQVFiZXQ4R1RDVHdLY2ZHSkVRbG1QcGljUTlvTVdMN2RVWWNRUTU5Z0w?oc=5)
+
+---
+
+### [Med temperaturene som stuper, advarer leger om fem prinsipper for å beskytte kardiovaskulær helse og forhindre hjerneslag.](https://news.google.com/rss/articles/CBMipAFBVV95cUxQUEtxU0Z2bE9rQ1dHT0h1NTNWbEdZUXBtSC05bkJKODE3TUhYejZvTzlOSWR6UWdUa0ZNU0hxT2ZCcVNqc2pHbUF1MTVEVmtzbExaay14a1YwdVdrWTZoOEhKV1Znek1kclYyZ0dMT2k4SUsxWVUyTVc4akdyQmE3MU51SlllQnFLbVJHbmZTM3RjQ21NNThmczFrdXg1U2FEUGFxTA?oc=5)
+
+2026-12-20 <span class="news-indication-tag">hjerneslag</span>
+
+<span class="news-basis">Sammenheng: “hjerneslag” → predikert indikasjon «hjerneslag (stroke disorder)» (L4)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMipAFBVV95cUxQUEtxU0Z2bE9rQ1dHT0h1NTNWbEdZUXBtSC05bkJKODE3TUhYejZvTzlOSWR6UWdUa0ZNU0hxT2ZCcVNqc2pHbUF1MTVEVmtzbExaay14a1YwdVdrWTZoOEhKV1Znek1kclYyZ0dMT2k4SUsxWVUyTVc4akdyQmE3MU51SlllQnFLbVJHbmZTM3RjQ21NNThmczFrdXg1U2FEUGFxTA?oc=5)
+
+---
+
+### [Sliter med hukommelsen etter hjerneslag - TV 2](https://news.google.com/rss/articles/CBMiigFBVV95cUxPOTJBMG9HNGluaEtHVkhZbmlHQTRIS3Byd2tSSUtIbko3a2J2ejBWUTJrQ0pwc0VOZ0hSVWRBYWFsa2h4el9pODRLVGpFZFdVbnZ2UzZwaEZXR3VVMVhxdGlieEF4MHZZVG84ek9yVjR4OWt6Zjd2UV9VblNQV0d5WDdFRlZYVHFTS0E?oc=5)
+
+2026-12-19 <span class="news-indication-tag">hjerneslag</span>
+
+<span class="news-basis">Sammenheng: “hjerneslag” → predikert indikasjon «hjerneslag (stroke disorder)» (L4)</span>
+
+Kilde: [TV 2](https://news.google.com/rss/articles/CBMiigFBVV95cUxPOTJBMG9HNGluaEtHVkhZbmlHQTRIS3Byd2tSSUtIbko3a2J2ejBWUTJrQ0pwc0VOZ0hSVWRBYWFsa2h4el9pODRLVGpFZFdVbnZ2UzZwaEZXR3VVMVhxdGlieEF4MHZZVG84ek9yVjR4OWt6Zjd2UV9VblNQV0d5WDdFRlZYVHFTS0E?oc=5)
+
+---
 
 ### [VM#7: Norsk taktikk, merkelig pynt og slag](https://news.google.com/rss/articles/CBMihgFBVV95cUxNd1djVHlkY3pyaElZNU54S3N0VWFKNkNLRGxjMnZXN0V6UTZDdWJOS3VKVzBEc0g1SFBoc1lFOVJFSjJSR2lXS0ZTbFVyTkFURi1OaWhQT3FjNkNZOU55WFNCNUZHMExpSDNwT0VNWW5ZVmIyWWlvbU96TWphcFJ0OGpzMU9fdw?oc=5)
 

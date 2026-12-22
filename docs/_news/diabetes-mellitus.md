@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om diabetes (diabetes mellitus)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om diabetes (diabetes mellitus). 5 saker, 14 relaterte legemidler."
+description: "Helsenyheter om diabetes (diabetes mellitus). 6 saker, 14 relaterte legemidler."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-20
 ---
 
 # Nyheter om diabetes (diabetes mellitus)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> har for tiden <strong>5 nyhetssaker</strong> og 14 relaterte legemidler.
+<strong>diabetes (diabetes mellitus)</strong> har for tiden <strong>6 nyhetssaker</strong> og 14 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,15 @@ Denne siden samler de siste helsenyhetene om «diabetes» og viser separat legem
 </ul>
 </div>
 
-## Relaterte nyheter (5)
+## Relaterte nyheter (6)
+
+### [Tam Minh Duc General Hospital oppdaterer sin kunnskap om diagnostisk avbildning, hjerte- og karsykdommer og diabetes.](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYVRmWnBmTWFwNk5aRnVzM0R2OFJ4VXFfN3lxNnNmWHFQX0l2VExLQjNWLUV4N2Y4WjFHbFJIeWdkbHBxaHZ5UFBPdzNoMlREaGJIQWtpa2FTV2ZGN3Q5NDgwX0trUHU4eEF6bzV3VHRPU1ZQZDBnZGwyUlJoX09Lb3hwQ1ppRUtnLU9Cd01oQUd3ZGVHd1VEZ0otOTlaMEZNcVZNbGJyTk5DcmZDMzl3aGM5eGtZV1NXTjd1RnBPYm9SdnB1WEhlVg?oc=5)
+
+2026-12-19
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYVRmWnBmTWFwNk5aRnVzM0R2OFJ4VXFfN3lxNnNmWHFQX0l2VExLQjNWLUV4N2Y4WjFHbFJIeWdkbHBxaHZ5UFBPdzNoMlREaGJIQWtpa2FTV2ZGN3Q5NDgwX0trUHU4eEF6bzV3VHRPU1ZQZDBnZGwyUlJoX09Lb3hwQ1ppRUtnLU9Cd01oQUd3ZGVHd1VEZ0otOTlaMEZNcVZNbGJyTk5DcmZDMzl3aGM5eGtZV1NXTjd1RnBPYm9SdnB1WEhlVg?oc=5)
+
+---
 
 ### [Diabetes kan skade øynene dine lenge før du merker det - Universitetet i Oslo](https://news.google.com/rss/articles/CBMisgFBVV95cUxOUE16SkFvQXBPTGtFM1hqcHUzTE9pVG03RUxjS3VUZldTdHlmWDZPVHlkVVlkdUotNnkybFgxQUoxbVZpeHF4bWUwQWxYOTlwU1BqeEFsbTJMbDVZNm1nZDd0NmFmOERNN1F4aEtHQy1sSURHRERQYzVLMzF6eWJEeGlZbmJBakM5VlFleHVqRlVLNHEzODhjdDdzQzNyUk9ISVBSNVl5SThvWGRrTkVNeFB3?oc=5)
 
