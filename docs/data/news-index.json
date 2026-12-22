@@ -1,7 +1,237 @@
 {
-  "generated": "2026-12-21T22:32:44.611905+00:00",
-  "count": 215,
+  "generated": "2026-12-22T03:51:42.488885+00:00",
+  "count": 219,
   "news": [
+    {
+      "id": "f178772df2c4",
+      "title": "Slår et slag for sine julekakefavoritter kontra julens syv slag",
+      "published": "2026-12-21T17:00:00+00:00",
+      "sources": [
+        {
+          "name": "randaberg24.no",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbUdtSkV3RVBMUFY2OFBpR05Zck9uUUF6M3BTUzhuV3UtM2FTY25OYks2dTltTlR2UW1teThfb29TQXBlWnVqbzBrRVRrTHdsemFoQ1NFQVpFRm5TVFYycVBQa1BIcUlkTjg3YXZIVjBteE5sdERjZTFJV1Q2Qi1iandVNExFcmlzbFR0bFZOX2JxOGRZYTFDdllRUGtIVEN0eDhmNWVTRXhEdnBN?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "slag",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c79522db7856",
+      "title": "Reportasje, Brårud | Lars og Maj-Britt holder på tradisjonene: I jula står sju slag, sylte og blodklubb på bordet",
+      "published": "2026-12-21T17:00:00+00:00",
+      "sources": [
+        {
+          "name": "Raumnes",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUUZDa2Z6dURnUFpLa1BxS0RseWQyR3QwNFlmbGZtOXZnVUhld29WNW5qQnV0RDNPZ1FWWUVBYjlSUUpXMm1OUHNGUGIyQi1ZMlRkQlRHV0VwNzZyQmtFT1lWTFkzYl9EdkRVNEZhOVJaSVgwVWE5VnNCZ3NSQ0ltTGI5dEVXWndtWFNFRkFNdjhrM0lQcTR4b0NRU0lzXzdjamFGQzdpdEFoN3psdWFpS2RHY2V5aS0xUXpFYS15aTI5RGN4MzY4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "slag",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fd66495106e8",
+      "title": "– Slag, spark og trusler",
+      "published": "2026-12-21T07:25:55+00:00",
+      "sources": [
+        {
+          "name": "Ságat",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1nZkhvdkxrbFFYMFdtS1RVMnI2VHQ2VWI5bEZEZEpucDNCM1hMal9vUlhEUEVxRDJmMS1QTF9wak13N1dsYnpRcVY1SW5qMmVXYkRBbXkwbkhsVFUybEVqMg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "slag",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "75c6784cff57",
+      "title": "Hva er beste behandling av et akutt mindre iskemisk hjerneslag?",
+      "published": "2026-12-21T06:39:07+00:00",
+      "sources": [
+        {
+          "name": "NHI.no",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQY3c1WUg1WXRKNG5ReGIyUk95Qk05LTFnM1BHaC11Rkp6WTZ6U1JuT2xpM2w5WVBfVDdWallFWTAyaG9zS0FrSVZadlYweUhYdGNLNnBZZmlkSHF3VjFBSXcwYVZJWExPNV8zSExYbXE0cVk4WUFyTy1IdFI5NU5CdTBNRFJpdjFaOXlneTQ1d2locVVZYzJqOUxadnI0TzZjQTgzejBqMW51WlQ2dmFreGx3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "hjerneslag",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "9c74b03fa62c",
+      "title": "Slutten var akkurat som i Rocky: Begge krigerne falt i bakken i et gjensidig ødeleggende slag.",
+      "published": "2026-12-21T03:39:57+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbmRDazQ4NlhQeFkyc2hVeUVnTHlHRjBwazhQZHhpbEt6UDZUSmdtS2ZMSFotOXdVVnc4cXhTazFQMkpjTXAyemhsem1MUlQ4VFFTdEMwVHlyN2duaFJ2RVM4X3pzVTlzcVdPME5seFJLWV9JMG1jUVlDRFQ1RTk2TGdseFlGRms3MFF4TFZmUmNwZUQtT0RXckhrUWhfTW9lcVZsWHJzTng?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "slag",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4e3deb3ed17d",
+      "title": "Nyheter, Salmonella | Kastet flere tonn med kebabkjøtt etter salmonellafunn - Moss Avis",
+      "published": "2026-12-18T15:55:32+00:00",
+      "sources": [
+        {
+          "name": "Moss Avis",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMGVvMnNLR0ltYVU2SmdIQ0diTVc5U2tWaWd6cTFpVHh6SHc1X0Vod2FRc0o4eXcweVk5WUNnT3lsbmtzVm16ci1LRGtISGRTeDY1Tk5zblVHSk1MRXhOcF9nWURKbVd0SjBqRTZBTDVjbXlyUTRRZ0N2bEZzMm5Rc3QtVE5PTm1HekdadlRMWUM1MU1LRkM0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonella",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8ebf25ba6a70",
+      "title": "Funn av salmonella i kebab: Nå reagerer Mattilsynet",
+      "published": "2026-12-18T15:29:22+00:00",
+      "sources": [
+        {
+          "name": "Dagens.no",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZjQ4WkIxMWI3SEZVZ0hEZ2lQNnRTYnBsYkQyZEVkUlJYRy1CeUdBemVaN0g0NklSVEZjN3VTN0lFVVdmUldpTGYtUGZTNmNtYjZXdVUzZGdndlVET043ZEdoZ0xaMlhKaVpvMzRIckN6UjhyNFRVREhWNXdYX2JDcEhGM1FNVGs?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonella",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c50c83561297",
+      "title": "Måtte avlive 38.000 kyllinger på grunn av salmonella",
+      "published": "2026-12-18T03:30:00+00:00",
+      "sources": [
+        {
+          "name": "Nationen",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQamNqNHRmUGJqaTNoWVA3ZTVYZzVFT0JySUdLS2lEdHlna3dtVkVrRHdERm1PWGxYMmZGcVk0ajdHOVFub1dRQzFqZ1AzdmZ4bENVQnA0c0ROUlRuNmd6Q1l2LVRPWjFsU1N3UHhkM3NUOVVMT2NQUUtuT200N1pmQWF5S2VxMWRMSXI2TXdTZ1VXME9HdEtJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonella",
+          "related_drugs": [
+            {
+              "slug": "amikacin",
+              "name": "Amikacin",
+              "url": "/drugs/amikacin/"
+            },
+            {
+              "slug": "cilastatin",
+              "name": "Cilastatin",
+              "url": "/drugs/cilastatin/"
+            },
+            {
+              "slug": "imipenem",
+              "name": "Imipenem",
+              "url": "/drugs/imipenem/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "e108d30f7f4f",
       "title": "En mørk flekk på tåen som varte i 10 år ble diagnostisert som polar melanom.",
@@ -368,31 +598,6 @@
               "slug": "solriamfetol",
               "name": "Solriamfetol",
               "url": "/drugs/solriamfetol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "9c74b03fa62c",
-      "title": "Slutten var akkurat som i Rocky: Begge krigerne falt i bakken i et gjensidig ødeleggende slag.",
-      "published": "2026-12-21T03:39:57+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbmRDazQ4NlhQeFkyc2hVeUVnTHlHRjBwazhQZHhpbEt6UDZUSmdtS2ZMSFotOXdVVnc4cXhTazFQMkpjTXAyemhsem1MUlQ4VFFTdEMwVHlyN2duaFJ2RVM4X3pzVTlzcVdPME5seFJLWV9JMG1jUVlDRFQ1RTk2TGdseFlGRms3MFF4TFZmUmNwZUQtT0RXckhrUWhfTW9lcVZsWHJzTng?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "slag",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
             }
           ]
         }
@@ -2236,76 +2441,6 @@
       ]
     },
     {
-      "id": "4e3deb3ed17d",
-      "title": "Nyheter, Salmonella | Kastet flere tonn med kebabkjøtt etter salmonellafunn - Moss Avis",
-      "published": "2026-12-18T15:55:32+00:00",
-      "sources": [
-        {
-          "name": "Moss Avis",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMGVvMnNLR0ltYVU2SmdIQ0diTVc5U2tWaWd6cTFpVHh6SHc1X0Vod2FRc0o4eXcweVk5WUNnT3lsbmtzVm16ci1LRGtISGRTeDY1Tk5zblVHSk1MRXhOcF9nWURKbVd0SjBqRTZBTDVjbXlyUTRRZ0N2bEZzMm5Rc3QtVE5PTm1HekdadlRMWUM1MU1LRkM0?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonella",
-          "related_drugs": [
-            {
-              "slug": "amikacin",
-              "name": "Amikacin",
-              "url": "/drugs/amikacin/"
-            },
-            {
-              "slug": "cilastatin",
-              "name": "Cilastatin",
-              "url": "/drugs/cilastatin/"
-            },
-            {
-              "slug": "imipenem",
-              "name": "Imipenem",
-              "url": "/drugs/imipenem/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "8ebf25ba6a70",
-      "title": "Funn av salmonella i kebab: Nå reagerer Mattilsynet",
-      "published": "2026-12-18T15:29:22+00:00",
-      "sources": [
-        {
-          "name": "Dagens.no",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZjQ4WkIxMWI3SEZVZ0hEZ2lQNnRTYnBsYkQyZEVkUlJYRy1CeUdBemVaN0g0NklSVEZjN3VTN0lFVVdmUldpTGYtUGZTNmNtYjZXdVUzZGdndlVET043ZEdoZ0xaMlhKaVpvMzRIckN6UjhyNFRVREhWNXdYX2JDcEhGM1FNVGs?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonella",
-          "related_drugs": [
-            {
-              "slug": "amikacin",
-              "name": "Amikacin",
-              "url": "/drugs/amikacin/"
-            },
-            {
-              "slug": "cilastatin",
-              "name": "Cilastatin",
-              "url": "/drugs/cilastatin/"
-            },
-            {
-              "slug": "imipenem",
-              "name": "Imipenem",
-              "url": "/drugs/imipenem/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "18e3ad9d0b78",
       "title": "Slåssing utenfor kebabsjappe: – Utdelte slag",
       "published": "2026-12-18T05:07:07+00:00",
@@ -2440,41 +2575,6 @@
               "slug": "vandetanib",
               "name": "Vandetanib",
               "url": "/drugs/vandetanib/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c50c83561297",
-      "title": "Måtte avlive 38.000 kyllinger på grunn av salmonella",
-      "published": "2026-12-18T03:30:00+00:00",
-      "sources": [
-        {
-          "name": "Nationen",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQamNqNHRmUGJqaTNoWVA3ZTVYZzVFT0JySUdLS2lEdHlna3dtVkVrRHdERm1PWGxYMmZGcVk0ajdHOVFub1dRQzFqZ1AzdmZ4bENVQnA0c0ROUlRuNmd6Q1l2LVRPWjFsU1N3UHhkM3NUOVVMT2NQUUtuT200N1pmQWF5S2VxMWRMSXI2TXdTZ1VXME9HdEtJ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonella",
-          "related_drugs": [
-            {
-              "slug": "amikacin",
-              "name": "Amikacin",
-              "url": "/drugs/amikacin/"
-            },
-            {
-              "slug": "cilastatin",
-              "name": "Cilastatin",
-              "url": "/drugs/cilastatin/"
-            },
-            {
-              "slug": "imipenem",
-              "name": "Imipenem",
-              "url": "/drugs/imipenem/"
             }
           ]
         }

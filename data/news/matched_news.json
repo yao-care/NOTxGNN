@@ -1,17 +1,81 @@
 {
-  "last_updated": "2026-12-21T22:32:44.479586+00:00",
-  "total_count": 229,
-  "matched_count": 215,
+  "last_updated": "2026-12-22T03:51:42.354436+00:00",
+  "total_count": 244,
+  "matched_count": 219,
   "news": [
     {
-      "id": "f2050fbb690f",
-      "title": "Bør folk med nyresykdom konsumere honning?",
-      "published": "2026-12-21T18:16:31+00:00",
-      "summary": "Bør folk med nyresykdom konsumere honning?&nbsp;&nbsp;Vietnam.vn",
+      "id": "350ca59e0947",
+      "title": "«Jeg er segneferdig og utvendig og indvendig belagt med fett»",
+      "published": "2026-12-22T03:05:00+00:00",
+      "summary": "«Jeg er segneferdig og utvendig og indvendig belagt med fett»&nbsp;&nbsp;Morgenbladet",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE44Wmd0NUJQNzdyZGVFTlU2Q09zbDRWclZQNWhpRmxiNFpSWVhvM2RSa21DQWxHdDNrZWdjcVBWWHkxTS11ZFJkRndFTDVDUEVEY01UbjdLUDVRSUlEZlJiSmVKZ1d3QkgwN0ZBVEt2bWJpZWpNVG5lRXdLUEJSZw?oc=5"
+          "name": "Morgenbladet",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVzFDNUdlRnM0cHU3VXM5eGYzRi1lczFhcDVPeEJJSUxLZC1DWmdQdGRjNnhWa2Jza09nRGVxdWhsLUFlRHlvbGNyUmRReHVfaFRpeVpYTnBiQmxXMktPSTVfWVBfOXNodmZkQmdOSTlheUpxNWZ5S3NjM3p3aE01aXl4cTJ2aExYYmU3TjU4NlJnVlBWMHBVa0ZNY19oZzdaZFllbg?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "0b91ef16a6a6",
+      "title": "Jeg har et etisk ansvar, men liten innflytelse over hvilke legemidler jeg gir",
+      "published": "2026-12-22T02:04:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Sykepleien",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbTNsMFpKekhLWlpIdzFMNWs1ZXhBRW9CWDBXcExZQll3akl0SzlYSjdRdTZqSTJyX0R4NllfVnczMVQ0R1VlSU54Zm9DQUZlWlhQZ240amtRUDFpek1VdzlZbHFKOGYwVkxYZDc3TzlVbmFaWmctQ2VORmFpS1VySHBJLWxCeEdWWktmZWpsUTlWVG9HMWNrbmVSWDJFdXN5NFNmblZnbWN5bXVOVmhzLThmRjdUUQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "f178772df2c4",
+      "title": "Slår et slag for sine julekakefavoritter kontra julens syv slag",
+      "published": "2026-12-21T17:00:00+00:00",
+      "summary": "Slår et slag for sine julekakefavoritter kontra julens syv slag&nbsp;&nbsp;randaberg24.no",
+      "sources": [
+        {
+          "name": "randaberg24.no",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbUdtSkV3RVBMUFY2OFBpR05Zck9uUUF6M3BTUzhuV3UtM2FTY25OYks2dTltTlR2UW1teThfb29TQXBlWnVqbzBrRVRrTHdsemFoQ1NFQVpFRm5TVFYycVBQa1BIcUlkTjg3YXZIVjBteE5sdERjZTFJV1Q2Qi1iandVNExFcmlzbFR0bFZOX2JxOGRZYTFDdllRUGtIVEN0eDhmNWVTRXhEdnBN?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "slag"
+        }
+      ]
+    },
+    {
+      "id": "c79522db7856",
+      "title": "Reportasje, Brårud | Lars og Maj-Britt holder på tradisjonene: I jula står sju slag, sylte og blodklubb på bordet",
+      "published": "2026-12-21T17:00:00+00:00",
+      "summary": "Reportasje, Brårud | Lars og Maj-Britt holder på tradisjonene: I jula står sju slag, sylte og blodklubb på bordet&nbsp;&nbsp;Raumnes",
+      "sources": [
+        {
+          "name": "Raumnes",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUUZDa2Z6dURnUFpLa1BxS0RseWQyR3QwNFlmbGZtOXZnVUhld29WNW5qQnV0RDNPZ1FWWUVBYjlSUUpXMm1OUHNGUGIyQi1ZMlRkQlRHV0VwNzZyQmtFT1lWTFkzYl9EdkRVNEZhOVJaSVgwVWE5VnNCZ3NSQ0ltTGI5dEVXWndtWFNFRkFNdjhrM0lQcTR4b0NRU0lzXzdjamFGQzdpdEFoN3psdWFpS2RHY2V5aS0xUXpFYS15aTI5RGN4MzY4?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "slag"
+        }
+      ]
+    },
+    {
+      "id": "907cec677940",
+      "title": "Siktet for drapsforsøk i november: Søndag ble han pågrepet igjen",
+      "published": "2026-12-21T11:56:38+00:00",
+      "summary": "Siktet for drapsforsøk i november: Søndag ble han pågrepet igjen&nbsp;&nbsp;Nettavisen",
+      "sources": [
+        {
+          "name": "Nettavisen",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObF9RWDNVWTVaWmhKX2paay15c0ZlSkVHUVhWOTBNc1Jfc0FhUWN5RWpSUm01WmNQOVYwYTNNb3dPY042OUg5ZEUxalZtblFHbHlQaWNRWlBPT0s2YnBvS18zbVF5UGtvM0F5c0dESjFnbnNBS2dUa0dsRVpYVzlnVDgwZE9rNXBZUUR2VzMxN1dlT3lIX2gwc0Q0aWF3U2NKSzJUdjNRY0RFR2pCaVRYb2Nn?oc=5"
         }
       ],
       "matched_keywords": []
@@ -43,6 +107,102 @@
       "matched_keywords": []
     },
     {
+      "id": "fd66495106e8",
+      "title": "– Slag, spark og trusler",
+      "published": "2026-12-21T07:25:55+00:00",
+      "summary": "– Slag, spark og trusler&nbsp;&nbsp;Ságat",
+      "sources": [
+        {
+          "name": "Ságat",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1nZkhvdkxrbFFYMFdtS1RVMnI2VHQ2VWI5bEZEZEpucDNCM1hMal9vUlhEUEVxRDJmMS1QTF9wak13N1dsYnpRcVY1SW5qMmVXYkRBbXkwbkhsVFUybEVqMg?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "slag"
+        }
+      ]
+    },
+    {
+      "id": "75c6784cff57",
+      "title": "Hva er beste behandling av et akutt mindre iskemisk hjerneslag?",
+      "published": "2026-12-21T06:39:07+00:00",
+      "summary": "Hva er beste behandling av et akutt mindre iskemisk hjerneslag?&nbsp;&nbsp;NHI.no",
+      "sources": [
+        {
+          "name": "NHI.no",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQY3c1WUg1WXRKNG5ReGIyUk95Qk05LTFnM1BHaC11Rkp6WTZ6U1JuT2xpM2w5WVBfVDdWallFWTAyaG9zS0FrSVZadlYweUhYdGNLNnBZZmlkSHF3VjFBSXcwYVZJWExPNV8zSExYbXE0cVk4WUFyTy1IdFI5NU5CdTBNRFJpdjFaOXlneTQ1d2locVVZYzJqOUxadnI0TzZjQTgzejBqMW51WlQ2dmFreGx3?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "hjerneslag"
+        }
+      ]
+    },
+    {
+      "id": "9e279608f796",
+      "title": "Hva må du finne deg i som gjest på julaften? Norges fremste fagmann er nådeløs.",
+      "published": "2026-12-21T05:30:00+00:00",
+      "summary": "Hva må du finne deg i som gjest på julaften? Norges fremste fagmann er nådeløs.&nbsp;&nbsp;Aftenposten",
+      "sources": [
+        {
+          "name": "Aftenposten",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVmJ2eVNDVTljTzhJVzlOdDVEQ0loWV9hbktMZ1lnbWljX0RMMmNHd01KRTluSk15bEdJQTRhUV82TldZZnpxY0NCR3hqVHY5RXVKSlkxSWswS2FsSnZVOGFlQkszWjd4Xy1ESGptVW5CNTRXeWE4TEQwcjMyazlCd2p5bXZ1UmVfLXI2YWtta1JIeFVidHV5T3plLWprUjJIRThmS2Fzcm5PcVFEbW5vOXBR?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "e026ff7a2aa7",
+      "title": "Ett år etter den knallharde beskjeden spiller Astrid på hjemmebane: – Jeg kjenner at jeg er litt nervøs",
+      "published": "2026-12-21T05:00:00+00:00",
+      "summary": "Ett år etter den knallharde beskjeden spiller Astrid på hjemmebane: – Jeg kjenner at jeg er litt nervøs&nbsp;&nbsp;iSandnessjøen",
+      "sources": [
+        {
+          "name": "iSandnessjøen",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQUGdMRGhab1psTm1NWjVJZnB2ZDdmbjZrSThzZkNlV0xIWHNlbzMydzlaVjFuUDJnZG80MzBWaUlJLTJkTVBpUVpLTEpBdl9seFR1RmVVbm9mU1FybTJSaTRUd21LN2hPWVZUUGNiQkFIbERGcS1uTnFoUS0zeUNYWU5JcnA1SE53QVAtbkk0VXVCT3pyaHBTaExWSGpXTGtFbjF2R2FsZjFMSkU0eXE3REpyckJhR01rV0RKVDluV1phUFJKOHo5MFZJSnd4MkZ5WUlZYVFmUmJITWM3?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "9c74b03fa62c",
+      "title": "Slutten var akkurat som i Rocky: Begge krigerne falt i bakken i et gjensidig ødeleggende slag.",
+      "published": "2026-12-21T03:39:57+00:00",
+      "summary": "Slutten var akkurat som i Rocky: Begge krigerne falt i bakken i et gjensidig ødeleggende slag.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbmRDazQ4NlhQeFkyc2hVeUVnTHlHRjBwazhQZHhpbEt6UDZUSmdtS2ZMSFotOXdVVnc4cXhTazFQMkpjTXAyemhsem1MUlQ4VFFTdEMwVHlyN2duaFJ2RVM4X3pzVTlzcVdPME5seFJLWV9JMG1jUVlDRFQ1RTk2TGdseFlGRms3MFF4TFZmUmNwZUQtT0RXckhrUWhfTW9lcVZsWHJzTng?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "slag"
+        }
+      ]
+    },
+    {
+      "id": "3c0b765cb2c1",
+      "title": "(+) Rektoren som startet Ipad-revolusjonen i skolen: – Jeg ville gjort det samme igjen",
+      "published": "2026-12-21T03:15:00+00:00",
+      "summary": "(+) Rektoren som startet Ipad-revolusjonen i skolen: – Jeg ville gjort det samme igjen&nbsp;&nbsp;Morgenbladet",
+      "sources": [
+        {
+          "name": "Morgenbladet",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOWsxOWVpbFQ2N2tjb2xKQ2lxd3BnZVpUZExSWUtRRDN6WmF6SDVtQUFtN2pUU1Z3ZWMzZjFqMnQ5SFU2dHAxQUZ2el9SYjJod3NzVXJUeEJOVE5WdHBoaHFXcEk3R3VCWm9SY2VqblRncWw1YVpOU3o4cGxlN2pxSXVoLWtBZTZPVnJIY2RHTmo1LUtpTm9MOXlLcVd4UnpfMWxfWGEtMExiX2t4Vkt1WEFGanBpOVNQT1Uyck1CU25sQQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
       "id": "b6dbb1288491",
       "title": "Helt tomme for viktig medisin i Ski: – Vi har måttet sende noen kunder videre - Østlandets Blad",
       "published": "2026-12-20T17:17:55+00:00",
@@ -51,19 +211,6 @@
         {
           "name": "Østlandets Blad",
           "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQURqMC1zeEx4eHpReTc5M1UzbHBPV2NfY2Mxem01Ulh1MnVGODluLW40TGoyVGQwMGFwOHcyWjBwT1FGT0JvN1R0dmpQR1ZkVUlMV2IzbVBOMzBhb25WUlBwTEc5NDNVbDRuUVAyUTdqeGtNS1pfeUk5RG5uak4xTjUwdnMzTXBSTjdKdE5rY2xuQQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "91d3f2f004a3",
-      "title": "Våknet døv på det ene øret - TV 2",
-      "published": "2026-12-20T13:56:49+00:00",
-      "summary": "Våknet døv på det ene øret&nbsp;&nbsp;TV 2",
-      "sources": [
-        {
-          "name": "TV 2",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA0OU90SHp5SXdQZ3A0eHROSm1hNUZBN0xLcnBBMERUMV90S1hodlpVcFdSUDg2eVJtVTBlLTJsZ29Va0tveklpSUI3RDNhTFlwVXZrbDRjS19ZX2EwZlJmaEVTdXJtSWZZNkRjT1Z5S1lGWUNSOUl5TQ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -82,17 +229,42 @@
       "matched_keywords": []
     },
     {
-      "id": "84156ec366ee",
-      "title": "Naturen spår betydelige vitenskapelige gjennombrudd i 2027.",
-      "published": "2026-12-20T02:48:56+00:00",
-      "summary": "Naturen spår betydelige vitenskapelige gjennombrudd i 2027.&nbsp;&nbsp;Vietnam.vn",
+      "id": "4e3deb3ed17d",
+      "title": "Nyheter, Salmonella | Kastet flere tonn med kebabkjøtt etter salmonellafunn - Moss Avis",
+      "published": "2026-12-18T15:55:32+00:00",
+      "summary": "Nyheter, Salmonella | Kastet flere tonn med kebabkjøtt etter salmonellafunn&nbsp;&nbsp;Moss Avis",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaV9CVGJjR0d1dGNSZnhISWdSaGs0bmkwYXU2OEhRN1A3dl9WNHZwWURmYjdhZUNIMVU2ancxV1lNMmVmbGVYTXFVeldZSGVWZVg4eEVZUVBuaGRUSG4yWEktQXNLS2lCOVU2azlvSWx0RUdOWFZzQ0dXUDJGWXlVZkc5Z2s3WUtCVU5rV21heGNjUQ?oc=5"
+          "name": "Moss Avis",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMGVvMnNLR0ltYVU2SmdIQ0diTVc5U2tWaWd6cTFpVHh6SHc1X0Vod2FRc0o4eXcweVk5WUNnT3lsbmtzVm16ci1LRGtISGRTeDY1Tk5zblVHSk1MRXhOcF9nWURKbVd0SjBqRTZBTDVjbXlyUTRRZ0N2bEZzMm5Rc3QtVE5PTm1HekdadlRMWUM1MU1LRkM0?oc=5"
         }
       ],
-      "matched_keywords": []
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonella"
+        }
+      ]
+    },
+    {
+      "id": "8ebf25ba6a70",
+      "title": "Funn av salmonella i kebab: Nå reagerer Mattilsynet",
+      "published": "2026-12-18T15:29:22+00:00",
+      "summary": "Funn av salmonella i kebab: Nå reagerer Mattilsynet&nbsp;&nbsp;Dagens.no",
+      "sources": [
+        {
+          "name": "Dagens.no",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZjQ4WkIxMWI3SEZVZ0hEZ2lQNnRTYnBsYkQyZEVkUlJYRy1CeUdBemVaN0g0NklSVEZjN3VTN0lFVVdmUldpTGYtUGZTNmNtYjZXdVUzZGdndlVET043ZEdoZ0xaMlhKaVpvMzRIckN6UjhyNFRVREhWNXdYX2JDcEhGM1FNVGs?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonella"
+        }
+      ]
     },
     {
       "id": "3561de7d0516",
@@ -108,40 +280,167 @@
       "matched_keywords": []
     },
     {
-      "id": "fe8c1966bbf9",
-      "title": "(+) Helseplattformen: Skanning av pasientarmbånd kunne vise feil pasient - Dagens Medisin",
-      "published": "2026-12-17T10:19:42+00:00",
-      "summary": "",
+      "id": "f57d277bba2d",
+      "title": "– Endelig fungerer magen normalt igjen",
+      "published": "2026-12-18T09:54:22+00:00",
+      "summary": "– Endelig fungerer magen normalt igjen&nbsp;&nbsp;VG",
       "sources": [
         {
-          "name": "Dagens Medisin",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNMDlldzVQQXhoYnVhT2dQc3pyRkZRU0dreWlsNEltMEt3V3pXYnNYOFhqWEZwWU1xbk81XzVLN2g5TlZJTnVHX0VBellObkRWc2FxOHM2T25iVE90YmdmaThacUJ4UkIxRE9CdEs5Q0tRcHBaZENCVjlQaFFvWG5lNmFfNnRuODBNa3pfVFZPd3VOUW9tdEVXeXFnRmd3MmdCbEN4TzhyMEl3YjZQRmMzdlVPWFhMRnh4MzZJQ2k4eTIwOE8zb3pEbklaSWZnUlBRZVFEZ1VrQmNJZXM?oc=5"
+          "name": "VG",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1zVkVwU3ZJTVJVTzgyWFRhTk9ZZUNkeTBlLVExTzU1VDFweXl6QVMtbmp2QThmZWdSZ0NPWkNYUjZlbVB6a2F1cS1VSGktRVZseDJfRTdmZk12T3R2TzJpMG43WWhYRWRrOFZ0T2FyS2FFbGxWNFZtdjFrd2g?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "28422b7c9190",
-      "title": "Nyutgivelse, Julesanger | Gråt i bilen på fredag – sang inn julelåt på søndag: Nå kjemper Eva om gjev pris",
-      "published": "2026-12-16T08:14:28+00:00",
-      "summary": "Nyutgivelse, Julesanger | Gråt i bilen på fredag – sang inn julelåt på søndag: Nå kjemper Eva om gjev pris&nbsp;&nbsp;Karmøynytt",
+      "id": "815eaac0a172",
+      "title": "– Magen har vært en utfordring siden jeg var 18. Nå har jeg flere aktive dager!",
+      "published": "2026-12-18T09:53:13+00:00",
+      "summary": "– Magen har vært en utfordring siden jeg var 18. Nå har jeg flere aktive dager!&nbsp;&nbsp;VG",
       "sources": [
         {
-          "name": "Karmøynytt",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVjJHdkZ5cE0tUFJiWklSTGpKa2ZTbXpkNnJBNHZnY0lPVTY2d2Nud1NQWDFDZ2tLYm5iQ29yRlotRHI0MVhYeDVaV0JBcFNFRDVqU2dRR3AzdE4ydXFNNHIwcEVYNHhaeUhFV01wUUdQSmsydVcySEJ5Z2RVQ3VTcUFWZnVDd0Y2Z1VxT3JmUVBUZF9QbVRKQ09sQl9uUGY4SzN5VTI2aUdjYUdPVDk3WFdiNEFpaDMyekE?oc=5"
+          "name": "VG",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOamo0ZFN1eDY0YTlCUWV0MG53Z2h1aW5Ic2xrUmJWSjBZS3VpNmZlNlg2dUpzOUJxMXNQdmVpZXNabmE1RWhRZTUxeXFheUYzNjlDaWkxTGZfUUNZenpPVk1kYjFob0JSSjJUNkdSR2hFVFVSSlVDbXBVVjBtaWc0T19UNkh2ZldiZVdRUzVDZ0RMSklOMnlVT0p3Y3NJODllc1YxRkdIWXNFQWc?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "1b6560a8b9dd",
-      "title": "Hva betyr lavt albumin? Lever-, nyre- og ødemtegn - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-16T08:00:00+00:00",
-      "summary": "Hva betyr lavt albumin? Lever-, nyre- og ødemtegn&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "id": "ad5604365737",
+      "title": "Pass på øynene når julen skal pyntes inn",
+      "published": "2026-12-18T07:00:00+00:00",
+      "summary": "Pass på øynene når julen skal pyntes inn&nbsp;&nbsp;Mynewsdesk",
+      "sources": [
+        {
+          "name": "Mynewsdesk",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUjFLZUV3bVR6WWRuWmdXcU5hYVF5dTJDd19fOXR5XzVpUzdMMTRfV2I4b2RZQVJsZFJDQ0tsZW9LV2hlV2NpSjNBbTdHdDI5a0JUVDc2bzZrX2tXYms2RWxMQ29LbmRubHVfR1kyRFQybnNNUVNJczRWVW1iTkFOMEp6MGhLbUFIcFZLWEdCTFMyWkVRcHU2R3c4WVRkRzlpR1ZGN2VhSVU3REJkUjZUSDN0dw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "c50c83561297",
+      "title": "Måtte avlive 38.000 kyllinger på grunn av salmonella",
+      "published": "2026-12-18T03:30:00+00:00",
+      "summary": "Måtte avlive 38.000 kyllinger på grunn av salmonella&nbsp;&nbsp;Nationen",
+      "sources": [
+        {
+          "name": "Nationen",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQamNqNHRmUGJqaTNoWVA3ZTVYZzVFT0JySUdLS2lEdHlna3dtVkVrRHdERm1PWGxYMmZGcVk0ajdHOVFub1dRQzFqZ1AzdmZ4bENVQnA0c0ROUlRuNmd6Q1l2LVRPWjFsU1N3UHhkM3NUOVVMT2NQUUtuT200N1pmQWF5S2VxMWRMSXI2TXdTZ1VXME9HdEtJ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonella"
+        }
+      ]
+    },
+    {
+      "id": "3a2681e9e735",
+      "title": "Måtte destruere over 5,5 tonn kebabkjøtt etter salmonellafunn",
+      "published": "2026-12-17T10:05:11+00:00",
+      "summary": "Måtte destruere over 5,5 tonn kebabkjøtt etter salmonellafunn&nbsp;&nbsp;VG",
+      "sources": [
+        {
+          "name": "VG",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOU1FVSWJJTHF1cWlMZ29vdVBBWVp0elVybm8zdmV5djc5T1k1WXFxRXh2bE8zVWdDVG1oTlJ1MHBBSm1uYThNdTREbG90Y1R0RW1mV2I4MHFMZENvMXNaaGNXOXNtNFk2U09CSE9BYXBLVVZITi1fY2paUWVYWEtURWp2SXJGMnJrQWxQbndadzh5dTd6NVhqaEVSaURvUzA?oc=5"
+        },
+        {
+          "name": "Nationen",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMWt0c0M4c1lic29XVUNVNzNMZVZ4Z3lOVGJfdEV0S3N0U1RBUnZFa1o5ekNwUDVZUEQxMld5QUZjcTZGeDd6Wm1VRXlzMkpQNlRvdmc0WXBZeXVidzFTTkZIdENSSU9hNzkyY00xVGkyX01YbDhmZklCRzFUOWg3QVdaME0wZVAwLXJwcE5ENF9LZGRSOTdB?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "ce4bf67b1243",
+      "title": "Hvorfor stiger Moderna-aksjen 22 % før børsåpning torsdag?",
+      "published": "2026-12-17T13:15:11+00:00",
+      "summary": "Hvorfor stiger Moderna-aksjen 22 % før børsåpning torsdag?&nbsp;&nbsp;Invezz",
+      "sources": [
+        {
+          "name": "Invezz",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd1hwT29Fb3NudUstcVd6V19KWVprREpOcHpfdFFqYUpZWnBTQjVlcHhZMkx3d1FXMEJWUEJ4WkdJRnpfTS1keEY5WUliRmhKQ2JzMnB2WklRanNybnJHck9GSFRMdk1iV0w0RW9aQmRiYlEzbURNUV9pYWtydzhwb1QtbXdPbUE0MUFHMHRXMXF1UHROeERBbm41cUJBSnY1eHlRRmhsM0Y?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "0702e13f45ca",
+      "title": "Kalsiumoksalatkrystaller i urinen: Hva nå? - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-17T08:00:00+00:00",
+      "summary": "Kalsiumoksalatkrystaller i urinen: Hva nå?&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
       "sources": [
         {
           "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRDhzdF9nRHNQOFJpaWxwZlFZUWw1LTc1MEo3QzZIQ1k4alNTODJ3X25GMTVudklUOWtQMURjaVJOT3JrelB2Qno3SUxjSmF3Y2NQdVBNXzUzNFhnUTZGS2dRZ0tPdGlsMmhFM0E3elYyOGYyZHh0TWMyeEJybVl1UU9YRFJrV1Bo?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdFNiUUNLNjdqbTlreGp0Snh0OFJFQUhmeDFOS2VCS1luYWx6YXZNcVRFNlJOcVJENjVtWmtUT0hhWjBFR0FwNHhPZVZDWWN1aVA5X3NLRm5fRWpMcnBkTjN0aG53Vkl1dzZ1OUpaUVRXSkl5aHAtZDBiNzVldXdkc0xMcGlyV2stVmJldjhR?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "bb7196dba509",
+      "title": "En 49 år gammel kvinne opplever vedvarende angst og hjertebank, og oppdager at hun har hatt en hjertefeil siden barndommen.",
+      "published": "2026-12-17T08:00:00+00:00",
+      "summary": "En 49 år gammel kvinne opplever vedvarende angst og hjertebank, og oppdager at hun har hatt en hjertefeil siden barndommen.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbmdJNFBBcVZrczFmeGVUMjZfdEVlcld5OUJ4OHc0enZzdjB5OXE1cTRJeWtfbUtOUGlqS2cyQ0htdnNQRFUwNUMwaC1mSkRTWjdHY2QyUENqYk83N1pESkc4ZGlsRDA4WXpYVkhMVTEtcWlRUTdoYzhHM2syRl83Q3RhQ3YtWE5PcmlYOW5ISVhaUklRZlFtaE5pVHNDejVzMmVr?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "9600ac58143b",
+      "title": "University of Florida tester KI for å gjøre terapeutisk mat tryggere",
+      "published": "2026-12-16T23:16:37+00:00",
+      "summary": "University of Florida tester KI for å gjøre terapeutisk mat tryggere&nbsp;&nbsp;Unite.AI",
+      "sources": [
+        {
+          "name": "Unite.AI",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Ka2VfeWYyeGlsVFA3TWVreklPMGdYVDRWcWw4Z3V2MmMweUswX3U2N0N3SFRVWWNWZ0pPVUFnLXdMajhiSDJrWDFwekZnc01QUm9RMzZtd0FXYzFiRDE4YXBqSkJVWjJ3VzFCeUVJSjNpTFVjd05hblJDZXM0UQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "6bf416efd5a5",
+      "title": "Et 6 år gammelt barn er i kritisk tilstand med alvorlig lungeskade på grunn av influensa A.",
+      "published": "2026-12-16T15:16:53+00:00",
+      "summary": "Et 6 år gammelt barn er i kritisk tilstand med alvorlig lungeskade på grunn av influensa A.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWEMxVmdSc1VjUmpvNklreU1KdzIyS0FtT3YySFVMMEpMcTZZX0RwT0FoNGJMYnZoSjE2Q3pxMUtKR2N5UVY3YVIwdklITFBKLUFOb0RNQzBzSjRjamY3T3JOV29Tam8wTmhWX2hhR1NzbXp5NW5QTUMwVGYwMmFkeA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "60ba55b75e18",
+      "title": "Hårcelleleukemi",
+      "published": "2026-12-16T08:00:00+00:00",
+      "summary": "Hårcelleleukemi&nbsp;&nbsp;NHI.no",
+      "sources": [
+        {
+          "name": "NHI.no",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9kbWRVaWtyUjJCRVpzeXM2alB2ZmxQMUsyT3MzWElPbVFiM2hBQV85MW1lU29BZ0Z2NU1pcjZwX3h5ZWlZd2ROaFNCa292SHdtYi1raEFQU1B3SS1GV29CelpLSklUWUdIR1ZHQm9B?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "3fdfc9deb948",
+      "title": "Dødstallet etter gruveeksplosjonen i Øst-India har steget til 18.",
+      "published": "2026-12-16T08:00:00+00:00",
+      "summary": "Dødstallet etter gruveeksplosjonen i Øst-India har steget til 18.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbDg2aTJDODQyYTBmOC1ObW8xVnRzMlRmeTBkeEJmUEllOU5ZZFZXdnhQNDM3eWtaN0hzVGRZM3RNZl9nVWJJSkc4UjdkUmdvMDhvWjFMdVc0cVE0LVVFM3VWZkN4ZzBzWUE3YTRkN3MyV0tEQ1FRN3VmT0RCNk5lVEZSWVMzNDJsc09KTEllSUdTT2Vhb2lvcTFB?oc=5"
         }
       ],
       "matched_keywords": []
@@ -339,25 +638,6 @@
           "type": "indication",
           "name": "attention deficit-hyperactivity disorder",
           "keyword": "ADHD"
-        }
-      ]
-    },
-    {
-      "id": "9c74b03fa62c",
-      "title": "Slutten var akkurat som i Rocky: Begge krigerne falt i bakken i et gjensidig ødeleggende slag.",
-      "published": "2026-12-21T03:39:57+00:00",
-      "summary": "Slutten var akkurat som i Rocky: Begge krigerne falt i bakken i et gjensidig ødeleggende slag.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbmRDazQ4NlhQeFkyc2hVeUVnTHlHRjBwazhQZHhpbEt6UDZUSmdtS2ZMSFotOXdVVnc4cXhTazFQMkpjTXAyemhsem1MUlQ4VFFTdEMwVHlyN2duaFJ2RVM4X3pzVTlzcVdPME5seFJLWV9JMG1jUVlDRFQ1RTk2TGdseFlGRms3MFF4TFZmUmNwZUQtT0RXckhrUWhfTW9lcVZsWHJzTng?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "slag"
         }
       ]
     },
@@ -1113,44 +1393,6 @@
       ]
     },
     {
-      "id": "4e3deb3ed17d",
-      "title": "Nyheter, Salmonella | Kastet flere tonn med kebabkjøtt etter salmonellafunn - Moss Avis",
-      "published": "2026-12-18T15:55:32+00:00",
-      "summary": "Nyheter, Salmonella | Kastet flere tonn med kebabkjøtt etter salmonellafunn&nbsp;&nbsp;Moss Avis",
-      "sources": [
-        {
-          "name": "Moss Avis",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMGVvMnNLR0ltYVU2SmdIQ0diTVc5U2tWaWd6cTFpVHh6SHc1X0Vod2FRc0o4eXcweVk5WUNnT3lsbmtzVm16ci1LRGtISGRTeDY1Tk5zblVHSk1MRXhOcF9nWURKbVd0SjBqRTZBTDVjbXlyUTRRZ0N2bEZzMm5Rc3QtVE5PTm1HekdadlRMWUM1MU1LRkM0?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonella"
-        }
-      ]
-    },
-    {
-      "id": "8ebf25ba6a70",
-      "title": "Funn av salmonella i kebab: Nå reagerer Mattilsynet",
-      "published": "2026-12-18T15:29:22+00:00",
-      "summary": "Funn av salmonella i kebab: Nå reagerer Mattilsynet&nbsp;&nbsp;Dagens.no",
-      "sources": [
-        {
-          "name": "Dagens.no",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZjQ4WkIxMWI3SEZVZ0hEZ2lQNnRTYnBsYkQyZEVkUlJYRy1CeUdBemVaN0g0NklSVEZjN3VTN0lFVVdmUldpTGYtUGZTNmNtYjZXdVUzZGdndlVET043ZEdoZ0xaMlhKaVpvMzRIckN6UjhyNFRVREhWNXdYX2JDcEhGM1FNVGs?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonella"
-        }
-      ]
-    },
-    {
       "id": "18e3ad9d0b78",
       "title": "Slåssing utenfor kebabsjappe: – Utdelte slag",
       "published": "2026-12-18T05:07:07+00:00",
@@ -1185,25 +1427,6 @@
           "type": "indication",
           "name": "cancer",
           "keyword": "svulst"
-        }
-      ]
-    },
-    {
-      "id": "c50c83561297",
-      "title": "Måtte avlive 38.000 kyllinger på grunn av salmonella",
-      "published": "2026-12-18T03:30:00+00:00",
-      "summary": "Måtte avlive 38.000 kyllinger på grunn av salmonella&nbsp;&nbsp;Nationen",
-      "sources": [
-        {
-          "name": "Nationen",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQamNqNHRmUGJqaTNoWVA3ZTVYZzVFT0JySUdLS2lEdHlna3dtVkVrRHdERm1PWGxYMmZGcVk0ajdHOVFub1dRQzFqZ1AzdmZ4bENVQnA0c0ROUlRuNmd6Q1l2LVRPWjFsU1N3UHhkM3NUOVVMT2NQUUtuT200N1pmQWF5S2VxMWRMSXI2TXdTZ1VXME9HdEtJ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonella"
         }
       ]
     },
