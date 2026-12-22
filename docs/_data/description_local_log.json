@@ -106,6 +106,11 @@
       "original": "Opprinnelig indikasjon: Ikke registrert i de lokale dataene",
       "date": "2026-11-19"
     },
+    "meropenem_trihydrate": {
+      "tail": "Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)",
+      "original": "Opprinnelig indikasjon: Ikke registrert i de lokale dataene",
+      "date": "2026-12-22"
+    },
     "metformin_hydrochloride": {
       "tail": "Sentrale EU-godkjenninger (EMA): 19 (gyldige: 19)",
       "original": "Opprinnelig indikasjon: Ikke registrert i de lokale dataene",
@@ -652,6 +657,13 @@
       "date": "2026-12-22",
       "from": "\"Ceftolozane Sulfate: predikert ny indikasjon Gonokokkuretritt (gonococcal urethritis) (evidensnivå L5). Opprinnelig indikasjon: Ikke registrert i de lokale dataene\"",
       "to": "\"Ceftolozane Sulfate: predikert ny indikasjon Gonokokkuretritt (gonococcal urethritis) (evidensnivå L5). Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)\"",
+      "tool": ".claude/drug_meta_description.py --apply"
+    },
+    {
+      "page": "docs/_drugs/meropenem_trihydrate.md",
+      "date": "2026-12-22",
+      "from": "\"Meropenem Trihydrate: predikert ny indikasjon Bakteriell artritt (bacterial arthritis) (evidensnivå L5). Opprinnelig indikasjon: Ikke registrert i de lokale dataene\"",
+      "to": "\"Meropenem Trihydrate: predikert ny indikasjon Bakteriell artritt (bacterial arthritis) (evidensnivå L5). Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)\"",
       "tool": ".claude/drug_meta_description.py --apply"
     }
   ]
