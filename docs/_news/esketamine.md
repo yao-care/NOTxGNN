@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Esketamine. 2 predikerte indikasjoner."
 permalink: /news/esketamine/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-22
 ---
 
 # Nyheter om Esketamine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Esketamine?">
-<strong>Esketamine</strong> har for tiden <strong>1 nyhetssaker</strong> og 2 predikerte indikasjoner.
+<strong>Esketamine</strong> har for tiden <strong>2 nyhetssaker</strong> og 2 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -34,7 +34,17 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Esketamine med de sist
 <p><a href="{{ '/drugs/esketamine/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (1)
+## Relaterte nyheter (2)
+
+### [(+) Depresjon rammer hjertehelsa. Forskere har funnet en mulig grunn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVnpiQ28wUEZPSk40REpTa2hPcGdlXzgwUDVKd3daNHdsOURjWU1Gbm9sRDM0V016d2NDcmMtWmlPREVkYXVnRVlOeDFaVW9EYnpRcEx4NzNrbGRZUFVLRy1OMENSMUoybXdwcmRraC1tT0NhaGFBZi1zcm5zYzF0VXpwMEVfWElEaVBtcWJ1aHFFejh3LUNXSWRVZGhjN2JubUlTc0FmY1g?oc=5)
+
+2026-12-21 <span class="news-indication-tag">depresjon</span>
+
+<span class="news-basis">Sammenheng: “depresjon” → opprinnelig indikasjon</span>
+
+Kilde: [Psykologisk.no](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVnpiQ28wUEZPSk40REpTa2hPcGdlXzgwUDVKd3daNHdsOURjWU1Gbm9sRDM0V016d2NDcmMtWmlPREVkYXVnRVlOeDFaVW9EYnpRcEx4NzNrbGRZUFVLRy1OMENSMUoybXdwcmRraC1tT0NhaGFBZi1zcm5zYzF0VXpwMEVfWElEaVBtcWJ1aHFFejh3LUNXSWRVZGhjN2JubUlTc0FmY1g?oc=5)
+
+---
 
 ### [(+) Innfører ny behandling ved depresjon: – Vi trenger dette i verktøykassen - Dagens Medisin](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUlZDYUQzcGFsaExVVUpSY0Q2RUFuMTNNNzQ4NDNqU1NUaHRjV09OSmZvWUZpMmkyVVc1dDRKcXhPalhRZWxMLUN2X200NERfN2ViZjJCa0Y1cGYzX3l4cUQ0OW9YUk4tRkVYUUM5TXNLWWdBLWthaWVEOHlDMzBuVWQ0QzQzdWNNZUVnQlN0S0Nwc05YNzdua1FaOWhubVpBVnFzRlZWWlcxR0UxMERaRTRZeHFabzkwMi1oR3RQYUU0M1R0b2FSQ1pOM2tQTkM3ckdka0lzcmZ3UQ?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om depresjon (depression)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om depresjon (depression). 1 saker, 3 relaterte legemidler."
+description: "Helsenyheter om depresjon (depression). 2 saker, 3 relaterte legemidler."
 permalink: /news/depression/
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-22
 ---
 
 # Nyheter om depresjon (depression)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om depresjon (depression)?">
-<strong>depresjon (depression)</strong> har for tiden <strong>1 nyhetssaker</strong> og 3 relaterte legemidler.
+<strong>depresjon (depression)</strong> har for tiden <strong>2 nyhetssaker</strong> og 3 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ Denne siden samler de siste helsenyhetene om «depresjon» og viser separat lege
 </ul>
 </div>
 
-## Relaterte nyheter (1)
+## Relaterte nyheter (2)
+
+### [(+) Depresjon rammer hjertehelsa. Forskere har funnet en mulig grunn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVnpiQ28wUEZPSk40REpTa2hPcGdlXzgwUDVKd3daNHdsOURjWU1Gbm9sRDM0V016d2NDcmMtWmlPREVkYXVnRVlOeDFaVW9EYnpRcEx4NzNrbGRZUFVLRy1OMENSMUoybXdwcmRraC1tT0NhaGFBZi1zcm5zYzF0VXpwMEVfWElEaVBtcWJ1aHFFejh3LUNXSWRVZGhjN2JubUlTc0FmY1g?oc=5)
+
+2026-12-21
+
+Kilde: [Psykologisk.no](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVnpiQ28wUEZPSk40REpTa2hPcGdlXzgwUDVKd3daNHdsOURjWU1Gbm9sRDM0V016d2NDcmMtWmlPREVkYXVnRVlOeDFaVW9EYnpRcEx4NzNrbGRZUFVLRy1OMENSMUoybXdwcmRraC1tT0NhaGFBZi1zcm5zYzF0VXpwMEVfWElEaVBtcWJ1aHFFejh3LUNXSWRVZGhjN2JubUlTc0FmY1g?oc=5)
+
+---
 
 ### [(+) Innfører ny behandling ved depresjon: – Vi trenger dette i verktøykassen - Dagens Medisin](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUlZDYUQzcGFsaExVVUpSY0Q2RUFuMTNNNzQ4NDNqU1NUaHRjV09OSmZvWUZpMmkyVVc1dDRKcXhPalhRZWxMLUN2X200NERfN2ViZjJCa0Y1cGYzX3l4cUQ0OW9YUk4tRkVYUUM5TXNLWWdBLWthaWVEOHlDMzBuVWQ0QzQzdWNNZUVnQlN0S0Nwc05YNzdua1FaOWhubVpBVnFzRlZWWlcxR0UxMERaRTRZeHFabzkwMi1oR3RQYUU0M1R0b2FSQ1pOM2tQTkM3ckdka0lzcmZ3UQ?oc=5)
 

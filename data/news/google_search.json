@@ -1,148 +1,499 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-22T11:23:59.674688+00:00",
-  "count": 6,
+  "fetched_at": "2026-12-22T17:37:01.774623+00:00",
+  "count": 33,
   "queries": [
-    "Gastroduodenitt",
-    "Gastroparese",
-    "Gaucher sykdom",
-    "Gauchers sykdom",
-    "Gingival fibromatose",
-    "Glanzmanns trombasteni",
-    "Glaukom",
-    "Godartede skjelveanfall",
-    "Griscellis syndrom",
-    "HER2-positiv brystkreft",
-    "HIV-infeksjon",
-    "Hemoglobinopati",
-    "Heparinkofaktor 2-mangel",
-    "Hirayamas sykdom",
-    "Hjernestamme-infarkt",
-    "Hjernestamme­infarkt",
-    "Hjertefibrosarkom",
-    "Hodgkin lymfom",
-    "Hodgkins lymfom",
-    "Homozygot familiær hyperkolesterolemi",
-    "Humant herpesvirus 8-relatert svulst",
-    "Hurler syndrom",
-    "Hurlers syndrom",
-    "Hyperamylasemi",
-    "Hyperfosfatemi",
-    "Hypermobilitet av coccyx",
-    "Hypertrikose",
-    "Hypervitaminose",
-    "Hypoalfalipoproteinemi",
-    "Hypotrichosis simplex i hodebunnen",
-    "INAD",
-    "Intrakraniell arteriosklerose",
-    "K-vitaminmangelblødning",
-    "Kaliummangelsykdom",
-    "Kolobomatøs mikroftalmi-rhizomelisk dysplasi-syndrom",
-    "Korsakoffs syndrom",
-    "Kostmanns syndrom",
-    "Krabbe sykdom",
-    "Krabbes sykdom",
-    "Kronisk hepatitt C-virusinfeksjon",
-    "Kvinnelig brystkarsinom",
-    "LAL-mangel",
-    "Langerhans celle histiocytose",
-    "Laubry-Pezzi syndrom",
-    "Legemiddelindusert osteoporose",
-    "Lepra",
-    "Lesch-Nyhan syndrom",
-    "Lesch-Nyhans syndrom",
-    "Leverinfarkt",
-    "Leverporfyri",
-    "Lewy body demens",
-    "Liposarkom",
-    "Livmorkorpus perivaskulært epiteloidcelletumor",
-    "Luftveismisdannelse",
-    "Lungeblastom",
-    "Lyme borreliose",
-    "Lysosomal lagringssykdom med skjelettaffeksjon",
-    "MALS",
-    "MEN1",
-    "MEN2"
+    "kalkskulder",
+    "kalsifiserende tendinitt",
+    "karsykdom",
+    "karsykdom i hjernen",
+    "karsykdommer",
+    "katte-aids",
+    "klaffefeil",
+    "klarcellet nyrekreft",
+    "klebsiella",
+    "klebsiellainfeksjon",
+    "kokcygodyni",
+    "kolesterylesterlagringssykdom",
+    "kondrom",
+    "konjunktivitt",
+    "kontaktallergi",
+    "kontaktdermatitt",
+    "kontakteksem",
+    "koroideremi",
+    "koronar hjertesykdom",
+    "koronarstenose",
+    "koronarsykdom",
+    "kortisonindusert osteoporose",
+    "kransåresykdom",
+    "kreft",
+    "kronisk bihulebetennelse",
+    "kronisk hepatitt B",
+    "kronisk hepatitt C",
+    "kronisk myelogen leukemi",
+    "kronisk rhinosinusitt",
+    "kronisk sinusitt",
+    "kronisk ticslidelse",
+    "krupp",
+    "kryptokokkmeningitt",
+    "kuldeallergi",
+    "kuldeurtikaria",
+    "kutant T-cellelymfom",
+    "kviser",
+    "kyssesyke",
+    "lagoftalmus",
+    "langerhanscellehistiocytose",
+    "laryngitt",
+    "laryngotrakeitt",
+    "lavt antall blodplater",
+    "leverikte",
+    "lewylegemedemens",
+    "likfingre",
+    "livmorligamentadenokarsinom",
+    "livmorpolypp",
+    "luftrørsforsnevring",
+    "lumbal spinalstenose",
+    "lungehamartom",
+    "lungehinnekreft",
+    "lungehypertensjon",
+    "lymfangiektasi",
+    "lymfangioleiomyomatose",
+    "lymfosarkom",
+    "magesekklammelse",
+    "magesår",
+    "magesårsykdom",
+    "malaria tropica"
   ],
-  "failed": 0,
+  "failed": 2,
   "news": [
     {
-      "id": "85e98ee71ac4",
-      "title": "Kan ett legemiddel erstatte fire før brystkreftoperasjonen? - HealthTalk",
-      "published": "2026-12-16T06:43:06+00:00",
-      "summary": "Kan ett legemiddel erstatte fire før brystkreftoperasjonen?&nbsp;&nbsp;HealthTalk",
+      "id": "810fc1d705cb",
+      "title": "(+) Depresjon rammer hjertehelsa. Forskere har funnet en mulig grunn - Psykologisk.no",
+      "published": "2026-12-21T05:00:00+00:00",
+      "summary": "(+) Depresjon rammer hjertehelsa. Forskere har funnet en mulig grunn&nbsp;&nbsp;Psykologisk.no",
       "sources": [
         {
-          "name": "HealthTalk",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaUlXd2tfem0ybVFRMUdnMU52UGNiRWhRQ281YzhvelQ5b05RN2hLUVV5NHpTcVJDTmlXZWFMcHU3VFpaSkFJaEoyXzRTZW1Oa1N6QXlfa0U2RVdnSVE4QU5CeUdVc0RzYm15WGpvU0QxN0dTbDhjQ21vZV9IM2FCRWItcHhucWVnelRSQmU2VGZsand4VDdYUmtsVXVBUTlEOTZucQ?oc=5"
+          "name": "Psykologisk.no",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVnpiQ28wUEZPSk40REpTa2hPcGdlXzgwUDVKd3daNHdsOURjWU1Gbm9sRDM0V016d2NDcmMtWmlPREVkYXVnRVlOeDFaVW9EYnpRcEx4NzNrbGRZUFVLRy1OMENSMUoybXdwcmRraC1tT0NhaGFBZi1zcm5zYzF0VXpwMEVfWElEaVBtcWJ1aHFFejh3LUNXSWRVZGhjN2JubUlTc0FmY1g?oc=5"
         }
       ],
-      "query": "HER2-positiv brystkreft"
+      "query": "karsykdom"
     },
     {
-      "id": "2f7a869a25a5",
-      "title": "Sju nye krefttyper oppføres på yrkessykdomslista - Aftenposten",
-      "published": "2026-12-21T14:43:38+00:00",
-      "summary": "Sju nye krefttyper oppføres på yrkessykdomslista&nbsp;&nbsp;Aftenposten",
+      "id": "da057772cb22",
+      "title": "Er det «bedre» å drikke 2-17 enheter alkohol i uken, enn 1-2? Det har svenske forskere undersøkt. - Aftenposten",
+      "published": "2026-12-20T17:03:53+00:00",
+      "summary": "Er det «bedre» å drikke 2-17 enheter alkohol i uken, enn 1-2? Det har svenske forskere undersøkt.&nbsp;&nbsp;Aftenposten",
       "sources": [
         {
           "name": "Aftenposten",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNk5HdktKU3FuRmp0NlMtTjdOemJuTXZEeUV6ckZwbjJTOXZYczd2OXYtZlhKdEtnQnB1VG8xRTRHNmlQcnNHNHlYbU9URGw5b29ZUzVpNVlMdWxjUnB2T0dKUGJ6Njhoc1c4MnMtc0lKaGgwa21yTlAzWTN2VEhhb0g1LWpiQmtsX3ZlNDZFdjlobUwyODRZ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVnhkOUFSOUtNMVgxRkNOX0dUMW9SMnpmaGw2cVRJTnM2UVhmMkhoSnpOcVNyVTV4eEYwaWNQX1dpbUVLN3NkaGdxNWc4MEdUUUhRNDVyMnNmSnlqNzVQUWN3U3Z1QlZKNHpYTGhiWFhTcjNYUWNKR2V1dVlMekpuU3piQ2sxZDY0MDJnOHI2bGZMNDJ0YzczdXZn?oc=5"
         }
       ],
-      "query": "Hodgkin lymfom"
+      "query": "karsykdom"
     },
     {
-      "id": "0c83749b926b",
-      "title": "Sju nye krefttyper oppføres på yrkessykdomslista - Dagens Medisin",
-      "published": "2026-12-21T14:16:12+00:00",
-      "summary": "Sju nye krefttyper oppføres på yrkessykdomslista&nbsp;&nbsp;Dagens Medisin",
+      "id": "997ea96772c1",
+      "title": "Kan skiftarbeid påvirke risikoen for hjerte- og karsykdom? - Forskning.no",
+      "published": "2026-12-18T23:01:40+00:00",
+      "summary": "Kan skiftarbeid påvirke risikoen for hjerte- og karsykdom?&nbsp;&nbsp;Forskning.no",
+      "sources": [
+        {
+          "name": "Forskning.no",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNmJvNnp1WE9laktzY2ZqOUs0SENwaXVCMUlfRHZjcllZUjhJRlNWbWpraTZHN3ZKMmtxZlBHWl9YUFFoWW5RWnBLN3drN1JxREtZcWN3LXBjWllISVM3Q0lmLV9KZ29TVUMwUm5MX1MzREJxSUw2M01CTUFLckxzbm9nNWhFZjJRT1lVRUZZNjhUVmhYZ3ppWERvUll5ak5QemdxeXZ2THZ4cldMZGxoV0w2Qm9JSDMwUGc?oc=5"
+        }
+      ],
+      "query": "karsykdom"
+    },
+    {
+      "id": "be2dc32991d9",
+      "title": "#21: KOLESTEROL IV | Dr. Hexeberg | Podkast - www.lydenavradio.no",
+      "published": "2026-12-18T00:39:30+00:00",
+      "summary": "#21: KOLESTEROL IV | Dr. Hexeberg | Podkast&nbsp;&nbsp;www.lydenavradio.no",
+      "sources": [
+        {
+          "name": "www.lydenavradio.no",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTWJQSWZmeFMtWkdOX1g4UWwyX3hBME9qSXFYcnZOWG5sdUpGV1I5NEtsNWwyX1FMaFdoV01EZHBfNjNSYnpPS21RZHFzbU9NcWtGaUJmd2JuLWV5czBSNzJKNUJka0xxM0tnYlJJeEFDOFl3V3R2WUN4bS1vdXdyVmQtZGE4M0RIZUhNdjd3?oc=5"
+        }
+      ],
+      "query": "karsykdom"
+    },
+    {
+      "id": "2ee8883b7ef4",
+      "title": "(+) 100 millioner i støtte til forskning om kvinnehelse - Dagens Medisin",
+      "published": "2026-12-16T09:27:01+00:00",
+      "summary": "(+) 100 millioner i støtte til forskning om kvinnehelse&nbsp;&nbsp;Dagens Medisin",
       "sources": [
         {
           "name": "Dagens Medisin",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVmwzc0dnRDNJX0VOTXFPeHN4eDJMVVJKeWpPQ0ZXb1ZEMm1LVzViUU1jZlFVWVhLQjhyWkNIUE10Nnl3YzFIcWp1blhETU9HS3d0bzVrNnVSSko2b3JSeU1Xc3JZQ1Exa1VUVVNNc0NOYzc3OHk3UVh2XzBWR0xETXVJb1hJTnBkOXE5bFZUZjdNbmZLZ1duQ2s5bXZxVDQ2QzRwRG9yUHMySHJZZ1E?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPemdmVFlZbkRCMHhhbGRhcGhYMEx5MFBBVHgxeEt0Snl4QTIzVUpjSnlhdk9fTUlvczVqVDlpM3RTZ0h3M2lYZEY4c2R6SnpEeTdGWlJIRm9qSU1DN0NhekVzUS1qeXJPdU83TXg5ZTFOOW9XbWdzTWFXVU9FS3VkWllFbzlvcFJzZUpuTVdpU0JpVHZIazNVOGtGSndQUzlrdkw4?oc=5"
         }
       ],
-      "query": "Hodgkin lymfom"
+      "query": "karsykdom"
     },
     {
-      "id": "b5b3070a54da",
-      "title": "Helse, 110 | Gladnyhet for brannfolk: Syv nye kreftsykdommer på yrkessykdomslisten - Bergensavisen",
-      "published": "2026-12-21T19:24:06+00:00",
-      "summary": "Helse, 110 | Gladnyhet for brannfolk: Syv nye kreftsykdommer på yrkessykdomslisten&nbsp;&nbsp;Bergensavisen",
+      "id": "41bcbaf3a45d",
+      "title": "100 millioner til forskning på kvinnehelse - Forskning.no",
+      "published": "2026-12-16T09:04:00+00:00",
+      "summary": "100 millioner til forskning på kvinnehelse&nbsp;&nbsp;Forskning.no",
       "sources": [
         {
-          "name": "Bergensavisen",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRjV2UjJqV291d3ZuSy03eHllN21RRlBoU1FGbWp5VzlVUngtV3pTWlpfQTRINGZZWV9yNDRxLWFYTlhSS0doQVJ2T01BVXduakRRZFRSa1l0c1NoMFJmMXlPZGFiQmdkc0llcU5mczFjY0VrVDBEYmFCcWNLQnVRVGF2amxrR3p0OXE2eDFyT0dMRHhnYjZVOG1fRnlqRTU5aXc?oc=5"
+          "name": "Forskning.no",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVG5DcE1BQWhjVWs0QzA1WmxweGVjMEVRWUhtYnBncm9ZaGdsVmpEQjFEYWF0YVUwd0hPT1JBOWx3MDRGNERUR0VURjhnNFY0Rnl3TkZoQklGNjFMTWhDd01MQWxaZTdOMmVja1J2SE5ja3VpVDFYMlA1a0dTY0xvZ2dWNDFsdldtdi01T0tETTdST2lzZWc?oc=5"
         }
       ],
-      "query": "Hodgkins lymfom"
+      "query": "karsykdom"
     },
     {
-      "id": "ae16e2e5d4a0",
-      "title": "Må betale flere millioner i erstatning - 730.no",
-      "published": "2026-12-17T10:29:20+00:00",
-      "summary": "Må betale flere millioner i erstatning&nbsp;&nbsp;730.no",
+      "id": "61b4537b2ff2",
+      "title": "100 millioner i støtte til forskning om kvinnehelse - Nettavisen",
+      "published": "2026-12-16T07:49:30+00:00",
+      "summary": "100 millioner i støtte til forskning om kvinnehelse&nbsp;&nbsp;Nettavisen",
       "sources": [
         {
-          "name": "730.no",
-          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE54MnZ1eUZmLW5CTkw4eHh1S0hwOUVyajR0R2JFUmJhVngwLXZwbDBJY2xkejV1dE1mdTVwb3RWLUx5OXhxLXhJS2JNdEp5N05MV1VCMkJSNDdZY2NLX2ZTVm1NQQ?oc=5"
+          "name": "Nettavisen",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV0twd1psUnhXVVdkb3hkZmhRYlNVVHVQTS0wSHFGSnZuOFJIQVh0Tmt3WWxCSThoR3pnZXMwc2djZnVIZXpQeGI5VFFmclM1UDhQbE9XY1JuWkROZGlDcTB0OFpTcWZLMmtnb1RmdzRDOGZFRWRXYl9aazZvOV9HSUZ2VUdzdWdnTFpEN0xMVS0zcmFZeVhVWEVFSGhBY1RFdWc?oc=5"
         }
       ],
-      "query": "Hodgkins lymfom"
+      "query": "karsykdom"
     },
     {
-      "id": "6ed9123c2916",
-      "title": "Khloé Kardashians selskap må betale 9 millioner dollar - VG",
-      "published": "2026-12-17T06:55:12+00:00",
-      "summary": "Khloé Kardashians selskap må betale 9 millioner dollar&nbsp;&nbsp;VG",
+      "id": "806b40fa329d",
+      "title": "I veldig kaldt vær øker risikoen for hjerneslag. - Vietnam.vn",
+      "published": "2026-12-22T13:41:28+00:00",
+      "summary": "I veldig kaldt vær øker risikoen for hjerneslag.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "VG",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLUxLWkpTNFFTQlZZaTdMS0pURkEtSVpncGFZSnlyVGVYWXoyZTcyeEdiQXh2VmNnemY5UkJabVpqVjI1SGxwZ2M0N1gwc01QQklfeDdLX0xqSFVubGh3c0NsM2pjT1FLb0hWdTIwaXNnZVAtYkpZelRHdnFkMnhOcTAtbVZQY3Y5bzV2aWxHd1ZhcENHeVE?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE54dzdObUhCbW11UXZVX1NOUVkyYWdMTEREOVRzSXFzdlp0THBpN2hJaGx1TXk2eGp3S2tjVXZRZUVxN0R0Y0ZydkZVUFdabFJHb2stZ2M0WDN5cl9tNmZra3hNeVptVWo5aDJyS1FJdjVSZw?oc=5"
         }
       ],
-      "query": "Hodgkins lymfom"
+      "query": "karsykdommer"
+    },
+    {
+      "id": "a2c5fa98d04e",
+      "title": "Leger ved Bach Mai sykehus advarer om risikoen for hjerneslag i kaldt vær og 7 måter å forebygge det på. - Vietnam.vn",
+      "published": "2026-12-22T07:38:05+00:00",
+      "summary": "Leger ved Bach Mai sykehus advarer om risikoen for hjerneslag i kaldt vær og 7 måter å forebygge det på.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSm1JMnM3ZTR1LWFFM2sta01ySW9XSlJzMTREWE5BME9kYVlBNVF5a01VR0dTUEFVWFB0LTNWRHBfTWRYUEVXeHRSbFA1Zk9KOGdCV0NGRHFCMzA5aEZGNzVtQy1feXYzSVcyLXZaMjZ5cF9YZDdQVUxXTVdQaEE2bTFtNzlFS2tsUDFCQU5IUFdjUmxpdUZRNGhRMlJfZw?oc=5"
+        }
+      ],
+      "query": "karsykdommer"
+    },
+    {
+      "id": "7ffce914723b",
+      "title": "Helsenyhetsoppdatering 22. desember: Økt risiko for hjerneslag på grunn av kaldt vær. - Vietnam.vn",
+      "published": "2026-12-22T05:32:38+00:00",
+      "summary": "Helsenyhetsoppdatering 22. desember: Økt risiko for hjerneslag på grunn av kaldt vær.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORmQ5aGc2SGtfX19iUV90SkVaR2hsRml5VkE0NHY4bmxUX2JZcldRUC1tM3ZFUTUzN2M5NmxtdWMzbk5jQklJQ3ZYZzlDQUozelVjYXhCYUNXRmh5OVZGcmc0amRyQmVwcUc3dW5vMXBOcDVGeWFrV3lGejRQN3BMUDRoQ0xickhmdk9jdjcwX29oSC1PWFdF?oc=5"
+        }
+      ],
+      "query": "karsykdommer"
+    },
+    {
+      "id": "934baa5ad853",
+      "title": "Med det langvarige, strenge kulden må seks grupper mennesker være spesielt forsiktige. - Vietnam.vn",
+      "published": "2026-12-21T13:36:53+00:00",
+      "summary": "Med det langvarige, strenge kulden må seks grupper mennesker være spesielt forsiktige.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeXF1MDhZNnRiQUhucnFCb1NfeWdpRFhGNnRPNHpZNjZHZUsxa1JhZHJJazh1Y2c4U1ZhOWVIYVdzWk5OX2RPX3EySVZFOWZpVTczSXYxYl83SHRmZ2JPME5OV1lpX2FTcUctN3NDaE5oWjBqZVJ5YWNUTENFMjNtTEVJRG1ZUUhQQUdfT1V3?oc=5"
+        }
+      ],
+      "query": "karsykdommer"
+    },
+    {
+      "id": "b69f4e401530",
+      "title": "Syv prinsipper for å forebygge hjerneslag når været blir kaldt. - Vietnam.vn",
+      "published": "2026-12-21T12:57:06+00:00",
+      "summary": "Syv prinsipper for å forebygge hjerneslag når været blir kaldt.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeVRpZllvbkZsTmd5eEJfOG54bDFqaUx6czFOc2o5eVBxMk5BWm5jUVFTWW80NUdiTXh5bW90X1daM3ExOFdudTdTQzJqbDVnYWE0d3BVeGU3WXBBdjFLMGFTbFdBRFdweWJ4YzdZeFRvRTlhV04yUEoxc3RCMnFtYVVpcF9ybnQwVDROeA?oc=5"
+        }
+      ],
+      "query": "karsykdommer"
+    },
+    {
+      "id": "c713fd58094e",
+      "title": "Forandringer i kroppen når det blir kaldt kan belaste hjertet. - Vietnam.vn",
+      "published": "2026-12-21T10:35:54+00:00",
+      "summary": "Forandringer i kroppen når det blir kaldt kan belaste hjertet.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUnM5NnBMY3JBeFJBS2N4UVBLRkswRG40dzRTMFdxNHV4NGc0SVlOT3FvSDNkVGoxNzJZamJyWmlEMEl2M1pzYk41dnllZ0gzTF9FdHlQMmttenhLRWNUSDBwbVBWQnpsQUxSc0ZudDZXLUJpMzNWb0dMeERQanBVandEVGJCMERwQUJlZElWOWZTWHc?oc=5"
+        }
+      ],
+      "query": "karsykdommer"
+    },
+    {
+      "id": "10e563c752b0",
+      "title": "Vær forsiktig med medisinske tilstander som kan forverres i veldig kaldt vær. - Vietnam.vn",
+      "published": "2026-12-21T06:24:14+00:00",
+      "summary": "Vær forsiktig med medisinske tilstander som kan forverres i veldig kaldt vær.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdkowS2lRWTMzaVdjMXJSUDJGWlFkSjJUalhFckgwUElFNkZnZlpueUljWkkydTI4M2Niam5jSWlITVlKby1GeTZNcV92OVBEUVFWSlBnYlZIakhRejZlemJTc1NLclNWZTVTS0M0czVXT3pfREJwc0pGV3pNV01UcWZRa3ZVX3puRFE?oc=5"
+        }
+      ],
+      "query": "karsykdommer"
+    },
+    {
+      "id": "7fadaa4e884a",
+      "title": "Sterkt kaldt vær: Øker risikoen for hjerneslag. - Vietnam.vn",
+      "published": "2026-12-21T02:24:32+00:00",
+      "summary": "Sterkt kaldt vær: Øker risikoen for hjerneslag.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBLckNRZmoyN2FRSGhOZ3RqeUFQYnFrUk5hOElMR1MwYWhsMWM3Ykxzb1NoLUJGS1BFaExkdUpvWDMydXJxREF5ZUNuNFIwTTNmbVdmVThOVUp4LWRBTERoclptcmtrQzhkZklScVdoTktPck9E?oc=5"
+        }
+      ],
+      "query": "karsykdommer"
+    },
+    {
+      "id": "904e0863d3ce",
+      "title": "5 tips for å beskytte kardiovaskulær helse i ekstremt kaldt vær. - Vietnam.vn",
+      "published": "2026-12-20T10:00:40+00:00",
+      "summary": "5 tips for å beskytte kardiovaskulær helse i ekstremt kaldt vær.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1wMk1QMEJ6bGJ4MjJ5cFFCcXpXTkVLTXZuMUxLbTdLTVBwTnNibWt5NTgtYmo5aDJqNGc0SmVrM2tzZ0dpdG1JR0tMeWpOaEQtYjkxaUhFUmd4cFNTY19qd29sTTVlV054MEJoekxRLXczZmZmeFJBeV81VFJYSnM?oc=5"
+        }
+      ],
+      "query": "karsykdommer"
+    },
+    {
+      "id": "193b108454dc",
+      "title": "3 vanlige matvaregrupper som skader kardiovaskulær helse. - Vietnam.vn",
+      "published": "2026-12-18T00:31:57+00:00",
+      "summary": "3 vanlige matvaregrupper som skader kardiovaskulær helse.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1nbWFWTWtPQ0FTcTNQWTlIRnJwZVU0XzNPdHhKcHZ6TjVwVlFJYjNvdFFtUFFJU096bTNiZGlVeDVjSjFzTmhrbnhrSEJpc2xKX2Q4ZU52TXE4cXdweExSajdRQ0VobURrSGp1VDhYcUs0VUF4WWhRSzdR?oc=5"
+        }
+      ],
+      "query": "koronar hjertesykdom"
+    },
+    {
+      "id": "536327a10d6e",
+      "title": "Passiv røyking: En stille trussel mot helsen. - Vietnam.vn",
+      "published": "2026-12-17T14:52:55+00:00",
+      "summary": "Passiv røyking: En stille trussel mot helsen.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVnlHZ2ljQnRxRnp1dm9ZcVg0NjFCQnZrSWRLMEhVSDZYQzdCYWZYNGx4enlwT1JtQktBR0E5QkplVVRKb0VNczFyRDVtME83ZTBEQlA1d2w1UlNQWlg2R3RSX3lCWXJyUkpDcEFrTGp6ZE9RZ2lYRkpudjZQcnFDaG5Edw?oc=5"
+        }
+      ],
+      "query": "koronar hjertesykdom"
+    },
+    {
+      "id": "de722dacc4d5",
+      "title": "Hvordan påvirker koffein i kaffe og te kroppen? - Vietnam.vn",
+      "published": "2026-12-16T08:00:00+00:00",
+      "summary": "Hvordan påvirker koffein i kaffe og te kroppen?&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOMFNGTHVxdHF0dnJpMUJ6VHliUnJ1MmZwbjNWWUc1b29VWGNjcWttWnBGYWVJU3JjN3lmdnJCT0hTYjlqS01LT1JJOGRXcmN1aXdYdTB0UVZSVWhxYzZkYVgtQkZTZ3JUdDZPa3dhV3Q4Z3dDa2hVNjJGRTVIbWs4ODVGbTYzSmtEb09n?oc=5"
+        }
+      ],
+      "query": "koronar hjertesykdom"
+    },
+    {
+      "id": "cf261ec6ea4a",
+      "title": "Pasienter som plutselig får diagnosen kreft i fremskreden stadium. - Vietnam.vn",
+      "published": "2026-12-22T13:40:01+00:00",
+      "summary": "Pasienter som plutselig får diagnosen kreft i fremskreden stadium.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZmU4eDM3a2xLUEhtajdaRktPUGJGZzhkTzZkd1Z3Yk5aLTdIdjc0Vkk0VWNKRkJ3U1RsdldmSU5YUGRESTJIdWpXUV9adFRGVG9WNmpXUnZmSF95ZEZraTlRSkpYRzkyU29hbUVla0piUFJFV3E0MTBsSWpjYVFjX19wc24wOURTWm9F?oc=5"
+        }
+      ],
+      "query": "kreft"
+    },
+    {
+      "id": "147234f3e7f5",
+      "title": "Så glade blir de når frivillige gir fra hjertet og redder tilbudet deres: – Jeg blir så rørt. Det betyr så utrolig mye - Rana Blad",
+      "published": "2026-12-22T10:04:57+00:00",
+      "summary": "Så glade blir de når frivillige gir fra hjertet og redder tilbudet deres: – Jeg blir så rørt. Det betyr så utrolig mye&nbsp;&nbsp;Rana Blad",
+      "sources": [
+        {
+          "name": "Rana Blad",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxON3ZPaEZVV2tWNlpEdDRHMzYyVVliTElqNmdrbmZYS2VjbTU2OElQOWQzTnIxLWRtWFhRVXFCQTFQOThjTEJUSUlkaXRHQTdkdmJQZTR0bW0tUGdqRlhNa3RyQWxRc0huLW9yWnB6RjBIbUdqdUpfM19xOTVCZTluS0xOS3E0U0UwMHU0cnpmbVQtTWxwVXVZWGNCbkJVQ2diUW53ZW5uNkg1UGczdHl2QXhyQTludDRXdzZ4TUxqRkw0a016V2FjeVJtakIzVFVtUy1jajZVTHlYT0JJM1d3U0hUT1lrbHU3QldpTG5JZG4wbmtGNExMTXJma1BLQQ?oc=5"
+        }
+      ],
+      "query": "kreft"
+    },
+    {
+      "id": "f2ccd563c59b",
+      "title": "Trump med gravstøtter av partifeller: – Har ennå ikke fått min hevn - Nettavisen",
+      "published": "2026-12-22T09:44:07+00:00",
+      "summary": "Trump med gravstøtter av partifeller: – Har ennå ikke fått min hevn&nbsp;&nbsp;Nettavisen",
+      "sources": [
+        {
+          "name": "Nettavisen",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQUJvMEgzQ3dGcXNfTDVfVnRiSmpMMzFWZXQzbTlQdkZ2U1ZpaWtLMHFMOWlQU0tVUmlVQ3FVazc3MjFJd01RTnhTaGtxVVFqMzRPSVdUTXRrNFZvUzVqZFZ1cTRHTGM5OEljLXlTdmMzWFphUDhVVHk5R3hDVE9xQWk0a2F3Wlo5U3JSYUI5VXppMEVpMVpiWllCNVdlYzlKN3c1aXNUTGJudDMyZDdOZURMZw?oc=5"
+        }
+      ],
+      "query": "kreft"
+    },
+    {
+      "id": "c91b1c125bb6",
+      "title": "Møt kreftkoordinatoren – Vardesenteret - Kreftforeningen",
+      "published": "2026-12-22T08:43:52+00:00",
+      "summary": "Møt kreftkoordinatoren – Vardesenteret&nbsp;&nbsp;Kreftforeningen",
+      "sources": [
+        {
+          "name": "Kreftforeningen",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBSdkl0eTg4YTNRQjBKRGVXTnUwYXc5ZjBScEpQNXQ0Y2JyRWFwQXZnVkpZUks0a0trNHRRcWRDR2huc25fdXhtOWtIQmRMSG9sNTJvOTVkTDFhUk1PTGVMNVJueWNYV2tVeU9fVjlKMXZQcUUwNnp6R2Q0QQ?oc=5"
+        }
+      ],
+      "query": "kreft"
+    },
+    {
+      "id": "213236e6b9e9",
+      "title": "Robotkirurgi gir flere muligheter for pasienter med avansert kreft. - Vietnam.vn",
+      "published": "2026-12-22T07:47:17+00:00",
+      "summary": "Robotkirurgi gir flere muligheter for pasienter med avansert kreft.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMWJBWWlBbHNTeFdaNjh0Zkg1RVdKQU5mTmJCQXRXc0Jjb2tzLTEyczF1NG9Sb2ZDcE5ZMTNzOU11MUc5ZXBDQl9tVVZjdy01dDM5MjUwSWNUQlkybE9IYUlQdE8wMUR2b3JxUXp0b0R0Z05wLUtNS2lqSUlURGJtUmVWM2V6bDBqamQ3Uw?oc=5"
+        }
+      ],
+      "query": "kreft"
+    },
+    {
+      "id": "4b2e92ad8176",
+      "title": "Supplerende MR-screening for brystkreft assistert av KI - NHI.no",
+      "published": "2026-12-22T07:18:58+00:00",
+      "summary": "Supplerende MR-screening for brystkreft assistert av KI&nbsp;&nbsp;NHI.no",
+      "sources": [
+        {
+          "name": "NHI.no",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQd09FcWF4akpRdFRPcDFNdFZ0eXJsN0Y0Z0ZDeGd6eTlSWGctcnBZRWZXTXlUSGtHOG1uRmhZMWF1QXVsSUZOblYzMDFBbzJxY05Sa2hvdE8yTnFXMzVEYWhfWWgwQ0dfLXgxeldSV3gyNy1Jb0haWGFyTDdLTzVkckhHbWc5YlV4VHNsUGxnU0oyU2s?oc=5"
+        }
+      ],
+      "query": "kreft"
+    },
+    {
+      "id": "bfa85ed70250",
+      "title": "Advarer mot kreftutvikling blant menn: – Vi har glemt gutta - ABC Nyheter",
+      "published": "2026-12-22T06:36:33+00:00",
+      "summary": "Advarer mot kreftutvikling blant menn: – Vi har glemt gutta&nbsp;&nbsp;ABC Nyheter",
+      "sources": [
+        {
+          "name": "ABC Nyheter",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdENBT1dTTG5kTWlxUzM3UjRDc3B5WjNtOU9RcXZ2N3BuWmkySVdmMG1HdzB5cWxlU1FMaXFRazJQMG9maG0wTW1LaHAzT21UU0VhMDdvb2pLMFI2ZUxPYXcyUDBlRGlybnNoRHU3S2dVTUZHU0xFajlWRkpWVzNMUGRxSjI0RUZoX3Y1clRDZ2tZV1hRU242TWZKQ3d6VTQ?oc=5"
+        }
+      ],
+      "query": "kreft"
+    },
+    {
+      "id": "60dbaa9b7959",
+      "title": "Kreftalarm: – Menn blir forskjellsbehandlet - TV 2",
+      "published": "2026-12-22T05:34:32+00:00",
+      "summary": "Kreftalarm: – Menn blir forskjellsbehandlet&nbsp;&nbsp;TV 2",
+      "sources": [
+        {
+          "name": "TV 2",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNRmt0SEM3TGJZYW41UkdsQUxCTUpfcHlIeFROZW1iN1pBa2gzUC10bHpQVXpkY2lWMUR4LTJiRHRYalEzNm52TWxsRTZVOWpkXzg3SWxqYURVMy1ZZGdrcTRiSkdUUmJmMXJ5Z0VmRlI1RHFrZ1dxZl9wbGZuWkhPRWVWSQ?oc=5"
+        }
+      ],
+      "query": "kreft"
+    },
+    {
+      "id": "6ac56158ba06",
+      "title": "Forårsaker det kreft å spise varm gryte som har blitt småkokt i mange timer? - Vietnam.vn",
+      "published": "2026-12-22T05:13:22+00:00",
+      "summary": "Forårsaker det kreft å spise varm gryte som har blitt småkokt i mange timer?&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBCMjR1SFUyeFV2c3ktZGZZZWt3bkFUdmtUNEdBOEt0VGVnVktjblRPYmpGSzNSRnRVMzQzelZINklTUEN0M3JyVlg1UWFyN3Z0Q0N4NlNCRHZzSGRHTzNxNkpQS1VfM0JOWWtLYWNmemtqMkZYbE9BRk9meHI?oc=5"
+        }
+      ],
+      "query": "kreft"
+    },
+    {
+      "id": "8caf98f69593",
+      "title": "Tegn på kreft fra mørke striper på hender og tånegler. - Vietnam.vn",
+      "published": "2026-12-22T01:37:12+00:00",
+      "summary": "Tegn på kreft fra mørke striper på hender og tånegler.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNc25Bdy1vTklHOGJ2Q3VxX2sxWGVVM0ZxMkFUcEdzUkNFU2hOVjhPYmdmZkFrZnI3Mm1ZWURHSXNKNkxuVUR6UTRuMGNDU0ZDQ1ozZ0FpRDJneHJleDdjWEh6R2hDQTdUODBqOVNXQ2hFVkNEQTlBQXV2WDJka0wtazlPOA?oc=5"
+        }
+      ],
+      "query": "kreft"
+    },
+    {
+      "id": "f57759e3ba30",
+      "title": "Sport, Svømming | Smiler igjen etter sykdomsmarerittet: – Hatt lyst til å gi opp flere ganger - Halden Arbeiderblad",
+      "published": "2026-12-20T17:54:36+00:00",
+      "summary": "Sport, Svømming | Smiler igjen etter sykdomsmarerittet: – Hatt lyst til å gi opp flere ganger&nbsp;&nbsp;Halden Arbeiderblad",
+      "sources": [
+        {
+          "name": "Halden Arbeiderblad",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMTJOT0NNV3RHd0ZSdmJBZVo1aEQxVkc2N1hYVWszcVNsbzRvOEJPNzNUS0oxSVJ4MVZwaHFSM0doVlRMbDgwQmJjOTAwOHNRZnF6SURvekpfQWFoSVlVc2RYMXAtWVEwcWhYNkpvZ1FTZU1MQ21NSUJtV0tnZHIyRFJENDNjN0lFR2NtbENoeHNxNFRnbUFvRmgtdEdYNFduV3daUm1nUElmbFhyamRJMw?oc=5"
+        }
+      ],
+      "query": "kronisk bihulebetennelse"
+    },
+    {
+      "id": "c39510d2a187",
+      "title": "Sjefen for onkologi ved Bach Mai sykehus skisserer gruppene av mennesker som trenger screening for leverkreft. - Vietnam.vn",
+      "published": "2026-12-18T02:59:13+00:00",
+      "summary": "Sjefen for onkologi ved Bach Mai sykehus skisserer gruppene av mennesker som trenger screening for leverkreft.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYmt5N1k5ak4wakpnbTFfejk2XzVtX29GeVJGQTlVUzZDbU1qRVhYSUVqTHRwYjBLcG9KNkhGa3I4MmZoYkozYjR1ZmJpMUJLTGUwS0VqTlYzNzMxbGdibjFqVzQwM2NlRkdHYzZhc1duWW9aeGtYa1FVdkE3OWlkX0N3dlE4RjJNOFFoZllKWVdtNGJqbkVOc1ZxaWZSSnZJNGZkT3BMUG1UNTQ?oc=5"
+        }
+      ],
+      "query": "kronisk hepatitt B"
+    },
+    {
+      "id": "93492ab53f82",
+      "title": "Laparoskopisk venstre hepatektomi var vellykket. - Vietnam.vn",
+      "published": "2026-12-17T13:16:41+00:00",
+      "summary": "Laparoskopisk venstre hepatektomi var vellykket.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9zckZJVWtOWWhDNUFGZFhDUjRSOVhFbVFWd0trODdxSlc2ZXlGREUyZXBYX3JJV182QUNrelRzM0piQ25VTlJYRUJTOGlSdWJRaHp6Ylg5Rl9vRkhzMFlyZGk5VU5pOUJ5UnZFTmVsNEpZNjN4OUZ3?oc=5"
+        }
+      ],
+      "query": "kronisk hepatitt B"
+    },
+    {
+      "id": "0986b5ea2595",
+      "title": "En mann fra Hanoi ble sjokkert da han fikk en kreftdiagnose basert utelukkende på et sår på tåen. - Vietnam.vn",
+      "published": "2026-12-21T10:44:53+00:00",
+      "summary": "En mann fra Hanoi ble sjokkert da han fikk en kreftdiagnose basert utelukkende på et sår på tåen.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTF9qUUZkbXY0QWZCQ3c3XzJVeHlJM0RSMWgwdmo5N1dPQnMwVnJzdjQ3TjM2SjM1TFNhX0ZTOEE0MERJTHo0X2RRbUk5MG5xOVZ1NkhQSG5mUVZzclF6TzRDanJVTnJMb3RYZGtCNUdPYTQ2UmR1dWx3YXhqN2l6TDdSa3RjRjZEMXdmU2ZoYWppR0drbzJCSkxpQkpPVVdrLTRjZ3ZR?oc=5"
+        }
+      ],
+      "query": "magesår"
     }
   ]
 }

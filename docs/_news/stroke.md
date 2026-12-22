@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nyheter om slag (stroke)"
+title: "Nyheter om hjerneslag (stroke)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om slag (stroke). 29 saker, 1 relaterte legemidler."
+description: "Helsenyheter om hjerneslag (stroke). 34 saker, 1 relaterte legemidler."
 permalink: /news/stroke/
 last_modified_at: 2026-12-22
 ---
 
-# Nyheter om slag (stroke)
+# Nyheter om hjerneslag (stroke)
 
 [← Tilbake til nyhetsoversikten]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Hvilke nyheter finnes om slag (stroke)?">
-<strong>slag (stroke)</strong> har for tiden <strong>29 nyhetssaker</strong> og 1 relaterte legemidler.
+<p class="key-answer" data-question="Hvilke nyheter finnes om hjerneslag (stroke)?">
+<strong>hjerneslag (stroke)</strong> har for tiden <strong>34 nyhetssaker</strong> og 1 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">
-Denne siden samler de siste helsenyhetene om «slag» og viser separat legemidlene i NOTxGNN-databasen der de predikerte indikasjonene omfatter denne sykdommen, og dem der den opprinnelige indikasjonen nevner den.
+Denne siden samler de siste helsenyhetene om «hjerneslag» og viser separat legemidlene i NOTxGNN-databasen der de predikerte indikasjonene omfatter denne sykdommen, og dem der den opprinnelige indikasjonen nevner den.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,31 @@ Denne siden samler de siste helsenyhetene om «slag» og viser separat legemidle
 </ul>
 </div>
 
-## Relaterte nyheter (29)
+## Relaterte nyheter (34)
+
+### [I veldig kaldt vær øker risikoen for hjerneslag.](https://news.google.com/rss/articles/CBMickFVX3lxTE54dzdObUhCbW11UXZVX1NOUVkyYWdMTEREOVRzSXFzdlp0THBpN2hJaGx1TXk2eGp3S2tjVXZRZUVxN0R0Y0ZydkZVUFdabFJHb2stZ2M0WDN5cl9tNmZra3hNeVptVWo5aDJyS1FJdjVSZw?oc=5)
+
+2026-12-22
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMickFVX3lxTE54dzdObUhCbW11UXZVX1NOUVkyYWdMTEREOVRzSXFzdlp0THBpN2hJaGx1TXk2eGp3S2tjVXZRZUVxN0R0Y0ZydkZVUFdabFJHb2stZ2M0WDN5cl9tNmZra3hNeVptVWo5aDJyS1FJdjVSZw?oc=5)
+
+---
+
+### [Leger ved Bach Mai sykehus advarer om risikoen for hjerneslag i kaldt vær og 7 måter å forebygge det på.](https://news.google.com/rss/articles/CBMingFBVV95cUxQSm1JMnM3ZTR1LWFFM2sta01ySW9XSlJzMTREWE5BME9kYVlBNVF5a01VR0dTUEFVWFB0LTNWRHBfTWRYUEVXeHRSbFA1Zk9KOGdCV0NGRHFCMzA5aEZGNzVtQy1feXYzSVcyLXZaMjZ5cF9YZDdQVUxXTVdQaEE2bTFtNzlFS2tsUDFCQU5IUFdjUmxpdUZRNGhRMlJfZw?oc=5)
+
+2026-12-22
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQSm1JMnM3ZTR1LWFFM2sta01ySW9XSlJzMTREWE5BME9kYVlBNVF5a01VR0dTUEFVWFB0LTNWRHBfTWRYUEVXeHRSbFA1Zk9KOGdCV0NGRHFCMzA5aEZGNzVtQy1feXYzSVcyLXZaMjZ5cF9YZDdQVUxXTVdQaEE2bTFtNzlFS2tsUDFCQU5IUFdjUmxpdUZRNGhRMlJfZw?oc=5)
+
+---
+
+### [Helsenyhetsoppdatering 22. desember: Økt risiko for hjerneslag på grunn av kaldt vær.](https://news.google.com/rss/articles/CBMilwFBVV95cUxORmQ5aGc2SGtfX19iUV90SkVaR2hsRml5VkE0NHY4bmxUX2JZcldRUC1tM3ZFUTUzN2M5NmxtdWMzbk5jQklJQ3ZYZzlDQUozelVjYXhCYUNXRmh5OVZGcmc0amRyQmVwcUc3dW5vMXBOcDVGeWFrV3lGejRQN3BMUDRoQ0xickhmdk9jdjcwX29oSC1PWFdF?oc=5)
+
+2026-12-22
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxORmQ5aGc2SGtfX19iUV90SkVaR2hsRml5VkE0NHY4bmxUX2JZcldRUC1tM3ZFUTUzN2M5NmxtdWMzbk5jQklJQ3ZYZzlDQUozelVjYXhCYUNXRmh5OVZGcmc0amRyQmVwcUc3dW5vMXBOcDVGeWFrV3lGejRQN3BMUDRoQ0xickhmdk9jdjcwX29oSC1PWFdF?oc=5)
+
+---
 
 ### [Slår et slag for sine julekakefavoritter kontra julens syv slag](https://news.google.com/rss/articles/CBMirAFBVV95cUxPbUdtSkV3RVBMUFY2OFBpR05Zck9uUUF6M3BTUzhuV3UtM2FTY25OYks2dTltTlR2UW1teThfb29TQXBlWnVqbzBrRVRrTHdsemFoQ1NFQVpFRm5TVFYycVBQa1BIcUlkTjg3YXZIVjBteE5sdERjZTFJV1Q2Qi1iandVNExFcmlzbFR0bFZOX2JxOGRZYTFDdllRUGtIVEN0eDhmNWVTRXhEdnBN?oc=5)
 
@@ -45,6 +69,14 @@ Kilde: [randaberg24.no](https://news.google.com/rss/articles/CBMirAFBVV95cUxPbUd
 2026-12-21
 
 Kilde: [Raumnes](https://news.google.com/rss/articles/CBMixwFBVV95cUxPUUZDa2Z6dURnUFpLa1BxS0RseWQyR3QwNFlmbGZtOXZnVUhld29WNW5qQnV0RDNPZ1FWWUVBYjlSUUpXMm1OUHNGUGIyQi1ZMlRkQlRHV0VwNzZyQmtFT1lWTFkzYl9EdkRVNEZhOVJaSVgwVWE5VnNCZ3NSQ0ltTGI5dEVXWndtWFNFRkFNdjhrM0lQcTR4b0NRU0lzXzdjamFGQzdpdEFoN3psdWFpS2RHY2V5aS0xUXpFYS15aTI5RGN4MzY4?oc=5)
+
+---
+
+### [Syv prinsipper for å forebygge hjerneslag når været blir kaldt.](https://news.google.com/rss/articles/CBMijAFBVV95cUxQeVRpZllvbkZsTmd5eEJfOG54bDFqaUx6czFOc2o5eVBxMk5BWm5jUVFTWW80NUdiTXh5bW90X1daM3ExOFdudTdTQzJqbDVnYWE0d3BVeGU3WXBBdjFLMGFTbFdBRFdweWJ4YzdZeFRvRTlhV04yUEoxc3RCMnFtYVVpcF9ybnQwVDROeA?oc=5)
+
+2026-12-21
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxQeVRpZllvbkZsTmd5eEJfOG54bDFqaUx6czFOc2o5eVBxMk5BWm5jUVFTWW80NUdiTXh5bW90X1daM3ExOFdudTdTQzJqbDVnYWE0d3BVeGU3WXBBdjFLMGFTbFdBRFdweWJ4YzdZeFRvRTlhV04yUEoxc3RCMnFtYVVpcF9ybnQwVDROeA?oc=5)
 
 ---
 
@@ -69,6 +101,14 @@ Kilde: [NHI.no](https://news.google.com/rss/articles/CBMisgFBVV95cUxQY3c1WUg1WXR
 2026-12-21
 
 Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbmRDazQ4NlhQeFkyc2hVeUVnTHlHRjBwazhQZHhpbEt6UDZUSmdtS2ZMSFotOXdVVnc4cXhTazFQMkpjTXAyemhsem1MUlQ4VFFTdEMwVHlyN2duaFJ2RVM4X3pzVTlzcVdPME5seFJLWV9JMG1jUVlDRFQ1RTk2TGdseFlGRms3MFF4TFZmUmNwZUQtT0RXckhrUWhfTW9lcVZsWHJzTng?oc=5)
+
+---
+
+### [Sterkt kaldt vær: Øker risikoen for hjerneslag.](https://news.google.com/rss/articles/CBMidEFVX3lxTFBLckNRZmoyN2FRSGhOZ3RqeUFQYnFrUk5hOElMR1MwYWhsMWM3Ykxzb1NoLUJGS1BFaExkdUpvWDMydXJxREF5ZUNuNFIwTTNmbVdmVThOVUp4LWRBTERoclptcmtrQzhkZklScVdoTktPck9E?oc=5)
+
+2026-12-21
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMidEFVX3lxTFBLckNRZmoyN2FRSGhOZ3RqeUFQYnFrUk5hOElMR1MwYWhsMWM3Ykxzb1NoLUJGS1BFaExkdUpvWDMydXJxREF5ZUNuNFIwTTNmbVdmVThOVUp4LWRBTERoclptcmtrQzhkZklScVdoTktPck9E?oc=5)
 
 ---
 
