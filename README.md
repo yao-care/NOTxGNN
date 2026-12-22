@@ -24,18 +24,18 @@ Prediksjoner for legemiddelreposisjonering av legemidler med sentral markedsfør
 | **Unike legemidler** | 641 |
 | **Unike indikasjoner** | 17,041 |
 | **DDI-data** | 160,235 |
-| **FHIR-ressurser** | 444 MK / 2,574 CUD |
+| **FHIR-ressurser** | 455 MK / 2,634 CUD |
 
 ### Fordeling av evidensnivaaer
 
 | Evidensnivaa | Antall rapporter | Beskrivelse |
 |---------|-------|------|
-| **L1** | 7 | Flere Fase 3 RCT-er |
-| **L2** | 19 | Enkelt RCT eller flere Fase 2 |
-| **L3** | 14 | Observasjonelle studier |
+| **L1** | 11 | Flere Fase 3 RCT-er |
+| **L2** | 20 | Enkelt RCT eller flere Fase 2 |
+| **L3** | 15 | Observasjonelle studier |
 | **L4** | 24 | Prekliniske / mekanistiske studier |
-| **L5** | 368 | Kun beregningsbasert prediksjon |
-| **N/A** | 12 | Kun kjente bruksområder (ingen nye prediksjoner) |
+| **L5** | 442 | Kun beregningsbasert prediksjon |
+| **N/A** | 15 | Kun kjente bruksområder (ingen nye prediksjoner) |
 
 ### Etter kilde
 
