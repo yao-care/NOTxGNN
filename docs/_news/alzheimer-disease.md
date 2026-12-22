@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om demens (alzheimer disease)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om demens (alzheimer disease). 1 saker, 2 relaterte legemidler."
+description: "Helsenyheter om demens (alzheimer disease). 1 saker, 3 relaterte legemidler."
 permalink: /news/alzheimer-disease/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-22
 ---
 
 # Nyheter om demens (alzheimer disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-04
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om demens (alzheimer disease)?">
-<strong>demens (alzheimer disease)</strong> har for tiden <strong>1 nyhetssaker</strong> og 2 relaterte legemidler.
+<strong>demens (alzheimer disease)</strong> har for tiden <strong>1 nyhetssaker</strong> og 3 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">

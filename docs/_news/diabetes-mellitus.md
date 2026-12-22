@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om diabetes (diabetes mellitus)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om diabetes (diabetes mellitus). 6 saker, 14 relaterte legemidler."
+description: "Helsenyheter om diabetes (diabetes mellitus). 6 saker, 15 relaterte legemidler."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-22
 ---
 
 # Nyheter om diabetes (diabetes mellitus)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> har for tiden <strong>6 nyhetssaker</strong> og 14 relaterte legemidler.
+<strong>diabetes (diabetes mellitus)</strong> har for tiden <strong>6 nyhetssaker</strong> og 15 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">

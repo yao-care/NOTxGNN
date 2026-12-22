@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om høyt blodtrykk (hypertension)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om høyt blodtrykk (hypertension). 1 saker, 14 relaterte legemidler."
+description: "Helsenyheter om høyt blodtrykk (hypertension). 1 saker, 16 relaterte legemidler."
 permalink: /news/hypertension/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-22
 ---
 
 # Nyheter om høyt blodtrykk (hypertension)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om høyt blodtrykk (hypertension)?">
-<strong>høyt blodtrykk (hypertension)</strong> har for tiden <strong>1 nyhetssaker</strong> og 14 relaterte legemidler.
+<strong>høyt blodtrykk (hypertension)</strong> har for tiden <strong>1 nyhetssaker</strong> og 16 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">

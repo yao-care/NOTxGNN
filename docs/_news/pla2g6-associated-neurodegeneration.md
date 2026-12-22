@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om PLAN (pla2g6-associated neurodegeneration)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om PLAN (pla2g6-associated neurodegeneration). 39 saker, 4 relaterte legemidler."
+description: "Helsenyheter om PLAN (pla2g6-associated neurodegeneration). 39 saker, 5 relaterte legemidler."
 permalink: /news/pla2g6-associated-neurodegeneration/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # Nyheter om PLAN (pla2g6-associated neurodegeneration)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om PLAN (pla2g6-associated neurodegeneration)?">
-<strong>PLAN (pla2g6-associated neurodegeneration)</strong> har for tiden <strong>39 nyhetssaker</strong> og 4 relaterte legemidler.
+<strong>PLAN (pla2g6-associated neurodegeneration)</strong> har for tiden <strong>39 nyhetssaker</strong> og 5 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">

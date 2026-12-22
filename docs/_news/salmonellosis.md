@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om salmonella (salmonellosis)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om salmonella (salmonellosis). 8 saker, 3 relaterte legemidler."
+description: "Helsenyheter om salmonella (salmonellosis). 8 saker, 6 relaterte legemidler."
 permalink: /news/salmonellosis/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-22
 ---
 
 # Nyheter om salmonella (salmonellosis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om salmonella (salmonellosis)?">
-<strong>salmonella (salmonellosis)</strong> har for tiden <strong>8 nyhetssaker</strong> og 3 relaterte legemidler.
+<strong>salmonella (salmonellosis)</strong> har for tiden <strong>8 nyhetssaker</strong> og 6 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">

@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-22T03:51:42.488885+00:00",
-  "count": 219,
+  "generated": "2026-12-22T11:25:03.337238+00:00",
+  "count": 210,
   "news": [
     {
       "id": "f178772df2c4",
@@ -392,31 +392,6 @@
       ]
     },
     {
-      "id": "89edbc0bdfe9",
-      "title": "Meningokokksykdom er farlig fordi symptomene, som feber og hodepine, lett overses.",
-      "published": "2026-12-19T05:03:52+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTWNJcTIwTldId1JhQllkWVJjdGRQYmQwSTNFVnAxVWh1VFpiSFc0cXU3X3BSNk9NZWpqY3JfbHQybGNPakFnS19SdTY3ZEgwckxOcVhpTmR1WVY3SmFjQnFHUWRWWG1UOWRaQTQwNGJhNFhUQVoyVjJWYkRUemlQdF9TMnE4bERnQzNtMW00c09hOXRJNDVHVw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "meningococcemia",
-          "keyword": "meningokokksykdom",
-          "related_drugs": [
-            {
-              "slug": "amikacin",
-              "name": "Amikacin",
-              "url": "/drugs/amikacin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "f958d6924a48",
       "title": "Proaktiv forebygging og kontroll av risikoen for spredning av meningokokksykdom.",
       "published": "2026-12-18T10:05:08+00:00",
@@ -427,18 +402,6 @@
         }
       ],
       "keywords": [
-        {
-          "type": "indication",
-          "name": "meningococcemia",
-          "keyword": "meningokokksykdom",
-          "related_drugs": [
-            {
-              "slug": "amikacin",
-              "name": "Amikacin",
-              "url": "/drugs/amikacin/"
-            }
-          ]
-        },
         {
           "type": "indication",
           "name": "metastatic neoplasm",
@@ -533,31 +496,6 @@
               "slug": "ziconotide",
               "name": "Ziconotide",
               "url": "/drugs/ziconotide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "48c0c7e675ff",
-      "title": "Meningokokksykdom: Tidlig risikogjenkjenning og proaktiv forebygging.",
-      "published": "2026-12-15T13:03:10+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOY3B6N1Rfa0ZxUVdEUDMxZkR3VUJaejdKUnVjYzZtUDN6REtpOHFJUVUwTHpzMzZhdF9IcnV4bXVvbm9rTWFqMmUzQnVaaXlHTk1ycEozemlYa2lTLVYwRmRxOG4xQ1k5NjAwQTd3ZlRveGc5eHdfa3J2UjBTX1Q3LUVsa1MwSEpKTVpieXVPVQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "meningococcemia",
-          "keyword": "meningokokksykdom",
-          "related_drugs": [
-            {
-              "slug": "amikacin",
-              "name": "Amikacin",
-              "url": "/drugs/amikacin/"
             }
           ]
         }
@@ -2982,81 +2920,6 @@
       ]
     },
     {
-      "id": "82b985eb5a8c",
-      "title": "Beskytt barn proaktivt mot risikoen for meningokokksykdom.",
-      "published": "2026-12-15T22:22:32+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWnlqRGF1dTFMd2FJWVNBYUNid2xvRGppSHoyYVF2R3lyN01xVXVrNDM5M2pqYkl1VkZpZlpZeHktTkVNTjRFRmNsRjQwOGhGbGxPd0lPOFZwMWhOaUJua3ZNcWpFcXBveVRoTzVrd0RtVWI5MzJoTzVuQV9oVUo4MDVVNE5aZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "meningococcemia",
-          "keyword": "meningokokksykdom",
-          "related_drugs": [
-            {
-              "slug": "amikacin",
-              "name": "Amikacin",
-              "url": "/drugs/amikacin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "0358a6023433",
-      "title": "Hvorfor advarer eksperter om at «selv ett tilfelle av meningokokksykdom er for mye»?",
-      "published": "2026-12-15T06:25:30+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeW1iVUo1SkdnNG5IU1FxLXhxM2xOa1liV1lEN3ZyRWZWX0ltLXZlOXVnNERWTUlxSUpJZTYwMzdGdE5EbFFKcDNDNVlwQkN6QXZ4Vm1vRHpPVUIzZTJpcFhjVGFlYjd6UGppc0hHeUN3SmNmUUpvdFluYWZQY2JOS1RwR3hKQ3JBLXE5M2RwSkxra2RiazdZUmtB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "meningococcemia",
-          "keyword": "meningokokksykdom",
-          "related_drugs": [
-            {
-              "slug": "amikacin",
-              "name": "Amikacin",
-              "url": "/drugs/amikacin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2c0e71018cf4",
-      "title": "Meningokokksykdom: Ikke undervurder risikoen for å få denne sykdommen i alle aldre.",
-      "published": "2026-12-15T06:16:08+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWGZId1A2ektpdGNQTndkOGswQnBVRFk3dlQ4Z2J6dGRfSk04Si1nWVRZaTEyMGFmd1dMcDVXZjN4VlRGZ2wwcl8yQTN1dWM3SHdKaWhSOEhlbDR6R1pnS29pSjFaeGZJNEtrNWI3bXJ6Qk5obC0taTVXX0c3SWdOdFVPR1V3N21JTzVnV1JfcUl3X1k?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "meningococcemia",
-          "keyword": "meningokokksykdom",
-          "related_drugs": [
-            {
-              "slug": "amikacin",
-              "name": "Amikacin",
-              "url": "/drugs/amikacin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "531dd4a01c7e",
       "title": "Forskning: Nytt AI-verktøy hjelper med å oppdage nyrekreft gjennom CT-skanning.",
       "published": "2026-12-14T16:23:40+00:00",
@@ -5259,31 +5122,6 @@
       ]
     },
     {
-      "id": "bdcfcd7ea2d8",
-      "title": "Lam Dong: Personer som har hatt nærkontakt med et tilfelle av meningokokksykdom har normal helse.",
-      "published": "2026-12-11T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeXd6WllJd09ONkl5eUZ4M0VRUFBKZC1RN0UzUkF5U2M2ZnU5Z2ZqSTA1Wm1STkNzdzlGOWh4d1l2MFZDOUNBN1NTQ0V6NFR5ZnVtUTNpcThsV1BoWEZSVDJ0Q1ktb25rci1MZWE4N1V4bHNyUkdwdUZMNk5QOEVWX3JBdWp4OUZraDc5NlQ1b3hjOTJQUWhOcDlSdVRrNC0xU3VXUm13c2ZqNnkyWHc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "meningococcemia",
-          "keyword": "meningokokksykdom",
-          "related_drugs": [
-            {
-              "slug": "amikacin",
-              "name": "Amikacin",
-              "url": "/drugs/amikacin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "f488fd5a4a6a",
       "title": "Implementering av forebygging og behandling ved «samfunnets kontaktpunkter» bidrar til å redusere dødeligheten av astma.",
       "published": "2026-12-08T08:00:00+00:00",
@@ -5303,56 +5141,6 @@
       ]
     },
     {
-      "id": "ab8ef6f92b3c",
-      "title": "Lam Dong-provinsen iverksetter raskt tiltak for å forebygge og kontrollere meningokokksykdom.",
-      "published": "2026-12-11T17:05:59+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbDI2SEhvSlY4STgyWkxiVTF3Z2lCX2xMa1pHa0ZWOXZ2NEZwdU10Wm1KV3c1V2JRVjkwbDkwT1E4S3k0SFRZZExJc3ZOeldfZnhKbXRiMjJrdlF6TWpBb3ZTTHR0Tzk1R0xtbm1ZaUk3bGdmRmUwOEJiZTFZOVV3cFhReEJtblhib19jel9aQ2oza1g2QnR5WDBpUQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "meningococcemia",
-          "keyword": "meningokokksykdom",
-          "related_drugs": [
-            {
-              "slug": "amikacin",
-              "name": "Amikacin",
-              "url": "/drugs/amikacin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "bc5812a70d54",
-      "title": "Med over 300 personer som trenger profylaktisk antibiotika for å forhindre meningokokksykdom, hva anbefaler ekspertene?",
-      "published": "2026-12-09T22:02:55+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbmxUUGlKb1I4NFN3eFpINW81T1lnOVNCdUpaZnNzWFo5UzlMaDBscHRrNGFoR2VjYlZ4NFQ0dUtjUEVpUHZuRUpGc2RVUFJieGcyQ3E3Y0FEWVJEVVRWbHpsdXh3RU1KYm1QS3ZjSWlWRDdIUlBRejJjNG9ZU1hkdVRJd2hjNHVQY05tdExpTUFNZ1VYazNKTXF3Q2Y4a2szdmV4czBmR2lUTi1obDBv?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "meningococcemia",
-          "keyword": "meningokokksykdom",
-          "related_drugs": [
-            {
-              "slug": "amikacin",
-              "name": "Amikacin",
-              "url": "/drugs/amikacin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "d0363b6cf7a1",
       "title": "Proaktivt forhindre spredning av meningokokksykdom.",
       "published": "2026-12-09T02:58:26+00:00",
@@ -5363,18 +5151,6 @@
         }
       ],
       "keywords": [
-        {
-          "type": "indication",
-          "name": "meningococcemia",
-          "keyword": "meningokokksykdom",
-          "related_drugs": [
-            {
-              "slug": "amikacin",
-              "name": "Amikacin",
-              "url": "/drugs/amikacin/"
-            }
-          ]
-        },
         {
           "type": "indication",
           "name": "metastatic neoplasm",
@@ -8495,31 +8271,6 @@
               "slug": "epinephrine",
               "name": "Epinephrine",
               "url": "/drugs/epinephrine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "482de9dfe87f",
-      "title": "Én student fikk meningokokksykdom, og over 300 andre fikk profylaktisk antibiotika.",
-      "published": "2026-12-04T17:45:13+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRzJqUDdXZmFyN3Rkcmo5Z1Q3bkRtbFdUQW9iWjhRZjVmQmRlNl9QMlU2U3ZYWUZ4WEtmbi1CQWQ4Nm9LOWxXVXFEbnBZbE1nYm9jUHJEdEx4SzNabTcxcXhZQ241cFQ3VHExZ1ZUeVJudTFXZG5Mcy05bFZkUFdROHNseTFjUVR5ekVfZXkwcll1b1NObUdCZlk0OUpBZw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "meningococcemia",
-          "keyword": "meningokokksykdom",
-          "related_drugs": [
-            {
-              "slug": "amikacin",
-              "name": "Amikacin",
-              "url": "/drugs/amikacin/"
             }
           ]
         }

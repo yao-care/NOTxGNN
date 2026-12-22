@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om ADHD (attention deficit-hyperactivity disorder)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om ADHD (attention deficit-hyperactivity disorder). 19 saker, 5 relaterte legemidler."
+description: "Helsenyheter om ADHD (attention deficit-hyperactivity disorder). 19 saker, 7 relaterte legemidler."
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-22
 ---
 
 # Nyheter om ADHD (attention deficit-hyperactivity disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om ADHD (attention deficit-hyperactivity disorder)?">
-<strong>ADHD (attention deficit-hyperactivity disorder)</strong> har for tiden <strong>19 nyhetssaker</strong> og 5 relaterte legemidler.
+<strong>ADHD (attention deficit-hyperactivity disorder)</strong> har for tiden <strong>19 nyhetssaker</strong> og 7 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">

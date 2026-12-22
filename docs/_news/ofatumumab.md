@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Ofatumumab. 4 predikerte indikasjoner."
 permalink: /news/ofatumumab/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Nyheter om Ofatumumab
@@ -110,7 +110,7 @@ Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxPc01QeGd
 
 ### [Proaktiv forebygging og kontroll av risikoen for spredning av meningokokksykdom.](https://news.google.com/rss/articles/CBMikAFBVV95cUxOODV5WXEwMTVnRjByc2I2ZFNxV0V2Z2k0U1VEUlFBbXpUck1mUGdEcDA3enJfeF9MTTM5aVFsSWFOZmp3VW5hekpSWUYtcW1tWlg3ZHU3REVsQXJLTFJNbmFHSmJXWVJCRnFUV05lUUpUaE9FUnVJYy1saUhEOVZmZWQzZEJ0UFdPWC12bnBXSl8?oc=5)
 
-2026-12-18 <span class="news-indication-tag">meningokokksykdom</span> <span class="news-indication-tag">spredning</span>
+2026-12-18 <span class="news-indication-tag">spredning</span>
 
 <span class="news-basis">Sammenheng: “spredning” → predikert indikasjon «metastatic neoplasm» (L5)</span>
 
@@ -220,7 +220,7 @@ Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd2JITXB
 
 ### [Proaktivt forhindre spredning av meningokokksykdom.](https://news.google.com/rss/articles/CBMihgFBVV95cUxOWEFNQkVFc25jWjFCdllUZDJxLUx5V2w3Nm5wa0t6Mms3WnZFaHJORV8xalRsUHlXNWtoRzFtQzBHdHpGODRzMFJ6ZXI0SkNWRFgtOEpJUXdUTklKdTc1V1dUWkVxaE5kb3FDbmNTNFRLY2xYWUJBckd1Znp1bEgtVTlvMWRjZw?oc=5)
 
-2026-12-09 <span class="news-indication-tag">meningokokksykdom</span> <span class="news-indication-tag">spredning</span>
+2026-12-09 <span class="news-indication-tag">spredning</span>
 
 <span class="news-basis">Sammenheng: “spredning” → predikert indikasjon «metastatic neoplasm» (L5)</span>
 

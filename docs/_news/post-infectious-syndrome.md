@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om postinfeksiøs utmattelse (post-infectious syndrome)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om postinfeksiøs utmattelse (post-infectious syndrome). 1 saker, 2 relaterte legemidler."
+description: "Helsenyheter om postinfeksiøs utmattelse (post-infectious syndrome). 1 saker, 3 relaterte legemidler."
 permalink: /news/post-infectious-syndrome/
-last_modified_at: 2026-12-16
+last_modified_at: 2026-12-22
 ---
 
 # Nyheter om postinfeksiøs utmattelse (post-infectious syndrome)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-16
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om postinfeksiøs utmattelse (post-infectious syndrome)?">
-<strong>postinfeksiøs utmattelse (post-infectious syndrome)</strong> har for tiden <strong>1 nyhetssaker</strong> og 2 relaterte legemidler.
+<strong>postinfeksiøs utmattelse (post-infectious syndrome)</strong> har for tiden <strong>1 nyhetssaker</strong> og 3 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">

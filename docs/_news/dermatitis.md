@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om Dermatitt (dermatitis)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om Dermatitt (dermatitis). 2 saker, 6 relaterte legemidler."
+description: "Helsenyheter om Dermatitt (dermatitis). 2 saker, 7 relaterte legemidler."
 permalink: /news/dermatitis/
-last_modified_at: 2026-12-11
+last_modified_at: 2026-12-22
 ---
 
 # Nyheter om Dermatitt (dermatitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-11
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Dermatitt (dermatitis)?">
-<strong>Dermatitt (dermatitis)</strong> har for tiden <strong>2 nyhetssaker</strong> og 6 relaterte legemidler.
+<strong>Dermatitt (dermatitis)</strong> har for tiden <strong>2 nyhetssaker</strong> og 7 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">

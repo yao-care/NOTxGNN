@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om småcellet lungekreft (small cell lung carcinoma)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om småcellet lungekreft (small cell lung carcinoma). 1 saker, 11 relaterte legemidler."
+description: "Helsenyheter om småcellet lungekreft (small cell lung carcinoma). 1 saker, 12 relaterte legemidler."
 permalink: /news/small-cell-lung-carcinoma/
-last_modified_at: 2026-12-09
+last_modified_at: 2026-12-22
 ---
 
 # Nyheter om småcellet lungekreft (small cell lung carcinoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-09
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om småcellet lungekreft (small cell lung carcinoma)?">
-<strong>småcellet lungekreft (small cell lung carcinoma)</strong> har for tiden <strong>1 nyhetssaker</strong> og 11 relaterte legemidler.
+<strong>småcellet lungekreft (small cell lung carcinoma)</strong> har for tiden <strong>1 nyhetssaker</strong> og 12 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">

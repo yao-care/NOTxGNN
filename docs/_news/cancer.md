@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om kreft (cancer)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om kreft (cancer). 30 saker, 20 relaterte legemidler."
+description: "Helsenyheter om kreft (cancer). 30 saker, 22 relaterte legemidler."
 permalink: /news/cancer/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-22
 ---
 
 # Nyheter om kreft (cancer)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om kreft (cancer)?">
-<strong>kreft (cancer)</strong> har for tiden <strong>30 nyhetssaker</strong> og 20 relaterte legemidler.
+<strong>kreft (cancer)</strong> har for tiden <strong>30 nyhetssaker</strong> og 22 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">
