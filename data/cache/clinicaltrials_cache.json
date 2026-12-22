@@ -1,5 +1,5 @@
 {
-  "last_check": "2026-12-22T05:01:56.598449",
+  "last_check": "2026-12-22T18:38:09.991931",
   "seen_trials": {
     "Abatacept": [
       "NCT07388563",
@@ -5091,6 +5091,12 @@
     ],
     "Nepafenac": [
       "NCT07962981"
+    ],
+    "Daunorubicin Hydrochloride": [
+      "NCT06172296"
+    ],
+    "Solriamfetol Hydrochloride": [
+      "NCT06568367"
     ]
   }
 }
