@@ -3,6 +3,7 @@ layout: default
 title: Anagrelide
 parent: Moderat evidens (L3-L4)
 nav_order: 32
+drugbank_id: DB00261
 evidence_level: L4
 indication_count: 2
 last_modified_at: 2026-12-01

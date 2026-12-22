@@ -3,6 +3,7 @@ layout: default
 title: Eribulin
 parent: Kun modellprediksjon (L5)
 nav_order: 160
+drugbank_id: DB08871
 evidence_level: L5
 indication_count: 9
 monitor_inn: "ERIBULIN"

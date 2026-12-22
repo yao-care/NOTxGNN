@@ -3,6 +3,7 @@ layout: default
 title: Imipenem
 parent: Kun modellprediksjon (L5)
 nav_order: 211
+drugbank_id: DB01598
 evidence_level: L5
 indication_count: 9
 monitor_inn: "Imipenem"

@@ -3,6 +3,7 @@ layout: default
 title: Methylphenidate
 parent: Kun modellprediksjon (L5)
 nav_order: 269
+drugbank_id: DB00422
 evidence_level: L5
 indication_count: 4
 last_modified_at: 2026-12-01

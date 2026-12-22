@@ -3,6 +3,7 @@ layout: default
 title: Daunorubicin
 parent: Moderat evidens (L3-L4)
 nav_order: 116
+drugbank_id: DB00694
 evidence_level: L3
 indication_count: 10
 last_modified_at: 2026-11-24

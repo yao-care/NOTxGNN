@@ -3,6 +3,7 @@ layout: default
 title: Ruxolitinib
 parent: Kun modellprediksjon (L5)
 nav_order: 372
+drugbank_id: DB08877
 evidence_level: L5
 indication_count: 10
 last_modified_at: 2026-11-24

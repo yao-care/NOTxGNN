@@ -3,6 +3,7 @@ layout: default
 title: Asenapine
 parent: Kun modellprediksjon (L5)
 nav_order: 39
+drugbank_id: DB06216
 evidence_level: L5
 indication_count: 9
 last_modified_at: 2026-12-01

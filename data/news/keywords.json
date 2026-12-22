@@ -1,6 +1,6 @@
 {
   "generated": "2026-03-29",
-  "drug_count": 520,
+  "drug_count": 459,
   "drugs": [
     {
       "slug": "abacavir",
@@ -113,17 +113,6 @@
       "url": "/drugs/alectinib/"
     },
     {
-      "slug": "alectinib-hydrochloride",
-      "name": "Alectinib Hydrochloride",
-      "keywords": {
-        "en": [
-          "alectinib hydrochloride"
-        ],
-        "no": []
-      },
-      "url": "/drugs/alectinib-hydrochloride/"
-    },
-    {
       "slug": "alglucosidase-alfa",
       "name": "Alglucosidase Alfa",
       "keywords": {
@@ -190,17 +179,6 @@
       "url": "/drugs/amifampridine/"
     },
     {
-      "slug": "amifampridine-phosphate",
-      "name": "Amifampridine Phosphate",
-      "keywords": {
-        "en": [
-          "amifampridine phosphate"
-        ],
-        "no": []
-      },
-      "url": "/drugs/amifampridine-phosphate/"
-    },
-    {
       "slug": "amikacin",
       "name": "Amikacin",
       "keywords": {
@@ -210,17 +188,6 @@
         "no": []
       },
       "url": "/drugs/amikacin/"
-    },
-    {
-      "slug": "amikacin-sulfate",
-      "name": "Amikacin Sulfate",
-      "keywords": {
-        "en": [
-          "amikacin sulfate"
-        ],
-        "no": []
-      },
-      "url": "/drugs/amikacin-sulfate/"
     },
     {
       "slug": "amlodipine",
@@ -234,17 +201,6 @@
       "url": "/drugs/amlodipine/"
     },
     {
-      "slug": "amlodipine-besilate",
-      "name": "Amlodipine Besilate",
-      "keywords": {
-        "en": [
-          "amlodipine besilate"
-        ],
-        "no": []
-      },
-      "url": "/drugs/amlodipine-besilate/"
-    },
-    {
       "slug": "anagrelide",
       "name": "Anagrelide",
       "keywords": {
@@ -254,17 +210,6 @@
         "no": []
       },
       "url": "/drugs/anagrelide/"
-    },
-    {
-      "slug": "anagrelide-hydrochloride",
-      "name": "Anagrelide Hydrochloride",
-      "keywords": {
-        "en": [
-          "anagrelide hydrochloride"
-        ],
-        "no": []
-      },
-      "url": "/drugs/anagrelide-hydrochloride/"
     },
     {
       "slug": "anakinra",
@@ -342,17 +287,6 @@
         "no": []
       },
       "url": "/drugs/asenapine/"
-    },
-    {
-      "slug": "asenapine-maleate",
-      "name": "Asenapine Maleate",
-      "keywords": {
-        "en": [
-          "asenapine maleate"
-        ],
-        "no": []
-      },
-      "url": "/drugs/asenapine-maleate/"
     },
     {
       "slug": "asfotase-alfa",
@@ -443,17 +377,6 @@
       "url": "/drugs/avatrombopag/"
     },
     {
-      "slug": "avatrombopag-maleate",
-      "name": "Avatrombopag Maleate",
-      "keywords": {
-        "en": [
-          "avatrombopag maleate"
-        ],
-        "no": []
-      },
-      "url": "/drugs/avatrombopag-maleate/"
-    },
-    {
       "slug": "avelumab",
       "name": "Avelumab",
       "keywords": {
@@ -474,17 +397,6 @@
         "no": []
       },
       "url": "/drugs/avibactam/"
-    },
-    {
-      "slug": "avibactam-sodium",
-      "name": "Avibactam Sodium",
-      "keywords": {
-        "en": [
-          "avibactam sodium"
-        ],
-        "no": []
-      },
-      "url": "/drugs/avibactam-sodium/"
     },
     {
       "slug": "axitinib",
@@ -540,17 +452,6 @@
         "no": []
       },
       "url": "/drugs/bedaquiline/"
-    },
-    {
-      "slug": "bedaquiline-fumarate",
-      "name": "Bedaquiline Fumarate",
-      "keywords": {
-        "en": [
-          "bedaquiline fumarate"
-        ],
-        "no": []
-      },
-      "url": "/drugs/bedaquiline-fumarate/"
     },
     {
       "slug": "belimumab",
@@ -751,17 +652,6 @@
       "url": "/drugs/buprenorphine/"
     },
     {
-      "slug": "buprenorphine-hydrochloride",
-      "name": "Buprenorphine Hydrochloride",
-      "keywords": {
-        "en": [
-          "buprenorphine hydrochloride"
-        ],
-        "no": []
-      },
-      "url": "/drugs/buprenorphine-hydrochloride/"
-    },
-    {
       "slug": "bupropion",
       "name": "Bupropion",
       "keywords": {
@@ -771,17 +661,6 @@
         "no": []
       },
       "url": "/drugs/bupropion/"
-    },
-    {
-      "slug": "bupropion-hydrochloride",
-      "name": "Bupropion Hydrochloride",
-      "keywords": {
-        "en": [
-          "bupropion hydrochloride"
-        ],
-        "no": []
-      },
-      "url": "/drugs/bupropion-hydrochloride/"
     },
     {
       "slug": "busulfan",
@@ -837,17 +716,6 @@
         "no": []
       },
       "url": "/drugs/caffeine/"
-    },
-    {
-      "slug": "caffeine-citrate",
-      "name": "Caffeine Citrate",
-      "keywords": {
-        "en": [
-          "caffeine citrate"
-        ],
-        "no": []
-      },
-      "url": "/drugs/caffeine-citrate/"
     },
     {
       "slug": "canakinumab",
@@ -936,17 +804,6 @@
         "no": []
       },
       "url": "/drugs/ceftolozane/"
-    },
-    {
-      "slug": "ceftolozane-sulfate",
-      "name": "Ceftolozane Sulfate",
-      "keywords": {
-        "en": [
-          "ceftolozane sulfate"
-        ],
-        "no": []
-      },
-      "url": "/drugs/ceftolozane-sulfate/"
     },
     {
       "slug": "cemiplimab",
@@ -1070,17 +927,6 @@
       "url": "/drugs/cilastatin/"
     },
     {
-      "slug": "cilastatin-sodium",
-      "name": "Cilastatin Sodium",
-      "keywords": {
-        "en": [
-          "cilastatin sodium"
-        ],
-        "no": []
-      },
-      "url": "/drugs/cilastatin-sodium/"
-    },
-    {
       "slug": "cladribine",
       "name": "Cladribine",
       "keywords": {
@@ -1112,17 +958,6 @@
         "no": []
       },
       "url": "/drugs/clopidogrel/"
-    },
-    {
-      "slug": "clopidogrel-hydrochloride",
-      "name": "Clopidogrel Hydrochloride",
-      "keywords": {
-        "en": [
-          "clopidogrel hydrochloride"
-        ],
-        "no": []
-      },
-      "url": "/drugs/clopidogrel-hydrochloride/"
     },
     {
       "slug": "cobicistat",
@@ -1224,17 +1059,6 @@
       "url": "/drugs/dalbavancin/"
     },
     {
-      "slug": "dalbavancin-hydrochloride",
-      "name": "Dalbavancin Hydrochloride",
-      "keywords": {
-        "en": [
-          "dalbavancin hydrochloride"
-        ],
-        "no": []
-      },
-      "url": "/drugs/dalbavancin-hydrochloride/"
-    },
-    {
       "slug": "dantrolene",
       "name": "Dantrolene",
       "keywords": {
@@ -1290,17 +1114,6 @@
       "url": "/drugs/dasatinib/"
     },
     {
-      "slug": "dasatinib-monohydrate",
-      "name": "Dasatinib Monohydrate",
-      "keywords": {
-        "en": [
-          "dasatinib monohydrate"
-        ],
-        "no": []
-      },
-      "url": "/drugs/dasatinib-monohydrate/"
-    },
-    {
       "slug": "daunorubicin",
       "name": "Daunorubicin",
       "keywords": {
@@ -1310,17 +1123,6 @@
         "no": []
       },
       "url": "/drugs/daunorubicin/"
-    },
-    {
-      "slug": "daunorubicin-hydrochloride",
-      "name": "Daunorubicin Hydrochloride",
-      "keywords": {
-        "en": [
-          "daunorubicin hydrochloride"
-        ],
-        "no": []
-      },
-      "url": "/drugs/daunorubicin-hydrochloride/"
     },
     {
       "slug": "decitabine",
@@ -1499,17 +1301,6 @@
       "url": "/drugs/dolutegravir/"
     },
     {
-      "slug": "dolutegravir-sodium",
-      "name": "Dolutegravir Sodium",
-      "keywords": {
-        "en": [
-          "dolutegravir sodium"
-        ],
-        "no": []
-      },
-      "url": "/drugs/dolutegravir-sodium/"
-    },
-    {
       "slug": "doravirine",
       "name": "Doravirine",
       "keywords": {
@@ -1532,17 +1323,6 @@
       "url": "/drugs/doxorubicin/"
     },
     {
-      "slug": "doxorubicin-hydrochloride",
-      "name": "Doxorubicin Hydrochloride",
-      "keywords": {
-        "en": [
-          "doxorubicin hydrochloride"
-        ],
-        "no": []
-      },
-      "url": "/drugs/doxorubicin-hydrochloride/"
-    },
-    {
       "slug": "dronedarone",
       "name": "Dronedarone",
       "keywords": {
@@ -1563,17 +1343,6 @@
         "no": []
       },
       "url": "/drugs/duloxetine/"
-    },
-    {
-      "slug": "duloxetine-hydrochloride",
-      "name": "Duloxetine Hydrochloride",
-      "keywords": {
-        "en": [
-          "duloxetine hydrochloride"
-        ],
-        "no": []
-      },
-      "url": "/drugs/duloxetine-hydrochloride/"
     },
     {
       "slug": "dupilumab",
@@ -1763,17 +1532,6 @@
       "url": "/drugs/enoxaparin/"
     },
     {
-      "slug": "enoxaparin-sodium",
-      "name": "Enoxaparin Sodium",
-      "keywords": {
-        "en": [
-          "enoxaparin sodium"
-        ],
-        "no": []
-      },
-      "url": "/drugs/enoxaparin-sodium/"
-    },
-    {
       "slug": "entacapone",
       "name": "Entacapone",
       "keywords": {
@@ -1794,17 +1552,6 @@
         "no": []
       },
       "url": "/drugs/entecavir/"
-    },
-    {
-      "slug": "entecavir-monohydrate",
-      "name": "Entecavir Monohydrate",
-      "keywords": {
-        "en": [
-          "entecavir monohydrate"
-        ],
-        "no": []
-      },
-      "url": "/drugs/entecavir-monohydrate/"
     },
     {
       "slug": "enzalutamide",
@@ -1884,17 +1631,6 @@
       "url": "/drugs/eribulin/"
     },
     {
-      "slug": "eribulin-mesylate",
-      "name": "Eribulin Mesylate",
-      "keywords": {
-        "en": [
-          "eribulin mesylate"
-        ],
-        "no": []
-      },
-      "url": "/drugs/eribulin-mesylate/"
-    },
-    {
       "slug": "ertapenem",
       "name": "Ertapenem",
       "keywords": {
@@ -1906,17 +1642,6 @@
       "url": "/drugs/ertapenem/"
     },
     {
-      "slug": "ertapenem-sodium",
-      "name": "Ertapenem Sodium",
-      "keywords": {
-        "en": [
-          "ertapenem sodium"
-        ],
-        "no": []
-      },
-      "url": "/drugs/ertapenem-sodium/"
-    },
-    {
       "slug": "esketamine",
       "name": "Esketamine",
       "keywords": {
@@ -1926,17 +1651,6 @@
         "no": []
       },
       "url": "/drugs/esketamine/"
-    },
-    {
-      "slug": "esketamine-hydrochloride",
-      "name": "Esketamine Hydrochloride",
-      "keywords": {
-        "en": [
-          "esketamine hydrochloride"
-        ],
-        "no": []
-      },
-      "url": "/drugs/esketamine-hydrochloride/"
     },
     {
       "slug": "esomeprazole",
@@ -1970,17 +1684,6 @@
         "no": []
       },
       "url": "/drugs/etelcalcetide/"
-    },
-    {
-      "slug": "etelcalcetide-hydrochloride",
-      "name": "Etelcalcetide Hydrochloride",
-      "keywords": {
-        "en": [
-          "etelcalcetide hydrochloride"
-        ],
-        "no": []
-      },
-      "url": "/drugs/etelcalcetide-hydrochloride/"
     },
     {
       "slug": "ethinylestradiol",
@@ -2058,17 +1761,6 @@
         "no": []
       },
       "url": "/drugs/fenfluramine/"
-    },
-    {
-      "slug": "fenfluramine-hydrochloride",
-      "name": "Fenfluramine Hydrochloride",
-      "keywords": {
-        "en": [
-          "fenfluramine hydrochloride"
-        ],
-        "no": []
-      },
-      "url": "/drugs/fenfluramine-hydrochloride/"
     },
     {
       "slug": "fenofibrate",
@@ -2247,17 +1939,6 @@
       "url": "/drugs/gilteritinib/"
     },
     {
-      "slug": "gilteritinib-fumarate",
-      "name": "Gilteritinib Fumarate",
-      "keywords": {
-        "en": [
-          "gilteritinib fumarate"
-        ],
-        "no": []
-      },
-      "url": "/drugs/gilteritinib-fumarate/"
-    },
-    {
       "slug": "gimeracil",
       "name": "Gimeracil",
       "keywords": {
@@ -2390,17 +2071,6 @@
       "url": "/drugs/guanfacine/"
     },
     {
-      "slug": "guanfacine-hydrochloride",
-      "name": "Guanfacine Hydrochloride",
-      "keywords": {
-        "en": [
-          "guanfacine hydrochloride"
-        ],
-        "no": []
-      },
-      "url": "/drugs/guanfacine-hydrochloride/"
-    },
-    {
       "slug": "histidine",
       "name": "Histidine",
       "keywords": {
@@ -2454,17 +2124,6 @@
         "no": []
       },
       "url": "/drugs/icatibant/"
-    },
-    {
-      "slug": "icatibant-acetate",
-      "name": "Icatibant Acetate",
-      "keywords": {
-        "en": [
-          "icatibant acetate"
-        ],
-        "no": []
-      },
-      "url": "/drugs/icatibant-acetate/"
     },
     {
       "slug": "icosapent-ethyl",
@@ -2542,17 +2201,6 @@
         "no": []
       },
       "url": "/drugs/imipenem/"
-    },
-    {
-      "slug": "imipenem-monohydrate",
-      "name": "Imipenem Monohydrate",
-      "keywords": {
-        "en": [
-          "imipenem monohydrate"
-        ],
-        "no": []
-      },
-      "url": "/drugs/imipenem-monohydrate/"
     },
     {
       "slug": "imiquimod",
@@ -2709,17 +2357,6 @@
       "url": "/drugs/irbesartan/"
     },
     {
-      "slug": "irbesartan-hydrochloride",
-      "name": "Irbesartan Hydrochloride",
-      "keywords": {
-        "en": [
-          "irbesartan hydrochloride"
-        ],
-        "no": []
-      },
-      "url": "/drugs/irbesartan-hydrochloride/"
-    },
-    {
       "slug": "ivabradine",
       "name": "Ivabradine",
       "keywords": {
@@ -2863,17 +2500,6 @@
       "url": "/drugs/lasmiditan/"
     },
     {
-      "slug": "lasmiditan-succinate",
-      "name": "Lasmiditan Succinate",
-      "keywords": {
-        "en": [
-          "lasmiditan succinate"
-        ],
-        "no": []
-      },
-      "url": "/drugs/lasmiditan-succinate/"
-    },
-    {
       "slug": "latanoprost",
       "name": "Latanoprost",
       "keywords": {
@@ -2905,17 +2531,6 @@
         "no": []
       },
       "url": "/drugs/lefamulin/"
-    },
-    {
-      "slug": "lefamulin-acetate",
-      "name": "Lefamulin Acetate",
-      "keywords": {
-        "en": [
-          "lefamulin acetate"
-        ],
-        "no": []
-      },
-      "url": "/drugs/lefamulin-acetate/"
     },
     {
       "slug": "leflunomide",
@@ -3171,17 +2786,6 @@
       "url": "/drugs/melphalan/"
     },
     {
-      "slug": "melphalan-hydrochloride",
-      "name": "Melphalan Hydrochloride",
-      "keywords": {
-        "en": [
-          "melphalan hydrochloride"
-        ],
-        "no": []
-      },
-      "url": "/drugs/melphalan-hydrochloride/"
-    },
-    {
       "slug": "memantine",
       "name": "Memantine",
       "keywords": {
@@ -3226,17 +2830,6 @@
       "url": "/drugs/meropenem/"
     },
     {
-      "slug": "meropenem-trihydrate",
-      "name": "Meropenem Trihydrate",
-      "keywords": {
-        "en": [
-          "meropenem trihydrate"
-        ],
-        "no": []
-      },
-      "url": "/drugs/meropenem-trihydrate/"
-    },
-    {
       "slug": "metformin",
       "name": "Metformin",
       "keywords": {
@@ -3246,17 +2839,6 @@
         "no": []
       },
       "url": "/drugs/metformin/"
-    },
-    {
-      "slug": "metformin-hydrochloride",
-      "name": "Metformin Hydrochloride",
-      "keywords": {
-        "en": [
-          "metformin hydrochloride"
-        ],
-        "no": []
-      },
-      "url": "/drugs/metformin-hydrochloride/"
     },
     {
       "slug": "methionine",
@@ -3301,17 +2883,6 @@
         "no": []
       },
       "url": "/drugs/methylphenidate/"
-    },
-    {
-      "slug": "methylphenidate-hydrochloride",
-      "name": "Methylphenidate Hydrochloride",
-      "keywords": {
-        "en": [
-          "methylphenidate hydrochloride"
-        ],
-        "no": []
-      },
-      "url": "/drugs/methylphenidate-hydrochloride/"
     },
     {
       "slug": "metreleptin",
@@ -3556,17 +3127,6 @@
       "url": "/drugs/norethisterone/"
     },
     {
-      "slug": "norethisterone-acetate",
-      "name": "Norethisterone Acetate",
-      "keywords": {
-        "en": [
-          "norethisterone acetate"
-        ],
-        "no": []
-      },
-      "url": "/drugs/norethisterone-acetate/"
-    },
-    {
       "slug": "obinutuzumab",
       "name": "Obinutuzumab",
       "keywords": {
@@ -3598,17 +3158,6 @@
         "no": []
       },
       "url": "/drugs/octreotide/"
-    },
-    {
-      "slug": "octreotide-hydrochloride",
-      "name": "Octreotide Hydrochloride",
-      "keywords": {
-        "en": [
-          "octreotide hydrochloride"
-        ],
-        "no": []
-      },
-      "url": "/drugs/octreotide-hydrochloride/"
     },
     {
       "slug": "ofatumumab",
@@ -3653,17 +3202,6 @@
         "no": []
       },
       "url": "/drugs/olopatadine/"
-    },
-    {
-      "slug": "olopatadine-hydrochloride",
-      "name": "Olopatadine Hydrochloride",
-      "keywords": {
-        "en": [
-          "olopatadine hydrochloride"
-        ],
-        "no": []
-      },
-      "url": "/drugs/olopatadine-hydrochloride/"
     },
     {
       "slug": "omalizumab",
@@ -3730,17 +3268,6 @@
         "no": []
       },
       "url": "/drugs/ozanimod/"
-    },
-    {
-      "slug": "ozanimod-hydrochloride",
-      "name": "Ozanimod Hydrochloride",
-      "keywords": {
-        "en": [
-          "ozanimod hydrochloride"
-        ],
-        "no": []
-      },
-      "url": "/drugs/ozanimod-hydrochloride/"
     },
     {
       "slug": "paclitaxel",
@@ -3963,17 +3490,6 @@
       "url": "/drugs/pentosan-polysulfate/"
     },
     {
-      "slug": "pentosan-polysulfate-sodium",
-      "name": "Pentosan Polysulfate Sodium",
-      "keywords": {
-        "en": [
-          "pentosan polysulfate sodium"
-        ],
-        "no": []
-      },
-      "url": "/drugs/pentosan-polysulfate-sodium/"
-    },
-    {
       "slug": "perampanel",
       "name": "Perampanel",
       "keywords": {
@@ -4038,17 +3554,6 @@
         "no": []
       },
       "url": "/drugs/pioglitazone/"
-    },
-    {
-      "slug": "pioglitazone-hydrochloride",
-      "name": "Pioglitazone Hydrochloride",
-      "keywords": {
-        "en": [
-          "pioglitazone hydrochloride"
-        ],
-        "no": []
-      },
-      "url": "/drugs/pioglitazone-hydrochloride/"
     },
     {
       "slug": "pirfenidone",
@@ -4194,17 +3699,6 @@
       "url": "/drugs/propranolol/"
     },
     {
-      "slug": "propranolol-hydrochloride",
-      "name": "Propranolol Hydrochloride",
-      "keywords": {
-        "en": [
-          "propranolol hydrochloride"
-        ],
-        "no": []
-      },
-      "url": "/drugs/propranolol-hydrochloride/"
-    },
-    {
       "slug": "prucalopride",
       "name": "Prucalopride",
       "keywords": {
@@ -4214,17 +3708,6 @@
         "no": []
       },
       "url": "/drugs/prucalopride/"
-    },
-    {
-      "slug": "prucalopride-succinate",
-      "name": "Prucalopride Succinate",
-      "keywords": {
-        "en": [
-          "prucalopride succinate"
-        ],
-        "no": []
-      },
-      "url": "/drugs/prucalopride-succinate/"
     },
     {
       "slug": "pseudoephedrine",
@@ -4247,17 +3730,6 @@
         "no": []
       },
       "url": "/drugs/raloxifene/"
-    },
-    {
-      "slug": "raloxifene-hydrochloride",
-      "name": "Raloxifene Hydrochloride",
-      "keywords": {
-        "en": [
-          "raloxifene hydrochloride"
-        ],
-        "no": []
-      },
-      "url": "/drugs/raloxifene-hydrochloride/"
     },
     {
       "slug": "raltegravir",
@@ -4315,17 +3787,6 @@
       "url": "/drugs/rasagiline/"
     },
     {
-      "slug": "rasagiline-tartrate",
-      "name": "Rasagiline Tartrate",
-      "keywords": {
-        "en": [
-          "rasagiline tartrate"
-        ],
-        "no": []
-      },
-      "url": "/drugs/rasagiline-tartrate/"
-    },
-    {
       "slug": "rasburicase",
       "name": "Rasburicase",
       "keywords": {
@@ -4379,17 +3840,6 @@
         "no": []
       },
       "url": "/drugs/relebactam/"
-    },
-    {
-      "slug": "relebactam-monohydrate",
-      "name": "Relebactam Monohydrate",
-      "keywords": {
-        "en": [
-          "relebactam monohydrate"
-        ],
-        "no": []
-      },
-      "url": "/drugs/relebactam-monohydrate/"
     },
     {
       "slug": "remdesivir",
@@ -4456,17 +3906,6 @@
         "no": []
       },
       "url": "/drugs/rilpivirine/"
-    },
-    {
-      "slug": "rilpivirine-hydrochloride",
-      "name": "Rilpivirine Hydrochloride",
-      "keywords": {
-        "en": [
-          "rilpivirine hydrochloride"
-        ],
-        "no": []
-      },
-      "url": "/drugs/rilpivirine-hydrochloride/"
     },
     {
       "slug": "riluzole",
@@ -4623,17 +4062,6 @@
       "url": "/drugs/ruxolitinib/"
     },
     {
-      "slug": "ruxolitinib-phosphate",
-      "name": "Ruxolitinib Phosphate",
-      "keywords": {
-        "en": [
-          "ruxolitinib phosphate"
-        ],
-        "no": []
-      },
-      "url": "/drugs/ruxolitinib-phosphate/"
-    },
-    {
       "slug": "sacituzumab-govitecan",
       "name": "Sacituzumab Govitecan",
       "keywords": {
@@ -4720,17 +4148,6 @@
         "no": []
       },
       "url": "/drugs/selumetinib/"
-    },
-    {
-      "slug": "selumetinib-sulfate",
-      "name": "Selumetinib Sulfate",
-      "keywords": {
-        "en": [
-          "selumetinib sulfate"
-        ],
-        "no": []
-      },
-      "url": "/drugs/selumetinib-sulfate/"
     },
     {
       "slug": "serine",
@@ -4832,17 +4249,6 @@
       "url": "/drugs/solriamfetol/"
     },
     {
-      "slug": "solriamfetol-hydrochloride",
-      "name": "Solriamfetol Hydrochloride",
-      "keywords": {
-        "en": [
-          "solriamfetol hydrochloride"
-        ],
-        "no": []
-      },
-      "url": "/drugs/solriamfetol-hydrochloride/"
-    },
-    {
       "slug": "sorafenib",
       "name": "Sorafenib",
       "keywords": {
@@ -4909,17 +4315,6 @@
       "url": "/drugs/tacrolimus/"
     },
     {
-      "slug": "tacrolimus-monohydrate",
-      "name": "Tacrolimus Monohydrate",
-      "keywords": {
-        "en": [
-          "tacrolimus monohydrate"
-        ],
-        "no": []
-      },
-      "url": "/drugs/tacrolimus-monohydrate/"
-    },
-    {
       "slug": "tadalafil",
       "name": "Tadalafil",
       "keywords": {
@@ -4984,17 +4379,6 @@
         "no": []
       },
       "url": "/drugs/tazobactam/"
-    },
-    {
-      "slug": "tazobactam-sodium",
-      "name": "Tazobactam Sodium",
-      "keywords": {
-        "en": [
-          "tazobactam sodium"
-        ],
-        "no": []
-      },
-      "url": "/drugs/tazobactam-sodium/"
     },
     {
       "slug": "tecovirimat",
@@ -5085,17 +4469,6 @@
       "url": "/drugs/tenofovir-alafenamide/"
     },
     {
-      "slug": "tenofovir-alafenamide-fumarate",
-      "name": "Tenofovir Alafenamide Fumarate",
-      "keywords": {
-        "en": [
-          "tenofovir alafenamide fumarate"
-        ],
-        "no": []
-      },
-      "url": "/drugs/tenofovir-alafenamide-fumarate/"
-    },
-    {
       "slug": "tenofovir-disoproxil",
       "name": "Tenofovir Disoproxil",
       "keywords": {
@@ -5105,17 +4478,6 @@
         "no": []
       },
       "url": "/drugs/tenofovir-disoproxil/"
-    },
-    {
-      "slug": "tenofovir-disoproxil-maleate",
-      "name": "Tenofovir Disoproxil Maleate",
-      "keywords": {
-        "en": [
-          "tenofovir disoproxil maleate"
-        ],
-        "no": []
-      },
-      "url": "/drugs/tenofovir-disoproxil-maleate/"
     },
     {
       "slug": "teprotumumab",
@@ -5215,17 +4577,6 @@
         "no": []
       },
       "url": "/drugs/tipiracil/"
-    },
-    {
-      "slug": "tipiracil-hydrochloride",
-      "name": "Tipiracil Hydrochloride",
-      "keywords": {
-        "en": [
-          "tipiracil hydrochloride"
-        ],
-        "no": []
-      },
-      "url": "/drugs/tipiracil-hydrochloride/"
     },
     {
       "slug": "tipranavir",
@@ -5415,17 +4766,6 @@
       "url": "/drugs/treprostinil/"
     },
     {
-      "slug": "treprostinil-sodium",
-      "name": "Treprostinil Sodium",
-      "keywords": {
-        "en": [
-          "treprostinil sodium"
-        ],
-        "no": []
-      },
-      "url": "/drugs/treprostinil-sodium/"
-    },
-    {
       "slug": "tryptophan",
       "name": "Tryptophan",
       "keywords": {
@@ -5556,17 +4896,6 @@
         "no": []
       },
       "url": "/drugs/vernakalant/"
-    },
-    {
-      "slug": "vernakalant-hydrochloride",
-      "name": "Vernakalant Hydrochloride",
-      "keywords": {
-        "en": [
-          "vernakalant hydrochloride"
-        ],
-        "no": []
-      },
-      "url": "/drugs/vernakalant-hydrochloride/"
     },
     {
       "slug": "verteporfin",
@@ -5759,7 +5088,6 @@
         "insulin-lispro",
         "metformin",
         "pioglitazone",
-        "pioglitazone-hydrochloride",
         "vildagliptin"
       ]
     },
@@ -5790,14 +5118,12 @@
         "bosentan",
         "iloprost",
         "irbesartan",
-        "irbesartan-hydrochloride",
         "nitric-oxide",
         "sotatercept",
         "tadalafil",
         "telmisartan",
         "travoprost",
         "treprostinil",
-        "treprostinil-sodium",
         "valsartan"
       ]
     },
@@ -5825,11 +5151,9 @@
         "clofarabine",
         "cytarabine",
         "dasatinib",
-        "dasatinib-monohydrate",
         "daunorubicin",
         "docetaxel",
         "doxorubicin",
-        "doxorubicin-hydrochloride",
         "everolimus",
         "idelalisib",
         "imatinib",
@@ -5869,12 +5193,6 @@
             "level": "L2"
           }
         ],
-        "dasatinib-monohydrate": [
-          {
-            "name": "Ewing-sarkom (Ewing sarcoma)",
-            "level": "L2"
-          }
-        ],
         "daunorubicin": [
           {
             "name": "Hodgkins lymfom (Hodgkins lymphoma)",
@@ -5888,12 +5206,6 @@
           }
         ],
         "doxorubicin": [
-          {
-            "name": "Ewing-sarkom (Ewing sarcoma)",
-            "level": "L1"
-          }
-        ],
-        "doxorubicin-hydrochloride": [
           {
             "name": "Ewing-sarkom (Ewing sarcoma)",
             "level": "L1"
@@ -6202,14 +5514,12 @@
         "cobicistat",
         "darunavir",
         "dolutegravir",
-        "dolutegravir-sodium",
         "doravirine",
         "efavirenz",
         "elbasvir",
         "elvitegravir",
         "emtricitabine",
         "entecavir",
-        "entecavir-monohydrate",
         "etravirine",
         "fulvestrant",
         "glecaprevir",
@@ -6224,12 +5534,9 @@
         "raltegravir",
         "remdesivir",
         "rilpivirine",
-        "rilpivirine-hydrochloride",
         "ritonavir",
         "tenofovir-alafenamide",
-        "tenofovir-alafenamide-fumarate",
         "tenofovir-disoproxil",
-        "tenofovir-disoproxil-maleate",
         "tipranavir",
         "velpatasvir",
         "voxilaprevir",
@@ -6272,12 +5579,6 @@
             "level": "L5"
           }
         ],
-        "dolutegravir-sodium": [
-          {
-            "name": "Simianimmunsviktvirusinfeksjon (simian immunodeficiency virus infection)",
-            "level": "L5"
-          }
-        ],
         "doravirine": [
           {
             "name": "simianimmunsviktvirusinfeksjon (simian immunodeficiency virus infection)",
@@ -6311,12 +5612,6 @@
         "entecavir": [
           {
             "name": "simianimmunsviktvirusinfeksjon (simian immunodeficiency virus infection)",
-            "level": "L5"
-          }
-        ],
-        "entecavir-monohydrate": [
-          {
-            "name": "simian immunodeficiency virus infection",
             "level": "L5"
           }
         ],
@@ -6404,12 +5699,6 @@
             "level": "L5"
           }
         ],
-        "rilpivirine-hydrochloride": [
-          {
-            "name": "simian immunodeficiency virus infection",
-            "level": "L5"
-          }
-        ],
         "ritonavir": [
           {
             "name": "simianimmunsviktvirusinfeksjon (simian immunodeficiency virus infection)",
@@ -6422,22 +5711,10 @@
             "level": "L5"
           }
         ],
-        "tenofovir-alafenamide-fumarate": [
-          {
-            "name": "simian immunodeficiency virus infection",
-            "level": "L5"
-          }
-        ],
         "tenofovir-disoproxil": [
           {
             "name": "simianimmunsviktvirusinfeksjon (simian immunodeficiency virus infection)",
             "level": "L4"
-          }
-        ],
-        "tenofovir-disoproxil-maleate": [
-          {
-            "name": "Simiant immunsviktvirus-infeksjon (simian immunodeficiency virus infection)",
-            "level": "L5"
           }
         ],
         "tipranavir": [
@@ -6490,14 +5767,12 @@
         "cobicistat",
         "darunavir",
         "dolutegravir",
-        "dolutegravir-sodium",
         "doravirine",
         "efavirenz",
         "elbasvir",
         "elvitegravir",
         "emtricitabine",
         "entecavir",
-        "entecavir-monohydrate",
         "etravirine",
         "fulvestrant",
         "glecaprevir",
@@ -6512,12 +5787,9 @@
         "raltegravir",
         "remdesivir",
         "rilpivirine",
-        "rilpivirine-hydrochloride",
         "ritonavir",
         "tenofovir-alafenamide",
-        "tenofovir-alafenamide-fumarate",
         "tenofovir-disoproxil",
-        "tenofovir-disoproxil-maleate",
         "tipranavir",
         "velpatasvir",
         "voxilaprevir",
@@ -6566,12 +5838,6 @@
             "level": "L5"
           }
         ],
-        "dolutegravir-sodium": [
-          {
-            "name": "feline acquired immunodeficiency syndrome",
-            "level": "L5"
-          }
-        ],
         "doravirine": [
           {
             "name": "Felint ervervet immunsviktsyndrom (feline acquired immunodeficiency syndrome)",
@@ -6605,12 +5871,6 @@
         "entecavir": [
           {
             "name": "felint ervervet immunsviktsyndrom (feline acquired immunodeficiency syndrome)",
-            "level": "L5"
-          }
-        ],
-        "entecavir-monohydrate": [
-          {
-            "name": "feline acquired immunodeficiency syndrome",
             "level": "L5"
           }
         ],
@@ -6698,12 +5958,6 @@
             "level": "L5"
           }
         ],
-        "rilpivirine-hydrochloride": [
-          {
-            "name": "Felint ervervet immunsviktsyndrom (feline acquired immunodeficiency syndrome)",
-            "level": "L5"
-          }
-        ],
         "ritonavir": [
           {
             "name": "Felint ervervet immunsviktsyndrom (feline acquired immunodeficiency syndrome)",
@@ -6716,21 +5970,9 @@
             "level": "L5"
           }
         ],
-        "tenofovir-alafenamide-fumarate": [
-          {
-            "name": "Felint ervervet immunsviktsyndrom (feline acquired immunodeficiency syndrome)",
-            "level": "L5"
-          }
-        ],
         "tenofovir-disoproxil": [
           {
             "name": "Felint ervervet immunsviktsyndrom (feline acquired immunodeficiency syndrome)",
-            "level": "L5"
-          }
-        ],
-        "tenofovir-disoproxil-maleate": [
-          {
-            "name": "feline acquired immunodeficiency syndrome",
             "level": "L5"
           }
         ],
@@ -6779,14 +6021,12 @@
         "darunavir",
         "deferasirox",
         "dolutegravir",
-        "dolutegravir-sodium",
         "doravirine",
         "efavirenz",
         "elbasvir",
         "elvitegravir",
         "emtricitabine",
         "entecavir",
-        "entecavir-monohydrate",
         "etravirine",
         "fulvestrant",
         "glecaprevir",
@@ -6800,13 +6040,10 @@
         "raltegravir",
         "remdesivir",
         "rilpivirine",
-        "rilpivirine-hydrochloride",
         "ritonavir",
         "simvastatin",
         "tenofovir-alafenamide",
-        "tenofovir-alafenamide-fumarate",
         "tenofovir-disoproxil",
-        "tenofovir-disoproxil-maleate",
         "tipranavir",
         "velpatasvir",
         "zidovudine"
@@ -6866,12 +6103,6 @@
             "level": "L5"
           }
         ],
-        "dolutegravir-sodium": [
-          {
-            "name": "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter",
-            "level": "L5"
-          }
-        ],
         "doravirine": [
           {
             "name": "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter",
@@ -6903,12 +6134,6 @@
           }
         ],
         "entecavir": [
-          {
-            "name": "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter",
-            "level": "L5"
-          }
-        ],
-        "entecavir-monohydrate": [
           {
             "name": "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter",
             "level": "L5"
@@ -6992,12 +6217,6 @@
             "level": "L5"
           }
         ],
-        "rilpivirine-hydrochloride": [
-          {
-            "name": "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter",
-            "level": "L5"
-          }
-        ],
         "ritonavir": [
           {
             "name": "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter",
@@ -7016,19 +6235,7 @@
             "level": "L5"
           }
         ],
-        "tenofovir-alafenamide-fumarate": [
-          {
-            "name": "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter",
-            "level": "L5"
-          }
-        ],
         "tenofovir-disoproxil": [
-          {
-            "name": "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter",
-            "level": "L5"
-          }
-        ],
-        "tenofovir-disoproxil-maleate": [
           {
             "name": "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter",
             "level": "L5"
@@ -7773,7 +6980,6 @@
         "acetylsalicylic-acid",
         "fremanezumab",
         "lasmiditan",
-        "lasmiditan-succinate",
         "palonosetron",
         "parathyroid-hormone",
         "rimegepant",
@@ -7795,12 +7001,6 @@
         "lasmiditan": [
           {
             "name": "atrofoderma vermiculata (atrophoderma vermiculata)",
-            "level": "L5"
-          }
-        ],
-        "lasmiditan-succinate": [
-          {
-            "name": "Atrofoderma vermiculata (atrophoderma vermiculata)",
             "level": "L5"
           }
         ],
@@ -7842,7 +7042,6 @@
       "related_drugs": [
         "acetylsalicylic-acid",
         "lasmiditan",
-        "lasmiditan-succinate",
         "palonosetron",
         "parathyroid-hormone",
         "rimegepant",
@@ -7856,12 +7055,6 @@
           }
         ],
         "lasmiditan": [
-          {
-            "name": "ulerythema ophryogenesis",
-            "level": "L5"
-          }
-        ],
-        "lasmiditan-succinate": [
           {
             "name": "ulerythema ophryogenesis",
             "level": "L5"
@@ -8076,7 +7269,6 @@
       "related_drugs": [
         "acetylsalicylic-acid",
         "caffeine",
-        "caffeine-citrate",
         "dexmedetomidine-hydrochloride",
         "indacaterol",
         "ketorolac",
@@ -8090,12 +7282,6 @@
           }
         ],
         "caffeine": [
-          {
-            "name": "trigeminal autonomic cephalalgia",
-            "level": "L5"
-          }
-        ],
-        "caffeine-citrate": [
           {
             "name": "trigeminal autonomic cephalalgia",
             "level": "L5"
@@ -8235,11 +7421,8 @@
       "related_drugs": [
         "agomelatine",
         "bupropion",
-        "bupropion-hydrochloride",
         "duloxetine",
-        "duloxetine-hydrochloride",
         "esketamine",
-        "esketamine-hydrochloride",
         "olanzapine",
         "vortioxetine"
       ],
@@ -8256,19 +7439,7 @@
             "level": "L5"
           }
         ],
-        "bupropion-hydrochloride": [
-          {
-            "name": "benign paroxysmal torticollis of infancy",
-            "level": "L5"
-          }
-        ],
         "duloxetine": [
-          {
-            "name": "Benign paroksysmal torticollis hos spedbarn (benign paroxysmal torticollis of infancy)",
-            "level": "L5"
-          }
-        ],
-        "duloxetine-hydrochloride": [
           {
             "name": "Benign paroksysmal torticollis hos spedbarn (benign paroxysmal torticollis of infancy)",
             "level": "L5"
@@ -8277,12 +7448,6 @@
         "esketamine": [
           {
             "name": "Benign paroksysmal torticollis hos spedbarn (benign paroxysmal torticollis of infancy)",
-            "level": "L5"
-          }
-        ],
-        "esketamine-hydrochloride": [
-          {
-            "name": "benign paroxysmal torticollis of infancy",
             "level": "L5"
           }
         ],
@@ -8319,9 +7484,7 @@
       "related_drugs": [
         "agomelatine",
         "duloxetine",
-        "duloxetine-hydrochloride",
         "esketamine",
-        "esketamine-hydrochloride",
         "olanzapine"
       ],
       "related_basis": {
@@ -8337,21 +7500,9 @@
             "level": "L5"
           }
         ],
-        "duloxetine-hydrochloride": [
-          {
-            "name": "agoraphobia",
-            "level": "L5"
-          }
-        ],
         "esketamine": [
           {
             "name": "Agorafobi (agoraphobia)",
-            "level": "L5"
-          }
-        ],
-        "esketamine-hydrochloride": [
-          {
-            "name": "agorafobi (agoraphobia)",
             "level": "L5"
           }
         ],
@@ -8409,8 +7560,7 @@
       },
       "related_drugs": [
         "agomelatine",
-        "duloxetine",
-        "duloxetine-hydrochloride"
+        "duloxetine"
       ],
       "related_basis": {
         "agomelatine": [
@@ -8420,12 +7570,6 @@
           }
         ],
         "duloxetine": [
-          {
-            "name": "Ohdo syndrome and variants",
-            "level": "L5"
-          }
-        ],
-        "duloxetine-hydrochloride": [
           {
             "name": "Ohdo syndrome and variants",
             "level": "L5"
@@ -8444,8 +7588,7 @@
       },
       "related_drugs": [
         "agomelatine",
-        "duloxetine",
-        "duloxetine-hydrochloride"
+        "duloxetine"
       ],
       "related_basis": {
         "agomelatine": [
@@ -8455,12 +7598,6 @@
           }
         ],
         "duloxetine": [
-          {
-            "name": "ligneous conjunctivitis",
-            "level": "L5"
-          }
-        ],
-        "duloxetine-hydrochloride": [
           {
             "name": "ligneous conjunctivitis",
             "level": "L5"
@@ -8484,8 +7621,7 @@
       ],
       "related_drugs": [
         "agomelatine",
-        "duloxetine",
-        "duloxetine-hydrochloride"
+        "duloxetine"
       ],
       "related_basis": {
         "agomelatine": [
@@ -8495,12 +7631,6 @@
           }
         ],
         "duloxetine": [
-          {
-            "name": "blepharophimosis - intellectual disability syndrome, Ohdo type",
-            "level": "L5"
-          }
-        ],
-        "duloxetine-hydrochloride": [
           {
             "name": "blepharophimosis - intellectual disability syndrome, Ohdo type",
             "level": "L5"
@@ -8618,7 +7748,6 @@
         "emicizumab",
         "filgrastim",
         "icatibant",
-        "icatibant-acetate",
         "lanadelumab",
         "lipegfilgrastim",
         "lomitapide",
@@ -8627,7 +7756,6 @@
         "methoxy-polyethylene-glycol-epoetin-beta",
         "moroctocog-alfa",
         "pentosan-polysulfate",
-        "pentosan-polysulfate-sodium",
         "prasterone",
         "ravulizumab",
         "romiplostim",
@@ -8703,12 +7831,6 @@
             "level": "L5"
           }
         ],
-        "icatibant-acetate": [
-          {
-            "name": "pseudo-von Willebrand disease",
-            "level": "L5"
-          }
-        ],
         "lanadelumab": [
           {
             "name": "Pseudo-von Willebrand sykdom (pseudo-von Willebrand disease)",
@@ -8754,12 +7876,6 @@
         "pentosan-polysulfate": [
           {
             "name": "Pseudo-von Willebrand sykdom (pseudo-von Willebrand disease)",
-            "level": "L5"
-          }
-        ],
-        "pentosan-polysulfate-sodium": [
-          {
-            "name": "pseudo-von Willebrand disease",
             "level": "L5"
           }
         ],
@@ -8835,7 +7951,6 @@
         "emicizumab",
         "filgrastim",
         "icatibant",
-        "icatibant-acetate",
         "lanadelumab",
         "lipegfilgrastim",
         "lomitapide",
@@ -8844,7 +7959,6 @@
         "methoxy-polyethylene-glycol-epoetin-beta",
         "moroctocog-alfa",
         "pentosan-polysulfate",
-        "pentosan-polysulfate-sodium",
         "prasterone",
         "ravulizumab",
         "reslizumab",
@@ -8934,12 +8048,6 @@
             "level": "L5"
           }
         ],
-        "icatibant-acetate": [
-          {
-            "name": "primary release disorder of platelets",
-            "level": "L5"
-          }
-        ],
         "lanadelumab": [
           {
             "name": "primær frigjøringsforstyrrelse i blodplater (primary release disorder of platelets)",
@@ -8985,12 +8093,6 @@
         "pentosan-polysulfate": [
           {
             "name": "primær frigjøringsforstyrrelse i blodplater (primary release disorder of platelets)",
-            "level": "L5"
-          }
-        ],
-        "pentosan-polysulfate-sodium": [
-          {
-            "name": "Primær frigjøringsforstyrrelse i blodplater (primary release disorder of platelets)",
             "level": "L5"
           }
         ],
@@ -9076,7 +8178,6 @@
         "emicizumab",
         "filgrastim",
         "icatibant",
-        "icatibant-acetate",
         "lanadelumab",
         "lipegfilgrastim",
         "lomitapide",
@@ -9085,7 +8186,6 @@
         "methoxy-polyethylene-glycol-epoetin-beta",
         "moroctocog-alfa",
         "pentosan-polysulfate",
-        "pentosan-polysulfate-sodium",
         "romiplostim",
         "simoctocog-alfa",
         "susoctocog-alfa",
@@ -9160,12 +8260,6 @@
             "level": "L5"
           }
         ],
-        "icatibant-acetate": [
-          {
-            "name": "Glanzmann thrombasthenia",
-            "level": "L5"
-          }
-        ],
         "lanadelumab": [
           {
             "name": "Glanzmanns trombasteni (Glanzmann thrombasthenia)",
@@ -9211,12 +8305,6 @@
         "pentosan-polysulfate": [
           {
             "name": "Glanzmanns trombasteni (Glanzmann thrombasthenia)",
-            "level": "L5"
-          }
-        ],
-        "pentosan-polysulfate-sodium": [
-          {
-            "name": "Glanzmann thrombasthenia",
             "level": "L5"
           }
         ],
@@ -9605,12 +8693,10 @@
       ],
       "related_drugs": [
         "alectinib",
-        "alectinib-hydrochloride",
         "brigatinib",
         "ceritinib",
         "crizotinib",
         "dasatinib",
-        "dasatinib-monohydrate",
         "gefitinib",
         "lorlatinib",
         "pembrolizumab",
@@ -9620,12 +8706,6 @@
         "alectinib": [
           {
             "name": "Gingival fibromatose (fibromatosis, gingival)",
-            "level": "L5"
-          }
-        ],
-        "alectinib-hydrochloride": [
-          {
-            "name": "Tannkjøttfibromatose (fibromatosis, gingival)",
             "level": "L5"
           }
         ],
@@ -9650,12 +8730,6 @@
         "dasatinib": [
           {
             "name": "Gingival fibromatose (fibromatosis, gingival)",
-            "level": "L5"
-          }
-        ],
-        "dasatinib-monohydrate": [
-          {
-            "name": "fibromatosis, gingival",
             "level": "L5"
           }
         ],
@@ -9696,7 +8770,6 @@
       },
       "related_drugs": [
         "alectinib",
-        "alectinib-hydrochloride",
         "brigatinib",
         "ceritinib",
         "crizotinib",
@@ -9706,12 +8779,6 @@
       ],
       "related_basis": {
         "alectinib": [
-          {
-            "name": "fibroma of lung",
-            "level": "L5"
-          }
-        ],
-        "alectinib-hydrochloride": [
           {
             "name": "fibroma of lung",
             "level": "L5"
@@ -9771,24 +8838,16 @@
       ],
       "related_drugs": [
         "alectinib",
-        "alectinib-hydrochloride",
         "brigatinib",
         "ceritinib",
         "crizotinib",
         "dasatinib",
-        "dasatinib-monohydrate",
         "gefitinib",
         "lorlatinib",
         "pembrolizumab"
       ],
       "related_basis": {
         "alectinib": [
-          {
-            "name": "hamartoma of lung",
-            "level": "L5"
-          }
-        ],
-        "alectinib-hydrochloride": [
           {
             "name": "hamartoma of lung",
             "level": "L5"
@@ -9813,12 +8872,6 @@
           }
         ],
         "dasatinib": [
-          {
-            "name": "hamartoma of lung",
-            "level": "L5"
-          }
-        ],
-        "dasatinib-monohydrate": [
           {
             "name": "hamartoma of lung",
             "level": "L5"
@@ -9855,7 +8908,6 @@
       },
       "related_drugs": [
         "alectinib",
-        "alectinib-hydrochloride",
         "brigatinib",
         "ceritinib",
         "crizotinib",
@@ -9865,12 +8917,6 @@
       ],
       "related_basis": {
         "alectinib": [
-          {
-            "name": "lung benign neoplasm",
-            "level": "L5"
-          }
-        ],
-        "alectinib-hydrochloride": [
           {
             "name": "lung benign neoplasm",
             "level": "L5"
@@ -9925,7 +8971,6 @@
       },
       "related_drugs": [
         "alectinib",
-        "alectinib-hydrochloride",
         "brigatinib",
         "ceritinib",
         "crizotinib",
@@ -9935,12 +8980,6 @@
       ],
       "related_basis": {
         "alectinib": [
-          {
-            "name": "lung germ cell tumor",
-            "level": "L5"
-          }
-        ],
-        "alectinib-hydrochloride": [
           {
             "name": "lung germ cell tumor",
             "level": "L5"
@@ -10000,7 +9039,6 @@
       ],
       "related_drugs": [
         "alectinib",
-        "alectinib-hydrochloride",
         "brigatinib",
         "ceritinib",
         "crizotinib",
@@ -10010,12 +9048,6 @@
       ],
       "related_basis": {
         "alectinib": [
-          {
-            "name": "pulmonary sulcus neoplasm",
-            "level": "L5"
-          }
-        ],
-        "alectinib-hydrochloride": [
           {
             "name": "pulmonary sulcus neoplasm",
             "level": "L5"
@@ -10070,7 +9102,6 @@
       },
       "related_drugs": [
         "alectinib",
-        "alectinib-hydrochloride",
         "brigatinib",
         "ceritinib",
         "crizotinib",
@@ -10080,12 +9111,6 @@
       ],
       "related_basis": {
         "alectinib": [
-          {
-            "name": "Leukomelanoderma-infantilism-intellectual disability-hypodontia-hypotrichosis syndrome",
-            "level": "L5"
-          }
-        ],
-        "alectinib-hydrochloride": [
           {
             "name": "Leukomelanoderma-infantilism-intellectual disability-hypodontia-hypotrichosis syndrome",
             "level": "L5"
@@ -10140,24 +9165,16 @@
       },
       "related_drugs": [
         "alectinib",
-        "alectinib-hydrochloride",
         "brigatinib",
         "ceritinib",
         "crizotinib",
         "dasatinib",
-        "dasatinib-monohydrate",
         "gefitinib",
         "lorlatinib",
         "pembrolizumab"
       ],
       "related_basis": {
         "alectinib": [
-          {
-            "name": "inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia",
-            "level": "L5"
-          }
-        ],
-        "alectinib-hydrochloride": [
           {
             "name": "inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia",
             "level": "L5"
@@ -10182,12 +9199,6 @@
           }
         ],
         "dasatinib": [
-          {
-            "name": "inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia",
-            "level": "L5"
-          }
-        ],
-        "dasatinib-monohydrate": [
           {
             "name": "inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia",
             "level": "L5"
@@ -10229,7 +9240,6 @@
       ],
       "related_drugs": [
         "alectinib",
-        "alectinib-hydrochloride",
         "brigatinib",
         "ceritinib",
         "crizotinib",
@@ -10238,12 +9248,6 @@
       ],
       "related_basis": {
         "alectinib": [
-          {
-            "name": "junctional epidermolysis bullosa",
-            "level": "L5"
-          }
-        ],
-        "alectinib-hydrochloride": [
           {
             "name": "junctional epidermolysis bullosa",
             "level": "L5"
@@ -10662,9 +9666,7 @@
       "related_drugs": [
         "aliskiren",
         "amlodipine",
-        "amlodipine-besilate",
         "irbesartan",
-        "irbesartan-hydrochloride",
         "telmisartan",
         "valsartan"
       ],
@@ -10681,21 +9683,9 @@
             "level": "L5"
           }
         ],
-        "amlodipine-besilate": [
-          {
-            "name": "pulmonary hypertension owing to lung disease and/or hypoxia",
-            "level": "L5"
-          }
-        ],
         "irbesartan": [
           {
             "name": "pulmonal hypertensjon som følge av lungesykdom og/eller hypoksi (pulmonary hypertension owing to lung disease and/or hypoxia)",
-            "level": "L5"
-          }
-        ],
-        "irbesartan-hydrochloride": [
-          {
-            "name": "pulmonary hypertension owing to lung disease and/or hypoxia",
             "level": "L5"
           }
         ],
@@ -10725,9 +9715,7 @@
       "related_drugs": [
         "aliskiren",
         "amlodipine",
-        "amlodipine-besilate",
         "irbesartan",
-        "irbesartan-hydrochloride",
         "telmisartan",
         "valsartan"
       ],
@@ -10744,19 +9732,7 @@
             "level": "L5"
           }
         ],
-        "amlodipine-besilate": [
-          {
-            "name": "pulmonary hypertension with unclear multifactorial mechanism",
-            "level": "L5"
-          }
-        ],
         "irbesartan": [
-          {
-            "name": "pulmonary hypertension with unclear multifactorial mechanism",
-            "level": "L5"
-          }
-        ],
-        "irbesartan-hydrochloride": [
           {
             "name": "pulmonary hypertension with unclear multifactorial mechanism",
             "level": "L5"
@@ -10795,9 +9771,7 @@
       "related_drugs": [
         "aliskiren",
         "amlodipine",
-        "amlodipine-besilate",
         "irbesartan",
-        "irbesartan-hydrochloride",
         "telmisartan",
         "valsartan"
       ],
@@ -10814,19 +9788,7 @@
             "level": "L5"
           }
         ],
-        "amlodipine-besilate": [
-          {
-            "name": "malignant hypertensive renal disease",
-            "level": "L5"
-          }
-        ],
         "irbesartan": [
-          {
-            "name": "Malign hypertensiv nyresykdom (malignant hypertensive renal disease)",
-            "level": "L5"
-          }
-        ],
-        "irbesartan-hydrochloride": [
           {
             "name": "Malign hypertensiv nyresykdom (malignant hypertensive renal disease)",
             "level": "L5"
@@ -10858,7 +9820,6 @@
       "related_drugs": [
         "aliskiren",
         "amlodipine",
-        "amlodipine-besilate",
         "telmisartan",
         "valsartan"
       ],
@@ -10870,12 +9831,6 @@
           }
         ],
         "amlodipine": [
-          {
-            "name": "Braddock syndrome",
-            "level": "L5"
-          }
-        ],
-        "amlodipine-besilate": [
           {
             "name": "Braddock syndrome",
             "level": "L5"
@@ -11085,8 +10040,7 @@
         "bimatoprost",
         "iloprost",
         "nitric-oxide",
-        "treprostinil",
-        "treprostinil-sodium"
+        "treprostinil"
       ],
       "related_basis": {
         "ambrisentan": [
@@ -11118,12 +10072,6 @@
             "name": "pulmonal arteriovenøs malformasjon (pulmonary arteriovenous malformation (disease))",
             "level": "L5"
           }
-        ],
-        "treprostinil-sodium": [
-          {
-            "name": "Pulmonal arteriovenøs malformasjon (pulmonary arteriovenous malformation (disease))",
-            "level": "L5"
-          }
         ]
       },
       "original_drugs": []
@@ -11149,8 +10097,7 @@
         "silodosin",
         "tadalafil",
         "tolvaptan",
-        "treprostinil",
-        "treprostinil-sodium"
+        "treprostinil"
       ],
       "related_basis": {
         "ambrisentan": [
@@ -11230,12 +10177,6 @@
             "name": "Malformasjonssyndrom med tann- og/eller tannkjøttkomponent (malformation syndrome with odontal and/or periodontal component)",
             "level": "L5"
           }
-        ],
-        "treprostinil-sodium": [
-          {
-            "name": "malformation syndrome with odontal and/or periodontal component",
-            "level": "L5"
-          }
         ]
       },
       "original_drugs": []
@@ -11262,7 +10203,6 @@
         "nepafenac",
         "spironolactone",
         "treprostinil",
-        "treprostinil-sodium",
         "varenicline"
       ],
       "related_basis": {
@@ -11311,12 +10251,6 @@
         "treprostinil": [
           {
             "name": "Hypotrichosis simplex i hodebunnen (hypotrichosis simplex of the scalp)",
-            "level": "L5"
-          }
-        ],
-        "treprostinil-sodium": [
-          {
-            "name": "hypotrichosis simplex of the scalp",
             "level": "L5"
           }
         ],
@@ -11554,19 +10488,12 @@
       ],
       "related_drugs": [
         "amifampridine",
-        "amifampridine-phosphate",
         "rivastigmine"
       ],
       "related_basis": {
         "amifampridine": [
           {
             "name": "Glaukom (glaucoma)",
-            "level": "L5"
-          }
-        ],
-        "amifampridine-phosphate": [
-          {
-            "name": "glaukom (glaucoma)",
             "level": "L5"
           }
         ],
@@ -11600,9 +10527,7 @@
       ],
       "related_drugs": [
         "amifampridine",
-        "amifampridine-phosphate",
         "buprenorphine",
-        "buprenorphine-hydrochloride",
         "inotersen-sodium"
       ],
       "related_basis": {
@@ -11612,22 +10537,10 @@
             "level": "L5"
           }
         ],
-        "amifampridine-phosphate": [
-          {
-            "name": "acute intermittent porphyria",
-            "level": "L5"
-          }
-        ],
         "buprenorphine": [
           {
             "name": "Akutt intermitterende porfyri (acute intermittent porphyria)",
             "level": "L4"
-          }
-        ],
-        "buprenorphine-hydrochloride": [
-          {
-            "name": "Akutt intermittent porfyri (acute intermittent porphyria)",
-            "level": "L5"
           }
         ],
         "inotersen-sodium": [
@@ -11656,14 +10569,10 @@
       ],
       "related_drugs": [
         "amikacin",
-        "amikacin-sulfate",
         "cilastatin",
-        "cilastatin-sodium",
         "dexrazoxane-hydrochloride",
         "imipenem",
-        "imipenem-monohydrate",
-        "meropenem",
-        "meropenem-trihydrate"
+        "meropenem"
       ],
       "related_basis": {
         "amikacin": [
@@ -11672,21 +10581,9 @@
             "level": "L5"
           }
         ],
-        "amikacin-sulfate": [
-          {
-            "name": "Paratyfoidfeber (paratyphoid fever)",
-            "level": "L5"
-          }
-        ],
         "cilastatin": [
           {
             "name": "paratyfoidfeber (paratyphoid fever)",
-            "level": "L5"
-          }
-        ],
-        "cilastatin-sodium": [
-          {
-            "name": "paratyphoid fever",
             "level": "L5"
           }
         ],
@@ -11702,21 +10599,9 @@
             "level": "L5"
           }
         ],
-        "imipenem-monohydrate": [
-          {
-            "name": "paratyphoid fever",
-            "level": "L5"
-          }
-        ],
         "meropenem": [
           {
             "name": "paratyfoidfeber (paratyphoid fever)",
-            "level": "L5"
-          }
-        ],
-        "meropenem-trihydrate": [
-          {
-            "name": "paratyphoid fever",
             "level": "L5"
           }
         ]
@@ -11740,22 +10625,13 @@
       ],
       "related_drugs": [
         "amikacin",
-        "amikacin-sulfate",
         "cilastatin",
-        "cilastatin-sodium",
-        "imipenem",
-        "imipenem-monohydrate"
+        "imipenem"
       ],
       "related_basis": {
         "amikacin": [
           {
             "name": "Diffus sklerodermi (diffuse scleroderma)",
-            "level": "L5"
-          }
-        ],
-        "amikacin-sulfate": [
-          {
-            "name": "diffuse scleroderma",
             "level": "L5"
           }
         ],
@@ -11765,21 +10641,9 @@
             "level": "L5"
           }
         ],
-        "cilastatin-sodium": [
-          {
-            "name": "diffuse scleroderma",
-            "level": "L5"
-          }
-        ],
         "imipenem": [
           {
             "name": "diffus sklerodermi (diffuse scleroderma)",
-            "level": "L5"
-          }
-        ],
-        "imipenem-monohydrate": [
-          {
-            "name": "Diffus sklerodermi (diffuse scleroderma)",
             "level": "L5"
           }
         ]
@@ -11801,7 +10665,6 @@
       ],
       "related_drugs": [
         "amikacin",
-        "amikacin-sulfate",
         "fidaxomicin",
         "levofloxacin",
         "lidocaine"
@@ -11810,12 +10673,6 @@
         "amikacin": [
           {
             "name": "Punktformet epitelial keratokonjunktivitt (punctate epithelial keratoconjunctivitis)",
-            "level": "L5"
-          }
-        ],
-        "amikacin-sulfate": [
-          {
-            "name": "punctate epithelial keratoconjunctivitis",
             "level": "L5"
           }
         ],
@@ -11857,9 +10714,7 @@
       ],
       "related_drugs": [
         "amikacin",
-        "amikacin-sulfate",
-        "imipenem",
-        "imipenem-monohydrate"
+        "imipenem"
       ],
       "related_basis": {
         "amikacin": [
@@ -11868,19 +10723,7 @@
             "level": "L5"
           }
         ],
-        "amikacin-sulfate": [
-          {
-            "name": "typhoid fever",
-            "level": "L5"
-          }
-        ],
         "imipenem": [
-          {
-            "name": "typhoid fever",
-            "level": "L5"
-          }
-        ],
-        "imipenem-monohydrate": [
           {
             "name": "typhoid fever",
             "level": "L5"
@@ -11906,20 +10749,12 @@
       ],
       "related_drugs": [
         "amikacin",
-        "amikacin-sulfate",
         "aztreonam",
         "dexrazoxane-hydrochloride",
-        "meropenem",
-        "meropenem-trihydrate"
+        "meropenem"
       ],
       "related_basis": {
         "amikacin": [
-          {
-            "name": "epiglottitis",
-            "level": "L5"
-          }
-        ],
-        "amikacin-sulfate": [
           {
             "name": "epiglottitis",
             "level": "L5"
@@ -11938,12 +10773,6 @@
           }
         ],
         "meropenem": [
-          {
-            "name": "epiglottitis",
-            "level": "L5"
-          }
-        ],
-        "meropenem-trihydrate": [
           {
             "name": "epiglottitis",
             "level": "L5"
@@ -11971,20 +10800,11 @@
       ],
       "related_drugs": [
         "amikacin",
-        "amikacin-sulfate",
         "cilastatin",
-        "cilastatin-sodium",
-        "imipenem",
-        "imipenem-monohydrate"
+        "imipenem"
       ],
       "related_basis": {
         "amikacin": [
-          {
-            "name": "salmonellosis",
-            "level": "L5"
-          }
-        ],
-        "amikacin-sulfate": [
           {
             "name": "salmonellosis",
             "level": "L5"
@@ -11996,19 +10816,7 @@
             "level": "L5"
           }
         ],
-        "cilastatin-sodium": [
-          {
-            "name": "salmonellosis",
-            "level": "L5"
-          }
-        ],
         "imipenem": [
-          {
-            "name": "salmonellosis",
-            "level": "L5"
-          }
-        ],
-        "imipenem-monohydrate": [
           {
             "name": "salmonellosis",
             "level": "L5"
@@ -12027,22 +10835,13 @@
       },
       "related_drugs": [
         "amikacin",
-        "amikacin-sulfate",
         "aztreonam",
         "ceftolozane",
-        "ceftolozane-sulfate",
         "levofloxacin",
-        "relebactam",
-        "relebactam-monohydrate"
+        "relebactam"
       ],
       "related_basis": {
         "amikacin": [
-          {
-            "name": "congenital analbuminemia",
-            "level": "L5"
-          }
-        ],
-        "amikacin-sulfate": [
           {
             "name": "congenital analbuminemia",
             "level": "L5"
@@ -12060,12 +10859,6 @@
             "level": "L5"
           }
         ],
-        "ceftolozane-sulfate": [
-          {
-            "name": "congenital analbuminemia",
-            "level": "L5"
-          }
-        ],
         "levofloxacin": [
           {
             "name": "congenital analbuminemia",
@@ -12073,12 +10866,6 @@
           }
         ],
         "relebactam": [
-          {
-            "name": "congenital analbuminemia",
-            "level": "L5"
-          }
-        ],
-        "relebactam-monohydrate": [
           {
             "name": "congenital analbuminemia",
             "level": "L5"
@@ -12102,17 +10889,12 @@
       ],
       "related_drugs": [
         "amikacin",
-        "amikacin-sulfate",
         "avibactam",
-        "avibactam-sodium",
         "aztreonam",
         "ceftolozane",
-        "ceftolozane-sulfate",
         "lefamulin",
-        "lefamulin-acetate",
         "levofloxacin",
-        "relebactam",
-        "relebactam-monohydrate"
+        "relebactam"
       ],
       "related_basis": {
         "amikacin": [
@@ -12121,21 +10903,9 @@
             "level": "L5"
           }
         ],
-        "amikacin-sulfate": [
-          {
-            "name": "hyperamylasemia",
-            "level": "L5"
-          }
-        ],
         "avibactam": [
           {
             "name": "Hyperamylasemi (hyperamylasemia)",
-            "level": "L5"
-          }
-        ],
-        "avibactam-sodium": [
-          {
-            "name": "hyperamylasemia",
             "level": "L5"
           }
         ],
@@ -12151,21 +10921,9 @@
             "level": "L5"
           }
         ],
-        "ceftolozane-sulfate": [
-          {
-            "name": "hyperamylasemia",
-            "level": "L5"
-          }
-        ],
         "lefamulin": [
           {
             "name": "Hyperamylasemi (hyperamylasemia)",
-            "level": "L5"
-          }
-        ],
-        "lefamulin-acetate": [
-          {
-            "name": "hyperamylasemia",
             "level": "L5"
           }
         ],
@@ -12176,12 +10934,6 @@
           }
         ],
         "relebactam": [
-          {
-            "name": "Hyperamylasemi (hyperamylasemia)",
-            "level": "L5"
-          }
-        ],
-        "relebactam-monohydrate": [
           {
             "name": "Hyperamylasemi (hyperamylasemia)",
             "level": "L5"
@@ -12200,17 +10952,12 @@
       },
       "related_drugs": [
         "amikacin",
-        "amikacin-sulfate",
         "avibactam",
-        "avibactam-sodium",
         "aztreonam",
         "ceftolozane",
-        "ceftolozane-sulfate",
         "lefamulin",
-        "lefamulin-acetate",
         "levofloxacin",
-        "relebactam",
-        "relebactam-monohydrate"
+        "relebactam"
       ],
       "related_basis": {
         "amikacin": [
@@ -12219,19 +10966,7 @@
             "level": "L5"
           }
         ],
-        "amikacin-sulfate": [
-          {
-            "name": "polyclonal hyperviscosity syndrome",
-            "level": "L5"
-          }
-        ],
         "avibactam": [
-          {
-            "name": "polyclonal hyperviscosity syndrome",
-            "level": "L5"
-          }
-        ],
-        "avibactam-sodium": [
           {
             "name": "polyclonal hyperviscosity syndrome",
             "level": "L5"
@@ -12249,19 +10984,7 @@
             "level": "L5"
           }
         ],
-        "ceftolozane-sulfate": [
-          {
-            "name": "polyclonal hyperviscosity syndrome",
-            "level": "L5"
-          }
-        ],
         "lefamulin": [
-          {
-            "name": "polyclonal hyperviscosity syndrome",
-            "level": "L5"
-          }
-        ],
-        "lefamulin-acetate": [
           {
             "name": "polyclonal hyperviscosity syndrome",
             "level": "L5"
@@ -12274,12 +10997,6 @@
           }
         ],
         "relebactam": [
-          {
-            "name": "polyclonal hyperviscosity syndrome",
-            "level": "L5"
-          }
-        ],
-        "relebactam-monohydrate": [
           {
             "name": "polyclonal hyperviscosity syndrome",
             "level": "L5"
@@ -12302,17 +11019,10 @@
         "meningokokksepsis"
       ],
       "related_drugs": [
-        "amikacin",
-        "amikacin-sulfate"
+        "amikacin"
       ],
       "related_basis": {
         "amikacin": [
-          {
-            "name": "meningococcemia",
-            "level": "L5"
-          }
-        ],
-        "amikacin-sulfate": [
           {
             "name": "meningococcemia",
             "level": "L5"
@@ -12342,7 +11052,6 @@
       ],
       "related_drugs": [
         "amlodipine",
-        "amlodipine-besilate",
         "dronedarone",
         "simvastatin",
         "telmisartan"
@@ -12351,12 +11060,6 @@
         "amlodipine": [
           {
             "name": "Hjernestamme-infarkt (brain stem infarction)",
-            "level": "L5"
-          }
-        ],
-        "amlodipine-besilate": [
-          {
-            "name": "Hjernestammeinfarkt (brain stem infarction)",
             "level": "L5"
           }
         ],
@@ -12391,18 +11094,11 @@
       },
       "related_drugs": [
         "amlodipine",
-        "amlodipine-besilate",
         "dronedarone",
         "telmisartan"
       ],
       "related_basis": {
         "amlodipine": [
-          {
-            "name": "cerebral artery occlusion",
-            "level": "L5"
-          }
-        ],
-        "amlodipine-besilate": [
           {
             "name": "cerebral artery occlusion",
             "level": "L5"
@@ -12432,17 +11128,10 @@
         "no": []
       },
       "related_drugs": [
-        "amlodipine",
-        "amlodipine-besilate"
+        "amlodipine"
       ],
       "related_basis": {
         "amlodipine": [
-          {
-            "name": "MRI defined brain infarct",
-            "level": "L5"
-          }
-        ],
-        "amlodipine-besilate": [
           {
             "name": "MRI defined brain infarct",
             "level": "L5"
@@ -12461,21 +11150,13 @@
       },
       "related_drugs": [
         "amlodipine",
-        "amlodipine-besilate",
         "dronedarone",
         "simvastatin",
         "telmisartan",
-        "vernakalant",
-        "vernakalant-hydrochloride"
+        "vernakalant"
       ],
       "related_basis": {
         "amlodipine": [
-          {
-            "name": "ABri amyloidosis",
-            "level": "L5"
-          }
-        ],
-        "amlodipine-besilate": [
           {
             "name": "ABri amyloidosis",
             "level": "L5"
@@ -12504,12 +11185,6 @@
             "name": "ABri amyloidosis",
             "level": "L5"
           }
-        ],
-        "vernakalant-hydrochloride": [
-          {
-            "name": "ABri amyloidosis",
-            "level": "L5"
-          }
         ]
       },
       "original_drugs": []
@@ -12533,19 +11208,12 @@
       ],
       "related_drugs": [
         "amlodipine",
-        "amlodipine-besilate",
         "telmisartan"
       ],
       "related_basis": {
         "amlodipine": [
           {
             "name": "intrakraniell blødning (intracerebral hemorrhage)",
-            "level": "L5"
-          }
-        ],
-        "amlodipine-besilate": [
-          {
-            "name": "intracerebral hemorrhage",
             "level": "L5"
           }
         ],
@@ -12572,20 +11240,13 @@
         "Reaktiv trombocytose"
       ],
       "related_drugs": [
-        "anagrelide",
-        "anagrelide-hydrochloride"
+        "anagrelide"
       ],
       "related_basis": {
         "anagrelide": [
           {
             "name": "Reaktiv trombocytose (reactive thrombocytosis)",
             "level": "L4"
-          }
-        ],
-        "anagrelide-hydrochloride": [
-          {
-            "name": "Reaktiv trombocytose (reactive thrombocytosis)",
-            "level": "L5"
           }
         ]
       },
@@ -12600,17 +11261,10 @@
         "no": []
       },
       "related_drugs": [
-        "anagrelide",
-        "anagrelide-hydrochloride"
+        "anagrelide"
       ],
       "related_basis": {
         "anagrelide": [
-          {
-            "name": "inverse Klippel-Trenaunay syndrome",
-            "level": "L5"
-          }
-        ],
-        "anagrelide-hydrochloride": [
           {
             "name": "inverse Klippel-Trenaunay syndrome",
             "level": "L5"
@@ -12984,7 +11638,6 @@
         "apixaban",
         "atropine-sulfate",
         "clopidogrel",
-        "clopidogrel-hydrochloride",
         "corifollitropin-alfa",
         "dexmedetomidine-hydrochloride",
         "inclisiran",
@@ -13018,12 +11671,6 @@
         "clopidogrel": [
           {
             "name": "migrene (migraine disorder)",
-            "level": "L5"
-          }
-        ],
-        "clopidogrel-hydrochloride": [
-          {
-            "name": "migraine disorder",
             "level": "L5"
           }
         ],
@@ -13322,8 +11969,7 @@
         "silodosin",
         "tadalafil",
         "tolvaptan",
-        "treprostinil",
-        "treprostinil-sodium"
+        "treprostinil"
       ],
       "related_basis": {
         "aprepitant": [
@@ -13399,12 +12045,6 @@
           }
         ],
         "treprostinil": [
-          {
-            "name": "Ambras type hypertrichosis universalis congenita",
-            "level": "L5"
-          }
-        ],
-        "treprostinil-sodium": [
           {
             "name": "Ambras type hypertrichosis universalis congenita",
             "level": "L5"
@@ -13703,7 +12343,6 @@
         "aripiprazole",
         "granisetron",
         "guanfacine",
-        "guanfacine-hydrochloride",
         "lacosamide",
         "risperidone",
         "zonisamide"
@@ -13722,12 +12361,6 @@
           }
         ],
         "guanfacine": [
-          {
-            "name": "trichotillomania",
-            "level": "L5"
-          }
-        ],
-        "guanfacine-hydrochloride": [
           {
             "name": "trichotillomania",
             "level": "L5"
@@ -13791,7 +12424,6 @@
       "related_drugs": [
         "aripiprazole",
         "asenapine",
-        "asenapine-maleate",
         "loxapine",
         "lurasidone",
         "paliperidone",
@@ -13807,12 +12439,6 @@
         "asenapine": [
           {
             "name": "Retinal dystrofi med eller uten ekstraokulære avvik (retinal dystrophy with or without extraocular anomalies)",
-            "level": "L5"
-          }
-        ],
-        "asenapine-maleate": [
-          {
-            "name": "Retinal dystrofi med eller uten ekstraokulære anomalier (retinal dystrophy with or without extraocular anomalies)",
             "level": "L5"
           }
         ],
@@ -14072,10 +12698,8 @@
       "related_drugs": [
         "arsenic-trioxide",
         "dasatinib",
-        "dasatinib-monohydrate",
         "docetaxel",
         "doxorubicin",
-        "doxorubicin-hydrochloride",
         "duvelisib",
         "venetoclax",
         "zanubrutinib"
@@ -14093,12 +12717,6 @@
             "level": "L2"
           }
         ],
-        "dasatinib-monohydrate": [
-          {
-            "name": "Ewing-sarkom (Ewing sarcoma)",
-            "level": "L2"
-          }
-        ],
         "docetaxel": [
           {
             "name": "Ewing-sarkom (Ewing sarcoma)",
@@ -14106,12 +12724,6 @@
           }
         ],
         "doxorubicin": [
-          {
-            "name": "Ewing-sarkom (Ewing sarcoma)",
-            "level": "L1"
-          }
-        ],
-        "doxorubicin-hydrochloride": [
           {
             "name": "Ewing-sarkom (Ewing sarcoma)",
             "level": "L1"
@@ -14154,10 +12766,8 @@
       "related_drugs": [
         "arsenic-trioxide",
         "dasatinib",
-        "dasatinib-monohydrate",
         "deferasirox",
         "eribulin",
-        "eribulin-mesylate",
         "everolimus",
         "lapatinib",
         "nilotinib",
@@ -14180,12 +12790,6 @@
             "level": "L5"
           }
         ],
-        "dasatinib-monohydrate": [
-          {
-            "name": "dermatofibrosarcoma protuberans",
-            "level": "L5"
-          }
-        ],
         "deferasirox": [
           {
             "name": "dermatofibrosarcoma protuberans",
@@ -14193,12 +12797,6 @@
           }
         ],
         "eribulin": [
-          {
-            "name": "dermatofibrosarcoma protuberans",
-            "level": "L5"
-          }
-        ],
-        "eribulin-mesylate": [
           {
             "name": "dermatofibrosarcoma protuberans",
             "level": "L5"
@@ -14273,7 +12871,6 @@
         "axitinib",
         "cabozantinib",
         "dasatinib",
-        "dasatinib-monohydrate",
         "everolimus",
         "imatinib",
         "lenvatinib",
@@ -14282,7 +12879,6 @@
         "ponatinib",
         "regorafenib",
         "ruxolitinib",
-        "ruxolitinib-phosphate",
         "sirolimus",
         "sorafenib",
         "sunitinib",
@@ -14310,12 +12906,6 @@
         "dasatinib": [
           {
             "name": "Liposarkom (liposarcoma)",
-            "level": "L5"
-          }
-        ],
-        "dasatinib-monohydrate": [
-          {
-            "name": "liposarcoma",
             "level": "L5"
           }
         ],
@@ -14367,12 +12957,6 @@
             "level": "L5"
           }
         ],
-        "ruxolitinib-phosphate": [
-          {
-            "name": "liposarcoma",
-            "level": "L5"
-          }
-        ],
         "sirolimus": [
           {
             "name": "liposarkom (liposarcoma)",
@@ -14399,8 +12983,7 @@
         ]
       },
       "original_drugs": [
-        "eribulin",
-        "eribulin-mesylate"
+        "eribulin"
       ]
     },
     {
@@ -14416,7 +12999,6 @@
         "axitinib",
         "cabozantinib",
         "dasatinib",
-        "dasatinib-monohydrate",
         "everolimus",
         "imatinib",
         "lenvatinib",
@@ -14424,7 +13006,6 @@
         "pazopanib",
         "regorafenib",
         "ruxolitinib",
-        "ruxolitinib-phosphate",
         "sirolimus",
         "sorafenib",
         "sunitinib",
@@ -14450,12 +13031,6 @@
           }
         ],
         "dasatinib": [
-          {
-            "name": "ovarian myxoid liposarcoma",
-            "level": "L5"
-          }
-        ],
-        "dasatinib-monohydrate": [
           {
             "name": "ovarian myxoid liposarcoma",
             "level": "L5"
@@ -14503,12 +13078,6 @@
             "level": "L5"
           }
         ],
-        "ruxolitinib-phosphate": [
-          {
-            "name": "ovarian myxoid liposarcoma",
-            "level": "L5"
-          }
-        ],
         "sirolimus": [
           {
             "name": "ovarian myxoid liposarcoma",
@@ -14546,7 +13115,6 @@
       },
       "related_drugs": [
         "asenapine",
-        "asenapine-maleate",
         "loxapine",
         "lurasidone",
         "paliperidone",
@@ -14554,12 +13122,6 @@
       ],
       "related_basis": {
         "asenapine": [
-          {
-            "name": "congenital disorder of glycosylation with defective fucosylation",
-            "level": "L5"
-          }
-        ],
-        "asenapine-maleate": [
           {
             "name": "congenital disorder of glycosylation with defective fucosylation",
             "level": "L5"
@@ -14602,19 +13164,12 @@
       },
       "related_drugs": [
         "asenapine",
-        "asenapine-maleate",
         "loxapine",
         "lurasidone",
         "paliperidone"
       ],
       "related_basis": {
         "asenapine": [
-          {
-            "name": "syndromic myopia",
-            "level": "L5"
-          }
-        ],
-        "asenapine-maleate": [
           {
             "name": "syndromic myopia",
             "level": "L5"
@@ -14651,7 +13206,6 @@
       },
       "related_drugs": [
         "asenapine",
-        "asenapine-maleate",
         "loxapine",
         "lurasidone",
         "paliperidone",
@@ -14659,12 +13213,6 @@
       ],
       "related_basis": {
         "asenapine": [
-          {
-            "name": "myopia X-linked",
-            "level": "L5"
-          }
-        ],
-        "asenapine-maleate": [
           {
             "name": "myopia X-linked",
             "level": "L5"
@@ -14707,7 +13255,6 @@
       },
       "related_drugs": [
         "asenapine",
-        "asenapine-maleate",
         "loxapine",
         "lurasidone",
         "paliperidone",
@@ -14715,12 +13262,6 @@
       ],
       "related_basis": {
         "asenapine": [
-          {
-            "name": "Charcot-Marie-Tooth disease, demyelinating, type 1G",
-            "level": "L5"
-          }
-        ],
-        "asenapine-maleate": [
           {
             "name": "Charcot-Marie-Tooth disease, demyelinating, type 1G",
             "level": "L5"
@@ -14763,24 +13304,16 @@
       },
       "related_drugs": [
         "asenapine",
-        "asenapine-maleate",
         "entacapone",
         "loxapine",
         "lurasidone",
         "paliperidone",
         "rasagiline",
-        "rasagiline-tartrate",
         "rotigotine",
         "tolcapone"
       ],
       "related_basis": {
         "asenapine": [
-          {
-            "name": "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis",
-            "level": "L5"
-          }
-        ],
-        "asenapine-maleate": [
           {
             "name": "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis",
             "level": "L5"
@@ -14816,12 +13349,6 @@
             "level": "L5"
           }
         ],
-        "rasagiline-tartrate": [
-          {
-            "name": "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis",
-            "level": "L5"
-          }
-        ],
         "rotigotine": [
           {
             "name": "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis",
@@ -14847,7 +13374,6 @@
       },
       "related_drugs": [
         "asenapine",
-        "asenapine-maleate",
         "loxapine",
         "lurasidone",
         "paliperidone",
@@ -14855,12 +13381,6 @@
       ],
       "related_basis": {
         "asenapine": [
-          {
-            "name": "myopia 26, X-linked, female-limited",
-            "level": "L5"
-          }
-        ],
-        "asenapine-maleate": [
           {
             "name": "myopia 26, X-linked, female-limited",
             "level": "L5"
@@ -14903,7 +13423,6 @@
       },
       "related_drugs": [
         "asenapine",
-        "asenapine-maleate",
         "loxapine",
         "lurasidone",
         "paliperidone",
@@ -14911,12 +13430,6 @@
       ],
       "related_basis": {
         "asenapine": [
-          {
-            "name": "atypical glycine encephalopathy",
-            "level": "L5"
-          }
-        ],
-        "asenapine-maleate": [
           {
             "name": "atypical glycine encephalopathy",
             "level": "L5"
@@ -15246,7 +13759,6 @@
         "asfotase-alfa",
         "brolucizumab",
         "etelcalcetide",
-        "etelcalcetide-hydrochloride",
         "hydroxocobalamin",
         "mecasermin",
         "teprotumumab"
@@ -15265,12 +13777,6 @@
           }
         ],
         "etelcalcetide": [
-          {
-            "name": "esophageal varices with bleeding",
-            "level": "L5"
-          }
-        ],
-        "etelcalcetide-hydrochloride": [
           {
             "name": "esophageal varices with bleeding",
             "level": "L5"
@@ -15314,7 +13820,6 @@
         "asfotase-alfa",
         "brolucizumab",
         "etelcalcetide",
-        "etelcalcetide-hydrochloride",
         "hydroxocobalamin",
         "mecasermin",
         "teprotumumab"
@@ -15335,12 +13840,6 @@
         "etelcalcetide": [
           {
             "name": "øsofagusvaricer uten blødning (esophageal varices without bleeding)",
-            "level": "L5"
-          }
-        ],
-        "etelcalcetide-hydrochloride": [
-          {
-            "name": "esophageal varices without bleeding",
             "level": "L5"
           }
         ],
@@ -15463,9 +13962,7 @@
         "etravirine",
         "lamivudine",
         "prucalopride",
-        "prucalopride-succinate",
         "tenofovir-disoproxil",
-        "tenofovir-disoproxil-maleate",
         "tipranavir",
         "zidovudine"
       ],
@@ -15524,19 +14021,7 @@
             "level": "L5"
           }
         ],
-        "prucalopride-succinate": [
-          {
-            "name": "obsolete familial combined hyperlipidemia",
-            "level": "L5"
-          }
-        ],
         "tenofovir-disoproxil": [
-          {
-            "name": "obsolete familial combined hyperlipidemia",
-            "level": "L5"
-          }
-        ],
-        "tenofovir-disoproxil-maleate": [
           {
             "name": "obsolete familial combined hyperlipidemia",
             "level": "L5"
@@ -15964,7 +14449,6 @@
         "nepafenac",
         "spironolactone",
         "treprostinil",
-        "treprostinil-sodium",
         "varenicline"
       ],
       "related_basis": {
@@ -16005,12 +14489,6 @@
           }
         ],
         "treprostinil": [
-          {
-            "name": "congenital hypotrichosis milia",
-            "level": "L5"
-          }
-        ],
-        "treprostinil-sodium": [
           {
             "name": "congenital hypotrichosis milia",
             "level": "L5"
@@ -16282,7 +14760,6 @@
       "related_drugs": [
         "atropine-sulfate",
         "clopidogrel",
-        "clopidogrel-hydrochloride",
         "corifollitropin-alfa",
         "dexmedetomidine-hydrochloride",
         "inclisiran",
@@ -16309,12 +14786,6 @@
           }
         ],
         "clopidogrel": [
-          {
-            "name": "Migrene med hjernestammeaura (migraine with brainstem aura)",
-            "level": "L5"
-          }
-        ],
-        "clopidogrel-hydrochloride": [
           {
             "name": "Migrene med hjernestammeaura (migraine with brainstem aura)",
             "level": "L5"
@@ -16504,7 +14975,6 @@
       "related_drugs": [
         "avapritinib",
         "avatrombopag",
-        "avatrombopag-maleate",
         "cabozantinib",
         "cobimetinib",
         "lusutrombopag",
@@ -16521,12 +14991,6 @@
         "avatrombopag": [
           {
             "name": "Bilateral parasagittal parieto-occipital polymikrogyri (bilateral parasagittal parieto-occipital polymicrogyria)",
-            "level": "L5"
-          }
-        ],
-        "avatrombopag-maleate": [
-          {
-            "name": "bilateral parasagittal parieto-occipital polymicrogyria",
             "level": "L5"
           }
         ],
@@ -16579,7 +15043,6 @@
       "related_drugs": [
         "avapritinib",
         "avatrombopag",
-        "avatrombopag-maleate",
         "cabozantinib",
         "cobimetinib",
         "erdafitinib",
@@ -16597,12 +15060,6 @@
         "avatrombopag": [
           {
             "name": "Amyotrofisk lateral sklerose (amyotrophic lateral sclerosis)",
-            "level": "L5"
-          }
-        ],
-        "avatrombopag-maleate": [
-          {
-            "name": "amyotrophic lateral sclerosis",
             "level": "L5"
           }
         ],
@@ -16735,7 +15192,6 @@
       "related_drugs": [
         "avapritinib",
         "avatrombopag",
-        "avatrombopag-maleate",
         "cobimetinib",
         "lusutrombopag",
         "riluzole",
@@ -16749,12 +15205,6 @@
           }
         ],
         "avatrombopag": [
-          {
-            "name": "lower motor neuron syndrome with late-adult onset",
-            "level": "L5"
-          }
-        ],
-        "avatrombopag-maleate": [
           {
             "name": "lower motor neuron syndrome with late-adult onset",
             "level": "L5"
@@ -16838,7 +15288,6 @@
       "related_drugs": [
         "avapritinib",
         "avatrombopag",
-        "avatrombopag-maleate",
         "cobimetinib",
         "riluzole",
         "tasimelteon"
@@ -16851,12 +15300,6 @@
           }
         ],
         "avatrombopag": [
-          {
-            "name": "monomelic amyotrophy",
-            "level": "L5"
-          }
-        ],
-        "avatrombopag-maleate": [
           {
             "name": "monomelic amyotrophy",
             "level": "L5"
@@ -16894,7 +15337,6 @@
       "related_drugs": [
         "avapritinib",
         "avatrombopag",
-        "avatrombopag-maleate",
         "cobimetinib",
         "riluzole",
         "tasimelteon"
@@ -16907,12 +15349,6 @@
           }
         ],
         "avatrombopag": [
-          {
-            "name": "Mills syndrome",
-            "level": "L5"
-          }
-        ],
-        "avatrombopag-maleate": [
           {
             "name": "Mills syndrome",
             "level": "L5"
@@ -16954,19 +15390,12 @@
       ],
       "related_drugs": [
         "avatrombopag",
-        "avatrombopag-maleate",
         "lomitapide",
         "lusutrombopag",
         "ribociclib-succinate"
       ],
       "related_basis": {
         "avatrombopag": [
-          {
-            "name": "Makrotrombocytopeni med mitralklaffinsuffisiens (marcothrombocytopenia with mitral valve insufficiency)",
-            "level": "L5"
-          }
-        ],
-        "avatrombopag-maleate": [
           {
             "name": "Makrotrombocytopeni med mitralklaffinsuffisiens (marcothrombocytopenia with mitral valve insufficiency)",
             "level": "L5"
@@ -17008,7 +15437,6 @@
       ],
       "related_drugs": [
         "avatrombopag",
-        "avatrombopag-maleate",
         "lomitapide",
         "lusutrombopag",
         "ribociclib-succinate"
@@ -17017,12 +15445,6 @@
         "avatrombopag": [
           {
             "name": "arvelig trombocytopeni med normale blodplater (hereditary thrombocytopenia with normal platelets)",
-            "level": "L5"
-          }
-        ],
-        "avatrombopag-maleate": [
-          {
-            "name": "hereditary thrombocytopenia with normal platelets",
             "level": "L5"
           }
         ],
@@ -17057,18 +15479,11 @@
       },
       "related_drugs": [
         "avatrombopag",
-        "avatrombopag-maleate",
         "lomitapide",
         "lusutrombopag"
       ],
       "related_basis": {
         "avatrombopag": [
-          {
-            "name": "transient neonatal thrombocytopenia",
-            "level": "L5"
-          }
-        ],
-        "avatrombopag-maleate": [
           {
             "name": "transient neonatal thrombocytopenia",
             "level": "L5"
@@ -17104,7 +15519,6 @@
       ],
       "related_drugs": [
         "avatrombopag",
-        "avatrombopag-maleate",
         "lomitapide",
         "lusutrombopag"
       ],
@@ -17112,12 +15526,6 @@
         "avatrombopag": [
           {
             "name": "Tett granula-sykdom (dense granule disease)",
-            "level": "L5"
-          }
-        ],
-        "avatrombopag-maleate": [
-          {
-            "name": "dense granule disease",
             "level": "L5"
           }
         ],
@@ -17470,17 +15878,10 @@
         "Ureter-tuberkulose"
       ],
       "related_drugs": [
-        "avibactam",
-        "avibactam-sodium"
+        "avibactam"
       ],
       "related_basis": {
         "avibactam": [
-          {
-            "name": "Ureter-tuberkulose (ureter tuberculosis)",
-            "level": "L5"
-          }
-        ],
-        "avibactam-sodium": [
           {
             "name": "Ureter-tuberkulose (ureter tuberculosis)",
             "level": "L5"
@@ -17505,17 +15906,10 @@
         "blærebilharzia"
       ],
       "related_drugs": [
-        "avibactam",
-        "avibactam-sodium"
+        "avibactam"
       ],
       "related_basis": {
         "avibactam": [
-          {
-            "name": "urinary schistosomiasis",
-            "level": "L5"
-          }
-        ],
-        "avibactam-sodium": [
           {
             "name": "urinary schistosomiasis",
             "level": "L5"
@@ -17676,7 +16070,6 @@
       "related_drugs": [
         "azathioprine",
         "clopidogrel",
-        "clopidogrel-hydrochloride",
         "daptomycin"
       ],
       "related_basis": {
@@ -17689,12 +16082,6 @@
         "clopidogrel": [
           {
             "name": "slitasjegikt (osteoarthritis)",
-            "level": "L5"
-          }
-        ],
-        "clopidogrel-hydrochloride": [
-          {
-            "name": "osteoarthritis",
             "level": "L5"
           }
         ],
@@ -17788,9 +16175,7 @@
       "related_drugs": [
         "aztreonam",
         "ceftolozane",
-        "ceftolozane-sulfate",
-        "meropenem",
-        "meropenem-trihydrate"
+        "meropenem"
       ],
       "related_basis": {
         "aztreonam": [
@@ -17805,21 +16190,9 @@
             "level": "L5"
           }
         ],
-        "ceftolozane-sulfate": [
-          {
-            "name": "gonococcal urethritis",
-            "level": "L5"
-          }
-        ],
         "meropenem": [
           {
             "name": "gonokokk-uretritt (gonococcal urethritis)",
-            "level": "L5"
-          }
-        ],
-        "meropenem-trihydrate": [
-          {
-            "name": "gonococcal urethritis",
             "level": "L5"
           }
         ]
@@ -17837,9 +16210,7 @@
       "related_drugs": [
         "aztreonam",
         "ceftolozane",
-        "ceftolozane-sulfate",
-        "meropenem",
-        "meropenem-trihydrate"
+        "meropenem"
       ],
       "related_basis": {
         "aztreonam": [
@@ -17854,19 +16225,7 @@
             "level": "L5"
           }
         ],
-        "ceftolozane-sulfate": [
-          {
-            "name": "Ureaplasma urethritis",
-            "level": "L5"
-          }
-        ],
         "meropenem": [
-          {
-            "name": "Ureaplasma urethritis",
-            "level": "L5"
-          }
-        ],
-        "meropenem-trihydrate": [
           {
             "name": "Ureaplasma urethritis",
             "level": "L5"
@@ -17895,7 +16254,6 @@
       "related_drugs": [
         "aztreonam",
         "ceftolozane",
-        "ceftolozane-sulfate",
         "levofloxacin"
       ],
       "related_basis": {
@@ -17906,12 +16264,6 @@
           }
         ],
         "ceftolozane": [
-          {
-            "name": "blood group incompatibility",
-            "level": "L5"
-          }
-        ],
-        "ceftolozane-sulfate": [
           {
             "name": "blood group incompatibility",
             "level": "L5"
@@ -17937,7 +16289,6 @@
       "related_drugs": [
         "aztreonam",
         "ceftolozane",
-        "ceftolozane-sulfate",
         "levofloxacin"
       ],
       "related_basis": {
@@ -17948,12 +16299,6 @@
           }
         ],
         "ceftolozane": [
-          {
-            "name": "premalignant hematological system disease",
-            "level": "L5"
-          }
-        ],
-        "ceftolozane-sulfate": [
           {
             "name": "premalignant hematological system disease",
             "level": "L5"
@@ -18013,8 +16358,7 @@
       },
       "related_drugs": [
         "aztreonam",
-        "ceftolozane",
-        "ceftolozane-sulfate"
+        "ceftolozane"
       ],
       "related_basis": {
         "aztreonam": [
@@ -18024,12 +16368,6 @@
           }
         ],
         "ceftolozane": [
-          {
-            "name": "xanthogranulomatous pyelonephritis",
-            "level": "L5"
-          }
-        ],
-        "ceftolozane-sulfate": [
           {
             "name": "xanthogranulomatous pyelonephritis",
             "level": "L5"
@@ -18059,7 +16397,6 @@
       ],
       "related_drugs": [
         "bedaquiline",
-        "bedaquiline-fumarate",
         "fidaxomicin",
         "letermovir"
       ],
@@ -18067,12 +16404,6 @@
         "bedaquiline": [
           {
             "name": "vulvovaginal candidiasis",
-            "level": "L5"
-          }
-        ],
-        "bedaquiline-fumarate": [
-          {
-            "name": "Vulvovaginal candidiasis",
             "level": "L5"
           }
         ],
@@ -18105,17 +16436,10 @@
         "leverikte"
       ],
       "related_drugs": [
-        "bedaquiline",
-        "bedaquiline-fumarate"
+        "bedaquiline"
       ],
       "related_basis": {
         "bedaquiline": [
-          {
-            "name": "fascioliasis",
-            "level": "L5"
-          }
-        ],
-        "bedaquiline-fumarate": [
           {
             "name": "fascioliasis",
             "level": "L5"
@@ -18140,17 +16464,10 @@
         "ureasyklussykdom"
       ],
       "related_drugs": [
-        "bedaquiline",
-        "bedaquiline-fumarate"
+        "bedaquiline"
       ],
       "related_basis": {
         "bedaquiline": [
-          {
-            "name": "urea cycle disorder",
-            "level": "L5"
-          }
-        ],
-        "bedaquiline-fumarate": [
           {
             "name": "urea cycle disorder",
             "level": "L5"
@@ -18175,17 +16492,10 @@
         "soppinfeksjon i spiserøret"
       ],
       "related_drugs": [
-        "bedaquiline",
-        "bedaquiline-fumarate"
+        "bedaquiline"
       ],
       "related_basis": {
         "bedaquiline": [
-          {
-            "name": "esophageal candidiasis",
-            "level": "L5"
-          }
-        ],
-        "bedaquiline-fumarate": [
           {
             "name": "esophageal candidiasis",
             "level": "L5"
@@ -18990,8 +17300,7 @@
       },
       "original_drugs": [
         "dupilumab",
-        "tacrolimus",
-        "tacrolimus-monohydrate"
+        "tacrolimus"
       ]
     },
     {
@@ -19961,7 +18270,6 @@
         "cabazitaxel",
         "cabotegravir",
         "clopidogrel",
-        "clopidogrel-hydrochloride",
         "daptomycin",
         "eptifibatide",
         "erdafitinib",
@@ -19993,12 +18301,6 @@
         "clopidogrel": [
           {
             "name": "Revmatoid artritt (rheumatoid arthritis)",
-            "level": "L5"
-          }
-        ],
-        "clopidogrel-hydrochloride": [
-          {
-            "name": "rheumatoid arthritis",
             "level": "L5"
           }
         ],
@@ -20490,9 +18792,7 @@
         "clofarabine",
         "cytarabine",
         "dasatinib",
-        "dasatinib-monohydrate",
         "daunorubicin",
-        "daunorubicin-hydrochloride",
         "duvelisib",
         "zanubrutinib"
       ],
@@ -20521,19 +18821,7 @@
             "level": "L5"
           }
         ],
-        "dasatinib-monohydrate": [
-          {
-            "name": "vertebral anomalies and variable endocrine and T-cell dysfunction",
-            "level": "L5"
-          }
-        ],
         "daunorubicin": [
-          {
-            "name": "vertebral anomalies and variable endocrine and T-cell dysfunction",
-            "level": "L5"
-          }
-        ],
-        "daunorubicin-hydrochloride": [
           {
             "name": "vertebral anomalies and variable endocrine and T-cell dysfunction",
             "level": "L5"
@@ -20604,8 +18892,7 @@
       },
       "related_drugs": [
         "brodalumab",
-        "prucalopride",
-        "prucalopride-succinate"
+        "prucalopride"
       ],
       "related_basis": {
         "brodalumab": [
@@ -20615,12 +18902,6 @@
           }
         ],
         "prucalopride": [
-          {
-            "name": "strongyloidiasis",
-            "level": "L5"
-          }
-        ],
-        "prucalopride-succinate": [
           {
             "name": "strongyloidiasis",
             "level": "L5"
@@ -20922,7 +19203,6 @@
         "budesonide",
         "cabotegravir",
         "cilastatin",
-        "cilastatin-sodium",
         "dexrazoxane-hydrochloride",
         "dupilumab",
         "fluticasone-furoate",
@@ -20948,12 +19228,6 @@
         "cilastatin": [
           {
             "name": "Bronkitt (bronchitis)",
-            "level": "L5"
-          }
-        ],
-        "cilastatin-sodium": [
-          {
-            "name": "bronchitis",
             "level": "L5"
           }
         ],
@@ -21036,8 +19310,7 @@
       },
       "original_drugs": [
         "dupilumab",
-        "tacrolimus",
-        "tacrolimus-monohydrate"
+        "tacrolimus"
       ]
     },
     {
@@ -21318,17 +19591,10 @@
         "no": []
       },
       "related_drugs": [
-        "buprenorphine",
-        "buprenorphine-hydrochloride"
+        "buprenorphine"
       ],
       "related_basis": {
         "buprenorphine": [
-          {
-            "name": "lingual-facial-buccal dyskinesia",
-            "level": "L5"
-          }
-        ],
-        "buprenorphine-hydrochloride": [
           {
             "name": "lingual-facial-buccal dyskinesia",
             "level": "L5"
@@ -21351,17 +19617,10 @@
         "kronisk ticslidelse"
       ],
       "related_drugs": [
-        "buprenorphine",
-        "buprenorphine-hydrochloride"
+        "buprenorphine"
       ],
       "related_basis": {
         "buprenorphine": [
-          {
-            "name": "chronic tic disorder",
-            "level": "L5"
-          }
-        ],
-        "buprenorphine-hydrochloride": [
           {
             "name": "chronic tic disorder",
             "level": "L5"
@@ -21386,17 +19645,10 @@
         "CSWS"
       ],
       "related_drugs": [
-        "buprenorphine",
-        "buprenorphine-hydrochloride"
+        "buprenorphine"
       ],
       "related_basis": {
         "buprenorphine": [
-          {
-            "name": "continuous spikes and waves during sleep",
-            "level": "L5"
-          }
-        ],
-        "buprenorphine-hydrochloride": [
           {
             "name": "continuous spikes and waves during sleep",
             "level": "L5"
@@ -21414,17 +19666,10 @@
         "no": []
       },
       "related_drugs": [
-        "buprenorphine",
-        "buprenorphine-hydrochloride"
+        "buprenorphine"
       ],
       "related_basis": {
         "buprenorphine": [
-          {
-            "name": "extrapyramidal and movement disease",
-            "level": "L5"
-          }
-        ],
-        "buprenorphine-hydrochloride": [
           {
             "name": "extrapyramidal and movement disease",
             "level": "L5"
@@ -21447,19 +19692,12 @@
         "Godartede skjelveanfall"
       ],
       "related_drugs": [
-        "buprenorphine",
-        "buprenorphine-hydrochloride"
+        "buprenorphine"
       ],
       "related_basis": {
         "buprenorphine": [
           {
             "name": "Godartede skjelveanfall (benign shuddering attacks)",
-            "level": "L5"
-          }
-        ],
-        "buprenorphine-hydrochloride": [
-          {
-            "name": "benign shuddering attacks",
             "level": "L5"
           }
         ]
@@ -21483,20 +19721,12 @@
       ],
       "related_drugs": [
         "bupropion",
-        "bupropion-hydrochloride",
         "pitolisant",
         "rotigotine",
-        "solriamfetol",
-        "solriamfetol-hydrochloride"
+        "solriamfetol"
       ],
       "related_basis": {
         "bupropion": [
-          {
-            "name": "ADHD (attention deficit-hyperactivity disorder)",
-            "level": "L1"
-          }
-        ],
-        "bupropion-hydrochloride": [
           {
             "name": "ADHD (attention deficit-hyperactivity disorder)",
             "level": "L1"
@@ -21519,12 +19749,6 @@
             "name": "ADHD (attention deficit-hyperactivity disorder)",
             "level": "L2"
           }
-        ],
-        "solriamfetol-hydrochloride": [
-          {
-            "name": "Oppmerksomhetssvikt-hyperaktivitetsforstyrrelse (attention deficit-hyperactivity disorder)",
-            "level": "L1"
-          }
         ]
       },
       "original_drugs": [
@@ -21541,9 +19765,7 @@
       },
       "related_drugs": [
         "bupropion",
-        "bupropion-hydrochloride",
-        "solriamfetol",
-        "solriamfetol-hydrochloride"
+        "solriamfetol"
       ],
       "related_basis": {
         "bupropion": [
@@ -21552,19 +19774,7 @@
             "level": "L5"
           }
         ],
-        "bupropion-hydrochloride": [
-          {
-            "name": "attention deficit hyperactivity disorder, inattentive type",
-            "level": "L5"
-          }
-        ],
         "solriamfetol": [
-          {
-            "name": "attention deficit hyperactivity disorder, inattentive type",
-            "level": "L5"
-          }
-        ],
-        "solriamfetol-hydrochloride": [
           {
             "name": "attention deficit hyperactivity disorder, inattentive type",
             "level": "L5"
@@ -21594,26 +19804,16 @@
       ],
       "related_drugs": [
         "bupropion",
-        "bupropion-hydrochloride",
         "guanfacine",
-        "guanfacine-hydrochloride",
         "methylphenidate",
-        "methylphenidate-hydrochloride",
         "pitolisant",
         "rotigotine",
-        "solriamfetol",
-        "solriamfetol-hydrochloride"
+        "solriamfetol"
       ],
       "related_basis": {
         "bupropion": [
           {
             "name": "Aarskog-Scott-syndrom (faciodigitogenital syndrome)",
-            "level": "L5"
-          }
-        ],
-        "bupropion-hydrochloride": [
-          {
-            "name": "faciodigitogenital syndrome",
             "level": "L5"
           }
         ],
@@ -21623,21 +19823,9 @@
             "level": "L5"
           }
         ],
-        "guanfacine-hydrochloride": [
-          {
-            "name": "Aarskog-syndrom (faciodigitogenital syndrome)",
-            "level": "L5"
-          }
-        ],
         "methylphenidate": [
           {
             "name": "Aarskog-Scott-syndrom (faciodigitogenital syndrome)",
-            "level": "L5"
-          }
-        ],
-        "methylphenidate-hydrochloride": [
-          {
-            "name": "Faciodigitogenitalt syndrom (faciodigitogenital syndrome)",
             "level": "L5"
           }
         ],
@@ -21656,12 +19844,6 @@
         "solriamfetol": [
           {
             "name": "Aarskog-Scott-syndrom (faciodigitogenital syndrome)",
-            "level": "L5"
-          }
-        ],
-        "solriamfetol-hydrochloride": [
-          {
-            "name": "faciodigitogenital syndrome",
             "level": "L5"
           }
         ]
@@ -21683,22 +19865,12 @@
       ],
       "related_drugs": [
         "bupropion",
-        "bupropion-hydrochloride",
         "guanfacine",
-        "guanfacine-hydrochloride",
         "methylphenidate",
-        "methylphenidate-hydrochloride",
-        "solriamfetol",
-        "solriamfetol-hydrochloride"
+        "solriamfetol"
       ],
       "related_basis": {
         "bupropion": [
-          {
-            "name": "specific developmental disorder",
-            "level": "L5"
-          }
-        ],
-        "bupropion-hydrochloride": [
           {
             "name": "specific developmental disorder",
             "level": "L5"
@@ -21710,31 +19882,13 @@
             "level": "L5"
           }
         ],
-        "guanfacine-hydrochloride": [
-          {
-            "name": "specific developmental disorder",
-            "level": "L5"
-          }
-        ],
         "methylphenidate": [
           {
             "name": "specific developmental disorder",
             "level": "L5"
           }
         ],
-        "methylphenidate-hydrochloride": [
-          {
-            "name": "specific developmental disorder",
-            "level": "L5"
-          }
-        ],
         "solriamfetol": [
-          {
-            "name": "specific developmental disorder",
-            "level": "L5"
-          }
-        ],
-        "solriamfetol-hydrochloride": [
           {
             "name": "specific developmental disorder",
             "level": "L5"
@@ -21753,22 +19907,12 @@
       },
       "related_drugs": [
         "bupropion",
-        "bupropion-hydrochloride",
         "guanfacine",
-        "guanfacine-hydrochloride",
         "methylphenidate",
-        "methylphenidate-hydrochloride",
-        "solriamfetol",
-        "solriamfetol-hydrochloride"
+        "solriamfetol"
       ],
       "related_basis": {
         "bupropion": [
-          {
-            "name": "chondromyxoid fibroma",
-            "level": "L5"
-          }
-        ],
-        "bupropion-hydrochloride": [
           {
             "name": "chondromyxoid fibroma",
             "level": "L5"
@@ -21780,31 +19924,13 @@
             "level": "L5"
           }
         ],
-        "guanfacine-hydrochloride": [
-          {
-            "name": "chondromyxoid fibroma",
-            "level": "L5"
-          }
-        ],
         "methylphenidate": [
           {
             "name": "chondromyxoid fibroma",
             "level": "L5"
           }
         ],
-        "methylphenidate-hydrochloride": [
-          {
-            "name": "chondromyxoid fibroma",
-            "level": "L5"
-          }
-        ],
         "solriamfetol": [
-          {
-            "name": "chondromyxoid fibroma",
-            "level": "L5"
-          }
-        ],
-        "solriamfetol-hydrochloride": [
           {
             "name": "chondromyxoid fibroma",
             "level": "L5"
@@ -21830,9 +19956,7 @@
       ],
       "related_drugs": [
         "bupropion",
-        "bupropion-hydrochloride",
-        "fenfluramine",
-        "fenfluramine-hydrochloride"
+        "fenfluramine"
       ],
       "related_basis": {
         "bupropion": [
@@ -21841,21 +19965,9 @@
             "level": "L5"
           }
         ],
-        "bupropion-hydrochloride": [
-          {
-            "name": "proximal 16p11.2 microdeletion syndrome",
-            "level": "L5"
-          }
-        ],
         "fenfluramine": [
           {
             "name": "Proksimalt 16p11.2-mikrodelesjonssyndrom (proximal 16p11.2 microdeletion syndrome)",
-            "level": "L5"
-          }
-        ],
-        "fenfluramine-hydrochloride": [
-          {
-            "name": "Proximal 16p11.2 microdeletion syndrome",
             "level": "L5"
           }
         ]
@@ -21877,9 +19989,7 @@
       ],
       "related_drugs": [
         "bupropion",
-        "bupropion-hydrochloride",
         "fenfluramine",
-        "fenfluramine-hydrochloride",
         "orlistat"
       ],
       "related_basis": {
@@ -21889,21 +19999,9 @@
             "level": "L5"
           }
         ],
-        "bupropion-hydrochloride": [
-          {
-            "name": "hypervitaminosis",
-            "level": "L5"
-          }
-        ],
         "fenfluramine": [
           {
             "name": "Hypervitaminose (hypervitaminosis)",
-            "level": "L5"
-          }
-        ],
-        "fenfluramine-hydrochloride": [
-          {
-            "name": "hypervitaminosis",
             "level": "L5"
           }
         ],
@@ -21925,17 +20023,10 @@
         "no": []
       },
       "related_drugs": [
-        "bupropion",
-        "bupropion-hydrochloride"
+        "bupropion"
       ],
       "related_basis": {
         "bupropion": [
-          {
-            "name": "trigeminal nerve neoplasm",
-            "level": "L5"
-          }
-        ],
-        "bupropion-hydrochloride": [
           {
             "name": "trigeminal nerve neoplasm",
             "level": "L5"
@@ -21967,7 +20058,6 @@
         "eltrombopag",
         "enfortumab-vedotin",
         "entecavir",
-        "entecavir-monohydrate",
         "fulvestrant",
         "glecaprevir",
         "grazoprevir",
@@ -21976,7 +20066,6 @@
         "pibrentasvir",
         "pravastatin",
         "prucalopride",
-        "prucalopride-succinate",
         "remdesivir",
         "rivaroxaban",
         "simvastatin",
@@ -22041,12 +20130,6 @@
             "level": "L5"
           }
         ],
-        "entecavir-monohydrate": [
-          {
-            "name": "HIV infectious disease",
-            "level": "L5"
-          }
-        ],
         "fulvestrant": [
           {
             "name": "HIV-infeksjon (HIV infectious disease)",
@@ -22092,12 +20175,6 @@
         "prucalopride": [
           {
             "name": "HIV-infeksjon (HIV infectious disease)",
-            "level": "L5"
-          }
-        ],
-        "prucalopride-succinate": [
-          {
-            "name": "HIV infectious disease",
             "level": "L5"
           }
         ],
@@ -22175,8 +20252,7 @@
       "related_drugs": [
         "busulfan",
         "nepafenac",
-        "octreotide",
-        "octreotide-hydrochloride"
+        "octreotide"
       ],
       "related_basis": {
         "busulfan": [
@@ -22192,12 +20268,6 @@
           }
         ],
         "octreotide": [
-          {
-            "name": "seborrheic keratosis",
-            "level": "L5"
-          }
-        ],
-        "octreotide-hydrochloride": [
           {
             "name": "seborrheic keratosis",
             "level": "L5"
@@ -22225,7 +20295,6 @@
         "cabazitaxel",
         "eptifibatide",
         "melphalan",
-        "melphalan-hydrochloride",
         "sorafenib",
         "topotecan",
         "trabectedin"
@@ -22246,12 +20315,6 @@
         "melphalan": [
           {
             "name": "Brystkreft hos kvinner (female breast carcinoma)",
-            "level": "L5"
-          }
-        ],
-        "melphalan-hydrochloride": [
-          {
-            "name": "Kvinnelig brystkarsinom (female breast carcinoma)",
             "level": "L5"
           }
         ],
@@ -22479,7 +20542,6 @@
         "clofarabine",
         "cytarabine",
         "daunorubicin",
-        "daunorubicin-hydrochloride",
         "zanubrutinib"
       ],
       "related_basis": {
@@ -22502,12 +20564,6 @@
           }
         ],
         "daunorubicin": [
-          {
-            "name": "neuroblastoma",
-            "level": "L5"
-          }
-        ],
-        "daunorubicin-hydrochloride": [
           {
             "name": "neuroblastoma",
             "level": "L5"
@@ -22600,7 +20656,6 @@
       ],
       "related_drugs": [
         "caffeine",
-        "caffeine-citrate",
         "desloratadine",
         "glycine",
         "phenylephrine",
@@ -22610,12 +20665,6 @@
         "caffeine": [
           {
             "name": "nesehulesykdom (nasal cavity disease)",
-            "level": "L5"
-          }
-        ],
-        "caffeine-citrate": [
-          {
-            "name": "Nasal cavity disease",
             "level": "L5"
           }
         ],
@@ -22661,17 +20710,10 @@
       ],
       "related_drugs": [
         "caffeine",
-        "caffeine-citrate",
         "palbociclib"
       ],
       "related_basis": {
         "caffeine": [
-          {
-            "name": "thrombotic disease",
-            "level": "L5"
-          }
-        ],
-        "caffeine-citrate": [
           {
             "name": "thrombotic disease",
             "level": "L5"
@@ -22701,7 +20743,6 @@
       ],
       "related_drugs": [
         "caffeine",
-        "caffeine-citrate",
         "lacosamide",
         "lidocaine",
         "prilocaine"
@@ -22710,12 +20751,6 @@
         "caffeine": [
           {
             "name": "Papillær konjunktivitt (papillary conjunctivitis)",
-            "level": "L5"
-          }
-        ],
-        "caffeine-citrate": [
-          {
-            "name": "papillary conjunctivitis",
             "level": "L5"
           }
         ],
@@ -22755,17 +20790,10 @@
       ],
       "related_drugs": [
         "caffeine",
-        "caffeine-citrate",
         "prilocaine"
       ],
       "related_basis": {
         "caffeine": [
-          {
-            "name": "neuralgia",
-            "level": "L5"
-          }
-        ],
-        "caffeine-citrate": [
           {
             "name": "neuralgia",
             "level": "L5"
@@ -22779,8 +20807,7 @@
         ]
       },
       "original_drugs": [
-        "duloxetine",
-        "duloxetine-hydrochloride"
+        "duloxetine"
       ]
     },
     {
@@ -22799,17 +20826,10 @@
         "glossodyni"
       ],
       "related_drugs": [
-        "caffeine",
-        "caffeine-citrate"
+        "caffeine"
       ],
       "related_basis": {
         "caffeine": [
-          {
-            "name": "glossodynia",
-            "level": "L5"
-          }
-        ],
-        "caffeine-citrate": [
           {
             "name": "glossodynia",
             "level": "L5"
@@ -22834,17 +20854,10 @@
         "kokcygodyni"
       ],
       "related_drugs": [
-        "caffeine",
-        "caffeine-citrate"
+        "caffeine"
       ],
       "related_basis": {
         "caffeine": [
-          {
-            "name": "coccygodynia",
-            "level": "L5"
-          }
-        ],
-        "caffeine-citrate": [
           {
             "name": "coccygodynia",
             "level": "L5"
@@ -22867,17 +20880,10 @@
         "venesykdom"
       ],
       "related_drugs": [
-        "caffeine",
-        "caffeine-citrate"
+        "caffeine"
       ],
       "related_basis": {
         "caffeine": [
-          {
-            "name": "vein disease",
-            "level": "L5"
-          }
-        ],
-        "caffeine-citrate": [
           {
             "name": "vein disease",
             "level": "L5"
@@ -23323,17 +21329,10 @@
         "no": []
       },
       "related_drugs": [
-        "ceftolozane",
-        "ceftolozane-sulfate"
+        "ceftolozane"
       ],
       "related_basis": {
         "ceftolozane": [
-          {
-            "name": "uterine inflammatory disease",
-            "level": "L5"
-          }
-        ],
-        "ceftolozane-sulfate": [
           {
             "name": "uterine inflammatory disease",
             "level": "L5"
@@ -23356,17 +21355,10 @@
         "urogenital tuberkulose"
       ],
       "related_drugs": [
-        "ceftolozane",
-        "ceftolozane-sulfate"
+        "ceftolozane"
       ],
       "related_basis": {
         "ceftolozane": [
-          {
-            "name": "urogenital tuberculosis",
-            "level": "L5"
-          }
-        ],
-        "ceftolozane-sulfate": [
           {
             "name": "urogenital tuberculosis",
             "level": "L5"
@@ -24156,7 +22148,6 @@
         "enfortumab-vedotin",
         "prasugrel",
         "prucalopride",
-        "prucalopride-succinate",
         "remdesivir"
       ],
       "related_basis": {
@@ -24199,12 +22190,6 @@
         "prucalopride": [
           {
             "name": "Homozygot familiær hyperkolesterolemi (homozygous familial hypercholesterolemia)",
-            "level": "L5"
-          }
-        ],
-        "prucalopride-succinate": [
-          {
-            "name": "homozygous familial hypercholesterolemia",
             "level": "L5"
           }
         ],
@@ -24708,20 +22693,13 @@
         "MRSA"
       ],
       "related_drugs": [
-        "cilastatin",
-        "cilastatin-sodium"
+        "cilastatin"
       ],
       "related_basis": {
         "cilastatin": [
           {
             "name": "Staphylococcus aureus-infeksjon (staphylococcus aureus infection)",
             "level": "L3"
-          }
-        ],
-        "cilastatin-sodium": [
-          {
-            "name": "Staphylococcus aureus-infeksjon (staphylococcus aureus infection)",
-            "level": "L5"
           }
         ]
       },
@@ -24746,9 +22724,7 @@
       ],
       "related_drugs": [
         "cilastatin",
-        "cilastatin-sodium",
-        "imipenem",
-        "imipenem-monohydrate"
+        "imipenem"
       ],
       "related_basis": {
         "cilastatin": [
@@ -24757,19 +22733,7 @@
             "level": "L5"
           }
         ],
-        "cilastatin-sodium": [
-          {
-            "name": "chronic rhinosinusitis",
-            "level": "L5"
-          }
-        ],
         "imipenem": [
-          {
-            "name": "chronic rhinosinusitis",
-            "level": "L5"
-          }
-        ],
-        "imipenem-monohydrate": [
           {
             "name": "chronic rhinosinusitis",
             "level": "L5"
@@ -24788,9 +22752,7 @@
       },
       "related_drugs": [
         "cilastatin",
-        "cilastatin-sodium",
-        "imipenem",
-        "imipenem-monohydrate"
+        "imipenem"
       ],
       "related_basis": {
         "cilastatin": [
@@ -24799,19 +22761,7 @@
             "level": "L5"
           }
         ],
-        "cilastatin-sodium": [
-          {
-            "name": "chronic ethmoidal sinusitis",
-            "level": "L5"
-          }
-        ],
         "imipenem": [
-          {
-            "name": "chronic ethmoidal sinusitis",
-            "level": "L5"
-          }
-        ],
-        "imipenem-monohydrate": [
           {
             "name": "chronic ethmoidal sinusitis",
             "level": "L5"
@@ -24837,9 +22787,7 @@
       ],
       "related_drugs": [
         "cilastatin",
-        "cilastatin-sodium",
-        "imipenem",
-        "imipenem-monohydrate"
+        "imipenem"
       ],
       "related_basis": {
         "cilastatin": [
@@ -24848,19 +22796,7 @@
             "level": "L5"
           }
         ],
-        "cilastatin-sodium": [
-          {
-            "name": "sinusitis",
-            "level": "L5"
-          }
-        ],
         "imipenem": [
-          {
-            "name": "sinusitis",
-            "level": "L5"
-          }
-        ],
-        "imipenem-monohydrate": [
           {
             "name": "sinusitis",
             "level": "L5"
@@ -24886,7 +22822,6 @@
         "cladribine",
         "docetaxel",
         "doxorubicin",
-        "doxorubicin-hydrochloride",
         "everolimus",
         "methotrexate",
         "paclitaxel"
@@ -24907,12 +22842,6 @@
         "doxorubicin": [
           {
             "name": "parameningeal embryonal rabdomyosarkom (parameningeal embryonal rhabdomyosarcoma)",
-            "level": "L5"
-          }
-        ],
-        "doxorubicin-hydrochloride": [
-          {
-            "name": "parameningeal embryonal rhabdomyosarcoma",
             "level": "L5"
           }
         ],
@@ -24949,7 +22878,6 @@
         "cladribine",
         "docetaxel",
         "doxorubicin",
-        "doxorubicin-hydrochloride",
         "everolimus",
         "methotrexate",
         "paclitaxel"
@@ -24968,12 +22896,6 @@
           }
         ],
         "doxorubicin": [
-          {
-            "name": "botryoid-type embryonal rhabdomyosarcoma of the vagina",
-            "level": "L5"
-          }
-        ],
-        "doxorubicin-hydrochloride": [
           {
             "name": "botryoid-type embryonal rhabdomyosarcoma of the vagina",
             "level": "L5"
@@ -25117,7 +23039,6 @@
         "clofarabine",
         "cytarabine",
         "daunorubicin",
-        "daunorubicin-hydrochloride",
         "zanubrutinib"
       ],
       "related_basis": {
@@ -25134,12 +23055,6 @@
           }
         ],
         "daunorubicin": [
-          {
-            "name": "retroperitoneal neoplasm",
-            "level": "L5"
-          }
-        ],
-        "daunorubicin-hydrochloride": [
           {
             "name": "retroperitoneal neoplasm",
             "level": "L5"
@@ -25199,17 +23114,10 @@
       ],
       "related_drugs": [
         "clopidogrel",
-        "clopidogrel-hydrochloride",
         "pregabalin"
       ],
       "related_basis": {
         "clopidogrel": [
-          {
-            "name": "tendinitis",
-            "level": "L5"
-          }
-        ],
-        "clopidogrel-hydrochloride": [
           {
             "name": "tendinitis",
             "level": "L5"
@@ -25234,17 +23142,10 @@
       },
       "related_drugs": [
         "clopidogrel",
-        "clopidogrel-hydrochloride",
         "pregabalin"
       ],
       "related_basis": {
         "clopidogrel": [
-          {
-            "name": "idiopathic granulomatous myositis",
-            "level": "L5"
-          }
-        ],
-        "clopidogrel-hydrochloride": [
           {
             "name": "idiopathic granulomatous myositis",
             "level": "L5"
@@ -25269,17 +23170,10 @@
       },
       "related_drugs": [
         "clopidogrel",
-        "clopidogrel-hydrochloride",
         "pregabalin"
       ],
       "related_basis": {
         "clopidogrel": [
-          {
-            "name": "myositis fibrosa",
-            "level": "L5"
-          }
-        ],
-        "clopidogrel-hydrochloride": [
           {
             "name": "myositis fibrosa",
             "level": "L5"
@@ -25433,7 +23327,6 @@
       "related_drugs": [
         "cytarabine",
         "daunorubicin",
-        "daunorubicin-hydrochloride",
         "mercaptopurine"
       ],
       "related_basis": {
@@ -25446,12 +23339,6 @@
         "daunorubicin": [
           {
             "name": "Småcellet lungekarsinom (small cell lung carcinoma)",
-            "level": "L5"
-          }
-        ],
-        "daunorubicin-hydrochloride": [
-          {
-            "name": "small cell lung carcinoma",
             "level": "L5"
           }
         ],
@@ -25484,10 +23371,8 @@
       "related_drugs": [
         "cytarabine",
         "daunorubicin",
-        "daunorubicin-hydrochloride",
         "docetaxel",
         "doxorubicin",
-        "doxorubicin-hydrochloride",
         "mercaptopurine",
         "methotrexate"
       ],
@@ -25504,12 +23389,6 @@
             "level": "L5"
           }
         ],
-        "daunorubicin-hydrochloride": [
-          {
-            "name": "primary pulmonary lymphoma",
-            "level": "L5"
-          }
-        ],
         "docetaxel": [
           {
             "name": "primary pulmonary lymphoma",
@@ -25517,12 +23396,6 @@
           }
         ],
         "doxorubicin": [
-          {
-            "name": "primary pulmonary lymphoma",
-            "level": "L5"
-          }
-        ],
-        "doxorubicin-hydrochloride": [
           {
             "name": "primary pulmonary lymphoma",
             "level": "L5"
@@ -25554,7 +23427,6 @@
       "related_drugs": [
         "cytarabine",
         "doxorubicin",
-        "doxorubicin-hydrochloride",
         "mercaptopurine",
         "methotrexate"
       ],
@@ -25566,12 +23438,6 @@
           }
         ],
         "doxorubicin": [
-          {
-            "name": "well-differentiated fetal adenocarcinoma of the lung",
-            "level": "L5"
-          }
-        ],
-        "doxorubicin-hydrochloride": [
           {
             "name": "well-differentiated fetal adenocarcinoma of the lung",
             "level": "L5"
@@ -25608,10 +23474,8 @@
       "related_drugs": [
         "cytarabine",
         "daunorubicin",
-        "daunorubicin-hydrochloride",
         "docetaxel",
         "doxorubicin",
-        "doxorubicin-hydrochloride",
         "mercaptopurine",
         "methotrexate"
       ],
@@ -25628,12 +23492,6 @@
             "level": "L5"
           }
         ],
-        "daunorubicin-hydrochloride": [
-          {
-            "name": "pulmonary blastoma",
-            "level": "L5"
-          }
-        ],
         "docetaxel": [
           {
             "name": "Lungeblastom (pulmonary blastoma)",
@@ -25643,12 +23501,6 @@
         "doxorubicin": [
           {
             "name": "Lungeblastom (pulmonary blastoma)",
-            "level": "L5"
-          }
-        ],
-        "doxorubicin-hydrochloride": [
-          {
-            "name": "pulmonary blastoma",
             "level": "L5"
           }
         ],
@@ -25706,9 +23558,7 @@
         "prasugrel",
         "pravastatin",
         "prucalopride",
-        "prucalopride-succinate",
-        "raloxifene",
-        "raloxifene-hydrochloride"
+        "raloxifene"
       ],
       "related_basis": {
         "dabigatran-etexilate": [
@@ -25735,21 +23585,9 @@
             "level": "L5"
           }
         ],
-        "prucalopride-succinate": [
-          {
-            "name": "Hypoalfalipoproteinemi (hypoalphalipoproteinemia)",
-            "level": "L5"
-          }
-        ],
         "raloxifene": [
           {
             "name": "Hypoalfalipoproteinemi (hypoalphalipoproteinemia)",
-            "level": "L5"
-          }
-        ],
-        "raloxifene-hydrochloride": [
-          {
-            "name": "hypoalphalipoproteinemia",
             "level": "L5"
           }
         ]
@@ -25771,19 +23609,12 @@
       ],
       "related_drugs": [
         "dalbavancin",
-        "dalbavancin-hydrochloride",
         "tobramycin"
       ],
       "related_basis": {
         "dalbavancin": [
           {
             "name": "postinfeksiøs vaskulitt (postinfectious vasculitis)",
-            "level": "L5"
-          }
-        ],
-        "dalbavancin-hydrochloride": [
-          {
-            "name": "Postinfeksiøs vaskulitt (postinfectious vasculitis)",
             "level": "L5"
           }
         ],
@@ -25806,17 +23637,10 @@
       },
       "related_drugs": [
         "dalbavancin",
-        "dalbavancin-hydrochloride",
         "tobramycin"
       ],
       "related_basis": {
         "dalbavancin": [
-          {
-            "name": "post-bacterial disorder",
-            "level": "L5"
-          }
-        ],
-        "dalbavancin-hydrochloride": [
           {
             "name": "post-bacterial disorder",
             "level": "L5"
@@ -25848,17 +23672,10 @@
       ],
       "related_drugs": [
         "dalbavancin",
-        "dalbavancin-hydrochloride",
         "tobramycin"
       ],
       "related_basis": {
         "dalbavancin": [
-          {
-            "name": "post-infectious syndrome",
-            "level": "L5"
-          }
-        ],
-        "dalbavancin-hydrochloride": [
           {
             "name": "post-infectious syndrome",
             "level": "L5"
@@ -25883,17 +23700,10 @@
       },
       "related_drugs": [
         "dalbavancin",
-        "dalbavancin-hydrochloride",
         "tobramycin"
       ],
       "related_basis": {
         "dalbavancin": [
-          {
-            "name": "infective urethral stricture",
-            "level": "L5"
-          }
-        ],
-        "dalbavancin-hydrochloride": [
           {
             "name": "infective urethral stricture",
             "level": "L5"
@@ -25923,17 +23733,10 @@
       ],
       "related_drugs": [
         "dalbavancin",
-        "dalbavancin-hydrochloride",
         "tobramycin"
       ],
       "related_basis": {
         "dalbavancin": [
-          {
-            "name": "Chagas cardiomyopathy",
-            "level": "L5"
-          }
-        ],
-        "dalbavancin-hydrochloride": [
           {
             "name": "Chagas cardiomyopathy",
             "level": "L5"
@@ -25963,17 +23766,10 @@
       ],
       "related_drugs": [
         "dalbavancin",
-        "dalbavancin-hydrochloride",
         "tobramycin"
       ],
       "related_basis": {
         "dalbavancin": [
-          {
-            "name": "infection-related hemolytic uremic syndrome",
-            "level": "L5"
-          }
-        ],
-        "dalbavancin-hydrochloride": [
           {
             "name": "infection-related hemolytic uremic syndrome",
             "level": "L5"
@@ -26005,17 +23801,10 @@
       ],
       "related_drugs": [
         "dalbavancin",
-        "dalbavancin-hydrochloride",
         "tobramycin"
       ],
       "related_basis": {
         "dalbavancin": [
-          {
-            "name": "otitis externa",
-            "level": "L5"
-          }
-        ],
-        "dalbavancin-hydrochloride": [
           {
             "name": "otitis externa",
             "level": "L5"
@@ -26045,17 +23834,10 @@
       ],
       "related_drugs": [
         "dalbavancin",
-        "dalbavancin-hydrochloride",
         "oritavancin"
       ],
       "related_basis": {
         "dalbavancin": [
-          {
-            "name": "ophthalmic herpes zoster",
-            "level": "L5"
-          }
-        ],
-        "dalbavancin-hydrochloride": [
           {
             "name": "ophthalmic herpes zoster",
             "level": "L5"
@@ -26086,17 +23868,10 @@
         "mononukleose"
       ],
       "related_drugs": [
-        "dalbavancin",
-        "dalbavancin-hydrochloride"
+        "dalbavancin"
       ],
       "related_basis": {
         "dalbavancin": [
-          {
-            "name": "infectious mononucleosis",
-            "level": "L5"
-          }
-        ],
-        "dalbavancin-hydrochloride": [
           {
             "name": "infectious mononucleosis",
             "level": "L5"
@@ -26119,17 +23894,10 @@
         "orbitacellulitt"
       ],
       "related_drugs": [
-        "dalbavancin",
-        "dalbavancin-hydrochloride"
+        "dalbavancin"
       ],
       "related_basis": {
         "dalbavancin": [
-          {
-            "name": "orbital cellulitis",
-            "level": "L5"
-          }
-        ],
-        "dalbavancin-hydrochloride": [
           {
             "name": "orbital cellulitis",
             "level": "L5"
@@ -26458,7 +24226,6 @@
       ],
       "related_drugs": [
         "daunorubicin",
-        "daunorubicin-hydrochloride",
         "duvelisib",
         "idelalisib",
         "mercaptopurine",
@@ -26471,12 +24238,6 @@
           {
             "name": "Hodgkins lymfom (Hodgkins lymphoma)",
             "level": "L3"
-          }
-        ],
-        "daunorubicin-hydrochloride": [
-          {
-            "name": "Hodgkins lymfom (Hodgkins lymphoma)",
-            "level": "L5"
           }
         ],
         "duvelisib": [
@@ -26527,17 +24288,10 @@
         "no": []
       },
       "related_drugs": [
-        "daunorubicin",
-        "daunorubicin-hydrochloride"
+        "daunorubicin"
       ],
       "related_basis": {
         "daunorubicin": [
-          {
-            "name": "ALK-positive large B-cell lymphoma",
-            "level": "L5"
-          }
-        ],
-        "daunorubicin-hydrochloride": [
           {
             "name": "ALK-positive large B-cell lymphoma",
             "level": "L5"
@@ -26560,17 +24314,10 @@
         "adenosarkom"
       ],
       "related_drugs": [
-        "daunorubicin",
-        "daunorubicin-hydrochloride"
+        "daunorubicin"
       ],
       "related_basis": {
         "daunorubicin": [
-          {
-            "name": "adenosarcoma",
-            "level": "L5"
-          }
-        ],
-        "daunorubicin-hydrochloride": [
           {
             "name": "adenosarcoma",
             "level": "L5"
@@ -26597,7 +24344,6 @@
       "related_drugs": [
         "deferasirox",
         "entecavir",
-        "entecavir-monohydrate",
         "givosiran",
         "lamivudine"
       ],
@@ -26611,12 +24357,6 @@
         "entecavir": [
           {
             "name": "kronisk hepatitt C-virusinfeksjon (chronic hepatitis C virus infection)",
-            "level": "L5"
-          }
-        ],
-        "entecavir-monohydrate": [
-          {
-            "name": "Kronisk hepatitt C-virusinfeksjon (chronic hepatitis C virus infection)",
             "level": "L5"
           }
         ],
@@ -27223,7 +24963,6 @@
         "ketorolac",
         "lidocaine",
         "olopatadine",
-        "olopatadine-hydrochloride",
         "prilocaine"
       ],
       "related_basis": {
@@ -27248,12 +24987,6 @@
         "olopatadine": [
           {
             "name": "Rosacea-konjunktivitt (rosacea conjunctivitis)",
-            "level": "L5"
-          }
-        ],
-        "olopatadine-hydrochloride": [
-          {
-            "name": "rosacea conjunctivitis",
             "level": "L5"
           }
         ],
@@ -27591,8 +25324,7 @@
       },
       "original_drugs": [
         "ciclosporin",
-        "olopatadine",
-        "olopatadine-hydrochloride"
+        "olopatadine"
       ]
     },
     {
@@ -27649,8 +25381,7 @@
       ],
       "related_drugs": [
         "dexrazoxane-hydrochloride",
-        "meropenem",
-        "meropenem-trihydrate"
+        "meropenem"
       ],
       "related_basis": {
         "dexrazoxane-hydrochloride": [
@@ -27660,12 +25391,6 @@
           }
         ],
         "meropenem": [
-          {
-            "name": "laryngitis",
-            "level": "L5"
-          }
-        ],
-        "meropenem-trihydrate": [
           {
             "name": "laryngitis",
             "level": "L5"
@@ -27736,8 +25461,7 @@
         ]
       },
       "original_drugs": [
-        "pentosan-polysulfate",
-        "pentosan-polysulfate-sodium"
+        "pentosan-polysulfate"
       ]
     },
     {
@@ -28409,17 +26133,10 @@
         "akutt monocyttleukemi"
       ],
       "related_drugs": [
-        "doxorubicin",
-        "doxorubicin-hydrochloride"
+        "doxorubicin"
       ],
       "related_basis": {
         "doxorubicin": [
-          {
-            "name": "monocytic leukemia",
-            "level": "L5"
-          }
-        ],
-        "doxorubicin-hydrochloride": [
           {
             "name": "monocytic leukemia",
             "level": "L5"
@@ -28443,8 +26160,7 @@
       ],
       "related_drugs": [
         "dronedarone",
-        "vernakalant",
-        "vernakalant-hydrochloride"
+        "vernakalant"
       ],
       "related_basis": {
         "dronedarone": [
@@ -28454,12 +26170,6 @@
           }
         ],
         "vernakalant": [
-          {
-            "name": "Hjerneslag (stroke disorder)",
-            "level": "L5"
-          }
-        ],
-        "vernakalant-hydrochloride": [
           {
             "name": "Hjerneslag (stroke disorder)",
             "level": "L5"
@@ -28478,8 +26188,7 @@
       },
       "related_drugs": [
         "dronedarone",
-        "vernakalant",
-        "vernakalant-hydrochloride"
+        "vernakalant"
       ],
       "related_basis": {
         "dronedarone": [
@@ -28489,12 +26198,6 @@
           }
         ],
         "vernakalant": [
-          {
-            "name": "sick sinus syndrome 2, autosomal dominant",
-            "level": "L5"
-          }
-        ],
-        "vernakalant-hydrochloride": [
           {
             "name": "sick sinus syndrome 2, autosomal dominant",
             "level": "L5"
@@ -28521,7 +26224,6 @@
         "esomeprazole",
         "pantoprazole",
         "raloxifene",
-        "raloxifene-hydrochloride",
         "teriparatide"
       ],
       "related_basis": {
@@ -28549,12 +26251,6 @@
             "level": "L5"
           }
         ],
-        "raloxifene-hydrochloride": [
-          {
-            "name": "duodenal obstruction",
-            "level": "L5"
-          }
-        ],
         "teriparatide": [
           {
             "name": "duodenalobstruksjon (duodenal obstruction)",
@@ -28574,8 +26270,7 @@
       },
       "related_drugs": [
         "dronedarone",
-        "vernakalant",
-        "vernakalant-hydrochloride"
+        "vernakalant"
       ],
       "related_basis": {
         "dronedarone": [
@@ -28585,12 +26280,6 @@
           }
         ],
         "vernakalant": [
-          {
-            "name": "sarcoglycanopathy",
-            "level": "L5"
-          }
-        ],
-        "vernakalant-hydrochloride": [
           {
             "name": "sarcoglycanopathy",
             "level": "L5"
@@ -28609,8 +26298,7 @@
       },
       "related_drugs": [
         "dronedarone",
-        "vernakalant",
-        "vernakalant-hydrochloride"
+        "vernakalant"
       ],
       "related_basis": {
         "dronedarone": [
@@ -28620,12 +26308,6 @@
           }
         ],
         "vernakalant": [
-          {
-            "name": "Wildervanck syndrome",
-            "level": "L5"
-          }
-        ],
-        "vernakalant-hydrochloride": [
           {
             "name": "Wildervanck syndrome",
             "level": "L5"
@@ -28651,17 +26333,10 @@
       ],
       "related_drugs": [
         "duloxetine",
-        "duloxetine-hydrochloride",
         "lacosamide"
       ],
       "related_basis": {
         "duloxetine": [
-          {
-            "name": "obsessive-compulsive disorder",
-            "level": "L5"
-          }
-        ],
-        "duloxetine-hydrochloride": [
           {
             "name": "obsessive-compulsive disorder",
             "level": "L5"
@@ -28690,17 +26365,10 @@
         "paranoid personlighetsforstyrrelse"
       ],
       "related_drugs": [
-        "duloxetine",
-        "duloxetine-hydrochloride"
+        "duloxetine"
       ],
       "related_basis": {
         "duloxetine": [
-          {
-            "name": "paranoid personality disorder",
-            "level": "L5"
-          }
-        ],
-        "duloxetine-hydrochloride": [
           {
             "name": "paranoid personality disorder",
             "level": "L5"
@@ -28723,17 +26391,10 @@
         "schizotyp personlighetsforstyrrelse"
       ],
       "related_drugs": [
-        "duloxetine",
-        "duloxetine-hydrochloride"
+        "duloxetine"
       ],
       "related_basis": {
         "duloxetine": [
-          {
-            "name": "schizotypal personality disorder",
-            "level": "L5"
-          }
-        ],
-        "duloxetine-hydrochloride": [
           {
             "name": "schizotypal personality disorder",
             "level": "L5"
@@ -28756,17 +26417,10 @@
         "schizoid personlighetsforstyrrelse"
       ],
       "related_drugs": [
-        "duloxetine",
-        "duloxetine-hydrochloride"
+        "duloxetine"
       ],
       "related_basis": {
         "duloxetine": [
-          {
-            "name": "schizoid personality disorder",
-            "level": "L5"
-          }
-        ],
-        "duloxetine-hydrochloride": [
           {
             "name": "schizoid personality disorder",
             "level": "L5"
@@ -29277,7 +26931,6 @@
       "related_drugs": [
         "elbasvir",
         "entecavir",
-        "entecavir-monohydrate",
         "glecaprevir",
         "grazoprevir",
         "ledipasvir",
@@ -29295,12 +26948,6 @@
           }
         ],
         "entecavir": [
-          {
-            "name": "hepatitis E virus infection",
-            "level": "L5"
-          }
-        ],
-        "entecavir-monohydrate": [
           {
             "name": "hepatitis E virus infection",
             "level": "L5"
@@ -29373,7 +27020,6 @@
       "related_drugs": [
         "elbasvir",
         "entecavir",
-        "entecavir-monohydrate",
         "glecaprevir",
         "grazoprevir",
         "ledipasvir",
@@ -29391,12 +27037,6 @@
           }
         ],
         "entecavir": [
-          {
-            "name": "hepatitis A virus infection",
-            "level": "L5"
-          }
-        ],
-        "entecavir-monohydrate": [
           {
             "name": "hepatitis A virus infection",
             "level": "L5"
@@ -29464,7 +27104,6 @@
       "related_drugs": [
         "elbasvir",
         "entecavir",
-        "entecavir-monohydrate",
         "glecaprevir",
         "grazoprevir",
         "ledipasvir",
@@ -29482,12 +27121,6 @@
           }
         ],
         "entecavir": [
-          {
-            "name": "hepatitis, viral, animal",
-            "level": "L5"
-          }
-        ],
-        "entecavir-monohydrate": [
           {
             "name": "hepatitis, viral, animal",
             "level": "L5"
@@ -29773,9 +27406,7 @@
         "insulin-human",
         "insulin-lispro",
         "metformin",
-        "metformin-hydrochloride",
         "pioglitazone",
-        "pioglitazone-hydrochloride",
         "vildagliptin"
       ],
       "related_basis": {
@@ -29839,21 +27470,9 @@
             "level": "L5"
           }
         ],
-        "metformin-hydrochloride": [
-          {
-            "name": "Fokalt stivt lem-syndrom (focal stiff limb syndrome)",
-            "level": "L5"
-          }
-        ],
         "pioglitazone": [
           {
             "name": "fokal stiv-lem-syndrom (focal stiff limb syndrome)",
-            "level": "L5"
-          }
-        ],
-        "pioglitazone-hydrochloride": [
-          {
-            "name": "focal stiff limb syndrome",
             "level": "L5"
           }
         ],
@@ -29892,9 +27511,7 @@
         "insulin-human",
         "insulin-lispro",
         "metformin",
-        "metformin-hydrochloride",
         "pioglitazone",
-        "pioglitazone-hydrochloride",
         "vildagliptin"
       ],
       "related_basis": {
@@ -29958,19 +27575,7 @@
             "level": "L5"
           }
         ],
-        "metformin-hydrochloride": [
-          {
-            "name": "classic stiff person syndrome",
-            "level": "L5"
-          }
-        ],
         "pioglitazone": [
-          {
-            "name": "classic stiff person syndrome",
-            "level": "L5"
-          }
-        ],
-        "pioglitazone-hydrochloride": [
           {
             "name": "classic stiff person syndrome",
             "level": "L5"
@@ -30009,9 +27614,7 @@
         "insulin-human",
         "insulin-lispro",
         "metformin",
-        "metformin-hydrochloride",
         "pioglitazone",
-        "pioglitazone-hydrochloride",
         "vildagliptin"
       ],
       "related_basis": {
@@ -30075,21 +27678,9 @@
             "level": "L5"
           }
         ],
-        "metformin-hydrochloride": [
-          {
-            "name": "opsismodysplasia",
-            "level": "L5"
-          }
-        ],
         "pioglitazone": [
           {
             "name": "Opsismodysplasi (opsismodysplasia)",
-            "level": "L5"
-          }
-        ],
-        "pioglitazone-hydrochloride": [
-          {
-            "name": "opsismodysplasi (opsismodysplasia)",
             "level": "L5"
           }
         ],
@@ -30182,19 +27773,12 @@
         "no": []
       },
       "related_drugs": [
-        "enoxaparin",
-        "enoxaparin-sodium"
+        "enoxaparin"
       ],
       "related_basis": {
         "enoxaparin": [
           {
             "name": "Trombofili på grunn av protein C-mangel, autosomal recessiv (thrombophilia due to protein C deficiency, autosomal recessive)",
-            "level": "L5"
-          }
-        ],
-        "enoxaparin-sodium": [
-          {
-            "name": "Trombofili på grunn av protein C-mangel, autosomalt recessiv (thrombophilia due to protein C deficiency, autosomal recessive)",
             "level": "L5"
           }
         ]
@@ -30223,7 +27807,6 @@
       "related_drugs": [
         "entacapone",
         "rasagiline",
-        "rasagiline-tartrate",
         "safinamide",
         "tolcapone"
       ],
@@ -30237,12 +27820,6 @@
         "rasagiline": [
           {
             "name": "PLA2G6-assosiert nevrodegenerasjon (PLA2G6-associated neurodegeneration)",
-            "level": "L5"
-          }
-        ],
-        "rasagiline-tartrate": [
-          {
-            "name": "PLA2G6-associated neurodegeneration",
             "level": "L5"
           }
         ],
@@ -30280,7 +27857,6 @@
         "entacapone",
         "levodopa",
         "rasagiline",
-        "rasagiline-tartrate",
         "safinamide",
         "tolcapone"
       ],
@@ -30300,12 +27876,6 @@
         "rasagiline": [
           {
             "name": "Rasmussens subakutte encefalitt (Rasmussen subacute encephalitis)",
-            "level": "L5"
-          }
-        ],
-        "rasagiline-tartrate": [
-          {
-            "name": "Rasmussen subacute encephalitis",
             "level": "L5"
           }
         ],
@@ -30340,7 +27910,6 @@
       "related_drugs": [
         "entacapone",
         "rasagiline",
-        "rasagiline-tartrate",
         "safinamide",
         "tolcapone"
       ],
@@ -30352,12 +27921,6 @@
           }
         ],
         "rasagiline": [
-          {
-            "name": "myelitis",
-            "level": "L5"
-          }
-        ],
-        "rasagiline-tartrate": [
           {
             "name": "myelitis",
             "level": "L5"
@@ -30389,7 +27952,6 @@
       "related_drugs": [
         "entacapone",
         "rasagiline",
-        "rasagiline-tartrate",
         "tolcapone"
       ],
       "related_basis": {
@@ -30400,12 +27962,6 @@
           }
         ],
         "rasagiline": [
-          {
-            "name": "paralysis agitans, juvenile, of Hunt",
-            "level": "L5"
-          }
-        ],
-        "rasagiline-tartrate": [
           {
             "name": "paralysis agitans, juvenile, of Hunt",
             "level": "L5"
@@ -30431,7 +27987,6 @@
       "related_drugs": [
         "entacapone",
         "rasagiline",
-        "rasagiline-tartrate",
         "tolcapone"
       ],
       "related_basis": {
@@ -30442,12 +27997,6 @@
           }
         ],
         "rasagiline": [
-          {
-            "name": "transaldolase deficiency",
-            "level": "L5"
-          }
-        ],
-        "rasagiline-tartrate": [
           {
             "name": "transaldolase deficiency",
             "level": "L5"
@@ -30583,17 +28132,10 @@
         "hepatitt C"
       ],
       "related_drugs": [
-        "entecavir",
-        "entecavir-monohydrate"
+        "entecavir"
       ],
       "related_basis": {
         "entecavir": [
-          {
-            "name": "hepatitis C virus infection",
-            "level": "L5"
-          }
-        ],
-        "entecavir-monohydrate": [
           {
             "name": "hepatitis C virus infection",
             "level": "L5"
@@ -31035,7 +28577,6 @@
       ],
       "related_drugs": [
         "eribulin",
-        "eribulin-mesylate",
         "imatinib",
         "pirfenidone",
         "siltuximab"
@@ -31044,12 +28585,6 @@
         "eribulin": [
           {
             "name": "autosomal recessiv familiær Middelhavsfeber (autosomal recessive familial Mediterranean fever)",
-            "level": "L5"
-          }
-        ],
-        "eribulin-mesylate": [
-          {
-            "name": "autosomal recessiv familiær middelhavsfeber (autosomal recessive familial Mediterranean fever)",
             "level": "L5"
           }
         ],
@@ -31092,17 +28627,10 @@
         "mesoteliom i lungehinnen"
       ],
       "related_drugs": [
-        "eribulin",
-        "eribulin-mesylate"
+        "eribulin"
       ],
       "related_basis": {
         "eribulin": [
-          {
-            "name": "pleural mesothelioma",
-            "level": "L5"
-          }
-        ],
-        "eribulin-mesylate": [
           {
             "name": "pleural mesothelioma",
             "level": "L5"
@@ -31127,17 +28655,10 @@
         "bukhinnekreft"
       ],
       "related_drugs": [
-        "eribulin",
-        "eribulin-mesylate"
+        "eribulin"
       ],
       "related_basis": {
         "eribulin": [
-          {
-            "name": "malignant peritoneal mesothelioma",
-            "level": "L5"
-          }
-        ],
-        "eribulin-mesylate": [
           {
             "name": "malignant peritoneal mesothelioma",
             "level": "L5"
@@ -31161,18 +28682,11 @@
       ],
       "related_drugs": [
         "eribulin",
-        "eribulin-mesylate",
         "pemetrexed",
         "pemetrexed-disodium"
       ],
       "related_basis": {
         "eribulin": [
-          {
-            "name": "pleural adenomatoid tumor",
-            "level": "L5"
-          }
-        ],
-        "eribulin-mesylate": [
           {
             "name": "pleural adenomatoid tumor",
             "level": "L5"
@@ -31202,17 +28716,10 @@
         "no": []
       },
       "related_drugs": [
-        "eribulin",
-        "eribulin-mesylate"
+        "eribulin"
       ],
       "related_basis": {
         "eribulin": [
-          {
-            "name": "pleural biphasic mesothelioma",
-            "level": "L5"
-          }
-        ],
-        "eribulin-mesylate": [
           {
             "name": "pleural biphasic mesothelioma",
             "level": "L5"
@@ -31231,19 +28738,12 @@
       },
       "related_drugs": [
         "eribulin",
-        "eribulin-mesylate",
         "imatinib",
         "pazopanib",
         "pirfenidone"
       ],
       "related_basis": {
         "eribulin": [
-          {
-            "name": "fibroblastic neoplasm",
-            "level": "L5"
-          }
-        ],
-        "eribulin-mesylate": [
           {
             "name": "fibroblastic neoplasm",
             "level": "L5"
@@ -31279,17 +28779,10 @@
         "no": []
       },
       "related_drugs": [
-        "eribulin",
-        "eribulin-mesylate"
+        "eribulin"
       ],
       "related_basis": {
         "eribulin": [
-          {
-            "name": "pleural epithelioid mesothelioma",
-            "level": "L5"
-          }
-        ],
-        "eribulin-mesylate": [
           {
             "name": "pleural epithelioid mesothelioma",
             "level": "L5"
@@ -31313,7 +28806,6 @@
       ],
       "related_drugs": [
         "eribulin",
-        "eribulin-mesylate",
         "imatinib",
         "pazopanib",
         "pirfenidone",
@@ -31323,12 +28815,6 @@
         "eribulin": [
           {
             "name": "Hjertefibrosarkom (heart fibrosarcoma)",
-            "level": "L5"
-          }
-        ],
-        "eribulin-mesylate": [
-          {
-            "name": "heart fibrosarcoma",
             "level": "L5"
           }
         ],
@@ -31378,9 +28864,7 @@
       ],
       "related_drugs": [
         "ertapenem",
-        "ertapenem-sodium",
-        "meropenem",
-        "meropenem-trihydrate"
+        "meropenem"
       ],
       "related_basis": {
         "ertapenem": [
@@ -31389,21 +28873,9 @@
             "level": "L5"
           }
         ],
-        "ertapenem-sodium": [
-          {
-            "name": "Bakteriell artritt (bacterial arthritis)",
-            "level": "L5"
-          }
-        ],
         "meropenem": [
           {
             "name": "Bakteriell artritt (bacterial arthritis)",
-            "level": "L5"
-          }
-        ],
-        "meropenem-trihydrate": [
-          {
-            "name": "bacterial arthritis",
             "level": "L5"
           }
         ]
@@ -31424,20 +28896,13 @@
         "Hyperfosfatemi"
       ],
       "related_drugs": [
-        "etelcalcetide",
-        "etelcalcetide-hydrochloride"
+        "etelcalcetide"
       ],
       "related_basis": {
         "etelcalcetide": [
           {
             "name": "Hyperfosfatemi (hyperphosphatemia (disease))",
             "level": "L4"
-          }
-        ],
-        "etelcalcetide-hydrochloride": [
-          {
-            "name": "Hyperfosfatemi (hyperphosphatemia (disease))",
-            "level": "L5"
           }
         ]
       },
@@ -31460,17 +28925,10 @@
       ],
       "related_drugs": [
         "etelcalcetide",
-        "etelcalcetide-hydrochloride",
         "teprotumumab"
       ],
       "related_basis": {
         "etelcalcetide": [
-          {
-            "name": "varicose disease",
-            "level": "L5"
-          }
-        ],
-        "etelcalcetide-hydrochloride": [
           {
             "name": "varicose disease",
             "level": "L5"
@@ -31752,17 +29210,10 @@
         "no": []
       },
       "related_drugs": [
-        "fenfluramine",
-        "fenfluramine-hydrochloride"
+        "fenfluramine"
       ],
       "related_basis": {
         "fenfluramine": [
-          {
-            "name": "frontorhiny",
-            "level": "L5"
-          }
-        ],
-        "fenfluramine-hydrochloride": [
           {
             "name": "frontorhiny",
             "level": "L5"
@@ -31790,7 +29241,6 @@
         "fentanyl",
         "granisetron",
         "guanfacine",
-        "guanfacine-hydrochloride",
         "lacosamide",
         "zonisamide"
       ],
@@ -31810,12 +29260,6 @@
         "guanfacine": [
           {
             "name": "Tourettes syndrom (Tourette syndrome)",
-            "level": "L5"
-          }
-        ],
-        "guanfacine-hydrochloride": [
-          {
-            "name": "Tourette syndrome",
             "level": "L5"
           }
         ],
@@ -32113,7 +29557,6 @@
       "related_drugs": [
         "filgrastim",
         "icatibant",
-        "icatibant-acetate",
         "lanadelumab",
         "nitisinone"
       ],
@@ -32125,12 +29568,6 @@
           }
         ],
         "icatibant": [
-          {
-            "name": "serpinopati med toksisk serpinpolymerisering (serpinopathy with toxic serpin polymerization)",
-            "level": "L5"
-          }
-        ],
-        "icatibant-acetate": [
           {
             "name": "serpinopati med toksisk serpinpolymerisering (serpinopathy with toxic serpin polymerization)",
             "level": "L5"
@@ -32568,19 +30005,12 @@
       ],
       "related_drugs": [
         "gilteritinib",
-        "gilteritinib-fumarate",
         "ivosidenib"
       ],
       "related_basis": {
         "gilteritinib": [
           {
             "name": "Bulbær polio (bulbar polio)",
-            "level": "L5"
-          }
-        ],
-        "gilteritinib-fumarate": [
-          {
-            "name": "Bulbær poliomyelitt (bulbar polio)",
             "level": "L5"
           }
         ],
@@ -32612,8 +30042,7 @@
         "gimeracil",
         "oteracil",
         "tegafur",
-        "tipiracil",
-        "tipiracil-hydrochloride"
+        "tipiracil"
       ],
       "related_basis": {
         "gimeracil": [
@@ -32637,12 +30066,6 @@
         "tipiracil": [
           {
             "name": "cøkal villøst adenom (cecum villous adenoma)",
-            "level": "L5"
-          }
-        ],
-        "tipiracil-hydrochloride": [
-          {
-            "name": "Cecum villøst adenom (cecum villous adenoma)",
             "level": "L5"
           }
         ]
@@ -32661,8 +30084,7 @@
         "gimeracil",
         "oteracil",
         "tegafur",
-        "tipiracil",
-        "tipiracil-hydrochloride"
+        "tipiracil"
       ],
       "related_basis": {
         "gimeracil": [
@@ -32684,12 +30106,6 @@
           }
         ],
         "tipiracil": [
-          {
-            "name": "lipoma of colon",
-            "level": "L5"
-          }
-        ],
-        "tipiracil-hydrochloride": [
           {
             "name": "lipoma of colon",
             "level": "L5"
@@ -32710,8 +30126,7 @@
         "gimeracil",
         "oteracil",
         "tegafur",
-        "tipiracil",
-        "tipiracil-hydrochloride"
+        "tipiracil"
       ],
       "related_basis": {
         "gimeracil": [
@@ -32733,12 +30148,6 @@
           }
         ],
         "tipiracil": [
-          {
-            "name": "cecum neuroendocrine tumor G1",
-            "level": "L5"
-          }
-        ],
-        "tipiracil-hydrochloride": [
           {
             "name": "cecum neuroendocrine tumor G1",
             "level": "L5"
@@ -32787,8 +30196,7 @@
         "gimeracil",
         "oteracil",
         "tegafur",
-        "tipiracil",
-        "tipiracil-hydrochloride"
+        "tipiracil"
       ],
       "related_basis": {
         "gimeracil": [
@@ -32810,12 +30218,6 @@
           }
         ],
         "tipiracil": [
-          {
-            "name": "colonic lymphangioma",
-            "level": "L5"
-          }
-        ],
-        "tipiracil-hydrochloride": [
           {
             "name": "colonic lymphangioma",
             "level": "L5"
@@ -32836,8 +30238,7 @@
         "gimeracil",
         "oteracil",
         "tegafur",
-        "tipiracil",
-        "tipiracil-hydrochloride"
+        "tipiracil"
       ],
       "related_basis": {
         "gimeracil": [
@@ -32859,12 +30260,6 @@
           }
         ],
         "tipiracil": [
-          {
-            "name": "colon leiomyoma",
-            "level": "L5"
-          }
-        ],
-        "tipiracil-hydrochloride": [
           {
             "name": "colon leiomyoma",
             "level": "L5"
@@ -32964,9 +30359,7 @@
         "insulin-human",
         "insulin-lispro",
         "metformin",
-        "metformin-hydrochloride",
         "pioglitazone",
-        "pioglitazone-hydrochloride",
         "vildagliptin"
       ],
       "related_basis": {
@@ -33024,21 +30417,9 @@
             "level": "L5"
           }
         ],
-        "metformin-hydrochloride": [
-          {
-            "name": "thiamine-responsive dysfunction syndrome",
-            "level": "L5"
-          }
-        ],
         "pioglitazone": [
           {
             "name": "tiamin-responsivt dysfunksjonssyndrom (thiamine-responsive dysfunction syndrome)",
-            "level": "L5"
-          }
-        ],
-        "pioglitazone-hydrochloride": [
-          {
-            "name": "thiamine-responsive dysfunction syndrome",
             "level": "L5"
           }
         ],
@@ -33068,9 +30449,7 @@
         "insulin-human",
         "insulin-lispro",
         "metformin",
-        "metformin-hydrochloride",
         "pioglitazone",
-        "pioglitazone-hydrochloride",
         "vildagliptin"
       ],
       "related_basis": {
@@ -33122,19 +30501,7 @@
             "level": "L5"
           }
         ],
-        "metformin-hydrochloride": [
-          {
-            "name": "drug-induced localized lipodystrophy",
-            "level": "L5"
-          }
-        ],
         "pioglitazone": [
-          {
-            "name": "drug-induced localized lipodystrophy",
-            "level": "L5"
-          }
-        ],
-        "pioglitazone-hydrochloride": [
           {
             "name": "drug-induced localized lipodystrophy",
             "level": "L5"
@@ -33166,7 +30533,6 @@
         "insulin-human",
         "insulin-lispro",
         "pioglitazone",
-        "pioglitazone-hydrochloride",
         "vildagliptin"
       ],
       "related_basis": {
@@ -33218,12 +30584,6 @@
             "level": "L5"
           }
         ],
-        "pioglitazone-hydrochloride": [
-          {
-            "name": "centrifugal lipodystrophy",
-            "level": "L5"
-          }
-        ],
         "vildagliptin": [
           {
             "name": "centrifugal lipodystrophy",
@@ -33249,7 +30609,6 @@
         "insulin-human",
         "insulin-lispro",
         "pioglitazone",
-        "pioglitazone-hydrochloride",
         "vildagliptin"
       ],
       "related_basis": {
@@ -33295,12 +30654,6 @@
             "level": "L5"
           }
         ],
-        "pioglitazone-hydrochloride": [
-          {
-            "name": "pressure-induced localized lipoatrophy",
-            "level": "L5"
-          }
-        ],
         "vildagliptin": [
           {
             "name": "pressure-induced localized lipoatrophy",
@@ -33323,7 +30676,6 @@
         "insulin-glargine",
         "insulin-human",
         "pioglitazone",
-        "pioglitazone-hydrochloride",
         "vildagliptin"
       ],
       "related_basis": {
@@ -33346,12 +30698,6 @@
           }
         ],
         "pioglitazone": [
-          {
-            "name": "idiopathic localized lipodystrophy",
-            "level": "L5"
-          }
-        ],
-        "pioglitazone-hydrochloride": [
           {
             "name": "idiopathic localized lipodystrophy",
             "level": "L5"
@@ -33383,7 +30729,6 @@
         "insulin-human",
         "insulin-lispro",
         "pioglitazone",
-        "pioglitazone-hydrochloride",
         "vildagliptin"
       ],
       "related_basis": {
@@ -33430,12 +30775,6 @@
           }
         ],
         "pioglitazone": [
-          {
-            "name": "pancreatic agenesis",
-            "level": "L5"
-          }
-        ],
-        "pioglitazone-hydrochloride": [
           {
             "name": "pancreatic agenesis",
             "level": "L5"
@@ -33563,7 +30902,6 @@
       "related_drugs": [
         "granisetron",
         "guanfacine",
-        "guanfacine-hydrochloride",
         "lacosamide",
         "prilocaine",
         "zonisamide"
@@ -33578,12 +30916,6 @@
         "guanfacine": [
           {
             "name": "manisk bipolar lidelse (manic bipolar affective disorder)",
-            "level": "L5"
-          }
-        ],
-        "guanfacine-hydrochloride": [
-          {
-            "name": "manic bipolar affective disorder",
             "level": "L5"
           }
         ],
@@ -33685,7 +31017,6 @@
       ],
       "related_drugs": [
         "guanfacine",
-        "guanfacine-hydrochloride",
         "oxybutynin",
         "sodium-oxybate",
         "tryptophan"
@@ -33694,12 +31025,6 @@
         "guanfacine": [
           {
             "name": "Restless legs-syndrom (restless legs syndrome)",
-            "level": "L5"
-          }
-        ],
-        "guanfacine-hydrochloride": [
-          {
-            "name": "restless legs syndrome",
             "level": "L5"
           }
         ],
@@ -33769,18 +31094,11 @@
       ],
       "related_drugs": [
         "icatibant",
-        "icatibant-acetate",
         "idebenone",
         "lanadelumab"
       ],
       "related_basis": {
         "icatibant": [
-          {
-            "name": "immune-mediated necrotizing myopathy",
-            "level": "L5"
-          }
-        ],
-        "icatibant-acetate": [
           {
             "name": "immune-mediated necrotizing myopathy",
             "level": "L5"
@@ -33816,18 +31134,11 @@
       ],
       "related_drugs": [
         "icatibant",
-        "icatibant-acetate",
         "idebenone",
         "lanadelumab"
       ],
       "related_basis": {
         "icatibant": [
-          {
-            "name": "antisynthetase syndrome",
-            "level": "L5"
-          }
-        ],
-        "icatibant-acetate": [
           {
             "name": "antisynthetase syndrome",
             "level": "L5"
@@ -34061,8 +31372,7 @@
       },
       "related_drugs": [
         "imatinib",
-        "ruxolitinib",
-        "ruxolitinib-phosphate"
+        "ruxolitinib"
       ],
       "related_basis": {
         "imatinib": [
@@ -34072,12 +31382,6 @@
           }
         ],
         "ruxolitinib": [
-          {
-            "name": "familial rhabdoid tumor",
-            "level": "L5"
-          }
-        ],
-        "ruxolitinib-phosphate": [
           {
             "name": "familial rhabdoid tumor",
             "level": "L5"
@@ -34147,17 +31451,10 @@
         "eosinofili-myalgi-syndrom"
       ],
       "related_drugs": [
-        "imipenem",
-        "imipenem-monohydrate"
+        "imipenem"
       ],
       "related_basis": {
         "imipenem": [
-          {
-            "name": "eosinophilia-myalgia syndrome",
-            "level": "L5"
-          }
-        ],
-        "imipenem-monohydrate": [
           {
             "name": "eosinophilia-myalgia syndrome",
             "level": "L5"
@@ -35180,19 +32477,12 @@
         "Diffus kutan leishmaniasis"
       ],
       "related_drugs": [
-        "lefamulin",
-        "lefamulin-acetate"
+        "lefamulin"
       ],
       "related_basis": {
         "lefamulin": [
           {
             "name": "Diffus kutan leishmaniasis (leishmaniasis, diffuse cutaneous)",
-            "level": "L5"
-          }
-        ],
-        "lefamulin-acetate": [
-          {
-            "name": "diffus kutan leishmaniasis (leishmaniasis, diffuse cutaneous)",
             "level": "L5"
           }
         ]
@@ -35524,7 +32814,6 @@
       },
       "original_drugs": [
         "avatrombopag",
-        "avatrombopag-maleate",
         "fostamatinib",
         "fostamatinib-disodium",
         "lusutrombopag"
@@ -35787,17 +33076,10 @@
         "no": []
       },
       "related_drugs": [
-        "melphalan",
-        "melphalan-hydrochloride"
+        "melphalan"
       ],
       "related_basis": {
         "melphalan": [
-          {
-            "name": "rectum mucinous adenocarcinoma",
-            "level": "L5"
-          }
-        ],
-        "melphalan-hydrochloride": [
           {
             "name": "rectum mucinous adenocarcinoma",
             "level": "L5"
@@ -35815,17 +33097,10 @@
         "no": []
       },
       "related_drugs": [
-        "melphalan",
-        "melphalan-hydrochloride"
+        "melphalan"
       ],
       "related_basis": {
         "melphalan": [
-          {
-            "name": "colon mucinous adenocarcinoma",
-            "level": "L5"
-          }
-        ],
-        "melphalan-hydrochloride": [
           {
             "name": "colon mucinous adenocarcinoma",
             "level": "L5"
@@ -35843,17 +33118,10 @@
         "no": []
       },
       "related_drugs": [
-        "melphalan",
-        "melphalan-hydrochloride"
+        "melphalan"
       ],
       "related_basis": {
         "melphalan": [
-          {
-            "name": "gallbladder mucinous adenocarcinoma",
-            "level": "L5"
-          }
-        ],
-        "melphalan-hydrochloride": [
           {
             "name": "gallbladder mucinous adenocarcinoma",
             "level": "L5"
@@ -35871,17 +33139,10 @@
         "no": []
       },
       "related_drugs": [
-        "melphalan",
-        "melphalan-hydrochloride"
+        "melphalan"
       ],
       "related_basis": {
         "melphalan": [
-          {
-            "name": "cervical mucinous adenocarcinoma",
-            "level": "L5"
-          }
-        ],
-        "melphalan-hydrochloride": [
           {
             "name": "cervical mucinous adenocarcinoma",
             "level": "L5"
@@ -35899,17 +33160,10 @@
         "no": []
       },
       "related_drugs": [
-        "melphalan",
-        "melphalan-hydrochloride"
+        "melphalan"
       ],
       "related_basis": {
         "melphalan": [
-          {
-            "name": "endometrial mucinous adenocarcinoma",
-            "level": "L5"
-          }
-        ],
-        "melphalan-hydrochloride": [
           {
             "name": "endometrial mucinous adenocarcinoma",
             "level": "L5"
@@ -35966,17 +33220,10 @@
         "flåttbåren borreliose"
       ],
       "related_drugs": [
-        "meropenem",
-        "meropenem-trihydrate"
+        "meropenem"
       ],
       "related_basis": {
         "meropenem": [
-          {
-            "name": "Lyme disease",
-            "level": "L5"
-          }
-        ],
-        "meropenem-trihydrate": [
           {
             "name": "Lyme disease",
             "level": "L5"
@@ -35999,17 +33246,10 @@
         "dystymi"
       ],
       "related_drugs": [
-        "methylphenidate",
-        "methylphenidate-hydrochloride"
+        "methylphenidate"
       ],
       "related_basis": {
         "methylphenidate": [
-          {
-            "name": "dysthymic disorder",
-            "level": "L5"
-          }
-        ],
-        "methylphenidate-hydrochloride": [
           {
             "name": "dysthymic disorder",
             "level": "L5"
@@ -36033,8 +33273,7 @@
       ],
       "related_drugs": [
         "metreleptin",
-        "selumetinib",
-        "selumetinib-sulfate"
+        "selumetinib"
       ],
       "related_basis": {
         "metreleptin": [
@@ -36044,12 +33283,6 @@
           }
         ],
         "selumetinib": [
-          {
-            "name": "Familiær generalisert lentiginose (familial generalized lentiginosis)",
-            "level": "L5"
-          }
-        ],
-        "selumetinib-sulfate": [
           {
             "name": "Familiær generalisert lentiginose (familial generalized lentiginosis)",
             "level": "L5"
@@ -36068,8 +33301,7 @@
       },
       "related_drugs": [
         "metreleptin",
-        "selumetinib",
-        "selumetinib-sulfate"
+        "selumetinib"
       ],
       "related_basis": {
         "metreleptin": [
@@ -36079,12 +33311,6 @@
           }
         ],
         "selumetinib": [
-          {
-            "name": "gastrocutaneous syndrome",
-            "level": "L5"
-          }
-        ],
-        "selumetinib-sulfate": [
           {
             "name": "gastrocutaneous syndrome",
             "level": "L5"
@@ -36103,8 +33329,7 @@
       },
       "related_drugs": [
         "metreleptin",
-        "selumetinib",
-        "selumetinib-sulfate"
+        "selumetinib"
       ],
       "related_basis": {
         "metreleptin": [
@@ -36114,12 +33339,6 @@
           }
         ],
         "selumetinib": [
-          {
-            "name": "Moynahan syndrome",
-            "level": "L5"
-          }
-        ],
-        "selumetinib-sulfate": [
           {
             "name": "Moynahan syndrome",
             "level": "L5"
@@ -36138,8 +33357,7 @@
       },
       "related_drugs": [
         "metreleptin",
-        "selumetinib",
-        "selumetinib-sulfate"
+        "selumetinib"
       ],
       "related_basis": {
         "metreleptin": [
@@ -36149,12 +33367,6 @@
           }
         ],
         "selumetinib": [
-          {
-            "name": "rhabdoid tumor",
-            "level": "L5"
-          }
-        ],
-        "selumetinib-sulfate": [
           {
             "name": "rhabdoid tumor",
             "level": "L5"
@@ -36173,8 +33385,7 @@
       },
       "related_drugs": [
         "metreleptin",
-        "selumetinib",
-        "selumetinib-sulfate"
+        "selumetinib"
       ],
       "related_basis": {
         "metreleptin": [
@@ -36184,12 +33395,6 @@
           }
         ],
         "selumetinib": [
-          {
-            "name": "osteopathia striata-pigmentary dermopathy-white forelock syndrome",
-            "level": "L5"
-          }
-        ],
-        "selumetinib-sulfate": [
           {
             "name": "osteopathia striata-pigmentary dermopathy-white forelock syndrome",
             "level": "L5"
@@ -36208,8 +33413,7 @@
       },
       "related_drugs": [
         "metreleptin",
-        "selumetinib",
-        "selumetinib-sulfate"
+        "selumetinib"
       ],
       "related_basis": {
         "metreleptin": [
@@ -36219,12 +33423,6 @@
           }
         ],
         "selumetinib": [
-          {
-            "name": "congenital multiple café-au-lait macules-increased sister chromatid exchange syndrome",
-            "level": "L5"
-          }
-        ],
-        "selumetinib-sulfate": [
           {
             "name": "congenital multiple café-au-lait macules-increased sister chromatid exchange syndrome",
             "level": "L5"
@@ -36243,8 +33441,7 @@
       },
       "related_drugs": [
         "metreleptin",
-        "selumetinib",
-        "selumetinib-sulfate"
+        "selumetinib"
       ],
       "related_basis": {
         "metreleptin": [
@@ -36254,12 +33451,6 @@
           }
         ],
         "selumetinib": [
-          {
-            "name": "acromelanosis",
-            "level": "L5"
-          }
-        ],
-        "selumetinib-sulfate": [
           {
             "name": "acromelanosis",
             "level": "L5"
@@ -36278,8 +33469,7 @@
       },
       "related_drugs": [
         "metreleptin",
-        "selumetinib",
-        "selumetinib-sulfate"
+        "selumetinib"
       ],
       "related_basis": {
         "metreleptin": [
@@ -36289,12 +33479,6 @@
           }
         ],
         "selumetinib": [
-          {
-            "name": "leukonychia totalis-acanthosis-nigricans-like lesions-abnormal hair syndrome",
-            "level": "L5"
-          }
-        ],
-        "selumetinib-sulfate": [
           {
             "name": "leukonychia totalis-acanthosis-nigricans-like lesions-abnormal hair syndrome",
             "level": "L5"
@@ -36313,8 +33497,7 @@
       },
       "related_drugs": [
         "metreleptin",
-        "selumetinib",
-        "selumetinib-sulfate"
+        "selumetinib"
       ],
       "related_basis": {
         "metreleptin": [
@@ -36324,12 +33507,6 @@
           }
         ],
         "selumetinib": [
-          {
-            "name": "peripheral nerve schwannoma",
-            "level": "L5"
-          }
-        ],
-        "selumetinib-sulfate": [
           {
             "name": "peripheral nerve schwannoma",
             "level": "L5"
@@ -36667,8 +33844,7 @@
         "diroximel-fumarate",
         "natalizumab",
         "ocrelizumab",
-        "ofatumumab",
-        "ozanimod-hydrochloride"
+        "ofatumumab"
       ]
     },
     {
@@ -36749,8 +33925,7 @@
       },
       "related_drugs": [
         "natalizumab",
-        "tacrolimus",
-        "tacrolimus-monohydrate"
+        "tacrolimus"
       ],
       "related_basis": {
         "natalizumab": [
@@ -36760,12 +33935,6 @@
           }
         ],
         "tacrolimus": [
-          {
-            "name": "parapsoriasis",
-            "level": "L5"
-          }
-        ],
-        "tacrolimus-monohydrate": [
           {
             "name": "parapsoriasis",
             "level": "L5"
@@ -36964,8 +34133,7 @@
       ],
       "related_drugs": [
         "nepafenac",
-        "octreotide",
-        "octreotide-hydrochloride"
+        "octreotide"
       ],
       "related_basis": {
         "nepafenac": [
@@ -36975,12 +34143,6 @@
           }
         ],
         "octreotide": [
-          {
-            "name": "Vulvær inversert follikulær keratose (vulvar inverted follicular keratosis)",
-            "level": "L5"
-          }
-        ],
-        "octreotide-hydrochloride": [
           {
             "name": "Vulvær inversert follikulær keratose (vulvar inverted follicular keratosis)",
             "level": "L5"
@@ -37391,8 +34553,7 @@
       "related_drugs": [
         "oteracil",
         "tegafur",
-        "tipiracil",
-        "tipiracil-hydrochloride"
+        "tipiracil"
       ],
       "related_basis": {
         "oteracil": [
@@ -37408,12 +34569,6 @@
           }
         ],
         "tipiracil": [
-          {
-            "name": "cecal disease",
-            "level": "L5"
-          }
-        ],
-        "tipiracil-hydrochloride": [
           {
             "name": "cecal disease",
             "level": "L5"
@@ -37433,8 +34588,7 @@
       "related_drugs": [
         "oteracil",
         "tegafur",
-        "tipiracil",
-        "tipiracil-hydrochloride"
+        "tipiracil"
       ],
       "related_basis": {
         "oteracil": [
@@ -37450,12 +34604,6 @@
           }
         ],
         "tipiracil": [
-          {
-            "name": "benign neoplasm of cecum",
-            "level": "L5"
-          }
-        ],
-        "tipiracil-hydrochloride": [
           {
             "name": "benign neoplasm of cecum",
             "level": "L5"
@@ -37475,8 +34623,7 @@
       "related_drugs": [
         "oteracil",
         "tegafur",
-        "tipiracil",
-        "tipiracil-hydrochloride"
+        "tipiracil"
       ],
       "related_basis": {
         "oteracil": [
@@ -37492,12 +34639,6 @@
           }
         ],
         "tipiracil": [
-          {
-            "name": "cavernous hemangioma of colon",
-            "level": "L5"
-          }
-        ],
-        "tipiracil-hydrochloride": [
           {
             "name": "cavernous hemangioma of colon",
             "level": "L5"
@@ -37933,19 +35074,12 @@
         "no": []
       },
       "related_drugs": [
-        "propranolol",
-        "propranolol-hydrochloride"
+        "propranolol"
       ],
       "related_basis": {
         "propranolol": [
           {
             "name": "Distal myopati, Tateyama-type (distal myopathy, Tateyama type)",
-            "level": "L5"
-          }
-        ],
-        "propranolol-hydrochloride": [
-          {
-            "name": "distal myopati, Tateyama-type (distal myopathy, Tateyama type)",
             "level": "L5"
           }
         ]
@@ -37961,17 +35095,10 @@
         "no": []
       },
       "related_drugs": [
-        "propranolol",
-        "propranolol-hydrochloride"
+        "propranolol"
       ],
       "related_basis": {
         "propranolol": [
-          {
-            "name": "congenital myopathy with excess of thin filaments",
-            "level": "L5"
-          }
-        ],
-        "propranolol-hydrochloride": [
           {
             "name": "congenital myopathy with excess of thin filaments",
             "level": "L5"
@@ -37994,17 +35121,10 @@
         "kondrom"
       ],
       "related_drugs": [
-        "propranolol",
-        "propranolol-hydrochloride"
+        "propranolol"
       ],
       "related_basis": {
         "propranolol": [
-          {
-            "name": "chondroma",
-            "level": "L5"
-          }
-        ],
-        "propranolol-hydrochloride": [
           {
             "name": "chondroma",
             "level": "L5"
@@ -38022,17 +35142,10 @@
         "no": []
       },
       "related_drugs": [
-        "propranolol",
-        "propranolol-hydrochloride"
+        "propranolol"
       ],
       "related_basis": {
         "propranolol": [
-          {
-            "name": "cirrhotic cardiomyopathy",
-            "level": "L5"
-          }
-        ],
-        "propranolol-hydrochloride": [
           {
             "name": "cirrhotic cardiomyopathy",
             "level": "L5"
@@ -38099,17 +35212,10 @@
         "munnsopp"
       ],
       "related_drugs": [
-        "prucalopride",
-        "prucalopride-succinate"
+        "prucalopride"
       ],
       "related_basis": {
         "prucalopride": [
-          {
-            "name": "oral candidiasis",
-            "level": "L5"
-          }
-        ],
-        "prucalopride-succinate": [
           {
             "name": "oral candidiasis",
             "level": "L5"
@@ -38134,17 +35240,10 @@
         "primær amyloidose"
       ],
       "related_drugs": [
-        "prucalopride",
-        "prucalopride-succinate"
+        "prucalopride"
       ],
       "related_basis": {
         "prucalopride": [
-          {
-            "name": "primary amyloidosis",
-            "level": "L5"
-          }
-        ],
-        "prucalopride-succinate": [
           {
             "name": "primary amyloidosis",
             "level": "L5"
@@ -38162,17 +35261,10 @@
         "no": []
       },
       "related_drugs": [
-        "prucalopride",
-        "prucalopride-succinate"
+        "prucalopride"
       ],
       "related_basis": {
         "prucalopride": [
-          {
-            "name": "acquired amyloid peripheral neuropathy",
-            "level": "L5"
-          }
-        ],
-        "prucalopride-succinate": [
           {
             "name": "acquired amyloid peripheral neuropathy",
             "level": "L5"
@@ -38196,17 +35288,10 @@
       ],
       "related_drugs": [
         "raloxifene",
-        "raloxifene-hydrochloride",
         "teriparatide"
       ],
       "related_basis": {
         "raloxifene": [
-          {
-            "name": "duodenogastric reflux",
-            "level": "L5"
-          }
-        ],
-        "raloxifene-hydrochloride": [
           {
             "name": "duodenogastric reflux",
             "level": "L5"
@@ -39209,19 +36294,12 @@
       ],
       "related_drugs": [
         "ruxolitinib",
-        "ruxolitinib-phosphate",
         "sirolimus"
       ],
       "related_basis": {
         "ruxolitinib": [
           {
             "name": "uterine corpus perivascular epithelioid cell tumor",
-            "level": "L5"
-          }
-        ],
-        "ruxolitinib-phosphate": [
-          {
-            "name": "Livmorkorpus perivaskulært epiteloidcelletumor (uterine corpus perivascular epithelioid cell tumor)",
             "level": "L5"
           }
         ],
@@ -39244,17 +36322,10 @@
       },
       "related_drugs": [
         "ruxolitinib",
-        "ruxolitinib-phosphate",
         "sirolimus"
       ],
       "related_basis": {
         "ruxolitinib": [
-          {
-            "name": "benign PEComa",
-            "level": "L5"
-          }
-        ],
-        "ruxolitinib-phosphate": [
           {
             "name": "benign PEComa",
             "level": "L5"
@@ -39278,17 +36349,10 @@
         "no": []
       },
       "related_drugs": [
-        "ruxolitinib",
-        "ruxolitinib-phosphate"
+        "ruxolitinib"
       ],
       "related_basis": {
         "ruxolitinib": [
-          {
-            "name": "lymphangiomyoma",
-            "level": "L5"
-          }
-        ],
-        "ruxolitinib-phosphate": [
           {
             "name": "lymphangiomyoma",
             "level": "L5"
@@ -39311,17 +36375,10 @@
         "lymfangioleiomyomatose"
       ],
       "related_drugs": [
-        "ruxolitinib",
-        "ruxolitinib-phosphate"
+        "ruxolitinib"
       ],
       "related_basis": {
         "ruxolitinib": [
-          {
-            "name": "lymphangioleiomyomatosis",
-            "level": "L5"
-          }
-        ],
-        "ruxolitinib-phosphate": [
           {
             "name": "lymphangioleiomyomatosis",
             "level": "L5"
@@ -39340,17 +36397,10 @@
       },
       "related_drugs": [
         "ruxolitinib",
-        "ruxolitinib-phosphate",
         "sirolimus"
       ],
       "related_basis": {
         "ruxolitinib": [
-          {
-            "name": "lung PEComa",
-            "level": "L5"
-          }
-        ],
-        "ruxolitinib-phosphate": [
           {
             "name": "lung PEComa",
             "level": "L5"
@@ -39374,20 +36424,13 @@
         "no": []
       },
       "related_drugs": [
-        "ruxolitinib",
-        "ruxolitinib-phosphate"
+        "ruxolitinib"
       ],
       "related_basis": {
         "ruxolitinib": [
           {
             "name": "hemophagocytic syndrome associated with an infection",
             "level": "L4"
-          }
-        ],
-        "ruxolitinib-phosphate": [
-          {
-            "name": "hemophagocytic syndrome associated with an infection",
-            "level": "L5"
           }
         ]
       },
@@ -39402,20 +36445,13 @@
         "no": []
       },
       "related_drugs": [
-        "ruxolitinib",
-        "ruxolitinib-phosphate"
+        "ruxolitinib"
       ],
       "related_basis": {
         "ruxolitinib": [
           {
             "name": "acquired hemophagocytic lymphohistiocytosis associated with malignant disease",
             "level": "L4"
-          }
-        ],
-        "ruxolitinib-phosphate": [
-          {
-            "name": "acquired hemophagocytic lymphohistiocytosis associated with malignant disease",
-            "level": "L5"
           }
         ]
       },
@@ -39479,17 +36515,10 @@
         "no": []
       },
       "related_drugs": [
-        "selumetinib",
-        "selumetinib-sulfate"
+        "selumetinib"
       ],
       "related_basis": {
         "selumetinib": [
-          {
-            "name": "microcystic/reticular schwannoma",
-            "level": "L5"
-          }
-        ],
-        "selumetinib-sulfate": [
           {
             "name": "microcystic/reticular schwannoma",
             "level": "L5"
@@ -39757,17 +36786,10 @@
         "no": []
       },
       "related_drugs": [
-        "solriamfetol",
-        "solriamfetol-hydrochloride"
+        "solriamfetol"
       ],
       "related_basis": {
         "solriamfetol": [
-          {
-            "name": "variably protease-sensitive prionopathy",
-            "level": "L5"
-          }
-        ],
-        "solriamfetol-hydrochloride": [
           {
             "name": "variably protease-sensitive prionopathy",
             "level": "L5"
@@ -39790,17 +36812,10 @@
         "multippel systematrofi"
       ],
       "related_drugs": [
-        "solriamfetol",
-        "solriamfetol-hydrochloride"
+        "solriamfetol"
       ],
       "related_basis": {
         "solriamfetol": [
-          {
-            "name": "multiple system atrophy",
-            "level": "L5"
-          }
-        ],
-        "solriamfetol-hydrochloride": [
           {
             "name": "multiple system atrophy",
             "level": "L5"
@@ -39826,18 +36841,11 @@
       ],
       "related_drugs": [
         "solriamfetol",
-        "solriamfetol-hydrochloride",
         "thyrotropin-alfa",
         "tyrosine"
       ],
       "related_basis": {
         "solriamfetol": [
-          {
-            "name": "postural orthostatic tachycardia syndrome",
-            "level": "L5"
-          }
-        ],
-        "solriamfetol-hydrochloride": [
           {
             "name": "postural orthostatic tachycardia syndrome",
             "level": "L5"
@@ -39867,17 +36875,10 @@
         "no": []
       },
       "related_drugs": [
-        "solriamfetol",
-        "solriamfetol-hydrochloride"
+        "solriamfetol"
       ],
       "related_basis": {
         "solriamfetol": [
-          {
-            "name": "disorder of peroxisomal alpha-, beta- and omega-oxidation",
-            "level": "L5"
-          }
-        ],
-        "solriamfetol-hydrochloride": [
           {
             "name": "disorder of peroxisomal alpha-, beta- and omega-oxidation",
             "level": "L5"
@@ -40014,19 +37015,12 @@
         "flassende hodebunn"
       ],
       "related_drugs": [
-        "tacrolimus",
-        "tacrolimus-monohydrate"
+        "tacrolimus"
       ],
       "related_basis": {
         "tacrolimus": [
           {
             "name": "Seboreisk dermatitt (seborrheic dermatitis)",
-            "level": "L1"
-          }
-        ],
-        "tacrolimus-monohydrate": [
-          {
-            "name": "seboreisk dermatitt (seborrheic dermatitis)",
             "level": "L1"
           }
         ]
@@ -40750,8 +37744,7 @@
       "original_drugs": [
         "apixaban",
         "dabigatran-etexilate",
-        "enoxaparin",
-        "enoxaparin-sodium"
+        "enoxaparin"
       ]
     },
     {
@@ -40763,17 +37756,10 @@
         "no": []
       },
       "related_drugs": [
-        "tipiracil",
-        "tipiracil-hydrochloride"
+        "tipiracil"
       ],
       "related_basis": {
         "tipiracil": [
-          {
-            "name": "colorectal gastrointestinal stromal tumor",
-            "level": "L5"
-          }
-        ],
-        "tipiracil-hydrochloride": [
           {
             "name": "colorectal gastrointestinal stromal tumor",
             "level": "L5"

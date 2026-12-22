@@ -3,6 +3,7 @@ layout: default
 title: Ozanimod
 parent: Kun kjente bruksområder (ingen nye prediksjoner)
 nav_order: 303
+drugbank_id: DB12612
 evidence_level: N/A
 indication_count: 0
 last_modified_at: 2026-11-24

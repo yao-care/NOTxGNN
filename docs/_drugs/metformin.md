@@ -3,6 +3,7 @@ layout: default
 title: Metformin
 parent: Kun modellprediksjon (L5)
 nav_order: 265
+drugbank_id: DB00331
 evidence_level: L5
 indication_count: 5
 monitor_inn: "METFORMIN"

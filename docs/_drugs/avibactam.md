@@ -3,6 +3,7 @@ layout: default
 title: Avibactam
 parent: Kun modellprediksjon (L5)
 nav_order: 48
+drugbank_id: DB09060
 evidence_level: L5
 indication_count: 4
 monitor_inn: "AVIBACTAM"

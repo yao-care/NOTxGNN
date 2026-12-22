@@ -3,6 +3,7 @@ layout: default
 title: Amifampridine
 parent: Kun modellprediksjon (L5)
 nav_order: 29
+drugbank_id: DB11640
 evidence_level: L5
 indication_count: 2
 last_modified_at: 2026-12-01

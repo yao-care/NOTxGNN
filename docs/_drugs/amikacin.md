@@ -3,6 +3,7 @@ layout: default
 title: Amikacin
 parent: Kun modellprediksjon (L5)
 nav_order: 30
+drugbank_id: DB00479
 evidence_level: L5
 indication_count: 10
 monitor_inn: "Amikacin"

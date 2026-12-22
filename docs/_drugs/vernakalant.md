@@ -3,6 +3,7 @@ layout: default
 title: Vernakalant
 parent: Kun modellprediksjon (L5)
 nav_order: 448
+drugbank_id: DB06217
 evidence_level: L5
 indication_count: 5
 last_modified_at: 2026-11-24

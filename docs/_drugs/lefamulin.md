@@ -3,6 +3,7 @@ layout: default
 title: Lefamulin
 parent: Kun modellprediksjon (L5)
 nav_order: 237
+drugbank_id: DB12825
 evidence_level: L5
 indication_count: 3
 last_modified_at: 2026-11-24

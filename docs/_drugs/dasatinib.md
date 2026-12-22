@@ -3,6 +3,7 @@ layout: default
 title: Dasatinib
 parent: Høy evidens (L1-L2)
 nav_order: 115
+drugbank_id: DB01254
 evidence_level: L2
 indication_count: 9
 last_modified_at: 2026-11-24

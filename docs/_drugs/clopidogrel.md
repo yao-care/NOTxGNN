@@ -3,6 +3,7 @@ layout: default
 title: Clopidogrel
 parent: Kun modellprediksjon (L5)
 nav_order: 102
+drugbank_id: DB00758
 evidence_level: L5
 indication_count: 7
 last_modified_at: 2026-12-01

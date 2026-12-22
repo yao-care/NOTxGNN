@@ -8,6 +8,7 @@ description: "Norethisterone: kjente bruksområder og markedsstatus i Norge; for
 monitor_inn: "Norethisterone"
 predicted_indications: []
 indication_count: 0
+drugbank_id: DB00717
 evidence_level: N/A
 ---
 

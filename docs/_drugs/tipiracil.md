@@ -3,6 +3,7 @@ layout: default
 title: Tipiracil
 parent: Kun modellprediksjon (L5)
 nav_order: 419
+drugbank_id: DB09343
 evidence_level: L5
 indication_count: 9
 last_modified_at: 2026-11-24

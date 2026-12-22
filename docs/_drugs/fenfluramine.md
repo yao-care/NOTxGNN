@@ -3,6 +3,7 @@ layout: default
 title: Fenfluramine
 parent: Kun modellprediksjon (L5)
 nav_order: 172
+drugbank_id: DB00574
 evidence_level: L5
 indication_count: 4
 last_modified_at: 2026-11-24

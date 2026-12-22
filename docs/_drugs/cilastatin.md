@@ -3,6 +3,7 @@ layout: default
 title: Cilastatin
 parent: Moderat evidens (L3-L4)
 nav_order: 99
+drugbank_id: DB01597
 evidence_level: L3
 indication_count: 9
 last_modified_at: 2026-11-24

@@ -3,6 +3,7 @@ layout: default
 title: Dolutegravir
 parent: Kun modellprediksjon (L5)
 nav_order: 130
+drugbank_id: DB08930
 evidence_level: L5
 indication_count: 3
 monitor_inn: "DOLUTEGRAVIR"
