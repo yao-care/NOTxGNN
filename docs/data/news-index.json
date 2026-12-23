@@ -1,7 +1,442 @@
 {
-  "generated": "2026-12-23T14:49:57.867914+00:00",
-  "count": 220,
+  "generated": "2026-12-23T20:36:59.701875+00:00",
+  "count": 226,
   "news": [
+    {
+      "id": "8d948331aa8e",
+      "title": "Ea Ô kommunepartikomité: Fokuserer på nyskapende propagandaarbeid og spredning av positiv informasjon.",
+      "published": "2026-12-23T11:26:30+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMU1FaDlRTm45Z0lRZExrVVh6QUxJRTE1U3ZNSDJWUHZxcm9ENnV5M2l4cFQ3X2dzYm1jcUk1c0syeHFBUEozVjFCbi16ZW5heHVxUjZGOTNXcEd5bTk3WlhSQWFwNWFUd0RiVjBTVVJPY3QyMmxtdVZjU2VOX0Z4NjB0VGZkeHQ1cURKeFB1aUJVNURaUWZUZE1sbVMydVVXalFTRmNPeG1yaXds?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "metastatic neoplasm",
+          "keyword": "spredning",
+          "related_drugs": [
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "59f7bdc46d44",
+      "title": "Ninh Binh provinsielle partisekretær Tran Huy Tuan: Spredning og replikering av effektiviteten til modellen «digital folkeopplæring».",
+      "published": "2026-12-23T08:29:54+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMWtaR0JBd0RNVFpiVG9fSmhoN1NXYl9uTnN3VVpUX0xLNl9TNmhJalJ6TXpOb0IxRUxwV0pnY0k3UC1pdUVFY0ZlVER3SC0td0JUdEpPajUzZXVKdDJYa01UZUFIVWF2NXN0b21fanVMSGU4azYyOUVid0ZiZTFLaEVzVFgzcHctQTRiYmhiWVNFZTJoTzJkSWt6YnJ1SUl1dGVNRE9DeUpFZl83WXA4OGtoUU8xdnhJ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "metastatic neoplasm",
+          "keyword": "spredning",
+          "related_drugs": [
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "847833ba9822",
+      "title": "Aurskog-Høland, Løken | Branntilløp i garasje: – Fikk hindret spredning - Indre Akershus Blad",
+      "published": "2026-12-23T06:28:41+00:00",
+      "sources": [
+        {
+          "name": "Indre Akershus Blad",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPc2pkbVktN0JicnRHTU13clBaMkM2NTFNLWdneWY5SEQ0eFlXd3kzakNZcmtuOEN3SFpCM3h2a3ZBN1NmdU44TWVqZ2FiTnVnNE5hWG0wdHNscjhSWlpuMnNVNTFLQzJUdHhrTnN6bEI2dzNlRHdTREZHZWpqR2g4YzdhYjFZQQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "metastatic neoplasm",
+          "keyword": "spredning",
+          "related_drugs": [
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "26623a6a1875",
+      "title": "Den 49 år gamle kvinnen trodde tinnitusen hennes skyldtes alder, og oppdaget en svulst på den åttende hjernenerven.",
+      "published": "2026-12-22T08:27:24+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYmFWeTd4aVRndzdBUUQybVJMMnBfdWFYcWs2MkItRExabGdRa2ZvbXYyc29QUzY3X19nN2lTMWZWVVNGeklpbDI1dml5WUtndTNYZG1WUTRTWVRVY2pvSWlkLXhpU1RtM2E2T0VqR0Q4aDJzVm1NMnFuTWpWc2F3UkdJMEJxQUFjd2RHcDI3b2U0NngzZGl4bXpUZFZUQ3doRG1hZm9nbw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "svulst",
+          "related_drugs": [
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "imatinib",
+              "name": "Imatinib",
+              "url": "/drugs/imatinib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "pegaspargase",
+              "name": "Pegaspargase",
+              "url": "/drugs/pegaspargase/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f674c40d7abc",
+      "title": "Fikk diagnosen kreft i en alder av 27 år",
+      "published": "2026-12-21T14:31:42+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DUDZEZHBWdGNROVVTM29ZVjhJTjAzSjRNekZ5RHFjWFhuSFh3dk1OR184MmZiai0xdk5RRjhCM04tZjZNcU1HWHZUYVdtTHk2bjRWb0lxbjFNcmc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kreft",
+          "related_drugs": [
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "imatinib",
+              "name": "Imatinib",
+              "url": "/drugs/imatinib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "pegaspargase",
+              "name": "Pegaspargase",
+              "url": "/drugs/pegaspargase/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "acfed38375c4",
+      "title": "Den unge kvinnens mage var så stor at det så ut som hun var ni måneder gravid; kirurger fjernet en gigantisk svulst i eggstokkene.",
+      "published": "2026-12-21T09:06:21+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdlc1aTl5RkdOamhmaTBfcWN5TzhKa1A1NThnYnh2a3VWdjdBZGQ5eWhPLWYwVWk2bnc4SWFCZm5KV0ZYRHpiTDZlODlHdXdldjdISi1QWUdtMWUwUi1PM2tqTF9MeGtzUTd2SENiRlRPZFZSckZwMG00SnpUbHhKZFJmNWVtRy1UeW5pMmVMY0hNTXRZcEhjVkZmOWUyUEQzRmdpSGhRYWVuell1VzJYVDh2V1NmOUVR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "svulst",
+          "related_drugs": [
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "imatinib",
+              "name": "Imatinib",
+              "url": "/drugs/imatinib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "pegaspargase",
+              "name": "Pegaspargase",
+              "url": "/drugs/pegaspargase/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "4801cf59399e",
       "title": "Ny stor studie om ADHD-medisiner: – Jeg skulle ønske at jeg visste",

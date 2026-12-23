@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Doxorubicin. 8 predikerte indikasjoner."
 permalink: /news/doxorubicin/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Nyheter om Doxorubicin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Doxorubicin?">
-<strong>Doxorubicin</strong> har for tiden <strong>34 nyhetssaker</strong> og 8 predikerte indikasjoner.
+<strong>Doxorubicin</strong> har for tiden <strong>37 nyhetssaker</strong> og 8 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,7 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Doxorubicin med de sis
 <p><a href="{{ '/drugs/doxorubicin/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (34)
+## Relaterte nyheter (37)
 
 ### [Pasienter som plutselig får diagnosen kreft i fremskreden stadium.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZmU4eDM3a2xLUEhtajdaRktPUGJGZzhkTzZkd1Z3Yk5aLTdIdjc0Vkk0VWNKRkJ3U1RsdldmSU5YUGRESTJIdWpXUV9adFRGVG9WNmpXUnZmSF95ZEZraTlRSkpYRzkyU29hbUVla0piUFJFV3E0MTBsSWpjYVFjX19wc24wOURTWm9F?oc=5)
 
@@ -49,6 +49,16 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Doxorubicin med de sis
 <span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Ewing-sarkom (Ewing sarcoma)» (L1)</span>
 
 Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZmU4eDM3a2xLUEhtajdaRktPUGJGZzhkTzZkd1Z3Yk5aLTdIdjc0Vkk0VWNKRkJ3U1RsdldmSU5YUGRESTJIdWpXUV9adFRGVG9WNmpXUnZmSF95ZEZraTlRSkpYRzkyU29hbUVla0piUFJFV3E0MTBsSWpjYVFjX19wc24wOURTWm9F?oc=5)
+
+---
+
+### [Den 49 år gamle kvinnen trodde tinnitusen hennes skyldtes alder, og oppdaget en svulst på den åttende hjernenerven.](https://news.google.com/rss/articles/CBMipwFBVV95cUxOYmFWeTd4aVRndzdBUUQybVJMMnBfdWFYcWs2MkItRExabGdRa2ZvbXYyc29QUzY3X19nN2lTMWZWVVNGeklpbDI1dml5WUtndTNYZG1WUTRTWVRVY2pvSWlkLXhpU1RtM2E2T0VqR0Q4aDJzVm1NMnFuTWpWc2F3UkdJMEJxQUFjd2RHcDI3b2U0NngzZGl4bXpUZFZUQ3doRG1hZm9nbw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">svulst</span>
+
+<span class="news-basis">Sammenheng: “svulst” → predikert indikasjon «Ewing-sarkom (Ewing sarcoma)» (L1)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMipwFBVV95cUxOYmFWeTd4aVRndzdBUUQybVJMMnBfdWFYcWs2MkItRExabGdRa2ZvbXYyc29QUzY3X19nN2lTMWZWVVNGeklpbDI1dml5WUtndTNYZG1WUTRTWVRVY2pvSWlkLXhpU1RtM2E2T0VqR0Q4aDJzVm1NMnFuTWpWc2F3UkdJMEJxQUFjd2RHcDI3b2U0NngzZGl4bXpUZFZUQ3doRG1hZm9nbw?oc=5)
 
 ---
 
@@ -79,6 +89,26 @@ Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMifEFVX3lxTFBCMjR1SFU
 <span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Ewing-sarkom (Ewing sarcoma)» (L1)</span>
 
 Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxNc25Bdy1vTklHOGJ2Q3VxX2sxWGVVM0ZxMkFUcEdzUkNFU2hOVjhPYmdmZkFrZnI3Mm1ZWURHSXNKNkxuVUR6UTRuMGNDU0ZDQ1ozZ0FpRDJneHJleDdjWEh6R2hDQTdUODBqOVNXQ2hFVkNEQTlBQXV2WDJka0wtazlPOA?oc=5)
+
+---
+
+### [Fikk diagnosen kreft i en alder av 27 år](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DUDZEZHBWdGNROVVTM29ZVjhJTjAzSjRNekZ5RHFjWFhuSFh3dk1OR184MmZiai0xdk5RRjhCM04tZjZNcU1HWHZUYVdtTHk2bjRWb0lxbjFNcmc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Ewing-sarkom (Ewing sarcoma)» (L1)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DUDZEZHBWdGNROVVTM29ZVjhJTjAzSjRNekZ5RHFjWFhuSFh3dk1OR184MmZiai0xdk5RRjhCM04tZjZNcU1HWHZUYVdtTHk2bjRWb0lxbjFNcmc?oc=5)
+
+---
+
+### [Den unge kvinnens mage var så stor at det så ut som hun var ni måneder gravid; kirurger fjernet en gigantisk svulst i eggstokkene.](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdlc1aTl5RkdOamhmaTBfcWN5TzhKa1A1NThnYnh2a3VWdjdBZGQ5eWhPLWYwVWk2bnc4SWFCZm5KV0ZYRHpiTDZlODlHdXdldjdISi1QWUdtMWUwUi1PM2tqTF9MeGtzUTd2SENiRlRPZFZSckZwMG00SnpUbHhKZFJmNWVtRy1UeW5pMmVMY0hNTXRZcEhjVkZmOWUyUEQzRmdpSGhRYWVuell1VzJYVDh2V1NmOUVR?oc=5)
+
+2026-12-21 <span class="news-indication-tag">svulst</span>
+
+<span class="news-basis">Sammenheng: “svulst” → predikert indikasjon «Ewing-sarkom (Ewing sarcoma)» (L1)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdlc1aTl5RkdOamhmaTBfcWN5TzhKa1A1NThnYnh2a3VWdjdBZGQ5eWhPLWYwVWk2bnc4SWFCZm5KV0ZYRHpiTDZlODlHdXdldjdISi1QWUdtMWUwUi1PM2tqTF9MeGtzUTd2SENiRlRPZFZSckZwMG00SnpUbHhKZFJmNWVtRy1UeW5pMmVMY0hNTXRZcEhjVkZmOWUyUEQzRmdpSGhRYWVuell1VzJYVDh2V1NmOUVR?oc=5)
 
 ---
 
