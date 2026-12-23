@@ -1,30 +1,17 @@
 {
-  "last_updated": "2026-12-23T00:24:05.152301+00:00",
+  "last_updated": "2026-12-23T07:08:05.381312+00:00",
   "total_count": 247,
   "matched_count": 220,
   "news": [
     {
-      "id": "497b76db9e83",
-      "title": "Medisin, Apotek 1 | Helt tomme for viktig medisin: – Kritisk for den det gjelder - Sandefjords Blad",
-      "published": "2026-12-22T21:18:41+00:00",
-      "summary": "Medisin, Apotek 1 | Helt tomme for viktig medisin: – Kritisk for den det gjelder&nbsp;&nbsp;Sandefjords Blad",
+      "id": "543a52bbe9fa",
+      "title": "– Noen spør meg hvorfor jeg lærer opp fremtidige konkurrenter",
+      "published": "2026-12-23T04:00:00+00:00",
+      "summary": "– Noen spør meg hvorfor jeg lærer opp fremtidige konkurrenter&nbsp;&nbsp;bygdanytt.no",
       "sources": [
         {
-          "name": "Sandefjords Blad",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRDNIQUxsaFZFZEx1QUcwVzIzMHFaVnlMbEtDZ0JjNXpsd3JtejNSeGxLZUZ4WmRtYlY5Y0FjWVAzRk5Bd1piZFFuWWp0YVZBVDU5VUh5N2pLd3hpVlRaT1NSV3dwRElXYUY3enlQWWIySHMwTXVKQWh3STJ1MHF6M1VMZ0lPTlFMc1JfakJ5NUxORGc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "1fa14ecef4c2",
-      "title": "Helse, Larvik | Helt tomme for viktig medisin: – Kritisk for den det gjelder",
-      "published": "2026-12-22T20:27:56+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Østlands-Posten",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRDAzQ1Zpa2tBWk5NaGFvb19yUXV2MVoyOUNqanFhdWQ0czlXdF9DNWtvelFwYnNQYWJQTDhPN1pCSkxfeGdhMzFUYzFHM1pZelpQYjdLekswTnZ6RHhOaHd0aE1UU0NXSEtiRkdMSXR4T3BlZ2pwQVZqd2xYUjcxRExleHFUalcwcVhFdVRHRURmUQ?oc=5"
+          "name": "bygdanytt.no",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNVTVMVElTUzU4MmRoU1V4TGxIUzktU1pLWGxyWWMwVXh6cERXN3l6c1BhVXYyT0liM3BWREhmQjd5MVIybTNsWXUxWG9RUU1HY1NEb2JneGluVDhWdEVZT19mek0ybXlYdnA2LUlR?oc=5"
         }
       ],
       "matched_keywords": []
@@ -43,14 +30,27 @@
       "matched_keywords": []
     },
     {
-      "id": "339f7bf4cd63",
-      "title": "Helt tomme for viktig medisin: – Måttet sende kunder videre",
-      "published": "2026-12-22T17:03:26+00:00",
-      "summary": "Helt tomme for viktig medisin: – Måttet sende kunder videre&nbsp;&nbsp;Nettavisen",
+      "id": "74088abcff3d",
+      "title": "Helt tomme for viktig medisin: – Måttet sende kunder videre - Fredriksstad Blad",
+      "published": "2026-12-22T18:37:44+00:00",
+      "summary": "",
       "sources": [
         {
-          "name": "Nettavisen",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSGxDTVQ4VzE3R1lyS0RHTkQ4S0JGbkFaQnBYeTljSVl6dmtqMDBzTHBaRWJGVFdkU19RZkxuZmFWYU9qakpxVHVNa1VwQVJiRzFJa0N0ODh6UEJ5WkxPUVQ0QVhENlZHd09BMzUxeFFBRFp3TXZKQWl2YlE4aFlrQTc3cEVUQk1ONmctUTYwcWcxMFhfMVZIdm5MRTlmLVNxTjY5MmozaDA?oc=5"
+          "name": "Fredriksstad Blad",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNV1BpZHpZZ3VfbEVkeG0zSW1NVUYwRnNTTVo4Wk03d0hfSk1iSWp5bEVaZV9kWjlRY0k3VGRpam9hRFh4Q3NVY01lNHpxdDk0UWJkLVRBRU1aOHYxTFl2bnhQeEg3ajd6NGMzOTFXWHI5bDFSb0E3amp1akdVdE5qMEljS1VhN0NYT0RiNnJxNk5jRkR0?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "aeb6ddf6b288",
+      "title": "Administrering av overflateaktivt middel og infusjon av navlevene redder premature spedbarn med alvorlig pustevansker.",
+      "published": "2026-12-22T14:11:52+00:00",
+      "summary": "Administrering av overflateaktivt middel og infusjon av navlevene redder premature spedbarn med alvorlig pustevansker.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZG8yWnVDcFBrMWxqcF81b0lNYy1XNGlIckhVdTdrLXNDX1hORExVc0FncS1pOUJWZ2hkdE1UOENPZXo3QWxlY2JoNmxHbXdKVjNVX3hfLW11Y01GZzVhQUJtUXRsNFdNZVpIOXVGa29Xbk8wTUNCa21JMWtOREw1UTkyV3pncDRXRF9DSVVCd1FmNzZlSjBkR295U01WNHc?oc=5"
         }
       ],
       "matched_keywords": []
@@ -69,40 +69,14 @@
       "matched_keywords": []
     },
     {
-      "id": "b9065f49bec7",
-      "title": "Langvarig kraftig kaldt vær: 6 måter å beskytte helsen din og forhindre at sykdommen forverres.",
-      "published": "2026-12-22T03:11:38+00:00",
-      "summary": "Langvarig kraftig kaldt vær: 6 måter å beskytte helsen din og forhindre at sykdommen forverres.&nbsp;&nbsp;Vietnam.vn",
+      "id": "f7962cff0107",
+      "title": "Julen kan forsterke det som er vanskelig. Hjelpelinjene venter økt pågang",
+      "published": "2026-12-22T05:00:00+00:00",
+      "summary": "Julen kan forsterke det som er vanskelig. Hjelpelinjene venter økt pågang&nbsp;&nbsp;Psykologisk.no",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZEJYOHl2WmczVUFONWk1ODI0MEE5VzA5QUVTemo2SXo0aWl1MUdBZlg1aHBvcjY4VkZNODhxbG5QYWoxR2k2OUpNWTVfakNLSVpHcWhEbUJtU0VBa2RlNXE1ajBYTHJjQ2hFVHhkZkZwX3RWODdQNkg5Z2FXd2szZVI2VG1oQ2Q4blZ6TkNkY2xYUDRDOE1n?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "6e18b005bd06",
-      "title": "Ble syk dager etter covid-vaksinen: – Jeg har hatt maks uflaks - Oppland Arbeiderblad",
-      "published": "2026-12-22T03:03:00+00:00",
-      "summary": "Ble syk dager etter covid-vaksinen: – Jeg har hatt maks uflaks&nbsp;&nbsp;Oppland Arbeiderblad",
-      "sources": [
-        {
-          "name": "Oppland Arbeiderblad",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMk5SakpXLTlxX3RzN1NRTDFDR0t0RVg4UXJweTE2Y281YWRURENIX1ktWER3VDFaN3VuMTlWa2FoWDV6YmVWNWR0U0YzNlJvZHVIdlIwY1JLd2J4dHp4enJFYmNpbVJZSjF6TGVvNmd3UnpBRGdxX3YzWVBoOWZtZHdYRkV2bHZtQUxSLXgtSDRSUllXSXc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "7e54d68aefbe",
-      "title": "Forslag om å inkludere søvnhelsetjenester i helseforsikringen.",
-      "published": "2026-12-22T02:22:42+00:00",
-      "summary": "Forslag om å inkludere søvnhelsetjenester i helseforsikringen.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVEhxMy1IUGNuTDNCd3JIVW54M3EyRU5Tc1U0bHh1aEZwYjV0Ukl5VGpCZDI1TXhUYkZmWUo0Sm5aTTMtZjhnbjFPREhDblhrc2lDWkxIZG1NdXNVQnFzR2hBSjdoVElVUEx3V2dFYl9kX0lsQWtSZTA2MUx4QjZXWUw3c1hqZGlXejZPaW1Sc0ZYTkU2?oc=5"
+          "name": "Psykologisk.no",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLWRfVWhGYTJjdE42WEZaZXZldVVqU3VuLWJXcXRTRlNvUllyM21uRDJPd2pJaHNqaTg3ZUJ0WVJsd2ROQ3BTU0ZTcS1YN3A1bUR4NVFMSVN6Ujg5SlhjZ1ZCamdPX3JMOFQtbFl4NjJlRWNIcXdMcWFxNkR0WXA5Q2N0cTh4OVRNVU50VXQtQ1RUNWs3WTc2cVRhcWthNzdORGpPU2hMM1JGVktENEZqQkRaRjM?oc=5"
         }
       ],
       "matched_keywords": []
@@ -121,40 +95,27 @@
       "matched_keywords": []
     },
     {
-      "id": "c80844641ee2",
-      "title": "Kina bekrefter tre tilfeller av MERS til WHO, med ett dødsfall.",
-      "published": "2026-12-21T14:27:09+00:00",
-      "summary": "Kina bekrefter tre tilfeller av MERS til WHO, med ett dødsfall.&nbsp;&nbsp;Vietnam.vn",
+      "id": "1d57565131fd",
+      "title": "Nikotin fra et vitenskapelig perspektiv: Fra bruk i medisin til risikobaserte styringspolitikker i USA.",
+      "published": "2026-12-21T13:42:57+00:00",
+      "summary": "Nikotin fra et vitenskapelig perspektiv: Fra bruk i medisin til risikobaserte styringspolitikker i USA.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZ053dEFpVFU1aW5PdHFveWszd0IwZnZhMjJVY3hLMEJKcnpnT3M4ZXIxNnFBMDg5NUtVOHZWUFFSdVp4RDRfTUJwc2R3c2hDLVRPQkltUjR2cGJKWVdPN0EwSWN4Z0I3dlNoRWUwSDZ4aXI1ZEotc19WcVNCOU1iQThLbmxydTZyVy1hdHhmZ0w?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNREhhQTJVd0ZjSGZWQ3BVdlk3Z2YxejE2cWdHVTdad0pTRlpBbVBDQ0VGdGJZRVN5U2JiYWlPY1lDdHpQTmlFZlJLYXJKNVlrWTk2ZkJjbWpPaVg1Wnl4ZFZ4UmpDTU53VlEweG5BYTI2RGVtdVFhUHNoRUVzbVV1WXRRQkNuQ1luSTlRMkVKTEVyVWdiVkVuOHhLQVp5b2R2Zk5FS25yWmFOVWhQQU1fT2lFTUYtNkZfdVdpLW1vS1Y4Znp6VlNDbjhXVDUxdjQ2?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "90b882dd0546",
-      "title": "6 grupper mennesker som er mest sårbare for fare under ekstremt kaldt vær.",
-      "published": "2026-12-21T11:01:35+00:00",
-      "summary": "6 grupper mennesker som er mest sårbare for fare under ekstremt kaldt vær.&nbsp;&nbsp;Vietnam.vn",
+      "id": "8d08040926b9",
+      "title": "Let etter din jul – og avklar forventningene",
+      "published": "2026-12-21T10:40:33+00:00",
+      "summary": "Let etter din jul – og avklar forventningene&nbsp;&nbsp;Psykologisk.no",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNa3ZHNWNJdWxrY19iQi1RbHcwYzhjNmdkUW9Sa0FEeTFMX2huQ3laa0ZQWlhLb0VOT0RpODM2Q0RaclVpTzBEeHd6S05fcEFSTFA3X25mSDRMaWNPUnpSelRWb3ZlaXNlcTF6MUdHcG5xY1d6ODc4ZkM1X3hwY05IWlVBaHRqY2s?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "247cad40e656",
-      "title": "Forbedre mekanismer for å redusere den økonomiske byrden av medisiner for pasienter.",
-      "published": "2026-12-21T08:03:27+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSTRSS1R5aHQ0U1pKcFhqd0hqU0JXb256Y190Yy1OQ0k0dzRHNlF1aUZMV0kyeTJZSHM3OWNiOFpKVkhtYUlfbmxtcmZwN3dzdENFWXdSWGlBZDYxZXV4WGNVdDJ0VUQ0ZXkzM3Vwd2R4TDhqWFJwdnJFZ09MU2M1WmNHc2UtZ1djNXNPVzZWZ1FKakVhMFEw?oc=5"
+          "name": "Psykologisk.no",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVXlFMEYzS1p1NklydG1UMjNLUFRESUFLdzJBZDByeWxIVnY1OWpJLWM0cnl2UVBkZG5HNDNvcDcwNThZYXIyd2oyUVlSVy04UW5uMXFNaVNfSHBVZFlycXEwVGRucjlSdFVWWlVHcG5PVnZGRFlqU0FOSGdESFZTVzJnTDh4WjN4?oc=5"
         }
       ],
       "matched_keywords": []
@@ -173,75 +134,23 @@
       "matched_keywords": []
     },
     {
-      "id": "7fadaa4e884a",
-      "title": "Sterkt kaldt vær: Øker risikoen for hjerneslag.",
-      "published": "2026-12-21T02:24:32+00:00",
-      "summary": "Sterkt kaldt vær: Øker risikoen for hjerneslag.&nbsp;&nbsp;Vietnam.vn",
+      "id": "810fc1d705cb",
+      "title": "(+) Depresjon rammer hjertehelsa. Forskere har funnet en mulig grunn",
+      "published": "2026-12-21T05:00:00+00:00",
+      "summary": "(+) Depresjon rammer hjertehelsa. Forskere har funnet en mulig grunn&nbsp;&nbsp;Psykologisk.no",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBLckNRZmoyN2FRSGhOZ3RqeUFQYnFrUk5hOElMR1MwYWhsMWM3Ykxzb1NoLUJGS1BFaExkdUpvWDMydXJxREF5ZUNuNFIwTTNmbVdmVThOVUp4LWRBTERoclptcmtrQzhkZklScVdoTktPck9E?oc=5"
+          "name": "Psykologisk.no",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVnpiQ28wUEZPSk40REpTa2hPcGdlXzgwUDVKd3daNHdsOURjWU1Gbm9sRDM0V016d2NDcmMtWmlPREVkYXVnRVlOeDFaVW9EYnpRcEx4NzNrbGRZUFVLRy1OMENSMUoybXdwcmRraC1tT0NhaGFBZi1zcm5zYzF0VXpwMEVfWElEaVBtcWJ1aHFFejh3LUNXSWRVZGhjN2JubUlTc0FmY1g?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "stroke",
-          "keyword": "hjerneslag"
+          "name": "depression",
+          "keyword": "depresjon"
         }
       ]
-    },
-    {
-      "id": "a3498e9399cb",
-      "title": "Sterkt kaldt vær: Hold deg varm nok for å unngå hypotermi.",
-      "published": "2026-12-20T18:44:30+00:00",
-      "summary": "Sterkt kaldt vær: Hold deg varm nok for å unngå hypotermi.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOWNObEhSMTQyQ2hzT0RqUHlRZXNrNURSWjlIZi03WlhIQURIal9TNEhIdXVicGtJVExzdHlMbGdTa0EyTmdFUE52MklZVENLUTlXeGFHdlhJUmRtRTJ0bkRhZzhRS09jWjNPN3RReE5EZllxZlJUQm9MQ2xfWVBZaHZvZ0U2b1dDdnZ5TkxPNA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "b6dbb1288491",
-      "title": "Helt tomme for viktig medisin i Ski: – Vi har måttet sende noen kunder videre - Østlandets Blad",
-      "published": "2026-12-20T17:17:55+00:00",
-      "summary": "Helt tomme for viktig medisin i Ski: – Vi har måttet sende noen kunder videre&nbsp;&nbsp;Østlandets Blad",
-      "sources": [
-        {
-          "name": "Østlandets Blad",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQURqMC1zeEx4eHpReTc5M1UzbHBPV2NfY2Mxem01Ulh1MnVGODluLW40TGoyVGQwMGFwOHcyWjBwT1FGT0JvN1R0dmpQR1ZkVUlMV2IzbVBOMzBhb25WUlBwTEc5NDNVbDRuUVAyUTdqeGtNS1pfeUk5RG5uak4xTjUwdnMzTXBSTjdKdE5rY2xuQQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "0ed5f26a6d51",
-      "title": "Lever leukemipasienter bare «dag for dag»?",
-      "published": "2026-12-20T16:20:49+00:00",
-      "summary": "Lever leukemipasienter bare «dag for dag»?&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5iSEs3NUdWVmd1MThQMDk4NnE0MS1LSndtR05GOWFnbWxON1RXWWpjam81VHdTaUZtRXJQZURfZWx6RUNmUktxNUJFNjQtVjJPaVUyWFZINk9BcWxRdlcwelh5dHZ4Z1MwblUzek56SkVGdXFfRkZKY2NBd3AxUQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "3adea509bbd4",
-      "title": "3 misoppfatninger om RSV, viruset som kan sende barn til sykehuset bare fra et kyss.",
-      "published": "2026-12-20T14:11:17+00:00",
-      "summary": "3 misoppfatninger om RSV, viruset som kan sende barn til sykehuset bare fra et kyss.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcXhMbDBnbUJVczgtTGc0QnpaeHlPQ0VpbVpZQ2hyeGxlX0dFZTMyZGF3WFBpaVJGWE1nN1E4MzcwVDVPVlRZbEZkOFNiVGN0Wko0cGRqTVNId09uQWVZZlA1bG1lYjhtY1F2TXRmbVNFZTdPRkFBY2llUU9mZkFsaEV3LXU2azhZeDgzbE9NWUlFbm1kYVU1Y21xcGgzZHhmR3c?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "702fea2f0b59",
@@ -257,36 +166,48 @@
       "matched_keywords": []
     },
     {
-      "id": "f8ce608eb296",
-      "title": "Kina rapporterer sitt første MERS-tilfelle på over ti år.",
-      "published": "2026-12-19T14:42:40+00:00",
-      "summary": "Kina rapporterer sitt første MERS-tilfelle på over ti år.&nbsp;&nbsp;Vietnam.vn",
+      "id": "4e3deb3ed17d",
+      "title": "Nyheter, Salmonella | Kastet flere tonn med kebabkjøtt etter salmonellafunn - Moss Avis",
+      "published": "2026-12-18T15:55:32+00:00",
+      "summary": "Nyheter, Salmonella | Kastet flere tonn med kebabkjøtt etter salmonellafunn&nbsp;&nbsp;Moss Avis",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV25YZ09ZekwwMHJVRnN6alQ1bm9IanZPOHMtSHdtQ2I5U1lmVXk0dXp5WlhNUnZWMWVzQjZYSG9zUzhQOW4zSU4wOHlXZFExZmo5b0x4M1BtRUN4dEJoZHNYSE1FSmFOWmh2MEdVTThrT2h5blczWDY3SGc5ODNRdXBqZDdidnczYjFnUy01Zw?oc=5"
+          "name": "Moss Avis",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMGVvMnNLR0ltYVU2SmdIQ0diTVc5U2tWaWd6cTFpVHh6SHc1X0Vod2FRc0o4eXcweVk5WUNnT3lsbmtzVm16ci1LRGtISGRTeDY1Tk5zblVHSk1MRXhOcF9nWURKbVd0SjBqRTZBTDVjbXlyUTRRZ0N2bEZzMm5Rc3QtVE5PTm1HekdadlRMWUM1MU1LRkM0?oc=5"
         }
       ],
-      "matched_keywords": []
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonella"
+        }
+      ]
     },
     {
-      "id": "daec3df86a8a",
-      "title": "Er rutinemessige blodprøver tilstrekkelige for å oppdage leukemi?",
-      "published": "2026-12-19T01:54:31+00:00",
-      "summary": "Er rutinemessige blodprøver tilstrekkelige for å oppdage leukemi?&nbsp;&nbsp;Vietnam.vn",
+      "id": "8ebf25ba6a70",
+      "title": "Funn av salmonella i kebab: Nå reagerer Mattilsynet",
+      "published": "2026-12-18T15:29:22+00:00",
+      "summary": "Funn av salmonella i kebab: Nå reagerer Mattilsynet&nbsp;&nbsp;Dagens.no",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaHVlN2NSSjlfUVZyaG41ckhJdFZsZEdjTl9QbWVCTlltZHkxRng4SzNWWFYxLWZibEZJTkFFaFA5M0lVMTRYbXRVcG9HNDdLcDNNRFFMWFRQNkw3S0VMSlRfa1hyWHFuMXlnOEZNRkZWWTdJWnA4TzhGaFJNUE9oU2h3dFdBQQ?oc=5"
+          "name": "Dagens.no",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZjQ4WkIxMWI3SEZVZ0hEZ2lQNnRTYnBsYkQyZEVkUlJYRy1CeUdBemVaN0g0NklSVEZjN3VTN0lFVVdmUldpTGYtUGZTNmNtYjZXdVUzZGdndlVET043ZEdoZ0xaMlhKaVpvMzRIckN6UjhyNFRVREhWNXdYX2JDcEhGM1FNVGs?oc=5"
         }
       ],
-      "matched_keywords": []
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonella"
+        }
+      ]
     },
     {
       "id": "3561de7d0516",
       "title": "Medisinmangel, Helse | Nesten tomme for viktig medisin: – Forstår godt at det urovekkende - Indre Akershus Blad",
       "published": "2026-12-18T10:10:23+00:00",
-      "summary": "Medisinmangel, Helse | Nesten tomme for viktig medisin: – Forstår godt at det urovekkende&nbsp;&nbsp;Indre Akershus Blad",
+      "summary": "",
       "sources": [
         {
           "name": "Indre Akershus Blad",
@@ -296,27 +217,115 @@
       "matched_keywords": []
     },
     {
-      "id": "345955643565",
-      "title": "Kina har oppdaget tre tilfeller av MERS, inkludert ett dødsfall.",
-      "published": "2026-12-18T08:00:00+00:00",
-      "summary": "Kina har oppdaget tre tilfeller av MERS, inkludert ett dødsfall.&nbsp;&nbsp;Vietnam.vn",
+      "id": "f57d277bba2d",
+      "title": "– Endelig fungerer magen normalt igjen",
+      "published": "2026-12-18T09:54:22+00:00",
+      "summary": "– Endelig fungerer magen normalt igjen&nbsp;&nbsp;VG",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbnc5UHYzMmtReWNDQUN4eWM4Qk5sb2VWaFFXV1FCZk10UDFSN1ZTa1hxbDNYVm0ybmJwX1ZESU5HNFJxRkFycC1neV9uc3YyRlF0T01aUlNuUzNOeTVxbEJfbHAzMXdxczlTb3ZoVG5DTFBUX1d1dk56Q1lQaHRvdmtIZWpMUE5LVXNvVk4xVQ?oc=5"
+          "name": "VG",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1zVkVwU3ZJTVJVTzgyWFRhTk9ZZUNkeTBlLVExTzU1VDFweXl6QVMtbmp2QThmZWdSZ0NPWkNYUjZlbVB6a2F1cS1VSGktRVZseDJfRTdmZk12T3R2TzJpMG43WWhYRWRrOFZ0T2FyS2FFbGxWNFZtdjFrd2g?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "a2a282cdf2a1",
-      "title": "Referanseområde for trombocyttantall: høyt og lavt - Kantesti - AI Blood Test Analyzer",
-      "published": "2026-12-17T08:00:00+00:00",
-      "summary": "Referanseområde for trombocyttantall: høyt og lavt&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
+      "id": "815eaac0a172",
+      "title": "– Magen har vært en utfordring siden jeg var 18. Nå har jeg flere aktive dager!",
+      "published": "2026-12-18T09:53:13+00:00",
+      "summary": "– Magen har vært en utfordring siden jeg var 18. Nå har jeg flere aktive dager!&nbsp;&nbsp;VG",
       "sources": [
         {
-          "name": "Kantesti - AI Blood Test Analyzer",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSEVNQmN5eFBYS1pvelppSzZwZU9RUkRXS0tjM0l2VEVpRjZGNTlFcHJydy0wM0NsZzg2UGwzUU9MYk00dkVoYVFSSTdNUkExNUl4bW1Jd0o2QVZycjc0bk80R3NPV0FZQzAtVWo5MUpUaU5yamJvdjduQTdqZm55YVFTcC0zZmpxVVoycklQX0pBYmQ1?oc=5"
+          "name": "VG",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOamo0ZFN1eDY0YTlCUWV0MG53Z2h1aW5Ic2xrUmJWSjBZS3VpNmZlNlg2dUpzOUJxMXNQdmVpZXNabmE1RWhRZTUxeXFheUYzNjlDaWkxTGZfUUNZenpPVk1kYjFob0JSSjJUNkdSR2hFVFVSSlVDbXBVVjBtaWc0T19UNkh2ZldiZVdRUzVDZ0RMSklOMnlVT0p3Y3NJODllc1YxRkdIWXNFQWc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "f6a673b2487c",
+      "title": "– Retningslinjen er så vag at behandlerens sykdomssyn i praksis styrer pasientens behandling - Dagens Medisin",
+      "published": "2026-12-18T07:50:45+00:00",
+      "summary": "– Retningslinjen er så vag at behandlerens sykdomssyn i praksis styrer pasientens behandling&nbsp;&nbsp;Dagens Medisin",
+      "sources": [
+        {
+          "name": "Dagens Medisin",
+          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOWEQxMlJPZjhJLTVyWldWeHR6MVB3Z2plaHZiZG80aFpndUV5VjdkSUxHUmtKV3BzRnFVbm4zWFlpMmpoYkotTEh5Y1BtNEtXd29BNERTM3Z5cXNxRHVZd3VPYzE3U29kV2ZERDVJWGU2N3RKdEJ3RXFKTk90M1BWU2ZLMEJNN3ktRC0zWUlOc1VIOThjTHhjNUhOcWMzMlpZSlhFUWJDV0thcWU0Q3VzWTVIODlTWkNXVENUSWphQTJCTHpfMmRFMnlGNWR3Wl9MNkF2Zk1yczA5NUliWXZkWi1oZkNZR2Z2VmtIcnJHZ1lKdERWN2lZUTYtNVZFS2dBOTNwWkJhOA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "ad5604365737",
+      "title": "Pass på øynene når julen skal pyntes inn",
+      "published": "2026-12-18T07:00:00+00:00",
+      "summary": "Pass på øynene når julen skal pyntes inn&nbsp;&nbsp;Mynewsdesk",
+      "sources": [
+        {
+          "name": "Mynewsdesk",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUjFLZUV3bVR6WWRuWmdXcU5hYVF5dTJDd19fOXR5XzVpUzdMMTRfV2I4b2RZQVJsZFJDQ0tsZW9LV2hlV2NpSjNBbTdHdDI5a0JUVDc2bzZrX2tXYms2RWxMQ29LbmRubHVfR1kyRFQybnNNUVNJczRWVW1iTkFOMEp6MGhLbUFIcFZLWEdCTFMyWkVRcHU2R3c4WVRkRzlpR1ZGN2VhSVU3REJkUjZUSDN0dw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "c50c83561297",
+      "title": "Måtte avlive 38.000 kyllinger på grunn av salmonella",
+      "published": "2026-12-18T03:30:00+00:00",
+      "summary": "Måtte avlive 38.000 kyllinger på grunn av salmonella&nbsp;&nbsp;Nationen",
+      "sources": [
+        {
+          "name": "Nationen",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQamNqNHRmUGJqaTNoWVA3ZTVYZzVFT0JySUdLS2lEdHlna3dtVkVrRHdERm1PWGxYMmZGcVk0ajdHOVFub1dRQzFqZ1AzdmZ4bENVQnA0c0ROUlRuNmd6Q1l2LVRPWjFsU1N3UHhkM3NUOVVMT2NQUUtuT200N1pmQWF5S2VxMWRMSXI2TXdTZ1VXME9HdEtJ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "salmonellosis",
+          "keyword": "salmonella"
+        }
+      ]
+    },
+    {
+      "id": "3a2681e9e735",
+      "title": "Måtte destruere over 5,5 tonn kebabkjøtt etter salmonellafunn",
+      "published": "2026-12-17T10:05:11+00:00",
+      "summary": "Måtte destruere over 5,5 tonn kebabkjøtt etter salmonellafunn&nbsp;&nbsp;VG",
+      "sources": [
+        {
+          "name": "VG",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOU1FVSWJJTHF1cWlMZ29vdVBBWVp0elVybm8zdmV5djc5T1k1WXFxRXh2bE8zVWdDVG1oTlJ1MHBBSm1uYThNdTREbG90Y1R0RW1mV2I4MHFMZENvMXNaaGNXOXNtNFk2U09CSE9BYXBLVVZITi1fY2paUWVYWEtURWp2SXJGMnJrQWxQbndadzh5dTd6NVhqaEVSaURvUzA?oc=5"
+        },
+        {
+          "name": "Nationen",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMWt0c0M4c1lic29XVUNVNzNMZVZ4Z3lOVGJfdEV0S3N0U1RBUnZFa1o5ekNwUDVZUEQxMld5QUZjcTZGeDd6Wm1VRXlzMkpQNlRvdmc0WXBZeXVidzFTTkZIdENSSU9hNzkyY00xVGkyX01YbDhmZklCRzFUOWg3QVdaME0wZVAwLXJwcE5ENF9LZGRSOTdB?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "be9197780581",
+      "title": "Færre ME-diagnoser kan bety flere syke i sengene",
+      "published": "2026-12-17T13:41:36+00:00",
+      "summary": "Færre ME-diagnoser kan bety flere syke i sengene&nbsp;&nbsp;Psykologisk.no",
+      "sources": [
+        {
+          "name": "Psykologisk.no",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRTFVbXpWUXJxQjNnaGpkMzlscThHaEpfMFoxUlQ3R0xMR3JiV2dzc1J2TndzblpQMzBaNE9KYXF5bnM0Y3o0d3lPZkJxaXAybjhJWmw1N1FnUGFVYTZhUmFmdU5WWGtxaW9uWkttc0RWdElwZ3BLLXpaYUI1VHI1c01MQjRNd1hGZUFGVkhWajhyemc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "8263d83ee851",
+      "title": "(+) – Kjempebra at direktoratet er så tydelig på en helhetlig biopsykososial forståelse - Dagens Medisin",
+      "published": "2026-12-17T13:39:26+00:00",
+      "summary": "(+) – Kjempebra at direktoratet er så tydelig på en helhetlig biopsykososial forståelse&nbsp;&nbsp;Dagens Medisin",
+      "sources": [
+        {
+          "name": "Dagens Medisin",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQQThLekVXT3Y5alY4NXFJYnNzWGVObXdJZzhkZ0RCY1h0ZGdKSzE4akVDc2NEVGpMcXdURU5IQmdtbFF4aFJ1b0ZaaURaaG55eVRtOG85N3NNUmxJcHpCZzNGeDVmQmcyNW9zdXNSLWxIWkM2RTNUVU0ybnlBX005d0YxeUlTNUE0MWtaa3RPQzFWVVJaRXdDWjBPYlFmc25KSWFfYW5MVERISVVBbzRmczNMVVFaSUZmMFN6dV9ocTRtdDdWZ1AzbG5zN0duX2xnamc2cFJVV0dMQVU1UTFlRTBwOUtCd0tJN0hSek52djdkWDBG?oc=5"
         }
       ],
       "matched_keywords": []
@@ -330,6 +339,77 @@
         {
           "name": "Kantesti - AI Blood Test Analyzer",
           "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdFNiUUNLNjdqbTlreGp0Snh0OFJFQUhmeDFOS2VCS1luYWx6YXZNcVRFNlJOcVJENjVtWmtUT0hhWjBFR0FwNHhPZVZDWWN1aVA5X3NLRm5fRWpMcnBkTjN0aG53Vkl1dzZ1OUpaUVRXSkl5aHAtZDBiNzVldXdkc0xMcGlyV2stVmJldjhR?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "982581ec510d",
+      "title": "(+) Barn som spiser mye ultraprosessert, har mer angst og atferdsproblemer",
+      "published": "2026-12-17T05:00:00+00:00",
+      "summary": "(+) Barn som spiser mye ultraprosessert, har mer angst og atferdsproblemer&nbsp;&nbsp;Psykologisk.no",
+      "sources": [
+        {
+          "name": "Psykologisk.no",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNGY5bzExbDllc0xqV056T0pCQWlrdm9MZkF0dWl1TXF3eDRaSFY5cEZNVzY3OWNNQ0ZQYUZhaVY3Wm52SVA3a1pERTg1MzJwcmlUcUNONk5KaFJSWGxLWlpkdXBqQzI3VllONHBLbnA1Uld1QXpsd19mZ2Vlc0RTbWFtWDk4MXpXRlRBbGpuLXhyTnRHREtiekV2VE9RSjAtUUZXR2w4LVVtNHoweE9vZw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "9600ac58143b",
+      "title": "University of Florida tester KI for å gjøre terapeutisk mat tryggere",
+      "published": "2026-12-16T23:16:37+00:00",
+      "summary": "University of Florida tester KI for å gjøre terapeutisk mat tryggere&nbsp;&nbsp;Unite.AI",
+      "sources": [
+        {
+          "name": "Unite.AI",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Ka2VfeWYyeGlsVFA3TWVreklPMGdYVDRWcWw4Z3V2MmMweUswX3U2N0N3SFRVWWNWZ0pPVUFnLXdMajhiSDJrWDFwekZnc01QUm9RMzZtd0FXYzFiRDE4YXBqSkJVWjJ3VzFCeUVJSjNpTFVjd05hblJDZXM0UQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "41bf8b66931a",
+      "title": "En linje uten retning: Kommentar til de nye retnings­linjene for postinfeksiøs utmattelse og ME/CFS",
+      "published": "2026-12-16T17:33:24+00:00",
+      "summary": "En linje uten retning: Kommentar til de nye retnings­linjene for postinfeksiøs utmattelse og ME/CFS&nbsp;&nbsp;Psykologisk.no",
+      "sources": [
+        {
+          "name": "Psykologisk.no",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWmhIVHFSZzZ1bjVqeVR2MlJpSTJiSDNrZ2lObi1XLThRVWw2alZHUk5fQllVMmgwMlJJNzY0V3JEYVlfSFRSRFBMU3NJamd1WUZvWEtudUhfZDlLWVZ1T2RzS2RYM29rOG9OeHJSOTFMQ1ZYcHM4TEl5dkZHRmd3anpEUy1mX0laTnk5al90OFJUMVRVcVhlQXVrenlURmM0dGt5TzMtY3pSMVVJTy1iak9mZE1GTmc2R2ZFUTJDaXJVN2hGcW1faXpISlpySDIwXzU0cFZObw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "post-infectious syndrome",
+          "keyword": "postinfeksiøs utmattelse"
+        }
+      ]
+    },
+    {
+      "id": "4062b37777be",
+      "title": "Når psykisk uhelse blir inngangsbilletten til hjelp",
+      "published": "2026-12-16T13:10:25+00:00",
+      "summary": "Når psykisk uhelse blir inngangsbilletten til hjelp&nbsp;&nbsp;Psykologisk.no",
+      "sources": [
+        {
+          "name": "Psykologisk.no",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQN1dYT21ma1IwRFlBWXhBWXNhY0RCRXZmU3RXZzBsZmlPZUJkeVR2RWZxSEpxYURpMHZrdkFuSm1SV0pyZnJlZWJLMEV0WTMzV2lUYnFJMWZzNTd0enk3c3hxN1dkUlJBeU5qSm1FNWk4NTJXZ21WWEdxbWoxZ0R5LW4zN1JMQWdwUHFIa2xOSXRLQm93S0lLbURkM1ljYWd4YmEtMl95WHRITlgwSnpzYmNhbWJBYnZudnBJTA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "fa57f02b569c",
+      "title": "Hogrefe arrangerer sertifiseringskurs i NRDLS og TRIBUS",
+      "published": "2026-12-16T09:01:38+00:00",
+      "summary": "Hogrefe arrangerer sertifiseringskurs i NRDLS og TRIBUS&nbsp;&nbsp;Psykologisk.no",
+      "sources": [
+        {
+          "name": "Psykologisk.no",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUHNDZHdrV3hsVWpIeGI5S3ptMG4zQjh2MWp3ZkgzWS1uTWl1bDNaMVFRakUtVE84U240TnZWSm9sUDdCLXBGckdFVkxMN2VEYjl6NkhTZm1KcXlmWmgwTlpBR010T2JZS2ctSjd3N1BUVEdHcUxkSW5qZ1RnN3Z1ZHZsbFVGSWNfbDRjT0VqaV9DSDM4T2o4ako3c1JwRFdsZExacDBKYnlpMGxYa0E?oc=5"
         }
       ],
       "matched_keywords": []
@@ -393,78 +473,21 @@
       "matched_keywords": []
     },
     {
-      "id": "4e3deb3ed17d",
-      "title": "Nyheter, Salmonella | Kastet flere tonn med kebabkjøtt etter salmonellafunn - Moss Avis",
-      "published": "2026-12-18T15:55:32+00:00",
-      "summary": "Nyheter, Salmonella | Kastet flere tonn med kebabkjøtt etter salmonellafunn&nbsp;&nbsp;Moss Avis",
+      "id": "7fadaa4e884a",
+      "title": "Sterkt kaldt vær: Øker risikoen for hjerneslag.",
+      "published": "2026-12-21T02:24:32+00:00",
+      "summary": "Sterkt kaldt vær: Øker risikoen for hjerneslag.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Moss Avis",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMGVvMnNLR0ltYVU2SmdIQ0diTVc5U2tWaWd6cTFpVHh6SHc1X0Vod2FRc0o4eXcweVk5WUNnT3lsbmtzVm16ci1LRGtISGRTeDY1Tk5zblVHSk1MRXhOcF9nWURKbVd0SjBqRTZBTDVjbXlyUTRRZ0N2bEZzMm5Rc3QtVE5PTm1HekdadlRMWUM1MU1LRkM0?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBLckNRZmoyN2FRSGhOZ3RqeUFQYnFrUk5hOElMR1MwYWhsMWM3Ykxzb1NoLUJGS1BFaExkdUpvWDMydXJxREF5ZUNuNFIwTTNmbVdmVThOVUp4LWRBTERoclptcmtrQzhkZklScVdoTktPck9E?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonella"
-        }
-      ]
-    },
-    {
-      "id": "8ebf25ba6a70",
-      "title": "Funn av salmonella i kebab: Nå reagerer Mattilsynet",
-      "published": "2026-12-18T15:29:22+00:00",
-      "summary": "Funn av salmonella i kebab: Nå reagerer Mattilsynet&nbsp;&nbsp;Dagens.no",
-      "sources": [
-        {
-          "name": "Dagens.no",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZjQ4WkIxMWI3SEZVZ0hEZ2lQNnRTYnBsYkQyZEVkUlJYRy1CeUdBemVaN0g0NklSVEZjN3VTN0lFVVdmUldpTGYtUGZTNmNtYjZXdVUzZGdndlVET043ZEdoZ0xaMlhKaVpvMzRIckN6UjhyNFRVREhWNXdYX2JDcEhGM1FNVGs?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonella"
-        }
-      ]
-    },
-    {
-      "id": "c50c83561297",
-      "title": "Måtte avlive 38.000 kyllinger på grunn av salmonella",
-      "published": "2026-12-18T03:30:00+00:00",
-      "summary": "Måtte avlive 38.000 kyllinger på grunn av salmonella&nbsp;&nbsp;Nationen",
-      "sources": [
-        {
-          "name": "Nationen",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQamNqNHRmUGJqaTNoWVA3ZTVYZzVFT0JySUdLS2lEdHlna3dtVkVrRHdERm1PWGxYMmZGcVk0ajdHOVFub1dRQzFqZ1AzdmZ4bENVQnA0c0ROUlRuNmd6Q1l2LVRPWjFsU1N3UHhkM3NUOVVMT2NQUUtuT200N1pmQWF5S2VxMWRMSXI2TXdTZ1VXME9HdEtJ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "salmonellosis",
-          "keyword": "salmonella"
-        }
-      ]
-    },
-    {
-      "id": "41bf8b66931a",
-      "title": "En linje uten retning: Kommentar til de nye retnings­linjene for postinfeksiøs utmattelse og ME/CFS",
-      "published": "2026-12-16T17:33:24+00:00",
-      "summary": "En linje uten retning: Kommentar til de nye retnings­linjene for postinfeksiøs utmattelse og ME/CFS&nbsp;&nbsp;Psykologisk.no",
-      "sources": [
-        {
-          "name": "Psykologisk.no",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWmhIVHFSZzZ1bjVqeVR2MlJpSTJiSDNrZ2lObi1XLThRVWw2alZHUk5fQllVMmgwMlJJNzY0V3JEYVlfSFRSRFBMU3NJamd1WUZvWEtudUhfZDlLWVZ1T2RzS2RYM29rOG9OeHJSOTFMQ1ZYcHM4TEl5dkZHRmd3anpEUy1mX0laTnk5al90OFJUMVRVcVhlQXVrenlURmM0dGt5TzMtY3pSMVVJTy1iak9mZE1GTmc2R2ZFUTJDaXJVN2hGcW1faXpISlpySDIwXzU0cFZObw?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "post-infectious syndrome",
-          "keyword": "postinfeksiøs utmattelse"
+          "name": "stroke",
+          "keyword": "hjerneslag"
         }
       ]
     },
@@ -617,25 +640,6 @@
           "type": "indication",
           "name": "stroke",
           "keyword": "hjerneslag"
-        }
-      ]
-    },
-    {
-      "id": "810fc1d705cb",
-      "title": "(+) Depresjon rammer hjertehelsa. Forskere har funnet en mulig grunn",
-      "published": "2026-12-21T05:00:00+00:00",
-      "summary": "(+) Depresjon rammer hjertehelsa. Forskere har funnet en mulig grunn&nbsp;&nbsp;Psykologisk.no",
-      "sources": [
-        {
-          "name": "Psykologisk.no",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVnpiQ28wUEZPSk40REpTa2hPcGdlXzgwUDVKd3daNHdsOURjWU1Gbm9sRDM0V016d2NDcmMtWmlPREVkYXVnRVlOeDFaVW9EYnpRcEx4NzNrbGRZUFVLRy1OMENSMUoybXdwcmRraC1tT0NhaGFBZi1zcm5zYzF0VXpwMEVfWElEaVBtcWJ1aHFFejh3LUNXSWRVZGhjN2JubUlTc0FmY1g?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "depression",
-          "keyword": "depresjon"
         }
       ]
     },
