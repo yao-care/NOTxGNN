@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om åreknuter (varicose disease)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om åreknuter (varicose disease). 1 saker, 3 relaterte legemidler."
+description: "Helsenyheter om åreknuter (varicose disease). 1 saker, 2 relaterte legemidler."
 permalink: /news/varicose-disease/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Nyheter om åreknuter (varicose disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om åreknuter (varicose disease)?">
-<strong>åreknuter (varicose disease)</strong> har for tiden <strong>1 nyhetssaker</strong> og 3 relaterte legemidler.
+<strong>åreknuter (varicose disease)</strong> har for tiden <strong>1 nyhetssaker</strong> og 2 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">

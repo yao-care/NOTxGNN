@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om anafylaktisk sjokk (anaphylaxis)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om anafylaktisk sjokk (anaphylaxis). 3 saker, 4 relaterte legemidler."
+description: "Helsenyheter om anafylaktisk sjokk (anaphylaxis). 3 saker, 3 relaterte legemidler."
 permalink: /news/anaphylaxis/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Nyheter om anafylaktisk sjokk (anaphylaxis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om anafylaktisk sjokk (anaphylaxis)?">
-<strong>anafylaktisk sjokk (anaphylaxis)</strong> har for tiden <strong>3 nyhetssaker</strong> og 4 relaterte legemidler.
+<strong>anafylaktisk sjokk (anaphylaxis)</strong> har for tiden <strong>3 nyhetssaker</strong> og 3 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">
