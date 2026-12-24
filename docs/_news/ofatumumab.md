@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Ofatumumab. 4 predikerte indikasjoner."
 permalink: /news/ofatumumab/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Nyheter om Ofatumumab
@@ -37,6 +37,16 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Ofatumumab med de sist
 </div>
 
 ## Relaterte nyheter (50)
+
+### [Vær oppmerksom på tinnitus og hørselstap, da dette kan være tegn på en svulst på den åttende hjernenerven.](https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHAycVZKNksxVXgwbFM3UVA0OGZwUEl5T3JKNHdtdW5YTmtTaDRiZzdKRlpCM0U3V0FyYWNCV1UxWWRublJTRnpyU3o4SmxpVnpMNlcxSU1fWkFqejFjYTgwME1nbW9MTlAxbExUV3FPNnpTSHg3MFFrNk1GN0JtalgyTnhaTThTaWtnTjBUZEt2alVLMzRkNnpvQVA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">svulst</span>
+
+<span class="news-basis">Sammenheng: “svulst” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHAycVZKNksxVXgwbFM3UVA0OGZwUEl5T3JKNHdtdW5YTmtTaDRiZzdKRlpCM0U3V0FyYWNCV1UxWWRublJTRnpyU3o4SmxpVnpMNlcxSU1fWkFqejFjYTgwME1nbW9MTlAxbExUV3FPNnpTSHg3MFFrNk1GN0JtalgyTnhaTThTaWtnTjBUZEt2alVLMzRkNnpvQVA?oc=5)
+
+---
 
 ### [Ea Ô kommunepartikomité: Fokuserer på nyskapende propagandaarbeid og spredning av positiv informasjon.](https://news.google.com/rss/articles/CBMirAFBVV95cUxPMU1FaDlRTm45Z0lRZExrVVh6QUxJRTE1U3ZNSDJWUHZxcm9ENnV5M2l4cFQ3X2dzYm1jcUk1c0syeHFBUEozVjFCbi16ZW5heHVxUjZGOTNXcEd5bTk3WlhSQWFwNWFUd0RiVjBTVVJPY3QyMmxtdVZjU2VOX0Z4NjB0VGZkeHQ1cURKeFB1aUJVNURaUWZUZE1sbVMydVVXalFTRmNPeG1yaXds?oc=5)
 
@@ -525,16 +535,6 @@ Kilde: [Oslo Universitetssykehus](https://news.google.com/rss/articles/CBMioAJBV
 <span class="news-basis">Sammenheng: “spredning” → predikert indikasjon «metastatic neoplasm» (L5)</span>
 
 Kilde: [Sykepleien](https://news.google.com/rss/articles/CBMif0FVX3lxTE1DU0RNaXk5cFZ4UVBNX05kVmpCQjluWkhPVVpMYjR5QVBUWkdoTDNSak4yZjlfTndLclB4a3B4cVJtZ1Qzb3BKNnNLdWMxTWxKTzROMTdlSDU5cWZSR1RkUkpuSUl5TklaZmVTUld4VGxTdDVheENaOWk4RWFiYVU?oc=5)
-
----
-
-### [En 56 år gammel kvinne oppdaget at hun hadde tre typer kreft samtidig, basert på symptomer mange overser.](https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ0N4YmxHYXRXeENqVkFqTXlaWXlFMXhKT1RLTDhEWXpEcmYwT1FPSVMybHBhUjI0cFpQbDlMRGhwZWVfWlItMW00SG4xUUxyRzZoVVNvakZmOFlQNDFvT0xhUC12aHV2UWRpekNhY2lSNnVoM3ktenJDZ2R6UzZrQWRFYk9PU2xUcHFMRnNJczZZNlR2RC1ObnFqeS00dkNFYUZBdmdwa2dfbU9vSm05bXFvOWZvdTg?oc=5)
-
-2026-12-01 <span class="news-indication-tag">kreft</span>
-
-<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
-
-Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ0N4YmxHYXRXeENqVkFqTXlaWXlFMXhKT1RLTDhEWXpEcmYwT1FPSVMybHBhUjI0cFpQbDlMRGhwZWVfWlItMW00SG4xUUxyRzZoVVNvakZmOFlQNDFvT0xhUC12aHV2UWRpekNhY2lSNnVoM3ktenJDZ2R6UzZrQWRFYk9PU2xUcHFMRnNJczZZNlR2RC1ObnFqeS00dkNFYUZBdmdwa2dfbU9vSm05bXFvOWZvdTg?oc=5)
 
 ---
 

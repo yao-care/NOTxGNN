@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Daunorubicin. 10 predikerte indikasjoner."
 permalink: /news/daunorubicin/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Nyheter om Daunorubicin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Daunorubicin?">
-<strong>Daunorubicin</strong> har for tiden <strong>38 nyhetssaker</strong> og 10 predikerte indikasjoner.
+<strong>Daunorubicin</strong> har for tiden <strong>39 nyhetssaker</strong> og 10 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Daunorubicin med de si
 <p><a href="{{ '/drugs/daunorubicin/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (38)
+## Relaterte nyheter (39)
+
+### [Vær oppmerksom på tinnitus og hørselstap, da dette kan være tegn på en svulst på den åttende hjernenerven.](https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHAycVZKNksxVXgwbFM3UVA0OGZwUEl5T3JKNHdtdW5YTmtTaDRiZzdKRlpCM0U3V0FyYWNCV1UxWWRublJTRnpyU3o4SmxpVnpMNlcxSU1fWkFqejFjYTgwME1nbW9MTlAxbExUV3FPNnpTSHg3MFFrNk1GN0JtalgyTnhaTThTaWtnTjBUZEt2alVLMzRkNnpvQVA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">svulst</span>
+
+<span class="news-basis">Sammenheng: “svulst” → predikert indikasjon «Hodgkins lymfom (Hodgkins lymphoma)» (L3)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHAycVZKNksxVXgwbFM3UVA0OGZwUEl5T3JKNHdtdW5YTmtTaDRiZzdKRlpCM0U3V0FyYWNCV1UxWWRublJTRnpyU3o4SmxpVnpMNlcxSU1fWkFqejFjYTgwME1nbW9MTlAxbExUV3FPNnpTSHg3MFFrNk1GN0JtalgyTnhaTThTaWtnTjBUZEt2alVLMzRkNnpvQVA?oc=5)
+
+---
 
 ### [Pasienter som plutselig får diagnosen kreft i fremskreden stadium.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZmU4eDM3a2xLUEhtajdaRktPUGJGZzhkTzZkd1Z3Yk5aLTdIdjc0Vkk0VWNKRkJ3U1RsdldmSU5YUGRESTJIdWpXUV9adFRGVG9WNmpXUnZmSF95ZEZraTlRSkpYRzkyU29hbUVla0piUFJFV3E0MTBsSWpjYVFjX19wc24wOURTWm9F?oc=5)
 

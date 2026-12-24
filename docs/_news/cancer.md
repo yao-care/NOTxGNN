@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nyheter om kreft (cancer)"
+title: "Nyheter om svulst (cancer)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om kreft (cancer). 37 saker, 20 relaterte legemidler."
+description: "Helsenyheter om svulst (cancer). 38 saker, 20 relaterte legemidler."
 permalink: /news/cancer/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
-# Nyheter om kreft (cancer)
+# Nyheter om svulst (cancer)
 
 [← Tilbake til nyhetsoversikten]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Hvilke nyheter finnes om kreft (cancer)?">
-<strong>kreft (cancer)</strong> har for tiden <strong>37 nyhetssaker</strong> og 20 relaterte legemidler.
+<p class="key-answer" data-question="Hvilke nyheter finnes om svulst (cancer)?">
+<strong>svulst (cancer)</strong> har for tiden <strong>38 nyhetssaker</strong> og 20 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">
-Denne siden samler de siste helsenyhetene om «kreft» og viser separat legemidlene i NOTxGNN-databasen der de predikerte indikasjonene omfatter denne sykdommen, og dem der den opprinnelige indikasjonen nevner den.
+Denne siden samler de siste helsenyhetene om «svulst» og viser separat legemidlene i NOTxGNN-databasen der de predikerte indikasjonene omfatter denne sykdommen, og dem der den opprinnelige indikasjonen nevner den.
 </div>
 
 <div class="related-drugs-card">
@@ -48,7 +48,15 @@ Denne siden samler de siste helsenyhetene om «kreft» og viser separat legemidl
 </ul>
 </div>
 
-## Relaterte nyheter (37)
+## Relaterte nyheter (38)
+
+### [Vær oppmerksom på tinnitus og hørselstap, da dette kan være tegn på en svulst på den åttende hjernenerven.](https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHAycVZKNksxVXgwbFM3UVA0OGZwUEl5T3JKNHdtdW5YTmtTaDRiZzdKRlpCM0U3V0FyYWNCV1UxWWRublJTRnpyU3o4SmxpVnpMNlcxSU1fWkFqejFjYTgwME1nbW9MTlAxbExUV3FPNnpTSHg3MFFrNk1GN0JtalgyTnhaTThTaWtnTjBUZEt2alVLMzRkNnpvQVA?oc=5)
+
+2026-12-24
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHAycVZKNksxVXgwbFM3UVA0OGZwUEl5T3JKNHdtdW5YTmtTaDRiZzdKRlpCM0U3V0FyYWNCV1UxWWRublJTRnpyU3o4SmxpVnpMNlcxSU1fWkFqejFjYTgwME1nbW9MTlAxbExUV3FPNnpTSHg3MFFrNk1GN0JtalgyTnhaTThTaWtnTjBUZEt2alVLMzRkNnpvQVA?oc=5)
+
+---
 
 ### [Pasienter som plutselig får diagnosen kreft i fremskreden stadium.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZmU4eDM3a2xLUEhtajdaRktPUGJGZzhkTzZkd1Z3Yk5aLTdIdjc0Vkk0VWNKRkJ3U1RsdldmSU5YUGRESTJIdWpXUV9adFRGVG9WNmpXUnZmSF95ZEZraTlRSkpYRzkyU29hbUVla0piUFJFV3E0MTBsSWpjYVFjX19wc24wOURTWm9F?oc=5)
 
