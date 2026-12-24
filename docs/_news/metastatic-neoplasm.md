@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om spredning (metastatic neoplasm)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om spredning (metastatic neoplasm). 13 saker, 2 relaterte legemidler."
+description: "Helsenyheter om spredning (metastatic neoplasm). 16 saker, 2 relaterte legemidler."
 permalink: /news/metastatic-neoplasm/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-23
 ---
 
 # Nyheter om spredning (metastatic neoplasm)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om spredning (metastatic neoplasm)?">
-<strong>spredning (metastatic neoplasm)</strong> har for tiden <strong>13 nyhetssaker</strong> og 2 relaterte legemidler.
+<strong>spredning (metastatic neoplasm)</strong> har for tiden <strong>16 nyhetssaker</strong> og 2 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,31 @@ Denne siden samler de siste helsenyhetene om «spredning» og viser separat lege
 </ul>
 </div>
 
-## Relaterte nyheter (13)
+## Relaterte nyheter (16)
+
+### [Ea Ô kommunepartikomité: Fokuserer på nyskapende propagandaarbeid og spredning av positiv informasjon.](https://news.google.com/rss/articles/CBMirAFBVV95cUxPMU1FaDlRTm45Z0lRZExrVVh6QUxJRTE1U3ZNSDJWUHZxcm9ENnV5M2l4cFQ3X2dzYm1jcUk1c0syeHFBUEozVjFCbi16ZW5heHVxUjZGOTNXcEd5bTk3WlhSQWFwNWFUd0RiVjBTVVJPY3QyMmxtdVZjU2VOX0Z4NjB0VGZkeHQ1cURKeFB1aUJVNURaUWZUZE1sbVMydVVXalFTRmNPeG1yaXds?oc=5)
+
+2026-12-23
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxPMU1FaDlRTm45Z0lRZExrVVh6QUxJRTE1U3ZNSDJWUHZxcm9ENnV5M2l4cFQ3X2dzYm1jcUk1c0syeHFBUEozVjFCbi16ZW5heHVxUjZGOTNXcEd5bTk3WlhSQWFwNWFUd0RiVjBTVVJPY3QyMmxtdVZjU2VOX0Z4NjB0VGZkeHQ1cURKeFB1aUJVNURaUWZUZE1sbVMydVVXalFTRmNPeG1yaXds?oc=5)
+
+---
+
+### [Ninh Binh provinsielle partisekretær Tran Huy Tuan: Spredning og replikering av effektiviteten til modellen «digital folkeopplæring».](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMWtaR0JBd0RNVFpiVG9fSmhoN1NXYl9uTnN3VVpUX0xLNl9TNmhJalJ6TXpOb0IxRUxwV0pnY0k3UC1pdUVFY0ZlVER3SC0td0JUdEpPajUzZXVKdDJYa01UZUFIVWF2NXN0b21fanVMSGU4azYyOUVid0ZiZTFLaEVzVFgzcHctQTRiYmhiWVNFZTJoTzJkSWt6YnJ1SUl1dGVNRE9DeUpFZl83WXA4OGtoUU8xdnhJ?oc=5)
+
+2026-12-23
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMWtaR0JBd0RNVFpiVG9fSmhoN1NXYl9uTnN3VVpUX0xLNl9TNmhJalJ6TXpOb0IxRUxwV0pnY0k3UC1pdUVFY0ZlVER3SC0td0JUdEpPajUzZXVKdDJYa01UZUFIVWF2NXN0b21fanVMSGU4azYyOUVid0ZiZTFLaEVzVFgzcHctQTRiYmhiWVNFZTJoTzJkSWt6YnJ1SUl1dGVNRE9DeUpFZl83WXA4OGtoUU8xdnhJ?oc=5)
+
+---
+
+### [Aurskog-Høland, Løken | Branntilløp i garasje: – Fikk hindret spredning - Indre Akershus Blad](https://news.google.com/rss/articles/CBMihgFBVV95cUxPc2pkbVktN0JicnRHTU13clBaMkM2NTFNLWdneWY5SEQ0eFlXd3kzakNZcmtuOEN3SFpCM3h2a3ZBN1NmdU44TWVqZ2FiTnVnNE5hWG0wdHNscjhSWlpuMnNVNTFLQzJUdHhrTnN6bEI2dzNlRHdTREZHZWpqR2g4YzdhYjFZQQ?oc=5)
+
+2026-12-23
+
+Kilde: [Indre Akershus Blad](https://news.google.com/rss/articles/CBMihgFBVV95cUxPc2pkbVktN0JicnRHTU13clBaMkM2NTFNLWdneWY5SEQ0eFlXd3kzakNZcmtuOEN3SFpCM3h2a3ZBN1NmdU44TWVqZ2FiTnVnNE5hWG0wdHNscjhSWlpuMnNVNTFLQzJUdHhrTnN6bEI2dzNlRHdTREZHZWpqR2g4YzdhYjFZQQ?oc=5)
+
+---
 
 ### [Spredning av en edel handling: Etter å ha funnet en lommebok og andre verdisaker, tok beboerne i Bao Lam 3 den med til politiet for å overlevere den.](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQUms4NUxfS1RhaDZEMVpPcnlENXNGaVNtVHN4Zl9QUER2TW9INXlqRlVfZHpXLUM1bVZ1bGZ2a2dDTURTcjhUM3ZfaGtfam1fTGFHS2pKM0pHNHh2Y1RlZHV1RDkxMkZ6dzFfSVUzQjBHOU5WT2szeWNPclRtZml4RERBdTZDemR3M1pBZldESGw2SEVKbGRUdTBfYnV0TWEtdmtGczNEaHp5RmxBTEpoeG9jaWRTdkFCWldyZG9XWkZVd3dFVDJtbFhacHBKenF4R0ROMXdB?oc=5)
 

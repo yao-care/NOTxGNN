@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Sotatercept. 10 predikerte indikasjoner."
 permalink: /news/sotatercept/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-24
 ---
 
 # Nyheter om Sotatercept
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Sotatercept?">
-<strong>Sotatercept</strong> har for tiden <strong>2 nyhetssaker</strong> og 10 predikerte indikasjoner.
+<strong>Sotatercept</strong> har for tiden <strong>3 nyhetssaker</strong> og 10 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Sotatercept med de sis
 <p><a href="{{ '/drugs/sotatercept/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (2)
+## Relaterte nyheter (3)
+
+### [Can Tho City General Hospital lanserer et program for å kontrollere hypertensjon og diabetes.](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUXM2eno5UkVOQ2hXeGhSaEFZa3h4b3FRbDhMQndZZnEtOHV0VXgzZWhDR2ZQX3puOEVfNTRjakhrQXdfXy1LdVI0YXV5UXc2UmdOTjg4Um9kWGZsYTdzY1psWWE3dTNGZTI2Z0RSYmVlNjF3R3NUeFJHbWlBa1ByaHlLaWFTUzBiTFBmaFNPT2FyTnR0OGVjLVdaSmVBVWJONWkweDNpYlhFVURwWkJZczd0NjZmTV81NG1z?oc=5)
+
+2026-12-21 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertensjon</span>
+
+<span class="news-basis">Sammenheng: “hypertensjon” → opprinnelig indikasjon</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUXM2eno5UkVOQ2hXeGhSaEFZa3h4b3FRbDhMQndZZnEtOHV0VXgzZWhDR2ZQX3puOEVfNTRjakhrQXdfXy1LdVI0YXV5UXc2UmdOTjg4Um9kWGZsYTdzY1psWWE3dTNGZTI2Z0RSYmVlNjF3R3NUeFJHbWlBa1ByaHlLaWFTUzBiTFBmaFNPT2FyTnR0OGVjLVdaSmVBVWJONWkweDNpYlhFVURwWkJZczd0NjZmTV81NG1z?oc=5)
+
+---
 
 ### [Diabetisk retinopati rammer yngre mennesker, med risiko for synstap hvis det oppdages sent.](https://news.google.com/rss/articles/CBMiowFBVV95cUxNcW5tZEVMczRhVXV3YURsN3pEQ2RBYXBfcVpGeEpTZ0JGV3FUa2pKUXJoN1pxbHdhQllNbG1yTEItVXlXUTFTOGVVSHFZTEEyWFhhdi1fNlNIWElxYmtBTXBqdHhnbWU0dlAwaGJHbFl6MG4zeVZDNVc1QnJ5U19qT29Lalhyc1laMjFyZV8xb1lPVy1LR2lCcWlFcTFkYUpFV2FR?oc=5)
 

@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om MRSA (staphylococcus aureus infection)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om MRSA (staphylococcus aureus infection). 2 saker, 2 relaterte legemidler."
+description: "Helsenyheter om MRSA (staphylococcus aureus infection). 2 saker, 1 relaterte legemidler."
 permalink: /news/staphylococcus-aureus-infection/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Nyheter om MRSA (staphylococcus aureus infection)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om MRSA (staphylococcus aureus infection)?">
-<strong>MRSA (staphylococcus aureus infection)</strong> har for tiden <strong>2 nyhetssaker</strong> og 2 relaterte legemidler.
+<strong>MRSA (staphylococcus aureus infection)</strong> har for tiden <strong>2 nyhetssaker</strong> og 1 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">

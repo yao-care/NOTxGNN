@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om manisk episode (manic bipolar affective disorder)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om manisk episode (manic bipolar affective disorder). 1 saker, 6 relaterte legemidler."
+description: "Helsenyheter om manisk episode (manic bipolar affective disorder). 1 saker, 5 relaterte legemidler."
 permalink: /news/manic-bipolar-affective-disorder/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Nyheter om manisk episode (manic bipolar affective disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om manisk episode (manic bipolar affective disorder)?">
-<strong>manisk episode (manic bipolar affective disorder)</strong> har for tiden <strong>1 nyhetssaker</strong> og 6 relaterte legemidler.
+<strong>manisk episode (manic bipolar affective disorder)</strong> har for tiden <strong>1 nyhetssaker</strong> og 5 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">

@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Panobinostat. 1 predikerte indikasjoner."
 permalink: /news/panobinostat/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Nyheter om Panobinostat
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Panobinostat?">
-<strong>Panobinostat</strong> har for tiden <strong>34 nyhetssaker</strong> og 1 predikerte indikasjoner.
+<strong>Panobinostat</strong> har for tiden <strong>42 nyhetssaker</strong> og 1 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,57 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Panobinostat med de si
 <p><a href="{{ '/drugs/panobinostat/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (34)
+## Relaterte nyheter (42)
+
+### [Fra kreft til kosmos: 11 måter AI endret vitenskapen i 2026](https://news.google.com/rss/articles/CBMiogFBVV95cUxOZTRPSVhsWHAwZFpFbnZBNTg2cGZnOG5kS3A5RVZDQU1zczBwdHFwUllOc2U5ME1PcUh6THc0ejFYOWRxNnJvWm42REpTb0VIdkVXczczd05Db2xyM0NmSEFNZEV5NHUtYWlhUVBhQ0hGWmNWdDY1RU1TMlRYcWc2enFUTndocWdnS1ZnbVBrc19fcVRqb2R5akRLcHpZWXlGekE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Myeloid leukemi (myeloid leukemia)» (L2)</span>
+
+Kilde: [Invezz](https://news.google.com/rss/articles/CBMiogFBVV95cUxOZTRPSVhsWHAwZFpFbnZBNTg2cGZnOG5kS3A5RVZDQU1zczBwdHFwUllOc2U5ME1PcUh6THc0ejFYOWRxNnJvWm42REpTb0VIdkVXczczd05Db2xyM0NmSEFNZEV5NHUtYWlhUVBhQ0hGWmNWdDY1RU1TMlRYcWc2enFUTndocWdnS1ZnbVBrc19fcVRqb2R5akRLcHpZWXlGekE?oc=5)
+
+---
+
+### [Ondartet kreft oppdaget fra uvanlige tegn på foten.](https://news.google.com/rss/articles/CBMigwFBVV95cUxQT0R4aERaNENpcGdsRHF0ZU8tT3phMlRJR1BFRDRZQ1hEQy03Qmp3dTdjaWhSbXB6dEwzVS1jVWpMX2FUMmFtMi13YWxlZ2NvcEgxVlROVDVSbGNVTTFmRGhxaVJSWDFGbExLTUd5TGVuMnVUR0hQaE9ETUsxV1R3VTB6VQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Myeloid leukemi (myeloid leukemia)» (L2)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxQT0R4aERaNENpcGdsRHF0ZU8tT3phMlRJR1BFRDRZQ1hEQy03Qmp3dTdjaWhSbXB6dEwzVS1jVWpMX2FUMmFtMi13YWxlZ2NvcEgxVlROVDVSbGNVTTFmRGhxaVJSWDFGbExLTUd5TGVuMnVUR0hQaE9ETUsxV1R3VTB6VQ?oc=5)
+
+---
+
+### [Smertefri mørk flekk på hælen, kreft oppdaget et år senere.](https://news.google.com/rss/articles/CBMijAFBVV95cUxNUXZaWFFlc20zWmpKOE10ZzhmdWJKMnl6UWpIeXNhSnhZZzBYeDF3OGU4TE1mZDRhcGlhbmNpeHQ2ejZlWkVfRmExa0VjRXlQS3UtREgwSG1iYWt0NGpndU5Jek5qbWtJLW9VS1dtbkF5ai1UQ0t5UGIxdXNvSG1hZWV0Q3FEMWtmOThVNg?oc=5)
+
+2026-12-24 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Myeloid leukemi (myeloid leukemia)» (L2)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxNUXZaWFFlc20zWmpKOE10ZzhmdWJKMnl6UWpIeXNhSnhZZzBYeDF3OGU4TE1mZDRhcGlhbmNpeHQ2ejZlWkVfRmExa0VjRXlQS3UtREgwSG1iYWt0NGpndU5Jek5qbWtJLW9VS1dtbkF5ai1UQ0t5UGIxdXNvSG1hZWV0Q3FEMWtmOThVNg?oc=5)
+
+---
+
+### [Vær oppmerksom på tinnitus og hørselstap, da dette kan være tegn på en svulst på den åttende hjernenerven.](https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHAycVZKNksxVXgwbFM3UVA0OGZwUEl5T3JKNHdtdW5YTmtTaDRiZzdKRlpCM0U3V0FyYWNCV1UxWWRublJTRnpyU3o4SmxpVnpMNlcxSU1fWkFqejFjYTgwME1nbW9MTlAxbExUV3FPNnpTSHg3MFFrNk1GN0JtalgyTnhaTThTaWtnTjBUZEt2alVLMzRkNnpvQVA?oc=5)
+
+2026-12-24 <span class="news-indication-tag">svulst</span>
+
+<span class="news-basis">Sammenheng: “svulst” → predikert indikasjon «Myeloid leukemi (myeloid leukemia)» (L2)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHAycVZKNksxVXgwbFM3UVA0OGZwUEl5T3JKNHdtdW5YTmtTaDRiZzdKRlpCM0U3V0FyYWNCV1UxWWRublJTRnpyU3o4SmxpVnpMNlcxSU1fWkFqejFjYTgwME1nbW9MTlAxbExUV3FPNnpTSHg3MFFrNk1GN0JtalgyTnhaTThTaWtnTjBUZEt2alVLMzRkNnpvQVA?oc=5)
+
+---
+
+### [Gia Lai: Mannen er innlagt på sykehus, kona har fått kreft, hele landsbyen blir med på kaffehøsten på åkrene.](https://news.google.com/rss/articles/CBMiowFBVV95cUxOZkZKemNoN2VLVEk3Tl9pOU5oNW9UdkxlQlh5NUpuTm9MTEdiUnQ2cFVweXVGcmRlTEtZNEJuRVE3dGd6Yl9jVHN4c1BhLW5PZTNQUlFrNEpOb1FmY3ZhQ1N6Tk41VlU5QVA5MHZPUTNBbWtIMUpsdU9QdFMzMUxmU2JXbTExcGxublJSNFg2WjFnV3I5Z2JjcHQxYVE5dkxUSkhF?oc=5)
+
+2026-12-23 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Myeloid leukemi (myeloid leukemia)» (L2)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxOZkZKemNoN2VLVEk3Tl9pOU5oNW9UdkxlQlh5NUpuTm9MTEdiUnQ2cFVweXVGcmRlTEtZNEJuRVE3dGd6Yl9jVHN4c1BhLW5PZTNQUlFrNEpOb1FmY3ZhQ1N6Tk41VlU5QVA5MHZPUTNBbWtIMUpsdU9QdFMzMUxmU2JXbTExcGxublJSNFg2WjFnV3I5Z2JjcHQxYVE5dkxUSkhF?oc=5)
+
+---
 
 ### [Pasienter som plutselig får diagnosen kreft i fremskreden stadium.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZmU4eDM3a2xLUEhtajdaRktPUGJGZzhkTzZkd1Z3Yk5aLTdIdjc0Vkk0VWNKRkJ3U1RsdldmSU5YUGRESTJIdWpXUV9adFRGVG9WNmpXUnZmSF95ZEZraTlRSkpYRzkyU29hbUVla0piUFJFV3E0MTBsSWpjYVFjX19wc24wOURTWm9F?oc=5)
 
@@ -42,6 +92,16 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Panobinostat med de si
 <span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Myeloid leukemi (myeloid leukemia)» (L2)</span>
 
 Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZmU4eDM3a2xLUEhtajdaRktPUGJGZzhkTzZkd1Z3Yk5aLTdIdjc0Vkk0VWNKRkJ3U1RsdldmSU5YUGRESTJIdWpXUV9adFRGVG9WNmpXUnZmSF95ZEZraTlRSkpYRzkyU29hbUVla0piUFJFV3E0MTBsSWpjYVFjX19wc24wOURTWm9F?oc=5)
+
+---
+
+### [Den 49 år gamle kvinnen trodde tinnitusen hennes skyldtes alder, og oppdaget en svulst på den åttende hjernenerven.](https://news.google.com/rss/articles/CBMipwFBVV95cUxOYmFWeTd4aVRndzdBUUQybVJMMnBfdWFYcWs2MkItRExabGdRa2ZvbXYyc29QUzY3X19nN2lTMWZWVVNGeklpbDI1dml5WUtndTNYZG1WUTRTWVRVY2pvSWlkLXhpU1RtM2E2T0VqR0Q4aDJzVm1NMnFuTWpWc2F3UkdJMEJxQUFjd2RHcDI3b2U0NngzZGl4bXpUZFZUQ3doRG1hZm9nbw?oc=5)
+
+2026-12-22 <span class="news-indication-tag">svulst</span>
+
+<span class="news-basis">Sammenheng: “svulst” → predikert indikasjon «Myeloid leukemi (myeloid leukemia)» (L2)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMipwFBVV95cUxOYmFWeTd4aVRndzdBUUQybVJMMnBfdWFYcWs2MkItRExabGdRa2ZvbXYyc29QUzY3X19nN2lTMWZWVVNGeklpbDI1dml5WUtndTNYZG1WUTRTWVRVY2pvSWlkLXhpU1RtM2E2T0VqR0Q4aDJzVm1NMnFuTWpWc2F3UkdJMEJxQUFjd2RHcDI3b2U0NngzZGl4bXpUZFZUQ3doRG1hZm9nbw?oc=5)
 
 ---
 
@@ -72,6 +132,26 @@ Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMifEFVX3lxTFBCMjR1SFU
 <span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Myeloid leukemi (myeloid leukemia)» (L2)</span>
 
 Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxNc25Bdy1vTklHOGJ2Q3VxX2sxWGVVM0ZxMkFUcEdzUkNFU2hOVjhPYmdmZkFrZnI3Mm1ZWURHSXNKNkxuVUR6UTRuMGNDU0ZDQ1ozZ0FpRDJneHJleDdjWEh6R2hDQTdUODBqOVNXQ2hFVkNEQTlBQXV2WDJka0wtazlPOA?oc=5)
+
+---
+
+### [Fikk diagnosen kreft i en alder av 27 år](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DUDZEZHBWdGNROVVTM29ZVjhJTjAzSjRNekZ5RHFjWFhuSFh3dk1OR184MmZiai0xdk5RRjhCM04tZjZNcU1HWHZUYVdtTHk2bjRWb0lxbjFNcmc?oc=5)
+
+2026-12-21 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Myeloid leukemi (myeloid leukemia)» (L2)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DUDZEZHBWdGNROVVTM29ZVjhJTjAzSjRNekZ5RHFjWFhuSFh3dk1OR184MmZiai0xdk5RRjhCM04tZjZNcU1HWHZUYVdtTHk2bjRWb0lxbjFNcmc?oc=5)
+
+---
+
+### [Den unge kvinnens mage var så stor at det så ut som hun var ni måneder gravid; kirurger fjernet en gigantisk svulst i eggstokkene.](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdlc1aTl5RkdOamhmaTBfcWN5TzhKa1A1NThnYnh2a3VWdjdBZGQ5eWhPLWYwVWk2bnc4SWFCZm5KV0ZYRHpiTDZlODlHdXdldjdISi1QWUdtMWUwUi1PM2tqTF9MeGtzUTd2SENiRlRPZFZSckZwMG00SnpUbHhKZFJmNWVtRy1UeW5pMmVMY0hNTXRZcEhjVkZmOWUyUEQzRmdpSGhRYWVuell1VzJYVDh2V1NmOUVR?oc=5)
+
+2026-12-21 <span class="news-indication-tag">svulst</span>
+
+<span class="news-basis">Sammenheng: “svulst” → predikert indikasjon «Myeloid leukemi (myeloid leukemia)» (L2)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdlc1aTl5RkdOamhmaTBfcWN5TzhKa1A1NThnYnh2a3VWdjdBZGQ5eWhPLWYwVWk2bnc4SWFCZm5KV0ZYRHpiTDZlODlHdXdldjdISi1QWUdtMWUwUi1PM2tqTF9MeGtzUTd2SENiRlRPZFZSckZwMG00SnpUbHhKZFJmNWVtRy1UeW5pMmVMY0hNTXRZcEhjVkZmOWUyUEQzRmdpSGhRYWVuell1VzJYVDh2V1NmOUVR?oc=5)
 
 ---
 

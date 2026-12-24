@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om bihulebetennelse (sinusitis)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om bihulebetennelse (sinusitis). 1 saker, 4 relaterte legemidler."
+description: "Helsenyheter om bihulebetennelse (sinusitis). 1 saker, 2 relaterte legemidler."
 permalink: /news/sinusitis/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-23
 ---
 
 # Nyheter om bihulebetennelse (sinusitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om bihulebetennelse (sinusitis)?">
-<strong>bihulebetennelse (sinusitis)</strong> har for tiden <strong>1 nyhetssaker</strong> og 4 relaterte legemidler.
+<strong>bihulebetennelse (sinusitis)</strong> har for tiden <strong>1 nyhetssaker</strong> og 2 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">
