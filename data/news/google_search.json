@@ -1,343 +1,434 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-24T08:42:47.519465+00:00",
-  "count": 25,
+  "fetched_at": "2026-12-24T16:23:01.981312+00:00",
+  "count": 58,
   "queries": [
-    "stiff person-syndrom",
-    "strupekatarr",
-    "strupelokkbetennelse",
-    "svangerskap utenfor livmoren",
-    "svangerskapsforgiftning",
-    "svulst",
-    "syklisk nøytropeni",
-    "synsnervebetennelse",
-    "sår i spiserøret",
-    "tarmobstruksjon",
-    "tarmslyng",
-    "telogent effluvium",
-    "tendinitt",
-    "testotoksikose",
-    "tett nese",
-    "thoracic outlet syndrom",
-    "thyreoglossuscyste",
-    "tiamin-responsivt dysfunksjonssyndrom",
-    "tolvfingertarmsår",
-    "torgskrekk",
-    "trakealstenose",
-    "trange kransårer",
-    "trangvinkelglaukom",
-    "trigeminoautonom hodepine",
-    "trikotillomani",
-    "trombocytopeni",
-    "trombocytopenisk purpura",
-    "trombofili",
-    "trombotisk trombocytopenisk purpura",
-    "tumor",
-    "tvangslidelse",
-    "tvangstanker",
-    "tyfoidfeber",
-    "tyfus",
-    "tyreotoksisk periodisk paralyse",
-    "tørre øyne",
-    "ulcussykdom",
-    "underlivssopp",
-    "ureasyklusdefekt",
-    "ureasyklussykdom",
-    "urinsyregikt",
-    "urogenital schistosomiasis",
-    "urogenital tuberkulose",
-    "urolige bein",
-    "urotelialt karsinom",
-    "urotelkreft",
-    "uteblitt menstruasjon",
-    "vaginal candidiasis",
-    "vaginal soppinfeksjon",
-    "varicer",
-    "vasospastisk angina",
-    "venesykdom",
-    "venookklusiv leversykdom",
-    "ventrikkelseptumdefekt",
-    "venøs tromboembolisme",
-    "vibrio",
-    "vibrioinfeksjon",
-    "viral hjernehinnebetennelse",
-    "vitamin D-mangel",
-    "vitaminmangel"
+    "hårnapping",
+    "hårtap",
+    "høyt stoffskifte",
+    "idiopatisk trombocytopenisk purpura",
+    "ileus",
+    "immun trombocytopeni",
+    "immunmediert nekrotiserende myopati",
+    "immunmediert trombocytopeni",
+    "immunologisk trombocytopeni",
+    "infantil nevroaksonal dystrofi",
+    "inklusjonslegememyositt",
+    "innoverskjeling",
+    "intracerebral blødning",
+    "intrakraniell blødning",
+    "invertert papillom",
+    "irritabel tarm",
+    "irritabelt tarmsyndrom",
+    "jernlagringssykdom",
+    "junksjonell epidermolysis bullosa",
+    "kaliummangel",
+    "kalkskulder",
+    "kalsifiserende tendinitt",
+    "karsykdom",
+    "karsykdom i hjernen",
+    "karsykdommer",
+    "katte-aids",
+    "klaffefeil",
+    "klarcellet nyrekreft",
+    "klebsiella",
+    "klebsiellainfeksjon",
+    "kokcygodyni",
+    "kolesterylesterlagringssykdom",
+    "kondrom",
+    "konjunktivitt",
+    "kontaktallergi",
+    "kontaktdermatitt",
+    "kontakteksem",
+    "koroideremi",
+    "koronar hjertesykdom",
+    "koronarstenose",
+    "koronarsykdom",
+    "kortisonindusert osteoporose",
+    "kransåresykdom",
+    "kreft",
+    "kronisk bihulebetennelse",
+    "kronisk hepatitt B",
+    "kronisk hepatitt C",
+    "kronisk myelogen leukemi",
+    "kronisk rhinosinusitt",
+    "kronisk sinusitt",
+    "kronisk ticslidelse",
+    "krupp",
+    "kryptokokkmeningitt",
+    "kuldeallergi",
+    "kuldeurtikaria",
+    "kutant T-cellelymfom",
+    "kviser",
+    "kyssesyke",
+    "lagoftalmus",
+    "langerhanscellehistiocytose"
   ],
-  "failed": 2,
+  "failed": 0,
   "news": [
     {
-      "id": "6ff56057bf0a",
-      "title": "Etter å ha opplevd vedvarende tinnitus, oppdaget kvinnen at hun hadde en hjernesvulst. - Vietnam.vn",
-      "published": "2026-12-24T04:03:23+00:00",
-      "summary": "Etter å ha opplevd vedvarende tinnitus, oppdaget kvinnen at hun hadde en hjernesvulst.&nbsp;&nbsp;Vietnam.vn",
+      "id": "052cb88f70e6",
+      "title": "Direkte på svensk TV: - Kortslutning i skallen! - Dagbladet",
+      "published": "2026-12-24T13:27:53+00:00",
+      "summary": "Direkte på svensk TV: - Kortslutning i skallen!&nbsp;&nbsp;Dagbladet",
+      "sources": [
+        {
+          "name": "Dagbladet",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNFE3ak1uS3hqWjdiNmw0V1pIclJlM1M5MjhCVTY1QlMyU2RSZjZLekJCT2kwdDZYMFg2aEdvNkdaWXUtR0lLTTlqWFIzSk1jRUQ4VEhkM20xN1NqdWdqMjlsVVlua0dObkVxek4wUzZJUWFsMlRqb1NLc19VbUFWaXBJOWtlTXdKWjJv?oc=5"
+        }
+      ],
+      "query": "hårtap"
+    },
+    {
+      "id": "6a3e4a55b7cc",
+      "title": "Slik tok han makta - Dagbladet",
+      "published": "2026-12-23T13:34:45+00:00",
+      "summary": "Slik tok han makta&nbsp;&nbsp;Dagbladet",
+      "sources": [
+        {
+          "name": "Dagbladet",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBkRjZTZ3p0R3ZvTGF6SFVZSC1hQ1ZSbzdwdVU4Qng4UHM2N2tNd3daNnBDRV9mX283Y0VXb1BZbzlBZWY2YWE2RklyZ2U3dUMtTGlxcW1WNVduNVhBNVFlamhBVzFrSmtSUFE?oc=5"
+        }
+      ],
+      "query": "hårtap"
+    },
+    {
+      "id": "12d9d57dae47",
+      "title": "Dramatiske bilder: Vinden tar tak - Dagbladet",
+      "published": "2026-12-23T11:18:27+00:00",
+      "summary": "Dramatiske bilder: Vinden tar tak&nbsp;&nbsp;Dagbladet",
+      "sources": [
+        {
+          "name": "Dagbladet",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE50eEdrN2dSR0YyVWgxQWxneDNoeG1VUXppRUt0ZWo3emNmdzVId1JpQ2M2aDljV3J3MmdMWlZtMlhDOEpFeGNmT1J3UUMtM1c2RF9EbGEtZUZFZ21XUF8wV000c1F0TXptaGRYb0IxZTd5MHFidzN6czVpRVk?oc=5"
+        }
+      ],
+      "query": "hårtap"
+    },
+    {
+      "id": "99de17e0a26d",
+      "title": "Første gang: - 100 prosent vellykket angrep - Dagbladet",
+      "published": "2026-12-22T18:30:29+00:00",
+      "summary": "Første gang: - 100 prosent vellykket angrep&nbsp;&nbsp;Dagbladet",
+      "sources": [
+        {
+          "name": "Dagbladet",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbWFMYVJGVlpycmdaNzM3RktSZmJGMzlFd1BCWkdOYWtqS1ljb2FSU0tQMmVVMW1WLVpUY1UzNHUzNkw2RXNPX2s2NzJZTXlkZW1lbGEtalJQdjVLbktyaThzX19qQ0pZb1J3d042SzNKbmQtOFRYODhSeGk2YXhNTERKMjFfQm8?oc=5"
+        }
+      ],
+      "query": "hårtap"
+    },
+    {
+      "id": "5355261a7f34",
+      "title": "Putins prestisjeprosjekt angrepet: Russere strandet - Dagbladet",
+      "published": "2026-12-22T14:17:12+00:00",
+      "summary": "Putins prestisjeprosjekt angrepet: Russere strandet&nbsp;&nbsp;Dagbladet",
+      "sources": [
+        {
+          "name": "Dagbladet",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWjBmbHVGWU9JeWtIVk1XZ1hLWk1Xc1JlakpYZklqRnh3M2dlci1Tdk1qcmdRd3hBS2VBay1BSGVCWTRJLUt6aE9Iby1taFBvTVRYQW9xZzY0VmxMcXgtZFhkQ05zX09xNDIzZllETURLQWpfajJRa2RLYnc5NW5MT1B1QVotcDlmNGgtaGZEbmFVcEVr?oc=5"
+        }
+      ],
+      "query": "hårtap"
+    },
+    {
+      "id": "454fc9fd7535",
+      "title": "Derfor er hun ikke med - Dagbladet",
+      "published": "2026-12-22T11:55:22+00:00",
+      "summary": "Derfor er hun ikke med&nbsp;&nbsp;Dagbladet",
+      "sources": [
+        {
+          "name": "Dagbladet",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1wU1U4cHJ2aTVPNFBYbzFXb1hjN1hSdFlUNXBqVnJ2aTNGc2lLY1BWRUlDWHZ6MHdBQWtWYXJHcUY3T0QyUFRJMElhNFFHRUZMRXgtRGcyVG00dmhpZGJacFVjVThWOTV4OUJGekNvNA?oc=5"
+        }
+      ],
+      "query": "hårtap"
+    },
+    {
+      "id": "2b74a6dfd8fd",
+      "title": "Bisarre scener: Her flykter spillerne - Dagbladet",
+      "published": "2026-12-22T11:11:53+00:00",
+      "summary": "Bisarre scener: Her flykter spillerne&nbsp;&nbsp;Dagbladet",
+      "sources": [
+        {
+          "name": "Dagbladet",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdVlDdTNySE5DckZSTjNvYTZBUmItTlpYeTBmRVV2V3JmUVRSNFkxa004VG9lTlZnaU1EZXpNVnFUcFVVUU9SVWowOUNvYUdvdUhOaElpd3BvM3lockoxZjJTVWtudGdrVUxwTGZCQzNSTGNxQ3l0RWlYSjB0Wl94cnZR?oc=5"
+        }
+      ],
+      "query": "hårtap"
+    },
+    {
+      "id": "9100e1c92e08",
+      "title": "TV-personlighet Mayoo Indiran forteller om hvordan han mistet håret, og hva løsningen hans ble. Se alle episoder av «Hårtap» nå! - Børsen.no",
+      "published": "2026-12-21T16:15:49+00:00",
+      "summary": "TV-personlighet Mayoo Indiran forteller om hvordan han mistet håret, og hva løsningen hans ble. Se alle episoder av «Hårtap» nå!&nbsp;&nbsp;Børsen.no",
+      "sources": [
+        {
+          "name": "Børsen.no",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPSFVjRm96ZWtMSHgzZkJla2ZjaExEcVBCb1BNek1JZ04taXFOWGU5YUxNQmh1a19MaHcxMlZ3NU5BeTd0b25rdkZCQkI4TEZiSnpFSUctcmRRcjdLUy1Ydzhlbk9rbWg2M2swc2EwbURMcTZNaEFlemJ3OHhwWkpwSDV3cnI2UDhlZk1iSkRlMXY2THVLT1Y1amRSUklDS0trTVJ2NG53OVdpMk9kdzZsMkNkVTZsU1llX09saTB6Wl8zR2VjaDVtcGxFVlRIclhCNkVsdzdJUWd3YloySnFJekNuNjhsYnlyVWRBNTRmQ2prR1ZCaXRqUk5n?oc=5"
+        }
+      ],
+      "query": "hårtap"
+    },
+    {
+      "id": "eb9398ad7e7b",
+      "title": "Toppløs protest på direkten - Dagbladet",
+      "published": "2026-12-21T09:50:45+00:00",
+      "summary": "Toppløs protest på direkten&nbsp;&nbsp;Dagbladet",
+      "sources": [
+        {
+          "name": "Dagbladet",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5FVk9ycGxYWmNlQ1Q3UFdwY0I4VnBlZVNQVFBqVnEwMm9pRnhUZW81WWZ6X1pLWFZCR3JtUXNwNjg1SVYzSFc1eC13QTJPWFhjWFA5UGRDZFY3bng3QTVlaHdUR2N6QmxtYjVMc3NoaHd0eHd3OEE?oc=5"
+        }
+      ],
+      "query": "hårtap"
+    },
+    {
+      "id": "55536756dafe",
+      "title": "Tre frisører testet prisbelønt hårnyhet – dette ble deres nye vane - VG",
+      "published": "2026-12-21T09:00:19+00:00",
+      "summary": "Tre frisører testet prisbelønt hårnyhet – dette ble deres nye vane&nbsp;&nbsp;VG",
+      "sources": [
+        {
+          "name": "VG",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE90dGJ0RjUtQ1c2RU82Q01sVXVlckZSS2FGdkpGUDVJSWRHa1dWUWlGdlViREo2WkdlVG9rMVNuOTIwMDFiY29IaUxnaVNvTC1UVHNJNmtkYzBBam1sZVV4MHlaYm9pSXRNMU9SYzNmRlJhdkFacko3TzhB?oc=5"
+        }
+      ],
+      "query": "hårtap"
+    },
+    {
+      "id": "d949c679d575",
+      "title": "Selektiv hypotermi etter trombektomi ved akutt hjerneslag - NHI.no",
+      "published": "2026-12-22T07:18:58+00:00",
+      "summary": "Selektiv hypotermi etter trombektomi ved akutt hjerneslag&nbsp;&nbsp;NHI.no",
+      "sources": [
+        {
+          "name": "NHI.no",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWlQzeVpIU2s5QXkwd0tESVBwX1hJZzM5YTdubmZ2YUZrSXJCbmdvR2pKSmRQN3BkZzNsWFFvNS1VLTJFSkRGV2ZYWFRjd1J5Z2VkaFBtT3pXQkxsek1aVGt6Q19yRTBlY20yREJGa0hPUHBPZU9fUXplZjdEWmhwQ25pdGJBT01kcXRMM2NTOVdacmRUbVpoclpISFpvT3RjaUpzU3AxRm43Q28?oc=5"
+        }
+      ],
+      "query": "intrakraniell blødning"
+    },
+    {
+      "id": "75c6784cff57",
+      "title": "Hva er beste behandling av et akutt mindre iskemisk hjerneslag? - NHI.no",
+      "published": "2026-12-21T06:39:07+00:00",
+      "summary": "Hva er beste behandling av et akutt mindre iskemisk hjerneslag?&nbsp;&nbsp;NHI.no",
+      "sources": [
+        {
+          "name": "NHI.no",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQY3c1WUg1WXRKNG5ReGIyUk95Qk05LTFnM1BHaC11Rkp6WTZ6U1JuT2xpM2w5WVBfVDdWallFWTAyaG9zS0FrSVZadlYweUhYdGNLNnBZZmlkSHF3VjFBSXcwYVZJWExPNV8zSExYbXE0cVk4WUFyTy1IdFI5NU5CdTBNRFJpdjFaOXlneTQ1d2locVVZYzJqOUxadnI0TzZjQTgzejBqMW51WlQ2dmFreGx3?oc=5"
+        }
+      ],
+      "query": "intrakraniell blødning"
+    },
+    {
+      "id": "a0975a69b76a",
+      "title": "Leger gir råd om hvordan det å spise papaya kan bidra til å lindre forstoppelse og oppblåsthet. - Vietnam.vn",
+      "published": "2026-12-24T04:49:14+00:00",
+      "summary": "Leger gir råd om hvordan det å spise papaya kan bidra til å lindre forstoppelse og oppblåsthet.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1rZzlCQXNFVjlIcmtSYkNqVlRrV1UteG9MWHIzXzFPYTFpOXl6dHJ3NTRSZDRHem42TWlybDZtSzdmU0k5VUNoRzl4Z2prNG9Ram5Ua0RqWjJxbUVMUHd1eHBaanFRc2ctc0hEVnFXWmJJNnQ4NjYxNU9CNFZ4QQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOR3NpRDk5Zmh1RC12RGUta3ZHdmNDQzhqWm15Y21vTTRRVjRDcFlDNGNZMEZRZFFLbWlDcEdDclRPU19LREJpUVQybTRtZmdLU1FIakJGNGpwMVZoQkZuRFdSdTM4d1ZSdnZyLXN0MVNDUGlhOTdhX1I4enVzZXZBc3lR?oc=5"
         }
       ],
-      "query": "svulst"
+      "query": "irritabel tarm"
     },
     {
-      "id": "592546f5943d",
-      "title": "Medisinsk nyhetsoppdatering, 24. desember: Ikke undervurder risikoen for nervesvulster. - Vietnam.vn",
-      "published": "2026-12-24T03:46:37+00:00",
-      "summary": "Medisinsk nyhetsoppdatering, 24. desember: Ikke undervurder risikoen for nervesvulster.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObjRvN09DMi1wWlU4S2M2VkFYOGNsVjI4WWN6TE5vNFZEQWhKSjRBM0lVdjUwMmM0UHk4MEdxamhtX0JXU2tlWWNjVy0tRXFLSE5vYXV5YmEzUVZJREtNOFFJT2lncWZMVUxPYU5mSlowTDVLcFJyWjBFdGJrQXc2TjI4MHhYVl9GZ0dUbmZWQV9fandzUFUzYUdB?oc=5"
-        }
-      ],
-      "query": "svulst"
-    },
-    {
-      "id": "3247b93590d9",
-      "title": "Vær oppmerksom på tinnitus og hørselstap, da dette kan være tegn på en svulst på den åttende hjernenerven. - Vietnam.vn",
-      "published": "2026-12-24T03:17:47+00:00",
-      "summary": "Vær oppmerksom på tinnitus og hørselstap, da dette kan være tegn på en svulst på den åttende hjernenerven.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHAycVZKNksxVXgwbFM3UVA0OGZwUEl5T3JKNHdtdW5YTmtTaDRiZzdKRlpCM0U3V0FyYWNCV1UxWWRublJTRnpyU3o4SmxpVnpMNlcxSU1fWkFqejFjYTgwME1nbW9MTlAxbExUV3FPNnpTSHg3MFFrNk1GN0JtalgyTnhaTThTaWtnTjBUZEt2alVLMzRkNnpvQVA?oc=5"
-        }
-      ],
-      "query": "svulst"
-    },
-    {
-      "id": "98a0d7118d1d",
-      "title": "Skuespillerinnen Kim Nha møter hjernesvulsten sin på en positiv måte. - Vietnam.vn",
-      "published": "2026-12-22T21:40:23+00:00",
-      "summary": "Skuespillerinnen Kim Nha møter hjernesvulsten sin på en positiv måte.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaFc1VjQxaVpsZzdxY0NHbTloY3hfU3djZlRGYTVUSVBfNkl6dkNscW1QTE1HYXljUThWNlZ1MHRNU0lWVi1PdHRnX2FDbFBMRHFvc3hDZGQ5MDJKQ3Z4NmZkZTF4V2Y2UDh2T1VEV3ZjSTNMRkYxVXRiMmRQRWVlUDlyS3F1T3BzRWZEczdB?oc=5"
-        }
-      ],
-      "query": "svulst"
-    },
-    {
-      "id": "26623a6a1875",
-      "title": "Den 49 år gamle kvinnen trodde tinnitusen hennes skyldtes alder, og oppdaget en svulst på den åttende hjernenerven. - Vietnam.vn",
-      "published": "2026-12-22T08:27:24+00:00",
-      "summary": "Den 49 år gamle kvinnen trodde tinnitusen hennes skyldtes alder, og oppdaget en svulst på den åttende hjernenerven.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYmFWeTd4aVRndzdBUUQybVJMMnBfdWFYcWs2MkItRExabGdRa2ZvbXYyc29QUzY3X19nN2lTMWZWVVNGeklpbDI1dml5WUtndTNYZG1WUTRTWVRVY2pvSWlkLXhpU1RtM2E2T0VqR0Q4aDJzVm1NMnFuTWpWc2F3UkdJMEJxQUFjd2RHcDI3b2U0NngzZGl4bXpUZFZUQ3doRG1hZm9nbw?oc=5"
-        }
-      ],
-      "query": "svulst"
-    },
-    {
-      "id": "580247bf23d1",
-      "title": "Kvinnen ble overrasket over å oppdage en hjernesvulst, siden hun trodde at tinnitusen skyldtes alder. - Vietnam.vn",
-      "published": "2026-12-22T06:33:48+00:00",
-      "summary": "Kvinnen ble overrasket over å oppdage en hjernesvulst, siden hun trodde at tinnitusen skyldtes alder.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNDNNUndKVHBMTXZOSjREWXJnQ3VkTk1ad1dMUkpJU2hLZGdUVHJCZnp3TmJhRE5yOTFfWVg3MVdEc2gta1ZzT0hnaU13U2N4Yy1RTDFNV3dDcWVHclU5NE83UG13aXNOQ0FHa3ZhbWh1clpRaWZpeVoyVjlKZkNEcHBfSlpWQm1Wd2NFYzRFNjhJUXJPaVlGSlZYUGlrdw?oc=5"
-        }
-      ],
-      "query": "svulst"
-    },
-    {
-      "id": "d0e8dc576614",
-      "title": "Kim Nha har en hjernesvulst. - Vietnam.vn",
-      "published": "2026-12-22T03:41:16+00:00",
-      "summary": "Kim Nha har en hjernesvulst.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBtVlJfbFhGU2FrazRXb1VzeDJSZVFnNlFwMWswbWtPeDlHWGxCYi1pcThWcHc5RUx5THdaX3h4T2xGaDA3YTBfX2UybC0xYnhVbEU1N0tB?oc=5"
-        }
-      ],
-      "query": "svulst"
-    },
-    {
-      "id": "8cfffbf19848",
-      "title": "Skuespillerinnen Kim Nha sier hun har en hjernesvulst. - Vietnam.vn",
-      "published": "2026-12-21T23:34:44+00:00",
-      "summary": "Skuespillerinnen Kim Nha sier hun har en hjernesvulst.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9uTVhBZE5uYXF1Qi1DXy13ckpRYzV4WkprUmdnQ0NaVmZIbFl4YjhTLWRrdDViUWJ0SDR1dnhURVhwYnZvOTVxMGtIYnZfU3U3VVBidFU3UF9ZVGQ5NVJfUlZ1YjBLU2c?oc=5"
-        }
-      ],
-      "query": "svulst"
-    },
-    {
-      "id": "f674c40d7abc",
-      "title": "Fikk diagnosen kreft i en alder av 27 år - Vietnam.vn",
-      "published": "2026-12-21T14:31:42+00:00",
-      "summary": "Fikk diagnosen kreft i en alder av 27 år&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DUDZEZHBWdGNROVVTM29ZVjhJTjAzSjRNekZ5RHFjWFhuSFh3dk1OR184MmZiai0xdk5RRjhCM04tZjZNcU1HWHZUYVdtTHk2bjRWb0lxbjFNcmc?oc=5"
-        }
-      ],
-      "query": "svulst"
-    },
-    {
-      "id": "cefef2445bda",
-      "title": "Sjelden mediastinal malignitet oppdaget under vedvarende brystsmerter. - Vietnam.vn",
-      "published": "2026-12-21T14:27:11+00:00",
-      "summary": "Sjelden mediastinal malignitet oppdaget under vedvarende brystsmerter.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTmM1VnJXYzQ0RXF5ZUFrYktFb3ZsemxnN29tWWp5X0Y4ZFpVYm5YTDRicVVJYXNuLVRrcm1DeFlZRkxOLVZ3WUJUSm9oVlpMeUhXUG1mZ2ZyU2pGSVMtODNyYWcyRDlBMXpicF9Ld1VhVHlhNFk3ekR3cnFpTUJ3RVRIUno5YjNZNTh0b0NoeFpFTDAxdmtHZkFZNA?oc=5"
-        }
-      ],
-      "query": "svulst"
-    },
-    {
-      "id": "1d37f803ff15",
-      "title": "Den 42 år gamle kvinnen mistet 3 liter blod i løpet av et nesten 6 timer langt keisersnitt. - Vietnam.vn",
-      "published": "2026-12-18T11:50:37+00:00",
-      "summary": "Den 42 år gamle kvinnen mistet 3 liter blod i løpet av et nesten 6 timer langt keisersnitt.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOem9YTmxoYm13eGxwUGtod3JFbWhBdXd5NFY5d29RTmYxeGJFRjR5TGJ0Z0lCNzlwdWh0dW8tSzN4MDlWbTZmLUZhaXRaWVJDN1pDcThWbnU3U0YtSXljNWFhN0NOR0x4WDZUREJySjFiUzBKRTdYSXFRc0hHTjJZV3ZEZkxLVEVubXpPTnpxdW1mbkJHOU04NFh3?oc=5"
-        }
-      ],
-      "query": "tarmobstruksjon"
-    },
-    {
-      "id": "c312fc3a4d9c",
-      "title": "Med økningen av sesonginfluensa, hvilke symptomer berettiger et besøk på sykehuset? - Vietnam.vn",
-      "published": "2026-12-24T06:41:21+00:00",
-      "summary": "Med økningen av sesonginfluensa, hvilke symptomer berettiger et besøk på sykehuset?&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2cGlxUTRBRktjZzNzSnY4UElfTHBUNFZ0QkJHWTF5bEFfcU93aVVDQmljSGdMU1hBaVByQVBNY1VPajRZWjRQNFB4R1BrMGpENWpxY2plNHFXUGxIQTZHNlkzWldzZ0JITlEwMVF5d1JPUzJLRWo0?oc=5"
-        }
-      ],
-      "query": "tett nese"
-    },
-    {
-      "id": "45673852ce81",
-      "title": "Er du «alltid» forkjølet på vinteren? - Aftenposten",
-      "published": "2026-12-23T08:52:32+00:00",
-      "summary": "Er du «alltid» forkjølet på vinteren?&nbsp;&nbsp;Aftenposten",
-      "sources": [
-        {
-          "name": "Aftenposten",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQ0w0SWhjR0dvYktFT3Nwa0lBN05uVDRlWDd5TVdmeWZBTzlTTE52dnFUMFFxSTNIOXJwTXR1RFl1bzJTeGV3ZTJnZXMtdzRZZ3NzOFd5a21xaGt4dVVOVlVVYllzbjFaRWQwZFpCbEpuQ0JTa1ZDSlpxbmdDZkZ2ckVIaV9hQQ?oc=5"
-        }
-      ],
-      "query": "tett nese"
-    },
-    {
-      "id": "b778453728c0",
-      "title": "– Det er mange luftveisinfeksjoner - venneslatidende.no",
-      "published": "2026-12-22T18:00:00+00:00",
-      "summary": "– Det er mange luftveisinfeksjoner&nbsp;&nbsp;venneslatidende.no",
-      "sources": [
-        {
-          "name": "venneslatidende.no",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSkc0SWhFbkJnMjFoNVRaTzBjV2pfVXU2X1lpVDhOSm1MZ21QV0stWWNibW14Y3B1OGJZUXBqVzFlZHJwMi03SVpwWnI5WVhnb20tRlE1LUFrUUw0RVhEX2tlYzFpTVBlb1RyYXI4OGpoRXdhRlgtOTBhRUxReW82Vmo3YkRhY0k?oc=5"
-        }
-      ],
-      "query": "tett nese"
-    },
-    {
-      "id": "7501cc8c340b",
-      "title": "Ny variant: Forkjølelses-symptomene som er corona - DinSide",
-      "published": "2026-12-18T09:50:35+00:00",
-      "summary": "Ny variant: Forkjølelses-symptomene som er corona&nbsp;&nbsp;DinSide",
-      "sources": [
-        {
-          "name": "DinSide",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOTBuLUFRM1F1N212cFNYR2NzYkUyQVFCM2RrVVRxUUtrVFB3aFl1ZG9ZTnoyVlZXT3pmV2JmRGVwUEgtaGMwSFFFVnItWmFMV3NCQ3YtekhJbDQ5M1E2OTNkU0xobWJWSUxNbWZtUE90RVM3QmJ4ZmM4ZTcyOE11ZzBvcHVna3dwOXUtNW8xMGlfT240UkE?oc=5"
-        }
-      ],
-      "query": "tett nese"
-    },
-    {
-      "id": "a4be63717ec6",
-      "title": "Fjernet begge øynene – nå deler han nye bilder - Nettavisen",
-      "published": "2026-12-19T19:58:27+00:00",
-      "summary": "Fjernet begge øynene – nå deler han nye bilder&nbsp;&nbsp;Nettavisen",
+      "id": "0a3333c19c2b",
+      "title": "United er sist i Premier League – igjen - Nettavisen",
+      "published": "2026-12-20T14:54:04+00:00",
+      "summary": "United er sist i Premier League – igjen&nbsp;&nbsp;Nettavisen",
       "sources": [
         {
           "name": "Nettavisen",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNR3BxY1Njb0Uxa01FaWhyRmlOSXlwcW9WY0RJRVI4bmpvUlpMUXRCeVhDR3FmNmxaNHpYeEx3S25seWU2Z3liaHFnckJ3TnM5aTJFUHF5LWQ0eWtYdjAtakdCTWEwREthZDRjT3NWQ2kwQ1hwUndCRWV0eEZEUnFDczZJeG9rZnVYQzJyZnVRWlhiZDB1TkNrQw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1NQ2JWNnlrWDJIOGhzSjJRTkc4MElyMzJJNlUyYXpRWlhicGpJU2lzaDJ3OEdBTUJYNTRDTWRmWjQzVUVOdVZoNV9WenV0V0U?oc=5"
         }
       ],
-      "query": "trangvinkelglaukom"
+      "query": "irritabel tarm"
     },
     {
-      "id": "03849065f737",
-      "title": "Soldat ved interneringssenter nr. 1 donerer blodplater for å redde en pasient i kritisk tilstand. - Vietnam.vn",
-      "published": "2026-12-18T08:00:00+00:00",
-      "summary": "Soldat ved interneringssenter nr. 1 donerer blodplater for å redde en pasient i kritisk tilstand.&nbsp;&nbsp;Vietnam.vn",
+      "id": "60c6b04b984d",
+      "title": "Russland trapper opp angrepene i Øst-Ukraina - Nettavisen",
+      "published": "2026-12-19T10:32:07+00:00",
+      "summary": "Russland trapper opp angrepene i Øst-Ukraina&nbsp;&nbsp;Nettavisen",
+      "sources": [
+        {
+          "name": "Nettavisen",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ2ZCeV95aUVQZEsxY2pfOHlxTTRibTZVVHoxQTZkVWFwVjJyZExaOUJ4ZE5FWU1pelhhYmF6WmVsdk9nZVdScXdKVDMwZG81Z0k0TERpejR0QkE4MTBlNUJDQ2FCT0JTMnJvWmtsTmFZZmR0OU1JLThyZnV1aDJqZkRYN29IVUVXb0ZPQmlSbVhkNjBE?oc=5"
+        }
+      ],
+      "query": "irritabel tarm"
+    },
+    {
+      "id": "a09932f31282",
+      "title": "Koster 5000 kroner timen: – Villsnøen kallar me for pynt - Nettavisen",
+      "published": "2026-12-19T09:52:24+00:00",
+      "summary": "Koster 5000 kroner timen: – Villsnøen kallar me for pynt&nbsp;&nbsp;Nettavisen",
+      "sources": [
+        {
+          "name": "Nettavisen",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcm4tZDFfc2ljMXZsektmX09tcmQ2dFVEUjU0dW02QXlxUHJLZnpOeWZjZHkyTGgyZmNNbm8xUnNBNjlmZW9XT0xKdmlYbk5BODJtaUxwa3VjYmhiX0RoSkd6eFVISGQxdVpLZy1iNVQzd21SNlhmekJrODgzRHpHb2tNRzRydDg3WHFtYXJwUHRCdnh5NExrQUR2UUpXa0hJZUs1Vw?oc=5"
+        }
+      ],
+      "query": "irritabel tarm"
+    },
+    {
+      "id": "0d05556c2b16",
+      "title": "Kryptisk Mehl-melding: – Dyktig dame - Nettavisen",
+      "published": "2026-12-18T12:57:51+00:00",
+      "summary": "Kryptisk Mehl-melding: – Dyktig dame&nbsp;&nbsp;Nettavisen",
+      "sources": [
+        {
+          "name": "Nettavisen",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNX1lndExmekc3SThHRHRTRUlVMlBpSmdpZzJ3OFp4QWpEanhUV2hKTXhDd04tTjJ0bkxSVjZjRG5WcXFoLVNXMDNhQ0o4TEFrdkhDb2Iwck91aUJyNzlyZ2dfVU44dWQzT1ZmX2IxTzc2RWJzbmlDT0lkVFg3eUNJTzFrYktOX25sT1E?oc=5"
+        }
+      ],
+      "query": "irritabel tarm"
+    },
+    {
+      "id": "1440df94a872",
+      "title": "Enormt nederlag: – Trump har mistet Maga - Nettavisen",
+      "published": "2026-12-17T17:06:01+00:00",
+      "summary": "Enormt nederlag: – Trump har mistet Maga&nbsp;&nbsp;Nettavisen",
+      "sources": [
+        {
+          "name": "Nettavisen",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcDU3T0d1MnRVeVhIbG9wdGNwbGdyOG04MDFUN3RzMU13eVpHS0tlVnNxS3pRVWFYS0lNWkFxX0duWXN2NWtUTXppVGtTMGloUjNYcFFJQXdVcGpCaGFWZ2twTEhtZWg2bzBOemNaWUpkUm5hSWVSVGdIZXAzSzJCNzY3TVVPb2ZZVktRWE5udjdGNnZTZVFYRlBWTzRjaHE1WUhDM3U2XzhqLUJQZE0xRUlIc0QxcEczb3FTMVpNZkJKTF9VaTRzTHRETHdwT2J5eDlwa09n?oc=5"
+        }
+      ],
+      "query": "irritabel tarm"
+    },
+    {
+      "id": "e0397e298de4",
+      "title": "Så mye bedre gikk det med menn som fikk statiner - Forskning.no",
+      "published": "2026-12-23T23:06:47+00:00",
+      "summary": "Så mye bedre gikk det med menn som fikk statiner&nbsp;&nbsp;Forskning.no",
+      "sources": [
+        {
+          "name": "Forskning.no",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNDFqaUZlSVVTUTRhX1loLWhoZXRmTUpkVHl3cEZJU1hDLUJaYXZ1em5kMk9laWNfM2w1eW1WSmZBUXhrQ0tMMlNGdHRDLVRfWVItb1NCZnlkbW5fdDNXY0xTZ010OWRYUmN2RElicXNJVEFoanN2WWNXdU9hR3p5V19vcHBZRnFvRm9JekozNjhRQ3h2MWFHZHdESk5RN2xYYm8yYk92QUktTlBoN1p5eVlYSk1CYmR0QnlwYQ?oc=5"
+        }
+      ],
+      "query": "karsykdom"
+    },
+    {
+      "id": "10f8d76aeec9",
+      "title": "Vi må snakke mer om overvekt og fedme, ikke mindre - Aftenposten",
+      "published": "2026-12-21T17:00:00+00:00",
+      "summary": "Vi må snakke mer om overvekt og fedme, ikke mindre&nbsp;&nbsp;Aftenposten",
+      "sources": [
+        {
+          "name": "Aftenposten",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ1hFcHBEQnNlenMwcjYxUWprZFBNT09nRVRNUFdmVGVtbWZ6cENTQWRlcWpRTzZvem5ZZ00ybmRrQUlYVmplNmJsRjY3dnNhaHJ1WnBfZGVxWC1Nc1h0aTI0MnVGdGhEOTY1SmtoamNvLV9JOTBPdHNZYjVfNmxkd0gxMXRkTWVCcHFEbkFDMVZnd1M1ODhLQmhYTEdBMXdIOEdVOQ?oc=5"
+        }
+      ],
+      "query": "karsykdom"
+    },
+    {
+      "id": "810fc1d705cb",
+      "title": "(+) Depresjon rammer hjertehelsa. Forskere har funnet en mulig grunn - Psykologisk.no",
+      "published": "2026-12-21T05:00:00+00:00",
+      "summary": "(+) Depresjon rammer hjertehelsa. Forskere har funnet en mulig grunn&nbsp;&nbsp;Psykologisk.no",
+      "sources": [
+        {
+          "name": "Psykologisk.no",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVnpiQ28wUEZPSk40REpTa2hPcGdlXzgwUDVKd3daNHdsOURjWU1Gbm9sRDM0V016d2NDcmMtWmlPREVkYXVnRVlOeDFaVW9EYnpRcEx4NzNrbGRZUFVLRy1OMENSMUoybXdwcmRraC1tT0NhaGFBZi1zcm5zYzF0VXpwMEVfWElEaVBtcWJ1aHFFejh3LUNXSWRVZGhjN2JubUlTc0FmY1g?oc=5"
+        }
+      ],
+      "query": "karsykdom"
+    },
+    {
+      "id": "da057772cb22",
+      "title": "Er det «bedre» å drikke 2-17 enheter alkohol i uken, enn 1-2? Det har svenske forskere undersøkt. - Aftenposten",
+      "published": "2026-12-20T17:03:53+00:00",
+      "summary": "Er det «bedre» å drikke 2-17 enheter alkohol i uken, enn 1-2? Det har svenske forskere undersøkt.&nbsp;&nbsp;Aftenposten",
+      "sources": [
+        {
+          "name": "Aftenposten",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVnhkOUFSOUtNMVgxRkNOX0dUMW9SMnpmaGw2cVRJTnM2UVhmMkhoSnpOcVNyVTV4eEYwaWNQX1dpbUVLN3NkaGdxNWc4MEdUUUhRNDVyMnNmSnlqNzVQUWN3U3Z1QlZKNHpYTGhiWFhTcjNYUWNKR2V1dVlMekpuU3piQ2sxZDY0MDJnOHI2bGZMNDJ0YzczdXZn?oc=5"
+        }
+      ],
+      "query": "karsykdom"
+    },
+    {
+      "id": "997ea96772c1",
+      "title": "Kan skiftarbeid påvirke risikoen for hjerte- og karsykdom? - Forskning.no",
+      "published": "2026-12-18T23:01:40+00:00",
+      "summary": "Kan skiftarbeid påvirke risikoen for hjerte- og karsykdom?&nbsp;&nbsp;Forskning.no",
+      "sources": [
+        {
+          "name": "Forskning.no",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNmJvNnp1WE9laktzY2ZqOUs0SENwaXVCMUlfRHZjcllZUjhJRlNWbWpraTZHN3ZKMmtxZlBHWl9YUFFoWW5RWnBLN3drN1JxREtZcWN3LXBjWllISVM3Q0lmLV9KZ29TVUMwUm5MX1MzREJxSUw2M01CTUFLckxzbm9nNWhFZjJRT1lVRUZZNjhUVmhYZ3ppWERvUll5ak5QemdxeXZ2THZ4cldMZGxoV0w2Qm9JSDMwUGc?oc=5"
+        }
+      ],
+      "query": "karsykdom"
+    },
+    {
+      "id": "2ee8883b7ef4",
+      "title": "(+) 100 millioner i støtte til forskning om kvinnehelse - Dagens Medisin",
+      "published": "2026-12-18T13:24:13+00:00",
+      "summary": "(+) 100 millioner i støtte til forskning om kvinnehelse&nbsp;&nbsp;Dagens Medisin",
+      "sources": [
+        {
+          "name": "Dagens Medisin",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPemdmVFlZbkRCMHhhbGRhcGhYMEx5MFBBVHgxeEt0Snl4QTIzVUpjSnlhdk9fTUlvczVqVDlpM3RTZ0h3M2lYZEY4c2R6SnpEeTdGWlJIRm9qSU1DN0NhekVzUS1qeXJPdU83TXg5ZTFOOW9XbWdzTWFXVU9FS3VkWllFbzlvcFJzZUpuTVdpU0JpVHZIazNVOGtGSndQUzlrdkw4?oc=5"
+        }
+      ],
+      "query": "karsykdom"
+    },
+    {
+      "id": "be2dc32991d9",
+      "title": "#21: KOLESTEROL IV | Dr. Hexeberg | Podkast - www.lydenavradio.no",
+      "published": "2026-12-18T00:39:31+00:00",
+      "summary": "#21: KOLESTEROL IV | Dr. Hexeberg | Podkast&nbsp;&nbsp;www.lydenavradio.no",
+      "sources": [
+        {
+          "name": "www.lydenavradio.no",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTWJQSWZmeFMtWkdOX1g4UWwyX3hBME9qSXFYcnZOWG5sdUpGV1I5NEtsNWwyX1FMaFdoV01EZHBfNjNSYnpPS21RZHFzbU9NcWtGaUJmd2JuLWV5czBSNzJKNUJka0xxM0tnYlJJeEFDOFl3V3R2WUN4bS1vdXdyVmQtZGE4M0RIZUhNdjd3?oc=5"
+        }
+      ],
+      "query": "karsykdom"
+    },
+    {
+      "id": "806b40fa329d",
+      "title": "I veldig kaldt vær øker risikoen for hjerneslag. - Vietnam.vn",
+      "published": "2026-12-22T13:41:28+00:00",
+      "summary": "I veldig kaldt vær øker risikoen for hjerneslag.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMFhLWTZfWGpfMVlhNkNRMW43X1BqQzlxeEowZVA5eDNVT19uc1Z1QmM1dlhOQ0tVUHJEQ2lSNDVnNE1hc2RYVl9yUU84RmR3Y19tdlBmQjF4SDhSSW5pYVJaNWpXalRKQVpVQ3RlSE40ZW5UMlJqek9ZUmlwWVc2VkRiVWpJRXZkc2tXQzRnSElGaXNyaTBEbXJMQTFET2lK?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE54dzdObUhCbW11UXZVX1NOUVkyYWdMTEREOVRzSXFzdlp0THBpN2hJaGx1TXk2eGp3S2tjVXZRZUVxN0R0Y0ZydkZVUFdabFJHb2stZ2M0WDN5cl9tNmZra3hNeVptVWo5aDJyS1FJdjVSZw?oc=5"
         }
       ],
-      "query": "trombocytopeni"
+      "query": "karsykdommer"
     },
     {
-      "id": "fea7fcff6fa3",
-      "title": "Den edle handlingen til opprørspolitibetjenten i løpet av natten. - Vietnam.vn",
-      "published": "2026-12-18T08:00:00+00:00",
-      "summary": "Den edle handlingen til opprørspolitibetjenten i løpet av natten.&nbsp;&nbsp;Vietnam.vn",
+      "id": "151eb752cadc",
+      "title": "Med det kalde været bør eldre være forsiktige med risikoen for helsekomplikasjoner. - Vietnam.vn",
+      "published": "2026-12-22T09:39:01+00:00",
+      "summary": "Med det kalde været bør eldre være forsiktige med risikoen for helsekomplikasjoner.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcS1sVWZ5Wkx5U0lRUzJiSllhakNVeU01c1lfWW1zVWw5YlA3TE1jWGJLcEZMdXZ6NDNVS0c0NTdTZFZBQlFyRzJSa0RnNXdwbUg3OEFXeGhDdFRucUdDck4ya1gweGRfVnk1TDlSbktqM1pTYWItXzg4MjEyRjd3SExZM054bkxsRVE?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNXppcnZwVU1kNzZPOVdxUzhOS25KVWdfb0VtRVNpSGZGRFhsamQyVFdKUzNIUU5raWRXbTFIakJPbkdiVkwyV3FQRVMtUFBBUjVUN21MNmEtWU9JUWpiNE1YcWNRbTlxeVJVX2dxTFZ3cDhJMGpkTEtYeHJTUnlYdmQyNVFwdDBVQXoweXVB?oc=5"
         }
       ],
-      "query": "trombocytopeni"
+      "query": "karsykdommer"
     },
     {
-      "id": "4d20f9d321fc",
-      "title": "Kjære dagbok, i dag reiser jeg fra barna mine - NRK",
-      "published": "2026-12-21T14:32:12+00:00",
-      "summary": "Kjære dagbok, i dag reiser jeg fra barna mine&nbsp;&nbsp;NRK",
+      "id": "511dcb6f21e2",
+      "title": "Med det tiltagende kalde været øker sykehusene innsatsen, og folk må holde seg varme. - Vietnam.vn",
+      "published": "2026-12-21T14:16:18+00:00",
+      "summary": "Med det tiltagende kalde været øker sykehusene innsatsen, og folk må holde seg varme.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "NRK",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTUpWRVI3N1ZqeGcyeG5OVEhsdEItYmtxM0wyeGpIYXB6R1NiTzd6UkdjUm1WTGtoY2hZdFRKcHVHdHhUYzFsZGF4MkF6RnJ5WFFQYVVaVGs3VmZaX3dJdWZOZllDQ3JKNVA2TVoxcFBoRzFLdmdjcEhHT3RxNWFCajFWaXI2MFk?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSXFiWUZ1S3hyUmt1Y3E2eWFkN1NQbTBXMjE3YldONjI3V0xiSWZ3bTFMLWpKQ0tMSjNtcl9od0w4a2pueC1oZUpCXzU3MXM5QnpkY0VUdjJJMlExNzdfdXNXcVBya2pSWVFmaDZoX0pMVWwxZ0NyMUh3ajg1OVRVWjVkQQ?oc=5"
         }
       ],
-      "query": "tvangslidelse"
-    },
-    {
-      "id": "475fd7004dac",
-      "title": "Skrur ned vaksineprisen etter avsløring - Universitas",
-      "published": "2026-12-19T13:45:05+00:00",
-      "summary": "Skrur ned vaksineprisen etter avsløring&nbsp;&nbsp;Universitas",
-      "sources": [
-        {
-          "name": "Universitas",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYzBnZUphd21WX3ltT01nWC1VRTJRT1M1Q0s5Szg5UDZOTTIzRGN0VmNpeGRfZlZaNTU1WGUyMk5NVHp3enJPM0x2clkwVDJieFBJeFBld2p4LUZTMmR3dDNfN2gxLVQ1LXRyZGp4MzNWWVVUZFRJdWhtakxOVXFuaWhpd2xycWpGbjlxa3VScnJpeEJHMV9NU1NfWldQaGo1MlFyOU4tNkE4enJlNzFycHN0ejF6TmRjOFE?oc=5"
-        }
-      ],
-      "query": "tyfoidfeber"
-    },
-    {
-      "id": "76c908cd8d79",
-      "title": "Helene Bøksle: – Plutselig sa pappa: «Nå må du gjøre det du frykter mest.» - kk.no",
-      "published": "2026-12-22T22:55:05+00:00",
-      "summary": "Helene Bøksle: – Plutselig sa pappa: «Nå må du gjøre det du frykter mest.»&nbsp;&nbsp;kk.no",
-      "sources": [
-        {
-          "name": "kk.no",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZmlKdnRBbVE4V3RGVklobmloUG5kWXRQVUVoek1WVm5JTVhydlFqZTZHMFR3bEJXZkY5OXAzcXVtbTI0dllBbC1naFYwcndtSEhUUVo3N0xuVmRweFlSalhJVW9TTmZMZ1pldXNoTzFUdUJ0dDQ5WHNGeW5MZGVBaG1HOExPc0JFcnlQaWhmWQ?oc=5"
-        }
-      ],
-      "query": "tørre øyne"
+      "query": "karsykdommer"
     },
     {
       "id": "934baa5ad853",
@@ -350,46 +441,384 @@
           "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeXF1MDhZNnRiQUhucnFCb1NfeWdpRFhGNnRPNHpZNjZHZUsxa1JhZHJJazh1Y2c4U1ZhOWVIYVdzWk5OX2RPX3EySVZFOWZpVTczSXYxYl83SHRmZ2JPME5OV1lpX2FTcUctN3NDaE5oWjBqZVJ5YWNUTENFMjNtTEVJRG1ZUUhQQUdfT1V3?oc=5"
         }
       ],
-      "query": "tørre øyne"
+      "query": "karsykdommer"
     },
     {
-      "id": "216fb133e9d9",
-      "title": "Ansiktslammelse i kaldt vær: Vær forsiktig med nerveskader. - Vietnam.vn",
-      "published": "2026-12-20T05:16:23+00:00",
-      "summary": "Ansiktslammelse i kaldt vær: Vær forsiktig med nerveskader.&nbsp;&nbsp;Vietnam.vn",
+      "id": "b69f4e401530",
+      "title": "Syv prinsipper for å forebygge hjerneslag når været blir kaldt. - Vietnam.vn",
+      "published": "2026-12-21T12:57:06+00:00",
+      "summary": "Syv prinsipper for å forebygge hjerneslag når været blir kaldt.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQXdreEJiOFV2V0hPYmk5eGxDekZpYndYb1UwUDd2OVBPdjBSU3JZQmVqY2dYd3pjZDVOenl1ckxiakpsbVMzZjZQRjFpc0VYTDhmZG9yUjVwVkNlMHVQTVJ3SUFMdFdHTWVCZU5hTDF1ZThHcUFSWDVaa2VvQkZvR2NqS2ZZRGZ6T09VUzdn?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeVRpZllvbkZsTmd5eEJfOG54bDFqaUx6czFOc2o5eVBxMk5BWm5jUVFTWW80NUdiTXh5bW90X1daM3ExOFdudTdTQzJqbDVnYWE0d3BVeGU3WXBBdjFLMGFTbFdBRFdweWJ4YzdZeFRvRTlhV04yUEoxc3RCMnFtYVVpcF9ybnQwVDROeA?oc=5"
         }
       ],
-      "query": "tørre øyne"
+      "query": "karsykdommer"
     },
     {
-      "id": "8e51e09761a0",
-      "title": "Tobakksrøyk påvirker øynene. - Vietnam.vn",
-      "published": "2026-12-18T00:37:24+00:00",
-      "summary": "Tobakksrøyk påvirker øynene.&nbsp;&nbsp;Vietnam.vn",
+      "id": "c713fd58094e",
+      "title": "Forandringer i kroppen når det blir kaldt kan belaste hjertet. - Vietnam.vn",
+      "published": "2026-12-21T10:35:54+00:00",
+      "summary": "Forandringer i kroppen når det blir kaldt kan belaste hjertet.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrel9lM0pwTUhSTjRtc0Rwa2dsT0tRSHdua1FOZHRrczRIODJJWUlOcU91clNxQng5czdhUnFhMFVyTU5SdWV1Zm8zcnZ4VnVDakZFWWwtQkQ0MkpLTDZMMW1ESTdvUmxPWlE?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUnM5NnBMY3JBeFJBS2N4UVBLRkswRG40dzRTMFdxNHV4NGc0SVlOT3FvSDNkVGoxNzJZamJyWmlEMEl2M1pzYk41dnllZ0gzTF9FdHlQMmttenhLRWNUSDBwbVBWQnpsQUxSc0ZudDZXLUJpMzNWb0dMeERQanBVandEVGJCMERwQUJlZElWOWZTWHc?oc=5"
         }
       ],
-      "query": "tørre øyne"
+      "query": "karsykdommer"
     },
     {
-      "id": "9971e9bfdead",
-      "title": "(+) Folk med lite D-vitamin sover dårligere - Psykologisk.no",
-      "published": "2026-12-20T05:00:00+00:00",
-      "summary": "(+) Folk med lite D-vitamin sover dårligere&nbsp;&nbsp;Psykologisk.no",
+      "id": "10e563c752b0",
+      "title": "Vær forsiktig med medisinske tilstander som kan forverres i veldig kaldt vær. - Vietnam.vn",
+      "published": "2026-12-21T06:24:14+00:00",
+      "summary": "Vær forsiktig med medisinske tilstander som kan forverres i veldig kaldt vær.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Psykologisk.no",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV3BjMkdfT2VMeWhHS2RXSlFrdnBLRG54WW1yaUxONjg0b1lVbW41ZXBJczNsQWpuTTZWV1EyQ0VfZDZ1MzNVdGVMekZEcnZIeWkzTGFjVzZqclZBd21ZbndTRlc3Q21Nc1J1TkoxSUUzQk13ejUzN1V5RlZER2pIRTk4aWlvcWJ6?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdkowS2lRWTMzaVdjMXJSUDJGWlFkSjJUalhFckgwUElFNkZnZlpueUljWkkydTI4M2Niam5jSWlITVlKby1GeTZNcV92OVBEUVFWSlBnYlZIakhRejZlemJTc1NLclNWZTVTS0M0czVXT3pfREJwc0pGV3pNV01UcWZRa3ZVX3puRFE?oc=5"
         }
       ],
-      "query": "vitamin D-mangel"
+      "query": "karsykdommer"
+    },
+    {
+      "id": "7fadaa4e884a",
+      "title": "Sterkt kaldt vær: Øker risikoen for hjerneslag. - Vietnam.vn",
+      "published": "2026-12-21T02:24:32+00:00",
+      "summary": "Sterkt kaldt vær: Øker risikoen for hjerneslag.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBLckNRZmoyN2FRSGhOZ3RqeUFQYnFrUk5hOElMR1MwYWhsMWM3Ykxzb1NoLUJGS1BFaExkdUpvWDMydXJxREF5ZUNuNFIwTTNmbVdmVThOVUp4LWRBTERoclptcmtrQzhkZklScVdoTktPck9E?oc=5"
+        }
+      ],
+      "query": "karsykdommer"
+    },
+    {
+      "id": "904e0863d3ce",
+      "title": "5 tips for å beskytte kardiovaskulær helse i ekstremt kaldt vær. - Vietnam.vn",
+      "published": "2026-12-20T10:00:40+00:00",
+      "summary": "5 tips for å beskytte kardiovaskulær helse i ekstremt kaldt vær.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1wMk1QMEJ6bGJ4MjJ5cFFCcXpXTkVLTXZuMUxLbTdLTVBwTnNibWt5NTgtYmo5aDJqNGc0SmVrM2tzZ0dpdG1JR0tMeWpOaEQtYjkxaUhFUmd4cFNTY19qd29sTTVlV054MEJoekxRLXczZmZmeFJBeV81VFJYSnM?oc=5"
+        }
+      ],
+      "query": "karsykdommer"
+    },
+    {
+      "id": "07d9a32493b1",
+      "title": "Hvordan er vitamin D relatert til overlevelsesraten for kreftpasienter? - Vietnam.vn",
+      "published": "2026-12-24T12:37:04+00:00",
+      "summary": "Hvordan er vitamin D relatert til overlevelsesraten for kreftpasienter?&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeEljRTFmMUNXY3JubnNtZzBmd0dDSDY5MDRzNnBKSkZYZlpBS1cxM2lRRy1YMmdTSFlXcEhIX3d0VGdfajRfbWJjam9ESndZR0FvRDYyZDZRYWxHRGZHalFXcG15LW5IWk5PUnRtOWZlbmtiaWpyT2x2Wk5QZWVILWpodnlrYkk4Vzd3R0VwcDJrZ2ZiWFE?oc=5"
+        }
+      ],
+      "query": "kreft"
+    },
+    {
+      "id": "d208bcab2396",
+      "title": "– Det er de verste ordene du kan høre - gat.no",
+      "published": "2026-12-24T12:12:48+00:00",
+      "summary": "– Det er de verste ordene du kan høre&nbsp;&nbsp;gat.no",
+      "sources": [
+        {
+          "name": "gat.no",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWEU5eWJBRDRJdHhwbnNqSi1WdmRPWHFnU3NrWGFiQmpMSks1bjFwMkF0b0dnX3RQV2M0QWxRVmtHZFRON3FoTTQ2NzRJTTg1aVVNdzdqR0V5a1ZwZ2QtTEdsNjVKV0JGUm56UzJBdU1pMkE4Y2phSWNRMExvVXNlY0FsTW5Kb29Qd2I5QzlNZw?oc=5"
+        }
+      ],
+      "query": "kreft"
+    },
+    {
+      "id": "afcb6e1e04a3",
+      "title": "Fra kreft til kosmos: 11 måter AI endret vitenskapen i 2026 - Invezz",
+      "published": "2026-12-24T11:30:14+00:00",
+      "summary": "Fra kreft til kosmos: 11 måter AI endret vitenskapen i 2026&nbsp;&nbsp;Invezz",
+      "sources": [
+        {
+          "name": "Invezz",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZTRPSVhsWHAwZFpFbnZBNTg2cGZnOG5kS3A5RVZDQU1zczBwdHFwUllOc2U5ME1PcUh6THc0ejFYOWRxNnJvWm42REpTb0VIdkVXczczd05Db2xyM0NmSEFNZEV5NHUtYWlhUVBhQ0hGWmNWdDY1RU1TMlRYcWc2enFUTndocWdnS1ZnbVBrc19fcVRqb2R5akRLcHpZWXlGekE?oc=5"
+        }
+      ],
+      "query": "kreft"
+    },
+    {
+      "id": "2772e0bc8979",
+      "title": "Ondartet kreft oppdaget fra uvanlige tegn på foten. - Vietnam.vn",
+      "published": "2026-12-24T10:38:20+00:00",
+      "summary": "Ondartet kreft oppdaget fra uvanlige tegn på foten.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQT0R4aERaNENpcGdsRHF0ZU8tT3phMlRJR1BFRDRZQ1hEQy03Qmp3dTdjaWhSbXB6dEwzVS1jVWpMX2FUMmFtMi13YWxlZ2NvcEgxVlROVDVSbGNVTTFmRGhxaVJSWDFGbExLTUd5TGVuMnVUR0hQaE9ETUsxV1R3VTB6VQ?oc=5"
+        }
+      ],
+      "query": "kreft"
+    },
+    {
+      "id": "d7e450be90aa",
+      "title": "Giftet seg etter den brutale beskjeden: – Kanskje siste gang vi feirer jul sammen - Bergensavisen",
+      "published": "2026-12-24T09:28:41+00:00",
+      "summary": "Giftet seg etter den brutale beskjeden: – Kanskje siste gang vi feirer jul sammen&nbsp;&nbsp;Bergensavisen",
+      "sources": [
+        {
+          "name": "Bergensavisen",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdXFJZmdsTmw4bUhEb2pLOFN4clQ5ZkxIN3R1Y3JvTkh1MkowajdmaWR2aS15d19fUTRGb1NWeDF6aDhKQnJYV0tfcTZraHAySnBJRmdrOVpmQTZVZWE1cmpsV3FRcG9mbUdlQUdwd3Rna21QTFkydVRDaGxfS0JTazk5NEVnSGlfX003VWdxOTRxaUplODZnQ29IYjEwNnI0aG1VVTMtZ2JtZzg1SDlXNzlzVE1Jc21YSWV1dDlqdkFmVE9SMExQTDZ1Q3NPenhTUVhNaHMyM2xnM0JZYUZlSVd6Zw?oc=5"
+        }
+      ],
+      "query": "kreft"
+    },
+    {
+      "id": "381d72d0b594",
+      "title": "Helse, Drangedal | Tone (55) om kreftdiagnosen: – Jeg tenkte først og fremst praktisk - Drangedalsposten",
+      "published": "2026-12-24T06:00:00+00:00",
+      "summary": "Helse, Drangedal | Tone (55) om kreftdiagnosen: – Jeg tenkte først og fremst praktisk&nbsp;&nbsp;Drangedalsposten",
+      "sources": [
+        {
+          "name": "Drangedalsposten",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNS05LZDljTUhhRnE2TExNeFYtcFlRWW1vN3p2Y2tMQ25QYUl1bGx4VmVWYS12VTFxUjZkY0RfTlV5cDJMc2ZhTktPTGtjTkpTTlBJQ3dwaHBLN1VTcnBSbVlQdi1GSEdUb2JWMHgyaE0wZlkyclJHMEhXMVRSSDJQZXNMNUhiS1RwaG1mMkNvMnllSi1KWGVvVGlCWkZEVnlFeDh3U29zRllKUUEw?oc=5"
+        }
+      ],
+      "query": "kreft"
+    },
+    {
+      "id": "da042635cced",
+      "title": "Smertefri mørk flekk på hælen, kreft oppdaget et år senere. - Vietnam.vn",
+      "published": "2026-12-24T05:37:55+00:00",
+      "summary": "Smertefri mørk flekk på hælen, kreft oppdaget et år senere.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUXZaWFFlc20zWmpKOE10ZzhmdWJKMnl6UWpIeXNhSnhZZzBYeDF3OGU4TE1mZDRhcGlhbmNpeHQ2ejZlWkVfRmExa0VjRXlQS3UtREgwSG1iYWt0NGpndU5Jek5qbWtJLW9VS1dtbkF5ai1UQ0t5UGIxdXNvSG1hZWV0Q3FEMWtmOThVNg?oc=5"
+        }
+      ],
+      "query": "kreft"
+    },
+    {
+      "id": "8a260e3cb59f",
+      "title": "10 vitenskapelige gjennombrudd i 2026: Fra AI-revolusjonen i matematikk til kreftbehandlinger. - Vietnam.vn",
+      "published": "2026-12-24T03:40:14+00:00",
+      "summary": "10 vitenskapelige gjennombrudd i 2026: Fra AI-revolusjonen i matematikk til kreftbehandlinger.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOGVHNFl4YUc4TzJ1YVlRa043UjVHN1J3SUxlRktsMmkydm5leXU2MHRrVEtxaUJrR0o5S1RERVdLbGR3WS10aUVNTGFKSkZIYzJQdmFGNkprdlNmdWhvc2kxMzlGcW5Ka2VMUmhaTHdVWlNCWUJTbFhwU3Uyc09SVW1KYU5uRktCTnR3M1dlaWJLdVpDUm5vTkpYYUZVZzNhYnB4N1FYaVduWi1rUTdjbUNOSno?oc=5"
+        }
+      ],
+      "query": "kreft"
+    },
+    {
+      "id": "c533d4d50898",
+      "title": "Jula, Kristiansand | Slik tok Mona (51) jula tilbake etter sorgen og den tøffe kreftkampen - KRS - Avisen Kristiansand",
+      "published": "2026-12-23T23:02:00+00:00",
+      "summary": "Jula, Kristiansand | Slik tok Mona (51) jula tilbake etter sorgen og den tøffe kreftkampen&nbsp;&nbsp;KRS - Avisen Kristiansand",
+      "sources": [
+        {
+          "name": "KRS - Avisen Kristiansand",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWWRxUVZ6X0NWMTZTd3VQQlVubHR6Mm1odjQycUtLRlJkcmJfdU5IX1ViRVp5YjVjUHR1TkNBbG1kRlUtdEFDMHZDNUFqODlkckdzb3dzcEN4Yl9zOHZ2MTlwdVc1bmtOTEY0bThIOXAtbGVaYlp5aHlHemQ2SEl6YnQzRFlIWFBzWEJrWDZObXNrdGs4V29pNktCOVVKS29nLVZr?oc=5"
+        }
+      ],
+      "query": "kreft"
+    },
+    {
+      "id": "080ada88eb68",
+      "title": "Gia Lai: Mannen er innlagt på sykehus, kona har fått kreft, hele landsbyen blir med på kaffehøsten på åkrene. - Vietnam.vn",
+      "published": "2026-12-23T13:08:56+00:00",
+      "summary": "Gia Lai: Mannen er innlagt på sykehus, kona har fått kreft, hele landsbyen blir med på kaffehøsten på åkrene.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZkZKemNoN2VLVEk3Tl9pOU5oNW9UdkxlQlh5NUpuTm9MTEdiUnQ2cFVweXVGcmRlTEtZNEJuRVE3dGd6Yl9jVHN4c1BhLW5PZTNQUlFrNEpOb1FmY3ZhQ1N6Tk41VlU5QVA5MHZPUTNBbWtIMUpsdU9QdFMzMUxmU2JXbTExcGxublJSNFg2WjFnV3I5Z2JjcHQxYVE5dkxUSkhF?oc=5"
+        }
+      ],
+      "query": "kreft"
+    },
+    {
+      "id": "f57759e3ba30",
+      "title": "Sport, Svømming | Smiler igjen etter sykdomsmarerittet: – Hatt lyst til å gi opp flere ganger - Halden Arbeiderblad",
+      "published": "2026-12-20T17:54:36+00:00",
+      "summary": "Sport, Svømming | Smiler igjen etter sykdomsmarerittet: – Hatt lyst til å gi opp flere ganger&nbsp;&nbsp;Halden Arbeiderblad",
+      "sources": [
+        {
+          "name": "Halden Arbeiderblad",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMTJOT0NNV3RHd0ZSdmJBZVo1aEQxVkc2N1hYVWszcVNsbzRvOEJPNzNUS0oxSVJ4MVZwaHFSM0doVlRMbDgwQmJjOTAwOHNRZnF6SURvekpfQWFoSVlVc2RYMXAtWVEwcWhYNkpvZ1FTZU1MQ21NSUJtV0tnZHIyRFJENDNjN0lFR2NtbENoeHNxNFRnbUFvRmgtdEdYNFduV3daUm1nUElmbFhyamRJMw?oc=5"
+        }
+      ],
+      "query": "kronisk bihulebetennelse"
+    },
+    {
+      "id": "02b9fb755cd0",
+      "title": "Få kontroll på hepatitt B før det er for sent. - Vietnam.vn",
+      "published": "2026-12-24T12:20:26+00:00",
+      "summary": "Få kontroll på hepatitt B før det er for sent.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE14aG9xcHpTM0J2bXZJODZDZ2tBWTNLZzJWWnZNN0JPNXZnVk1ISTJQSVJGVnBjRzNYSnhfSkZNc3l0SVVXN0lNZjZVUzJpcWR1a0pTYVpHY3Q2REZjbm9BcnhBdWFhZnNsUjhFRGI1M1FnTEE?oc=5"
+        }
+      ],
+      "query": "kronisk hepatitt B"
+    },
+    {
+      "id": "7fc6c55cfde9",
+      "title": "Mange trenger levertransplantasjoner fordi de undervurderer risikoen for hepatitt B. - Vietnam.vn",
+      "published": "2026-12-19T09:44:01+00:00",
+      "summary": "Mange trenger levertransplantasjoner fordi de undervurderer risikoen for hepatitt B.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQb09JSlpWRFRROTl6WUQzNUpITWxILUNIMzNUa2FncGhteHNmNzZMblhsTmkxakMza2xrQlBfODFzRVVuYUdyRUdCYVJFck5QUDdLb01YcjZ4aklGNDBaQ3l2RW9rYkRnUC1Ra2k1RURRdlUweGpsVHNwRHZ5ZFVMTHpmZ2M?oc=5"
+        }
+      ],
+      "query": "kronisk hepatitt B"
+    },
+    {
+      "id": "55e714f426bd",
+      "title": "Fjern aktivt mygg og mygglarver i hver husholdning. - Vietnam.vn",
+      "published": "2026-12-23T04:09:55+00:00",
+      "summary": "Fjern aktivt mygg og mygglarver i hver husholdning.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5RRHE1QTRYZXR0STdOZHVtTi1wdnI0bEozaWRkTEpwVFFSYUVQX0tyWEp1T1FxdnhQVnNSQjZUaUMzMlBwTlJBUjMxNmhKeWdEZndJZnQxN21zVTAtRlNqazFRTnJuRFN3d1RJd1RsVUtqejd2YTIzczNmOC1BZw?oc=5"
+        }
+      ],
+      "query": "kronisk rhinosinusitt"
+    },
+    {
+      "id": "d81f7dcb0f22",
+      "title": "Leger fjerner et «ormlignende» fremmedlegeme fra en manns kjønnsorganer. - Vietnam.vn",
+      "published": "2026-12-23T01:58:56+00:00",
+      "summary": "Leger fjerner et «ormlignende» fremmedlegeme fra en manns kjønnsorganer.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeWxaV1pUY1ZrY2IwQm5nVTlRdm1TV3Z6bXZfN2tQNlUwcXdobW1wdTBHTVRKMGliWkdkbFNhZlNoeHhPRGhQbVJuSl9tdGpQUmcyNmRZc29mbkJpZnVuLVhBQXlmeFlIaUwwNF9xMWZhalFzQnlOYlBpT3lFYW13a1ZiZjd0OEpVcjRvQQ?oc=5"
+        }
+      ],
+      "query": "kronisk rhinosinusitt"
+    },
+    {
+      "id": "7ea7eff41759",
+      "title": "Påstått brødforgiftningshendelse i Ha Tinh: Pasienttallet stiger til 159. - Vietnam.vn",
+      "published": "2026-12-22T04:26:49+00:00",
+      "summary": "Påstått brødforgiftningshendelse i Ha Tinh: Pasienttallet stiger til 159.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPODU5REhodHRfUjRWMUdZR0VTSTdDQTlydHdFNHN6SWFTaW5hc2JrYVRsdDlyN0FiakJRQ2pkYUZqSDlSdzhYUE5yT0pkdVFfc2JQbFJ2UnppZWhVOGdUek00bjR6dzF1dXE4a3NOd1FCSkxVOUdhWktaUHkwRnU5ZnNKLTNPMGtXdWR1aXctQ0FzSXNqQWc?oc=5"
+        }
+      ],
+      "query": "kronisk rhinosinusitt"
+    },
+    {
+      "id": "7b13aa34b998",
+      "title": "Avklare regelverk for mattrygghetskontroll av importerte varer. - Vietnam.vn",
+      "published": "2026-12-22T03:51:32+00:00",
+      "summary": "Avklare regelverk for mattrygghetskontroll av importerte varer.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdFp5blpUS1g0SmdjQ01ra3ViUVRiZ0ZpMEdqeG5uZ1F4akZVUXMxYVE2WEdDektGaE9xTWVxaVlKSVZiT1ZkM2NXYUhaaTE4V1lsMHBBTzRuanNHNWRwdmdFN0YzM3N2eDZwLWRzMEc5Tk9GY0pGQktWQm4yNldFWGw2ekZiZVEtUnhFb1dJeGN0UVBQaVE?oc=5"
+        }
+      ],
+      "query": "kronisk rhinosinusitt"
+    },
+    {
+      "id": "90b882dd0546",
+      "title": "6 grupper mennesker som er mest sårbare for fare under ekstremt kaldt vær. - Vietnam.vn",
+      "published": "2026-12-21T11:01:35+00:00",
+      "summary": "6 grupper mennesker som er mest sårbare for fare under ekstremt kaldt vær.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNa3ZHNWNJdWxrY19iQi1RbHcwYzhjNmdkUW9Sa0FEeTFMX2huQ3laa0ZQWlhLb0VOT0RpODM2Q0RaclVpTzBEeHd6S05fcEFSTFA3X25mSDRMaWNPUnpSelRWb3ZlaXNlcTF6MUdHcG5xY1d6ODc4ZkM1X3hwY05IWlVBaHRqY2s?oc=5"
+        }
+      ],
+      "query": "kronisk rhinosinusitt"
+    },
+    {
+      "id": "8f833096ce1c",
+      "title": "Akuttbehandling ble gitt til en utenlandsk pasient som led av akutt hjerteinfarkt, og hvis liv var i kritisk fare. - Vietnam.vn",
+      "published": "2026-12-21T10:57:31+00:00",
+      "summary": "Akuttbehandling ble gitt til en utenlandsk pasient som led av akutt hjerteinfarkt, og hvis liv var i kritisk fare.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcktKZ3lYaTRITGZVVlVvWUdkWWktcmhmTzRjNkdVYmJIelJPYVoxNTJZWFptTWFDR0tZa2t5U25ZZWo3S255QjZ0M0hIaktIajlDMGQ5WTRCbTg4MHRicXNWcE12Y1dMREVPZzdjWGgzanlCTDU3aWFoOGpKMFhnY2RWdHVNcUVxZEtVZldZRFN4c2RjQlA4MDkxVUFNSlQtdXdGUzVTOV9Sdw?oc=5"
+        }
+      ],
+      "query": "kronisk rhinosinusitt"
+    },
+    {
+      "id": "4628e00fd663",
+      "title": "Hanoi utvider sitt nettverk av prehospitale akuttmedisinske tjenester til 137 lokasjoner. - Vietnam.vn",
+      "published": "2026-12-21T07:19:30+00:00",
+      "summary": "Hanoi utvider sitt nettverk av prehospitale akuttmedisinske tjenester til 137 lokasjoner.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOTQ5cnUwVmJfQ0RfaGw1YjhqeWhVSVNxdGxnVnNJenFDNTJTWFc4UThka2k5bWh3LUp0Qmh2eFJWRk9WMVE1WVExb29YdTlId0FzZVZkTEExV0xkTF9DcDl1SnBjNm5ZaXRwMldoMHE3M3ZxSE1kOWZmTHhybzVFUl9VeU0zb3QzQ0E?oc=5"
+        }
+      ],
+      "query": "kronisk rhinosinusitt"
+    },
+    {
+      "id": "d56e04a010e5",
+      "title": "Can Tho City General Hospital lanserer et program for å kontrollere hypertensjon og diabetes. - Vietnam.vn",
+      "published": "2026-12-21T03:06:02+00:00",
+      "summary": "Can Tho City General Hospital lanserer et program for å kontrollere hypertensjon og diabetes.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUXM2eno5UkVOQ2hXeGhSaEFZa3h4b3FRbDhMQndZZnEtOHV0VXgzZWhDR2ZQX3puOEVfNTRjakhrQXdfXy1LdVI0YXV5UXc2UmdOTjg4Um9kWGZsYTdzY1psWWE3dTNGZTI2Z0RSYmVlNjF3R3NUeFJHbWlBa1ByaHlLaWFTUzBiTFBmaFNPT2FyTnR0OGVjLVdaSmVBVWJONWkweDNpYlhFVURwWkJZczd0NjZmTV81NG1z?oc=5"
+        }
+      ],
+      "query": "kronisk rhinosinusitt"
+    },
+    {
+      "id": "2151072d54ff",
+      "title": "Den 92 år gamle kvinnen er i bedring etter operasjonen for endetarmskreft. - Vietnam.vn",
+      "published": "2026-12-20T08:00:00+00:00",
+      "summary": "Den 92 år gamle kvinnen er i bedring etter operasjonen for endetarmskreft.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQU2tteXg3enBOTXhVejJCU1Y3eVVPQlY0M216cXhvSmZnZVQ3bGE3TFotam5kS1dqWVp6UExsRFFBTWFpWkJkck9xck0yaHNZNFlyaVloX2ZsNEY0ZFdpWG9va2o3aEFGZTJaX0dHaXo3dkpTaFhFeFdLYlpPdlhCbGkzWnljRFRMQjJDRTcwSQ?oc=5"
+        }
+      ],
+      "query": "kronisk rhinosinusitt"
+    },
+    {
+      "id": "8abd32b15530",
+      "title": "Mann kurert for ansiktsspasmer i 13 år. - Vietnam.vn",
+      "published": "2026-12-20T08:00:00+00:00",
+      "summary": "Mann kurert for ansiktsspasmer i 13 år.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQ2pzdkhITktBUWVmUTFjcDNPT0M1djlka1d0SWJpWFRmWFY2RkZ3RVlQVUVheTZVRUtWdWU5TnRBdU14cnZVaERLRktWdEdRcjA3UmNBMkRCSnlEcXNmai1IWGxkbHF6Z1k4cTBlQjV4NHFMMzE1VlRGVU5scGFxUm1LMEpvakhtbDhjOQ?oc=5"
+        }
+      ],
+      "query": "kronisk rhinosinusitt"
+    },
+    {
+      "id": "349a2a0d4e12",
+      "title": "Helsedepartementet har tilbakekalt tre typer hudblekings- og kvisebekjempende kremer over hele landet. - Vietnam.vn",
+      "published": "2026-12-23T05:55:16+00:00",
+      "summary": "Helsedepartementet har tilbakekalt tre typer hudblekings- og kvisebekjempende kremer over hele landet.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQU3ptSkNycEE1MU1wV0lhd3BmVVJMV1lWbjlnZnFsVVhZTTlmbHdGOThOTGdNSGRTMktCVDJSRS1GVGxLa1F3LUpDU1laYTBsNFZvcVBIMm9wU2hOU0RXbTd5YjdNaUIwMHpsU3EtR1J3MUhHRU1OWVRVa1FGSWdKb3BzVndCS2gta1A4ZjRR?oc=5"
+        }
+      ],
+      "query": "kviser"
     }
   ]
 }

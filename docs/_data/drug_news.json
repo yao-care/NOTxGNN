@@ -3,12 +3,12 @@
     {
       "url": "/news/aflibercept/",
       "title": "Nyheter om Aflibercept",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Nyheter om diabetes (diabetes mellitus)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/agomelatine/": [
@@ -32,24 +32,24 @@
     {
       "url": "/news/aliskiren/",
       "title": "Nyheter om Aliskiren",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/hypertension/",
-      "title": "Nyheter om høyt blodtrykk (hypertension)",
-      "count": 1
+      "title": "Nyheter om hypertensjon (hypertension)",
+      "count": 2
     }
   ],
   "/drugs/ambrisentan/": [
     {
       "url": "/news/ambrisentan/",
       "title": "Nyheter om Ambrisentan",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/hypertension/",
-      "title": "Nyheter om høyt blodtrykk (hypertension)",
-      "count": 1
+      "title": "Nyheter om hypertensjon (hypertension)",
+      "count": 2
     }
   ],
   "/drugs/amikacin/": [
@@ -68,12 +68,12 @@
     {
       "url": "/news/amlodipine/",
       "title": "Nyheter om Amlodipine",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/hypertension/",
-      "title": "Nyheter om høyt blodtrykk (hypertension)",
-      "count": 1
+      "title": "Nyheter om hypertensjon (hypertension)",
+      "count": 2
     }
   ],
   "/drugs/apixaban/": [
@@ -116,7 +116,7 @@
     {
       "url": "/news/atosiban/",
       "title": "Nyheter om Atosiban",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/vascular-disease/",
@@ -126,7 +126,7 @@
     {
       "url": "/news/alopecia/",
       "title": "Nyheter om hårtap (alopecia)",
-      "count": 5
+      "count": 6
     }
   ],
   "/drugs/benralizumab/": [
@@ -162,29 +162,29 @@
     {
       "url": "/news/bimatoprost/",
       "title": "Nyheter om Bimatoprost",
-      "count": 6
+      "count": 8
     },
     {
       "url": "/news/alopecia/",
       "title": "Nyheter om hårtap (alopecia)",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/hypertension/",
-      "title": "Nyheter om høyt blodtrykk (hypertension)",
-      "count": 1
+      "title": "Nyheter om hypertensjon (hypertension)",
+      "count": 2
     }
   ],
   "/drugs/bosentan/": [
     {
       "url": "/news/bosentan/",
       "title": "Nyheter om Bosentan",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/hypertension/",
-      "title": "Nyheter om høyt blodtrykk (hypertension)",
-      "count": 1
+      "title": "Nyheter om hypertensjon (hypertension)",
+      "count": 2
     }
   ],
   "/drugs/brigatinib/": [
@@ -220,12 +220,17 @@
     {
       "url": "/news/bupropion/",
       "title": "Nyheter om Bupropion",
-      "count": 19
+      "count": 20
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
       "count": 19
+    },
+    {
+      "url": "/news/obesity/",
+      "title": "Nyheter om fedme (obesity)",
+      "count": 1
     }
   ],
   "/drugs/carfilzomib/": [
@@ -290,12 +295,12 @@
     {
       "url": "/news/clofarabine/",
       "title": "Nyheter om Clofarabine",
-      "count": 38
+      "count": 42
     },
     {
       "url": "/news/cancer/",
-      "title": "Nyheter om svulst (cancer)",
-      "count": 38
+      "title": "Nyheter om kreft (cancer)",
+      "count": 42
     }
   ],
   "/drugs/clopidogrel/": [
@@ -343,12 +348,12 @@
     {
       "url": "/news/cytarabine/",
       "title": "Nyheter om Cytarabine",
-      "count": 39
+      "count": 43
     },
     {
       "url": "/news/cancer/",
-      "title": "Nyheter om svulst (cancer)",
-      "count": 38
+      "title": "Nyheter om kreft (cancer)",
+      "count": 42
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
@@ -372,24 +377,24 @@
     {
       "url": "/news/dasatinib/",
       "title": "Nyheter om Dasatinib",
-      "count": 38
+      "count": 42
     },
     {
       "url": "/news/cancer/",
-      "title": "Nyheter om svulst (cancer)",
-      "count": 38
+      "title": "Nyheter om kreft (cancer)",
+      "count": 42
     }
   ],
   "/drugs/daunorubicin/": [
     {
       "url": "/news/daunorubicin/",
       "title": "Nyheter om Daunorubicin",
-      "count": 39
+      "count": 43
     },
     {
       "url": "/news/cancer/",
-      "title": "Nyheter om svulst (cancer)",
-      "count": 38
+      "title": "Nyheter om kreft (cancer)",
+      "count": 42
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
@@ -425,36 +430,36 @@
     {
       "url": "/news/docetaxel/",
       "title": "Nyheter om Docetaxel",
-      "count": 38
+      "count": 42
     },
     {
       "url": "/news/cancer/",
-      "title": "Nyheter om svulst (cancer)",
-      "count": 38
+      "title": "Nyheter om kreft (cancer)",
+      "count": 42
     }
   ],
   "/drugs/doxorubicin/": [
     {
       "url": "/news/doxorubicin/",
       "title": "Nyheter om Doxorubicin",
-      "count": 38
+      "count": 42
     },
     {
       "url": "/news/cancer/",
-      "title": "Nyheter om svulst (cancer)",
-      "count": 38
+      "title": "Nyheter om kreft (cancer)",
+      "count": 42
     }
   ],
   "/drugs/dronedarone/": [
     {
       "url": "/news/dronedarone/",
       "title": "Nyheter om Dronedarone",
-      "count": 36
+      "count": 37
     },
     {
       "url": "/news/stroke/",
       "title": "Nyheter om hjerneslag (stroke)",
-      "count": 36
+      "count": 37
     }
   ],
   "/drugs/dupilumab/": [
@@ -485,24 +490,24 @@
     {
       "url": "/news/elbasvir/",
       "title": "Nyheter om Elbasvir",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nyheter om hepatitt B (hepatitis b virus infection)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/empagliflozin/": [
     {
       "url": "/news/empagliflozin/",
       "title": "Nyheter om Empagliflozin",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Nyheter om diabetes (diabetes mellitus)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/entacapone/": [
@@ -562,12 +567,12 @@
     {
       "url": "/news/everolimus/",
       "title": "Nyheter om Everolimus",
-      "count": 38
+      "count": 42
     },
     {
       "url": "/news/cancer/",
-      "title": "Nyheter om svulst (cancer)",
-      "count": 38
+      "title": "Nyheter om kreft (cancer)",
+      "count": 42
     }
   ],
   "/drugs/fosaprepitant/": [
@@ -634,36 +639,36 @@
     {
       "url": "/news/glecaprevir/",
       "title": "Nyheter om Glecaprevir",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nyheter om hepatitt B (hepatitis b virus infection)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/glimepiride/": [
     {
       "url": "/news/glimepiride/",
       "title": "Nyheter om Glimepiride",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Nyheter om diabetes (diabetes mellitus)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/glucagon/": [
     {
       "url": "/news/glucagon/",
       "title": "Nyheter om Glucagon",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Nyheter om diabetes (diabetes mellitus)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/glucarpidase/": [
@@ -694,12 +699,12 @@
     {
       "url": "/news/grazoprevir/",
       "title": "Nyheter om Grazoprevir",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nyheter om hepatitt B (hepatitis b virus infection)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/guanfacine/": [
@@ -718,36 +723,36 @@
     {
       "url": "/news/idelalisib/",
       "title": "Nyheter om Idelalisib",
-      "count": 38
+      "count": 42
     },
     {
       "url": "/news/cancer/",
-      "title": "Nyheter om svulst (cancer)",
-      "count": 38
+      "title": "Nyheter om kreft (cancer)",
+      "count": 42
     }
   ],
   "/drugs/iloprost/": [
     {
       "url": "/news/iloprost/",
       "title": "Nyheter om Iloprost",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/hypertension/",
-      "title": "Nyheter om høyt blodtrykk (hypertension)",
-      "count": 1
+      "title": "Nyheter om hypertensjon (hypertension)",
+      "count": 2
     }
   ],
   "/drugs/imatinib/": [
     {
       "url": "/news/imatinib/",
       "title": "Nyheter om Imatinib",
-      "count": 38
+      "count": 42
     },
     {
       "url": "/news/cancer/",
-      "title": "Nyheter om svulst (cancer)",
-      "count": 38
+      "title": "Nyheter om kreft (cancer)",
+      "count": 42
     }
   ],
   "/drugs/imipenem/": [
@@ -812,12 +817,12 @@
     {
       "url": "/news/irbesartan/",
       "title": "Nyheter om Irbesartan",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/hypertension/",
-      "title": "Nyheter om høyt blodtrykk (hypertension)",
-      "count": 1
+      "title": "Nyheter om hypertensjon (hypertension)",
+      "count": 2
     }
   ],
   "/drugs/ketoconazole/": [
@@ -865,12 +870,12 @@
     {
       "url": "/news/ledipasvir/",
       "title": "Nyheter om Ledipasvir",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nyheter om hepatitt B (hepatitis b virus infection)",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/chronic-hepatitis-b-virus-infection/",
@@ -882,24 +887,24 @@
     {
       "url": "/news/lenalidomide/",
       "title": "Nyheter om Lenalidomide",
-      "count": 38
+      "count": 42
     },
     {
       "url": "/news/cancer/",
-      "title": "Nyheter om svulst (cancer)",
-      "count": 38
+      "title": "Nyheter om kreft (cancer)",
+      "count": 42
     }
   ],
   "/drugs/lenvatinib/": [
     {
       "url": "/news/lenvatinib/",
       "title": "Nyheter om Lenvatinib",
-      "count": 38
+      "count": 42
     },
     {
       "url": "/news/cancer/",
-      "title": "Nyheter om svulst (cancer)",
-      "count": 38
+      "title": "Nyheter om kreft (cancer)",
+      "count": 42
     }
   ],
   "/drugs/lipegfilgrastim/": [
@@ -1019,12 +1024,12 @@
     {
       "url": "/news/mercaptopurine/",
       "title": "Nyheter om Mercaptopurine",
-      "count": 39
+      "count": 43
     },
     {
       "url": "/news/cancer/",
-      "title": "Nyheter om svulst (cancer)",
-      "count": 38
+      "title": "Nyheter om kreft (cancer)",
+      "count": 42
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
@@ -1036,12 +1041,12 @@
     {
       "url": "/news/metformin/",
       "title": "Nyheter om Metformin",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Nyheter om diabetes (diabetes mellitus)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/methionine/": [
@@ -1100,8 +1105,8 @@
     },
     {
       "url": "/news/cancer/",
-      "title": "Nyheter om svulst (cancer)",
-      "count": 38
+      "title": "Nyheter om kreft (cancer)",
+      "count": 42
     },
     {
       "url": "/news/metastatic-neoplasm/",
@@ -1143,6 +1148,18 @@
       "count": 1
     }
   ],
+  "/drugs/orlistat/": [
+    {
+      "url": "/news/orlistat/",
+      "title": "Nyheter om Orlistat",
+      "count": 1
+    },
+    {
+      "url": "/news/obesity/",
+      "title": "Nyheter om fedme (obesity)",
+      "count": 1
+    }
+  ],
   "/drugs/paliperidone/": [
     {
       "url": "/news/paliperidone/",
@@ -1171,36 +1188,36 @@
     {
       "url": "/news/panobinostat/",
       "title": "Nyheter om Panobinostat",
-      "count": 38
+      "count": 42
     },
     {
       "url": "/news/cancer/",
-      "title": "Nyheter om svulst (cancer)",
-      "count": 38
+      "title": "Nyheter om kreft (cancer)",
+      "count": 42
     }
   ],
   "/drugs/pazopanib/": [
     {
       "url": "/news/pazopanib/",
       "title": "Nyheter om Pazopanib",
-      "count": 38
+      "count": 42
     },
     {
       "url": "/news/cancer/",
-      "title": "Nyheter om svulst (cancer)",
-      "count": 38
+      "title": "Nyheter om kreft (cancer)",
+      "count": 42
     }
   ],
   "/drugs/pegaspargase/": [
     {
       "url": "/news/pegaspargase/",
       "title": "Nyheter om Pegaspargase",
-      "count": 38
+      "count": 42
     },
     {
       "url": "/news/cancer/",
-      "title": "Nyheter om svulst (cancer)",
-      "count": 38
+      "title": "Nyheter om kreft (cancer)",
+      "count": 42
     }
   ],
   "/drugs/pegfilgrastim/": [
@@ -1243,24 +1260,24 @@
     {
       "url": "/news/pibrentasvir/",
       "title": "Nyheter om Pibrentasvir",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nyheter om hepatitt B (hepatitis b virus infection)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/pioglitazone/": [
     {
       "url": "/news/pioglitazone/",
       "title": "Nyheter om Pioglitazone",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Nyheter om diabetes (diabetes mellitus)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/pitolisant/": [
@@ -1407,12 +1424,12 @@
     {
       "url": "/news/regorafenib/",
       "title": "Nyheter om Regorafenib",
-      "count": 38
+      "count": 42
     },
     {
       "url": "/news/cancer/",
-      "title": "Nyheter om svulst (cancer)",
-      "count": 38
+      "title": "Nyheter om kreft (cancer)",
+      "count": 42
     }
   ],
   "/drugs/reslizumab/": [
@@ -1525,12 +1542,12 @@
     {
       "url": "/news/sofosbuvir/",
       "title": "Nyheter om Sofosbuvir",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nyheter om hepatitt B (hepatitis b virus infection)",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/chronic-hepatitis-b-virus-infection/",
@@ -1554,12 +1571,12 @@
     {
       "url": "/news/sotatercept/",
       "title": "Nyheter om Sotatercept",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/hypertension/",
-      "title": "Nyheter om høyt blodtrykk (hypertension)",
-      "count": 1
+      "title": "Nyheter om hypertensjon (hypertension)",
+      "count": 2
     },
     {
       "url": "/news/diabetic-retinopathy/",
@@ -1571,12 +1588,12 @@
     {
       "url": "/news/sunitinib/",
       "title": "Nyheter om Sunitinib",
-      "count": 38
+      "count": 42
     },
     {
       "url": "/news/cancer/",
-      "title": "Nyheter om svulst (cancer)",
-      "count": 38
+      "title": "Nyheter om kreft (cancer)",
+      "count": 42
     }
   ],
   "/drugs/tacrolimus/": [
@@ -1595,24 +1612,24 @@
     {
       "url": "/news/tadalafil/",
       "title": "Nyheter om Tadalafil",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/hypertension/",
-      "title": "Nyheter om høyt blodtrykk (hypertension)",
-      "count": 1
+      "title": "Nyheter om hypertensjon (hypertension)",
+      "count": 2
     }
   ],
   "/drugs/telmisartan/": [
     {
       "url": "/news/telmisartan/",
       "title": "Nyheter om Telmisartan",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/hypertension/",
-      "title": "Nyheter om høyt blodtrykk (hypertension)",
-      "count": 1
+      "title": "Nyheter om hypertensjon (hypertension)",
+      "count": 2
     }
   ],
   "/drugs/teprotumumab/": [
@@ -1739,7 +1756,7 @@
     {
       "url": "/news/travoprost/",
       "title": "Nyheter om Travoprost",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/vascular-disease/",
@@ -1748,20 +1765,20 @@
     },
     {
       "url": "/news/hypertension/",
-      "title": "Nyheter om høyt blodtrykk (hypertension)",
-      "count": 1
+      "title": "Nyheter om hypertensjon (hypertension)",
+      "count": 2
     }
   ],
   "/drugs/treprostinil/": [
     {
       "url": "/news/treprostinil/",
       "title": "Nyheter om Treprostinil",
-      "count": 1
+      "count": 2
     },
     {
       "url": "/news/hypertension/",
-      "title": "Nyheter om høyt blodtrykk (hypertension)",
-      "count": 1
+      "title": "Nyheter om hypertensjon (hypertension)",
+      "count": 2
     }
   ],
   "/drugs/ustekinumab/": [
@@ -1780,7 +1797,7 @@
     {
       "url": "/news/valsartan/",
       "title": "Nyheter om Valsartan",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/heart-disease/",
@@ -1789,20 +1806,20 @@
     },
     {
       "url": "/news/hypertension/",
-      "title": "Nyheter om høyt blodtrykk (hypertension)",
-      "count": 1
+      "title": "Nyheter om hypertensjon (hypertension)",
+      "count": 2
     }
   ],
   "/drugs/vandetanib/": [
     {
       "url": "/news/vandetanib/",
       "title": "Nyheter om Vandetanib",
-      "count": 40
+      "count": 44
     },
     {
       "url": "/news/cancer/",
-      "title": "Nyheter om svulst (cancer)",
-      "count": 38
+      "title": "Nyheter om kreft (cancer)",
+      "count": 42
     },
     {
       "url": "/news/renal-carcinoma/",
@@ -1814,16 +1831,16 @@
     {
       "url": "/news/varenicline/",
       "title": "Nyheter om Varenicline",
-      "count": 10
-    },
-    {
-      "url": "/news/migraine-disorder/",
-      "title": "Nyheter om migrene (migraine disorder)",
-      "count": 5
+      "count": 11
     },
     {
       "url": "/news/alopecia/",
       "title": "Nyheter om hårtap (alopecia)",
+      "count": 6
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nyheter om migrene (migraine disorder)",
       "count": 5
     }
   ],
@@ -1831,12 +1848,12 @@
     {
       "url": "/news/velpatasvir/",
       "title": "Nyheter om Velpatasvir",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nyheter om hepatitt B (hepatitis b virus infection)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/venetoclax/": [
@@ -1855,12 +1872,12 @@
     {
       "url": "/news/vildagliptin/",
       "title": "Nyheter om Vildagliptin",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/diabetes-mellitus/",
       "title": "Nyheter om diabetes (diabetes mellitus)",
-      "count": 6
+      "count": 7
     }
   ],
   "/drugs/vortioxetine/": [
@@ -1884,12 +1901,12 @@
     {
       "url": "/news/voxilaprevir/",
       "title": "Nyheter om Voxilaprevir",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/hepatitis-b-virus-infection/",
       "title": "Nyheter om hepatitt B (hepatitis b virus infection)",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/chronic-hepatitis-b-virus-infection/",

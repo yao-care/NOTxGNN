@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Varenicline. 10 predikerte indikasjoner."
 permalink: /news/varenicline/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-24
 ---
 
 # Nyheter om Varenicline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Varenicline?">
-<strong>Varenicline</strong> har for tiden <strong>10 nyhetssaker</strong> og 10 predikerte indikasjoner.
+<strong>Varenicline</strong> har for tiden <strong>11 nyhetssaker</strong> og 10 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Varenicline med de sis
 <p><a href="{{ '/drugs/varenicline/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (10)
+## Relaterte nyheter (11)
+
+### [TV-personlighet Mayoo Indiran forteller om hvordan han mistet håret, og hva løsningen hans ble. Se alle episoder av «Hårtap» nå!](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPSFVjRm96ZWtMSHgzZkJla2ZjaExEcVBCb1BNek1JZ04taXFOWGU5YUxNQmh1a19MaHcxMlZ3NU5BeTd0b25rdkZCQkI4TEZiSnpFSUctcmRRcjdLUy1Ydzhlbk9rbWg2M2swc2EwbURMcTZNaEFlemJ3OHhwWkpwSDV3cnI2UDhlZk1iSkRlMXY2THVLT1Y1amRSUklDS0trTVJ2NG53OVdpMk9kdzZsMkNkVTZsU1llX09saTB6Wl8zR2VjaDVtcGxFVlRIclhCNkVsdzdJUWd3YloySnFJekNuNjhsYnlyVWRBNTRmQ2prR1ZCaXRqUk5n?oc=5)
+
+2026-12-21 <span class="news-indication-tag">hårtap</span>
+
+<span class="news-basis">Sammenheng: “hårtap” → predikert indikasjon «alopecia» (L5)</span>
+
+Kilde: [Børsen.no](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPSFVjRm96ZWtMSHgzZkJla2ZjaExEcVBCb1BNek1JZ04taXFOWGU5YUxNQmh1a19MaHcxMlZ3NU5BeTd0b25rdkZCQkI4TEZiSnpFSUctcmRRcjdLUy1Ydzhlbk9rbWg2M2swc2EwbURMcTZNaEFlemJ3OHhwWkpwSDV3cnI2UDhlZk1iSkRlMXY2THVLT1Y1amRSUklDS0trTVJ2NG53OVdpMk9kdzZsMkNkVTZsU1llX09saTB6Wl8zR2VjaDVtcGxFVlRIclhCNkVsdzdJUWd3YloySnFJekNuNjhsYnlyVWRBNTRmQ2prR1ZCaXRqUk5n?oc=5)
+
+---
 
 ### [Christian har gjort et snedig triks for å «fjerne» vikene, men klarer Ingeborg Heldal å se hva det er? Se hele episode 3 av Hårtap nå!](https://news.google.com/rss/articles/CBMi_gFBVV95cUxPZHdaYXN6LTJEcFZoV21qREpmT3VFVnVEbmotcS1FeXdiVGZlNWFVNWttM2ZLRmwtTHJOcFdKMXV4ZFg5N0tTSlJYSkktM3A1SHg5WEZpQ19ZNFNqYjl1TzZQTkpCX3ltQXhISDh4Y2FMMGJUWFl3ZnU2OEZWUE9hNlZYVmkzLVJ2ZjR0NFR3cUJmUnlEV2hmWkZQN0hPTTJTVF8yZlZibnVwdjBidDFEeXJLNHA4VG1ORFJZVEItUXVNX0pEa0FwTnZLMnVWcWp5emJfVVJXbDF3U2FqTDhFSzlRTFNpbGFpd0ZXVnhjM0trMDJDdkxkakxOZUpXdw?oc=5)
 

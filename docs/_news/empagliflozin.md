@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Empagliflozin. 3 predikerte indikasjoner."
 permalink: /news/empagliflozin/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-24
 ---
 
 # Nyheter om Empagliflozin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Empagliflozin?">
-<strong>Empagliflozin</strong> har for tiden <strong>6 nyhetssaker</strong> og 3 predikerte indikasjoner.
+<strong>Empagliflozin</strong> har for tiden <strong>7 nyhetssaker</strong> og 3 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Empagliflozin med de s
 <p><a href="{{ '/drugs/empagliflozin/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (6)
+## Relaterte nyheter (7)
+
+### [Can Tho City General Hospital lanserer et program for å kontrollere hypertensjon og diabetes.](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUXM2eno5UkVOQ2hXeGhSaEFZa3h4b3FRbDhMQndZZnEtOHV0VXgzZWhDR2ZQX3puOEVfNTRjakhrQXdfXy1LdVI0YXV5UXc2UmdOTjg4Um9kWGZsYTdzY1psWWE3dTNGZTI2Z0RSYmVlNjF3R3NUeFJHbWlBa1ByaHlLaWFTUzBiTFBmaFNPT2FyTnR0OGVjLVdaSmVBVWJONWkweDNpYlhFVURwWkJZczd0NjZmTV81NG1z?oc=5)
+
+2026-12-21 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertensjon</span>
+
+<span class="news-basis">Sammenheng: “diabetes” → opprinnelig indikasjon</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUXM2eno5UkVOQ2hXeGhSaEFZa3h4b3FRbDhMQndZZnEtOHV0VXgzZWhDR2ZQX3puOEVfNTRjakhrQXdfXy1LdVI0YXV5UXc2UmdOTjg4Um9kWGZsYTdzY1psWWE3dTNGZTI2Z0RSYmVlNjF3R3NUeFJHbWlBa1ByaHlLaWFTUzBiTFBmaFNPT2FyTnR0OGVjLVdaSmVBVWJONWkweDNpYlhFVURwWkJZczd0NjZmTV81NG1z?oc=5)
+
+---
 
 ### [Tam Minh Duc General Hospital oppdaterer sin kunnskap om diagnostisk avbildning, hjerte- og karsykdommer og diabetes.](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYVRmWnBmTWFwNk5aRnVzM0R2OFJ4VXFfN3lxNnNmWHFQX0l2VExLQjNWLUV4N2Y4WjFHbFJIeWdkbHBxaHZ5UFBPdzNoMlREaGJIQWtpa2FTV2ZGN3Q5NDgwX0trUHU4eEF6bzV3VHRPU1ZQZDBnZGwyUlJoX09Lb3hwQ1ppRUtnLU9Cd01oQUd3ZGVHd1VEZ0otOTlaMEZNcVZNbGJyTk5DcmZDMzl3aGM5eGtZV1NXTjd1RnBPYm9SdnB1WEhlVg?oc=5)
 

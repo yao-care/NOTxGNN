@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Iloprost. 4 predikerte indikasjoner."
 permalink: /news/iloprost/
-last_modified_at: 2026-12-14
+last_modified_at: 2026-12-24
 ---
 
 # Nyheter om Iloprost
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Iloprost?">
-<strong>Iloprost</strong> har for tiden <strong>1 nyhetssaker</strong> og 4 predikerte indikasjoner.
+<strong>Iloprost</strong> har for tiden <strong>2 nyhetssaker</strong> og 4 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,17 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Iloprost med de siste 
 <p><a href="{{ '/drugs/iloprost/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (1)
+## Relaterte nyheter (2)
+
+### [Can Tho City General Hospital lanserer et program for å kontrollere hypertensjon og diabetes.](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUXM2eno5UkVOQ2hXeGhSaEFZa3h4b3FRbDhMQndZZnEtOHV0VXgzZWhDR2ZQX3puOEVfNTRjakhrQXdfXy1LdVI0YXV5UXc2UmdOTjg4Um9kWGZsYTdzY1psWWE3dTNGZTI2Z0RSYmVlNjF3R3NUeFJHbWlBa1ByaHlLaWFTUzBiTFBmaFNPT2FyTnR0OGVjLVdaSmVBVWJONWkweDNpYlhFVURwWkJZczd0NjZmTV81NG1z?oc=5)
+
+2026-12-21 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hypertensjon</span>
+
+<span class="news-basis">Sammenheng: “hypertensjon” → opprinnelig indikasjon</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUXM2eno5UkVOQ2hXeGhSaEFZa3h4b3FRbDhMQndZZnEtOHV0VXgzZWhDR2ZQX3puOEVfNTRjakhrQXdfXy1LdVI0YXV5UXc2UmdOTjg4Um9kWGZsYTdzY1psWWE3dTNGZTI2Z0RSYmVlNjF3R3NUeFJHbWlBa1ByaHlLaWFTUzBiTFBmaFNPT2FyTnR0OGVjLVdaSmVBVWJONWkweDNpYlhFVURwWkJZczd0NjZmTV81NG1z?oc=5)
+
+---
 
 ### [En 15-åring fikk diagnosen høyt blodtrykk under en helsesjekk, og tilstanden hans er kritisk på grunn av hjertesykdom.](https://news.google.com/rss/articles/CBMiowFBVV95cUxNdlRGRUw0aE1tZjFvVWpHNVVEdkVfT1BaZzlmSzl1eWEzejBZdFBFQkR0QlItS3EzdHZDd1ZkTEgyNU9pbHBXMHJqSGFpZ3ZldkYzd1JiRDZra212ekNFM1d2YzhSbDdJUFZlTUlqbkFHUWc1QVJVMEdLeVFUczM4UjZhV2dRakNkdi1pN1VMYllxLW13bGtXcjBnOHRyRTROcWE0?oc=5)
 

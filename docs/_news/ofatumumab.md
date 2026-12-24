@@ -38,6 +38,36 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Ofatumumab med de sist
 
 ## Relaterte nyheter (50)
 
+### [Fra kreft til kosmos: 11 måter AI endret vitenskapen i 2026](https://news.google.com/rss/articles/CBMiogFBVV95cUxOZTRPSVhsWHAwZFpFbnZBNTg2cGZnOG5kS3A5RVZDQU1zczBwdHFwUllOc2U5ME1PcUh6THc0ejFYOWRxNnJvWm42REpTb0VIdkVXczczd05Db2xyM0NmSEFNZEV5NHUtYWlhUVBhQ0hGWmNWdDY1RU1TMlRYcWc2enFUTndocWdnS1ZnbVBrc19fcVRqb2R5akRLcHpZWXlGekE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
+
+Kilde: [Invezz](https://news.google.com/rss/articles/CBMiogFBVV95cUxOZTRPSVhsWHAwZFpFbnZBNTg2cGZnOG5kS3A5RVZDQU1zczBwdHFwUllOc2U5ME1PcUh6THc0ejFYOWRxNnJvWm42REpTb0VIdkVXczczd05Db2xyM0NmSEFNZEV5NHUtYWlhUVBhQ0hGWmNWdDY1RU1TMlRYcWc2enFUTndocWdnS1ZnbVBrc19fcVRqb2R5akRLcHpZWXlGekE?oc=5)
+
+---
+
+### [Ondartet kreft oppdaget fra uvanlige tegn på foten.](https://news.google.com/rss/articles/CBMigwFBVV95cUxQT0R4aERaNENpcGdsRHF0ZU8tT3phMlRJR1BFRDRZQ1hEQy03Qmp3dTdjaWhSbXB6dEwzVS1jVWpMX2FUMmFtMi13YWxlZ2NvcEgxVlROVDVSbGNVTTFmRGhxaVJSWDFGbExLTUd5TGVuMnVUR0hQaE9ETUsxV1R3VTB6VQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxQT0R4aERaNENpcGdsRHF0ZU8tT3phMlRJR1BFRDRZQ1hEQy03Qmp3dTdjaWhSbXB6dEwzVS1jVWpMX2FUMmFtMi13YWxlZ2NvcEgxVlROVDVSbGNVTTFmRGhxaVJSWDFGbExLTUd5TGVuMnVUR0hQaE9ETUsxV1R3VTB6VQ?oc=5)
+
+---
+
+### [Smertefri mørk flekk på hælen, kreft oppdaget et år senere.](https://news.google.com/rss/articles/CBMijAFBVV95cUxNUXZaWFFlc20zWmpKOE10ZzhmdWJKMnl6UWpIeXNhSnhZZzBYeDF3OGU4TE1mZDRhcGlhbmNpeHQ2ejZlWkVfRmExa0VjRXlQS3UtREgwSG1iYWt0NGpndU5Jek5qbWtJLW9VS1dtbkF5ai1UQ0t5UGIxdXNvSG1hZWV0Q3FEMWtmOThVNg?oc=5)
+
+2026-12-24 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxNUXZaWFFlc20zWmpKOE10ZzhmdWJKMnl6UWpIeXNhSnhZZzBYeDF3OGU4TE1mZDRhcGlhbmNpeHQ2ejZlWkVfRmExa0VjRXlQS3UtREgwSG1iYWt0NGpndU5Jek5qbWtJLW9VS1dtbkF5ai1UQ0t5UGIxdXNvSG1hZWV0Q3FEMWtmOThVNg?oc=5)
+
+---
+
 ### [Vær oppmerksom på tinnitus og hørselstap, da dette kan være tegn på en svulst på den åttende hjernenerven.](https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHAycVZKNksxVXgwbFM3UVA0OGZwUEl5T3JKNHdtdW5YTmtTaDRiZzdKRlpCM0U3V0FyYWNCV1UxWWRublJTRnpyU3o4SmxpVnpMNlcxSU1fWkFqejFjYTgwME1nbW9MTlAxbExUV3FPNnpTSHg3MFFrNk1GN0JtalgyTnhaTThTaWtnTjBUZEt2alVLMzRkNnpvQVA?oc=5)
 
 2026-12-24 <span class="news-indication-tag">svulst</span>
@@ -45,6 +75,16 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Ofatumumab med de sist
 <span class="news-basis">Sammenheng: “svulst” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
 
 Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHAycVZKNksxVXgwbFM3UVA0OGZwUEl5T3JKNHdtdW5YTmtTaDRiZzdKRlpCM0U3V0FyYWNCV1UxWWRublJTRnpyU3o4SmxpVnpMNlcxSU1fWkFqejFjYTgwME1nbW9MTlAxbExUV3FPNnpTSHg3MFFrNk1GN0JtalgyTnhaTThTaWtnTjBUZEt2alVLMzRkNnpvQVA?oc=5)
+
+---
+
+### [Gia Lai: Mannen er innlagt på sykehus, kona har fått kreft, hele landsbyen blir med på kaffehøsten på åkrene.](https://news.google.com/rss/articles/CBMiowFBVV95cUxOZkZKemNoN2VLVEk3Tl9pOU5oNW9UdkxlQlh5NUpuTm9MTEdiUnQ2cFVweXVGcmRlTEtZNEJuRVE3dGd6Yl9jVHN4c1BhLW5PZTNQUlFrNEpOb1FmY3ZhQ1N6Tk41VlU5QVA5MHZPUTNBbWtIMUpsdU9QdFMzMUxmU2JXbTExcGxublJSNFg2WjFnV3I5Z2JjcHQxYVE5dkxUSkhF?oc=5)
+
+2026-12-23 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxOZkZKemNoN2VLVEk3Tl9pOU5oNW9UdkxlQlh5NUpuTm9MTEdiUnQ2cFVweXVGcmRlTEtZNEJuRVE3dGd6Yl9jVHN4c1BhLW5PZTNQUlFrNEpOb1FmY3ZhQ1N6Tk41VlU5QVA5MHZPUTNBbWtIMUpsdU9QdFMzMUxmU2JXbTExcGxublJSNFg2WjFnV3I5Z2JjcHQxYVE5dkxUSkhF?oc=5)
 
 ---
 
@@ -495,46 +535,6 @@ Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxNYkYyeGx
 <span class="news-basis">Sammenheng: “svulst” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
 
 Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZmlBelhWQlEzVUpIR0hGUGxaMU94XzVIejR5M3dSWlFJbURQVEpINUNwOGtpNllnZjNzaGxhTHJaMGRPd2MzQ3RyYkwzNzZQY1haSV9wLTlid2tEMmNyMDVZSmZrU0l5bFpsQ0ozeUEwTk9LMWNNdVdxRTBxUU1YRS1LX3J4enp3RzRIMTdad3Bha2l6blhNTU40Ny1TRGdCR2xGRUc4Vk0?oc=5)
-
----
-
-### [Tidlig identifisering av apekopper kan forhindre spredning i samfunnet.](https://news.google.com/rss/articles/CBMikgFBVV95cUxPSzdKNVY3YndWMmJhVG85Z19zSlVMMk93RWI4NEYydmNSRVdPZzk5RkFtd1ZJbXFjX3FLMm9PUTBBN1BYbDllT2VLdkFDbVl1S2dzcVZXelJDQTk0V2xrbWVRY0dOWUY1QmI5VEpLbTlGV2VZWTlkTzdPTmlncFVvTHU2OTFSNmlxUzZwRHZhSUtTQQ?oc=5)
-
-2026-12-02 <span class="news-indication-tag">spredning</span>
-
-<span class="news-basis">Sammenheng: “spredning” → predikert indikasjon «metastatic neoplasm» (L5)</span>
-
-Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxPSzdKNVY3YndWMmJhVG85Z19zSlVMMk93RWI4NEYydmNSRVdPZzk5RkFtd1ZJbXFjX3FLMm9PUTBBN1BYbDllT2VLdkFDbVl1S2dzcVZXelJDQTk0V2xrbWVRY0dOWUY1QmI5VEpLbTlGV2VZWTlkTzdPTmlncFVvTHU2OTFSNmlxUzZwRHZhSUtTQQ?oc=5)
-
----
-
-### [En 66 år gammel mann oppdaget at han hadde metastatisk kreft i bukspyttkjertelen basert på to symptomer mange vietnamesere overser.](https://news.google.com/rss/articles/CBMirAFBVV95cUxNSU9QUE0zMFFvam1pbnVpNWZiR1JLMmVsSG5jRUY4M09fMFZneGhuaVduXzhlQXBsWnBmdVVGU0VRRnNCbjZGYlNlQlBkWHNqRktlblhPQlB3TkZUbTd4bVd6d0NoVWpGUVNQeGphdDhYMXhhMXUtUDdRWGMweG5Bb2xEUU43NEsxaDZmcExMdHBaZXduUXY0Zm1pRXdTNnV5SUFSS2RrQWxJQzhF?oc=5)
-
-2026-12-02 <span class="news-indication-tag">kreft</span> <span class="news-indication-tag">metastatisk kreft</span>
-
-<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2); “metastatisk kreft” → predikert indikasjon «metastatic neoplasm» (L5)</span>
-
-Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxNSU9QUE0zMFFvam1pbnVpNWZiR1JLMmVsSG5jRUY4M09fMFZneGhuaVduXzhlQXBsWnBmdVVGU0VRRnNCbjZGYlNlQlBkWHNqRktlblhPQlB3TkZUbTd4bVd6d0NoVWpGUVNQeGphdDhYMXhhMXUtUDdRWGMweG5Bb2xEUU43NEsxaDZmcExMdHBaZXduUXY0Zm1pRXdTNnV5SUFSS2RrQWxJQzhF?oc=5)
-
----
-
-### [Dyplæring for risikostratifisering og identifikasjon av prognostiske kjennetegn hos pasienter med spredning av tykk- og endetarmskreft - Oslo Universitetssykehus](https://news.google.com/rss/articles/CBMioAJBVV95cUxNay0tbV9kZDUxSS1hS1VLVm15akhMLUgwRUtLa0tIMVY1S0JSb2dscE05eXZpb3lTdTctTzRBbzVaZDlETFZYZXdPR2tkZlNnaEhQZHQ2SEhmdVBJZlczUkZKMGNSdlZ2cnE2c0t4eVJqWHdDYnFnR3FMbml1dzkzMjVja2JaSzJlaTJ4M0RnWHFidzVfOV9fR05rWktxSEMxS1pzZVBPaE9vWEsxUndPVVIxSTgtMHhJUEJUTWphOGhtX25MTFpYRHdTYXpRT2VVcUZuQkctUUVkaWhhZnRmaHhZM01kbTZneHFHTWFUbnZXVEFLZmZ0TFZPRHBsQUs1LWpsQ2c1VGxTd2dRd0N6ZDc0WTlnMlI2WnpuUjVQVFA?oc=5)
-
-2026-12-01 <span class="news-indication-tag">spredning</span>
-
-<span class="news-basis">Sammenheng: “spredning” → predikert indikasjon «metastatic neoplasm» (L5)</span>
-
-Kilde: [Oslo Universitetssykehus](https://news.google.com/rss/articles/CBMioAJBVV95cUxNay0tbV9kZDUxSS1hS1VLVm15akhMLUgwRUtLa0tIMVY1S0JSb2dscE05eXZpb3lTdTctTzRBbzVaZDlETFZYZXdPR2tkZlNnaEhQZHQ2SEhmdVBJZlczUkZKMGNSdlZ2cnE2c0t4eVJqWHdDYnFnR3FMbml1dzkzMjVja2JaSzJlaTJ4M0RnWHFidzVfOV9fR05rWktxSEMxS1pzZVBPaE9vWEsxUndPVVIxSTgtMHhJUEJUTWphOGhtX25MTFpYRHdTYXpRT2VVcUZuQkctUUVkaWhhZnRmaHhZM01kbTZneHFHTWFUbnZXVEFLZmZ0TFZPRHBsQUs1LWpsQ2c1VGxTd2dRd0N6ZDc0WTlnMlI2WnpuUjVQVFA?oc=5)
-
----
-
-### [FHI bekymret for rask spredning av multiresistente bakterier](https://news.google.com/rss/articles/CBMif0FVX3lxTE1DU0RNaXk5cFZ4UVBNX05kVmpCQjluWkhPVVpMYjR5QVBUWkdoTDNSak4yZjlfTndLclB4a3B4cVJtZ1Qzb3BKNnNLdWMxTWxKTzROMTdlSDU5cWZSR1RkUkpuSUl5TklaZmVTUld4VGxTdDVheENaOWk4RWFiYVU?oc=5)
-
-2026-12-01 <span class="news-indication-tag">spredning</span>
-
-<span class="news-basis">Sammenheng: “spredning” → predikert indikasjon «metastatic neoplasm» (L5)</span>
-
-Kilde: [Sykepleien](https://news.google.com/rss/articles/CBMif0FVX3lxTE1DU0RNaXk5cFZ4UVBNX05kVmpCQjluWkhPVVpMYjR5QVBUWkdoTDNSak4yZjlfTndLclB4a3B4cVJtZ1Qzb3BKNnNLdWMxTWxKTzROMTdlSDU5cWZSR1RkUkpuSUl5TklaZmVTUld4VGxTdDVheENaOWk4RWFiYVU?oc=5)
 
 ---
 

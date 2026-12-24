@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Atosiban. 10 predikerte indikasjoner."
 permalink: /news/atosiban/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-24
 ---
 
 # Nyheter om Atosiban
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Atosiban?">
-<strong>Atosiban</strong> har for tiden <strong>12 nyhetssaker</strong> og 10 predikerte indikasjoner.
+<strong>Atosiban</strong> har for tiden <strong>13 nyhetssaker</strong> og 10 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Atosiban med de siste 
 <p><a href="{{ '/drugs/atosiban/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (12)
+## Relaterte nyheter (13)
+
+### [TV-personlighet Mayoo Indiran forteller om hvordan han mistet håret, og hva løsningen hans ble. Se alle episoder av «Hårtap» nå!](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPSFVjRm96ZWtMSHgzZkJla2ZjaExEcVBCb1BNek1JZ04taXFOWGU5YUxNQmh1a19MaHcxMlZ3NU5BeTd0b25rdkZCQkI4TEZiSnpFSUctcmRRcjdLUy1Ydzhlbk9rbWg2M2swc2EwbURMcTZNaEFlemJ3OHhwWkpwSDV3cnI2UDhlZk1iSkRlMXY2THVLT1Y1amRSUklDS0trTVJ2NG53OVdpMk9kdzZsMkNkVTZsU1llX09saTB6Wl8zR2VjaDVtcGxFVlRIclhCNkVsdzdJUWd3YloySnFJekNuNjhsYnlyVWRBNTRmQ2prR1ZCaXRqUk5n?oc=5)
+
+2026-12-21 <span class="news-indication-tag">hårtap</span>
+
+<span class="news-basis">Sammenheng: “hårtap” → predikert indikasjon «alopecia» (L5)</span>
+
+Kilde: [Børsen.no](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPSFVjRm96ZWtMSHgzZkJla2ZjaExEcVBCb1BNek1JZ04taXFOWGU5YUxNQmh1a19MaHcxMlZ3NU5BeTd0b25rdkZCQkI4TEZiSnpFSUctcmRRcjdLUy1Ydzhlbk9rbWg2M2swc2EwbURMcTZNaEFlemJ3OHhwWkpwSDV3cnI2UDhlZk1iSkRlMXY2THVLT1Y1amRSUklDS0trTVJ2NG53OVdpMk9kdzZsMkNkVTZsU1llX09saTB6Wl8zR2VjaDVtcGxFVlRIclhCNkVsdzdJUWd3YloySnFJekNuNjhsYnlyVWRBNTRmQ2prR1ZCaXRqUk5n?oc=5)
+
+---
 
 ### [Tam Minh Duc General Hospital oppdaterer sin kunnskap om diagnostisk avbildning, hjerte- og karsykdommer og diabetes.](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYVRmWnBmTWFwNk5aRnVzM0R2OFJ4VXFfN3lxNnNmWHFQX0l2VExLQjNWLUV4N2Y4WjFHbFJIeWdkbHBxaHZ5UFBPdzNoMlREaGJIQWtpa2FTV2ZGN3Q5NDgwX0trUHU4eEF6bzV3VHRPU1ZQZDBnZGwyUlJoX09Lb3hwQ1ppRUtnLU9Cd01oQUd3ZGVHd1VEZ0otOTlaMEZNcVZNbGJyTk5DcmZDMzl3aGM5eGtZV1NXTjd1RnBPYm9SdnB1WEhlVg?oc=5)
 

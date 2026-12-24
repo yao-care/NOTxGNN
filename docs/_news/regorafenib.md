@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Regorafenib?">
-<strong>Regorafenib</strong> har for tiden <strong>38 nyhetssaker</strong> og 8 predikerte indikasjoner.
+<strong>Regorafenib</strong> har for tiden <strong>42 nyhetssaker</strong> og 8 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,37 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Regorafenib med de sis
 <p><a href="{{ '/drugs/regorafenib/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (38)
+## Relaterte nyheter (42)
+
+### [Fra kreft til kosmos: 11 måter AI endret vitenskapen i 2026](https://news.google.com/rss/articles/CBMiogFBVV95cUxOZTRPSVhsWHAwZFpFbnZBNTg2cGZnOG5kS3A5RVZDQU1zczBwdHFwUllOc2U5ME1PcUh6THc0ejFYOWRxNnJvWm42REpTb0VIdkVXczczd05Db2xyM0NmSEFNZEV5NHUtYWlhUVBhQ0hGWmNWdDY1RU1TMlRYcWc2enFUTndocWdnS1ZnbVBrc19fcVRqb2R5akRLcHpZWXlGekE?oc=5)
+
+2026-12-24 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Liposarkom (liposarcoma)» (L2)</span>
+
+Kilde: [Invezz](https://news.google.com/rss/articles/CBMiogFBVV95cUxOZTRPSVhsWHAwZFpFbnZBNTg2cGZnOG5kS3A5RVZDQU1zczBwdHFwUllOc2U5ME1PcUh6THc0ejFYOWRxNnJvWm42REpTb0VIdkVXczczd05Db2xyM0NmSEFNZEV5NHUtYWlhUVBhQ0hGWmNWdDY1RU1TMlRYcWc2enFUTndocWdnS1ZnbVBrc19fcVRqb2R5akRLcHpZWXlGekE?oc=5)
+
+---
+
+### [Ondartet kreft oppdaget fra uvanlige tegn på foten.](https://news.google.com/rss/articles/CBMigwFBVV95cUxQT0R4aERaNENpcGdsRHF0ZU8tT3phMlRJR1BFRDRZQ1hEQy03Qmp3dTdjaWhSbXB6dEwzVS1jVWpMX2FUMmFtMi13YWxlZ2NvcEgxVlROVDVSbGNVTTFmRGhxaVJSWDFGbExLTUd5TGVuMnVUR0hQaE9ETUsxV1R3VTB6VQ?oc=5)
+
+2026-12-24 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Liposarkom (liposarcoma)» (L2)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxQT0R4aERaNENpcGdsRHF0ZU8tT3phMlRJR1BFRDRZQ1hEQy03Qmp3dTdjaWhSbXB6dEwzVS1jVWpMX2FUMmFtMi13YWxlZ2NvcEgxVlROVDVSbGNVTTFmRGhxaVJSWDFGbExLTUd5TGVuMnVUR0hQaE9ETUsxV1R3VTB6VQ?oc=5)
+
+---
+
+### [Smertefri mørk flekk på hælen, kreft oppdaget et år senere.](https://news.google.com/rss/articles/CBMijAFBVV95cUxNUXZaWFFlc20zWmpKOE10ZzhmdWJKMnl6UWpIeXNhSnhZZzBYeDF3OGU4TE1mZDRhcGlhbmNpeHQ2ejZlWkVfRmExa0VjRXlQS3UtREgwSG1iYWt0NGpndU5Jek5qbWtJLW9VS1dtbkF5ai1UQ0t5UGIxdXNvSG1hZWV0Q3FEMWtmOThVNg?oc=5)
+
+2026-12-24 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Liposarkom (liposarcoma)» (L2)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxNUXZaWFFlc20zWmpKOE10ZzhmdWJKMnl6UWpIeXNhSnhZZzBYeDF3OGU4TE1mZDRhcGlhbmNpeHQ2ejZlWkVfRmExa0VjRXlQS3UtREgwSG1iYWt0NGpndU5Jek5qbWtJLW9VS1dtbkF5ai1UQ0t5UGIxdXNvSG1hZWV0Q3FEMWtmOThVNg?oc=5)
+
+---
 
 ### [Vær oppmerksom på tinnitus og hørselstap, da dette kan være tegn på en svulst på den åttende hjernenerven.](https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHAycVZKNksxVXgwbFM3UVA0OGZwUEl5T3JKNHdtdW5YTmtTaDRiZzdKRlpCM0U3V0FyYWNCV1UxWWRublJTRnpyU3o4SmxpVnpMNlcxSU1fWkFqejFjYTgwME1nbW9MTlAxbExUV3FPNnpTSHg3MFFrNk1GN0JtalgyTnhaTThTaWtnTjBUZEt2alVLMzRkNnpvQVA?oc=5)
 
@@ -49,6 +79,16 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Regorafenib med de sis
 <span class="news-basis">Sammenheng: “svulst” → predikert indikasjon «Liposarkom (liposarcoma)» (L2)</span>
 
 Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHAycVZKNksxVXgwbFM3UVA0OGZwUEl5T3JKNHdtdW5YTmtTaDRiZzdKRlpCM0U3V0FyYWNCV1UxWWRublJTRnpyU3o4SmxpVnpMNlcxSU1fWkFqejFjYTgwME1nbW9MTlAxbExUV3FPNnpTSHg3MFFrNk1GN0JtalgyTnhaTThTaWtnTjBUZEt2alVLMzRkNnpvQVA?oc=5)
+
+---
+
+### [Gia Lai: Mannen er innlagt på sykehus, kona har fått kreft, hele landsbyen blir med på kaffehøsten på åkrene.](https://news.google.com/rss/articles/CBMiowFBVV95cUxOZkZKemNoN2VLVEk3Tl9pOU5oNW9UdkxlQlh5NUpuTm9MTEdiUnQ2cFVweXVGcmRlTEtZNEJuRVE3dGd6Yl9jVHN4c1BhLW5PZTNQUlFrNEpOb1FmY3ZhQ1N6Tk41VlU5QVA5MHZPUTNBbWtIMUpsdU9QdFMzMUxmU2JXbTExcGxublJSNFg2WjFnV3I5Z2JjcHQxYVE5dkxUSkhF?oc=5)
+
+2026-12-23 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Liposarkom (liposarcoma)» (L2)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxOZkZKemNoN2VLVEk3Tl9pOU5oNW9UdkxlQlh5NUpuTm9MTEdiUnQ2cFVweXVGcmRlTEtZNEJuRVE3dGd6Yl9jVHN4c1BhLW5PZTNQUlFrNEpOb1FmY3ZhQ1N6Tk41VlU5QVA5MHZPUTNBbWtIMUpsdU9QdFMzMUxmU2JXbTExcGxublJSNFg2WjFnV3I5Z2JjcHQxYVE5dkxUSkhF?oc=5)
 
 ---
 
