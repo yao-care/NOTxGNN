@@ -1,486 +1,265 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-23T20:35:54.301719+00:00",
-  "count": 32,
+  "fetched_at": "2026-12-24T01:22:19.197582+00:00",
+  "count": 15,
   "queries": [
-    "spinalstenose i korsryggen",
-    "spontan koronar arteriedisseksjon",
-    "spredning",
-    "spyttkjertelkreft",
-    "stafylokokk-indusert skåldet hud-syndrom",
-    "stafylokokkinfeksjon",
-    "stafylokokklungebetennelse",
-    "stemmebåndspolypp",
-    "sti på øyet",
-    "stiff person syndrom",
-    "stiff person-syndrom",
-    "strupekatarr",
-    "strupelokkbetennelse",
-    "svangerskap utenfor livmoren",
-    "svangerskapsforgiftning",
-    "svulst",
-    "syklisk nøytropeni",
-    "synsnervebetennelse",
-    "sår i spiserøret",
-    "tarmobstruksjon",
-    "tarmslyng",
-    "telogent effluvium",
-    "tendinitt",
-    "testotoksikose",
-    "tett nese",
-    "thoracic outlet syndrom",
-    "thyreoglossuscyste",
-    "tiamin-responsivt dysfunksjonssyndrom",
-    "tolvfingertarmsår",
-    "torgskrekk",
-    "trakealstenose",
-    "trange kransårer",
-    "trangvinkelglaukom",
-    "trigeminoautonom hodepine",
-    "trikotillomani",
-    "trombocytopeni",
-    "trombocytopenisk purpura",
-    "trombofili",
-    "trombotisk trombocytopenisk purpura",
-    "tumor",
-    "tvangslidelse",
-    "tvangstanker",
-    "tyfoidfeber",
-    "tyfus",
-    "tyreotoksisk periodisk paralyse",
-    "tørre øyne",
-    "ulcussykdom",
-    "underlivssopp",
-    "ureasyklusdefekt",
-    "ureasyklussykdom",
-    "urinsyregikt",
-    "urogenital schistosomiasis",
-    "urogenital tuberkulose",
-    "urolige bein",
-    "urotelialt karsinom",
-    "urotelkreft",
-    "uteblitt menstruasjon",
-    "vaginal candidiasis",
-    "vaginal soppinfeksjon",
-    "varicer"
+    "Urinveisinfeksjon",
+    "Visceral kalsifylaksi",
+    "Voksen polyglukosanlegemesykdom",
+    "Vulvær inversert follikulær keratose",
+    "WHIM-syndrom",
+    "Wernicke-Korsakoffs syndrom",
+    "Wernickes encefalopati",
+    "Willis-Ekboms sykdom",
+    "X-bundet iktyose",
+    "abdominalt svangerskap",
+    "abstinensdelirium",
+    "acne keloidalis",
+    "adenosarkom",
+    "adenosindeaminasemangel",
+    "aggressiv systemisk mastocytose",
+    "aksial spondylometafysær dysplasi",
+    "akutt cor pulmonale",
+    "akutt glaukom",
+    "akutt hepatisk porfyri",
+    "akutt kvinnelig bekkenperitonitt",
+    "akutt monocyttleukemi",
+    "aldersbetinget grå stær",
+    "alderspletter",
+    "aldersrelatert katarakt",
+    "aldersvorter",
+    "allergisk astma",
+    "allergisk elveblest",
+    "allergisk urticaria",
+    "alopesi",
+    "alvorlig medfødt nøytropeni",
+    "anafylaktisk reaksjon",
+    "anafylaktisk sjokk",
+    "aneurisme i hjernen",
+    "angiodysplasi",
+    "angiolipom",
+    "angioødem",
+    "anstrengelsesutløst anafylaksi",
+    "antisyntetasesyndrom",
+    "appendisitt",
+    "arbeidsrelatert eksem",
+    "argininemi",
+    "arvelig angioødem",
+    "arvelig blodproppfare",
+    "arvelig hemokromatose",
+    "arvelig håravfall",
+    "arvelig trombocytopeni med normale blodplater",
+    "attakkvis MS",
+    "autosomal recessiv familiær Middelhavsfeber",
+    "autosomalt ikthyosesyndrom med dødelig sykdomsforløp",
+    "badeører",
+    "bakteriell hjernehinnebetennelse",
+    "barnelupus",
+    "basilarismigrene",
+    "bekkenperitonitt",
+    "bekkenvaricer",
+    "beta-ketotiolase-mangel",
+    "betennelse i blindtarmen",
+    "betennelse i bukhinnen",
+    "bihulebetennelse",
+    "bilateral parasagittal parieto-oksipital polymikrogyri"
   ],
-  "failed": 1,
+  "failed": 0,
   "news": [
     {
-      "id": "8253aaf2919d",
-      "title": "Skrogvask er først og fremst en løsning, ikke et problem - Miljøstiftelsen Bellona",
-      "published": "2026-12-23T11:54:59+00:00",
-      "summary": "Skrogvask er først og fremst en løsning, ikke et problem&nbsp;&nbsp;Miljøstiftelsen Bellona",
+      "id": "64c4dc7b0198",
+      "title": "Total IgE under Xolair: Hvorfor det øker og hva som bør kontrolleres - Kantesti - AI Blood Test Analyzer",
+      "published": "2026-12-22T09:58:09+00:00",
+      "summary": "Total IgE under Xolair: Hvorfor det øker og hva som bør kontrolleres&nbsp;&nbsp;Kantesti - AI Blood Test Analyzer",
       "sources": [
         {
-          "name": "Miljøstiftelsen Bellona",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNb3NILWRrblBydTRrMU1XWThUakQ5a0FtNUlXRzBVMVViZjFfa3dScU1JU19Fa3RmQU5iVkpDS29VOUx3YmtLdDNJTFBKX0FDYkZuWm5oZXNJNlJ1N3d4ZmdXVVFrOG5PbW9CYnBYeWZMbzFNY0NMWHo4WjltQ29jNFpwRWpaeW0wV0JUaFMxTnZaTXBEQTJzQTFCZHFEV0V6TkE?oc=5"
+          "name": "Kantesti - AI Blood Test Analyzer",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdzE4eW9qNUZOT2ZqNkhPWVFWTG5BdEhOVlZHSFJxZ09uS2ZITjM2SVdlRHgtcGZDcFZGQU5UTlpTZ2VrcEV0bnNNS2tyMDdsN3FQTlA5SXNWY3BOMk5HUU1UNHB3WUd4bGZCaGU5ZFBBaW9rNDhwVTduemRlYjZGYmZvWjhYTkdIOGNoMWpxX1lZamlMTHVMYVdZcjJ6OTIwN1FnSTNB?oc=5"
         }
       ],
-      "query": "spredning"
+      "query": "allergisk astma"
     },
     {
-      "id": "8d948331aa8e",
-      "title": "Ea Ô kommunepartikomité: Fokuserer på nyskapende propagandaarbeid og spredning av positiv informasjon. - Vietnam.vn",
-      "published": "2026-12-23T11:26:30+00:00",
-      "summary": "Ea Ô kommunepartikomité: Fokuserer på nyskapende propagandaarbeid og spredning av positiv informasjon.&nbsp;&nbsp;Vietnam.vn",
+      "id": "7799b1e931e9",
+      "title": "Nye funn om matallergi hos barn - Forskning.no",
+      "published": "2026-12-22T23:01:36+00:00",
+      "summary": "Nye funn om matallergi hos barn&nbsp;&nbsp;Forskning.no",
+      "sources": [
+        {
+          "name": "Forskning.no",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQejA0QlpJSkxQdENoclVoRFhfR0xNeWsyMWlmN0xEamt5cThLRmE4OGpMTmQza2pNekV4OFNpVWY0RmpnUUUxdGpzQzhTUTdkUmEwTERMaXZPNjQ4QXJvdC1wNnlUVGt1ekZnREtKNXJZVGw3Z0VIckhPekVRYmkwTDhiSFJhVHdYbmhFNVRpaWFmQ0lB?oc=5"
+        }
+      ],
+      "query": "anafylaktisk sjokk"
+    },
+    {
+      "id": "1742048cdf47",
+      "title": "3 små endringer du kan gjøre hver dag for å redusere risikoen for hjerteinfarkt og hjerneslag. - Vietnam.vn",
+      "published": "2026-12-22T19:55:23+00:00",
+      "summary": "3 små endringer du kan gjøre hver dag for å redusere risikoen for hjerteinfarkt og hjerneslag.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMU1FaDlRTm45Z0lRZExrVVh6QUxJRTE1U3ZNSDJWUHZxcm9ENnV5M2l4cFQ3X2dzYm1jcUk1c0syeHFBUEozVjFCbi16ZW5heHVxUjZGOTNXcEd5bTk3WlhSQWFwNWFUd0RiVjBTVVJPY3QyMmxtdVZjU2VOX0Z4NjB0VGZkeHQ1cURKeFB1aUJVNURaUWZUZE1sbVMydVVXalFTRmNPeG1yaXds?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNR3BRTmdjU1lydlRGS0g1Vncydm5GM2NxbG5qblFUVXFnbmFkZno3R0V1V2wxTF9NUDczeGhmNi1lQndGUkFmTm5WaWRFNlFCdzJIMkotdmdFS2xqTE5KMVd2UXFDWVczU09sSTJ1OXhON2MzanR4TjJyaTJRZExSUW1DS1VydjdVNHdF?oc=5"
         }
       ],
-      "query": "spredning"
+      "query": "anafylaktisk sjokk"
     },
     {
-      "id": "59f7bdc46d44",
-      "title": "Ninh Binh provinsielle partisekretær Tran Huy Tuan: Spredning og replikering av effektiviteten til modellen «digital folkeopplæring». - Vietnam.vn",
-      "published": "2026-12-23T08:29:54+00:00",
-      "summary": "Ninh Binh provinsielle partisekretær Tran Huy Tuan: Spredning og replikering av effektiviteten til modellen «digital folkeopplæring».&nbsp;&nbsp;Vietnam.vn",
+      "id": "5cd3621cf34a",
+      "title": "Når risikoen for hjerneslag øker, advarer leger om typiske tegn. - Vietnam.vn",
+      "published": "2026-12-22T14:19:07+00:00",
+      "summary": "Når risikoen for hjerneslag øker, advarer leger om typiske tegn.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMWtaR0JBd0RNVFpiVG9fSmhoN1NXYl9uTnN3VVpUX0xLNl9TNmhJalJ6TXpOb0IxRUxwV0pnY0k3UC1pdUVFY0ZlVER3SC0td0JUdEpPajUzZXVKdDJYa01UZUFIVWF2NXN0b21fanVMSGU4azYyOUVid0ZiZTFLaEVzVFgzcHctQTRiYmhiWVNFZTJoTzJkSWt6YnJ1SUl1dGVNRE9DeUpFZl83WXA4OGtoUU8xdnhJ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaTY3MVhqenlsQkNLYzVnV2JCdE1oUTVYcTlPQ0wzYjZHV0twSzllT3NzQzZCZmd5YVlOQmRLTkpPNHBkSlVydHQzdGtWZU5hSlY5YWMxclFpdWNfVlk3a1EwblFGTlFCM050eE9JZlQ4SmRqeWRJUmRsci1FYTFOWEVCN1FXX0E1V3NIdy1Bc2drUk9uN0E?oc=5"
         }
       ],
-      "query": "spredning"
+      "query": "anafylaktisk sjokk"
     },
     {
-      "id": "007e0dffbc82",
-      "title": "Ninh Binh ødelegger alle kokosbillelarver på et uautorisert avlsanlegg. - Vietnam.vn",
-      "published": "2026-12-23T07:37:00+00:00",
-      "summary": "Ninh Binh ødelegger alle kokosbillelarver på et uautorisert avlsanlegg.&nbsp;&nbsp;Vietnam.vn",
+      "id": "7d82c1205a72",
+      "title": "Ikke undervurder kløe etter å ha tatt medisiner; risikoen for anafylaktisk sjokk er livstruende. - Vietnam.vn",
+      "published": "2026-12-18T11:42:37+00:00",
+      "summary": "Ikke undervurder kløe etter å ha tatt medisiner; risikoen for anafylaktisk sjokk er livstruende.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdU9obExJZHhWdm5MbW1SUTMzZndIaVRrUmc0TDdGM29RdkJLUF9zZV9ZZzVLX0pzNVd0TUt1dTRUSzEwS2h6azBZVThXMHJiWnNpVG9jSGliNXdyZURHTlRnN08yc19FM3BJdGZBRm0yYU5XT01zX1g4YUh6SE9OWGRDNzBoVlJMNnk5M2xn?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOb0x1QlFkQV9GMUR3dW5rUGVQak45Qnl0SDNnZnNhbWYxanBLc2U3YW1zQUdhTlhKTDh0LWx2cTJiVjVaZGVLcUdSNDgzMXJEZEhlR2xSWGNsUkYwU0VDY2xzQ0MzeTJMSkphM1JYMnYyMTZjYTktU0tGYzhoMGNLLVZpRVA3UWtkLTZyckN6cWN3OTZSUWVFSFVIeGhqdWNK?oc=5"
         }
       ],
-      "query": "spredning"
+      "query": "anafylaktisk sjokk"
     },
     {
-      "id": "fbc617d86d5b",
-      "title": "Ny kreftstudie vekker oppsikt – Forbergskog er blant de største eierne - banett.no",
-      "published": "2026-12-23T06:28:53+00:00",
-      "summary": "Ny kreftstudie vekker oppsikt – Forbergskog er blant de største eierne&nbsp;&nbsp;banett.no",
-      "sources": [
-        {
-          "name": "banett.no",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUERvWHg2NmxFR2I1bXVPajJBNjZoWWRjeUdxYmthbzBRTlNBVWd2SWZYVEhTU2wzOFgySmZwZHlEODZOSm1XRXVRVUdxY2M2UFBHSmwtV05yYVB2TUxBaWgzZmJicEhnVURvVUxFVmo5aUQyN0wxa0lPWnNMYzdLN3haWTg5anVfMzVIQjQyRmVHY21aTERqUHgwdUNzeEo2T1FpSFB4VVMtRzhZeFdHM1NLYmZGblN5?oc=5"
-        }
-      ],
-      "query": "spredning"
-    },
-    {
-      "id": "847833ba9822",
-      "title": "Aurskog-Høland, Løken | Branntilløp i garasje: – Fikk hindret spredning - Indre Akershus Blad",
-      "published": "2026-12-23T06:28:41+00:00",
-      "summary": "Aurskog-Høland, Løken | Branntilløp i garasje: – Fikk hindret spredning&nbsp;&nbsp;Indre Akershus Blad",
-      "sources": [
-        {
-          "name": "Indre Akershus Blad",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPc2pkbVktN0JicnRHTU13clBaMkM2NTFNLWdneWY5SEQ0eFlXd3kzakNZcmtuOEN3SFpCM3h2a3ZBN1NmdU44TWVqZ2FiTnVnNE5hWG0wdHNscjhSWlpuMnNVNTFLQzJUdHhrTnN6bEI2dzNlRHdTREZHZWpqR2g4YzdhYjFZQQ?oc=5"
-        }
-      ],
-      "query": "spredning"
-    },
-    {
-      "id": "8315f8d63b2a",
-      "title": "Leksjon 2: Iverksette sterke tiltak mot brudd på digitale plattformer. - Vietnam.vn",
-      "published": "2026-12-22T18:35:07+00:00",
-      "summary": "Leksjon 2: Iverksette sterke tiltak mot brudd på digitale plattformer.&nbsp;&nbsp;Vietnam.vn",
+      "id": "dcd2cca2c053",
+      "title": "Vietnam velger åtte steder som destinasjoner for medisinsk turisme. - Vietnam.vn",
+      "published": "2026-12-23T06:37:49+00:00",
+      "summary": "Vietnam velger åtte steder som destinasjoner for medisinsk turisme.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9PTVdmSS14THUzaXJibU02bUNwcHdEUlg3aWluSVlGQkQzc3JGV2NCRmVzMGxXX3hTckRpRkcwdjZDRjJoVzhnV21GVG5OSURoUXFXcHktbkk0aTVtY3FmWnZPb0Q4Mzd4b2k2Tk1BNGNKUGFqZG1xVmN0Zw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOc2REZF81ZFJCQmdXLWxMNGZNN1c1UVdtQVlSTHpqWC1jUWtPMWpFZl9ieW1idFBidkR1UE11NktmbWp5QmhmQ3lmMjZNRHduZ1N0QXFXZmNkeV84RzZwVXRYQjkyU2dVU1ZGOWJBNW1NWkdOXzZFTkx0WWZFUVo4Nk5Md0Y?oc=5"
         }
       ],
-      "query": "spredning"
+      "query": "bihulebetennelse"
     },
     {
-      "id": "e098540c4883",
-      "title": "28 smittet av antibiotikaresistente bakterier ved Sjukehuset Nordmøre og Romsdal - Aftenposten",
-      "published": "2026-12-22T16:52:32+00:00",
-      "summary": "28 smittet av antibiotikaresistente bakterier ved Sjukehuset Nordmøre og Romsdal&nbsp;&nbsp;Aftenposten",
-      "sources": [
-        {
-          "name": "Aftenposten",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNV0dxUG1Kc1M2VDlwd2syZzV6VWdjWmlJNG9mNk1JSlNmMFZheWgxQUFjM2c1WURSd1ZBaUFfV2hWbWM3cm5Ja2Roc3Ayd3kzb3g5bkZGc3RQbmpJM2xWVDJsMS10UThVa0hqRTJZOEVPZEg2NFNGc3lSMlpORDJJNkpHRTEyb3NXSm9DcThKQjVlUWFyTzY3UDF1bGxkb29jQ3lfZ0lmVndXeUtwTm0wZGNiM1ZjTXFyRklvQ0NROG0?oc=5"
-        }
-      ],
-      "query": "spredning"
-    },
-    {
-      "id": "a9de4c16da7d",
-      "title": "Forslagene foreslår å ilegge ytterligere straffer for de som avler kokosbiller, og også straffe de som kjøper dem. - Vietnam.vn",
-      "published": "2026-12-22T16:24:42+00:00",
-      "summary": "Forslagene foreslår å ilegge ytterligere straffer for de som avler kokosbiller, og også straffe de som kjøper dem.&nbsp;&nbsp;Vietnam.vn",
+      "id": "0deff4dba030",
+      "title": "En ulykke under samleie krevde at den 22 år gamle mannen måtte gjennomgå en akuttoperasjon over natten. - Vietnam.vn",
+      "published": "2026-12-23T06:11:37+00:00",
+      "summary": "En ulykke under samleie krevde at den 22 år gamle mannen måtte gjennomgå en akuttoperasjon over natten.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWkZqcjYwZVh0NkRxa1ZZR2VYNGI4d2F6dzdkMlMtSW92WHdmVDhfeXlGQUV0cW9ZM3VxNTZ1eU41bmdYOWVGVWNsWXF2Vm1lUFBHNy0ybllXVWhkLU45UUY3UXZMb0VmdkNHSFhFcElFc2hpcncyR19vX0NsSGpmcUc1S0Z3RGFBajlsTUpzbzI1dWFT?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObmxLa1FSQlU1V3RZd2NPa0VpbWZhZkhPT2Jvd3BfRWpsOVJDYVBOOVhOSEpBRFFpVDVZRVFqcGlkRWtYei1ySXZWb0pOWWZlWVBFS1hmNHlWRHVxS1h2RDdQUHdyb3Q5SjZMRWFTYXFFdi1ickVDNkdnUHdlODNmc2xhVy1KaFRLeEEwYUdhYnJTU0o2OXc?oc=5"
         }
       ],
-      "query": "spredning"
+      "query": "bihulebetennelse"
     },
     {
-      "id": "d907fe2243e4",
-      "title": "Det er strengt forbudt å avle kokosbiller for å beskytte kokosnøttindustrien. - Vietnam.vn",
-      "published": "2026-12-22T15:57:30+00:00",
-      "summary": "Det er strengt forbudt å avle kokosbiller for å beskytte kokosnøttindustrien.&nbsp;&nbsp;Vietnam.vn",
+      "id": "ece066fb1a9c",
+      "title": "Thach Ha General Hospital reddet raskt livet til en komatøs pasient mistenkt for gassforgiftning. - Vietnam.vn",
+      "published": "2026-12-23T05:59:27+00:00",
+      "summary": "Thach Ha General Hospital reddet raskt livet til en komatøs pasient mistenkt for gassforgiftning.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5QSF85ZXcxMjlHOXE2NnFIdGFueFVUUHd3QXpUamN5UEw1X051aVZ6dnQ5UERPSlVEVV9mWGtscWEyMlpEWWVvMDBxNGNpTlg1a3l2WUhjTGpfR01VRHE2eGZuNXpIcl94X2xfbnZhdnJMcEppQmdubXh5bWtaZw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUUZTZy05OWFUcVFKOGt4TV82aXlDN3AyMTI2TTlYQmd4QnFsQ1pBbkw1SF95YXBPRG5YRzBGZWVLdjRZVUxMWTYtYVY2aVEzeU0tNlRwZVdZVVZpWDhkUy1DTklZZnRKSnFyRVZlbnRQZ3ZvSUd2X1g5andheURMSzZIR3FGeFRCZ25kZmVJWjh6dE45TktkekVEU0xPRHZkREx2M01aSGpROE95?oc=5"
         }
       ],
-      "query": "spredning"
+      "query": "bihulebetennelse"
     },
     {
-      "id": "98a0d7118d1d",
-      "title": "Skuespillerinnen Kim Nha møter hjernesvulsten sin på en positiv måte. - Vietnam.vn",
-      "published": "2026-12-22T21:40:23+00:00",
-      "summary": "Skuespillerinnen Kim Nha møter hjernesvulsten sin på en positiv måte.&nbsp;&nbsp;Vietnam.vn",
+      "id": "ac6e5ed82476",
+      "title": "Bør du bruke dampinhalasjon og koppingterapi for å fremskynde rekonvalesensen etter sesonginfluensa? - Vietnam.vn",
+      "published": "2026-12-23T05:59:17+00:00",
+      "summary": "Bør du bruke dampinhalasjon og koppingterapi for å fremskynde rekonvalesensen etter sesonginfluensa?&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaFc1VjQxaVpsZzdxY0NHbTloY3hfU3djZlRGYTVUSVBfNkl6dkNscW1QTE1HYXljUThWNlZ1MHRNU0lWVi1PdHRnX2FDbFBMRHFvc3hDZGQ5MDJKQ3Z4NmZkZTF4V2Y2UDh2T1VEV3ZjSTNMRkYxVXRiMmRQRWVlUDlyS3F1T3BzRWZEczdB?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQam9MeEc5X3l6NDVoWk1Tbi1MY3RQTXZlcDUxTVhZSTBHbVRnOFpuWnR4NUhYLTAxS09tRzZHV2txTVdCdVB6TnFxclJ2TkxvRDhVdW5jOTh6ZFVhcjVNb08wa3pUUVRNZndIc2ttZVBWOFFIOVMyUDluVE1wSE9rXy1lSm04d2c?oc=5"
         }
       ],
-      "query": "svulst"
+      "query": "bihulebetennelse"
     },
     {
-      "id": "26623a6a1875",
-      "title": "Den 49 år gamle kvinnen trodde tinnitusen hennes skyldtes alder, og oppdaget en svulst på den åttende hjernenerven. - Vietnam.vn",
-      "published": "2026-12-22T08:27:24+00:00",
-      "summary": "Den 49 år gamle kvinnen trodde tinnitusen hennes skyldtes alder, og oppdaget en svulst på den åttende hjernenerven.&nbsp;&nbsp;Vietnam.vn",
+      "id": "b6aa2363b90c",
+      "title": "Introduksjon av familielegemodellen i Vinhomes urbane områder. - Vietnam.vn",
+      "published": "2026-12-23T05:57:34+00:00",
+      "summary": "Introduksjon av familielegemodellen i Vinhomes urbane områder.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYmFWeTd4aVRndzdBUUQybVJMMnBfdWFYcWs2MkItRExabGdRa2ZvbXYyc29QUzY3X19nN2lTMWZWVVNGeklpbDI1dml5WUtndTNYZG1WUTRTWVRVY2pvSWlkLXhpU1RtM2E2T0VqR0Q4aDJzVm1NMnFuTWpWc2F3UkdJMEJxQUFjd2RHcDI3b2U0NngzZGl4bXpUZFZUQ3doRG1hZm9nbw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPa0MzalNMaWFnQTd0WmxQbEVtRlBCOHhMalFvU0V4QlBqRDNheHRpeFV5REtOQ0R2XzV5VVJ4eW1oZU1jZXU5SnNPWEl4a1EtVHhvVTRkdHV4MkJ5V2xKaTBzRmxRU1hRWFhvVy1TR2RUOVdSZktrc2NqX01jQ2tUZDRrWWRBOXBP?oc=5"
         }
       ],
-      "query": "svulst"
+      "query": "bihulebetennelse"
     },
     {
-      "id": "580247bf23d1",
-      "title": "Kvinnen ble overrasket over å oppdage en hjernesvulst, siden hun trodde at tinnitusen skyldtes alder. - Vietnam.vn",
-      "published": "2026-12-22T06:33:48+00:00",
-      "summary": "Kvinnen ble overrasket over å oppdage en hjernesvulst, siden hun trodde at tinnitusen skyldtes alder.&nbsp;&nbsp;Vietnam.vn",
+      "id": "9a1c7389cda3",
+      "title": "Hvorfor lever mange mennesker hele livet smittet med H. pylori uten å vite det? - Vietnam.vn",
+      "published": "2026-12-23T05:55:24+00:00",
+      "summary": "Hvorfor lever mange mennesker hele livet smittet med H. pylori uten å vite det?&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNDNNUndKVHBMTXZOSjREWXJnQ3VkTk1ad1dMUkpJU2hLZGdUVHJCZnp3TmJhRE5yOTFfWVg3MVdEc2gta1ZzT0hnaU13U2N4Yy1RTDFNV3dDcWVHclU5NE83UG13aXNOQ0FHa3ZhbWh1clpRaWZpeVoyVjlKZkNEcHBfSlpWQm1Wd2NFYzRFNjhJUXJPaVlGSlZYUGlrdw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFdTJKNzhkLXJwY2tTS01NNjYzLWhKSlNHSy01c1dId2VySzl6WGJTUkN3eGdOLXB1TF9qd1FNY3I1ODFhb1g0OG1jWHY2aTg0WWh0Z0xmVW9TNTNaSXBfWVYzUnVFX3QtWXpvNGE3bW92TnpwSVJwR0R0X1R2LVE?oc=5"
         }
       ],
-      "query": "svulst"
+      "query": "bihulebetennelse"
     },
     {
-      "id": "446351188034",
-      "title": "K Hospital bruker ICG for første gang til å rekonstruere tungen til en kreftpasient. - Vietnam.vn",
-      "published": "2026-12-22T03:59:07+00:00",
-      "summary": "K Hospital bruker ICG for første gang til å rekonstruere tungen til en kreftpasient.&nbsp;&nbsp;Vietnam.vn",
+      "id": "c9c8c91c6df0",
+      "title": "Depresjon hos voksne: Ikke prøv å «helbrekes» på feil måte. - Vietnam.vn",
+      "published": "2026-12-23T05:55:19+00:00",
+      "summary": "Depresjon hos voksne: Ikke prøv å «helbrekes» på feil måte.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObHkzRHBPVzk4VzRFem1FcWlsMUdiaGkwSk9pdnNlZmUySWJ6UXFIZGVtb0I2QUlRcHhWTWJtbWgzVUpBYTFOMTNFNWdSdXREYlpKbkNoM3NpaFpPcDRhdVNEMjh4cjI1bzEzekZzRjZtY19Wdld1bENsTGpOSEpjSUhQQWFVVmZrajUzNEI0eWdkNVk?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWUtYZGxRLW9JSmxhRVJSOS1DX1NRd0NOYWFPdVVUVE9UaUtmUWtZU0xrLV9MRTk2cHc4azFKWmhXT29HS0VZdlpPaU93TjlLN2pfejk1NFRkdEFYNUpXcVZ0emt5Q3pPX2hxdDEyRVRKVXBRT3gzVkowbmRXMDY5cmdFVDBUTzMxcEE?oc=5"
         }
       ],
-      "query": "svulst"
+      "query": "bihulebetennelse"
     },
     {
-      "id": "d0e8dc576614",
-      "title": "Kim Nha har en hjernesvulst. - Vietnam.vn",
-      "published": "2026-12-22T03:41:16+00:00",
-      "summary": "Kim Nha har en hjernesvulst.&nbsp;&nbsp;Vietnam.vn",
+      "id": "349a2a0d4e12",
+      "title": "Helsedepartementet har tilbakekalt tre typer hudblekings- og kvisebekjempende kremer over hele landet. - Vietnam.vn",
+      "published": "2026-12-23T05:55:16+00:00",
+      "summary": "Helsedepartementet har tilbakekalt tre typer hudblekings- og kvisebekjempende kremer over hele landet.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBtVlJfbFhGU2FrazRXb1VzeDJSZVFnNlFwMWswbWtPeDlHWGxCYi1pcThWcHc5RUx5THdaX3h4T2xGaDA3YTBfX2UybC0xYnhVbEU1N0tB?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQU3ptSkNycEE1MU1wV0lhd3BmVVJMV1lWbjlnZnFsVVhZTTlmbHdGOThOTGdNSGRTMktCVDJSRS1GVGxLa1F3LUpDU1laYTBsNFZvcVBIMm9wU2hOU0RXbTd5YjdNaUIwMHpsU3EtR1J3MUhHRU1OWVRVa1FGSWdKb3BzVndCS2gta1A4ZjRR?oc=5"
         }
       ],
-      "query": "svulst"
+      "query": "bihulebetennelse"
     },
     {
-      "id": "8cfffbf19848",
-      "title": "Skuespillerinnen Kim Nha sier hun har en hjernesvulst. - Vietnam.vn",
-      "published": "2026-12-21T23:34:44+00:00",
-      "summary": "Skuespillerinnen Kim Nha sier hun har en hjernesvulst.&nbsp;&nbsp;Vietnam.vn",
+      "id": "2cc85dbae6a0",
+      "title": "Ho Chi Minh-byens ortopediske og traumesykehus utsteder advarsel basert på tilfelle av 17 år gammel pasient. - Vietnam.vn",
+      "published": "2026-12-22T10:05:32+00:00",
+      "summary": "Ho Chi Minh-byens ortopediske og traumesykehus utsteder advarsel basert på tilfelle av 17 år gammel pasient.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9uTVhBZE5uYXF1Qi1DXy13ckpRYzV4WkprUmdnQ0NaVmZIbFl4YjhTLWRrdDViUWJ0SDR1dnhURVhwYnZvOTVxMGtIYnZfU3U3VVBidFU3UF9ZVGQ5NVJfUlZ1YjBLU2c?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNZTRxd3IxcGtHZDNKNHIyX2U2QXdyWURSX0V5dlpfTDM3R0pKUVh0SlJJWm4wT0MtUjU1RFVXSUlzLVRtY1NsclpDQ2FFS1VDLTBINWZvMjQyOE8xRFdVUHFUTjJnTzFBTG5ObE9heHRtV3pMV2d5c3lSMnVBWS1LcFM4TmdCUHpGTnRhMFBseFliejRNYWRDNA?oc=5"
         }
       ],
-      "query": "svulst"
+      "query": "bihulebetennelse"
     },
     {
-      "id": "f674c40d7abc",
-      "title": "Fikk diagnosen kreft i en alder av 27 år - Vietnam.vn",
-      "published": "2026-12-21T14:31:42+00:00",
-      "summary": "Fikk diagnosen kreft i en alder av 27 år&nbsp;&nbsp;Vietnam.vn",
+      "id": "4c5cb7b76e88",
+      "title": "Ho Chi Minh-byen: Gir støtte til 2000 øyeundersøkelser og øyekirurgikostnader for beboere i Phuoc Long-distriktet. - Vietnam.vn",
+      "published": "2026-12-20T11:21:31+00:00",
+      "summary": "Ho Chi Minh-byen: Gir støtte til 2000 øyeundersøkelser og øyekirurgikostnader for beboere i Phuoc Long-distriktet.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DUDZEZHBWdGNROVVTM29ZVjhJTjAzSjRNekZ5RHFjWFhuSFh3dk1OR184MmZiai0xdk5RRjhCM04tZjZNcU1HWHZUYVdtTHk2bjRWb0lxbjFNcmc?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYllHSFlvR0d3b05ad0pCOVRkY25fbURjQXNzLU5wUnFhNE5zQmJPdGxJRkFFREFZd2dzVXp6Tm9IZE9PNk5qYThjdERRSmY5bXl0dDl0azZpU3pkbXhhSk1yX3NmYy1PNGdJRk5QLXVwYUNmQ2dMZFBSUnJPNmlrWXVlTm1vQzZ2VVEzb2ZpMGFMbDBVczhzRmVqZmNmaWdvVF9LbDVoa1BBaUpkei1BYldR?oc=5"
         }
       ],
-      "query": "svulst"
-    },
-    {
-      "id": "cefef2445bda",
-      "title": "Sjelden mediastinal malignitet oppdaget under vedvarende brystsmerter. - Vietnam.vn",
-      "published": "2026-12-21T14:27:11+00:00",
-      "summary": "Sjelden mediastinal malignitet oppdaget under vedvarende brystsmerter.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTmM1VnJXYzQ0RXF5ZUFrYktFb3ZsemxnN29tWWp5X0Y4ZFpVYm5YTDRicVVJYXNuLVRrcm1DeFlZRkxOLVZ3WUJUSm9oVlpMeUhXUG1mZ2ZyU2pGSVMtODNyYWcyRDlBMXpicF9Ld1VhVHlhNFk3ekR3cnFpTUJ3RVRIUno5YjNZNTh0b0NoeFpFTDAxdmtHZkFZNA?oc=5"
-        }
-      ],
-      "query": "svulst"
-    },
-    {
-      "id": "acfed38375c4",
-      "title": "Den unge kvinnens mage var så stor at det så ut som hun var ni måneder gravid; kirurger fjernet en gigantisk svulst i eggstokkene. - Vietnam.vn",
-      "published": "2026-12-21T09:06:21+00:00",
-      "summary": "Den unge kvinnens mage var så stor at det så ut som hun var ni måneder gravid; kirurger fjernet en gigantisk svulst i eggstokkene.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdlc1aTl5RkdOamhmaTBfcWN5TzhKa1A1NThnYnh2a3VWdjdBZGQ5eWhPLWYwVWk2bnc4SWFCZm5KV0ZYRHpiTDZlODlHdXdldjdISi1QWUdtMWUwUi1PM2tqTF9MeGtzUTd2SENiRlRPZFZSckZwMG00SnpUbHhKZFJmNWVtRy1UeW5pMmVMY0hNTXRZcEhjVkZmOWUyUEQzRmdpSGhRYWVuell1VzJYVDh2V1NmOUVR?oc=5"
-        }
-      ],
-      "query": "svulst"
-    },
-    {
-      "id": "3d89f5fb429c",
-      "title": "Først reagerte kona, så fikk de beskjeden: – Pappa som ordner alt, klarer det ikke lenger - fosna-folket.no",
-      "published": "2026-12-19T14:00:00+00:00",
-      "summary": "Først reagerte kona, så fikk de beskjeden: – Pappa som ordner alt, klarer det ikke lenger&nbsp;&nbsp;fosna-folket.no",
-      "sources": [
-        {
-          "name": "fosna-folket.no",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdURDaTllNW85LVQxN0VValYtYkNhYV9WcnJmX00xVFJrSVBnbzhhaEE1RDZmZi1HZ0lUZzVmZVlZUEctdndjNTh0N0V2d1N5anRjenA5VjdLemItU0dXLW1QOWdBNzAxbk1HSzlZaEwyOXl4YVJOdzVoZEdVR0c1bVVraVVkYVhzM2dPaXFCd3B5c0otWVc2VDI2VmhfbEk?oc=5"
-        }
-      ],
-      "query": "svulst"
-    },
-    {
-      "id": "1d37f803ff15",
-      "title": "Den 42 år gamle kvinnen mistet 3 liter blod i løpet av et nesten 6 timer langt keisersnitt. - Vietnam.vn",
-      "published": "2026-12-18T11:50:37+00:00",
-      "summary": "Den 42 år gamle kvinnen mistet 3 liter blod i løpet av et nesten 6 timer langt keisersnitt.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOem9YTmxoYm13eGxwUGtod3JFbWhBdXd5NFY5d29RTmYxeGJFRjR5TGJ0Z0lCNzlwdWh0dW8tSzN4MDlWbTZmLUZhaXRaWVJDN1pDcThWbnU3U0YtSXljNWFhN0NOR0x4WDZUREJySjFiUzBKRTdYSXFRc0hHTjJZV3ZEZkxLVEVubXpPTnpxdW1mbkJHOU04NFh3?oc=5"
-        }
-      ],
-      "query": "tarmobstruksjon"
-    },
-    {
-      "id": "45673852ce81",
-      "title": "Er du «alltid» forkjølet på vinteren? - Aftenposten",
-      "published": "2026-12-23T08:52:32+00:00",
-      "summary": "Er du «alltid» forkjølet på vinteren?&nbsp;&nbsp;Aftenposten",
-      "sources": [
-        {
-          "name": "Aftenposten",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQ0w0SWhjR0dvYktFT3Nwa0lBN05uVDRlWDd5TVdmeWZBTzlTTE52dnFUMFFxSTNIOXJwTXR1RFl1bzJTeGV3ZTJnZXMtdzRZZ3NzOFd5a21xaGt4dVVOVlVVYllzbjFaRWQwZFpCbEpuQ0JTa1ZDSlpxbmdDZkZ2ckVIaV9hQQ?oc=5"
-        }
-      ],
-      "query": "tett nese"
-    },
-    {
-      "id": "b778453728c0",
-      "title": "– Det er mange luftveisinfeksjoner - venneslatidende.no",
-      "published": "2026-12-22T18:00:00+00:00",
-      "summary": "– Det er mange luftveisinfeksjoner&nbsp;&nbsp;venneslatidende.no",
-      "sources": [
-        {
-          "name": "venneslatidende.no",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSkc0SWhFbkJnMjFoNVRaTzBjV2pfVXU2X1lpVDhOSm1MZ21QV0stWWNibW14Y3B1OGJZUXBqVzFlZHJwMi03SVpwWnI5WVhnb20tRlE1LUFrUUw0RVhEX2tlYzFpTVBlb1RyYXI4OGpoRXdhRlgtOTBhRUxReW82Vmo3YkRhY0k?oc=5"
-        }
-      ],
-      "query": "tett nese"
-    },
-    {
-      "id": "7501cc8c340b",
-      "title": "Ny variant: Forkjølelses-symptomene som er corona - DinSide",
-      "published": "2026-12-18T09:50:35+00:00",
-      "summary": "Ny variant: Forkjølelses-symptomene som er corona&nbsp;&nbsp;DinSide",
-      "sources": [
-        {
-          "name": "DinSide",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOTBuLUFRM1F1N212cFNYR2NzYkUyQVFCM2RrVVRxUUtrVFB3aFl1ZG9ZTnoyVlZXT3pmV2JmRGVwUEgtaGMwSFFFVnItWmFMV3NCQ3YtekhJbDQ5M1E2OTNkU0xobWJWSUxNbWZtUE90RVM3QmJ4ZmM4ZTcyOE11ZzBvcHVna3dwOXUtNW8xMGlfT240UkE?oc=5"
-        }
-      ],
-      "query": "tett nese"
-    },
-    {
-      "id": "a4be63717ec6",
-      "title": "Fjernet begge øynene – nå deler han nye bilder - Nettavisen",
-      "published": "2026-12-19T19:58:27+00:00",
-      "summary": "Fjernet begge øynene – nå deler han nye bilder&nbsp;&nbsp;Nettavisen",
-      "sources": [
-        {
-          "name": "Nettavisen",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNR3BxY1Njb0Uxa01FaWhyRmlOSXlwcW9WY0RJRVI4bmpvUlpMUXRCeVhDR3FmNmxaNHpYeEx3S25seWU2Z3liaHFnckJ3TnM5aTJFUHF5LWQ0eWtYdjAtakdCTWEwREthZDRjT3NWQ2kwQ1hwUndCRWV0eEZEUnFDczZJeG9rZnVYQzJyZnVRWlhiZDB1TkNrQw?oc=5"
-        }
-      ],
-      "query": "trangvinkelglaukom"
-    },
-    {
-      "id": "fea7fcff6fa3",
-      "title": "Den edle handlingen til opprørspolitibetjenten i løpet av natten. - Vietnam.vn",
-      "published": "2026-12-18T08:00:00+00:00",
-      "summary": "Den edle handlingen til opprørspolitibetjenten i løpet av natten.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcS1sVWZ5Wkx5U0lRUzJiSllhakNVeU01c1lfWW1zVWw5YlA3TE1jWGJLcEZMdXZ6NDNVS0c0NTdTZFZBQlFyRzJSa0RnNXdwbUg3OEFXeGhDdFRucUdDck4ya1gweGRfVnk1TDlSbktqM1pTYWItXzg4MjEyRjd3SExZM054bkxsRVE?oc=5"
-        }
-      ],
-      "query": "trombocytopeni"
-    },
-    {
-      "id": "4d20f9d321fc",
-      "title": "Kjære dagbok, i dag reiser jeg fra barna mine - NRK",
-      "published": "2026-12-21T14:32:12+00:00",
-      "summary": "Kjære dagbok, i dag reiser jeg fra barna mine&nbsp;&nbsp;NRK",
-      "sources": [
-        {
-          "name": "NRK",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTUpWRVI3N1ZqeGcyeG5OVEhsdEItYmtxM0wyeGpIYXB6R1NiTzd6UkdjUm1WTGtoY2hZdFRKcHVHdHhUYzFsZGF4MkF6RnJ5WFFQYVVaVGs3VmZaX3dJdWZOZllDQ3JKNVA2TVoxcFBoRzFLdmdjcEhHT3RxNWFCajFWaXI2MFk?oc=5"
-        }
-      ],
-      "query": "tvangslidelse"
-    },
-    {
-      "id": "475fd7004dac",
-      "title": "Skrur ned vaksineprisen etter avsløring - Universitas",
-      "published": "2026-12-19T13:45:05+00:00",
-      "summary": "Skrur ned vaksineprisen etter avsløring&nbsp;&nbsp;Universitas",
-      "sources": [
-        {
-          "name": "Universitas",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYzBnZUphd21WX3ltT01nWC1VRTJRT1M1Q0s5Szg5UDZOTTIzRGN0VmNpeGRfZlZaNTU1WGUyMk5NVHp3enJPM0x2clkwVDJieFBJeFBld2p4LUZTMmR3dDNfN2gxLVQ1LXRyZGp4MzNWWVVUZFRJdWhtakxOVXFuaWhpd2xycWpGbjlxa3VScnJpeEJHMV9NU1NfWldQaGo1MlFyOU4tNkE4enJlNzFycHN0ejF6TmRjOFE?oc=5"
-        }
-      ],
-      "query": "tyfoidfeber"
-    },
-    {
-      "id": "76c908cd8d79",
-      "title": "Helene Bøksle: – Plutselig sa pappa: «Nå må du gjøre det du frykter mest.» - kk.no",
-      "published": "2026-12-22T22:55:05+00:00",
-      "summary": "Helene Bøksle: – Plutselig sa pappa: «Nå må du gjøre det du frykter mest.»&nbsp;&nbsp;kk.no",
-      "sources": [
-        {
-          "name": "kk.no",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZmlKdnRBbVE4V3RGVklobmloUG5kWXRQVUVoek1WVm5JTVhydlFqZTZHMFR3bEJXZkY5OXAzcXVtbTI0dllBbC1naFYwcndtSEhUUVo3N0xuVmRweFlSalhJVW9TTmZMZ1pldXNoTzFUdUJ0dDQ5WHNGeW5MZGVBaG1HOExPc0JFcnlQaWhmWQ?oc=5"
-        }
-      ],
-      "query": "tørre øyne"
-    },
-    {
-      "id": "90b882dd0546",
-      "title": "6 grupper mennesker som er mest sårbare for fare under ekstremt kaldt vær. - Vietnam.vn",
-      "published": "2026-12-21T11:01:35+00:00",
-      "summary": "6 grupper mennesker som er mest sårbare for fare under ekstremt kaldt vær.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNa3ZHNWNJdWxrY19iQi1RbHcwYzhjNmdkUW9Sa0FEeTFMX2huQ3laa0ZQWlhLb0VOT0RpODM2Q0RaclVpTzBEeHd6S05fcEFSTFA3X25mSDRMaWNPUnpSelRWb3ZlaXNlcTF6MUdHcG5xY1d6ODc4ZkM1X3hwY05IWlVBaHRqY2s?oc=5"
-        }
-      ],
-      "query": "tørre øyne"
-    },
-    {
-      "id": "216fb133e9d9",
-      "title": "Ansiktslammelse i kaldt vær: Vær forsiktig med nerveskader. - Vietnam.vn",
-      "published": "2026-12-20T05:16:23+00:00",
-      "summary": "Ansiktslammelse i kaldt vær: Vær forsiktig med nerveskader.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQXdreEJiOFV2V0hPYmk5eGxDekZpYndYb1UwUDd2OVBPdjBSU3JZQmVqY2dYd3pjZDVOenl1ckxiakpsbVMzZjZQRjFpc0VYTDhmZG9yUjVwVkNlMHVQTVJ3SUFMdFdHTWVCZU5hTDF1ZThHcUFSWDVaa2VvQkZvR2NqS2ZZRGZ6T09VUzdn?oc=5"
-        }
-      ],
-      "query": "tørre øyne"
-    },
-    {
-      "id": "8e51e09761a0",
-      "title": "Tobakksrøyk påvirker øynene. - Vietnam.vn",
-      "published": "2026-12-18T00:37:24+00:00",
-      "summary": "Tobakksrøyk påvirker øynene.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrel9lM0pwTUhSTjRtc0Rwa2dsT0tRSHdua1FOZHRrczRIODJJWUlOcU91clNxQng5czdhUnFhMFVyTU5SdWV1Zm8zcnZ4VnVDakZFWWwtQkQ0MkpLTDZMMW1ESTdvUmxPWlE?oc=5"
-        }
-      ],
-      "query": "tørre øyne"
+      "query": "bihulebetennelse"
     }
   ]
 }

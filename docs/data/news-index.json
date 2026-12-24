@@ -1,7 +1,146 @@
 {
-  "generated": "2026-12-23T20:36:59.701875+00:00",
-  "count": 226,
+  "generated": "2026-12-24T01:23:24.639333+00:00",
+  "count": 230,
   "news": [
+    {
+      "id": "c9c8c91c6df0",
+      "title": "Depresjon hos voksne: Ikke prøv å «helbrekes» på feil måte.",
+      "published": "2026-12-23T05:55:19+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWUtYZGxRLW9JSmxhRVJSOS1DX1NRd0NOYWFPdVVUVE9UaUtmUWtZU0xrLV9MRTk2cHc4azFKWmhXT29HS0VZdlpPaU93TjlLN2pfejk1NFRkdEFYNUpXcVZ0emt5Q3pPX2hxdDEyRVRKVXBRT3gzVkowbmRXMDY5cmdFVDBUTzMxcEE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "depression",
+          "keyword": "depresjon",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "1742048cdf47",
+      "title": "3 små endringer du kan gjøre hver dag for å redusere risikoen for hjerteinfarkt og hjerneslag.",
+      "published": "2026-12-22T19:55:23+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNR3BRTmdjU1lydlRGS0g1Vncydm5GM2NxbG5qblFUVXFnbmFkZno3R0V1V2wxTF9NUDczeGhmNi1lQndGUkFmTm5WaWRFNlFCdzJIMkotdmdFS2xqTE5KMVd2UXFDWVczU09sSTJ1OXhON2MzanR4TjJyaTJRZExSUW1DS1VydjdVNHdF?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "hjerneslag",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "5cd3621cf34a",
+      "title": "Når risikoen for hjerneslag øker, advarer leger om typiske tegn.",
+      "published": "2026-12-22T14:19:07+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaTY3MVhqenlsQkNLYzVnV2JCdE1oUTVYcTlPQ0wzYjZHV0twSzllT3NzQzZCZmd5YVlOQmRLTkpPNHBkSlVydHQzdGtWZU5hSlY5YWMxclFpdWNfVlk3a1EwblFGTlFCM050eE9JZlQ4SmRqeWRJUmRsci1FYTFOWEVCN1FXX0E1V3NIdy1Bc2drUk9uN0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "hjerneslag",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7d82c1205a72",
+      "title": "Ikke undervurder kløe etter å ha tatt medisiner; risikoen for anafylaktisk sjokk er livstruende.",
+      "published": "2026-12-18T11:42:37+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOb0x1QlFkQV9GMUR3dW5rUGVQak45Qnl0SDNnZnNhbWYxanBLc2U3YW1zQUdhTlhKTDh0LWx2cTJiVjVaZGVLcUdSNDgzMXJEZEhlR2xSWGNsUkYwU0VDY2xzQ0MzeTJMSkphM1JYMnYyMTZjYTktU0tGYzhoMGNLLVZpRVA3UWtkLTZyckN6cWN3OTZSUWVFSFVIeGhqdWNK?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anafylaktisk sjokk",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "regadenoson",
+              "name": "Regadenoson",
+              "url": "/drugs/regadenoson/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4801cf59399e",
+      "title": "Ny stor studie om ADHD-medisiner: – Jeg skulle ønske at jeg visste",
+      "published": "2026-12-08T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Aftenposten",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS3pUeXR0MXpMVWhyMW1BRTdhRzFQaWgydWN3UDFWX2pWLW80OWdPN01WeGhNYkJ4OXlvOHFUMWJTU3Naa19Walh5MWlKTUN4bExpU2pxaFBVWTdGY1Q5ZlBPaVJmRlF3cGEwVm8zUUZsblZSS2lFc2JIVXNNOFZNX2lZa25DVDhxa0tNMkV6R1NUOFljT3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "8d948331aa8e",
       "title": "Ea Ô kommunepartikomité: Fokuserer på nyskapende propagandaarbeid og spredning av positiv informasjon.",
@@ -432,46 +571,6 @@
               "slug": "vandetanib",
               "name": "Vandetanib",
               "url": "/drugs/vandetanib/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4801cf59399e",
-      "title": "Ny stor studie om ADHD-medisiner: – Jeg skulle ønske at jeg visste",
-      "published": "2026-12-08T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Aftenposten",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS3pUeXR0MXpMVWhyMW1BRTdhRzFQaWgydWN3UDFWX2pWLW80OWdPN01WeGhNYkJ4OXlvOHFUMWJTU3Naa19Walh5MWlKTUN4bExpU2pxaFBVWTdGY1Q5ZlBPaVJmRlF3cGEwVm8zUUZsblZSS2lFc2JIVXNNOFZNX2lZa25DVDhxa0tNMkV6R1NUOFljT3c?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "pitolisant",
-              "name": "Pitolisant",
-              "url": "/drugs/pitolisant/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "solriamfetol",
-              "name": "Solriamfetol",
-              "url": "/drugs/solriamfetol/"
             }
           ]
         }

@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om hjerneslag (stroke)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om hjerneslag (stroke). 34 saker, 1 relaterte legemidler."
+description: "Helsenyheter om hjerneslag (stroke). 36 saker, 1 relaterte legemidler."
 permalink: /news/stroke/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Nyheter om hjerneslag (stroke)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om hjerneslag (stroke)?">
-<strong>hjerneslag (stroke)</strong> har for tiden <strong>34 nyhetssaker</strong> og 1 relaterte legemidler.
+<strong>hjerneslag (stroke)</strong> har for tiden <strong>36 nyhetssaker</strong> og 1 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ Denne siden samler de siste helsenyhetene om «hjerneslag» og viser separat leg
 </ul>
 </div>
 
-## Relaterte nyheter (34)
+## Relaterte nyheter (36)
+
+### [3 små endringer du kan gjøre hver dag for å redusere risikoen for hjerteinfarkt og hjerneslag.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNR3BRTmdjU1lydlRGS0g1Vncydm5GM2NxbG5qblFUVXFnbmFkZno3R0V1V2wxTF9NUDczeGhmNi1lQndGUkFmTm5WaWRFNlFCdzJIMkotdmdFS2xqTE5KMVd2UXFDWVczU09sSTJ1OXhON2MzanR4TjJyaTJRZExSUW1DS1VydjdVNHdF?oc=5)
+
+2026-12-22
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNR3BRTmdjU1lydlRGS0g1Vncydm5GM2NxbG5qblFUVXFnbmFkZno3R0V1V2wxTF9NUDczeGhmNi1lQndGUkFmTm5WaWRFNlFCdzJIMkotdmdFS2xqTE5KMVd2UXFDWVczU09sSTJ1OXhON2MzanR4TjJyaTJRZExSUW1DS1VydjdVNHdF?oc=5)
+
+---
+
+### [Når risikoen for hjerneslag øker, advarer leger om typiske tegn.](https://news.google.com/rss/articles/CBMilgFBVV95cUxOaTY3MVhqenlsQkNLYzVnV2JCdE1oUTVYcTlPQ0wzYjZHV0twSzllT3NzQzZCZmd5YVlOQmRLTkpPNHBkSlVydHQzdGtWZU5hSlY5YWMxclFpdWNfVlk3a1EwblFGTlFCM050eE9JZlQ4SmRqeWRJUmRsci1FYTFOWEVCN1FXX0E1V3NIdy1Bc2drUk9uN0E?oc=5)
+
+2026-12-22
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxOaTY3MVhqenlsQkNLYzVnV2JCdE1oUTVYcTlPQ0wzYjZHV0twSzllT3NzQzZCZmd5YVlOQmRLTkpPNHBkSlVydHQzdGtWZU5hSlY5YWMxclFpdWNfVlk3a1EwblFGTlFCM050eE9JZlQ4SmRqeWRJUmRsci1FYTFOWEVCN1FXX0E1V3NIdy1Bc2drUk9uN0E?oc=5)
+
+---
 
 ### [I veldig kaldt vær øker risikoen for hjerneslag.](https://news.google.com/rss/articles/CBMickFVX3lxTE54dzdObUhCbW11UXZVX1NOUVkyYWdMTEREOVRzSXFzdlp0THBpN2hJaGx1TXk2eGp3S2tjVXZRZUVxN0R0Y0ZydkZVUFdabFJHb2stZ2M0WDN5cl9tNmZra3hNeVptVWo5aDJyS1FJdjVSZw?oc=5)
 

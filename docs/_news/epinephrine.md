@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Epinephrine. 3 predikerte indikasjoner."
 permalink: /news/epinephrine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-24
 ---
 
 # Nyheter om Epinephrine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Epinephrine?">
-<strong>Epinephrine</strong> har for tiden <strong>7 nyhetssaker</strong> og 3 predikerte indikasjoner.
+<strong>Epinephrine</strong> har for tiden <strong>8 nyhetssaker</strong> og 3 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,17 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Epinephrine med de sis
 <p><a href="{{ '/drugs/epinephrine/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (7)
+## Relaterte nyheter (8)
+
+### [Ikke undervurder kløe etter å ha tatt medisiner; risikoen for anafylaktisk sjokk er livstruende.](https://news.google.com/rss/articles/CBMioAFBVV95cUxOb0x1QlFkQV9GMUR3dW5rUGVQak45Qnl0SDNnZnNhbWYxanBLc2U3YW1zQUdhTlhKTDh0LWx2cTJiVjVaZGVLcUdSNDgzMXJEZEhlR2xSWGNsUkYwU0VDY2xzQ0MzeTJMSkphM1JYMnYyMTZjYTktU0tGYzhoMGNLLVZpRVA3UWtkLTZyckN6cWN3OTZSUWVFSFVIeGhqdWNK?oc=5)
+
+2026-12-18 <span class="news-indication-tag">anafylaktisk sjokk</span>
+
+<span class="news-basis">Sammenheng: “anafylaktisk sjokk” → opprinnelig indikasjon</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMioAFBVV95cUxOb0x1QlFkQV9GMUR3dW5rUGVQak45Qnl0SDNnZnNhbWYxanBLc2U3YW1zQUdhTlhKTDh0LWx2cTJiVjVaZGVLcUdSNDgzMXJEZEhlR2xSWGNsUkYwU0VDY2xzQ0MzeTJMSkphM1JYMnYyMTZjYTktU0tGYzhoMGNLLVZpRVA3UWtkLTZyckN6cWN3OTZSUWVFSFVIeGhqdWNK?oc=5)
+
+---
 
 ### [Et biestikk forårsaket anafylaktisk sjokk hos en 91 år gammel mann.](https://news.google.com/rss/articles/CBMif0FVX3lxTFBDUlMwRHFfWm5NMVhhTXp0M2JHXzFZVVVnOURmQzhPSHl6MEdjdTY2bC1TZXBObTFQY3BYa2lUSkE0dGw2QjVRaVYwWVJZRnYwYkpmT2o3VDl5ZDZtQWh6c2QtZ1VOdlk4a1hnWFZZVC13dGF4THRpZkVpU3hIMkE?oc=5)
 

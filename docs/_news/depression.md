@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om depresjon (depression)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om depresjon (depression). 2 saker, 3 relaterte legemidler."
+description: "Helsenyheter om depresjon (depression). 3 saker, 3 relaterte legemidler."
 permalink: /news/depression/
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-24
 ---
 
 # Nyheter om depresjon (depression)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-22
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om depresjon (depression)?">
-<strong>depresjon (depression)</strong> har for tiden <strong>2 nyhetssaker</strong> og 3 relaterte legemidler.
+<strong>depresjon (depression)</strong> har for tiden <strong>3 nyhetssaker</strong> og 3 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ Denne siden samler de siste helsenyhetene om «depresjon» og viser separat lege
 </ul>
 </div>
 
-## Relaterte nyheter (2)
+## Relaterte nyheter (3)
+
+### [Depresjon hos voksne: Ikke prøv å «helbrekes» på feil måte.](https://news.google.com/rss/articles/CBMiigFBVV95cUxOWUtYZGxRLW9JSmxhRVJSOS1DX1NRd0NOYWFPdVVUVE9UaUtmUWtZU0xrLV9MRTk2cHc4azFKWmhXT29HS0VZdlpPaU93TjlLN2pfejk1NFRkdEFYNUpXcVZ0emt5Q3pPX2hxdDEyRVRKVXBRT3gzVkowbmRXMDY5cmdFVDBUTzMxcEE?oc=5)
+
+2026-12-23
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxOWUtYZGxRLW9JSmxhRVJSOS1DX1NRd0NOYWFPdVVUVE9UaUtmUWtZU0xrLV9MRTk2cHc4azFKWmhXT29HS0VZdlpPaU93TjlLN2pfejk1NFRkdEFYNUpXcVZ0emt5Q3pPX2hxdDEyRVRKVXBRT3gzVkowbmRXMDY5cmdFVDBUTzMxcEE?oc=5)
+
+---
 
 ### [(+) Depresjon rammer hjertehelsa. Forskere har funnet en mulig grunn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVnpiQ28wUEZPSk40REpTa2hPcGdlXzgwUDVKd3daNHdsOURjWU1Gbm9sRDM0V016d2NDcmMtWmlPREVkYXVnRVlOeDFaVW9EYnpRcEx4NzNrbGRZUFVLRy1OMENSMUoybXdwcmRraC1tT0NhaGFBZi1zcm5zYzF0VXpwMEVfWElEaVBtcWJ1aHFFejh3LUNXSWRVZGhjN2JubUlTc0FmY1g?oc=5)
 

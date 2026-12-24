@@ -15,12 +15,12 @@
     {
       "url": "/news/agomelatine/",
       "title": "Nyheter om Agomelatine",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/depression/",
       "title": "Nyheter om depresjon (depression)",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/neurotic-disorder/",
@@ -449,12 +449,12 @@
     {
       "url": "/news/dronedarone/",
       "title": "Nyheter om Dronedarone",
-      "count": 34
+      "count": 36
     },
     {
       "url": "/news/stroke/",
       "title": "Nyheter om hjerneslag (stroke)",
-      "count": 34
+      "count": 36
     }
   ],
   "/drugs/dupilumab/": [
@@ -521,29 +521,29 @@
     {
       "url": "/news/epinephrine/",
       "title": "Nyheter om Epinephrine",
-      "count": 7
+      "count": 8
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "Nyheter om anafylaktisk sjokk (anaphylaxis)",
+      "count": 4
     },
     {
       "url": "/news/obstructive-lung-disease/",
       "title": "Nyheter om Obstruktiv lungesykdom (obstructive lung disease)",
       "count": 4
-    },
-    {
-      "url": "/news/anaphylaxis/",
-      "title": "Nyheter om anafylaktisk sjokk (anaphylaxis)",
-      "count": 3
     }
   ],
   "/drugs/esketamine/": [
     {
       "url": "/news/esketamine/",
       "title": "Nyheter om Esketamine",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/depression/",
       "title": "Nyheter om depresjon (depression)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/etelcalcetide/": [
@@ -783,17 +783,17 @@
     {
       "url": "/news/indacaterol/",
       "title": "Nyheter om Indacaterol",
-      "count": 7
+      "count": 8
+    },
+    {
+      "url": "/news/anaphylaxis/",
+      "title": "Nyheter om anafylaktisk sjokk (anaphylaxis)",
+      "count": 4
     },
     {
       "url": "/news/obstructive-lung-disease/",
       "title": "Nyheter om Obstruktiv lungesykdom (obstructive lung disease)",
       "count": 4
-    },
-    {
-      "url": "/news/anaphylaxis/",
-      "title": "Nyheter om anafylaktisk sjokk (anaphylaxis)",
-      "count": 3
     }
   ],
   "/drugs/ipilimumab/": [
@@ -1395,12 +1395,12 @@
     {
       "url": "/news/regadenoson/",
       "title": "Nyheter om Regadenoson",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "Nyheter om anafylaktisk sjokk (anaphylaxis)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/regorafenib/": [
@@ -1867,12 +1867,12 @@
     {
       "url": "/news/vortioxetine/",
       "title": "Nyheter om Vortioxetine",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/depression/",
       "title": "Nyheter om depresjon (depression)",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/neurotic-disorder/",
