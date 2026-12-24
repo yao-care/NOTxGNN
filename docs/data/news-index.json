@@ -1,7 +1,176 @@
 {
-  "generated": "2026-12-24T16:24:29.035186+00:00",
-  "count": 240,
+  "generated": "2026-12-24T21:58:27.660062+00:00",
+  "count": 243,
   "news": [
+    {
+      "id": "9163b80caa67",
+      "title": "Ukontrollert diabetes: 5 organer som kan bli skadet",
+      "published": "2026-12-23T11:32:09+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQakVxSTNGT1hOeDlqX0RhTnNiazNZaGVhQW9PS3hlNmUtemdnSGlLSlZjTFE5MkdMQ3NtRV9iazBoakJldGVpNFdSYTBZNmVVNE1fQW1aeGFVOHNjajNNRnBuOGprb1ZNV1NWb19OMWtMNkw5VUw3NXgwZ3JNeDlzTVktVXlMSmZZZVlR?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "ebf4e2e3dba3",
+      "title": "Det er heller ikke risikofritt å slutte med ADHD-medisiner",
+      "published": "2026-12-22T22:49:31+00:00",
+      "sources": [
+        {
+          "name": "Aftenposten",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWFBmYTNEV2ZBY3FRdzhYd0hiUi0yQlFfU1Nqcl9WZVhEaGh3ZU5BSkFBQ25PSzVOc0gyaG9FV1lhZGZuR3VlbjlGU1Y4Nk40bnNtdlFrLWV5LVRtSm10Ynp5MjVCcDJqak9rbXhqS21MYVRoeEdiMncwMWwxa1FWd0lZYXY1WTRTc25VQkZPdU4ydXlidVRTV3Q4QTZjWE1nMTlMMHU5YmdZdWM4MFRFcDJvdmY3NldVakNmVkJBNXdldy13c2c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "751b012ffb8b",
+      "title": "Anna har to barn med autisme og ADHD: – Jeg sliter med en følelse av urettferdighet over at jeg må ofre så mye",
+      "published": "2026-12-20T21:30:00+00:00",
+      "sources": [
+        {
+          "name": "kk.no",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSkpoaHh4VE83RUY5bUtIOVQxTy1HWWtUdlY5eTRlWmpXdVBNdEdvLUdhM1FWUjhsT3hXdWFndVRLVjRab0U3Q3poaThFeGlNTkZCNC1LbFBQdjdlZEFlZjNpbEF0UmpONU9heGx4QjMyWmVvaUE5aFFNQk5BeVVvZ180bEZSZWd2RF9HZHY4cE4wNDVvMERMQThMTFEzOGpxN2FfNi02alZyRDRscUNmdjF6VHUxWndENVNSR3BySWRERmxsOENsWDE0cmRIWm5VRUhlLVVyaw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7d82c1205a72",
+      "title": "Ikke undervurder kløe etter å ha tatt medisiner; risikoen for anafylaktisk sjokk er livstruende.",
+      "published": "2026-12-18T11:42:37+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOb0x1QlFkQV9GMUR3dW5rUGVQak45Qnl0SDNnZnNhbWYxanBLc2U3YW1zQUdhTlhKTDh0LWx2cTJiVjVaZGVLcUdSNDgzMXJEZEhlR2xSWGNsUkYwU0VDY2xzQ0MzeTJMSkphM1JYMnYyMTZjYTktU0tGYzhoMGNLLVZpRVA3UWtkLTZyckN6cWN3OTZSUWVFSFVIeGhqdWNK?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anafylaktisk sjokk",
+          "related_drugs": [
+            {
+              "slug": "indacaterol",
+              "name": "Indacaterol",
+              "url": "/drugs/indacaterol/"
+            },
+            {
+              "slug": "regadenoson",
+              "name": "Regadenoson",
+              "url": "/drugs/regadenoson/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4801cf59399e",
+      "title": "Ny stor studie om ADHD-medisiner: – Jeg skulle ønske at jeg visste",
+      "published": "2026-12-08T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Aftenposten",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS3pUeXR0MXpMVWhyMW1BRTdhRzFQaWgydWN3UDFWX2pWLW80OWdPN01WeGhNYkJ4OXlvOHFUMWJTU3Naa19Walh5MWlKTUN4bExpU2pxaFBVWTdGY1Q5ZlBPaVJmRlF3cGEwVm8zUUZsblZSS2lFc2JIVXNNOFZNX2lZa25DVDhxa0tNMkV6R1NUOFljT3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "02b9fb755cd0",
       "title": "Få kontroll på hepatitt B før det er for sent.",
@@ -848,46 +1017,6 @@
       ]
     },
     {
-      "id": "4801cf59399e",
-      "title": "Ny stor studie om ADHD-medisiner: – Jeg skulle ønske at jeg visste",
-      "published": "2026-12-08T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Aftenposten",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS3pUeXR0MXpMVWhyMW1BRTdhRzFQaWgydWN3UDFWX2pWLW80OWdPN01WeGhNYkJ4OXlvOHFUMWJTU3Naa19Walh5MWlKTUN4bExpU2pxaFBVWTdGY1Q5ZlBPaVJmRlF3cGEwVm8zUUZsblZSS2lFc2JIVXNNOFZNX2lZa25DVDhxa0tNMkV6R1NUOFljT3c?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "pitolisant",
-              "name": "Pitolisant",
-              "url": "/drugs/pitolisant/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "solriamfetol",
-              "name": "Solriamfetol",
-              "url": "/drugs/solriamfetol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "3247b93590d9",
       "title": "Vær oppmerksom på tinnitus og hørselstap, da dette kan være tegn på en svulst på den åttende hjernenerven.",
       "published": "2026-12-24T03:17:47+00:00",
@@ -1296,36 +1425,6 @@
               "slug": "dronedarone",
               "name": "Dronedarone",
               "url": "/drugs/dronedarone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "7d82c1205a72",
-      "title": "Ikke undervurder kløe etter å ha tatt medisiner; risikoen for anafylaktisk sjokk er livstruende.",
-      "published": "2026-12-18T11:42:37+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOb0x1QlFkQV9GMUR3dW5rUGVQak45Qnl0SDNnZnNhbWYxanBLc2U3YW1zQUdhTlhKTDh0LWx2cTJiVjVaZGVLcUdSNDgzMXJEZEhlR2xSWGNsUkYwU0VDY2xzQ0MzeTJMSkphM1JYMnYyMTZjYTktU0tGYzhoMGNLLVZpRVA3UWtkLTZyckN6cWN3OTZSUWVFSFVIeGhqdWNK?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "anafylaktisk sjokk",
-          "related_drugs": [
-            {
-              "slug": "indacaterol",
-              "name": "Indacaterol",
-              "url": "/drugs/indacaterol/"
-            },
-            {
-              "slug": "regadenoson",
-              "name": "Regadenoson",
-              "url": "/drugs/regadenoson/"
             }
           ]
         }

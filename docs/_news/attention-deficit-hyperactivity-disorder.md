@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om ADHD (attention deficit-hyperactivity disorder)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om ADHD (attention deficit-hyperactivity disorder). 19 saker, 5 relaterte legemidler."
+description: "Helsenyheter om ADHD (attention deficit-hyperactivity disorder). 21 saker, 5 relaterte legemidler."
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-24
 ---
 
 # Nyheter om ADHD (attention deficit-hyperactivity disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om ADHD (attention deficit-hyperactivity disorder)?">
-<strong>ADHD (attention deficit-hyperactivity disorder)</strong> har for tiden <strong>19 nyhetssaker</strong> og 5 relaterte legemidler.
+<strong>ADHD (attention deficit-hyperactivity disorder)</strong> har for tiden <strong>21 nyhetssaker</strong> og 5 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,23 @@ Denne siden samler de siste helsenyhetene om «ADHD» og viser separat legemidle
 </ul>
 </div>
 
-## Relaterte nyheter (19)
+## Relaterte nyheter (21)
+
+### [Det er heller ikke risikofritt å slutte med ADHD-medisiner](https://news.google.com/rss/articles/CBMixgFBVV95cUxQWFBmYTNEV2ZBY3FRdzhYd0hiUi0yQlFfU1Nqcl9WZVhEaGh3ZU5BSkFBQ25PSzVOc0gyaG9FV1lhZGZuR3VlbjlGU1Y4Nk40bnNtdlFrLWV5LVRtSm10Ynp5MjVCcDJqak9rbXhqS21MYVRoeEdiMncwMWwxa1FWd0lZYXY1WTRTc25VQkZPdU4ydXlidVRTV3Q4QTZjWE1nMTlMMHU5YmdZdWM4MFRFcDJvdmY3NldVakNmVkJBNXdldy13c2c?oc=5)
+
+2026-12-22
+
+Kilde: [Aftenposten](https://news.google.com/rss/articles/CBMixgFBVV95cUxQWFBmYTNEV2ZBY3FRdzhYd0hiUi0yQlFfU1Nqcl9WZVhEaGh3ZU5BSkFBQ25PSzVOc0gyaG9FV1lhZGZuR3VlbjlGU1Y4Nk40bnNtdlFrLWV5LVRtSm10Ynp5MjVCcDJqak9rbXhqS21MYVRoeEdiMncwMWwxa1FWd0lZYXY1WTRTc25VQkZPdU4ydXlidVRTV3Q4QTZjWE1nMTlMMHU5YmdZdWM4MFRFcDJvdmY3NldVakNmVkJBNXdldy13c2c?oc=5)
+
+---
+
+### [Anna har to barn med autisme og ADHD: – Jeg sliter med en følelse av urettferdighet over at jeg må ofre så mye](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSkpoaHh4VE83RUY5bUtIOVQxTy1HWWtUdlY5eTRlWmpXdVBNdEdvLUdhM1FWUjhsT3hXdWFndVRLVjRab0U3Q3poaThFeGlNTkZCNC1LbFBQdjdlZEFlZjNpbEF0UmpONU9heGx4QjMyWmVvaUE5aFFNQk5BeVVvZ180bEZSZWd2RF9HZHY4cE4wNDVvMERMQThMTFEzOGpxN2FfNi02alZyRDRscUNmdjF6VHUxWndENVNSR3BySWRERmxsOENsWDE0cmRIWm5VRUhlLVVyaw?oc=5)
+
+2026-12-20
+
+Kilde: [kk.no](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSkpoaHh4VE83RUY5bUtIOVQxTy1HWWtUdlY5eTRlWmpXdVBNdEdvLUdhM1FWUjhsT3hXdWFndVRLVjRab0U3Q3poaThFeGlNTkZCNC1LbFBQdjdlZEFlZjNpbEF0UmpONU9heGx4QjMyWmVvaUE5aFFNQk5BeVVvZ180bEZSZWd2RF9HZHY4cE4wNDVvMERMQThMTFEzOGpxN2FfNi02alZyRDRscUNmdjF6VHUxWndENVNSR3BySWRERmxsOENsWDE0cmRIWm5VRUhlLVVyaw?oc=5)
+
+---
 
 ### [Scoringsglede blir til støtte for ADHD Norge / Aalesund](https://news.google.com/rss/articles/CBMifEFVX3lxTFAxRTZlQTJZbGhUcjJSWjlsVE1EUUZubkZNOVhNTkdEYy05eVp3eE1lUmN5d25tQU5OY1VyMlNTX0MzbG4wQ2lOVW5BYXdJZXFncGI0ZmpXbEh0MGx3X0tDU2U5WFA2TWtTcS0wVElDZmxxM2dDbDV6M1Jrd2E?oc=5)
 

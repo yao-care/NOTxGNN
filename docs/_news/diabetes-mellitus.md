@@ -3,7 +3,7 @@ layout: default
 title: "Nyheter om diabetes (diabetes mellitus)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om diabetes (diabetes mellitus). 7 saker, 14 relaterte legemidler."
+description: "Helsenyheter om diabetes (diabetes mellitus). 8 saker, 14 relaterte legemidler."
 permalink: /news/diabetes-mellitus/
 last_modified_at: 2026-12-24
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> har for tiden <strong>7 nyhetssaker</strong> og 14 relaterte legemidler.
+<strong>diabetes (diabetes mellitus)</strong> har for tiden <strong>8 nyhetssaker</strong> og 14 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,15 @@ Denne siden samler de siste helsenyhetene om «diabetes» og viser separat legem
 </ul>
 </div>
 
-## Relaterte nyheter (7)
+## Relaterte nyheter (8)
+
+### [Ukontrollert diabetes: 5 organer som kan bli skadet](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQakVxSTNGT1hOeDlqX0RhTnNiazNZaGVhQW9PS3hlNmUtemdnSGlLSlZjTFE5MkdMQ3NtRV9iazBoakJldGVpNFdSYTBZNmVVNE1fQW1aeGFVOHNjajNNRnBuOGprb1ZNV1NWb19OMWtMNkw5VUw3NXgwZ3JNeDlzTVktVXlMSmZZZVlR?oc=5)
+
+2026-12-23
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQakVxSTNGT1hOeDlqX0RhTnNiazNZaGVhQW9PS3hlNmUtemdnSGlLSlZjTFE5MkdMQ3NtRV9iazBoakJldGVpNFdSYTBZNmVVNE1fQW1aeGFVOHNjajNNRnBuOGprb1ZNV1NWb19OMWtMNkw5VUw3NXgwZ3JNeDlzTVktVXlMSmZZZVlR?oc=5)
+
+---
 
 ### [Can Tho City General Hospital lanserer et program for å kontrollere hypertensjon og diabetes.](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUXM2eno5UkVOQ2hXeGhSaEFZa3h4b3FRbDhMQndZZnEtOHV0VXgzZWhDR2ZQX3puOEVfNTRjakhrQXdfXy1LdVI0YXV5UXc2UmdOTjg4Um9kWGZsYTdzY1psWWE3dTNGZTI2Z0RSYmVlNjF3R3NUeFJHbWlBa1ByaHlLaWFTUzBiTFBmaFNPT2FyTnR0OGVjLVdaSmVBVWJONWkweDNpYlhFVURwWkJZczd0NjZmTV81NG1z?oc=5)
 

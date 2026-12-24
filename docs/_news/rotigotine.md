@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Rotigotine. 10 predikerte indikasjoner."
 permalink: /news/rotigotine/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-24
 ---
 
 # Nyheter om Rotigotine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Rotigotine?">
-<strong>Rotigotine</strong> har for tiden <strong>21 nyhetssaker</strong> og 10 predikerte indikasjoner.
+<strong>Rotigotine</strong> har for tiden <strong>23 nyhetssaker</strong> og 10 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Rotigotine med de sist
 <p><a href="{{ '/drugs/rotigotine/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (21)
+## Relaterte nyheter (23)
+
+### [Det er heller ikke risikofritt å slutte med ADHD-medisiner](https://news.google.com/rss/articles/CBMixgFBVV95cUxQWFBmYTNEV2ZBY3FRdzhYd0hiUi0yQlFfU1Nqcl9WZVhEaGh3ZU5BSkFBQ25PSzVOc0gyaG9FV1lhZGZuR3VlbjlGU1Y4Nk40bnNtdlFrLWV5LVRtSm10Ynp5MjVCcDJqak9rbXhqS21MYVRoeEdiMncwMWwxa1FWd0lZYXY1WTRTc25VQkZPdU4ydXlidVRTV3Q4QTZjWE1nMTlMMHU5YmdZdWM4MFRFcDJvdmY3NldVakNmVkJBNXdldy13c2c?oc=5)
+
+2026-12-22 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Sammenheng: “ADHD” → predikert indikasjon «ADHD (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Kilde: [Aftenposten](https://news.google.com/rss/articles/CBMixgFBVV95cUxQWFBmYTNEV2ZBY3FRdzhYd0hiUi0yQlFfU1Nqcl9WZVhEaGh3ZU5BSkFBQ25PSzVOc0gyaG9FV1lhZGZuR3VlbjlGU1Y4Nk40bnNtdlFrLWV5LVRtSm10Ynp5MjVCcDJqak9rbXhqS21MYVRoeEdiMncwMWwxa1FWd0lZYXY1WTRTc25VQkZPdU4ydXlidVRTV3Q4QTZjWE1nMTlMMHU5YmdZdWM4MFRFcDJvdmY3NldVakNmVkJBNXdldy13c2c?oc=5)
+
+---
+
+### [Anna har to barn med autisme og ADHD: – Jeg sliter med en følelse av urettferdighet over at jeg må ofre så mye](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSkpoaHh4VE83RUY5bUtIOVQxTy1HWWtUdlY5eTRlWmpXdVBNdEdvLUdhM1FWUjhsT3hXdWFndVRLVjRab0U3Q3poaThFeGlNTkZCNC1LbFBQdjdlZEFlZjNpbEF0UmpONU9heGx4QjMyWmVvaUE5aFFNQk5BeVVvZ180bEZSZWd2RF9HZHY4cE4wNDVvMERMQThMTFEzOGpxN2FfNi02alZyRDRscUNmdjF6VHUxWndENVNSR3BySWRERmxsOENsWDE0cmRIWm5VRUhlLVVyaw?oc=5)
+
+2026-12-20 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Sammenheng: “ADHD” → predikert indikasjon «ADHD (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Kilde: [kk.no](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSkpoaHh4VE83RUY5bUtIOVQxTy1HWWtUdlY5eTRlWmpXdVBNdEdvLUdhM1FWUjhsT3hXdWFndVRLVjRab0U3Q3poaThFeGlNTkZCNC1LbFBQdjdlZEFlZjNpbEF0UmpONU9heGx4QjMyWmVvaUE5aFFNQk5BeVVvZ180bEZSZWd2RF9HZHY4cE4wNDVvMERMQThMTFEzOGpxN2FfNi02alZyRDRscUNmdjF6VHUxWndENVNSR3BySWRERmxsOENsWDE0cmRIWm5VRUhlLVVyaw?oc=5)
+
+---
 
 ### [Scoringsglede blir til støtte for ADHD Norge / Aalesund](https://news.google.com/rss/articles/CBMifEFVX3lxTFAxRTZlQTJZbGhUcjJSWjlsVE1EUUZubkZNOVhNTkdEYy05eVp3eE1lUmN5d25tQU5OY1VyMlNTX0MzbG4wQ2lOVW5BYXdJZXFncGI0ZmpXbEh0MGx3X0tDU2U5WFA2TWtTcS0wVElDZmxxM2dDbDV6M1Jrd2E?oc=5)
 
