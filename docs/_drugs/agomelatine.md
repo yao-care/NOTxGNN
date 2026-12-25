@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 20
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Agomelatine: predikert ny indikasjon Benign paroksysmal torticollis hos spedbarn (evidensnivå L5). Opprinnelig indikasjon: Alvorlig depressiv lidelse (Depressive Disorder, Major)"
 monitor_inn: "AGOMELATINE"
 predicted_indications: ["benign paroxysmal torticollis of infancy", "agoraphobia", "neurotic disorder", "Ohdo syndrome and variants", "ligneous conjunctivitis", "blepharophimosis - intellectual disability syndrome, Ohdo type", "Keppen-Lubinsky syndrome"]
@@ -87,6 +87,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- review:end no-lic-20261201s-agomelatine-1 -->
 
+<!-- review:begin no-lsmpc-20261225-agomelatine-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Valdoxan (EMA-produktnummer EMEA/H/C/000915), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Valdoxan er indisert til behandling av depressive episoder hos voksne.
+
+Kilde: [Valdoxan — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/valdoxan-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000915; preparatomtale oppdatert 15/04/2025; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-agomelatine-1 -->
+
 ## Sikkerhetsvurderinger
 
 Ingen data om advarsler eller kontraindikasjoner er tilgjengelige i datagrunnlaget. Vennligst se preparatomtalen (SPC) for sikkerhetsinformasjon.
@@ -134,6 +146,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-06 | Fjernet: «Legemidlet er dessuten avregistrert i Norge, og m» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra databasen ChEMBL | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde (revidert 2026-11-20; tidligere versjon er lagret i posten) | [ChEMBL CHEMBL10878 (agomelatine): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL10878) |
 | 2026-12-01 | «markedsført, N av N gyldig» → fjernet (tabellen står rett over) | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Valdoxan lagt inn som sitat | Avsnitt med kilder lagt til | [Valdoxan — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/valdoxan-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

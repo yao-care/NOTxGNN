@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 123
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-25
 description: "Denosumab: predikert ny indikasjon Alvorlig ikke-proliferativ diabetisk retinopati (evidensnivå L5). Opprinnelig indikasjon: Tap av benmasse, postmenopausal osteoporose, osteoporose"
 monitor_inn: "DENOSUMAB"
 predicted_indications: ["severe nonproliferative diabetic retinopathy", "diabetic retinopathy"]
@@ -134,6 +134,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-denosumab-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Bomyntra (EMA-produktnummer EMEA/H/C/006269), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Forebygging av skjelettrelaterte hendelser (patologisk fraktur, strålebehandling av ben, ryggmargskompresjon eller benkirurgi) hos voksne med fremskredne maligniteter som involverer skjelettet (se pkt. 5.1).
+
+Kilde: [Bomyntra — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/bomyntra-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/006269; preparatomtale oppdatert 24/08/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-denosumab-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Legemiddelinteraksjoner**: Totalt 100 interaksjoner er registrert. Alle viste nivå **moderat** blant de 20 som er listet. Hovedgrupper:
@@ -177,6 +189,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Conexxence (denosumab) prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=39a0a789-778f-4695-b3a9-61643e6396cd) |
 | 2026-12-01 | «20 gyldige tillatelser markedsført» → henvisning til hurtigoversikt og tabell | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | Fjernet: «&#124; Antall tillatelser &#124; 20 (alle opphevet) &#124;» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Bomyntra lagt inn som sitat | Avsnitt med kilder lagt til | [Bomyntra — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/bomyntra-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

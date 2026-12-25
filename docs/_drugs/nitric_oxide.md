@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 288
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Nitric Oxide: predikert ny indikasjon Misdannelsessyndrom med odontal og/eller periodontal komponent (evidensnivå L5). Opprinnelig indikasjon: Pulmonal hypertensjon"
 monitor_inn: "NITRIC OXIDE"
 predicted_indications: ["malformation syndrome with odontal and/or periodontal component", "hypertrichosis (disease)", "Ambras type hypertrichosis universalis congenita", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "pulmonary arteriovenous malformation (disease)", "pulmonary arterial hypertension associated with congenital heart disease", "pulmonary arterial hypertension associated with connective tissue disease", "pulmonary arterial hypertension associated with chronic hemolytic anemia"]
@@ -106,6 +106,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-nitric_oxide-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for INOmax (EMA-produktnummer EMEA/H/C/000337), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> INOmax, sammen med ventilasjonsstøtte og andre hensiktsmessige virkestoffer, er indisert
+> ▪ til behandling av nyfødte barn - 34 uker gestasjonsalder med hypoksisk respirasjonssvikt assosiert med klinisk eller ekkokardiografisk påvisning av pulmonal hypertensjon. Preparatet benyttes til å forbedre oksygenopptaket og redusere behovet for ekstrakorporeal membranoksygenering.
+
+Kilde: [INOmax — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/inomax-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000337; preparatomtale oppdatert 29/01/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-nitric_oxide-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Kontraindikasjoner fra kunnskapsgrafen** (PrimeKG, ikke fra preparatomtale): methemoglobinemi, sulfhemoglobinemi og hjertesvikt.
@@ -151,6 +164,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Inomax (nitric oxide) prescribing information, INO Therapeutics LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=762b51be-1893-4cd1-9511-e645fc420d3a) |
 | 2026-12-01 | «markedsført i Norge, N gyldige av N» → fjernet | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for INOmax lagt inn som sitat | Avsnitt med kilder lagt til | [INOmax — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/inomax-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

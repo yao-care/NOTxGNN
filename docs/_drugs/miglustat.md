@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "MIGLUSTAT"
 predicted_indications: ["autosomal ichthyosis syndrome with fatal disease course", "cholesteryl ester storage disease", "Krabbe disease", "metachromatic leukodystrophy", "Wolman disease with hypolipoproteinemia and acanthocytosis", "encephalopathy due to prosaposin deficiency", "Tay-Sachs disease", "benign neoplasm of adrenal gland", "recessive X-linked ichthyosis", "fatty acid hydroxylase-associated neurodegeneration"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Miglustat: predikert ny indikasjon Autosomalt ikthyosesyndrom med dødelig sykdomsforløp (autosomal ichthyosis syndrome with fatal disease course) (evidensnivå L5). Opprinnelig indikasjon: Gaucher Dis…"
 ---
 
@@ -86,6 +86,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
+<!-- review:begin no-lsmpc-20261225-miglustat-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Miglustat Dipharma (EMA-produktnummer EMEA/H/C/004904), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Miglustat Dipharma er indisert til oral behandling av voksne pasienter med lett til moderat Gauchers sykdom type 1.
+> Miglustat Dipharma skal kun brukes til behandling av pasienter som anses som uegnet for enzymerstatningsbehandling (se pkt. 4.4 og 5.1).
+
+Kilde: [Miglustat Dipharma — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/miglustat-dipharma-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/004904; preparatomtale oppdatert 04/09/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-miglustat-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Legemiddelinteraksjoner:** Det er registrert én interaksjon med moderat alvorlighetsgrad, med **imiglukerase**.
@@ -111,11 +124,12 @@ Prediksjonen har en høy modellscore (0,9983), men hverken kliniske studier elle
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-20 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Yargesa (miglustat) prescribing information, Edenbridge Pharmaceuticals LLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2b371dfe-e2b0-47fe-b677-a7bde7149f87) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Miglustat Dipharma lagt inn som sitat | Avsnitt med kilder lagt til | [Miglustat Dipharma — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/miglustat-dipharma-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

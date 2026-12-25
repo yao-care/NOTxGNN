@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 320
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Pemigatinib: predikert ny indikasjon Multippel endokrin neoplasi (evidensnivå L5). Opprinnelig indikasjon: Kolangiokarsinom"
 monitor_inn: "PEMIGATINIB"
 predicted_indications: ["multiple endocrine neoplasia", "amenorrhea (disease)", "HER2 positive breast carcinoma", "cytomegalovirus infection", "infectious bovine rhinotracheitis", "malignant catarrh", "amyotrophic lateral sclerosis", "amyotrohpic lateral sclerosis type 22", "axial spondylometaphyseal dysplasia"]
@@ -97,6 +97,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-pemigatinib-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Pemazyre (EMA-produktnummer EMEA/H/C/005266), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Pemazyre som monoterapi er indisert til behandling av voksne med lokalt avansert eller metastatisk kolangiokarsinom med fibroblastvekstfaktor-reseptor 2 (FGFR2)-fusjon eller rearrangering, med progresjon etter minst én tidligere linje med systemisk behandling.
+
+Kilde: [Pemazyre — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/pemazyre-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/005266; preparatomtale oppdatert 26/11/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-pemigatinib-1 -->
+
 ## Cytotoksisitet
 
 | Punkt | Innhold |
@@ -160,6 +172,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-06 | Fjernet: «og den eneste norske tillatelsen er avregistrert» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-12-01 | «markedsført, N av N gyldig» → fjernet (tabellen står rett over) | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Pemazyre lagt inn som sitat | Avsnitt med kilder lagt til | [Pemazyre — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/pemazyre-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

@@ -6,7 +6,7 @@ nav_order: 261
 evidence_level: L5
 indication_count: 4
 drugbank_id: DB01043
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "MEMANTINE"
 predicted_indications: ["pulmonary hypertension", "migraine disorder", "kyphoscoliotic heart disease", "migraine with brainstem aura"]
 description: "Memantine: predikert ny indikasjon Pulmonal hypertensjon (pulmonary hypertension) (evidensnivå L5). Opprinnelig indikasjon: Alzheimer Disease"
@@ -95,6 +95,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- review:end no-lic-20261201s-memantine-1 -->
 
+<!-- review:begin no-lsmpc-20261225-memantine-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Axura (EMA-produktnummer EMEA/H/C/000378), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Behandling av pasienter med moderat til alvorlig grad av Alzheimers sykdom.
+
+Kilde: [Axura — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/axura-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000378; preparatomtale oppdatert 20/06/2025; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-memantine-1 -->
+
 ## Sikkerhetsvurderinger
 
 Sikkerhetsinformasjon om advarsler og kontraindikasjoner finnes i preparatomtalen.
@@ -136,6 +148,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: memantine hydrochloride prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0e6977ef-6a0a-4bd9-b500-6ceb15abbd5e) |
 | 2026-12-01 | «markedsført, N av N gyldig» → fjernet (tabellen står rett over) | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Axura lagt inn som sitat | Avsnitt med kilder lagt til | [Axura — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/axura-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

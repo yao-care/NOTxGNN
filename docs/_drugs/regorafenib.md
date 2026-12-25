@@ -5,7 +5,7 @@ parent: Høy evidens (L1-L2)
 nav_order: 352
 evidence_level: L2
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "REGORAFENIB"
 predicted_indications: ["liposarcoma", "ovarian myxoid liposarcoma", "clear cell renal carcinoma", "renal cell carcinoma associated with neuroblastoma", "renal cell carcinoma associated with Xp11.2 translocations/TFE3 gene fusions", "unclassified renal cell carcinoma", "childhood kidney cell carcinoma", "vulva sarcoma"]
 description: "Regorafenib: predikert ny indikasjon Liposarkom (liposarcoma) (evidensnivå L2). Opprinnelig indikasjon: Colorectal Neoplasms"
@@ -90,6 +90,21 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
+<!-- review:begin no-lsmpc-20261225-regorafenib-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Stivarga (EMA-produktnummer EMEA/H/C/002573), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Stivarga er indisert som monoterapi til behandling av voksne pasienter med:
+> - metastaserende kolorektalkreft (CRC) som tidligere er behandlet med eller som ikke er vurdert for tilgjengelige behandlinger. Dette omfatter fluorpyrimidinbasert kjemoterapi, en anti-VEGF- behandling og en anti-EGFR-behandling (se pkt. 5.1).
+> - ikke-operable eller metastaserende gastrointestinale stromale tumorer (GIST) som har progrediert på, eller er intolerante overfor, tidligere behandling med imatinib og sunitinib.
+> - hepatocellulært karsinom (HCC) som tidligere har blitt behandlet med sorafenib.
+
+Kilde: [Stivarga — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/stivarga-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/002573; preparatomtale oppdatert 24/03/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-regorafenib-1 -->
+
 ## Cytotoksisitet
 
 | Punkt | Innhold |
@@ -126,11 +141,12 @@ Evidensnivået er L2: to randomiserte placebokontrollerte fase 2-studier (SARC02
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-20 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Stivarga (regorafenib) prescribing information, Bayer HealthCare Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=824f19c9-0546-4a8a-8d8f-c4055c04f7c7) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Stivarga lagt inn som sitat | Avsnitt med kilder lagt til | [Stivarga — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/stivarga-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

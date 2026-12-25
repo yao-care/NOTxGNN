@@ -5,7 +5,7 @@ parent: Moderat evidens (L3-L4)
 nav_order: 271
 evidence_level: L3
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Micafungin: predikert ny indikasjon Urinveisinfeksjon (evidensnivå L3). Opprinnelig indikasjon: Candidiasis"
 monitor_inn: "MICAFUNGIN"
 predicted_indications: ["urinary tract infection (disease)"]
@@ -105,6 +105,22 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-micafungin-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Mycamine (EMA-produktnummer EMEA/H/C/000734), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Mycamine er indisert for:
+> Voksne, ungdom ≥ 16 år og hos eldre:
+> - Behandling av invasiv candidiasis.
+> - Behandling av øsofageal candidiasis hos pasienter hvor intravenøs behandling er passende.
+> - Profylakse mot Candida-infeksjon hos pasienter som gjennomgår allogeneisk hematopoetisk stamcelletransplantasjon, eller pasienter som forventes å få nøytropeni (absolutt nøytrofiltall &lt; 500 celler/µl) i 10 dager eller mer.
+
+Kilde: [Mycamine — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/mycamine-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000734; preparatomtale oppdatert 13/10/2025; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-micafungin-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Kontraindikasjoner fra kunnskapsgrafen (ikke fra preparatomtale):** nyresykdom og pyoureter (pus i urinlederen). Dette er relevant siden den predikerte indikasjonen gjelder urinveiene.
@@ -151,6 +167,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-10-31 | Fjernet: «Lav urinutskillelse av aktivt legemiddel er et reelt farmakologisk forbehold, og preparatet er kun avregistrert i Norge» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-06 | Fjernet: «siden den eneste godkjenningen er avregistrert» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Micafungin (micafungin sodium) prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=33e579c1-b315-44cb-a690-e2dd2cdf44ee) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Mycamine lagt inn som sitat | Avsnitt med kilder lagt til | [Mycamine — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/mycamine-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 96
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Chenodeoxycholic Acid: predikert ny indikasjon Homozygot familiær hyperkolesterolemi (evidensnivå L5). Opprinnelig indikasjon: Cerebrotendinøs xantomatose"
 monitor_inn: "CHENODEOXYCHOLIC ACID"
 predicted_indications: ["homozygous familial hypercholesterolemia", "brain small vessel disease 1 with or without ocular anomalies", "autosomal dominant familial hematuria-retinal arteriolar tortuosity-contractures syndrome", "obsolete familial combined hyperlipidemia", "obsolete hyperuricemia (disease)"]
@@ -83,6 +83,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
+<!-- review:begin no-lsmpc-20261225-chenodeoxycholic_acid-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Chenodeoxycholic acid Leadiant (previously Chenodeoxycholic acid sigma-tau) (EMA-produktnummer EMEA/H/C/004061), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Kenodeoksykolsyre er indisert til behandling av medfødte feil i den primære gallesyresyntesen på grunn av mangel på sterol-27-hydroksylase (i form av cerebrotendinøs xantomatose, CTX) hos spedbarn, barn og ungdom i alderen 1 måned til 18 år samt voksne.
+
+Kilde: [Chenodeoxycholic acid Leadiant (previously Chenodeoxycholic acid sigma-tau) — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/chenodeoxycholic-acid-leadiant-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/004061; preparatomtale oppdatert 24/08/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-chenodeoxycholic_acid-1 -->
+
 ## Sikkerhetsvurderinger
 
 Pakningsvedlegg med advarsler og kontraindikasjoner er ikke tilgjengelig i de sammenstilte dataene. Se pakningsvedlegget for fullstendig sikkerhetsinformasjon.
@@ -127,6 +139,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-12-01 | «markedsført i Norge, N gyldige av N» → fjernet | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Chenodeoxycholic acid Leadiant (previously Chenodeoxycholic acid sigma-tau) lagt inn som sitat | Avsnitt med kilder lagt til | [Chenodeoxycholic acid Leadiant (previously Chenodeoxycholic acid sigma-tau) — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/chenodeoxycholic-acid-leadiant-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

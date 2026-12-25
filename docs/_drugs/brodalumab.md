@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 67
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Brodalumab: predikert ny indikasjon Strongyloidiasis (evidensnivå L5). Opprinnelig indikasjon: Psoriasis"
 monitor_inn: "BRODALUMAB"
 predicted_indications: ["strongyloidiasis", "eye disease", "vitamin deficiency disorder", "von Hippel anomaly", "optic perineuritis", "chronic relapsing inflammatory optic neuropathy", "isolated optic neuritis", "recurrent idiopathic neuroretinitis", "nodular episcleritis", "episcleritis periodica fugax"]
@@ -100,6 +100,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-brodalumab-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Kyntheum (EMA-produktnummer EMEA/H/C/003959), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Kyntheum er indisert til behandling av moderat til alvorlig plakkpsoriasis hos voksne pasienter som er aktuelle for systemisk behandling.
+
+Kilde: [Kyntheum — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/kyntheum-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/003959; preparatomtale oppdatert 27/08/2025; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-brodalumab-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Kontraindikasjoner fra kunnskapsgraf (ikke preparatomtale):** Crohns sykdom, inflammatorisk tarmsykdom og Crohns kolitt. Dette er kontraindikasjonskanter i TxGNN-kunnskapsgrafen og må verifiseres mot preparatomtalen.
@@ -144,6 +156,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-06 | Fjernet: «I tillegg er preparatet avregistrert i Norge» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Siliq (brodalumab) prescribing information, Bausch Health US LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1a550c33-456a-4833-814e-8591aea7c688) |
 | 2026-12-01 | «markedsført, N av N gyldig» → fjernet (tabellen står rett over) | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Kyntheum lagt inn som sitat | Avsnitt med kilder lagt til | [Kyntheum — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/kyntheum-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "CERTOLIZUMAB PEGOL"
 predicted_indications: ["hypermobility of coccyx", "Kummell disease", "vertebral disease"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Certolizumab Pegol: predikert ny indikasjon Hypermobilitet av coccyx (hypermobility of coccyx) (evidensnivå L5). Opprinnelig indikasjon: Arthritis, Rheumatoid"
 ---
 
@@ -78,6 +78,21 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
+<!-- review:begin no-lsmpc-20261225-certolizumab_pegol-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Cimzia (EMA-produktnummer EMEA/H/C/001037), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Revmatoid artritt
+> Cimzia er, i kombinasjon med metotreksat (MTX), indisert til:
+> • behandling av moderat til alvorlig, aktiv revmatoid artritt (RA) hos voksne pasienter som ikke har hatt tilstrekkelig respons på sykdomsmodifiserende antirevmatiske legemidler (DMARDs), inkludert metotreksat. Cimzia kan gis som monoterapi ved intoleranse for metotreksat eller når fortsatt behandling med metotreksat ikke er egnet.
+> • behandling av alvorlig, aktiv og progredierende RA hos voksne som ikke tidligere er behandlet med metotreksat eller andre DMARDs.
+
+Kilde: [Cimzia — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/cimzia-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/001037; preparatomtale oppdatert 19/05/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-certolizumab_pegol-1 -->
+
 ## Sikkerhetsvurderinger
 
 **Legemiddelinteraksjoner** (100 interaksjoner registrert; et utvalg av de viktigste):
@@ -104,11 +119,12 @@ Prediksjonen er kun modellbasert uten kliniske studier eller litteratur, og det 
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Cimzia (certolizumab pegol) prescribing information, UCB, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b4c2c9dc-a0bb-4d64-a667-a67ebe88392d) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Cimzia lagt inn som sitat | Avsnitt med kilder lagt til | [Cimzia — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/cimzia-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

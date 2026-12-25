@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 250
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Lonoctocog Alfa: predikert ny indikasjon Pseudo-von Willebrand sykdom (evidensnivå L5). Opprinnelig indikasjon: Hemofili A"
 monitor_inn: "LONOCTOCOG ALFA"
 predicted_indications: ["pseudo-von Willebrand disease", "primary release disorder of platelets", "Glanzmann thrombasthenia", "Scott syndrome"]
@@ -115,6 +115,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-lonoctocog_alfa-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Afstyla (EMA-produktnummer EMEA/H/C/004075), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Behandling og profylakse av blødning hos pasienter med hemofili A (medfødt faktor VIII-mangel).
+> AFSTYLA kan brukes hos alle aldersgrupper.
+
+Kilde: [Afstyla — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/afstyla-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/004075; preparatomtale oppdatert 16/10/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-lonoctocog_alfa-1 -->
+
 ## Sikkerhetsvurderinger
 
 Se pakningsvedlegget for sikkerhetsinformasjon. Data om advarsler og kontraindikasjoner er ikke innhentet for denne rapporten, og det er ikke funnet registrerte legemiddelinteraksjoner i de samlede dataene.
@@ -153,6 +166,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-12-01 | Rettet: «Merk: Den eneste registrerte godkjenningen (EMEA/H/C/004075) er en sentral europeisk markedsføringstillatelse, og den er kansellert.» → «Merk: Den eneste registrerte godkjenningen (EMEA/H/C/004075) er en sentral europeisk markedsføringstillatelse.» | Rettet (revidert 2026-12-01; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-24 | Fjernet: «Status: kansellert.» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-24 | Fjernet: «I tillegg er den eneste godkjenningen kansellert.» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Afstyla lagt inn som sitat | Avsnitt med kilder lagt til | [Afstyla — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/afstyla-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

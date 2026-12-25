@@ -6,7 +6,7 @@ nav_order: 308
 evidence_level: L4
 indication_count: 4
 drugbank_id: DB00377
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Palonosetron: predikert ny indikasjon Migrene (migraine disorder) (evidensnivå L4). Opprinnelig indikasjon: Oppkast"
 monitor_inn: "PALONOSETRON"
 predicted_indications: ["migraine disorder", "migraine with brainstem aura", "atrophoderma vermiculata", "ulerythema ophryogenesis"]
@@ -112,6 +112,20 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-palonosetron-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Aloxi (EMA-produktnummer EMEA/H/C/000563), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Aloxi er indisert til voksne ved:
+> • forebygging av akutt kvalme og oppkast forbundet med høy emetogen kjemoterapi mot kreft
+> • forebygging av kvalme og oppkast forbundet med moderat emetogen kjemoterapi mot kreft
+
+Kilde: [Aloxi — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/aloxi-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000563; preparatomtale oppdatert 24/02/2023; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-palonosetron-1 -->
+
 ## Sikkerhetsvurderinger
 
 **Legemiddelinteraksjoner**: Interaksjonssøket ga 100 treff. Blant de som er vist, er flere klassifisert som **alvorlige (Major)**:
@@ -159,6 +173,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Posfrea (palonosetron) prescribing information, Avyxa Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=13a201ba-c86d-48c5-a0e1-a3e0b4e6a2a7) |
 | 2026-11-24 | Fjernet: «Alle tre registrerte godkjenninger er kansellert.» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-24 | Rettet: «Det finnes ingen kliniske studier, og alle norske/europeiske godkjenninger er kansellert.» → «Det finnes ingen kliniske studier.» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Aloxi lagt inn som sitat | Avsnitt med kilder lagt til | [Aloxi — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/aloxi-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

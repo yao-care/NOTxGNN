@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 69
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Budesonide: predikert ny indikasjon Atopisk eksem (evidensnivå L5). Opprinnelig indikasjon: Spiserørssykdom (Esophageal Diseases)"
 monitor_inn: "BUDESONIDE"
 predicted_indications: ["atopic eczema", "bronchitis", "dermatitis, atopic", "polyp of vocal cord", "polyp of middle ear", "epulis", "fibroepithelial polyp", "uterine polyp", "polyp of frontal sinus", "polyp of external auditory canal"]
@@ -122,6 +122,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-budesonide-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Jorveza (EMA-produktnummer EMEA/H/C/004655), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Jorveza er indisert til behandling av eosinofil øsofagitt (EoE) hos voksne (eldre enn 18 år).
+
+Kilde: [Jorveza — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/jorveza-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/004655; preparatomtale oppdatert 24/09/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-budesonide-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Kontraindikasjoner fra kunnskapsgraf (ikke fra preparatomtale):** Kunnskapsgrafen (PrimeKG) knytter budesonid til blant annet hypertensjon, epilepsi, leversykdom, galleblæresykdom, hyperglykemi, kongestiv hjertesvikt, herpes simplex-keratitt, meslinger og ulike former for hypofysesvikt (inkl. hypopituitarisme, Kallmanns syndrom og Sheehans syndrom).
@@ -169,6 +181,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-06 | Fjernet: «og alle norske godkjenninger er opphevet» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Budesonide Inhalation Suspension (budesonide) prescribing information, Cipla USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c52c5382-1400-44b9-95be-a30e1cf706da) |
 | 2026-12-01 | «alle seks gyldige» → henvisning til hurtigoversikt og tabell | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Jorveza lagt inn som sitat | Avsnitt med kilder lagt til | [Jorveza — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/jorveza-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

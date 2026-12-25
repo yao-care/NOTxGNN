@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "CETUXIMAB"
 predicted_indications: ["bronchial adenomas/carcinoids childhood", "non-seminomatous lesion", "ductal or ductular proliferation", "chondroid hamartoma", "tumor of testis and paratestis", "odontogenic cyst", "thyroglossal duct cyst", "cystic neoplasm", "epiglottis neoplasm", "pre-malignant neoplasm"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Cetuximab: predikert ny indikasjon Bronkiale adenomer/karsinoider hos barn (bronchial adenomas/carcinoids childhood) (evidensnivå L5). Opprinnelig indikasjon: Head and Neck Neoplasms"
 ---
 
@@ -100,6 +100,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-cetuximab-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Erbitux (EMA-produktnummer EMEA/H/C/000558), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Erbitux er indisert til behandling av pasienter med RAS-villtype metastaserende kolorektalkreft som uttrykker epidermal vekstfaktorreseptor (EGFR)
+> • i kombinasjon med irinotekanbasert kjemoterapi,
+
+Kilde: [Erbitux — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/erbitux-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000558; preparatomtale oppdatert 15/07/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-cetuximab-1 -->
+
 ## Cytotoksisitet
 
 | Punkt | Innhold |
@@ -145,6 +158,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Erbitux (cetuximab) prescribing information, ImClone LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8bc6397e-4bd8-4d37-a007-a327e4da34d9) |
 | 2026-12-01 | «markedsført, … gyldige» → henvisning til hurtigoversikt og tabell | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Erbitux lagt inn som sitat | Avsnitt med kilder lagt til | [Erbitux — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/erbitux-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

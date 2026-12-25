@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 52
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Baricitinib: predikert ny indikasjon Kolobomatøs mikroftalmi-rhizomelisk dysplasi-syndrom (evidensnivå L5). Opprinnelig indikasjon: Revmatoid artritt"
 monitor_inn: "BARICITINIB"
 predicted_indications: ["colobomatous microphthalmia-rhizomelic dysplasia syndrome", "brachydactyly-syndactyly syndrome"]
@@ -99,6 +99,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-baricitinib-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Olumiant (EMA-produktnummer EMEA/H/C/004085), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Revmatoid artritt
+> Baricitinib er indisert til behandling av moderat til alvorlig aktiv revmatoid artritt hos voksne pasienter som har respondert utilstrekkelig på eller som er intolerante overfor ett eller flere sykdomsmodifiserende antirevmatiske legemidler (DMARDs). Baricitinib kan brukes som monoterapi eller i kombinasjon med metotreksat (se pkt. 4.4, 4.5 og 5.1 for tilgjengelige data for ulike kombinasjoner).
+
+Kilde: [Olumiant — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/olumiant-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/004085; preparatomtale oppdatert 13/10/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-baricitinib-1 -->
+
 ## Sikkerhetsvurderinger
 
 **Legemiddelinteraksjoner**: Det er funnet 100 registrerte interaksjoner (20 vist i de innsamlede dataene). Viktigste funn:
@@ -142,6 +155,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Olumiant (baricitinib) prescribing information, Eli Lilly and Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=866e9f35-9035-4581-a4b1-75a621ab55cf) |
 | 2026-11-24 | Rettet: «Den norske godkjenningen er i tillegg kansellert, og sikkerhetsdata fra preparatomtalen mangler.» → «I tillegg mangler sikkerhetsdata fra preparatomtalen.» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-12-01 | «… gyldig …, markedsført» → fjernet (tabellen står rett over) | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Olumiant lagt inn som sitat | Avsnitt med kilder lagt til | [Olumiant — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/olumiant-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 351
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Regadenoson: predikert ny indikasjon Anafylaksi (evidensnivå L5). Opprinnelig indikasjon: Myokardperfusjonsavbildning"
 monitor_inn: "REGADENOSON"
 predicted_indications: ["anaphylaxis", "food-dependent exercise-induced anaphylaxis", "esotropia", "pseudoallergy"]
@@ -107,6 +107,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-regadenoson-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Rapiscan (EMA-produktnummer EMEA/H/C/001176), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Dette legemidlet er kun til bruk ved diagnostiske formål.
+> Rapiscan er en selektiv koronar vasodilator for bruk hos voksne som et farmakologisk stressmiddel ved
+
+Kilde: [Rapiscan — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/rapiscan-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/001176; preparatomtale oppdatert 17/12/2025; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-regadenoson-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Kontraindikasjoner fra kunnskapsgrafen (ikke fra preparatomtale):** Kunnskapsgrafen (PrimeKG) knytter legemidlet til blant annet hypertensjon, epilepsi, kronisk obstruktiv lungesykdom, astma, aortastenose, hypotensjon, atrioventrikulært blokk, sick sinus-syndrom, transitorisk iskemisk anfall, vertebrobasilær insuffisiens, perikarditt, mitralstenose, koronarsykdom, perikardeffusjon, karotisstenose og karotistrombose. Disse bør verifiseres mot preparatomtalen.
@@ -154,6 +167,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Lexiscan (regadenoson) prescribing information, Astellas Pharma US, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=057289f4-2e18-4c1e-bed4-6c1858e2ef16) |
 | 2026-12-01 | «markedsført, N av N gyldig» → fjernet (tabellen står rett over) | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | «markedsført i Norge, N gyldige av N» → fjernet | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Rapiscan lagt inn som sitat | Avsnitt med kilder lagt til | [Rapiscan — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/rapiscan-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

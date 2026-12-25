@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 304
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "PACLITAXEL"
 predicted_indications: ["parameningeal embryonal rhabdomyosarcoma", "botryoid-type embryonal rhabdomyosarcoma of the vagina"]
 description: "Paclitaxel: predikert ny indikasjon Parameningeal embryonal rhabdomyosarcoma (evidensnivå L5). Opprinnelig indikasjon: Breast Neoplasms"
@@ -129,6 +129,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-paclitaxel-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Abraxane (EMA-produktnummer EMEA/H/C/000778), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Abraxane er indisert som monoterapi til voksne pasienter med metasterende brystkreft hvor førstelinjebehandling ved metasterende brystkreft har mislykkes og hvor standardbehandling med antracyklin ikke er indisert (se pkt. 4.4).
+
+Kilde: [Abraxane — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/abraxane-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000778; preparatomtale oppdatert 21/01/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-paclitaxel-1 -->
+
 ## Cytotoksisitet
 
 | Punkt | Innhold |
@@ -192,6 +204,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-24 | Fjernet: «&#124; Antall tillatelser &#124; 4 (alle kansellert) &#124;» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-24 | Rettet: «Siden alle fire tillatelser i Norge er kansellert og sikkerhetsdata fra preparatomtalen mangler, må bruken ledsages av sikkerhetstiltak.» → «Siden sikkerhetsdata fra preparatomtalen mangler, må bruken ledsages av sikkerhetstiltak.» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-24 | Fjernet: «Avklare hvorfor norske tillatelser er kansellert, og om et alternativt preparat er tilgjengelig» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Abraxane lagt inn som sitat | Avsnitt med kilder lagt til | [Abraxane — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/abraxane-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

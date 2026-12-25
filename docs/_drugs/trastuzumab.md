@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 431
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 monitor_inn: "TRASTUZUMAB"
 predicted_indications: ["malignant cutaneous granular cell skin tumor", "ectomesenchymoma", "human herpesvirus 8-related tumor", "middle ear neuroendocrine tumor", "kidney pelvis sarcomatoid transitional cell carcinoma", "prostatic urethra urothelial carcinoma"]
 description: "Trastuzumab: predikert ny indikasjon Malignant cutaneous granular cell skin tumor (evidensnivå L5). Opprinnelig indikasjon: Stomach Neoplasms"
@@ -137,6 +137,23 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-trastuzumab-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Dazublys (EMA-produktnummer EMEA/H/C/006219), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Brystkreft
+> Metastatisk brystkreft
+> Dazublys er indisert til behandling av voksne pasienter med HER2-positiv metastatisk brystkreft (MBC):
+> - som monoterapi i behandling av pasienter som har fått minst to kjemoterapiregimer mot metastasert sykdom. Tidligere kjemoterapi må ha omfattet minst et antracyklinderivat og et taksan, med mindre slik behandling er uegnet. Hormonreseptorpositive pasienter må også ha vist negativ respons på hormonterapi, med mindre slik behandling er uegnet.
+> - i kombinasjon med paklitaksel til behandling av pasienter som ikke har fått kjemoterapi mot metastatisk sykdom og når antracyklinbehandling er uegnet.
+> - i kombinasjon med docetaksel til behandling av pasienter som ikke har fått kjemoterapi mot
+
+Kilde: [Dazublys — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/dazublys-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/006219; preparatomtale oppdatert 29/06/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-trastuzumab-1 -->
+
 ## Cytotoksisitet
 
 | Punkt | Innhold |
@@ -188,6 +205,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-06 | Fjernet: «Alle tillatelser i datagrunnlaget er registrert som avregistrert (11 totalt)» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Ogivri (trastuzumab-dkst) prescribing information, Biocon Biologics Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b6465b44-a6dd-f99c-d009-6851cf05169c) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Dazublys lagt inn som sitat | Avsnitt med kilder lagt til | [Dazublys — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/dazublys-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

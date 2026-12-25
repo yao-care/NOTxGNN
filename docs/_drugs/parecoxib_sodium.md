@@ -8,7 +8,7 @@ indication_count: 3
 drugbank_id: DB08439
 monitor_inn: "Parecoxib"
 predicted_indications: ["migraine disorder", "migraine with brainstem aura", "pulmonary hypertension"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Parecoxib Sodium: predikert ny indikasjon migrene (migraine disorder) (evidensnivå L3). Opprinnelig indikasjon: Pain, Postoperative"
 ---
 
@@ -83,6 +83,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
+<!-- review:begin no-lsmpc-20261225-parecoxib_sodium-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Dynastat (EMA-produktnummer EMEA/H/C/000381), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Til korttidsbehandling av postoperativ smerte hos voksne.
+> Beslutningen om å forskrive en selektiv cyklooksygenase-2 (COX-2)-hemmer skal bygge på en vurdering av den enkelte pasients samlede risiko (se pkt. 4.3 og 4.4).
+
+Kilde: [Dynastat — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/dynastat-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000381; preparatomtale oppdatert 05/03/2025; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-parecoxib_sodium-1 -->
+
 ## Sikkerhetsvurderinger
 
 Se pakningsvedlegget for sikkerhetsinformasjon. Det er ikke funnet registrerte legemiddelinteraksjoner i de innsamlede dataene.
@@ -105,11 +118,12 @@ Det finnes bare én liten pilotstudie med uavklart design, og ingen registrerte 
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-12-21 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra databasen ChEMBL | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [ChEMBL CHEMBL1206690 (parecoxib): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1206690) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Dynastat lagt inn som sitat | Avsnitt med kilder lagt til | [Dynastat — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/dynastat-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

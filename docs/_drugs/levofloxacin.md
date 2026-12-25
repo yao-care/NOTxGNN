@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 244
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "LEVOFLOXACIN"
 predicted_indications: ["punctate epithelial keratoconjunctivitis", "hyperamylasemia", "polyclonal hyperviscosity syndrome", "congenital analbuminemia", "blood group incompatibility", "premalignant hematological system disease", "monoclonal gammopathy", "hematological disease associated with an acquired peripheral neuropathy", "congenital hematological disorder"]
 description: "Levofloxacin: predikert ny indikasjon Punktformet epitelial keratokonjunktivitt (punctate epithelial keratoconjunctivitis) (evidensnivå L5). Opprinnelig indikasjon: Cystic Fibrosis"
@@ -92,6 +92,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-levofloxacin-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Quinsair (EMA-produktnummer EMEA/H/C/002789), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Quinsair er indisert for behandling av kroniske lungeinfeksjoner på grunn av Pseudomonas aeruginosa hos voksne pasienter med cystisk fibrose (CF, se pkt. 5.1).
+
+Kilde: [Quinsair — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/quinsair-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/002789; preparatomtale oppdatert 09/04/2025; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-levofloxacin-1 -->
+
 ## Sikkerhetsvurderinger
 
 Data om advarsler og kontraindikasjoner fra preparatomtalen er ikke tilgjengelige. Se preparatomtalen for fullstendig sikkerhetsinformasjon.
@@ -122,11 +134,12 @@ Det finnes ingen kliniske studier og ingen publikasjon som undersøker levofloks
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: levofloxacin prescribing information, PD-Rx Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=814450ae-439e-4a5d-8c60-9b21b6f14be5) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Quinsair lagt inn som sitat | Avsnitt med kilder lagt til | [Quinsair — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/quinsair-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

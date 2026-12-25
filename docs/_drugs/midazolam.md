@@ -5,7 +5,7 @@ parent: Moderat evidens (L3-L4)
 nav_order: 272
 evidence_level: L3
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Midazolam: predikert ny indikasjon Insomni (evidensnivå L3). Opprinnelig indikasjon: Epilepsi"
 monitor_inn: "MIDAZOLAM"
 predicted_indications: ["insomnia (disease)"]
@@ -105,6 +105,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-midazolam-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Buccolam (EMA-produktnummer EMEA/H/C/002267), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Behandling av langvarige, akutte, konvulsive anfall hos spedbarn fra 3 måneder til voksne.
+> BUCCOLAM må bare brukes av foreldre/omsorgspersoner der pasienten er diagnostisert med epilepsi.
+
+Kilde: [Buccolam — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/buccolam-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/002267; preparatomtale oppdatert 13/11/2024; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-midazolam-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Sykdommer med kontraindikasjon i kunnskapsgrafen (TxGNN/PrimeKG, ikke preparattekst):** kronisk obstruktiv lungesykdom (KOLS), levercirrhose, trangvinklet glaukom, kronisk nyresykdom/nyresvikt, inkludert terminal nyresvikt.
@@ -135,11 +148,12 @@ Mekanismen er plausibel og eldre studier fra 1980–1990-tallet viser hypnotisk 
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Midazolam In Sodium Chloride (midazolam) prescribing information, WG Critical Care, LLC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f051776f-94c5-4e34-80ed-f45b9c36881e) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Buccolam lagt inn som sitat | Avsnitt med kilder lagt til | [Buccolam — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/buccolam-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

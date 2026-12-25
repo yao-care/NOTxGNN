@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 257
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Mannitol: predikert ny indikasjon Nefrogent syndrom med uhensiktsmessig antidiurese (evidensnivå L5). Opprinnelig indikasjon: Cystisk fibrose"
 monitor_inn: "MANNITOL"
 predicted_indications: ["nephrogenic syndrome of inappropriate antidiuresis", "acute pulmonary heart disease", "exercise-induced malignant hyperthermia", "familial periodic paralysis", "hypokalemic periodic paralysis", "congenital multicore myopathy with external ophthalmoplegia", "moderate multiminicore disease with hand involvement", "nephrogenic diabetes insipidus", "central core myopathy"]
@@ -105,6 +105,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-mannitol-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Bronchitol (EMA-produktnummer EMEA/H/C/001252), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Bronchitol er indisert for behandling av cystisk fibrose (CF) hos voksne over 18 år som en tilleggsbehandling til beste standardbehandling.
+
+Kilde: [Bronchitol — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/bronchitol-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/001252; preparatomtale oppdatert 17/02/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-mannitol-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Kontraindikasjoner (fra kunnskapsgrafen, ikke preparatomtale):** Kunnskapsgrafen (PrimeKG) knytter mannitol til blant annet leversvikt, leversykdom, hepatisk encefalopati/koma, anuri, nedsatt nyrefunksjon, lungeødem, intrakraniell blødning, trombocytopeni, nøytropeni, agranulocytose, anemi, porfyri, gallblæresykdom, søvnapné, angstlidelse, dysthymi og rusrelaterte lidelser.
@@ -147,6 +159,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Osmitrol (mannitol) prescribing information, Baxter Healthcare Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0d914965-7001-45cb-ba51-d7c5964b05bc) |
 | 2026-12-01 | «markedsført i Norge, N gyldige av N» → fjernet | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Bronchitol lagt inn som sitat | Avsnitt med kilder lagt til | [Bronchitol — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/bronchitol-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

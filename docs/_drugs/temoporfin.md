@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 405
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Temoporfin: predikert ny indikasjon Nasofaryngealt teratom (evidensnivå L5). Opprinnelig indikasjon: Hode- og halskreft"
 monitor_inn: "TEMOPORFIN"
 predicted_indications: ["nasopharyngeal teratoma", "odontogenic cyst", "pre-malignant neoplasm", "epiglottis neoplasm", "tumor of testis and paratestis", "cystic neoplasm", "benign neoplasm of floor of mouth", "benign neoplasm of tongue", "benign neoplasm of hypopharynx", "cervical neuroblastoma"]
@@ -123,6 +123,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-temoporfin-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Foscan (EMA-produktnummer EMEA/H/C/000318), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Foscan benyttes til palliativ behandling av pasienter med fremskredet plateepitelkreft i hode og hals der tidligere behandling har vært mislykket, og pasienten ikke er egnet for strålebehandling, kirurgi eller systemisk kjemoterapi.
+
+Kilde: [Foscan — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/foscan-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000318; preparatomtale oppdatert 12/02/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-temoporfin-1 -->
+
 ## Cytotoksisitet
 
 | Punkt | Innhold |
@@ -172,6 +184,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-06 | Fjernet: «I tillegg er den norske tillatelsen avregistrert, og s» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra databasen ChEMBL | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde (revidert 2026-11-20; tidligere versjon er lagret i posten) | [ChEMBL CHEMBL500576 (temoporfin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL500576) |
 | 2026-12-01 | «markedsført, N av N gyldig» → fjernet (tabellen står rett over) | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Foscan lagt inn som sitat | Avsnitt med kilder lagt til | [Foscan — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/foscan-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

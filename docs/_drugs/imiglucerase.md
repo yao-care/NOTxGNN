@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 210
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "IMIGLUCERASE"
 predicted_indications: ["Hurler syndrome", "Scheie syndrome", "benign neoplasm of adrenal gland", "autosomal ichthyosis syndrome with fatal disease course", "cholesteryl ester storage disease"]
 description: "Imiglucerase: predikert ny indikasjon Hurlers syndrom (Hurler syndrome) (evidensnivå L5). Opprinnelig indikasjon: Gaucher Disease"
@@ -92,6 +92,23 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-imiglucerase-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Cerezyme (EMA-produktnummer EMEA/H/C/000157), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Cerezyme (imiglukerase) er indisert til bruk som langsiktig enzym-erstatningsterapi hos pasienter med en bekreftet diagnose av ikke-nevronopatisk (Type 1) eller kronisk nevronopatisk (Type 3) Gaucher- sykdom som viser klinisk signifikante ikke-nevrologiske manifestasjoner av sykdommen.
+> Ikke-nevrologiske manifestasjoner av Gauchers sykdom omfatter én eller flere av følgende tilstander:
+> • anemi etter at andre årsaker, som jernmangel, er utelukket
+> • trombocytopeni
+> • skjelettsykdommer etter at andre sykdommer, som mangel på D-vitamin, er utelukket
+> • hepatomegali eller splenomegali
+
+Kilde: [Cerezyme — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/cerezyme-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000157; preparatomtale oppdatert 16/12/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-imiglucerase-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Legemiddelinteraksjoner**: Én interaksjon er registrert, med miglustat (moderat alvorlighetsgrad).
@@ -123,6 +140,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-12 | Tabell: Cerezyme (EMEA/H/C/000157) er godkjent, ikke tilbakekalt | Erstattet av den programgenererte lisenstabellen (tidligere: Rettet) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Cerezyme (imiglucerase) prescribing information, Genzyme Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=df60f030-866b-4374-a31f-8ae3f6b45c38) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Cerezyme lagt inn som sitat | Avsnitt med kilder lagt til | [Cerezyme — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/cerezyme-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

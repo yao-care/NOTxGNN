@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "LATANOPROST"
 predicted_indications: ["visceral calciphylaxis", "hypotrichosis simplex of the scalp", "arterial thoracic outlet syndrome", "venous thoracic outlet syndrome", "neurogenic thoracic outlet syndrome", "congenital hypotrichosis milia", "angiodysplasia of stomach", "blue toe syndrome", "lymphangiectasis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Latanoprost: predikert ny indikasjon Visceral kalsifylaksi (visceral calciphylaxis) (evidensnivå L5). Opprinnelig indikasjon: Glaucoma, Open-Angle"
 ---
 
@@ -79,6 +79,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
+<!-- review:begin no-lsmpc-20261225-latanoprost-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Catiolanze (EMA-produktnummer EMEA/H/C/005933), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Catiolanze er indisert for reduksjon av økt intraokulært trykk (IOP) hos voksne pasienter med åpenvinklet glaukom eller okulær hypertensjon .
+> Catiolanze er indisert for reduksjon av forhøyet IOP hos barn fra 4 år og ungdom med forhøyet IOP og pediatrisk glaukom.
+
+Kilde: [Catiolanze — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/catiolanze-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/005933; preparatomtale oppdatert 13/02/2024; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-latanoprost-1 -->
+
 ## Sikkerhetsvurderinger
 
 **Registrerte relasjoner (kontraindikasjoner) for sykdommer:** Følgende tilstander er registrert som kontraindikasjoner i de samlede dataene, men dette er ikke tekst fra preparatomtale: uveitt, irissykdom, sykdom i ciliærlegemet, panuveitt, makulært retinalt ødem, cystoid makulaødem, iritt og konjunktivitt (inkludert akutt smittsom konjunktivitt).
@@ -104,11 +117,12 @@ Prediksjonen har svært høy modellscore, men ingen kliniske studier, ingen litt
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Xelpros (latanoprost) prescribing information, Sun Pharmaceutical Industries, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=34ad5cf6-4df0-4104-bddd-4c7631133ded) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Catiolanze lagt inn som sitat | Avsnitt med kilder lagt til | [Catiolanze — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/catiolanze-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

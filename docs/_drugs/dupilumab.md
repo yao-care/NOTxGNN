@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "DUPILUMAB"
 predicted_indications: ["bronchitis", "acne keloid", "exanthem (disease)", "neonatal dermatomyositis", "acrodermatitis chronica atrophicans", "amyopathic dermatomyositis", "secondary interstitial lung disease specific to childhood associated with a connective tissue disease", "hydroa vacciniforme, familial", "severe nonproliferative diabetic retinopathy"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Dupilumab: predikert ny indikasjon Bronkitt (bronchitis) (evidensnivå L5). Opprinnelig indikasjon: Dermatitis, Atopic"
 ---
 
@@ -115,6 +115,20 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-dupilumab-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Dupixent (EMA-produktnummer EMEA/H/C/004390), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Atopisk dermatitt
+> Voksne og ungdom
+> Dupixent er indisert til behandling av moderat til alvorlig atopisk dermatitt hos voksne og ungdom fra 12 år og eldre som er aktuelle for systemisk behandling.
+
+Kilde: [Dupixent — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/dupixent-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/004390; preparatomtale oppdatert 18/08/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-dupilumab-1 -->
+
 ## Sikkerhetsvurderinger
 
 **Legemiddelinteraksjoner:** Det er registrert 53 mulige interaksjoner. Blant dem som er vist i datagrunnlaget:
@@ -150,6 +164,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Dupixent (dupilumab) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=595f437d-2729-40bb-9c62-c8ece1f82780) |
 | 2026-12-01 | «markedsført, … gyldige» → henvisning til hurtigoversikt og tabell | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Dupixent lagt inn som sitat | Avsnitt med kilder lagt til | [Dupixent — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/dupixent-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

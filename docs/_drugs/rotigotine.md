@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 369
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Rotigotine: predikert ny indikasjon Attention deficit-hyperactivity disorder (ADHD) (evidensnivå L5). Opprinnelig indikasjon: Rastløse bein-syndrom"
 monitor_inn: "ROTIGOTINE"
 predicted_indications: ["attention deficit-hyperactivity disorder", "schizophrenia", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "faciodigitogenital syndrome", "congenital disorder of glycosylation with defective fucosylation", "retinal dystrophy with or without extraocular anomalies", "myopia X-linked", "atypical glycine encephalopathy", "Charcot-Marie-Tooth disease, demyelinating, type 1G", "myopia 26, X-linked, female-limited"]
@@ -96,6 +96,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-rotigotine-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Neupro (EMA-produktnummer EMEA/H/C/000626), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Neupro er indisert for symptomatisk behandling av moderat til alvorlig idiopatisk ”restless legs”- syndrom (RLS) hos voksne.
+
+Kilde: [Neupro — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/neupro-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000626; preparatomtale oppdatert 07/04/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-rotigotine-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Kontraindikasjoner fra kunnskapsgraf (ikke preparatomtale):** Kunnskapsgrafen (PrimeKG) knytter rotigotin til følgende tilstander: hypertensiv lidelse, hypertensjon, multippel systematrofi, posturalt ortostatisk takykardisyndrom, ortostatisk hypotensjon og legemiddelindusert dyskinesi. Dette er modellbaserte koblinger og ikke offisiell merketekst.
@@ -145,6 +157,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Neupro (rotigotine) prescribing information, UCB, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=939e28c5-f3a9-42c0-9a2d-8d471d82a6e0) |
 | 2026-12-01 | «markedsført 1 av 1; data mangler» → data mangler | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Neupro lagt inn som sitat | Avsnitt med kilder lagt til | [Neupro — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/neupro-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

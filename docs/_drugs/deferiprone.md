@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 8
 monitor_inn: "DEFERIPRONE"
 predicted_indications: ["hepatic porphyria", "idiopathic copper-associated cirrhosis", "hepatoportal sclerosis", "early-onset familial noncirrhotic portal hypertension", "hepatopulmonary syndrome", "primitive portal vein thrombosis", "pyruvate kinase deficiency of red cells", "pyropoikilocytosis, hereditary"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Deferiprone: predikert ny indikasjon Leverporfyri (hepatic porphyria) (evidensnivå L5). Opprinnelig indikasjon: beta-Thalassemia"
 ---
 
@@ -84,6 +84,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
+<!-- review:begin no-lsmpc-20261225-deferiprone-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Deferiprone Lipomed (EMA-produktnummer EMEA/H/C/004710), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Deferiprone Lipomed monoterapi er indisert for behandling av jernoverskudd hos pasienter med thalassemia major når nåværende kelateringsbehandling er kontraindisert eller utilstrekkelig.
+> Deferiprone Lipomed i kombinasjon med en annen kelator (se pkt. 4.4) er indisert hos pasienter med thalassemia major når monoterapi med jernkelator er ineffektiv, eller når forebygging eller behandling av livstruende konsekvenser forbundet med jernoverskudd (hovedsakelig overbelastning av hjertet), berettiger rask eller intensiv korreksjon (se pkt. 4.2).
+
+Kilde: [Deferiprone Lipomed — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/deferiprone-lipomed-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/004710; preparatomtale oppdatert 14/07/2022; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-deferiprone-1 -->
+
 ## Sikkerhetsvurderinger
 
 **Legemiddelinteraksjoner** (100 interaksjoner registrert; alle viste er av moderat alvorlighetsgrad). Hovedgrupper:
@@ -113,11 +126,12 @@ Prediksjonen har høy modellscore, men ingen kliniske studier og ingen studier s
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Ferriprox (deferiprone) prescribing information, Chiesi USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=946718ff-df43-1baa-74d1-e5bcfbe8ad86) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Deferiprone Lipomed lagt inn som sitat | Avsnitt med kilder lagt til | [Deferiprone Lipomed — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/deferiprone-lipomed-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

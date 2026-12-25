@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "methionine"
 predicted_indications: ["acne (disease)", "severe nonproliferative diabetic retinopathy", "craniostenosis cataract", "mature cataract", "diabetes mellitus type 2 associated cataract", "nuclear senile cataract", "cortical cataract", "tetanic cataract", "immature cataract", "diabetic cataract"]
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Methionine: predikert ny indikasjon Akne (evidensnivå L5). Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)"
 ---
 
@@ -110,6 +110,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-methionine-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Maapliv (EMA-produktnummer EMEA/H/C/005557), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Maapliv er indisert til behandling av maple syrup urine disease (MSUD) som forekommer med en akutt episode med dekompensering hos pasienter fra fødselen som ikke kan få en oral og enteral forgrenet aminosyrefri (BCAA-fri) formulering.
+
+Kilde: [Maapliv — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/maapliv-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/005557; preparatomtale oppdatert 30/09/2025; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-methionine-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Kontraindikasjoner registrert i kunnskapsgrafen (ikke fra preparatomtale):** Følgende sykdommer er knyttet til metionin som kontraindikasjon i kunnskapsgrafen: hypertensjon, nyresykdom (inkl. kronisk nyresvikt og nyresvikt i sluttstadiet), nefrolitiasis, nefrokalsinose, hyperkalsemi, sarkoidose, diabetes mellitus, diabetisk ketoacidose, hjerte- og karsykdom, hyperlipidemi (inkl. familiær), digitalisforgiftning, ventrikkelflimmer, fenylketonuri og forstyrrelser i fenylalaninmetabolismen, samt flere andre. Dette er relasjoner fra en modell/kunnskapsgraf og må verifiseres mot godkjent preparatomtale.
@@ -148,6 +160,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-12-01 | Opprinnelig indikasjon: «Lønnesirupsykdom (Maple Syrup Urine Dise» → «Ikke registrert i de lokale dataene» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | description: «Lønnesirupsykdom (Maple Syrup Urine Dise» → «Ikke registrert i de lokale dataene» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | note: Metionin er en essensiell aminosyre som | Merknad lagt til | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Maapliv lagt inn som sitat | Avsnitt med kilder lagt til | [Maapliv — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/maapliv-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

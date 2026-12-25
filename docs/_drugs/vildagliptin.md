@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 452
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 monitor_inn: "VILDAGLIPTIN"
 predicted_indications: ["classic stiff person syndrome", "focal stiff limb syndrome", "thiamine-responsive dysfunction syndrome", "opsismodysplasia", "drug-induced localized lipodystrophy", "centrifugal lipodystrophy", "pressure-induced localized lipoatrophy", "idiopathic localized lipodystrophy", "pancreatic agenesis"]
 description: "Vildagliptin: predikert ny indikasjon Classic stiff person syndrome (evidensnivå L5). Opprinnelig indikasjon: Diabetes Mellitus, Type 2"
@@ -145,6 +145,20 @@ Totalt er det 7 tillatelser.
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-vildagliptin-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Galvus (EMA-produktnummer EMEA/H/C/000771), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Vildagliptin er indisert som et tillegg til diett og trening for å bedre glykemisk kontroll hos voksne med diabetes mellitus type 2:
+> • som monoterapi hos pasienter der metformin er upassende på grunn av kontraindikasjoner eller intoleranse.
+> • i kombinasjon med andre legemidler til behandling av diabetes, inkludert insulin, når disse ikke gir tilstrekkelig glykemisk kontroll (se pkt. 4.4, 4.5 og 5.1 for tilgjengelige data om forskjellige kombinasjoner).
+
+Kilde: [Galvus — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/galvus-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000771; preparatomtale oppdatert 19/02/2025; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-vildagliptin-1 -->
+
 ## Sikkerhetsvurderinger
 
 Se pakningsvedlegget for sikkerhetsinformasjon.
@@ -179,6 +193,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-06 | Fjernet: «Alle 7 registrerte tillatelser er sentrale EU-tillatelser (EMEA) som er trukket tilbake» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra databasen ChEMBL | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde (revidert 2026-11-20; tidligere versjon er lagret i posten) | [ChEMBL CHEMBL142703 (vildagliptin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL142703) |
 | 2026-11-24 | Fjernet: «De to siste er Icandra … og Vildagliptin / Metformin hydrochloride Accord …» | Rettet | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Galvus lagt inn som sitat | Avsnitt med kilder lagt til | [Galvus — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/galvus-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

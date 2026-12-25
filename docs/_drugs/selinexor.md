@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 378
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Selinexor: predikert ny indikasjon Legemiddelindusert osteoporose (drug-induced osteoporosis) (evidensnivå L5). Opprinnelig indikasjon: Multippelt myelom"
 monitor_inn: "SELINEXOR"
 predicted_indications: ["drug-induced osteoporosis"]
@@ -100,6 +100,20 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-selinexor-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Nexpovio (EMA-produktnummer EMEA/H/C/005127), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> NEXPOVIO er indisert:
+> • i kombinasjon med bortezomib og deksametason for behandling av voksne pasienter med multippelt myelom som har fått minst én tidligere behandling.
+> • i kombinasjon med deksametason for behandling av multippelt myelom hos voksne pasienter som har fått minst fire tidligere behandlinger, som har sykdom som er refraktær overfor minst to proteasomhemmere, to immunmodulerende midler og ett anti-CD38 monoklonalt antistoff, og som har vist sykdomsprogresjon ved den forrige behandlingen.
+
+Kilde: [Nexpovio — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/nexpovio-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/005127; preparatomtale oppdatert 05/08/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-selinexor-1 -->
+
 ## Cytotoksisitet
 
 | Punkt | Innhold |
@@ -168,6 +182,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Xpovio (selinexor) prescribing information, Karyopharm Therapeutics Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f6dd2682-75a6-4863-90a8-a3197f6f78a8) |
 | 2026-12-01 | «markedsført 1 av 1; sikkerhetsdata mangler» → sikkerhetsdata mangler | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | «gyldig, 1 av 1» → fjernet | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Nexpovio lagt inn som sitat | Avsnitt med kilder lagt til | [Nexpovio — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/nexpovio-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

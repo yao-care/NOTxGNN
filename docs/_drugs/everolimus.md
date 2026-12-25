@@ -5,7 +5,7 @@ parent: Høy evidens (L1-L2)
 nav_order: 168
 evidence_level: L2
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Everolimus: predikert ny indikasjon Liposarkom (rangert som nr. 1 av TxGNN) (evidensnivå L2). Opprinnelig indikasjon: Tuberøs sklerose (Votubia)"
 monitor_inn: "EVEROLIMUS"
 predicted_indications: ["liposarcoma", "ovarian myxoid liposarcoma", "dermatofibrosarcoma protuberans", "parameningeal embryonal rhabdomyosarcoma", "botryoid-type embryonal rhabdomyosarcoma of the vagina", "embryonal extrahepatic bile duct rhabdomyosarcoma", "rhabdomyosarcoma (disease)", "prostate embryonal rhabdomyosarcoma"]
@@ -125,6 +125,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-everolimus-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Afinitor (EMA-produktnummer EMEA/H/C/001038), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Avansert hormonreseptorpositiv brystkreft
+> Afinitor er indisert ved behandling av avansert hormonreseptorpositiv, HER2/neu-negativ brystkreft, i kombinasjon med eksemestan, hos postmenopausale kvinner uten symptomatisk visceral sykdom, etter tilbakefall eller progresjon med en ikke-steroid aromatasehemmer.
+
+Kilde: [Afinitor — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/afinitor-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/001038; preparatomtale oppdatert 01/12/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-everolimus-1 -->
+
 ## Cytotoksisitet
 
 | Punkt | Innhold |
@@ -188,6 +201,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-06 | Fjernet: «etter avregistreringene» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Zortress (everolimus) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e082a024-7850-400b-a5c2-2a140612562a) |
 | 2026-12-01 | «markedsført, 2 av 2 gyldige» → fjernet | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Afinitor lagt inn som sitat | Avsnitt med kilder lagt til | [Afinitor — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/afinitor-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

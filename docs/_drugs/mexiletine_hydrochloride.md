@@ -8,7 +8,7 @@ indication_count: 10
 drugbank_id: DB00379
 monitor_inn: "Mexiletine"
 predicted_indications: ["hypertrichosis (disease)", "nephrogenic syndrome of inappropriate antidiuresis", "Ambras type hypertrichosis universalis congenita", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "migraine disorder", "isolated genetic hair shaft abnormality", "pulmonary hypertension", "migraine with brainstem aura", "headache disorder"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Mexiletine Hydrochloride: predikert ny indikasjon Hypertrikose (hypertrichosis (disease)) (evidensnivå L5). Opprinnelig indikasjon: Myotonic Disorders"
 ---
 
@@ -79,6 +79,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
+<!-- review:begin no-lsmpc-20261225-mexiletine_hydrochloride-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Namuscla (EMA-produktnummer EMEA/H/C/004584), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Namuscla er indisert for symptomatisk behandling av myotoni hos barn i alderen 6 til 11 år som veier minst 20 kg, ungdom i alderen 12 til 17 år og voksne pasienter ≥ 18 år med non-dystrofiske myotone forstyrrelser.
+
+Kilde: [Namuscla — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/namuscla-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/004584; preparatomtale oppdatert 03/06/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-mexiletine_hydrochloride-1 -->
+
 ## Sikkerhetshensyn
 
 Ingen data om advarsler, kontraindikasjoner eller legemiddelinteraksjoner er tilgjengelige i de innsamlede dataene. Se preparatomtalen for sikkerhetsinformasjon.
@@ -100,11 +112,12 @@ Prediksjonen om hypertrikose bygger utelukkende på en modellscore, uten klinisk
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-12-21 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: mexiletine hydrochloride prescribing information, Ingenus Pharmaceuticals, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6dbf86f7-2b2d-40fb-868b-ee7d7a95556e) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Namuscla lagt inn som sitat | Avsnitt med kilder lagt til | [Namuscla — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/namuscla-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

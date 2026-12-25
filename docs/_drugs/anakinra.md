@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 33
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Anakinra: predikert ny indikasjon Ekstrakutant mastocytom (rangert som nr. 1 av TxGNN) (evidensnivå L5). Opprinnelig indikasjon: Revmatoid artritt"
 monitor_inn: "ANAKINRA"
 predicted_indications: ["extracutaneous mastocytoma", "hepatic infarction", "aggressive systemic mastocytosis", "hepatic veno-occlusive disease", "peliosis hepatis", "oligoarticular juvenile idiopathic arthritis without anti-nuclear antibodies", "oligoarticular juvenile idiopathic arthritis with anti-nuclear antibodies", "pyogenic autoinflammatory syndrome", "unclassified autoinflammatory syndrome"]
@@ -147,6 +147,19 @@ Innehaver er Swedish Orphan Biovitrum AB (publ).
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-anakinra-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Kineret (EMA-produktnummer EMEA/H/C/000363), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Revmatoid artritt (RA)
+> Kineret er indisert i kombinasjon med metotreksat for behandling av symptomer hos voksne med RA som ikke oppnår tilstrekkelig effekt med metotreksat alene.
+
+Kilde: [Kineret — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/kineret-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000363; preparatomtale oppdatert 09/06/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-anakinra-1 -->
+
 ## Sikkerhetsvurderinger
 
 **Legemiddelinteraksjoner** (100 interaksjoner funnet; et utvalg vises):
@@ -191,6 +204,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Kineret (anakinra) prescribing information, Swedish Orphan Biovitrum AB (publ)](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d9d74915-6606-4570-9c52-c4001d3177de) |
 | 2026-12-01 | «markedsført, 1 av 1 gyldig» → fjernet | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | «selv om markedsført … 1 av 1» → fjernet | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Kineret lagt inn som sitat | Avsnitt med kilder lagt til | [Kineret — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/kineret-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

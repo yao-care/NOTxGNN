@@ -6,7 +6,7 @@ nav_order: 395
 drugbank_id: DB00864
 evidence_level: L1
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "TACROLIMUS"
 predicted_indications: ["seborrheic dermatitis", "parapsoriasis"]
 description: "Tacrolimus: predikert ny indikasjon Seboreisk dermatitt (seborrheic dermatitis) (evidensnivå L1). Opprinnelig indikasjon: Graft Rejection"
@@ -115,6 +115,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-tacrolimus-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Advagraf (EMA-produktnummer EMEA/H/C/000712), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Profylakse mot avstøting av transplantat hos voksne mottakere av nyre- eller leverallograft.
+> Behandling av allograft-avstøting ved resistens mot andre immunsuppressive legemidler hos voksne pasienter.
+
+Kilde: [Advagraf — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/advagraf-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000712; preparatomtale oppdatert 10/11/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-tacrolimus-1 -->
+
 ## Sikkerhetsmomenter
 
 - **Kontraindikasjoner fra kunnskapsgrafen (ikke preparatomtale):** Kunnskapsgrafen (PrimeKG) knytter tacrolimus til en rekke tilstander, blant annet hypertensjon, langt QT-syndrom og torsades de pointes, leversvikt, nyresykdom, epilepsi, hyperglykemi og diabetes, ketoacidose, alvorlige infeksjoner (herpes simplex, herpes zoster, progressiv multifokal leukoencefalopati, kronisk EBV-infeksjon), kreft og lymfom (inkludert primært CNS-lymfom), posterior leukoencefalopatisyndrom samt aplastisk anemi. Disse bør vurderes som signaler, ikke som bekreftede kontraindikasjoner.
@@ -158,6 +171,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Envarsus Xr (tacrolimus) prescribing information, Veloxis Pharmaceuticals, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de2315b0-6344-43ac-9aea-3e3b68d828e7) |
 | 2026-11-24 | Rettet: «Evidensen for seboreisk dermatitt er imidlertid begrenset til to studier med moderat størrelse, og alle norske godkjenninger er kansellert.» → «Evidensen for seboreisk dermatitt er imidlertid begrenset til to studier med moderat størrelse.» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Advagraf lagt inn som sitat | Avsnitt med kilder lagt til | [Advagraf — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/advagraf-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

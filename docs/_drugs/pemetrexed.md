@@ -5,7 +5,7 @@ parent: Høy evidens (L1-L2)
 nav_order: 319
 evidence_level: L2
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "PEMETREXED"
 predicted_indications: ["pleural adenomatoid tumor", "pericardium cancer", "iminoglycinuria"]
 description: "Pemetrexed: predikert ny indikasjon Pleural adenomatoid tumor (evidensnivå L2). Opprinnelig indikasjon: Carcinoma, Non-Small-Cell Lung"
@@ -115,6 +115,19 @@ Legemidlet er markedsført i Norge.
 
 <!-- review:end no-lic-20261106-pemetrexed-1 -->
 
+<!-- review:begin no-lsmpc-20261225-pemetrexed-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Alimta (EMA-produktnummer EMEA/H/C/000564), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Malignt pleuralt mesoteliom
+> ALIMTA i kombinasjon med cisplatin er indisert til behandling av kjemoterapi-naive pasienter med ikke-resekterbar malignt pleuralt mesoteliom.
+
+Kilde: [Alimta — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/alimta-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000564; preparatomtale oppdatert 18/08/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-pemetrexed-1 -->
+
 ## Cytotoksisitet
 
 | Punkt | Innhold |
@@ -174,6 +187,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-06 | Fjernet: «Alle fire godkjenninger er gyldige, og l» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-06 | Fjernet: «legemidlet er markedsført med 4 gyldige godkjenninger av 4» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-20 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Pemfexy (pemetrexed) prescribing information, Acacia Pharma, Ltd.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=caef07ce-066b-4c48-98dc-974b05ebbbe0) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Alimta lagt inn som sitat | Avsnitt med kilder lagt til | [Alimta — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/alimta-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

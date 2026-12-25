@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 278
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "NATALIZUMAB"
 predicted_indications: ["bronchitis", "parapsoriasis", "psoriasis", "severe nonproliferative diabetic retinopathy", "acute lichenoid pityriasis"]
 description: "Natalizumab: predikert ny indikasjon Bronchitis (evidensnivå L5). Opprinnelig indikasjon: Multiple Sclerosis, Relapsing-Remitting"
@@ -120,6 +120,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-natalizumab-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Tyruko (EMA-produktnummer EMEA/H/C/005752), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Tyruko er indisert som sykdomsmodifiserende monoterapi hos voksne med svært aktiv relapserende remitterende multippel sklerose (RRMS) for følgende pasientgrupper:
+> Pasienter med svært aktiv sykdom til tross for et fullstendig og adekvat behandlingsregime med minst én sykdomsmodifiserende behandling (for unntak og opplysninger om utvaskingsperioder, se pkt. 4.4 og 5.1).
+
+Kilde: [Tyruko — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/tyruko-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/005752; preparatomtale oppdatert 25/09/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-natalizumab-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Kontraindikasjoner (fra kunnskapsgraf):** Kunnskapsgrafen (PrimeKG) registrerer en kontraindikasjon med **progressiv multifokal leukoencefalopati (PML)**. Dette er ikke hentet fra preparatomtalen.
@@ -173,6 +186,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-24 | Fjernet: «Begge tillatelsene har status «kansellert».» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-24 | Rettet: «Sikkerhetssignalet (PML og paradoksal psoriasis) er betydelig, og begge norske tillatelser er kansellert.» → «Sikkerhetssignalet (PML og paradoksal psoriasis) er betydelig.» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-24 | Rettet: «Avklaring av markedsstatus og tilgjengelighet i Norge, siden begge tillatelser er kansellert» → «Avklaring av markedsstatus og tilgjengelighet i Norge» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Tyruko lagt inn som sitat | Avsnitt med kilder lagt til | [Tyruko — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/tyruko-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

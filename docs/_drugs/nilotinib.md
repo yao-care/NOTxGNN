@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 284
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 monitor_inn: "NILOTINIB"
 predicted_indications: ["dermatofibrosarcoma protuberans"]
 description: "Nilotinib: predikert ny indikasjon Dermatofibrosarcoma protuberans (evidensnivå L5). Opprinnelig indikasjon: Leukemia, Myelogenous, Chronic, BCR-ABL Positive"
@@ -98,6 +98,21 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-nilotinib-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Nilotinib Accord (EMA-produktnummer EMEA/H/C/006315), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Nilotinib Accord er indisert ved behandling av:
+> - voksne og pediatriske pasienter med nylig diagnostisert Philadelphiakromosom-positiv kronisk myelogen leukemi (KML) i kronisk fase.
+> - voksne pasienter med Philadelphiakromosom-positiv KML i kronisk og akselerert fase med resistens eller intoleranse overfor tidligere behandling, inkludert imatinib. Effektdata hos pasienter med KML i blastkrise foreligger ikke.
+> - pediatriske pasienter med Philadelphiakromosom-positiv KML i kronisk fase med resistens eller intoleranse overfor tidligere behandling, inkludert imatinib.
+
+Kilde: [Nilotinib Accord — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/nilotinib-accord-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/006315; preparatomtale oppdatert 11/09/2025; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-nilotinib-1 -->
+
 ## Cytotoksisitet
 
 | Punkt | Innhold |
@@ -161,6 +176,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-06 | Fjernet: «gitt at begge tillatelsene er avregistrert» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-20 | "Merk: Data om virkningsmekanisme (MOA) er ikke tilgjengelig i de innsamlede dataene. Mekanismebeskrivelsen over bygger derfor på generell farmakologisk kunnskap om nilotinib og ikke på de leverte dataene" replaced with a sourced mechanism-of-action statement | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde (revidert 2026-11-20; tidligere versjon er lagret i posten) | [DailyMed: Cavhanza (nilotinib) prescribing information, Cycle Pharmaceuticals Ltd](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=98b197ea-bca4-427e-8737-97f70a3262bc) |
 | 2026-12-01 | «markedsført, 2 av 2; sikkerhetsdata mangler» → sikkerhetsdata mangler | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Nilotinib Accord lagt inn som sitat | Avsnitt med kilder lagt til | [Nilotinib Accord — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/nilotinib-accord-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

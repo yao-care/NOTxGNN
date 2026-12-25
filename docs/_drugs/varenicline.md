@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 445
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Varenicline: predikert ny indikasjon Migrene (migraine disorder) (evidensnivå L5). Opprinnelig indikasjon: Tobakksavvenning"
 monitor_inn: "VARENICLINE"
 predicted_indications: ["migraine disorder", "migraine with brainstem aura", "congenital hypotrichosis milia", "hypotrichosis simplex of the scalp", "diffuse alopecia areata", "alopecia", "open-angle glaucoma", "primary hereditary glaucoma", "headache disorder", "pulmonary hypertension"]
@@ -111,6 +111,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-varenicline-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Champix (EMA-produktnummer EMEA/H/C/000699), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> CHAMPIX er indisert for røykeavvenning hos voksne.
+
+Kilde: [Champix — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/champix-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000699; preparatomtale oppdatert 11/09/2025; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-varenicline-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Kontraindikasjoner fra kunnskapsgrafen (TxGNN/PrimeKG, ikke preparatomtale):** Angstlidelse, nevrotisk lidelse, dystymi, bipolar lidelse, alvorlig affektiv lidelse, rusmiddelmisbruk/avhengighet, akutt koronarsyndrom, perifer karsykdom, claudicatio intermittens, perifer arteriell sykdom og schizofreni. Disse er grafbaserte signaler og må verifiseres mot preparatomtalen.
@@ -159,6 +171,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-24 | Rettet: «Hodepine er dessuten en kjent bivirkning av vareniklin, og markedsføringstillatelsen i Norge er kansellert.» → «Hodepine er dessuten en kjent bivirkning av vareniklin.» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-24 | Rettet: «En avklaring av regulatorisk status og tilgjengelige administrasjonsveier, siden tillatelsen i Norge er kansellert.» → «En avklaring av regulatorisk status og tilgjengelige administrasjonsveier.» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-12-01 | «… gyldig …, markedsført» → fjernet (tabellen står rett over) | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Champix lagt inn som sitat | Avsnitt med kilder lagt til | [Champix — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/champix-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

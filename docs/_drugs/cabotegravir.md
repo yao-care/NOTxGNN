@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 75
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Cabotegravir: predikert ny indikasjon Revmatoid artritt (evidensnivå L5). Opprinnelig indikasjon: HIV-infeksjon"
 monitor_inn: "CABOTEGRAVIR"
 predicted_indications: ["rheumatoid arthritis", "sclerosing cholangitis", "bronchitis", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "severe nonproliferative diabetic retinopathy"]
@@ -108,6 +108,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-cabotegravir-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Apretude (EMA-produktnummer EMEA/H/C/005756), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Apretude er indisert i kombinasjon med tiltak for sikker sex som preeksponeringsprofylakse (PrEP) for å redusere risikoen for seksuelt overført hiv-1-infeksjon hos voksne og ungdom med høy risiko, som veier minst 35 kg (se pkt. 4.2, 4.4 og 5.1).
+
+Kilde: [Apretude — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/apretude-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/005756; preparatomtale oppdatert 19/11/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-cabotegravir-1 -->
+
 ## Sikkerhetsvurderinger
 
 **Legemiddelinteraksjoner:** Det er funnet 7 interaksjoner med moderat alvorlighetsgrad. Alle gjelder antacida og mineralpreparater som inneholder flerverdige kationer:
@@ -162,6 +174,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Vocabria (cabotegravir sodium) prescribing information, ViiV Healthcare Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=66d450fb-cca4-476c-b0c7-c0730e3e4cf3) |
 | 2026-12-01 | «markedsført, N av N gyldig» → fjernet (tabellen står rett over) | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | «markedsført i Norge, N gyldige av N» → fjernet | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Apretude lagt inn som sitat | Avsnitt med kilder lagt til | [Apretude — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/apretude-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

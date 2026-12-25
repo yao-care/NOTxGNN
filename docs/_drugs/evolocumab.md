@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 169
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Evolocumab: predikert ny indikasjon Symptomatisk hemofili hos kvinnelige bærere (evidensnivå L5). Opprinnelig indikasjon: Dyslipidemi"
 monitor_inn: "EVOLOCUMAB"
 predicted_indications: ["symptomatic form of hemophilia in female carriers", "familial apolipoprotein C-II deficiency", "thrombocytopenic purpura", "factor XI deficiency", "hemophilia A with vascular abnormality", "disease of catalytic activity"]
@@ -112,6 +112,21 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-evolocumab-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Repatha (EMA-produktnummer EMEA/H/C/003766), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Hyperkolesterolemi og blandet dyslipidemi
+> Repatha er indisert til voksne med primær hyperkolesterolemi (heterozygot familiær og ikke-familiær) eller blandet dyslipidemi, og hos barn fra 10 år og eldre med heterozygot familiær hyperkolesterolemi, som tillegg til diett:
+> • kombinert med et statin eller statin sammen med andre lipidsenkende behandlinger hos pasienter som ikke er i stand til å nå LDL-C-målene med maksimal tolerert dose av et statin, eller
+> • alene eller i kombinasjon med andre lipidsenkende behandlinger hos pasienter som er statin-intolerante, eller der et statin er kontraindisert.
+
+Kilde: [Repatha — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/repatha-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/003766; preparatomtale oppdatert 14/12/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-evolocumab-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Legemiddelinteraksjoner**: Spørringen er gjennomført og ga én farmakologisk oppføring. Den gjelder bindingen til legemidlets målprotein, PCSK9 (proproteinkonvertase subtilisin/kexin type 9), og er ikke en interaksjon med et annet legemiddel. Ingen alvorlighetsgrad er angitt.
@@ -150,6 +165,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Repatha (evolocumab) prescribing information, Amgen USA Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cd61e902-166d-4aa6-9f3c-a18c1008d07e) |
 | 2026-11-24 | Fjernet: «Produktet har dessuten kun kansellert registrering i Norge.» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-12-01 | «markedsført, N av N gyldig» → fjernet (tabellen står rett over) | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Repatha lagt inn som sitat | Avsnitt med kilder lagt til | [Repatha — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/repatha-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

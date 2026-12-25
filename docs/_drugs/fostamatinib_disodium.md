@@ -8,7 +8,7 @@ indication_count: 2
 drugbank_id: DB12010
 monitor_inn: "Fostamatinib"
 predicted_indications: ["autosomal thrombocytopenia with normal platelets", "non-syndromic esophageal malformation"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Fostamatinib Disodium: predikert ny indikasjon autosomal trombocytopeni med normale blodplater (autosomal thrombocytopenia with normal platelets) (evidensnivå L5)."
 ---
 
@@ -79,6 +79,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
+<!-- review:begin no-lsmpc-20261225-fostamatinib_disodium-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Tavlesse (EMA-produktnummer EMEA/H/C/005012), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> TAVLESSE er indisert til behandling av kronisk immunologisk trombocytopeni (ITP) hos voksne pasienter som er refraktære overfor annen behandling (se pkt. 5.1).
+
+Kilde: [Tavlesse — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/tavlesse-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/005012; preparatomtale oppdatert 02/12/2024; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-fostamatinib_disodium-1 -->
+
 ## Sikkerhetshensyn
 
 Se preparatomtalen for sikkerhetsinformasjon.
@@ -99,12 +111,13 @@ Forutsigelsen støttes ikke av kliniske studier eller litteratur (evidensnivå L
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-12-21 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Tavalisse (fostamatinib) prescribing information, Rigel Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=21149cc3-049b-43e2-b141-c9499160556c) |
 | 2026-12-21 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Tavalisse (fostamatinib) prescribing information, Rigel Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=21149cc3-049b-43e2-b141-c9499160556c) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Tavlesse lagt inn som sitat | Avsnitt med kilder lagt til | [Tavlesse — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/tavlesse-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

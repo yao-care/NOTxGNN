@@ -7,7 +7,7 @@ evidence_level: L1
 indication_count: 8
 monitor_inn: "CLOFARABINE"
 predicted_indications: ["myeloid leukemia", "ganglioneuroblastoma (disease)", "neuroblastoma", "vertebral anomalies and variable endocrine and T-cell dysfunction", "retroperitoneal neoplasm", "blast phase chronic myelogenous leukemia, BCR-ABL1 positive", "pregerminal center chronic lymphocytic leukemia/small lymphocytic lymphoma", "chronic lymphocytic leukemia/small lymphocytic lymphoma with immunoglobulin heavy chain variable-region gene somatic hypermutation"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Clofarabine: predikert ny indikasjon Myeloid leukemi (myeloid leukemia) (evidensnivå L1). Opprinnelig indikasjon: Precursor Cell Lymphoblastic Leukemia-Lymphoma"
 ---
 
@@ -112,6 +112,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-clofarabine-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Evoltra (EMA-produktnummer EMEA/H/C/000613), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Behandling av akutt lymfoblastisk leukemi (ALL) hos pediatriske pasienter som har residivert eller er refraktære etter minst to tidligere behandlingsregimer, hvor ingen andre behandlingsalternativer forventes å gi varig respons. Sikkerhet og effekt er undersøkt i studier med pasienter ≤ 21 år ved førstegangsdiagnose (se pkt. 5.1).
+
+Kilde: [Evoltra — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/evoltra-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000613; preparatomtale oppdatert 22/07/2024; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-clofarabine-1 -->
+
 ## Cytotoksisitet
 
 | Punkt | Innhold |
@@ -150,11 +162,12 @@ To fullførte fase 3-studier (NCT02085408 og NCT00317642) og flere fase 2-studie
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-20 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: clofarabine prescribing information, Novadoz Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=26b2de66-6518-49ab-820e-492454cbc873) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Evoltra lagt inn som sitat | Avsnitt med kilder lagt til | [Evoltra — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/evoltra-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 158
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Erdafitinib: predikert ny indikasjon Pulmonal hypertensjon (evidensnivå L5). Opprinnelig indikasjon: Urologiske neoplasmer"
 monitor_inn: "ERDAFITINIB"
 predicted_indications: ["pulmonary hypertension", "kyphoscoliotic heart disease", "amenorrhea (disease)", "rheumatoid arthritis", "amyotrophic lateral sclerosis", "brachydactyly-syndactyly syndrome"]
@@ -115,6 +115,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-erdafitinib-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Balversa (EMA-produktnummer EMEA/H/C/006050), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Balversa som monoterapi er indisert til behandling av voksne pasienter med inoperabelt eller metastatisk urotelialt karsinom (UC), med spesifikke FGFR3-genforandringer, som har fått minst én tidligere behandlingslinje som inneholder en PD-1- eller PD-L1-hemmer, ved inoperabel eller metastatisk sykdom (se pkt. 5.1).
+
+Kilde: [Balversa — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/balversa-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/006050; preparatomtale oppdatert 23/06/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-erdafitinib-1 -->
+
 ## Cytotoksisitet
 
 | Punkt | Innhold |
@@ -175,6 +187,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-24 | Rettet: «I tillegg er den norske tillatelsen kansellert, og sikkerhetsdata fra preparatomtalen mangler.» → «I tillegg mangler sikkerhetsdata fra preparatomtalen.» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-24 | Rettet: «Avklaring av markedsstatus og tilgjengelighet i Norge gitt at tillatelsen er kansellert» → «Avklaring av markedsstatus og tilgjengelighet i Norge» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-12-01 | «markedsført, N av N gyldig» → fjernet (tabellen står rett over) | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Balversa lagt inn som sitat | Avsnitt med kilder lagt til | [Balversa — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/balversa-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

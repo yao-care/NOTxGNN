@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 323
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-25
 monitor_inn: "PERTUZUMAB"
 predicted_indications: ["ectomesenchymoma", "malignant cutaneous granular cell skin tumor", "human herpesvirus 8-related tumor", "middle ear neuroendocrine tumor", "prostatic urethra urothelial carcinoma", "kidney pelvis sarcomatoid transitional cell carcinoma"]
 description: "Pertuzumab: predikert ny indikasjon Ectomesenchymoma (evidensnivå L5). Opprinnelig indikasjon: Breast Neoplasms"
@@ -119,6 +119,19 @@ Dette bør kontrolleres mot gjeldende regional merking for referanseproduktet og
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-pertuzumab-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Pebrilzo (EMA-produktnummer EMEA/H/C/006844), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Tidlig brystkreft
+> Pebrilzo er indisert til bruk i kombinasjon med trastuzumab og kjemoterapi ved
+
+Kilde: [Pebrilzo — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/pebrilzo-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/006844; preparatomtale oppdatert 26/11/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-pertuzumab-1 -->
+
 ## Cytotoksisitet
 
 | Punkt | Innhold |
@@ -184,6 +197,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-06 | Fjernet: «Begge godkjenningene er registrert som avregistrert» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-06 | Fjernet: «siden begge godkjenningene står som avregistrert» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Perjeta (pertuzumab) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=17f85d17-ab71-4f5b-9fe3-0b8c822f69ff) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Pebrilzo lagt inn som sitat | Avsnitt med kilder lagt til | [Pebrilzo — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/pebrilzo-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

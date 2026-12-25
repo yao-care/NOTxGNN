@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 192
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "GLUCAGON"
 predicted_indications: ["irritable bowel syndrome"]
 description: "Glucagon: predikert ny indikasjon Irritabelt tarmsyndrom (irritable bowel syndrome) (evidensnivå L5). Opprinnelig indikasjon: Diabetes Mellitus"
@@ -100,6 +100,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- review:end no-lic-20261201s-glucagon-1 -->
 
+<!-- review:begin no-lsmpc-20261225-glucagon-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Baqsimi (EMA-produktnummer EMEA/H/C/003848), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Baqsimi er indisert til behandling av alvorlig hypoglykemi hos voksne, ungdom og barn 1 år og eldre med diabetes mellitus.
+
+Kilde: [Baqsimi — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/baqsimi-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/003848; preparatomtale oppdatert 15/09/2025; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-glucagon-1 -->
+
 ## Sikkerhetsvurderinger
 
 Det foreligger ingen registrerte data om advarsler eller kontraindikasjoner i de innsamlede dataene. Se preparatomtalen for sikkerhetsinformasjon.
@@ -129,6 +141,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: glucagon prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e4be1c0e-0fe6-45a0-9229-5cde98434b84) |
 | 2026-12-01 | «markedsført, N av N gyldig» → fjernet (tabellen står rett over) | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Baqsimi lagt inn som sitat | Avsnitt med kilder lagt til | [Baqsimi — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/baqsimi-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

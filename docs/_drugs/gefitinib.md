@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 186
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Gefitinib: predikert ny indikasjon Gingival fibromatose (evidensnivå L5). Opprinnelig indikasjon: Ikke-småcellet lungekreft (Carcinoma, Non-Small-Cell Lung)"
 monitor_inn: "GEFITINIB"
 predicted_indications: ["fibromatosis, gingival", "fibroma of lung", "inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia", "hamartoma of lung", "lung benign neoplasm", "Leukomelanoderma-infantilism-intellectual disability-hypodontia-hypotrichosis syndrome", "lung germ cell tumor", "pulmonary sulcus neoplasm", "junctional epidermolysis bullosa"]
@@ -97,6 +97,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-gefitinib-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Iressa (EMA-produktnummer EMEA/H/C/001016), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> IRESSA er indisert som monoterapi for behandling av voksne pasienter med lokalavansert eller metastatisk ikke-småcellet lungekreft (NSCLC) med aktiverende mutasjoner i EGFR-TK (se pkt. 4.4).
+
+Kilde: [Iressa — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/iressa-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/001016; preparatomtale oppdatert 19/10/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-gefitinib-1 -->
+
 ## Cytotoksisitet
 
 | Punkt | Innhold |
@@ -158,6 +170,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Iressa (gefitinib) prescribing information, AstraZeneca Pharmaceuticals LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=827d60e8-7e07-41b7-c28b-49ef1c4a5a41) |
 | 2026-11-24 | Rettet: «Den eneste norske godkjenningen er kansellert, og sikkerhetsprofilen (blant annet interstitiell lungesykdom og hudtoksisitet) taler for forsiktighet.» → «Sikkerhetsprofilen (blant annet interstitiell lungesykdom og hudtoksisitet) taler for forsiktighet.» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-12-01 | «markedsført, N av N gyldig» → fjernet (tabellen står rett over) | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Iressa lagt inn som sitat | Avsnitt med kilder lagt til | [Iressa — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/iressa-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

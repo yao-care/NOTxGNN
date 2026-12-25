@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 397
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Tagraxofusp: predikert ny indikasjon Esotropi (evidensnivå L5). Opprinnelig indikasjon: Lymfom"
 monitor_inn: "TAGRAXOFUSP"
 predicted_indications: ["esotropia", "pre-malignant neoplasm", "inner ear neoplasm", "benign neoplasm of tongue", "bronchial adenomas/carcinoids childhood", "chondroid hamartoma", "ductal or ductular proliferation", "non-seminomatous lesion", "cystic neoplasm", "thyroglossal duct cyst"]
@@ -100,6 +100,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-tagraxofusp-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Elzonris (EMA-produktnummer EMEA/H/C/005031), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> ELZONRIS er indisert som monoterapi for førstelinjebehandling av voksne pasienter med blastisk plasmacytoid dendrittisk celleneoplasi (BPDCN) (se pkt. 5.1).
+
+Kilde: [Elzonris — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/elzonris-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/005031; preparatomtale oppdatert 27/10/2025; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-tagraxofusp-1 -->
+
 ## Cytotoksisitet
 
 | Punkt | Innhold |
@@ -156,6 +168,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Elzonris (tagraxofusp) prescribing information, Stemline Therapeutics, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=80eb1080-fe20-4af0-b2a5-a67999923fa8) |
 | 2026-11-24 | Rettet: «I tillegg er den eneste norske godkjenningen kansellert, og legemidlets kjente toksisitet gir en ugunstig nytte-risiko-balanse for en ikke-malign øyetilstand.» → «I tillegg gir legemidlets kjente toksisitet en ugunstig nytte-risiko-balanse for en ikke-malign øyetilstand.» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-12-01 | «markedsført, N av N gyldig» → fjernet (tabellen står rett over) | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Elzonris lagt inn som sitat | Avsnitt med kilder lagt til | [Elzonris — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/elzonris-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

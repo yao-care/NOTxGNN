@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "DELAMANID"
 predicted_indications: ["allergic urticaria"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Delamanid: predikert ny indikasjon Allergisk urticaria (allergic urticaria) (evidensnivå L5). Opprinnelig indikasjon: Tuberculosis, Multidrug-Resistant"
 ---
 
@@ -80,6 +80,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
+<!-- review:begin no-lsmpc-20261225-delamanid-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Deltyba (EMA-produktnummer EMEA/H/C/002552), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Deltyba er indisert til bruk som en del av et egnet kombinasjonsregime for pulmonal multiresistent tuberkulose (MDR-TB) hos voksne, ungdom, barn og spedbarn med en kroppsvekt på minst 10 kg når et effektivt behandlingsregime ellers ikke kan settes sammen på grunn av resistens eller toleranse (se
+> pkt. 4.2, 4.4 og 5.1).
+
+Kilde: [Deltyba — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/deltyba-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/002552; preparatomtale oppdatert 24/11/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-delamanid-1 -->
+
 ## Sikkerhetsvurderinger
 
 Se pakningsvedlegget for sikkerhetsinformasjon.
@@ -101,11 +114,12 @@ Prediksjonen bygger kun på modellscore uten direkte kliniske studier eller litt
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra databasen ChEMBL | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde (revidert 2026-11-20; tidligere versjon er lagret i posten) | [ChEMBL CHEMBL218650 (delamanid): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL218650) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Deltyba lagt inn som sitat | Avsnitt med kilder lagt til | [Deltyba — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/deltyba-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

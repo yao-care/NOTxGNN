@@ -6,7 +6,7 @@ nav_order: 115
 drugbank_id: DB01254
 evidence_level: L2
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "DASATINIB"
 predicted_indications: ["Ewing sarcoma", "liposarcoma", "fibromatosis, gingival", "dermatofibrosarcoma protuberans", "ovarian myxoid liposarcoma", "ganglioneuroblastoma (disease)", "vertebral anomalies and variable endocrine and T-cell dysfunction", "inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia", "hamartoma of lung"]
 description: "Dasatinib: predikert ny indikasjon Ewing-sarkom (Ewing sarcoma) (evidensnivå L2). Opprinnelig indikasjon: Precursor Cell Lymphoblastic Leukemia-Lymphoma"
@@ -108,6 +108,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-dasatinib-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Dasatinib Accord Healthcare (EMA-produktnummer EMEA/H/C/006251), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Dasatinib Accord Healthcare er indisert for behandling av voksne pasienter med:
+> ▪ nylig diagnostisert Philadelphia-kromosompositiv (Ph+) kronisk myelogen leukemi (KML) i kronisk fase.
+
+Kilde: [Dasatinib Accord Healthcare — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/dasatinib-accord-healthcare-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/006251; preparatomtale oppdatert 05/02/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-dasatinib-1 -->
+
 ## Cytotoksisitet
 
 | Punkt | Innhold |
@@ -166,6 +179,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-10-31 | Fjernet: «Legemidlet er dessuten kun avregistrert på det norske markedet, og sikkerhetsdata fra preparatomtale mangler (blokkerende datagap)» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Sprycel (dasatinib) prescribing information, E.R. Squibb & Sons, L.L.C.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4764f37b-c9e6-4ede-bcc2-8a03b7c521df) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Dasatinib Accord Healthcare lagt inn som sitat | Avsnitt med kilder lagt til | [Dasatinib Accord Healthcare — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/dasatinib-accord-healthcare-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

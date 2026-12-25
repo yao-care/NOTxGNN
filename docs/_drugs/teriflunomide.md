@@ -5,7 +5,7 @@ parent: Kun kjente bruksområder (ingen nye prediksjoner)
 nav_order: 412
 evidence_level: N/A
 indication_count: 0
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Teriflunomide: kjente bruksområder og markedsstatus i Norge; for øyeblikket ingen ny kandidatindikasjon"
 predicted_indications: []
 ---
@@ -84,6 +84,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
+<!-- review:begin no-lsmpc-20261225-teriflunomide-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Aubagio (EMA-produktnummer EMEA/H/C/002514), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> AUBAGIO er indisert for behandling av voksne pasienter og pediatriske pasienter fra 10 år og eldre med relapserende remitterende multippel sklerose (MS).
+> (Se pkt. 5.1 for viktig informasjon angående i hvilken populasjon effekt har blitt vist.)
+
+Kilde: [Aubagio — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/aubagio-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/002514; preparatomtale oppdatert 09/12/2025; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-teriflunomide-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Legemiddelinteraksjoner**: Det er registrert 100 interaksjoner. Blant de første som er listet, er mange av alvorlighetsgrad «Major», blant annet:
@@ -97,6 +110,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 Se preparatomtalen for fullstendig sikkerhetsinformasjon om advarsler og kontraindikasjoner.
 
 ---
+
+<!-- review:begin log -->
+
+## Kontrollogg
+
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om.
+
+| Kontrolldato | Punkt | Tiltak | Kilde |
+|------|------|------|------|
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Aubagio lagt inn som sitat | Avsnitt med kilder lagt til | [Aubagio — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/aubagio-epar-product-information_no.pdf) |
+
+<!-- review:end log -->
 
 ## Ansvarsfraskrivelse
 

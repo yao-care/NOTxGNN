@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 5
 monitor_inn: "dabigatran etexilate"
 predicted_indications: ["sclerosing cholangitis", "obsolete familial combined hyperlipidemia", "hypoalphalipoproteinemia", "homozygous familial hypercholesterolemia", "primary release disorder of platelets"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Dabigatran Etexilate: predikert ny indikasjon Skleroserende kolangitt (sclerosing cholangitis) (evidensnivå L5). Opprinnelig indikasjon: Arthroplasty, Replacement"
 ---
 
@@ -83,6 +83,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
+<!-- review:begin no-lsmpc-20261225-dabigatran_etexilate-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Dabigatran Etexilate Accord (EMA-produktnummer EMEA/H/C/005639), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Primær forebyggelse av venøse tromboemboliske hendelser (VTE) hos voksne pasienter som har gjennomgått elektiv total hofteprotesekirurgi eller total kneprotesekirurgi.
+> Behandling av VTE og forebyggelse av residiverende VTE hos pediatriske pasienter fra barnet er i stand til å svelge myke matvarer til under 18 år.
+
+Kilde: [Dabigatran Etexilate Accord — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/dabigatran-etexilate-accord-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/005639; preparatomtale oppdatert 22/04/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-dabigatran_etexilate-1 -->
+
 ## Sikkerhetsvurderinger
 
 Se pakningsvedlegget for sikkerhetsinformasjon.
@@ -103,11 +116,12 @@ Prediksjonen bygger kun på modellscore uten direkte kliniske studier eller litt
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Dabigatran (dabigatran etexilate) prescribing information, AvPAK](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=39ac558a-b375-f3c1-e063-6394a90aa901) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Dabigatran Etexilate Accord lagt inn som sitat | Avsnitt med kilder lagt til | [Dabigatran Etexilate Accord — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/dabigatran-etexilate-accord-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

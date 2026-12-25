@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 458
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Zanubrutinib: predikert ny indikasjon Myeloid leukemi (evidensnivå L5). Opprinnelig indikasjon: Waldenströms makroglobulinemi"
 monitor_inn: "ZANUBRUTINIB"
 predicted_indications: ["myeloid leukemia", "vertebral anomalies and variable endocrine and T-cell dysfunction", "ganglioneuroblastoma (disease)", "retroperitoneal neoplasm", "Ewing sarcoma", "neuroblastoma"]
@@ -109,6 +109,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-zanubrutinib-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Brukinsa (EMA-produktnummer EMEA/H/C/004978), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> BRUKINSA som monoterapi er indisert til behandling av voksne pasienter med Waldenströms makroglobulinemi (WM) som har fått minst én tidligere behandling, eller i førstelinjebehandling for pasienter som er uegnet for kjemoimmunterapi.
+> BRUKINSA som monoterapi er indisert til behandling av voksne pasienter med marginalsonelymfom (MSL) som har mottatt minst én tidligere anti-CD20-basert behandling.
+
+Kilde: [Brukinsa — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/brukinsa-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/004978; preparatomtale oppdatert 09/12/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-zanubrutinib-1 -->
+
 ## Cytotoksisitet
 
 | Punkt | Innhold |
@@ -178,6 +191,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-06 | Fjernet: «Dessuten er den norske autorisasjonen opphevet» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-06 | Fjernet: «siden eksisterende autorisasjon er opphevet» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Brukinsa (zanubrutinib) prescribing information, BeOne Medicines USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3e08fe23-d70e-424c-bc51-1222e320f902) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Brukinsa lagt inn som sitat | Avsnitt med kilder lagt til | [Brukinsa — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/brukinsa-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 337
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "PREGABALIN"
 predicted_indications: ["tendinitis", "idiopathic granulomatous myositis", "myositis fibrosa", "inclusion body myositis", "migraine disorder", "migraine with brainstem aura"]
 description: "Pregabalin: predikert ny indikasjon Tendinitis (evidensnivå L5). Opprinnelig indikasjon: Anxiety Disorders"
@@ -131,6 +131,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-pregabalin-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Lyrica (EMA-produktnummer EMEA/H/C/000546), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Nevropatisk smerte
+> Lyrica er indisert ved behandling av perifer og sentral nevropatisk smerte hos voksne.
+
+Kilde: [Lyrica — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/lyrica-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000546; preparatomtale oppdatert 13/10/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-pregabalin-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Kontraindikasjoner fra kunnskapsgrafen (TxGNN/PrimeKG, ikke preparatomtale):** angstlidelse, nevrotisk lidelse, dysthymisk lidelse, trombocytopeni, angioødem (inkludert ervervet, hereditært, ikke-histaminisk og ACE-/RAAS-hemmerutløst), myopati, muskelsykdom, skjelettmuskelsykdom, familiær periodisk paralyse, rabdomyolyse, nodulær fasciitt, nedsatt nyrefunksjon og atrioventrikulært blokk. Disse er grafbaserte signaler og må bekreftes mot preparatomtalen.
@@ -174,6 +187,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-06 | Fjernet: «(Én ytterligere annullert godkjenning, Pregabalin Zentiva, er ikke vist i tabellen.)» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-06 | Fjernet: «siden alle godkjenninger er annullert» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Lyrica Cr (pregabalin) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f280bbd8-2af2-444a-bd96-e409337ca6dd) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Lyrica lagt inn som sitat | Avsnitt med kilder lagt til | [Lyrica — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/lyrica-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Kun kjente bruksområder (ingen nye prediksjoner)
 nav_order: 157
 evidence_level: N/A
 indication_count: 0
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Eptinezumab: kjente bruksområder og markedsstatus i Norge; foreløpig ingen ny kandidatindikasjon"
 predicted_indications: []
 ---
@@ -82,6 +82,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
+<!-- review:begin no-lsmpc-20261225-eptinezumab-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Vyepti (EMA-produktnummer EMEA/H/C/005287), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> VYEPTI er indisert som profylakse mot migrene hos voksne som har minst 4 migrenedager per måned.
+
+Kilde: [Vyepti — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/vyepti-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/005287; preparatomtale oppdatert 16/11/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-eptinezumab-1 -->
+
 ## Sikkerhetsvurderinger
 
 Se pakningsvedlegget for sikkerhetsinformasjon.
@@ -89,6 +101,18 @@ Se pakningsvedlegget for sikkerhetsinformasjon.
 Publikasjoner i datagrunnlaget omtaler også mulige sikkerhetssignaler for CGRP-hemmere som klasse (cerebrovaskulær risiko og glaukom). Disse er undersøkt i observasjonsstudier og bør vurderes nærmere før eventuell bruk i en ny indikasjon.
 
 ---
+
+<!-- review:begin log -->
+
+## Kontrollogg
+
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om.
+
+| Kontrolldato | Punkt | Tiltak | Kilde |
+|------|------|------|------|
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Vyepti lagt inn som sitat | Avsnitt med kilder lagt til | [Vyepti — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/vyepti-epar-product-information_no.pdf) |
+
+<!-- review:end log -->
 
 ## Ansvarsfraskrivelse
 

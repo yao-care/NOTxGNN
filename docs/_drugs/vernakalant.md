@@ -6,7 +6,7 @@ nav_order: 448
 drugbank_id: DB06217
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Vernakalant: predikert ny indikasjon Hjerneslag (stroke disorder) (evidensnivå L5). Opprinnelig indikasjon: Atrieflimmer"
 monitor_inn: "Vernakalant"
 predicted_indications: ["stroke disorder", "sick sinus syndrome 2, autosomal dominant", "sarcoglycanopathy", "Wildervanck syndrome", "ABri amyloidosis"]
@@ -104,6 +104,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-vernakalant-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Brinavess (EMA-produktnummer EMEA/H/C/001215), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Brivaness er indisert hos voksne for rask konvertering av nylig oppstått atrieflimmer til sinusrytme
+> • For pasienter uten kirurgi: atrieflimmer ≤ 7 dagers varighet.
+
+Kilde: [Brinavess — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/brinavess-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/001215; preparatomtale oppdatert 19/05/2025; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-vernakalant-1 -->
+
 ## Sikkerhetsmomenter
 
 Se pakningsvedlegget for sikkerhetsinformasjon.
@@ -155,6 +168,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-24 | Rettet: «Avklaring av hvorfor godkjenningen ble kansellert, og om legemidlet i praksis er tilgjengelig i Norge» → «Avklaring av om legemidlet i praksis er tilgjengelig i Norge» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-12-01 | «markedsført, N av N gyldig» → fjernet (tabellen står rett over) | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra databasen ChEMBL | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [ChEMBL CHEMBL2107383 (vernakalant hydrochloride): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107383) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Brinavess lagt inn som sitat | Avsnitt med kilder lagt til | [Brinavess — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/brinavess-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

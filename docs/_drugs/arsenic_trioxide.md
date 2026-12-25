@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "ARSENIC TRIOXIDE"
 predicted_indications: ["unclassified myelodysplastic syndrome", "refractory cytopenia of childhood", "severe congenital hypochromic anemia with ringed sideroblasts", "aregenerative anemia", "partial deletion of the long arm of chromosome 5", "myelodysplastic syndrome", "Ewing sarcoma", "dermatofibrosarcoma protuberans", "liposarcoma", "ovarian myxoid liposarcoma"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Arsenic Trioxide: predikert ny indikasjon Uklassifisert myelodysplastisk syndrom (unclassified myelodysplastic syndrome) (evidensnivå L5). Opprinnelig indikasjon: Leukemia, Promyelocytic, Acute"
 ---
 
@@ -82,6 +82,20 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
+<!-- review:begin no-lsmpc-20261225-arsenic_trioxide-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Arsenic trioxide Accord (EMA-produktnummer EMEA/H/C/005175), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Arsentrioksid er indisert for induksjon av remisjon og konsolidering til voksne pasienter med:
+> • Nylig diagnostisert akutt promyelocytisk leukemi (APL) med lav til middels risiko (antall hvite blodceller ≤ 10 x 103/mikrol) i kombinasjon med all-trans retinsyre (ATRA)
+> • Tilbakevendende/refraktær akutt promyelocytisk leukemi (APL) (tidligere behandling skal ha omfattet et retinoid og kjemoterapi) kjennetegnet ved tilstedeværelse av t(15;17) translokasjon og/eller tilstedeværelse av genet promyelocyttleukemi/retinsyrereseptor alfa (PML/RARα).
+
+Kilde: [Arsenic trioxide Accord — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/arsenic-trioxide-accord-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/005175; preparatomtale oppdatert 02/10/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-arsenic_trioxide-1 -->
+
 ## Cytotoksisitet
 
 | Punkt | Innhold |
@@ -118,11 +132,12 @@ Det finnes ingen kliniske studier eller litteratur for denne diagnosen, og predi
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Trisenox (arsenic trioxide) prescribing information, Cephalon, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=101fc347-d0ad-4aee-8b06-9feb187fd741) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Arsenic trioxide Accord lagt inn som sitat | Avsnitt med kilder lagt til | [Arsenic trioxide Accord — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/arsenic-trioxide-accord-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

@@ -6,7 +6,7 @@ nav_order: 293
 drugbank_id: DB00104
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Octreotide: predikert ny indikasjon Vulvær inversert follikulær keratose (evidensnivå L5). Opprinnelig indikasjon: Akromegali"
 monitor_inn: "Octreotide"
 predicted_indications: ["vulvar inverted follicular keratosis", "seborrheic keratosis"]
@@ -101,6 +101,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-octreotide-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Oczyesa (EMA-produktnummer EMEA/H/C/006322), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Oczyesa er indisert til vedlikeholdsbehandling hos voksne pasienter med akromegali som har respondert på og tolerert behandling med somatostatinganaloger.
+
+Kilde: [Oczyesa — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/oczyesa-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/006322; preparatomtale oppdatert 23/11/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-octreotide-1 -->
+
 ## Sikkerhetsvurderinger
 
 Det foreligger ingen opplysninger fra preparatomtale i dataene. Følgende er hentet fra en kunnskapsgraf (PrimeKG) og er ikke basert på godkjent produkttekst, og må derfor verifiseres mot preparatomtalen.
@@ -143,6 +155,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Sandostatin (octreotide acetate) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4e2c9856-1836-49f0-9472-4dbeeb408f39) |
 | 2026-11-24 | Rettet: «I tillegg er den eneste norske/europeiske godkjenningen kansellert, og sikkerhetsdata fra preparatomtale mangler.» → «I tillegg mangler sikkerhetsdata fra preparatomtale.» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-12-01 | «markedsført, N av N gyldig» → fjernet (tabellen står rett over) | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Oczyesa lagt inn som sitat | Avsnitt med kilder lagt til | [Oczyesa — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/oczyesa-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

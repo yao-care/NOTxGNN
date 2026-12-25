@@ -6,7 +6,7 @@ nav_order: 372
 drugbank_id: DB08877
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Ruxolitinib"
 predicted_indications: ["uterine corpus perivascular epithelioid cell tumor", "benign PEComa", "lymphangiomyoma", "lymphangioleiomyomatosis", "liposarcoma", "familial rhabdoid tumor", "lung PEComa", "ovarian myxoid liposarcoma", "hemophagocytic syndrome associated with an infection", "acquired hemophagocytic lymphohistiocytosis associated with malignant disease"]
 description: "Ruxolitinib: predikert ny indikasjon Uterine corpus perivascular epithelioid cell tumor (evidensnivå L5). Opprinnelig indikasjon: Vitiligo"
@@ -117,6 +117,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-ruxolitinib-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Jakavi (EMA-produktnummer EMEA/H/C/002464), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Myelofibrose (MF)
+> Jakavi er indisert til behandling av sykdomsrelatert splenomegali eller symptomer hos voksne pasienter med primær myelofibrose (også kjent som kronisk idiopatisk myelofibrose), post-polycytemia vera myelofibrose eller post-essensiell trombocytemi myelofibrose.
+
+Kilde: [Jakavi — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/jakavi-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/002464; preparatomtale oppdatert 10/11/2025; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-ruxolitinib-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Legemiddelinteraksjoner / farmakologiske mål**: Ruxolitinib virker på JAK1, JAK2, JAK3 og TYK2. Det ble ikke funnet spesifikke legemiddel-legemiddel-interaksjoner med angitt alvorlighetsgrad.
@@ -174,6 +187,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Jakafi (ruxolitinib) prescribing information, Incyte Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f1c82580-87ae-11e0-bc84-0002a5d5c51b) |
 | 2026-11-24 | Rettet: «Avklaring av regulatorisk status i Norge, siden begge godkjenningene er kansellert» → «Avklaring av regulatorisk status i Norge» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Jakavi lagt inn som sitat | Avsnitt med kilder lagt til | [Jakavi — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/jakavi-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

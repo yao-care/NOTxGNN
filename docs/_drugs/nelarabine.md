@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 279
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "NELARABINE"
 predicted_indications: ["relapsing-remitting multiple sclerosis"]
 description: "Nelarabine: predikert ny indikasjon Relapsing-remitting multippel sklerose (relapsing-remitting multiple sclerosis) (evidensnivå L5). Opprinnelig indikasjon: Precursor T-Cell Lymphoblastic Leukemia-L…"
@@ -101,6 +101,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-nelarabine-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Atriance (EMA-produktnummer EMEA/H/C/000752), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Nelarabin er indisert for behandling av pasienter med akutt T-lymfoblastisk leukemi (T-ALL) og T- lymfoblastisk lymfom (T-LBL) hos pasienter som ikke har respondert på, eller har hatt tilbakefall etter behandling med minst to kjemoterapiregimer.
+> På grunn av et lite antall pasienter med slik sykdom, er informasjonen for å støtte disse indikasjonene basert på begrenset mengde data.
+
+Kilde: [Atriance — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/atriance-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000752; preparatomtale oppdatert 09/12/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-nelarabine-1 -->
+
 ## Cytotoksisitet
 
 | Punkt | Innhold |
@@ -158,6 +171,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Arranon (nelarabine) prescribing information, Sandoz Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0f9051de-5c4d-4c0f-8c19-e15214498cca) |
 | 2026-12-01 | «markedsført, N av N gyldig» → fjernet (tabellen står rett over) | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | «markedsført i Norge, N gyldige av N» → fjernet | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Atriance lagt inn som sitat | Avsnitt med kilder lagt til | [Atriance — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/atriance-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

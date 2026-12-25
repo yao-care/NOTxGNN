@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 252
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Lorlatinib: predikert ny indikasjon Gingival fibromatose (evidensnivå L5). Opprinnelig indikasjon: Ikke-småcellet lungekreft (NSCLC)"
 monitor_inn: "LORLATINIB"
 predicted_indications: ["fibromatosis, gingival", "fibroma of lung", "hamartoma of lung", "lung benign neoplasm", "pulmonary sulcus neoplasm", "lung germ cell tumor", "inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia", "junctional epidermolysis bullosa", "Leukomelanoderma-infantilism-intellectual disability-hypodontia-hypotrichosis syndrome"]
@@ -97,6 +97,21 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-lorlatinib-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Lorviqua (EMA-produktnummer EMEA/H/C/004646), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Lorviqua er indisert som monoterapi til behandling av voksne pasienter med anaplastisk lymfomkinase (ALK)-positiv avansert ikke-småcellet lungekreft (NSCLC) som ikke tidligere har blitt behandlet med en ALK-hemmer.
+> Lorviqua er indisert som monoterapi til behandling av voksne pasienter med ALK-positiv avansert NSCLC der sykdommen har progrediert etter:
+> • alektinib eller ceritinib som første behandling med ALK-tyrosinkinasehemmer (TKI) eller
+> • krizotinib og minst én annen ALK-TKI.
+
+Kilde: [Lorviqua — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/lorviqua-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/004646; preparatomtale oppdatert 03/07/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-lorlatinib-1 -->
+
 ## Cytotoksisitet
 
 | Punkt | Innhold |
@@ -151,6 +166,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Lorbrena (lorlatinib) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2b34d62d-e02a-4af3-bc0d-1571dd4ee76d) |
 | 2026-12-01 | «markedsført i Norge, N gyldige av N» → fjernet | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Lorviqua lagt inn som sitat | Avsnitt med kilder lagt til | [Lorviqua — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/lorviqua-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

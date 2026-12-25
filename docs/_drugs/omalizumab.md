@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 298
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "OMALIZUMAB"
 predicted_indications: ["bronchitis", "atopic eczema", "dermatitis", "bronchial neoplasm (disease)", "acne keloid", "acrodermatitis chronica atrophicans", "hydroa vacciniforme, familial", "neonatal dermatomyositis", "secondary interstitial lung disease specific to childhood associated with a connective tissue disease"]
 description: "Omalizumab: predikert ny indikasjon Bronkitt (bronchitis) (evidensnivå L5). Opprinnelig indikasjon: Asthma"
@@ -94,6 +94,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- review:end no-lic-20261201s-omalizumab-1 -->
 
+<!-- review:begin no-lsmpc-20261225-omalizumab-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Omlyclo (EMA-produktnummer EMEA/H/C/005958), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Allergisk astma
+> Omlyclo er indisert til voksne, ungdom og barn (6 til &lt; 12 år).
+
+Kilde: [Omlyclo — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/omlyclo-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/005958; preparatomtale oppdatert 11/05/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-omalizumab-1 -->
+
 ## Sikkerhetsvurderinger
 
 Opplysninger fra preparatomtale om advarsler og kontraindikasjoner er ikke tilgjengelige i dataene. Se preparatomtalen for fullstendig sikkerhetsinformasjon.
@@ -126,6 +139,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Omlyclo (omalizumab-igec) prescribing information, CELLTRION USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=dbd8709f-1636-45d9-ba94-5a3bc5f22f84) |
 | 2026-12-01 | «markedsført, N av N gyldig» → fjernet (tabellen står rett over) | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Omlyclo lagt inn som sitat | Avsnitt med kilder lagt til | [Omlyclo — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/omlyclo-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

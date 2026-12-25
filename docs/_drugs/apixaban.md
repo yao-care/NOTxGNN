@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 35
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "APIXABAN"
 predicted_indications: ["migraine disorder"]
 description: "Apixaban: predikert ny indikasjon Migrene (migraine disorder) (evidensnivå L5). Opprinnelig indikasjon: Arthroplasty"
@@ -87,6 +87,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
+<!-- review:begin no-lsmpc-20261225-apixaban-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Apixaban Accord (EMA-produktnummer EMEA/H/C/005358), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Voksne
+> Forebygging av venøs tromboembolisk sykdom (VTE) hos voksne pasienter som har gjennomgått elektiv hofte- eller kneprotesekirurgi.
+
+Kilde: [Apixaban Accord — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/apixaban-accord-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/005358; preparatomtale oppdatert 27/07/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-apixaban-1 -->
+
 ## Sikkerhetsvurderinger
 
 **Legemiddelinteraksjoner** (100 interaksjoner registrert; et utvalg vises):
@@ -113,11 +126,12 @@ Ingen studier støtter apiksaban ved migrene, og kasuistikkene tyder på forverr
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Eliquis (apixaban) prescribing information, Aphena Pharma Solutions - Tennessee, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=41a133ef-e461-48ad-8221-b735bdd0ec25) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Apixaban Accord lagt inn som sitat | Avsnitt med kilder lagt til | [Apixaban Accord — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/apixaban-accord-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

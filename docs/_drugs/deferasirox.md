@@ -5,7 +5,7 @@ parent: Moderat evidens (L3-L4)
 nav_order: 118
 evidence_level: L4
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Deferasirox: predikert ny indikasjon HIV-infeksjon (evidensnivå L4). Opprinnelig indikasjon: Jernoverskudd"
 monitor_inn: "DEFERASIROX"
 predicted_indications: ["HIV infectious disease", "chronic hepatitis C virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "obsolete familial combined hyperlipidemia", "dermatofibrosarcoma protuberans"]
@@ -104,6 +104,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-deferasirox-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Deferasirox Accord (EMA-produktnummer EMEA/H/C/005156), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Deferasirox Accord er indisert ved behandling av kronisk jernoverskudd etter hyppige blodoverføringer (-7 ml/kg/måned erytrocyttkonsentrat) hos pasienter i alderen 6 år og eldre med beta-talassemi major.
+
+Kilde: [Deferasirox Accord — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/deferasirox-accord-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/005156; preparatomtale oppdatert 20/10/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-deferasirox-1 -->
+
 ## Sikkerhetsvurderinger
 
 Pakningsvedlegget må konsulteres for advarsler og kontraindikasjoner, da disse ikke inngår i de innsamlede dataene.
@@ -137,6 +149,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Exjade (deferasirox) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3495a70c-870c-4968-940e-8baea152cf85) |
 | 2026-12-01 | «tre av tre gyldige, markedsført» → fjernet | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Deferasirox Accord lagt inn som sitat | Avsnitt med kilder lagt til | [Deferasirox Accord — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/deferasirox-accord-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

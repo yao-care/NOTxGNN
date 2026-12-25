@@ -6,7 +6,7 @@ nav_order: 303
 drugbank_id: DB12612
 evidence_level: N/A
 indication_count: 0
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Ozanimod: kjente bruksområder og markedsstatus i Norge; foreløpig ingen ny kandidatindikasjon"
 predicted_indications: []
 ---
@@ -83,6 +83,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
+<!-- review:begin no-lsmpc-20261225-ozanimod-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Zeposia (EMA-produktnummer EMEA/H/C/004835), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Multippel sklerose
+> Zeposia er indisert til behandling av voksne pasienter med attakkvis multippel sklerose (RRMS) med aktiv sykdom definert ved kliniske funn eller bildediagnostiske funn.
+
+Kilde: [Zeposia — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/zeposia-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/004835; preparatomtale oppdatert 03/03/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-ozanimod-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Kontraindikasjoner fra kunnskapsgrafen (ikke fra preparatomtale):** TxGNN-kunnskapsgrafen (PrimeKG) knytter ozanimod til følgende tilstander, som bør vurderes nøye før eventuell bruk:
@@ -95,6 +108,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 Se preparatomtalen for fullstendig informasjon om advarsler og kontraindikasjoner.
 
 ---
+
+<!-- review:begin log -->
+
+## Kontrollogg
+
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om.
+
+| Kontrolldato | Punkt | Tiltak | Kilde |
+|------|------|------|------|
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Zeposia lagt inn som sitat | Avsnitt med kilder lagt til | [Zeposia — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/zeposia-epar-product-information_no.pdf) |
+
+<!-- review:end log -->
 
 ## Ansvarsfraskrivelse
 

@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 156
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "EPTIFIBATIDE"
 predicted_indications: ["rheumatoid arthritis", "sickle cell-hemoglobin d disease syndrome", "sickle cell-beta-thalassemia disease syndrome", "sickle cell-hemoglobin E disease syndrome", "hereditary persistence of fetal hemoglobin-sickle cell disease syndrome", "sickle cell-hemoglobin c disease syndrome", "hemoglobinopathy", "female breast carcinoma", "beta-thalassemia with other manifestations", "partial deletion of the short arm of chromosome 16"]
 description: "Eptifibatide: predikert ny indikasjon Rheumatoid arthritis (evidensnivå L5). Opprinnelig indikasjon: Myocardial Infarction"
@@ -116,6 +116,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-eptifibatide-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Eptifibatide Accord (EMA-produktnummer EMEA/H/C/004104), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Eptifibatide Accord er ment å brukes sammen med acetylsalisylsyre og ufraksjonert heparin.
+> Eptifibatide Accord er indisert til forebygging av tidlig myokardinfarkt hos voksne med ustabil angina (UA) eller non-Q-myokardinfarkt (NQMI) med siste episode av brystsmerter i løpet av de siste 24 timer og med elektrokardiogram (EKG)-forandringer og/eller forhøyede hjerteenzymer.
+
+Kilde: [Eptifibatide Accord — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/eptifibatide-accord-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/004104; preparatomtale oppdatert 02/05/2025; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-eptifibatide-1 -->
+
 ## Sikkerhetsvurderinger
 
 Pakningsvedlegget (varsler og kontraindikasjoner) er ikke tilgjengelig i datagrunnlaget og må innhentes før videre vurdering.
@@ -168,6 +181,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-12-01 | Fjernet: «med to gyldige markedsføringstillatelser» | Rettet (revidert 2026-12-01; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-06 | Fjernet: «siden alle norske godkjenninger er opphevet» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: eptifibatide prescribing information, Avenacy, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c0781dae-3ef6-4cab-b084-01d2e45f3764) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Eptifibatide Accord lagt inn som sitat | Avsnitt med kilder lagt til | [Eptifibatide Accord — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/eptifibatide-accord-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

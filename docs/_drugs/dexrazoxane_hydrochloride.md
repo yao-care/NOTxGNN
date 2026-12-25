@@ -8,7 +8,7 @@ indication_count: 10
 drugbank_id: DB00380
 monitor_inn: "Dexrazoxane"
 predicted_indications: ["sclerosing cholangitis", "bronchitis", "paratyphoid fever", "conjunctivitis", "epiglottitis", "peritonitis", "laryngitis", "urinary tract infection (disease)", "pyelonephritis", "cystitis"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Dexrazoxane Hydrochloride: predikert ny indikasjon Skleroserende kolangitt (sclerosing cholangitis) (evidensnivå L5). Opprinnelig indikasjon: Extravasation of Diagnostic and Therapeutic Materials"
 ---
 
@@ -92,6 +92,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-dexrazoxane_hydrochloride-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Savene (EMA-produktnummer EMEA/H/C/000682), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Savene er indisert til voksne for behandling av ekstravasasjon av antracyklin.
+
+Kilde: [Savene — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/savene-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000682; preparatomtale oppdatert 06/09/2024; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-dexrazoxane_hydrochloride-1 -->
+
 ## Cytotoksisitet
 
 Deksrazoksan brukes sammen med kreftbehandling, men er et beskyttende middel og ikke et primært antineoplastisk legemiddel. Detaljerte data om cytotoksisitet, myelosuppresjon og håndteringskrav er ikke tilgjengelige i de innsamlede dataene. Se preparatomtalen for advarsler og forsiktighetsregler.
@@ -121,11 +133,12 @@ Prediksjonen for skleroserende kolangitt bygger kun på modellberegning. Det fin
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-12-21 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: dexrazoxane prescribing information, Novadoz Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a7c01089-85f5-40aa-b679-f53a425b4d68) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Savene lagt inn som sitat | Avsnitt med kilder lagt til | [Savene — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/savene-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

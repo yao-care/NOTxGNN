@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 413
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-25
+last_modified_at: 2026-12-25
 monitor_inn: "TERIPARATIDE"
 predicted_indications: ["duodenal ulcer (disease)", "non-syndromic esophageal malformation", "duodenal obstruction", "duodenogastric reflux", "esophageal disease", "Worth syndrome", "autosomal dominant neovascular inflammatory vitreoretinopathy", "succinyl-CoA:3-ketoacid CoA transferase deficiency", "amenorrhea (disease)"]
 description: "Teriparatide: predikert ny indikasjon Duodenal ulcer (disease) (evidensnivå L5). Opprinnelig indikasjon: Osteoporosis"
@@ -124,6 +124,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-teriparatide-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Forsteo (EMA-produktnummer EMEA/H/C/000425), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> FORSTEO er indisert til bruk hos voksne.
+> Behandling av osteoporose hos postmenopausale kvinner og hos menn med økt risiko for frakturer (se pkt 5.1). Hos postmenopausale kvinner er det vist en signifikant reduksjon i forekomsten av vertebrale frakturer og ikke-vertebrale frakturer, men ikke hoftefrakturer.
+
+Kilde: [Forsteo — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/forsteo-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000425; preparatomtale oppdatert 28/01/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-teriparatide-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Kontraindikasjoner (fra kunnskapsgrafen, ikke preparatomtale):** hypotensive tilstander, hyperkalsemi, nefrokalsinose, forstyrrelser i fosformetabolismen, beinosteosarkom, Pagets sykdom i bein (inkludert juvenil form), osteomalasi, rakitt, urolitiasis, renal osteodystrofi, osteitis fibrosa og hyperparatyreoidisme.
@@ -161,6 +174,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-06 | Fjernet: «Ytterligere to godkjenninger (Sondelbay og Terrosa) er også avregistrert» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Bonsity (teriparatide) prescribing information, Alvogen Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2d0c89a2-3849-adf6-007d-aeca21cf417c) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Forsteo lagt inn som sitat | Avsnitt med kilder lagt til | [Forsteo — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/forsteo-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

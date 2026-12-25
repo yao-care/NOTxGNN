@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 435
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Treosulfan: predikert ny indikasjon Diabetisk katarakt (evidensnivå L5). Opprinnelig indikasjon: Hematopoetisk stamcelletransplantasjon"
 monitor_inn: "TREOSULFAN"
 predicted_indications: ["diabetic cataract"]
@@ -100,6 +100,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-treosulfan-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Trecondi (EMA-produktnummer EMEA/H/C/004751), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Treosulfan i kombinasjon med fludarabin er indisert som del av forbehandling (kondisjonering) før allogen hematopoetisk stamcelletransplantasjon (alloHSCT) hos voksne pasienter og hos pediatriske pasienter eldre enn én måned med malign eller ikke-malign sykdom.
+
+Kilde: [Trecondi — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/trecondi-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/004751; preparatomtale oppdatert 17/02/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-treosulfan-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Katarakt som mulig bekymring**: Alkylerende midler og kondisjoneringsregimer er assosiert med økt kataraktrisiko, noe som er relevant ved en indikasjon som diabetisk katarakt.
@@ -138,6 +150,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Grafapex (treosulfan) prescribing information, Medexus Pharma, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2d06b03c-17aa-0492-e063-6294a90abd8f) |
 | 2026-12-01 | «markedsført, N av N gyldig» → fjernet (tabellen står rett over) | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | «markedsført i Norge, N gyldige av N» → fjernet | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Trecondi lagt inn som sitat | Avsnitt med kilder lagt til | [Trecondi — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/trecondi-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

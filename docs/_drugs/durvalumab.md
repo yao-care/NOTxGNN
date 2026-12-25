@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 6
 monitor_inn: "DURVALUMAB"
 predicted_indications: ["uterine ligament adenocarcinoma", "endocervical carcinoma", "adenoid cystic carcinoma of the cervix uteri", "uterine ligament serous adenocarcinoma", "signet ring cell variant cervical mucinous adenocarcinoma", "intestinal variant cervical mucinous adenocarcinoma"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Durvalumab: predikert ny indikasjon Adenokarsinom i livmorligamentet (evidensnivå L5). Opprinnelig indikasjon: Ikke-småcellet lungekreft"
 ---
 
@@ -105,6 +105,19 @@ Imfinzi er et enkeltstoffpreparat.
 
 <!-- review:end no-lic-20261201s-durvalumab-1 -->
 
+<!-- review:begin no-lsmpc-20261225-durvalumab-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Imfinzi (EMA-produktnummer EMEA/H/C/004771), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Ikke-småcellet lungekreft (NSCLC)
+> IMFINZI i kombinasjon med platinabasert kjemoterapi som neoadjuvant behandling, etterfulgt av IMFINZI som monoterapi som adjuvant behandling, er indisert til behandling av voksne med resekterbar NSCLC med høy risiko for tilbakefall og ingen EGFR-mutasjoner eller ALK- rearrangering (for utvelgelseskriterier, se pkt. 5.1).
+
+Kilde: [Imfinzi — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/imfinzi-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/004771; preparatomtale oppdatert 10/11/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-durvalumab-1 -->
+
 ## Cytotoksisitet
 
 | Punkt | Innhold |
@@ -147,6 +160,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-12-01 | «én gyldig godkjenning for enkeltstoffet» → Imfinzi er enkeltstoffpreparat | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Imfinzi lagt inn som sitat | Avsnitt med kilder lagt til | [Imfinzi — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/imfinzi-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

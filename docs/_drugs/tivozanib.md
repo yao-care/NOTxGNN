@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 421
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Tivozanib: predikert ny indikasjon Endocervikalt karsinom (evidensnivå L5). Opprinnelig indikasjon: Nyrecellekarsinom (Carcinoma, Renal Cell)"
 monitor_inn: "TIVOZANIB"
 predicted_indications: ["endocervical carcinoma", "uterine ligament adenocarcinoma", "adenoid cystic carcinoma of the cervix uteri", "uterine ligament serous adenocarcinoma", "signet ring cell variant cervical mucinous adenocarcinoma", "cervical adenosquamous carcinoma, glassy cell variant", "uterine ligament endometrioid adenocarcinoma", "uterine ligament mucinous adenocarcinoma", "intestinal variant cervical mucinous adenocarcinoma", "cervical mucinous adenocarcinoma, minimal deviation variant"]
@@ -96,6 +96,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-tivozanib-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Fotivda (EMA-produktnummer EMEA/H/C/004131), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Fotivda er indisert hos voksne pasienter som førstelinjebehandling av avansert nyrecellekarsinom (RCC) og hos voksne pasienter som er inhibitor-naïve overfor VEGFR og mTOR signaleringsvei i henhold til sykdomsprogresjon etter en tidligere cytokinbehandling for avansert RCC.
+
+Kilde: [Fotivda — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/fotivda-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/004131; preparatomtale oppdatert 17/07/2023; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-tivozanib-1 -->
+
 ## Cytotoksisitet
 
 | Punkt | Innhold |
@@ -158,6 +170,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Fotivda (tivozanib) prescribing information, AVEO Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de77155c-ecf2-4f15-9758-21d271449d83) |
 | 2026-11-24 | Rettet: «I tillegg er den eneste norske godkjenningen kansellert, og sikkerhetsdata fra pakningsvedlegg mangler.» → «I tillegg mangler sikkerhetsdata fra pakningsvedlegg.» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-24 | Rettet: «Avklaring av markedsstatus i Norge, siden godkjenningen er kansellert» → «Avklaring av markedsstatus i Norge» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Fotivda lagt inn som sitat | Avsnitt med kilder lagt til | [Fotivda — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/fotivda-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

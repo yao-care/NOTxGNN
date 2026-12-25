@@ -6,7 +6,7 @@ nav_order: 23
 drugbank_id: DB11363
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Alectinib: predikert ny indikasjon Gingival fibromatose (evidensnivå L5). Opprinnelig indikasjon: Carcinoma, Non-Small-Cell Lung (ikke-småcellet lungekreft)"
 monitor_inn: "Alectinib"
 predicted_indications: ["fibromatosis, gingival", "fibroma of lung", "hamartoma of lung", "lung benign neoplasm", "lung germ cell tumor", "pulmonary sulcus neoplasm", "Leukomelanoderma-infantilism-intellectual disability-hypodontia-hypotrichosis syndrome", "inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia", "junctional epidermolysis bullosa"]
@@ -121,6 +121,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-alectinib-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Alecensa (EMA-produktnummer EMEA/H/C/004164), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Adjuvant behandling av resekterbar ikke-småcellet lungekreft (NSCLC)
+> Alecensa som monoterapi er indisert som adjuvant behandling etter fullstendig tumorreseksjon hos voksne pasienter med ALK-positiv NSCLC med høy risiko for tilbakefall (se pkt. 5.1 for seleksjonskriterier).
+
+Kilde: [Alecensa — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/alecensa-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/004164; preparatomtale oppdatert 08/06/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-alectinib-1 -->
+
 ## Cytotoksisitet
 
 | Punkt | Innhold |
@@ -187,6 +200,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-24 | Fjernet: «&#124; Antall autorisasjoner &#124; 1 (kansellert) &#124;» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-24 | Fjernet: «I tillegg er den eneste autorisasjonen i Norge/EØS kansellert.» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-24 | Fjernet: «Avklaring av årsaken til kansellert status i Norge/EØS» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Alecensa lagt inn som sitat | Avsnitt med kilder lagt til | [Alecensa — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/alecensa-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

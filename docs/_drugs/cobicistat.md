@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "COBICISTAT"
 predicted_indications: ["simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Cobicistat: predikert ny indikasjon Simianimmunsviktvirus-infeksjon (simian immunodeficiency virus infection) (evidensnivå L5). Opprinnelig indikasjon: HIV Infections"
 ---
 
@@ -84,6 +84,20 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
+<!-- review:begin no-lsmpc-20261225-cobicistat-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Tybost (EMA-produktnummer EMEA/H/C/002572), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Tybost er indisert som en farmakokinetisk forsterker av atazanavir 300 mg én gang per dag eller darunavir 800 mg én gang per dag som en del av antiretroviral kombinasjonsterapi for humant immunsviktvirus-1 (HIV-1) hos voksne og ungdom, 12 år og eldre:
+> • veier minst 35 kg og samtidig administrering medatazanavir eller
+> • veier minst 40 kg og samtidig administrering med darunavir.
+
+Kilde: [Tybost — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/tybost-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/002572; preparatomtale oppdatert 14/02/2023; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-cobicistat-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Legemiddelinteraksjoner**: 100 interaksjoner er registrert. Blant de viktigste (alvorlig nivå) er loperamid, triamcinolon, cisaprid og budesonid. Flere moderate interaksjoner er også registrert, blant annet med hydrokortison, aprepitant, betametason, deksametason, klaritromycin, repaglinid og metoklopramid.
@@ -107,11 +121,12 @@ Prediksjonen bygger kun på modellscore uten støtte fra kliniske studier eller 
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Tybost (cobicistat) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3784c35c-e87f-410c-900b-8fd6313c6010) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Tybost lagt inn som sitat | Avsnitt med kilder lagt til | [Tybost — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/tybost-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

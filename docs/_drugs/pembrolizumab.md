@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 318
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Pembrolizumab: predikert ny indikasjon Gingival fibromatose (evidensnivå L5). Opprinnelig indikasjon: Melanom"
 monitor_inn: "PEMBROLIZUMAB"
 predicted_indications: ["fibromatosis, gingival", "inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia", "hamartoma of lung", "fibroma of lung", "lung benign neoplasm", "ovarioleukodystrophy", "lung germ cell tumor", "pulmonary sulcus neoplasm", "Leukomelanoderma-infantilism-intellectual disability-hypodontia-hypotrichosis syndrome"]
@@ -106,6 +106,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-pembrolizumab-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Keytruda (EMA-produktnummer EMEA/H/C/003820), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Melanom
+> KEYTRUDA som monoterapi er indisert til behandling av voksne og ungdom i alderen 12 år og eldre med avansert (inoperabelt eller metastatisk) melanom.
+
+Kilde: [Keytruda — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/keytruda-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/003820; preparatomtale oppdatert 17/11/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-pembrolizumab-1 -->
+
 ## Cytotoksisitet
 
 | Punkt | Innhold |
@@ -162,6 +175,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-24 | Fjernet: «&#124; Antall tillatelser &#124; 1 (kansellert) &#124;» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-24 | Rettet: «Avklaring av norsk markedsstatus, siden den registrerte tillatelsen er kansellert» → «Avklaring av norsk markedsstatus» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-12-01 | «markedsført, N av N gyldig» → fjernet (tabellen står rett over) | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Keytruda lagt inn som sitat | Avsnitt med kilder lagt til | [Keytruda — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/keytruda-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

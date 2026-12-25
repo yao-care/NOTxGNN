@@ -5,7 +5,7 @@ parent: Høy evidens (L1-L2)
 nav_order: 316
 evidence_level: L1
 indication_count: 9
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 monitor_inn: "PEGINTERFERON ALFA-2A"
 predicted_indications: ["hepatitis E virus infection", "hepatitis A virus infection", "hepatitis, viral, animal", "Omsk hemorrhagic fever", "Kyasanur forest disease", "heart conduction disease", "heart neoplasm", "heart valve disease", "congenital anomaly of ventricular septum"]
 description: "Peginterferon Alfa-2A: predikert ny indikasjon Hepatitis E virus infection (evidensnivå L1). Opprinnelig indikasjon: Hepatitis C, Chronic"
@@ -119,6 +119,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-peginterferon_alfa-2a-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Pegasys (EMA-produktnummer EMEA/H/C/000395), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Polycytemia vera
+> Pegasys er indisert som monoterapi hos voksne til behandling av polycytemia vera.
+
+Kilde: [Pegasys — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/pegasys-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000395; preparatomtale oppdatert 22/09/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-peginterferon_alfa-2a-1 -->
+
 ## Sikkerhetsvurderinger
 
 **Legemiddelinteraksjoner:** Det er registrert 100 interaksjoner. Blant de som er klassifisert som alvorlige (Major) er:
@@ -187,6 +200,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-24 | Fjernet: «Markedsstatusen i Norge er imidlertid «kun kansellert», så tilgjengelighet må avklares.» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-24 | Rettet: «Verifisere tilgjengelighet og regulatorisk status (godkjenningen er kansellert)» → «Verifisere tilgjengelighet og regulatorisk status» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Pegasys lagt inn som sitat | Avsnitt med kilder lagt til | [Pegasys — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/pegasys-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

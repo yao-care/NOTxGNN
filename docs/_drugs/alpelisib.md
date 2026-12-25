@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 27
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Alpelisib: predikert ny indikasjon Pulmonal hypertensjon (evidensnivå L5). Opprinnelig indikasjon: Brystkreft (Breast Neoplasms)"
 monitor_inn: "ALPELISIB"
 predicted_indications: ["pulmonary hypertension"]
@@ -91,6 +91,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-alpelisib-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Piqray (EMA-produktnummer EMEA/H/C/004804), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Piqray er indisert i kombinasjon med fulvestrant til behandling av postmenopausale kvinner, samt menn, med hormonreseptor (HR)-positiv, human epidermal vekstfaktorreseptor 2 (HER2)-negativ lokalavansert eller metastatisk brystkreft med en PIK3CA-mutasjon etter sykdomsprogresjon etter et endokrinbasert regime (se pkt. 5.1, og for biomarkørbasert pasientutvalg se pkt. 4.2).
+
+Kilde: [Piqray — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/piqray-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/004804; preparatomtale oppdatert 16/09/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-alpelisib-1 -->
+
 ## Cytotoksisitet
 
 | Punkt | Innhold |
@@ -148,6 +160,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-06 | Fjernet: «I tillegg er den eneste norske autorisasjonen opphevet» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Piqray (alpelisib) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b20b4e18-7a4b-4500-a08f-06c6dab0ee5b) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Piqray lagt inn som sitat | Avsnitt med kilder lagt til | [Piqray — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/piqray-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

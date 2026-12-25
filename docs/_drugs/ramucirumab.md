@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 345
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "RAMUCIRUMAB"
 predicted_indications: ["uterine ligament adenocarcinoma", "endocervical carcinoma", "adenoid cystic carcinoma of the cervix uteri", "uterine ligament serous adenocarcinoma", "signet ring cell variant cervical mucinous adenocarcinoma", "cervical adenosquamous carcinoma, glassy cell variant", "uterine ligament endometrioid adenocarcinoma", "uterine ligament clear cell adenocarcinoma", "uterine ligament mucinous adenocarcinoma", "intestinal variant cervical mucinous adenocarcinoma"]
 description: "Ramucirumab: predikert ny indikasjon Adenokarsinom i livmorligamentet (uterine ligament adenocarcinoma) (evidensnivå L5). Opprinnelig indikasjon: Stomach Neoplasms"
@@ -88,6 +88,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- review:end no-lic-20261124b-ramucirumab-1 -->
 
+<!-- review:begin no-lsmpc-20261225-ramucirumab-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Cyramza (EMA-produktnummer EMEA/H/C/002829), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Ventrikkelkreft
+> Cyramza i kombinasjon med paklitaksel er indisert til behandling av voksne pasienter med avansert ventrikkelkreft eller adenokarsinom i gastroøsofageal overgang, med sykdomsprogresjon etter tidligere platina- og fluoropyrimidinkjemoterapi (se pkt. 5.1).
+
+Kilde: [Cyramza — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/cyramza-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/002829; preparatomtale oppdatert 16/01/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-ramucirumab-1 -->
+
 ## Cytotoksisitet
 
 | Punkt | Innhold |
@@ -146,6 +159,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-24 | Fjernet: «Godkjenningen er registrert som kansellert (produsent: Eli Lilly Nederland B.V.).» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-24 | Rettet: «Markedsgodkjenningen i Norge er kansellert, og mekanismedata og preparatomtale mangler.» → «Mekanismedata og preparatomtale mangler.» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-24 | Rettet: «Avklare årsaken til at godkjenningen i Norge er kansellert og om tilgang er mulig» → «Avklare om tilgang er mulig» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Cyramza lagt inn som sitat | Avsnitt med kilder lagt til | [Cyramza — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/cyramza-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

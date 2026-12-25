@@ -6,7 +6,7 @@ nav_order: 153
 drugbank_id: DB00442
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "ENTECAVIR"
 predicted_indications: ["chronic hepatitis C virus infection", "HIV infectious disease", "hepatitis C virus infection", "feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "hepatitis, viral, animal", "hepatitis E virus infection", "hepatitis A virus infection"]
 description: "Entecavir: predikert ny indikasjon Kronisk hepatitt C-virusinfeksjon (chronic hepatitis C virus infection) (evidensnivå L5). Opprinnelig indikasjon: Hepatitis B"
@@ -105,6 +105,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
+<!-- review:begin no-lsmpc-20261225-entecavir-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Baraclude (EMA-produktnummer EMEA/H/C/000623), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Baraclude er indisert for behandling av kronisk hepatitt B-virusinfeksjon (HBV) (se pkt. 5.1) hos voksne med:
+> ▪ kompensert leversykdom og tegn på aktiv viral replikasjon, vedvarende forhøyede serumalaninaminotransferase (ALAT)-nivåer og histologiske tegn på aktiv inflammasjon og/eller fibrose.
+
+Kilde: [Baraclude — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/baraclude-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000623; preparatomtale oppdatert 03/12/2025; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-entecavir-1 -->
+
 ## Sikkerhetsvurderinger
 
 Det er ikke funnet data fra pakningsvedlegg om advarsler eller kontraindikasjoner. Se preparatomtalen for slik informasjon.
@@ -142,6 +155,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Baraclude (entecavir) prescribing information, E.R. Squibb & Sons, L.L.C.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=046e61c9-9298-4b2e-b76e-b26b81fecd20) |
 | 2026-12-01 | «markedsført, … gyldige» → henvisning til hurtigoversikt og tabell | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Baraclude lagt inn som sitat | Avsnitt med kilder lagt til | [Baraclude — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/baraclude-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

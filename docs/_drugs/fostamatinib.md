@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 181
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Fostamatinib: predikert ny indikasjon Autosomal trombocytopeni med normale blodplater (evidensnivå L5). Opprinnelig indikasjon: Trombocytopeni"
 monitor_inn: "Fostamatinib"
 predicted_indications: ["autosomal thrombocytopenia with normal platelets", "non-syndromic esophageal malformation"]
@@ -102,6 +102,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-fostamatinib-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Tavlesse (EMA-produktnummer EMEA/H/C/005012), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> TAVLESSE er indisert til behandling av kronisk immunologisk trombocytopeni (ITP) hos voksne pasienter som er refraktære overfor annen behandling (se pkt. 5.1).
+
+Kilde: [Tavlesse — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/tavlesse-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/005012; preparatomtale oppdatert 02/12/2024; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-fostamatinib-1 -->
+
 ## Sikkerhetsvurderinger
 
 ### Legemiddelinteraksjoner
@@ -151,6 +163,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-24 | Fjernet: «I tillegg er den eneste norske godkjenningen kansellert.» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-24 | Fjernet: «Avklaring av hvorfor godkjenningen i Norge ble kansellert, og om en ny godkjenning er aktuell» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-12-01 | «markedsført, N av N gyldig» → fjernet (tabellen står rett over) | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Tavlesse lagt inn som sitat | Avsnitt med kilder lagt til | [Tavlesse — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/tavlesse-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

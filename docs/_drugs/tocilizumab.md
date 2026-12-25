@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 423
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "TOCILIZUMAB"
 predicted_indications: ["ankylosing spondylitis", "hypermobility of coccyx", "inflammatory spondylopathy", "Kummell disease", "vertebral disease"]
 description: "Tocilizumab: predikert ny indikasjon Ankyloserende spondylitt (ankylosing spondylitis) (evidensnivå L5). Opprinnelig indikasjon: Arthritis, Rheumatoid"
@@ -99,6 +99,21 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
+<!-- review:begin no-lsmpc-20261225-tocilizumab-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Avtozma (EMA-produktnummer EMEA/H/C/006196), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Revmatoid artritt (RA)
+> Avtozma, i kombinasjon med metotreksat, er indisert til:
+> • behandling av alvorlig, aktiv og progressiv RA hos voksne som ikke tidligere er behandlet med metotreksat (MTX).
+> • behandling av moderat til alvorlig, aktiv RA hos voksne pasienter som enten ikke har respondert tilfredsstillende på eller som har vist intoleranse for tidligere terapi med ett eller flere sykdomsmodifiserende antirevmatiske legemidler (DMARD) eller tumornekrosefaktor (TNF)- antagonister.
+
+Kilde: [Avtozma — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/avtozma-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/006196; preparatomtale oppdatert 18/09/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-tocilizumab-1 -->
+
 ## Sikkerhetsvurderinger
 
 Tilgjengelige data om legemiddelinteraksjoner viser 100 registrerte interaksjoner. Blant dem som er hentet ut, er følgende de viktigste:
@@ -128,11 +143,12 @@ For advarsler og kontraindikasjoner, se preparatomtalen.
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Avtozma (tocilizumab) prescribing information, CELLTRION USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=581c288f-8015-40ef-a4c3-683c96db193d) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Avtozma lagt inn som sitat | Avsnitt med kilder lagt til | [Avtozma — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/avtozma-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

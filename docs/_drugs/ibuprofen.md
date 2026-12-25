@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 203
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Ibuprofen: predikert ny indikasjon Akromesomelisk dysplasi, Hunter-Thompson-type (evidensnivå L5). Opprinnelig indikasjon: Persistent ductus arteriosus (Ductus Arteriosus, Patent)"
 monitor_inn: "IBUPROFEN"
 predicted_indications: ["acromesomelic dysplasia, Hunter-Thompson type", "brachyolmia-amelogenesis imperfecta syndrome", "myosclerosis", "brachyolmia", "brachydactyly-syndactyly syndrome", "pseudoachondroplasia", "colobomatous microphthalmia-rhizomelic dysplasia syndrome"]
@@ -94,6 +94,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-ibuprofen-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Pedea (EMA-produktnummer EMEA/H/C/000549), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Behandling av hemodynamisk signifikant persisterende ductus arteriosus hos premature nyfødte spedbarn med gestasjonsalder under 34 uker.
+
+Kilde: [Pedea — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/pedea-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000549; preparatomtale oppdatert 25/11/2025; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-ibuprofen-1 -->
+
 ## Sikkerhetsvurderinger
 
 **Kontraindikasjoner fra kunnskapsgrafen** (hentet fra TxGNN/PrimeKG-relasjoner mellom legemiddel og sykdom, ikke fra preparatomtale). Blant annet:
@@ -144,6 +156,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Caldolor (ibuprofen) prescribing information, Cumberland Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1eaa7790-f1a1-4f51-b10a-cbbaf033f684) |
 | 2026-12-01 | «markedsført i Norge, N gyldige av N» → fjernet | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Pedea lagt inn som sitat | Avsnitt med kilder lagt til | [Pedea — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/pedea-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

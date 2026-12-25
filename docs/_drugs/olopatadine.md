@@ -6,7 +6,7 @@ nav_order: 297
 drugbank_id: DB00768
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Olopatadine: predikert ny indikasjon Rosacea-konjunktivitt (evidensnivå L5). Opprinnelig indikasjon: Allergisk konjunktivitt"
 monitor_inn: "Olopatadine"
 predicted_indications: ["rosacea conjunctivitis"]
@@ -101,6 +101,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-olopatadine-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Opatanol (EMA-produktnummer EMEA/H/C/000407), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Behandling av okulære tegn og symptomer på sesongbetinget allergisk konjunktivitt.
+
+Kilde: [Opatanol — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/opatanol-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000407; preparatomtale oppdatert 22/01/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-olopatadine-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Kontraindikasjoner fra kunnskapsgraf (ikke fra preparatomtale)**: TxGNN-kunnskapsgrafen (PrimeKG) har registrert kontraindikasjonskoblinger til følgende sykdommer: sykdom i nedre luftveier, sykdom i paranasale bihuler, sykdom i nesehulen og sykdom i øvre luftveier. Disse bør verifiseres mot preparatomtalen.
@@ -148,6 +160,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-24 | Rettet: «I tillegg er den eneste kjente godkjenningen i Norge kansellert, og sikkerhetsdata fra preparatomtale mangler.» → «I tillegg mangler sikkerhetsdata fra preparatomtale.» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-24 | Rettet: «Avklaring av markedsstatus, siden dagens godkjenning er kansellert» → «Avklaring av markedsstatus» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-12-01 | «… gyldig …, markedsført» → fjernet (tabellen står rett over) | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Opatanol lagt inn som sitat | Avsnitt med kilder lagt til | [Opatanol — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/opatanol-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

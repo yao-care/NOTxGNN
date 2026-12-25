@@ -6,7 +6,7 @@ nav_order: 102
 drugbank_id: DB00758
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Clopidogrel: predikert ny indikasjon Migrene med hjernestammeaura (evidensnivå L5). Opprinnelig indikasjon: Perifer karsykdom, hjerneslag, hjerteinfarkt…"
 monitor_inn: "CLOPIDOGREL"
 predicted_indications: ["migraine with brainstem aura", "migraine disorder", "osteoarthritis", "tendinitis", "idiopathic granulomatous myositis", "myositis fibrosa", "rheumatoid arthritis"]
@@ -141,6 +141,23 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-clopidogrel-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Clopidogrel BGR (previously Zylagren) (EMA-produktnummer EMEA/H/C/001138), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Sekundærprofylakse av aterotrombotiske hendelser:
+> Klopidogrel er indisert hos:
+> - Voksne pasienter med hjerteinfarkt (fra noen få dager til mindre enn 35 dager), hjerneinfarkt (fra 7 dager til mindre enn 6 måneder) eller etablert perifer arteriell sykdom.
+> - Voksne pasienter med akutt koronarsyndrom:
+> - Akutt koronarsyndrom uten ST-segment elevasjon (ustabil angina eller hjerteinfarkt uten Q- takk), inkludert pasienter med innlagt stent etter perkutan koronar intervensjon (PCI), i kombinasjon med acetylsalisylsyre (ASA).
+> - Akutt hjerteinfarkt med ST-segment elevasjon i kombinasjon med ASA til pasienter med behov for medisinsk trombolytisk behandling.
+
+Kilde: [Clopidogrel BGR (previously Zylagren) — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/clopidogrel-bgr-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/001138; preparatomtale oppdatert 11/03/2020; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-clopidogrel-1 -->
+
 ## Sikkerhetsvurderinger
 
 **Mulige kontraindikasjoner (fra kunnskapsgrafen, ikke fra preparatomtale):** akutt leversvikt, hepatitt, blodkoagulasjonssykdom, skade/traume, trombocytopenisk purpura, aktivt magesår og intrakraniell blødning.
@@ -173,11 +190,12 @@ Blødningsrisiko er en sentral bekymring, spesielt ved kombinasjon med acetylsal
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Plavix (clopidogrel) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de8b0b67-eb25-4684-83b5-7ad785314227) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Clopidogrel BGR (previously Zylagren) lagt inn som sitat | Avsnitt med kilder lagt til | [Clopidogrel BGR (previously Zylagren) — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/clopidogrel-bgr-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

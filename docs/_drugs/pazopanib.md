@@ -5,7 +5,7 @@ parent: Høy evidens (L1-L2)
 nav_order: 313
 evidence_level: L2
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "PAZOPANIB"
 predicted_indications: ["liposarcoma", "ovarian myxoid liposarcoma", "heart fibrosarcoma", "fibroblastic neoplasm", "kidney fibrosarcoma", "dermatofibrosarcoma protuberans"]
 description: "Pazopanib: predikert ny indikasjon Liposarkom (liposarcoma) (evidensnivå L2). Opprinnelig indikasjon: Carcinoma, Renal Cell"
@@ -116,6 +116,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-pazopanib-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Votrient (EMA-produktnummer EMEA/H/C/001141), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Nyrecellekarsinom (RCC)
+> Votrient er indisert til førstelinjebehandling av avansert nyrecellekarsinom (RCC) hos voksne og til pasienter som tidligere har fått cytokinbehandling for avansert sykdom.
+
+Kilde: [Votrient — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/votrient-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/001141; preparatomtale oppdatert 28/10/2025; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-pazopanib-1 -->
+
 ## Cytotoksisitet
 
 | Punkt | Innhold |
@@ -163,6 +176,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Votrient (pazopanib hydrochloride) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=eeaaaf38-fb86-4d9f-a19d-0f61daac2fd7) |
 | 2026-12-01 | «én lisens, gyldig» → fjernet | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Votrient lagt inn som sitat | Avsnitt med kilder lagt til | [Votrient — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/votrient-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

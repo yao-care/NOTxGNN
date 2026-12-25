@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 407
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Temsirolimus: predikert ny indikasjon Liposarkom (evidensnivå L5). Opprinnelig indikasjon: Nyrecellekarsinom"
 monitor_inn: "TEMSIROLIMUS"
 predicted_indications: ["liposarcoma", "ovarian myxoid liposarcoma", "vulva sarcoma"]
@@ -104,6 +104,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-temsirolimus-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Torisel (EMA-produktnummer EMEA/H/C/000799), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Nyrecellekarsinom
+> Torisel er indisert for førstelinjebehandling av voksne pasienter med langtkommet nyrecellekarsinom (RCC) som har minst tre av seks prognostiske risikofaktorer (se pkt. 5.1).
+
+Kilde: [Torisel — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/torisel-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000799; preparatomtale oppdatert 08/12/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-temsirolimus-1 -->
+
 ## Cytotoksisitet
 
 | Punkt | Innhold |
@@ -165,6 +178,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-06 | Fjernet: «I tillegg er den eneste norske/europeiske tillatelsen avregistrert, og s» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-06 | Fjernet: «siden tillatelsen er avregistrert» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: temsirolimus prescribing information, Fresenius Kabi USA, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1c207bed-10e3-46f0-ad2c-69d5e5c97736) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Torisel lagt inn som sitat | Avsnitt med kilder lagt til | [Torisel — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/torisel-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 428
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Toremifene: predikert ny indikasjon HIV-infeksjon (evidensnivå L5). Opprinnelig indikasjon: Brystkreft (Breast Neoplasms)"
 monitor_inn: "TOREMIFENE"
 predicted_indications: ["HIV infectious disease"]
@@ -95,6 +95,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-toremifene-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Fareston (EMA-produktnummer EMEA/H/C/000091), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Førstelinje hormonbehandling av hormonavhengig, metastaserende brystkreft hos postmenopausale pasienter. Fareston anbefales ikke til pasienter med tumorer som er østrogenreseptornegative.
+
+Kilde: [Fareston — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/fareston-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000091; preparatomtale oppdatert 30/07/2024; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-toremifene-1 -->
+
 ## Cytotoksisitet
 
 | Punkt | Innhold |
@@ -153,6 +165,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-06 | Fjernet: «Kombinert med at godkjenningen i Norge er opphevet og at QT-risiko og mange interaksjoner begrenser praktisk bruk, er evidensen for svak til» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Fareston (toremifene citrate) prescribing information, Kyowa Kirin, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2cab8dd1-3a10-48e6-86ce-0e5275ed49e5) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Fareston lagt inn som sitat | Avsnitt med kilder lagt til | [Fareston — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/fareston-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

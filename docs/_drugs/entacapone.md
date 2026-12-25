@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 152
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-30
+last_modified_at: 2026-12-25
 description: "Entacapone: predikert ny indikasjon PLA2G6-assosiert nevrodegenerasjon (evidensnivå L5). Opprinnelig indikasjon: Parkinsons sykdom"
 monitor_inn: "ENTACAPONE"
 predicted_indications: ["PLA2G6-associated neurodegeneration", "Rasmussen subacute encephalitis", "myelitis", "paralysis agitans, juvenile, of Hunt", "transaldolase deficiency", "lethal infantile mitochondrial myopathy", "Lewy body dementia", "fructose-1,6-bisphosphatase deficiency", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "progressive supranuclear palsy-corticobasal syndrome"]
@@ -139,6 +139,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-entacapone-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Comtan (EMA-produktnummer EMEA/H/C/000171), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Entakapon er indisert som adjuvans til levodopa/benserazid eller levodopa/karbidopa hos voksne pasienter med Parkinsons sykdom og motoriske ”end-of-dose”-fluktuasjoner, som ikke kan stabiliseres med disse kombinasjonene.
+
+Kilde: [Comtan — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/comtan-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000171; preparatomtale oppdatert 07/05/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-entacapone-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Kontraindikasjoner fra kunnskapsgraf (ikke preparatomtale):** TxGNN-kunnskapsgrafen (PrimeKG) knytter entakapon til kontraindikasjoner ved blant annet ortostatisk hypotensjon, multisystematrofi, legemiddelindusert dyskinesi, epilepsi, psykotiske lidelser, lever- og nyresykdom, magesår/ulcus, åpenvinklet og trangvinklet glaukom, diabetes og diabetisk ketoacidose, hjerteinfarkt og hjerteledningsforstyrrelser, plutselig hjertestans, melanom, hemoglobinopati og diaré. Dette er grafbaserte koblinger og ikke etiketttekst.
@@ -179,6 +191,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-06 | Fjernet: «Alle de syv registrerte godkjenningene er annullert» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-06 | Fjernet: «siden alle norske godkjenninger er annullert» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: entacapone prescribing information, Rising Pharma Holdings, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ee02a04a-4b42-4cfa-8d9d-b1459c0ee9fd) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Comtan lagt inn som sitat | Avsnitt med kilder lagt til | [Comtan — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/comtan-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

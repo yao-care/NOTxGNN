@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "DESLORATADINE"
 predicted_indications: ["nasal cavity disease", "recalcitrant atopic dermatitis", "IgE responsiveness, atopic", "rosacea conjunctivitis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Desloratadine: predikert ny indikasjon Nesehulesykdom (nasal cavity disease) (evidensnivå L5). Opprinnelig indikasjon: Rhinitis, Allergic, Perennial"
 ---
 
@@ -90,6 +90,20 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
+<!-- review:begin no-lsmpc-20261225-desloratadine-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Aerius (EMA-produktnummer EMEA/H/C/000313), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Aerius er indisert hos voksne og ungdom fra og med 12 år for symptomlindring ved:
+> - allergisk rhinitt (se pkt. 5.1)
+> - urtikaria (se pkt. 5.1)
+
+Kilde: [Aerius — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/aerius-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000313; preparatomtale oppdatert 19/03/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-desloratadine-1 -->
+
 ## Sikkerhetsvurderinger
 
 **Legemiddelinteraksjoner:** Interaksjonsoppslaget ga 100 treff, men alvorlighetsgrad er ikke klassifisert (ukjent nivå). Eksempler på legemidler i listen: kalsitriol, fentermin, pantoprazol, doksycyklin, klotrimazol, morfin, metformin, omeprazol, rosiglitazon og lansoprazol.
@@ -114,11 +128,12 @@ Prediksjonen er bred og uspesifikk og overlapper trolig med kjent bruk ved aller
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Desloratadine Oral Solution (desloratadine) prescribing information, INA Pharmaceutics, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=41d5e0d4-6188-847b-e063-6294a90a2e2f) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Aerius lagt inn som sitat | Avsnitt med kilder lagt til | [Aerius — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/aerius-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

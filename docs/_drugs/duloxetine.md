@@ -6,7 +6,7 @@ nav_order: 134
 drugbank_id: DB00476
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Duloxetine: predikert ny indikasjon Benign paroksysmal torticollis hos spedbarn (evidensnivå L5). Opprinnelig indikasjon: Nevralgi, diabetisk nevropati, alvorlig depressiv lidelse…"
 monitor_inn: "DULOXETINE"
 predicted_indications: ["benign paroxysmal torticollis of infancy", "agoraphobia", "obsessive-compulsive disorder", "paranoid personality disorder", "schizotypal personality disorder", "histrionic personality disorder (disease)", "schizoid personality disorder", "Ohdo syndrome and variants", "ligneous conjunctivitis", "blepharophimosis - intellectual disability syndrome, Ohdo type"]
@@ -112,6 +112,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-duloxetine-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Cymbalta (EMA-produktnummer EMEA/H/C/000572), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Behandling av depressive lidelser.
+> Behandling av smerter ved perifer diabetisk nevropati.
+
+Kilde: [Cymbalta — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/cymbalta-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000572; preparatomtale oppdatert 09/07/2024; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-duloxetine-1 -->
+
 ## Sikkerhetshensyn
 
 **Tilstander registrert som kontraindikasjoner i kunnskapsgrafen (PrimeKG).** Dette er ikke hentet fra preparatomtalen:
@@ -156,6 +169,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Duloxetine Delayed-Release (duloxetine hydrochloride) prescribing information, Golden State Medical Supply, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=00628e5e-4c5b-2573-e063-6294a90a0e3b) |
 | 2026-11-24 | Fjernet: «&#124; Antall tillatelser &#124; 5 (alle kansellert) &#124;» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-12-01 | «alle fem gyldige, 5 av 5» → sentrale EU-tillatelser, henvisning til tabellen | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Cymbalta lagt inn som sitat | Avsnitt med kilder lagt til | [Cymbalta — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/cymbalta-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

@@ -8,7 +8,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "Avatrombopag"
 predicted_indications: ["marcothrombocytopenia with mitral valve insufficiency", "hereditary thrombocytopenia with normal platelets", "transient neonatal thrombocytopenia", "dense granule disease", "amyotrophic lateral sclerosis", "bilateral parasagittal parieto-occipital polymicrogyria", "lower motor neuron syndrome with late-adult onset", "Mills syndrome", "monomelic amyotrophy"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Avatrombopag: predikert ny indikasjon Makrotrombocytopeni med mitralklaffinsuffisiens (marcothrombocytopenia with mitral valve insufficiency) (evidensnivå L5). Opprinnelig indikasjon: Thrombocytopeni"
 ---
 
@@ -81,6 +81,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
+<!-- review:begin no-lsmpc-20261225-avatrombopag-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Doptelet (EMA-produktnummer EMEA/H/C/004722), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Doptelet er indisert til behandling av alvorlig trombocytopeni hos voksne pasienter med kronisk leversykdom som har en invasiv prosedyre planlagt.
+> Doptelet er indisert til behandling av primær kronisk immunologisk trombocytopeni (ITP) hos voksne pasienter som er refraktære overfor andre behandlinger (f.eks. kortikosteroider, immunoglobuliner).
+
+Kilde: [Doptelet — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/doptelet-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/004722; preparatomtale oppdatert 30/06/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-avatrombopag-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Legemiddelinteraksjoner:** Dataene viser kun at avatrombopag virker på trombopoietinreseptoren (MPL); ingen spesifikke legemiddelinteraksjoner med nivåangivelse er registrert.
@@ -104,11 +117,12 @@ Prediksjonen bygger kun på modellscore uten støtte fra kliniske studier eller 
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra databasen ChEMBL | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde (revidert 2026-11-20; tidligere versjon er lagret i posten) | [ChEMBL CHEMBL2103883 (avatrombopag): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2103883) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Doptelet lagt inn som sitat | Avsnitt med kilder lagt til | [Doptelet — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/doptelet-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

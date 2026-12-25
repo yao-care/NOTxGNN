@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 399
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Tasimelteon: predikert ny indikasjon Bilateral parasagittal parieto-occipital polymikrogyri (evidensnivå L5). Opprinnelig indikasjon: Søvnforstyrrelser, døgnrytme"
 monitor_inn: "TASIMELTEON"
 predicted_indications: ["bilateral parasagittal parieto-occipital polymicrogyria", "insomnia (disease)", "amyotrophic lateral sclerosis", "endogenous depression", "axial spondylometaphyseal dysplasia", "monomelic amyotrophy", "lower motor neuron syndrome with late-adult onset", "Mills syndrome", "amyotrohpic lateral sclerosis type 22"]
@@ -93,6 +93,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-tasimelteon-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Hetlioz (EMA-produktnummer EMEA/H/C/003870), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> HETLIOZ er indisert for behandling av frittløpende døgnrytme («non-24-hour sleep-wake disorder», eller non-24) hos helt blinde voksne.
+
+Kilde: [Hetlioz — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/hetlioz-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/003870; preparatomtale oppdatert 04/12/2025; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-tasimelteon-1 -->
+
 ## Sikkerhetsvurderinger
 
 Data om advarsler og kontraindikasjoner fra preparatomtalen er ikke tilgjengelige. Se preparatomtalen for fullstendig sikkerhetsinformasjon.
@@ -140,6 +152,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-12 | Fjernet: «Legemidlet har dessuten bare en opphørt godkjenning i Norge» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-12 | Fjernet: «Avklaring av dagens markedsstatus i Norge, siden den eneste godkjenningen er opphørt» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-20 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Hetlioz (tasimelteon) prescribing information, Vanda Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ca4a9b63-708e-49e9-8f9b-010625443b90) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Hetlioz lagt inn som sitat | Avsnitt med kilder lagt til | [Hetlioz — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/hetlioz-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

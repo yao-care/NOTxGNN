@@ -7,7 +7,7 @@ evidence_level: L2
 indication_count: 10
 monitor_inn: "MYCOPHENOLATE MOFETIL"
 predicted_indications: ["HIV infectious disease", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "bone Paget disease", "simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "multiple sclerosis", "hemosiderosis", "Heiner syndrome", "African iron overload", "neonatal hemochromatosis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Mycophenolate Mofetil: predikert ny indikasjon HIV-infeksjon (HIV infectious disease) (evidensnivå L2). Opprinnelig indikasjon: Graft Rejection"
 ---
 
@@ -98,6 +98,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
+<!-- review:begin no-lsmpc-20261225-mycophenolate_mofetil-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for CellCept (EMA-produktnummer EMEA/H/C/000082), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> CellCept er indisert i kombinasjon med ciklosporin og kortikosteroider som profylakse mot akutt avstøtningsreaksjon hos voksne og pediatriske (1 til 18 års alder) pasienter etter allogen nyre-, hjerte- eller levertransplantasjon.
+
+Kilde: [CellCept — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/cellcept-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000082; preparatomtale oppdatert 11/11/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-mycophenolate_mofetil-1 -->
+
 ## Sikkerhetsvurderinger
 
 **Legemiddelinteraksjoner:** Totalt 92 interaksjoner er registrert. Blant dem som er hentet frem:
@@ -123,11 +135,12 @@ Mykofenolat har en plausibel mekanistisk begrunnelse ved HIV, men de registrerte
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-20 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Myhibbin (mycophenolate mofetil) prescribing information, Azurity Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d9af72d6-7b3e-4c08-94b9-1d8b499cb7f9) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for CellCept lagt inn som sitat | Avsnitt med kilder lagt til | [CellCept — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/cellcept-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

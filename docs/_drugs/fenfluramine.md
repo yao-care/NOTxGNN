@@ -6,7 +6,7 @@ nav_order: 172
 drugbank_id: DB00574
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Fenfluramine: predikert ny indikasjon Proksimalt 16p11.2-mikrodelesjonssyndrom (evidensnivå L5). Opprinnelig indikasjon: Myoklonisk epilepsi (Epilepsies, Myoclonic)"
 monitor_inn: "Fenfluramine"
 predicted_indications: ["proximal 16p11.2 microdeletion syndrome", "hypervitaminosis", "obsolete hypertelorism (disease)", "frontorhiny"]
@@ -101,6 +101,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-fenfluramine-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Fintepla (EMA-produktnummer EMEA/H/C/003933), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Fintepla er indisert til behandling av epileptiske anfall forbundet med Dravets syndrom og Lennox- Gastauts syndrom som tilleggsbehandling til andre antiepileptika hos pasienter i alderen 2 år og eldre.
+
+Kilde: [Fintepla — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/fintepla-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/003933; preparatomtale oppdatert 18/11/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-fenfluramine-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Kontraindikasjoner fra kunnskapsgrafen (TxGNN/PrimeKG, ikke preparatomtale):** Grafen knytter fenfluramin til kontraindikasjoner ved hypertensjon, pulmonal hypertensjon, rusmiddelmisbruk/avhengighet, diabetes mellitus type 1 og type 2, diabetisk ketoacidose og glaukom. Dette bør verifiseres mot preparatomtalen.
@@ -141,6 +153,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Fintepla (fenfluramine) prescribing information, UCB, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e88f360e-33ad-4cd6-b2de-5ef885857c5d) |
 | 2026-12-01 | «markedsført som Fintepla» → i EMAs data som Fintepla | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | «markedsført, 1 av 1; sikkerhetsdata mangler» → sikkerhetsdata mangler | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Fintepla lagt inn som sitat | Avsnitt med kilder lagt til | [Fintepla — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/fintepla-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

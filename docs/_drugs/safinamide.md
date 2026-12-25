@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 375
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Safinamide: predikert ny indikasjon Rasmussens subakutte encefalitt (evidensnivå L5). Opprinnelig indikasjon: Parkinsons sykdom"
 monitor_inn: "safinamide"
 predicted_indications: ["Rasmussen subacute encephalitis", "myelitis", "PLA2G6-associated neurodegeneration"]
@@ -105,6 +105,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-safinamide-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Xadago (EMA-produktnummer EMEA/H/C/002396), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Xadago er indisert til voksne med idiopatisk Parkinsons sykdom (Parkinson’s disease, PD) som tilleggsbehandling til en stabil dose av levodopa (L-dopa) alene eller i kombinasjon med andre PD- legemidler hos pasienter med fluktuasjoner i middels til sent stadium.
+
+Kilde: [Xadago — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/xadago-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/002396; preparatomtale oppdatert 09/02/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-safinamide-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Legemiddelinteraksjoner**: Det er registrert 110 interaksjoner i den kompilerte interaksjonsdatabasen (DDInter). Eksempler på de viktigste:
@@ -146,6 +158,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Xadago (safinamide mesylate) prescribing information, MDD US Operations LLC, a subsidiary of Supernus Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c4d65f28-983f-42b4-bb23-023ae0fe81b2) |
 | 2026-11-24 | Rettet: «Dessuten er den norske godkjenningen kansellert, og viktige sikkerhetsdata mangler.» → «Dessuten mangler viktige sikkerhetsdata.» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-12-01 | «… gyldig …, markedsført» → fjernet (tabellen står rett over) | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Xadago lagt inn som sitat | Avsnitt med kilder lagt til | [Xadago — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/xadago-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

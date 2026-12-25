@@ -6,7 +6,7 @@ nav_order: 214
 evidence_level: L5
 indication_count: 10
 drugbank_id: DB05039
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Indacaterol: predikert ny indikasjon Nefrogent syndrom med uhensiktsmessig antidiurese (evidensnivå L5). Opprinnelig indikasjon: Kronisk obstruktiv lungesykdom (KOLS)"
 monitor_inn: "INDACATEROL"
 predicted_indications: ["nephrogenic syndrome of inappropriate antidiuresis", "headache disorder", "trigeminal autonomic cephalalgia", "paratenonitis", "calcific tendinitis", "hypertrichosis (disease)", "bronchial disease", "myositis", "anaphylaxis", "Ambras type hypertrichosis universalis congenita"]
@@ -112,6 +112,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-indacaterol-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Onbrez Breezhaler (EMA-produktnummer EMEA/H/C/001114), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Onbrez Breezhaler er indisert som bronkodilaterende vedlikeholdsbehandling av luftveisobstruksjon hos voksne pasienter med kronisk obstruktiv lungesykdom (KOLS).
+
+Kilde: [Onbrez Breezhaler — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/onbrez-breezhaler-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/001114; preparatomtale oppdatert 18/11/2025; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-indacaterol-1 -->
+
 ## Sikkerhetshensyn
 
 Kontraindikasjoner fra kunnskapsgrafen (TxGNN/PrimeKG). Disse er ikke hentet fra preparatomtalen, men antyder tilstander der forsiktighet er påkrevd:
@@ -161,6 +173,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-06 | Fjernet: «med 10 gyldige godkjenninger av 10» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-06 | Fjernet: «(10 gyldige godkjenninger av 10)» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-12-01 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra databasen ChEMBL | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [ChEMBL CHEMBL1789842 (indacaterol maleate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1789842) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Onbrez Breezhaler lagt inn som sitat | Avsnitt med kilder lagt til | [Onbrez Breezhaler — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/onbrez-breezhaler-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

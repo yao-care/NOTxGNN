@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 7
 monitor_inn: "METHOTREXATE"
 predicted_indications: ["pulmonary blastoma", "primary pulmonary lymphoma", "well-differentiated fetal adenocarcinoma of the lung", "Hodgkins lymphoma", "rhabdomyosarcoma (disease)", "parameningeal embryonal rhabdomyosarcoma", "botryoid-type embryonal rhabdomyosarcoma of the vagina"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Methotrexate: predikert ny indikasjon Lungeblastom (pulmonary blastoma) (evidensnivå L5). Opprinnelig indikasjon: Arthritis, Psoriatic"
 ---
 
@@ -79,6 +79,22 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
+<!-- review:begin no-lsmpc-20261225-methotrexate-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Jylamvo (EMA-produktnummer EMEA/H/C/003756), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Jylamvo er til bruk ved følgende indikasjoner:
+> Ved revmatologiske og dermatologiske sykdommer
+> • Aktiv revmatoid artritt hos voksne pasienter.
+> • Polyartikulære former for alvorlig, aktiv, juvenil idiopatisk artritt (JIA) hos ungdommer og barn som er 3 år og eldre, når respons på ikke-steroide antiinflammatoriske legemidler (NSAIDs) ikke er tilstrekkelig.
+> • Alvorlig behandlingsrefraktær invalidiserende psoriasis som ikke gir tilstrekkelig respons på annen behandling slik som fototerapi, PUVA og retinoider, samt alvorlig psoriasisartritt hos voksne pasienter.
+
+Kilde: [Jylamvo — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/jylamvo-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/003756; preparatomtale oppdatert 24/11/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-methotrexate-1 -->
+
 ## Cytotoksisitet
 
 | Punkt | Innhold |
@@ -118,11 +134,12 @@ Prediksjonen for lungeblastom er kun modellbasert (evidensnivå L5), uten klinis
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Jylamvo (methotrexate) prescribing information, SHORLA ONCOLOGY INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=96e931f5-51ae-4bdf-a441-bb0dd26d4c0e) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Jylamvo lagt inn som sitat | Avsnitt med kilder lagt til | [Jylamvo — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/jylamvo-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

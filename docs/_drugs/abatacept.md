@@ -7,7 +7,7 @@ evidence_level: L3
 indication_count: 7
 monitor_inn: "ABATACEPT"
 predicted_indications: ["ankylosing spondylitis", "hypermobility of coccyx", "inflammatory spondylopathy", "Kummell disease", "vertebral disease", "brachydactyly-syndactyly syndrome", "colobomatous microphthalmia-rhizomelic dysplasia syndrome"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Abatacept: predikert ny indikasjon Ankyloserende spondylitt (ankylosing spondylitis) (evidensnivå L3). Opprinnelig indikasjon: Arthritis, Psoriatic"
 ---
 
@@ -117,6 +117,21 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-abatacept-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Orencia (EMA-produktnummer EMEA/H/C/000701), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Revmatoid artritt
+> ORENCIA er i kombinasjon med metotreksat indisert for:
+> - behandling av moderat til alvorlig aktiv revmatoid artritt (RA) hos voksne pasienter som har hatt utilstrekkelig respons på tidligere behandling med ett eller flere sykdomsmodifiserende antirevmatiske legemidler (DMARDs), inkludert metotreksat (MTX) eller en hemmer av tumornekrosefaktor-alfa (TNF-alfa).
+> - behandling av svært aktiv og progressiv sykdom hos voksne pasienter med revmatoid artritt som ikke er behandlet med metotreksat tidligere.
+
+Kilde: [Orencia — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/orencia-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000701; preparatomtale oppdatert 15/12/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-abatacept-1 -->
+
 ## Sikkerhetsvurderinger
 
 Pakningsvedlegg med advarsler og kontraindikasjoner er ikke tilgjengelig i de innsamlede dataene. Se produktinformasjonen for fullstendig sikkerhetsinformasjon.
@@ -155,6 +170,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Orencia (abatacept) prescribing information, E.R. Squibb & Sons, L.L.C.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0836c6ac-ee37-5640-2fed-a3185a0b16eb) |
 | 2026-12-01 | «alle/begge gyldige, markedsført» → henvisning til hurtigoversikt og tabell | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Orencia lagt inn som sitat | Avsnitt med kilder lagt til | [Orencia — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/orencia-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

@@ -8,7 +8,7 @@ indication_count: 5
 drugbank_id: DB00633
 monitor_inn: "Dexmedetomidine"
 predicted_indications: ["nephrogenic syndrome of inappropriate antidiuresis", "migraine disorder", "migraine with brainstem aura", "headache disorder", "trigeminal autonomic cephalalgia"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Dexmedetomidine Hydrochloride: predikert ny indikasjon Nefrogent syndrom med uhensiktsmessig antidiurese (nephrogenic syndrome of inappropriate antidiuresis) (evidensnivå L5)."
 ---
 
@@ -80,6 +80,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
+<!-- review:begin no-lsmpc-20261225-dexmedetomidine_hydrochloride-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Dexdor (EMA-produktnummer EMEA/H/C/002268), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> For sedasjon av voksne pasienter i intensivbehandling når sedasjonsnivå ikke må være lavere enn at pasienten responderer på verbal stimulering (tilsvarende Richmond Agitation-Sedation Scale (RASS) 0 til -3).
+> For sedasjon av ikke-intuberte voksne pasienter før og/eller under diagnostiske eller kirurgiske prosedyrer som krever sedasjon, dvs. prosedyre- eller moderat sedasjon.
+
+Kilde: [Dexdor — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/dexdor-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/002268; preparatomtale oppdatert 28/01/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-dexmedetomidine_hydrochloride-1 -->
+
 ## Sikkerhetshensyn
 
 Se preparatomtalen (pakningsvedlegget) for sikkerhetsinformasjon. Det er ikke funnet registrerte legemiddelinteraksjoner i de innsamlede dataene.
@@ -101,11 +114,12 @@ Prediksjonen bygger kun på en modellscore uten støtte fra kliniske studier ell
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-12-21 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Igalmi (dexmedetomidine) prescribing information, BioXcel Therapeutics, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=99476e8c-2527-4cb0-9d67-9f9cd91343c6) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Dexdor lagt inn som sitat | Avsnitt med kilder lagt til | [Dexdor — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/dexdor-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

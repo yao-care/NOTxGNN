@@ -8,7 +8,7 @@ evidence_level: L1
 indication_count: 8
 monitor_inn: "Doxorubicin"
 predicted_indications: ["Ewing sarcoma", "well-differentiated fetal adenocarcinoma of the lung", "primary pulmonary lymphoma", "pulmonary blastoma", "monocytic leukemia", "botryoid-type embryonal rhabdomyosarcoma of the vagina", "parameningeal embryonal rhabdomyosarcoma", "rhabdomyosarcoma (disease)"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Doxorubicin: predikert ny indikasjon Ewing-sarkom (Ewing sarcoma) (evidensnivå L1). Opprinnelig indikasjon: Breast Neoplasms"
 ---
 
@@ -102,6 +102,22 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
+<!-- review:begin no-lsmpc-20261225-doxorubicin-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Caelyx pegylated liposomal (EMA-produktnummer EMEA/H/C/000089), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Caelyx pegylated liposomal er indisert:
+> - Som monoterapi for pasienter med metastaserende brystkreft hvor det er økt risiko for hjertekomplikasjoner.
+> - For behandling av fremskreden ovarialkreft hos kvinner der førstelinje platinumbasert kjemoterapiregime har sviktet.
+> - I kombinasjon med bortezomib for behandling av progressiv multippelt myelom hos pasienter som tidligere har fått minst én behandling og som allerede har gjennomgått eller ikke er egnet til benmargstransplantasjon.
+> - For behandling av AIDS-relatert Kaposis sarkom (KS) hos pasienter med lavt CD4-nivå (&lt; 200 CD4 lymfocytter/mm3) og omfattende mukokutan eller visceral sykdom.
+
+Kilde: [Caelyx pegylated liposomal — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/caelyx-pegylated-liposomal-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000089; preparatomtale oppdatert 24/04/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-doxorubicin-1 -->
+
 ## Cytotoksisitet
 
 | Punkt | Innhold |
@@ -136,11 +152,12 @@ Doksorubicin er allerede en kjerne-komponent i etablerte regimer ved Ewing-sarko
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Oxderys (doxorubicin hydrochloride) prescribing information, Avyxa Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f280fb2e-5070-46e1-a4ed-ba191359cedd) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Caelyx pegylated liposomal lagt inn som sitat | Avsnitt med kilder lagt til | [Caelyx pegylated liposomal — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/caelyx-pegylated-liposomal-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 457
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Zanamivir: predikert ny indikasjon Pyelonefritt (evidensnivå L5). Opprinnelig indikasjon: Influenza (Influenza, Human)"
 monitor_inn: "ZANAMIVIR"
 predicted_indications: ["pyelonephritis", "disorder of tyrosine metabolism"]
@@ -102,6 +102,20 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-zanamivir-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Dectova (EMA-produktnummer EMEA/H/C/004102), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Dectova er indisert til behandling av komplisert og potensielt livstruende influensa type A og B virusinfeksjon hos voksne og barn (alder ≥6 måneder) når:
+> • Pasientens influensavirus er resistent eller mistenkt for å være resistent mot andre legemidler mot influensa enn zanamivir, og/eller
+> • Andre antivirale legemidler for behandling av influensa, inkludert inhalert zanamivir, ikke er hensiktsmessig for pasienten.
+
+Kilde: [Dectova — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/dectova-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/004102; preparatomtale oppdatert 10/11/2025; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-zanamivir-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Kontraindikasjoner fra kunnskapsgrafen (PrimeKG, ikke preparatomtale):** epilepsi, kronisk obstruktiv lungesykdom (KOLS), tidligdebuterende alvorlig KOLS, bronkiale sykdommer og delirium. Disse er relasjoner fra en kunnskapsgraf og må verifiseres mot preparatomtalen.
@@ -144,6 +158,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Relenza (zanamivir) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b4e68930-4e6d-4d27-b1f0-abf60d12e28d) |
 | 2026-11-24 | Fjernet: «I tillegg er den eneste norske/europeiske godkjenningen kansellert.» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-12-01 | «markedsført, N av N gyldig» → fjernet (tabellen står rett over) | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Dectova lagt inn som sitat | Avsnitt med kilder lagt til | [Dectova — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/dectova-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

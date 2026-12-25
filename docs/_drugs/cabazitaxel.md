@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 74
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Cabazitaxel: predikert ny indikasjon Kvinnelig brystkarsinom (evidensnivå L5). Opprinnelig indikasjon: Prostatakreft (Prostatic Neoplasms)"
 monitor_inn: "CABAZITAXEL"
 predicted_indications: ["female breast carcinoma", "hereditary persistence of fetal hemoglobin-sickle cell disease syndrome", "sickle cell-beta-thalassemia disease syndrome", "sickle cell-hemoglobin E disease syndrome", "sickle cell-hemoglobin c disease syndrome", "sickle cell-hemoglobin d disease syndrome", "HIV infectious disease", "hyperthyroidism", "neuroblastoma", "rheumatoid arthritis"]
@@ -110,6 +110,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-cabazitaxel-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Cabazitaxel Accord (EMA-produktnummer EMEA/H/C/005178), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Cabazitaxel Accord i kombinasjon med prednison eller prednisolon er indisert for behandling av voksne pasienter med metastatisk kastrasjonsresistent prostatakreft som tidligere har gjennomgått et behandlingsregime med docetaksel (se pkt. 5.1).
+
+Kilde: [Cabazitaxel Accord — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/cabazitaxel-accord-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/005178; preparatomtale oppdatert 20/10/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-cabazitaxel-1 -->
+
 ## Cytotoksisitet
 
 | Punkt | Innhold |
@@ -171,6 +183,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Jevtana (cabazitaxel) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=de3d9c26-572b-4ea4-9b2d-dd58a2b3e8fa) |
 | 2026-12-01 | «markedsført, 2 av 2 gyldige; sikkerhetsdata mangler» → sikkerhetsdata mangler | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Cabazitaxel Accord lagt inn som sitat | Avsnitt med kilder lagt til | [Cabazitaxel Accord — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/cabazitaxel-accord-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

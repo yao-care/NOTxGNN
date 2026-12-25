@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "BIMATOPROST"
 predicted_indications: ["malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "Ambras type hypertrichosis universalis congenita", "hypotrichosis simplex of the scalp", "congenital hypotrichosis milia", "diffuse alopecia areata", "alopecia", "genetic alopecia", "pulmonary arteriovenous malformation (disease)"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Bimatoprost: predikert ny indikasjon Malformasjonssyndrom med tann- og/eller tannkjøttkomponent (malformation syndrome with odontal and/or periodontal compo… (evidensnivå L5). Opprinnelig indikasjon:…"
 ---
 
@@ -83,6 +83,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
+<!-- review:begin no-lsmpc-20261225-bimatoprost-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Lumigan (EMA-produktnummer EMEA/H/C/000391), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Reduksjon av forhøyet intraokulært trykk ved kronisk åpenvinklet glaukom og okulær hypertensjon hos voksne (som monoterapi eller som tilleggsbehandling til betablokkere).
+
+Kilde: [Lumigan — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/lumigan-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000391; preparatomtale oppdatert 18/11/2024; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-bimatoprost-1 -->
+
 ## Sikkerhetsmomenter
 
 - **Legemiddelinteraksjoner:** Totalt 66 mulige interaksjoner er registrert, men alle med ukjent alvorlighetsgrad. Eksempler: kalsitriol, fentermin, pantoprazol, morfin, metformin, omeprazol, prednison og simvastatin.
@@ -106,11 +118,12 @@ Prediksjonen er kun modellbasert (L5), uten kliniske studier eller litteratur, o
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Durysta (bimatoprost) prescribing information, Allergan, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3f59da84-0bcc-4c84-b3e2-e215681ef341) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Lumigan lagt inn som sitat | Avsnitt med kilder lagt til | [Lumigan — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/lumigan-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

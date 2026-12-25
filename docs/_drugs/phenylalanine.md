@@ -5,7 +5,7 @@ parent: Moderat evidens (L3-L4)
 nav_order: 324
 evidence_level: L4
 indication_count: 2
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Phenylalanine: predikert ny indikasjon Skleroserende kolangitt (evidensnivå L4). Sentrale EU-godkjenninger (EMA): 1 (gyldige: 1)"
 monitor_inn: "phenylalanine"
 predicted_indications: ["sclerosing cholangitis", "congenital prothrombin deficiency"]
@@ -125,6 +125,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-phenylalanine-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Maapliv (EMA-produktnummer EMEA/H/C/005557), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Maapliv er indisert til behandling av maple syrup urine disease (MSUD) som forekommer med en akutt episode med dekompensering hos pasienter fra fødselen som ikke kan få en oral og enteral forgrenet aminosyrefri (BCAA-fri) formulering.
+
+Kilde: [Maapliv — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/maapliv-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/005557; preparatomtale oppdatert 30/09/2025; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-phenylalanine-1 -->
+
 ## Sikkerhetsvurderinger
 
 Basert på kunnskapsgrafen (ikke preparatomtale) er følgende sykdommer knyttet til kontraindikasjon for fenylalanin:
@@ -165,6 +177,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-12-01 | Opprinnelig indikasjon: «Maple Syrup Urine Disease (lønnesirupsyk» → «Ikke registrert i de lokale dataene» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | description: «Maple Syrup Urine Disease (lønnesirupsyk» → «Ikke registrert i de lokale dataene» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | note: Fenylalanin (handelsnavn Maapliv) var op | Merknad lagt til | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Maapliv lagt inn som sitat | Avsnitt med kilder lagt til | [Maapliv — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/maapliv-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 426
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "TOLVAPTAN"
 predicted_indications: ["renal-hepatic-pancreatic dysplasia", "karyomegalic interstitial nephritis", "thoracic malformation", "Joubert syndrome with renal defect", "adult familial nephronophthisis-spastic quadriparesia syndrome", "Ambras type hypertrichosis universalis congenita", "hypertrichosis (disease)", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature"]
 description: "Tolvaptan: predikert ny indikasjon Renal-hepatic-pancreatic dysplasia (evidensnivå L5). Opprinnelig indikasjon: Inappropriate ADH Syndrome"
@@ -105,6 +105,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-tolvaptan-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Jinarc (EMA-produktnummer EMEA/H/C/002788), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Jinarc er indisert for å bremse utvikling av cyster og nyreinsuffisiens hos voksne med autosomal dominant polycystisk nyresykdom (ADPKD). Behandling initieres ved kronisk nyresykdom (CKD) stadium 1 til 4 hos pasienter med tegn på raskt progredierende sykdom (se pkt. 5.1).
+
+Kilde: [Jinarc — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/jinarc-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/002788; preparatomtale oppdatert 19/08/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-tolvaptan-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Kontraindikasjoner fra kunnskapsgrafen (PrimeKG, ikke preparatomtale):** leversvikt, levercirrhose, rusmiddelmisbruk/-avhengighet, aktiv ulcussykdom i magesekk/tolvfingertarm, demyeliniserende sykdom.
@@ -148,6 +160,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Jynarque (tolvaptan) prescribing information, Otsuka America Pharmaceutical, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3febc0a1-9e5a-4ce0-843d-210f21d862c4) |
 | 2026-11-24 | Rettet: «Avklaring av markedssituasjonen i Norge, siden alle tre godkjenninger er kansellert» → «Avklaring av markedssituasjonen i Norge» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Jinarc lagt inn som sitat | Avsnitt med kilder lagt til | [Jinarc — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/jinarc-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

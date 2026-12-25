@@ -5,7 +5,7 @@ parent: Moderat evidens (L3-L4)
 nav_order: 240
 evidence_level: L3
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "lenvatinib"
 predicted_indications: ["liposarcoma", "ovarian myxoid liposarcoma", "angiolipoma", "familial spontaneous pneumothorax", "endocrine-cerebro-osteodysplasia syndrome"]
 description: "Lenvatinib: predikert ny indikasjon Liposarkom (liposarcoma) (evidensnivå L3). Opprinnelig indikasjon: Thyroid Neoplasms"
@@ -102,6 +102,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-lenvatinib-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Kisplyx (EMA-produktnummer EMEA/H/C/004224), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Kisplyx er indisert til behandling av voksne med avansert nyrecellekarsinom (RCC)
+> - i kombinasjon med pembrolizumab, som førstelinjebehandling (se pkt. 5.1)
+
+Kilde: [Kisplyx — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/kisplyx-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/004224; preparatomtale oppdatert 26/03/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-lenvatinib-1 -->
+
 ## Cytotoksisitet
 
 | Punkt | Innhold |
@@ -144,11 +157,12 @@ Evidensnivået er L3: Én enkeltarmet fase Ib/II-studie (LEADER, NCT03526679; PM
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-20 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Lenvima (lenvatinib) prescribing information, Eisai Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f4bedd21-efde-44c6-9d9c-b48b78d7ed1e) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Kisplyx lagt inn som sitat | Avsnitt med kilder lagt til | [Kisplyx — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/kisplyx-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "LEVETIRACETAM"
 predicted_indications: ["beta-ketothiolase deficiency"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Levetiracetam: predikert ny indikasjon beta-ketotiolase-mangel (beta-ketothiolase deficiency) (evidensnivå L5). Opprinnelig indikasjon: Epilepsy"
 ---
 
@@ -92,6 +92,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 Den fullstendige oversikten genereres av programmet.
 
+<!-- review:begin no-lsmpc-20261225-levetiracetam-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Keppra (EMA-produktnummer EMEA/H/C/000277), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Keppra er indisert som monoterapi ved behandling av partielle epileptiske anfall med eller uten sekundær generalisering hos voksne og ungdom over 16 år med nylig diagnostisert epilepsi.
+> Keppra er indisert som tilleggsbehandling
+
+Kilde: [Keppra — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/keppra-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000277; preparatomtale oppdatert 01/04/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-levetiracetam-1 -->
+
 ## Sikkerhetsvurderinger
 
 **Legemiddelinteraksjoner** (i alt 100 registrerte; her et utvalg):
@@ -118,11 +131,12 @@ Prediksjonen bygger kun på modellscore (0,9990) uten kliniske studier, uten pub
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Keppra (levetiracetam) prescribing information, UCB, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c6d5784d-abf9-45fe-ac5a-d5c53bd50f7e) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Keppra lagt inn som sitat | Avsnitt med kilder lagt til | [Keppra — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/keppra-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

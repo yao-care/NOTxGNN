@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 392
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Spironolactone: predikert ny indikasjon Hypotrichosis simplex i hodebunnen (evidensnivå L5). Opprinnelig indikasjon: Ødem"
 monitor_inn: "SPIRONOLACTONE"
 predicted_indications: ["hypotrichosis simplex of the scalp", "congenital hypotrichosis milia"]
@@ -101,6 +101,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-spironolactone-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Qaialdo (EMA-produktnummer EMEA/H/C/005535), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Til håndtering av refraktært ødem assosiert med kongestiv hjertesvikt, levercirrhose med ascites og ødem, malign ascites, nefrotisk syndrom, diagnostisering og behandling av primær aldosteronisme, essensiell hypertensjon.
+> Nyfødte, barn og ungdom skal kun behandles under veiledning av pediater. Det finnes begrensede pediatriske data (se pkt. 5.1 og 5.2).
+
+Kilde: [Qaialdo — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/qaialdo-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/005535; preparatomtale oppdatert 14/07/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-spironolactone-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Kontraindikasjoner/sykdommer med kjent risiko (fra kunnskapsgrafen, ikke fra preparatomtale):** nyresykdom, pyoureter, pankreatitt, systemisk lupus erythematosus (inkludert pediatrisk form), kaliummangel, diabetes mellitus, diabetisk ketoacidose, hyperurikemi, hyperparatyreoidisme, osteitis fibrosa, hepatisk koma, hepatisk encefalopati, neonatal ikterus, anuri, urinsyregikt, hyperkalsemi, nefrokalsinose og forstyrrelser i fosformetabolismen.
@@ -140,6 +153,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Aldactone (spironolactone) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0fed2822-3a03-4b64-9857-c682fcd462bc) |
 | 2026-11-24 | Rettet: «Sykdommen er en sjelden genetisk tilstand som ikke primært er androgendrevet, og den eneste godkjenningen i Norge er kansellert.» → «Sykdommen er en sjelden genetisk tilstand som ikke primært er androgendrevet.» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-12-01 | «markedsført, N av N gyldig» → fjernet (tabellen står rett over) | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Qaialdo lagt inn som sitat | Avsnitt med kilder lagt til | [Qaialdo — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/qaialdo-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

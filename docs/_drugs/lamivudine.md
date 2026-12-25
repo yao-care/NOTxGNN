@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 5
 monitor_inn: "LAMIVUDINE"
 predicted_indications: ["feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "obsolete familial combined hyperlipidemia", "chronic hepatitis C virus infection"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Lamivudine: predikert ny indikasjon Felint ervervet immunsviktsyndrom (feline acquired immunodeficiency syndrome) (evidensnivå L5). Opprinnelig indikasjon: HIV Infections"
 ---
 
@@ -107,6 +107,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-lamivudine-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Epivir (EMA-produktnummer EMEA/H/C/000107), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Epivir er indisert som en del av antiretroviral kombinasjonsbehandling for behandling av voksne og barn infisert av humant immunsviktvirus (hiv).
+
+Kilde: [Epivir — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/epivir-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000107; preparatomtale oppdatert 20/08/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-lamivudine-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Kontraindikasjoner/risikoforhold registrert i modelldata (ikke fra preparatomtale):** leversvikt, nyresykdom, pankreatitt, leversykdom, galleblæresykdom, myopati og muskelsykdom, nøytropeni, agranulocytose, anemi, fettlever, laktacidose, dermatomyositt og myositt.
@@ -133,11 +145,12 @@ Ingen kliniske studier er registrert, og de tre publikasjonene er kohortstudier 
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Epivir (lamivudine) prescribing information, ViiV Healthcare Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=89226149-47fa-4f7d-bb1f-1aa7034486b8) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Epivir lagt inn som sitat | Avsnitt med kilder lagt til | [Epivir — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/epivir-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

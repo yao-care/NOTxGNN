@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "CAPLACIZUMAB"
 predicted_indications: ["primary release disorder of platelets", "pseudo-von Willebrand disease", "Glanzmann thrombasthenia", "Scott syndrome", "bleeding diathesis due to a collagen receptor defect", "hemorrhagic disorder due to a constitutional thrombocytopenia", "fetal and neonatal alloimmune thrombocytopenia", "hemophilia", "platelet-type bleeding disorder"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Caplacizumab: predikert ny indikasjon Primær frigjøringsforstyrrelse av blodplater (primary release disorder of platelets) (evidensnivå L5). Opprinnelig indikasjon: Purpura, Thrombotic Thrombocytopen…"
 ---
 
@@ -80,6 +80,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
+<!-- review:begin no-lsmpc-20261225-caplacizumab-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Cablivi (EMA-produktnummer EMEA/H/C/004426), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Cablivi er indisert for behandling av voksne og ungdom fra 12 år og eldre med en kroppsvekt på minst 40 kg som opplever en episode med ervervet trombotisk trombocytopenisk purpura (aTTP), i tillegg til plasmautskiftning og immunsuppresjon.
+
+Kilde: [Cablivi — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/cablivi-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/004426; preparatomtale oppdatert 27/05/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-caplacizumab-1 -->
+
 ## Sikkerhetsvurderinger
 
 Legemiddelinteraksjoner (100 registrerte i interaksjonsdatabasen; de viktigste er nevnt):
@@ -106,11 +118,12 @@ Prediksjonen bygger kun på modellscore uten kliniske studier eller litteratur f
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Cablivi (caplacizumab) prescribing information, Genzyme Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2348f06e-8004-4040-832e-e9e86a39f905) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Cablivi lagt inn som sitat | Avsnitt med kilder lagt til | [Cablivi — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/cablivi-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

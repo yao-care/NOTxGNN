@@ -8,7 +8,7 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "IRBESARTAN"
 predicted_indications: ["malignant hypertensive renal disease", "pulmonary hypertension owing to lung disease and/or hypoxia", "pulmonary hypertension with unclear multifactorial mechanism"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Irbesartan: predikert ny indikasjon Malign hypertensiv nyresykdom (malignant hypertensive renal disease) (evidensnivå L5). Opprinnelig indikasjon: Hypertension"
 ---
 
@@ -90,6 +90,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
+<!-- review:begin no-lsmpc-20261225-irbesartan-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Aprovel (EMA-produktnummer EMEA/H/C/000141), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Aprovel er indisert hos voksne til behandling av essensiell hypertensjon.
+> Legemidlet er også indisert til behandling av nyresykdom hos voksne pasienter med hypertensjon og type 2 diabetes mellitus som del av et antihypertensivt legemiddelregime (se pkt. 4.3, 4.4, 4.5 og 5.1).
+
+Kilde: [Aprovel — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/aprovel-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000141; preparatomtale oppdatert 19/01/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-irbesartan-1 -->
+
 ## Sikkerhetsvurderinger
 
 **Legemiddelinteraksjoner** (100 interaksjoner funnet i de innsamlede dataene, hvorav de viktigste er):
@@ -116,11 +129,12 @@ Prediksjonen er kun modellbasert (L5). Det finnes ingen kliniske studier eller p
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Avapro (irbesartan) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7885b2a8-be4e-48ab-8113-4e6ab791eb98) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Aprovel lagt inn som sitat | Avsnitt med kilder lagt til | [Aprovel — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/aprovel-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

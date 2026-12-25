@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 258
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Maraviroc: predikert ny indikasjon Multippel endokrin neoplasi (evidensnivå L5). Opprinnelig indikasjon: HIV-infeksjon"
 monitor_inn: "MARAVIROC"
 predicted_indications: ["multiple endocrine neoplasia", "acne (disease)", "primary cutaneous T-cell lymphoma", "pediatric systemic lupus erythematosus", "primary cutaneous T-cell non-Hodgkin lymphoma", "primary cutaneous B-cell lymphoma", "candidiasis", "complement component 4a deficiency", "cytomegalovirus infection", "HER2 positive breast carcinoma"]
@@ -105,6 +105,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-maraviroc-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Celsentri (EMA-produktnummer EMEA/H/C/000811), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> CELSENTRI filmdrasjerte tabletter, i kombinasjon med andre antiretrovirale legemidler, er indisert til behandlingserfarne voksne, ungdom og barn som veier minst 30 kg med påvist kun CCR5-tropisk HIV-1 (se pkt. 4.2 og 5.1)..
+
+Kilde: [Celsentri — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/celsentri-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000811; preparatomtale oppdatert 12/01/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-maraviroc-1 -->
+
 ## Sikkerhetsvurderinger
 
 **Kontraindikasjoner fra kunnskapsgrafen (ikke fra preparatomtale):**
@@ -159,6 +171,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-06 | Fjernet: «siden den eneste autorisasjonen er opphevet» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-12-01 | «markedsført i Norge, N gyldige av N» → fjernet | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Celsentri lagt inn som sitat | Avsnitt med kilder lagt til | [Celsentri — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/celsentri-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

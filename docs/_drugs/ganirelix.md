@@ -8,7 +8,7 @@ indication_count: 10
 drugbank_id: DB06785
 monitor_inn: "GANIRELIX"
 predicted_indications: ["hypertrichosis (disease)", "Ambras type hypertrichosis universalis congenita", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "familial male-limited precocious puberty", "persistent fetal circulation syndrome", "aromatase excess syndrome", "centra precocious puberty 1", "familial isolated trichomegaly"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Ganirelix: predikert ny indikasjon Hypertrikose (hypertrichosis (disease)) (evidensnivå L5). Opprinnelig indikasjon: Reproductive Techniques, Assisted"
 ---
 
@@ -80,6 +80,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
+<!-- review:begin no-lsmpc-20261225-ganirelix-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Ganirelix Gedeon Richter (EMA-produktnummer EMEA/H/C/005641), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Ganirelix Gedeon Richter er indisert for forebygging av prematur luteinisering hos kvinner som gjennomgår kontrollert ovarial hyperstimulering (COH) i forbindelse med assistert befruktning (ART).
+> I kliniske studier ble ganirelix brukt sammen med rekombinant humant follikkelstimulerende hormon (FSH) eller den langtidsvirkende follikkelstimulerende substansen korifollitropin alfa.
+
+Kilde: [Ganirelix Gedeon Richter — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/ganirelix-gedeon-richter-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/005641; preparatomtale oppdatert 11/11/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-ganirelix-1 -->
+
 ## Sikkerhetsvurderinger
 
 **Legemiddelinteraksjoner** (7 registrerte, hovedsakelig av moderat alvorlighetsgrad):
@@ -112,11 +125,12 @@ Prediksjonen bygger kun på en modellscore, uten kliniske studier eller litterat
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Fyremadel (ganirelix acetate) prescribing information, Ferring Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5f0908b5-3551-47fd-95f7-3669b0dff7f1) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Ganirelix Gedeon Richter lagt inn som sitat | Avsnitt med kilder lagt til | [Ganirelix Gedeon Richter — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/ganirelix-gedeon-richter-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 425
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Tolcapone: predikert ny indikasjon Rasmussens subakutte encefalitt (evidensnivå L5). Opprinnelig indikasjon: Parkinsons sykdom"
 monitor_inn: "TOLCAPONE"
 predicted_indications: ["Rasmussen subacute encephalitis", "myelitis", "PLA2G6-associated neurodegeneration", "transaldolase deficiency", "fructose-1,6-bisphosphatase deficiency", "Lewy body dementia", "X-linked intellectual disability-ataxia-apraxia syndrome", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "X-linked intellectual disability-cerebellar hypoplasia syndrome", "paralysis agitans, juvenile, of Hunt"]
@@ -114,6 +114,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-tolcapone-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Tasmar (EMA-produktnummer EMEA/H/C/000132), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> I kombinasjon med levodopa/benserazid eller levodopa/karbidopa hos pasienter med levodopa- responsiv idiopatisk Parkinsons sykdom og motoriske fluktasjoner, og som ikke har respondert på eller er intolerante overfor andre ”catechol-O-methyltransferase” (COMT)-hemmere (se pkt 5.1). På grunn av risiko for potensiell fatal, akutt leverskade, skal Tasmar ikke vurderes til bruk ved førstelinjebehandling med levodopa/benserazid eller levodopa/karbidopa (se pkt 4.4 og 4.8).
+
+Kilde: [Tasmar — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/tasmar-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000132; preparatomtale oppdatert 10/09/2025; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-tolcapone-1 -->
+
 ## Sikkerhetsvurderinger
 
 Opplysninger fra pakningsvedlegg om advarsler og kontraindikasjoner er ikke tilgjengelige i datagrunnlaget. Se preparatomtalen for fullstendig sikkerhetsinformasjon.
@@ -169,6 +181,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-06 | Fjernet: «Godkjenningen har status avregistrert» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-06 | Fjernet: «I tillegg er tolkapons godkjenning i Norge avregistrert, og l» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Tasmar (tolcapone) prescribing information, Bausch Health US LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a0e47a9d-78e7-4523-983a-aa259f221736) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Tasmar lagt inn som sitat | Avsnitt med kilder lagt til | [Tasmar — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/tasmar-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

@@ -6,7 +6,7 @@ nav_order: 32
 drugbank_id: DB00261
 evidence_level: L4
 indication_count: 2
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Anagrelide: predikert ny indikasjon Reaktiv trombocytose (evidensnivå L4). Opprinnelig indikasjon: Essensiell trombocytemi"
 monitor_inn: "ANAGRELIDE"
 predicted_indications: ["reactive thrombocytosis", "inverse Klippel-Trenaunay syndrome"]
@@ -114,6 +114,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-anagrelide-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Anagrelide Viatris (previously Anagrelide Mylan) (EMA-produktnummer EMEA/H/C/004585), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Anagrelid er indisert til reduksjon av forhøyede blodplatetall hos risikopasienter med essensiell trombocytemi (ET) som er intolerante overfor nåværende behandling, eller som ikke har oppnådd reduksjon i blodplatetall til et akseptabelt nivå i løpet av nåværende behandling.
+> En risikopasient
+
+Kilde: [Anagrelide Viatris (previously Anagrelide Mylan) — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/anagrelide-viatris-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/004585; preparatomtale oppdatert 14/11/2025; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-anagrelide-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Kontraindikasjoner fra kunnskapsgrafen (ikke fra preparatomtale):** Kunnskapsgrafen som ligger til grunn for TxGNN knytter anagrelid til følgende tilstander: leversvikt, leversykdom, nyresykdom, sykdom i galleblæren, trombocytopeni, blodkoagulasjonssykdom, hjertesykdom, kardiovaskulær sykdom, anemi (inkludert makrocytær anemi), interstitiell lungesykdom, eosinofil pneumoni, pulmonal eosinofili, høyminuttvolum hjertesvikt og pyoureter.
@@ -154,6 +167,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-06 | Fjernet: «Begge tillatelsene er oppført som opphevet» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-06 | Fjernet: «siden begge tillatelser er opphevet» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Agrylin (anagrelide hydrochloride) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cb960074-99c1-4a73-941f-f0644a7ec219) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Anagrelide Viatris (previously Anagrelide Mylan) lagt inn som sitat | Avsnitt med kilder lagt til | [Anagrelide Viatris (previously Anagrelide Mylan) — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/anagrelide-viatris-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

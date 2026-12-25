@@ -6,7 +6,7 @@ nav_order: 165
 drugbank_id: DB12865
 evidence_level: L4
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Etelcalcetide"
 predicted_indications: ["hyperphosphatemia (disease)", "esophageal varices without bleeding", "esophageal varices with bleeding", "varicose disease"]
 description: "Etelcalcetide: predikert ny indikasjon Hyperfosfatemi (hyperphosphatemia (disease)) (evidensnivå L4). Opprinnelig indikasjon: Hyperparathyroidism, Secondary"
@@ -90,6 +90,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
+<!-- review:begin no-lsmpc-20261225-etelcalcetide-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Parsabiv (EMA-produktnummer EMEA/H/C/003995), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Parsabiv er indisert til behandling av sekundær hyperparatyreose (SHPT) hos voksne pasienter med kronisk nyresykdom (KNS) som står på hemodialyse.
+
+Kilde: [Parsabiv — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/parsabiv-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/003995; preparatomtale oppdatert 18/08/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-etelcalcetide-1 -->
+
 ## Sikkerhetsvurderinger
 
 Legemidlets mål er CaS-reseptoren (CASR), og dette er den eneste interaksjonsoppføringen i de innsamlede dataene. Se pakningsvedlegget for informasjon om sikkerhet, kontraindikasjoner og legemiddelinteraksjoner.
@@ -111,11 +123,12 @@ Det biologiske grunnlaget er plausibelt, og en preklinisk studie støtter en eff
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-20 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Parsabiv (etelcalcetide) prescribing information, Amgen, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cd270093-c6a8-4596-a4ab-e6aa0a2c8a0c) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Parsabiv lagt inn som sitat | Avsnitt med kilder lagt til | [Parsabiv — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/parsabiv-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

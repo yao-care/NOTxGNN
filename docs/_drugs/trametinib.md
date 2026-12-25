@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 430
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Trametinib: predikert ny indikasjon Koroideremi (rangert som nr. 1) (evidensnivå L5). Opprinnelig indikasjon: Melanom"
 monitor_inn: "TRAMETINIB"
 predicted_indications: ["choroideremia"]
@@ -126,6 +126,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-trametinib-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Mekinist (EMA-produktnummer EMEA/H/C/002643), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Melanom
+> Trametinib som monoterapi eller i kombinasjon med dabrafenib er indisert til behandling av voksne og ungdom fra 12 år med inoperabelt eller metastaserende melanom med en BRAF V600-mutasjon (se
+
+Kilde: [Mekinist — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/mekinist-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/002643; preparatomtale oppdatert 22/05/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-trametinib-1 -->
+
 ## Cytotoksisitet
 
 | Punkt | Innhold |
@@ -181,6 +194,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Mekinist (trametinib) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0002ad27-779d-42ab-83b5-bc65453412a1) |
 | 2026-11-24 | Rettet: «Avklaring av markedsstatus i Norge, siden den eneste godkjenningen er kansellert» → «Avklaring av markedsstatus i Norge» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Mekinist lagt inn som sitat | Avsnitt med kilder lagt til | [Mekinist — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/mekinist-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

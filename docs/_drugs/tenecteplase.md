@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 408
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 monitor_inn: "TENECTEPLASE"
 predicted_indications: ["congenital coronary artery anomaly", "coronary stenosis", "partial deletion of the short arm of chromosome 16", "beta-thalassemia with other manifestations", "hemolytic anemia due to glucophosphate isomerase deficiency", "pyropoikilocytosis, hereditary", "pyruvate kinase deficiency of red cells"]
 description: "Tenecteplase: predikert ny indikasjon Congenital coronary artery anomaly (evidensnivå L5). Opprinnelig indikasjon: Myocardial Infarction"
@@ -97,6 +97,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-tenecteplase-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Metalyse (EMA-produktnummer EMEA/H/C/000306), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Metalyse er indisert til voksne for trombolytisk behandling ved mistanke om akutt hjerteinfarkt (AMI) med vedvarende ST-hevning eller nylig venstre grenblokk, innen 6 timer fra symptomdebut.
+
+Kilde: [Metalyse — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/metalyse-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000306; preparatomtale oppdatert 21/07/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-tenecteplase-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Legemiddelinteraksjoner**: Totalt 100 interaksjoner er registrert i dataene. Blant de som er oppført finnes følgende hovedgrupper:
@@ -135,6 +147,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-06 | Fjernet: «Avklaring av hvorfor tillatelsen er tilbakekalt/avregistrert, og om en ny tillatelse er aktuell» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Tnkase (tenecteplase) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e647640d-c395-4b4b-a0be-1162f9c21d84) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Metalyse lagt inn som sitat | Avsnitt med kilder lagt til | [Metalyse — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/metalyse-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

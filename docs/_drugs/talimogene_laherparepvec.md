@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 398
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "TALIMOGENE LAHERPAREPVEC"
 predicted_indications: ["glottis squamous cell carcinoma", "lung occult squamous cell carcinoma", "rectal cloacogenic carcinoma", "gallbladder adenosquamous carcinoma"]
 description: "Talimogene Laherparepvec: predikert ny indikasjon Plateepitelkarsinom i glottis (glottis squamous cell carcinoma) (evidensnivå L5). Opprinnelig indikasjon: Melanoma"
@@ -98,6 +98,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-talimogene_laherparepvec-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Imlygic (EMA-produktnummer EMEA/H/C/002771), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Imlygic er indisert til behandling av voksne med ikke-resekterbart melanom som er regionalt eller med distale metastaser (Stadium IIIB, IIIC og IVM1a) uten skjelett-, hjerne-, lungesykdom eller annen visceral sykdom (se pkt. 4.4 og 5.1).
+
+Kilde: [Imlygic — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/imlygic-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/002771; preparatomtale oppdatert 06/01/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-talimogene_laherparepvec-1 -->
+
 ## Sikkerhetsvurderinger
 
 **Legemiddelinteraksjoner:** Interaksjonsoppslaget ga 100 treff. Blant de som er vist, er flere klassifisert som **alvorlige (Major)**:
@@ -138,6 +150,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Imlygic (talimogene laherparepvec) prescribing information, Amgen, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=64ffb680-ea8c-42fc-9649-9e8c0eb77ddb) |
 | 2026-12-01 | «markedsført for melanom» → godkjent for melanom | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Imlygic lagt inn som sitat | Avsnitt med kilder lagt til | [Imlygic — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/imlygic-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

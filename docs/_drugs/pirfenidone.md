@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 328
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Pirfenidone: predikert ny indikasjon Ekstrakutant mastocytom (evidensnivå L5). Opprinnelig indikasjon: Idiopatisk lungefibrose"
 monitor_inn: "PIRFENIDONE"
 predicted_indications: ["extracutaneous mastocytoma", "dermatofibrosarcoma protuberans", "aggressive systemic mastocytosis", "heart fibrosarcoma", "conventional fibrosarcoma", "autosomal recessive familial Mediterranean fever", "kidney fibrosarcoma", "hepatic infarction", "fibroblastic neoplasm", "low grade fibromyxoid sarcoma"]
@@ -112,6 +112,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-pirfenidone-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Esbriet (EMA-produktnummer EMEA/H/C/002154), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Esbriet er indisert hos voksne til behandling av idiopatisk lungefibrose (ILF).
+
+Kilde: [Esbriet — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/esbriet-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/002154; preparatomtale oppdatert 10/07/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-pirfenidone-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Legemiddelinteraksjoner**: Totalt 100 interaksjoner er identifisert, og alle viste i utvalget er av moderat alvorlighetsgrad. Eksempler: bupropion, omeprazol, cimetidin, esomeprazol, lansoprazol, naltrekson, mikonazol, disulfiram, ticlopidin, deferasirox, primakin og ivakaftor.
@@ -145,6 +157,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Esbriet (pirfenidone) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2e8c3537-36d7-4de5-9b5c-7a624b9a9e6e) |
 | 2026-12-01 | «markedsført, N av N gyldig» → fjernet (tabellen står rett over) | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Esbriet lagt inn som sitat | Avsnitt med kilder lagt til | [Esbriet — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/esbriet-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

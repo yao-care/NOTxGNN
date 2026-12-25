@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 231
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "LANADELUMAB"
 predicted_indications: ["serpinopathy with toxic serpin polymerization", "pancreatitis", "pseudo-von Willebrand disease", "primary release disorder of platelets", "immune-mediated necrotizing myopathy", "Glanzmann thrombasthenia", "antisynthetase syndrome", "focal myositis", "Scott syndrome"]
 description: "Lanadelumab: predikert ny indikasjon Serpinopati med toksisk serpinpolymerisering (serpinopathy with toxic serpin polymerization) (evidensnivå L5). Opprinnelig indikasjon: Angioedemas, Hereditary"
@@ -78,6 +78,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
+<!-- review:begin no-lsmpc-20261225-lanadelumab-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Takhzyro (EMA-produktnummer EMEA/H/C/004806), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> TAKHZYRO er indisert for rutinemessig forebygging av residiverende anfall av hereditært angioødem (HAE) hos pasienter som er 2 år eller eldre.
+
+Kilde: [Takhzyro — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/takhzyro-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/004806; preparatomtale oppdatert 10/12/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-lanadelumab-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Legemiddelinteraksjoner:** Én farmakologisk relasjon er registrert, med målproteinet kallikrein B1 (KLKB1), som er lanadelumabs terapeutiske mål. Det er ikke angitt noe alvorlighetsnivå.
@@ -102,11 +114,12 @@ Prediksjonen bygger kun på en modellscore (0,9999) uten kliniske studier eller 
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Takhzyro (lanadelumab-flyo) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=15f99d8c-efe7-4f7d-aa20-0d0f1e30c6e8) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Takhzyro lagt inn som sitat | Avsnitt med kilder lagt til | [Takhzyro — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/takhzyro-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

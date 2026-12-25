@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "DEXAMETHASONE"
 predicted_indications: ["alopecia mucinosa", "telogen effluvium", "Quinquaud's folliculitis decalvans", "alopecia antibody deficiency", "hereditary hypotrichosis with recurrent skin vesicles", "alopecia-intellectual disability-hypergonadotropic hypogonadism syndrome", "atrichia with papular lesions", "alopecia universalis onychodystrophy vitiligo", "prolapse of lacrimal gland"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Dexamethasone: predikert ny indikasjon Alopecia mucinosa (evidensnivå L5). Opprinnelig indikasjon: Macular Edema"
 ---
 
@@ -87,6 +87,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
+<!-- review:begin no-lsmpc-20261225-dexamethasone-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Neofordex (EMA-produktnummer EMEA/H/C/004071), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Neofordex er indisert til voksne til behandling av symptomatisk myelomatose i kombinasjon med andre legemidler.
+
+Kilde: [Neofordex — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/neofordex-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/004071; preparatomtale oppdatert 26/08/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-dexamethasone-1 -->
+
 ## Sikkerhetsvurderinger
 
 Ingen advarsler eller kontraindikasjoner fra preparatomtalen er tilgjengelige i dataene. Se preparatomtalen for fullstendig sikkerhetsinformasjon.
@@ -119,6 +131,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-12-01 | «alle/begge gyldige, markedsført» → henvisning til hurtigoversikt og tabell | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Neofordex lagt inn som sitat | Avsnitt med kilder lagt til | [Neofordex — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/neofordex-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

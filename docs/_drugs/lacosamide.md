@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "LACOSAMIDE"
 predicted_indications: ["manic bipolar affective disorder", "Tourette syndrome", "trichotillomania", "nephrogenic syndrome of inappropriate antidiuresis", "migraine disorder", "insomnia (disease)", "migraine with brainstem aura", "myofascial pain syndrome", "obsessive-compulsive disorder", "papillary conjunctivitis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Lacosamide: predikert ny indikasjon Manisk bipolar lidelse (manic bipolar affective disorder) (evidensnivå L5). Opprinnelig indikasjon: Epilepsy"
 ---
 
@@ -104,6 +104,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-lacosamide-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Lacosamide Accord (EMA-produktnummer EMEA/H/C/004443), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Lacosamide Accord er indisert som monoterapi ved behandling av voksne, ungdom og barn fra og med 2 år med partiell epilepsi med eller uten sekundær generalisering.
+> Lacosamide Accord er indisert som tilleggsbehandling
+
+Kilde: [Lacosamide Accord — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/lacosamide-accord-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/004443; preparatomtale oppdatert 06/11/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-lacosamide-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Legemiddelinteraksjoner:** 25 interaksjoner er registrert. De viktigste av alvorlighetsgrad «Major» er dolasetron, ceritinib og siponimod. Blant moderate interaksjoner finnes klaritromycin, etanol, kobicistat, klorokin, hydroksyklorokin, meflokin, lidokain og ketokonazol.
@@ -130,11 +143,12 @@ Det finnes ingen kliniske studier som direkte omhandler manisk bipolar lidelse, 
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Lacosamide Oral Solution (lacosamide) prescribing information, AvKARE](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5b10986e-0809-b6d1-e063-6394a90a5738) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Lacosamide Accord lagt inn som sitat | Avsnitt med kilder lagt til | [Lacosamide Accord — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/lacosamide-accord-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

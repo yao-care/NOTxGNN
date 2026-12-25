@@ -5,7 +5,7 @@ parent: Moderat evidens (L3-L4)
 nav_order: 183
 evidence_level: L4
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Fulvestrant: predikert ny indikasjon HIV-infeksjon (evidensnivå L4). Opprinnelig indikasjon: Brystkreft (Breast Neoplasms)"
 monitor_inn: "FULVESTRANT"
 predicted_indications: ["HIV infectious disease", "multiple endocrine neoplasia", "simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "rheumatoid arthritis", "acne (disease)", "brachydactyly-syndactyly syndrome", "hemoglobinopathy", "colobomatous microphthalmia-rhizomelic dysplasia syndrome"]
@@ -98,6 +98,22 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-fulvestrant-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Faslodex (EMA-produktnummer EMEA/H/C/000540), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Faslodex er indisert:
+> • som monoterapi til behandling av postmenopausale kvinner med østrogenreseptorpositiv, lokalavansert eller metastatisk brystkreft:
+> - som ikke tidligere er behandlet med endokrinterapi, eller
+> - ved tilbakefall under eller etter adjuvant antiøstrogenbehandling, eller ved sykdomsprogresjon under behandling med antiøstrogen.
+> • i kombinasjon med palbociklib til behandling av hormonreseptor (HR)-positiv, human epidermal vekstfaktorreseptor 2 (HER2)-negativ lokalavansert eller metastatisk brystkreft hos kvinner som tidligere har fått endokrin behandling (se pkt. 5.1).
+
+Kilde: [Faslodex — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/faslodex-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000540; preparatomtale oppdatert 15/05/2025; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-fulvestrant-1 -->
+
 ## Cytotoksisitet
 
 Fulvestrant er et legemiddel mot kreft, men er en hormonell behandling (østrogenreseptor-nedbryter) og ikke et konvensjonelt cytotoksisk middel.
@@ -162,6 +178,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Cligavyx (fulvestrant) prescribing information, AVYXA Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e20d8ca3-8837-4003-8b01-1ebec342062a) |
 | 2026-11-24 | Rettet: «Avklare regulatorisk status og tilgjengelighet i Norge, siden begge godkjenninger er kansellert» → «Avklare regulatorisk status og tilgjengelighet i Norge» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-12-01 | «markedsført, 2 av 2; sikkerhetsdata mangler» → sikkerhetsdata mangler | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Faslodex lagt inn som sitat | Avsnitt med kilder lagt til | [Faslodex — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/faslodex-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

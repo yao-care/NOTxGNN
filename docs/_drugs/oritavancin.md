@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 299
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Oritavancin: predikert ny indikasjon Bacteroidaceae-infeksjon (evidensnivå L5). Opprinnelig indikasjon: Bløtvevsinfeksjoner"
 monitor_inn: "ORITAVANCIN"
 predicted_indications: ["Bacteroidaceae infectious disease", "ophthalmic herpes zoster", "Mycoplasma pneumoniae pneumonia"]
@@ -102,6 +102,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-oritavancin-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Tenkasi (previously Orbactiv) (EMA-produktnummer EMEA/H/C/003785), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Tenkasi er indisert til behandling av akutte bakterielle infeksjoner i hud og hudstruktur (acute bacterial skin and skin structure infections, ABSSSI) hos voksne og pediatriske pasienter i alderen 3 måneder og eldre (se pkt. 4.2, 4.4 og 5.1).
+
+Kilde: [Tenkasi (previously Orbactiv) — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/tenkasi-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/003785; preparatomtale oppdatert 10/11/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-oritavancin-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Legemiddelinteraksjoner**: Det er funnet 38 registrerte interaksjoner. Blant de viktigste:
@@ -145,6 +157,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Orbactiv (oritavancin) prescribing information, Melinta Therapeutics, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ff09a726-9f9b-4e30-b509-396781293220) |
 | 2026-12-01 | «markedsført, N av N gyldig» → fjernet (tabellen står rett over) | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | «markedsført i Norge, N gyldige av N» → fjernet | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Tenkasi (previously Orbactiv) lagt inn som sitat | Avsnitt med kilder lagt til | [Tenkasi (previously Orbactiv) — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/tenkasi-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

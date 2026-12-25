@@ -6,7 +6,7 @@ nav_order: 380
 drugbank_id: DB11689
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Selumetinib: predikert ny indikasjon Familiær generalisert lentiginose (evidensnivå L5). Opprinnelig indikasjon: Nevrofibromatose type 1"
 monitor_inn: "Selumetinib"
 predicted_indications: ["familial generalized lentiginosis", "gastrocutaneous syndrome", "rhabdoid tumor", "congenital multiple café-au-lait macules-increased sister chromatid exchange syndrome", "acromelanosis", "Moynahan syndrome", "leukonychia totalis-acanthosis-nigricans-like lesions-abnormal hair syndrome", "osteopathia striata-pigmentary dermopathy-white forelock syndrome", "peripheral nerve schwannoma", "microcystic/reticular schwannoma"]
@@ -97,6 +97,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-selumetinib-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Koselugo (EMA-produktnummer EMEA/H/C/005244), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Koselugo som monoterapi er indisert til behandling av symptomatiske, inoperable pleksiforme nevrofibromer (PN) hos voksne og pediatriske pasienter med nevrofibromatose type 1 (NF1) i alderen 3 år og eldre.
+
+Kilde: [Koselugo — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/koselugo-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/005244; preparatomtale oppdatert 15/10/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-selumetinib-1 -->
+
 ## Sikkerhetsvurderinger
 
 Detaljerte opplysninger om advarsler, kontraindikasjoner og legemiddelinteraksjoner er ikke tilgjengelige i de innhentede dataene. Se preparatomtalen (pakningsvedlegget) for sikkerhetsinformasjon.
@@ -136,6 +148,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Koselugo (selumetinib) prescribing information, AstraZeneca Pharmaceuticals LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7d042c61-f28f-4ab5-ab10-d7558c0d49ff) |
 | 2026-11-24 | Fjernet: «&#124; Antall tillatelser &#124; 1 (kansellert) &#124;» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-12-01 | «Norge mangler gyldig tillatelse» → fjernet | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Koselugo lagt inn som sitat | Avsnitt med kilder lagt til | [Koselugo — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/koselugo-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

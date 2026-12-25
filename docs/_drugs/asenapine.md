@@ -6,7 +6,7 @@ nav_order: 39
 drugbank_id: DB06216
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 monitor_inn: "Asenapine"
 predicted_indications: ["retinal dystrophy with or without extraocular anomalies", "congenital disorder of glycosylation with defective fucosylation", "hydranencephaly (disease)", "syndromic myopia", "myopia X-linked", "Charcot-Marie-Tooth disease, demyelinating, type 1G", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "myopia 26, X-linked, female-limited", "atypical glycine encephalopathy"]
 description: "Asenapine: predikert ny indikasjon Retinal dystrofi med eller uten ekstraokulære avvik (retinal dystrophy with or without extraocular anomalies) (evidensnivå L5)."
@@ -116,6 +116,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-asenapine-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Sycrest (EMA-produktnummer EMEA/H/C/001177), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Sycrest er indisert for behandling av moderate til alvorlige maniske episoder assosiert med bipolar I lidelse hos voksne.
+
+Kilde: [Sycrest — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/sycrest-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/001177; preparatomtale oppdatert 03/11/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-asenapine-1 -->
+
 ## Sikkerhetsvurderinger
 
 Informasjon fra preparatomtalen (advarsler og kontraindikasjoner) mangler i datagrunnlaget. Se preparatomtalen for fullstendig sikkerhetsinformasjon.
@@ -172,6 +184,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-06 | Fjernet: «siden tillatelsen er trukket tilbake» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Saphris (asenapine maleate) prescribing information, Allergan, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5429f134-839f-4ffc-9944-55f51238def8) |
 | 2026-12-01 | «… gyldig …, markedsført» → fjernet (tabellen står rett over) | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Sycrest lagt inn som sitat | Avsnitt med kilder lagt til | [Sycrest — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/sycrest-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

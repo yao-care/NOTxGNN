@@ -6,7 +6,7 @@ nav_order: 341
 drugbank_id: DB06480
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Prucalopride: predikert ny indikasjon Hypoalfalipoproteinemi (evidensnivå L5). Opprinnelig indikasjon: Forstoppelse"
 monitor_inn: "Prucalopride"
 predicted_indications: ["hypoalphalipoproteinemia", "homozygous familial hypercholesterolemia", "duodenal ulcer (disease)", "oral candidiasis", "obsolete familial combined hyperlipidemia", "amyloidosis (disease)", "strongyloidiasis", "HIV infectious disease", "primary amyloidosis", "acquired amyloid peripheral neuropathy"]
@@ -103,6 +103,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-prucalopride-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Resolor (EMA-produktnummer EMEA/H/C/001012), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Resolor er indisert for symptomatisk behandling av kronisk forstoppelse hos voksne der laksativer ikke gir tilstrekkelig lindring.
+
+Kilde: [Resolor — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/resolor-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/001012; preparatomtale oppdatert 12/09/2024; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-prucalopride-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Kontraindikasjoner fra kunnskapsgrafen (ikke preparatomtale):** Kunnskapsgrafen (PrimeKG) knytter prukaloprid til ulcerøs kolitt, inflammatorisk tarmsykdom og tarmperforasjon.
@@ -148,6 +160,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-06 | Fjernet: «siden eneste tillatelse er trukket tilbake» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Motegrity (prucalopride) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bca1e4c6-4b2b-4876-8ab3-654629c4ff1b) |
 | 2026-12-01 | «markedsført i Norge, N gyldige av N» → fjernet | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Resolor lagt inn som sitat | Avsnitt med kilder lagt til | [Resolor — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/resolor-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

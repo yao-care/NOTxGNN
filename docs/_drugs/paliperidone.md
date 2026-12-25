@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 306
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Paliperidone: predikert ny indikasjon Retinal dystrofi med eller uten ekstraokulære anomalier (evidensnivå L5). Opprinnelig indikasjon: Schizofreni"
 monitor_inn: "PALIPERIDONE"
 predicted_indications: ["retinal dystrophy with or without extraocular anomalies", "myopia X-linked", "syndromic myopia", "hydranencephaly (disease)", "congenital disorder of glycosylation with defective fucosylation", "myopia 26, X-linked, female-limited", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "Charcot-Marie-Tooth disease, demyelinating, type 1G", "atypical glycine encephalopathy"]
@@ -120,6 +120,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-paliperidone-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Invega (EMA-produktnummer EMEA/H/C/000746), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> INVEGA er indisert for behandling av schizofreni hos voksne og ungdom 15 år og eldre.
+> INVEGA er indisert for behandling av schizoaffektiv lidelse hos voksne.
+
+Kilde: [Invega — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/invega-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000746; preparatomtale oppdatert 03/12/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-paliperidone-1 -->
+
 ## Sikkerhetsvurderinger
 
 Pakningsvedlegg med advarsler og kontraindikasjoner mangler i dataene, så det må innhentes før sikkerhetsvurdering.
@@ -177,6 +190,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-24 | Rettet: «Den eneste norske tillatelsen er kansellert, og kritiske sikkerhetsdata mangler.» → «Kritiske sikkerhetsdata mangler.» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-24 | Rettet: «Avklare hvorfor markedsføringstillatelsen er kansellert og om preparater med paliperidon er tilgjengelige i Norge» → «Avklare om preparater med paliperidon er tilgjengelige i Norge» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-12-01 | «markedsført, N av N gyldig» → fjernet (tabellen står rett over) | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Invega lagt inn som sitat | Avsnitt med kilder lagt til | [Invega — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/invega-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

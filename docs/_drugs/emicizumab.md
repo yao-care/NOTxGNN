@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "EMICIZUMAB"
 predicted_indications: ["pseudo-von Willebrand disease", "primary release disorder of platelets", "Glanzmann thrombasthenia", "Scott syndrome", "acquired coagulation factor deficiency", "bleeding diathesis due to a collagen receptor defect", "hemorrhagic disorder due to a constitutional thrombocytopenia", "thrombotic thrombocytopenic purpura", "fetal and neonatal alloimmune thrombocytopenia", "flood factor deficiency"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Emicizumab: predikert ny indikasjon pseudo-von Willebrands sykdom (pseudo-von Willebrand disease) (evidensnivå L5). Opprinnelig indikasjon: Hemophilia A"
 ---
 
@@ -88,6 +88,19 @@ Hemlibra er registrert som enkeltstoffpreparat.
 
 <!-- review:end no-lic-20261201s-emicizumab-1 -->
 
+<!-- review:begin no-lsmpc-20261225-emicizumab-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Hemlibra (EMA-produktnummer EMEA/H/C/004406), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Hemlibra er indisert til rutinemessig profylakse for å forebygge blødningsepisoder hos pasienter med hemofili A (medfødt faktor VIII-mangel):
+> ● med antistoff mot faktor VIII
+
+Kilde: [Hemlibra — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/hemlibra-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/004406; preparatomtale oppdatert 27/10/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-emicizumab-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Legemiddelinteraksjoner:**
@@ -121,6 +134,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Hemlibra (emicizumab) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2483adba-fab6-4d1b-96c5-c195577ed071) |
 | 2026-12-01 | «markedsført; én enkeltstoffgodkjenning» → Hemlibra er enkeltstoffpreparat | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Hemlibra lagt inn som sitat | Avsnitt med kilder lagt til | [Hemlibra — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/hemlibra-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Høy evidens (L1-L2)
 nav_order: 393
 evidence_level: L2
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "SUNITINIB"
 predicted_indications: ["liposarcoma", "ovarian myxoid liposarcoma", "dermatofibrosarcoma protuberans", "angiolipoma", "heart fibrosarcoma"]
 description: "Sunitinib: predikert ny indikasjon Liposarkom (liposarcoma) (evidensnivå L2). Opprinnelig indikasjon: Gastrointestinal Stromal Tumors"
@@ -109,6 +109,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-sunitinib-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Sunitinib Accord (EMA-produktnummer EMEA/H/C/005419), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Gastrointestinal stromal tumor (GIST)
+> Sunitinib Accord er indisert for behandling av ikke-opererbar og/eller metastatisk malign gastrointestinal stromal tumor (GIST) hos voksne etter at behandling med imatinib har sviktet på grunn av resistens eller intoleranse.
+
+Kilde: [Sunitinib Accord — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/sunitinib-accord-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/005419; preparatomtale oppdatert 12/10/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-sunitinib-1 -->
+
 ## Cytotoksisitet
 
 | Punkt | Innhold |
@@ -190,6 +203,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-24 | Fjernet: «Begge godkjenningene har status «kansellert».» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-24 | Rettet: «Avklare tilgjengelighet og regulatorisk status i Norge, siden begge godkjenninger er kansellert» → «Avklare tilgjengelighet og regulatorisk status i Norge» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-12-01 | «markedsført, begge (2 av 2) gyldige» → fjernet; sikkerhetsdata mangler | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Sunitinib Accord lagt inn som sitat | Avsnitt med kilder lagt til | [Sunitinib Accord — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/sunitinib-accord-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

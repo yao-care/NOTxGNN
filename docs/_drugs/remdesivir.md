@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 354
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Remdesivir: predikert ny indikasjon Multippel endokrin neoplasi (evidensnivå L5). Opprinnelig indikasjon: COVID-19-virusinfeksjon"
 monitor_inn: "REMDESIVIR"
 predicted_indications: ["multiple endocrine neoplasia", "HIV infectious disease", "feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "homozygous familial hypercholesterolemia"]
@@ -111,6 +111,20 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-remdesivir-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Veklury (EMA-produktnummer EMEA/H/C/005622), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Veklury er indisert til behandling av koronavirussykdom 2019 (covid-19) hos voksne og pediatriske pasienter (fra minst 4 ukers alder og som veier minst 3 kg):
+> • med pneumoni som krever oksygenbehandling (oksygen ved lav eller høy strømning eller annen ikke-invasiv ventilasjon på begynnelsen av behandlingen)
+> • som ikke krever oksygenbehandling, og som står i fare for å utvikle alvorlig covid-19 (se pkt. 5.1)
+
+Kilde: [Veklury — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/veklury-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/005622; preparatomtale oppdatert 01/12/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-remdesivir-1 -->
+
 ## Cytotoksisitet
 
 Ikke relevant: remdesivir er et antiviralt middel, ikke et antineoplastisk legemiddel.
@@ -154,6 +168,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Veklury (remdesivir) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c0978fa8-53ff-4ca2-82a7-567fd3e958ca) |
 | 2026-11-24 | Fjernet: «Remdesivir har dessuten kun en kansellert godkjenning i Norge.» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Veklury lagt inn som sitat | Avsnitt med kilder lagt til | [Veklury — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/veklury-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

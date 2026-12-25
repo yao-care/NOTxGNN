@@ -5,7 +5,7 @@ parent: Høy evidens (L1-L2)
 nav_order: 73
 evidence_level: L2
 indication_count: 10
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Busulfan: predikert ny indikasjon Myelodysplastisk syndrom (evidensnivå L2). Opprinnelig indikasjon: Hematopoetisk stamcelletransplantasjon"
 monitor_inn: "BUSULFAN"
 predicted_indications: ["myelodysplastic syndrome", "refractory cytopenia of childhood", "unclassified myelodysplastic syndrome", "partial deletion of the long arm of chromosome 5", "aregenerative anemia", "severe congenital hypochromic anemia with ringed sideroblasts", "HIV infectious disease", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "seborrheic keratosis", "feline acquired immunodeficiency syndrome"]
@@ -117,6 +117,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-busulfan-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Busulfan Fresenius Kabi (EMA-produktnummer EMEA/H/C/002806), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Busulfan etterfulgt av cyklofosfamid (BuCy2) er indisert som forberedende behandling før konvensjonell transplantasjon av hematopoietiske stamceller (HSCT) hos voksne pasienter når kombinasjonen anses som det beste tilgjengelige alternativet.
+> Fludarabin fulgt av Busulfan er indisert som forberedende behandling før transplantasjon av hematopoietiske stamceller (HPCT) hos voksne pasienter som er kandidater for et RIC-regime (kondisjonering med redusert intensitet).
+
+Kilde: [Busulfan Fresenius Kabi — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/busulfan-fresenius-kabi-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/002806; preparatomtale oppdatert 01/07/2025; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-busulfan-1 -->
+
 ## Cytotoksisitet
 
 | Punkt | Innhold |
@@ -190,6 +203,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: busulfan prescribing information, Sagent Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=086a715e-4958-4bb5-9ebd-86171e6b6203) |
 | 2026-12-01 | «1 av 1 gyldig, markedsført, sikkerhetsdata mangler» → sikkerhetsdata mangler | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Busulfan Fresenius Kabi lagt inn som sitat | Avsnitt med kilder lagt til | [Busulfan Fresenius Kabi — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/busulfan-fresenius-kabi-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

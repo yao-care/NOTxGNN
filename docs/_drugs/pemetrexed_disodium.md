@@ -8,7 +8,7 @@ indication_count: 3
 drugbank_id: DB00642
 monitor_inn: "Pemetrexed"
 predicted_indications: ["pleural adenomatoid tumor", "pericardium cancer", "iminoglycinuria"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Pemetrexed Disodium: predikert ny indikasjon Adenomatoid tumor i pleura (pleural adenomatoid tumor) (evidensnivå L5). Opprinnelig indikasjon: Carcinoma, Non-Small-Cell Lung"
 ---
 
@@ -77,6 +77,19 @@ Det foreligger for tiden ingen relevant litteratur for denne prediksjonen.
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-pemetrexed_disodium-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Alimta (EMA-produktnummer EMEA/H/C/000564), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Malignt pleuralt mesoteliom
+> ALIMTA i kombinasjon med cisplatin er indisert til behandling av kjemoterapi-naive pasienter med ikke-resekterbar malignt pleuralt mesoteliom.
+
+Kilde: [Alimta — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/alimta-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000564; preparatomtale oppdatert 18/08/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-pemetrexed_disodium-1 -->
+
 ## Cytotoksisitet
 
 Opplysningene i tabellen bygger på generell kunnskap om legemiddelklassen, ikke på de innsamlede dataene. Se preparatomtalen for fullstendig informasjon.
@@ -130,12 +143,13 @@ Prediksjonen bygger kun på en modellscore. Det finnes ingen studier eller publi
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-12-21 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Pemfexy (pemetrexed) prescribing information, Acacia Pharma, Ltd.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=caef07ce-066b-4c48-98dc-974b05ebbbe0) |
 | 2026-12-21 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Pemfexy (pemetrexed) prescribing information, Acacia Pharma, Ltd.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=caef07ce-066b-4c48-98dc-974b05ebbbe0) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Alimta lagt inn som sitat | Avsnitt med kilder lagt til | [Alimta — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/alimta-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

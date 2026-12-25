@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 349
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Rasburicase: predikert ny indikasjon Renal hypourikemi (evidensnivå L5). Opprinnelig indikasjon: Hyperurikemi"
 monitor_inn: "RASBURICASE"
 predicted_indications: ["hypouricemia, renal", "hypoxanthine guanine phosphoribosyltransferase partial deficiency", "hepatic porphyria", "hepatoportal sclerosis", "primitive portal vein thrombosis", "early-onset familial noncirrhotic portal hypertension", "hepatopulmonary syndrome", "idiopathic copper-associated cirrhosis", "renal tubular acidosis", "disorder of phenylalanine metabolism"]
@@ -99,6 +99,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-rasburicase-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Fasturtec (EMA-produktnummer EMEA/H/C/000331), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Behandling og profylakse mot akutt hyperurikemi, i den hensikt å forhindre akutt nyresvikt, hos voksne, barn og ungdom (0-17 år) med hematologisk malignitet med høy tumorbelastning og risiko for en rask nedbrytning eller krymping av tumor ved initiering av kjemoterapi.
+
+Kilde: [Fasturtec — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/fasturtec-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000331; preparatomtale oppdatert 12/08/2024; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-rasburicase-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Legemiddelinteraksjoner**: Totalt 13 interaksjoner er identifisert.
@@ -140,6 +152,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-06 | Fjernet: «Produktet er dessuten avregistrert i Norge» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Elitek (rasburicase) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0ae10bc4-6b65-402f-9db5-2d7753054922) |
 | 2026-12-01 | «… gyldig …, markedsført» → fjernet (tabellen står rett over) | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Fasturtec lagt inn som sitat | Avsnitt med kilder lagt til | [Fasturtec — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/fasturtec-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 2
 monitor_inn: "HYDROXOCOBALAMIN"
 predicted_indications: ["esophageal varices without bleeding", "esophageal varices with bleeding"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Hydroxocobalamin: predikert ny indikasjon Øsofagusvaricer uten blødning (esophageal varices without bleeding) (evidensnivå L5). Opprinnelig indikasjon: Poisoning"
 ---
 
@@ -80,6 +80,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
+<!-- review:begin no-lsmpc-20261225-hydroxocobalamin-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Cyanokit (EMA-produktnummer EMEA/H/C/000806), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Behandling av kjent eller mistenkt cyanidforgiftning i alle aldersgrupper.
+> Cyanokit skal administreres samtidig med adekvat dekontaminering og støttebehandling (se pkt. 4.4).
+
+Kilde: [Cyanokit — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/cyanokit-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000806; preparatomtale oppdatert 16/12/2025; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-hydroxocobalamin-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Kontraindikasjoner/risikoer fra relasjonsdata:** Hypertensive tilstander (hypertensjon) er registrert som en mulig kontraindikasjon. Dette er ikke hentet fra preparatomtale.
@@ -105,11 +118,12 @@ Prediksjonen bygger kun på modellen, uten kliniske studier eller litteratur som
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Cyanokit (hydroxocobalamin) prescribing information, BTG INTERNATIONAL INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d56fcc8d-bd64-46ab-b0c0-2124bd745a6b) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Cyanokit lagt inn som sitat | Avsnitt med kilder lagt til | [Cyanokit — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/cyanokit-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

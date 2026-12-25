@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 213
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Inclisiran: predikert ny indikasjon Kaliummangelsykdom (potassium deficiency disease) (evidensnivå L5). Opprinnelig indikasjon: Hyperkolesterolemi"
 monitor_inn: "INCLISIRAN"
 predicted_indications: ["potassium deficiency disease", "esophageal disease", "atypical coarctation of aorta", "migraine disorder", "non-syndromic esophageal malformation", "migraine with brainstem aura", "aortic malformation", "esophageal ulcer", "Raynaud disease"]
@@ -110,6 +110,20 @@ Innehaver: Novartis Europharm Limited.
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-inclisiran-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Leqvio (EMA-produktnummer EMEA/H/C/005333), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Leqvio er indisert hos voksne med primær hyperkolesterolemi (heterozygot familiær og ikke-familiær) eller blandet dyslipidemi, som tillegg til diett, og hos pediatriske pasienter i alderen 12 år og eldre med heterozygot familiær hyperkolesterolemi (HeFH):
+> • i kombinasjon med et statin eller statin sammen med andre lipidsenkende behandlinger hos pasienter som ikke oppnår LDL-C-mål med maksimal tolerert dose av et statin, eller
+> • alene eller i kombinasjon med andre lipidsenkende behandlinger hos pasienter som er statinintolerante, eller der et statin er kontraindisert.
+
+Kilde: [Leqvio — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/leqvio-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/005333; preparatomtale oppdatert 18/12/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-inclisiran-1 -->
+
 ## Sikkerhetsvurderinger
 
 Det er ikke funnet data om legemiddelinteraksjoner. Se preparatomtalen (pakningsvedlegget) for sikkerhetsinformasjon.
@@ -154,6 +168,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-06 | Fjernet: «I tillegg er den eneste registrerte tillatelsen avregistrert» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-06 | Fjernet: «siden tillatelsen er avregistrert» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Leqvio (inclisiran) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6fc0afca-4513-4c35-b594-6544aee29a44) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Leqvio lagt inn som sitat | Avsnitt med kilder lagt til | [Leqvio — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/leqvio-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

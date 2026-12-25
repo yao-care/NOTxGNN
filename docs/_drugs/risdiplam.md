@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 362
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Risdiplam: predikert ny indikasjon Akne (evidensnivå L5). Opprinnelig indikasjon: Spinal muskelatrofi"
 monitor_inn: "RISDIPLAM"
 predicted_indications: ["acne (disease)"]
@@ -89,6 +89,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- review:end no-lic-20261201s-risdiplam-1 -->
 
+<!-- review:begin no-lsmpc-20261225-risdiplam-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Evrysdi (EMA-produktnummer EMEA/H/C/005145), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Evrysdi er indisert til behandling av 5q spinal muskelatrofi (SMA) hos pasienter med en klinisk diagnose av type 1, type 2 eller type 3 SMA eller med én til fire kopier av SMN2.
+
+Kilde: [Evrysdi — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/evrysdi-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/005145; preparatomtale oppdatert 21/04/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-risdiplam-1 -->
+
 ## Sikkerhetsvurderinger
 
 **Legemiddelinteraksjoner** (2 registrert, begge med moderat alvorlighetsgrad):
@@ -129,6 +141,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-06 | Fjernet: «Dessuten er den eneste tillatelsen i Norge avregistrert» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Evrysdi (risdiplam) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=eceb9a99-7191-4be5-87c3-0102707cf98e) |
 | 2026-12-01 | «markedsført, N av N gyldig» → fjernet (tabellen står rett over) | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Evrysdi lagt inn som sitat | Avsnitt med kilder lagt til | [Evrysdi — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/evrysdi-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

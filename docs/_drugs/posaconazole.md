@@ -5,7 +5,7 @@ parent: Moderat evidens (L3-L4)
 nav_order: 333
 evidence_level: L4
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Posaconazole: predikert ny indikasjon pneumocystosis (evidensnivå L4)."
 monitor_inn: "POSACONAZOLE"
 predicted_indications: ["pneumocystosis"]
@@ -114,6 +114,24 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-posaconazole-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Noxafil (EMA-produktnummer EMEA/H/C/000610), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Noxafil mikstur, suspensjon er indisert for behandling av følgende soppinfeksjoner hos voksne (se
+> pkt. 5.1):
+> - Invasiv aspergillose hos pasienter med sykdom som er motstandsdyktig mot amfotericin B eller itrakonazol, eller hos pasienter som ikke tolererer disse legemidlene;
+> - Fusariose hos pasienter med sykdom som er motstandsdyktig mot amfotericin B eller hos pasienter som ikke tolererer amfotericin B;
+> - Kromoblastmykose og mycetom hos pasienter med sykdom som er motstandsdyktig mot itrakonazol eller hos pasienter som ikke tolererer itrakonazol;
+> - Koksidioidomykose hos pasienter med sykdom som er motstandsdyktig mot amfotericin B, itrakonazol eller flukonazol eller hos pasienter som ikke tolererer disse legemidlene;
+> - Orofaryngeal candidiasis: som førstelinjebehandling hos pasienter med alvorlig sykdom eller som er immunsupprimerte, og hvor responsen overfor topikal terapi forventes å være dårlig.
+
+Kilde: [Noxafil — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/noxafil-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000610; preparatomtale oppdatert 01/07/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-posaconazole-1 -->
+
 ## Sikkerhetsvurderinger
 
 Data om advarsler og kontraindikasjoner fra preparatomtalen mangler. Se preparatomtalen for fullstendig sikkerhetsinformasjon.
@@ -161,6 +179,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Noxafil (posaconazole) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b073b082-7b57-4423-8c06-4fd4263d6f84) |
 | 2026-12-01 | «markedsført, N av N gyldig» → fjernet (tabellen står rett over) | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | «markedsført i Norge, N gyldige av N» → fjernet | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Noxafil lagt inn som sitat | Avsnitt med kilder lagt til | [Noxafil — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/noxafil-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

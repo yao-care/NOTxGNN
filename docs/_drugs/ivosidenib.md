@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 226
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Ivosidenib: predikert ny indikasjon Bulbær polio (evidensnivå L5). Opprinnelig indikasjon: Akutt myeloid leukemi"
 monitor_inn: "IVOSIDENIB"
 predicted_indications: ["bulbar polio"]
@@ -108,6 +108,18 @@ Innehaver: Les Laboratoires Servier.
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-ivosidenib-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Tibsovo (EMA-produktnummer EMEA/H/C/005936), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Tibsovo i kombinasjon med azacitidin er indisert for behandling av voksne pasienter med nylig diagnostisert akutt myelogen leukemi (AML) med en isocitrat dehydrogenase-1 (IDH1) R132- mutasjon som ikke er kvalifiserte til å motta standard induksjonskjemoterapi (se pkt. 5.1).
+
+Kilde: [Tibsovo — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/tibsovo-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/005936; preparatomtale oppdatert 25/02/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-ivosidenib-1 -->
+
 ## Cytotoksisitet
 
 | Punkt | Innhold |
@@ -169,6 +181,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-24 | Fjernet: «Avklaring av hvorfor den norske tillatelsen er kansellert, og om en ny søknad er aktuell» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-12-01 | «markedsført, 1 av 1 gyldig» → fjernet | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | «markedsført i Norge, N gyldige av N» → fjernet | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Tibsovo lagt inn som sitat | Avsnitt med kilder lagt til | [Tibsovo — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/tibsovo-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

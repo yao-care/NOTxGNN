@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 424
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Tocofersolan: predikert ny indikasjon Amenoré (evidensnivå L5). Opprinnelig indikasjon: Kolestase"
 monitor_inn: "TOCOFERSOLAN"
 predicted_indications: ["amenorrhea (disease)", "acne (disease)"]
@@ -94,6 +94,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-tocofersolan-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Vedrop (EMA-produktnummer EMEA/H/C/000920), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Vedrop er indisert ved vitamin E-mangel på grunn av fordøyelsesmessig malabsorpsjon hos pediatriske pasienter som har medfødt kronisk kolestase eller arvelig kronisk kolestase, fra fødselen ( nyfødte født ved termin ) og opp til 18 års alder.
+
+Kilde: [Vedrop — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/vedrop-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000920; preparatomtale oppdatert 16/12/2024; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-tocofersolan-1 -->
+
 ## Sikkerhetsvurderinger
 
 Se pakningsvedlegget for sikkerhetsinformasjon.
@@ -137,6 +149,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-06 | Fjernet: «Den eneste tillatelsen i Norge er trukket tilbake, og sikkerhetsdata og virkningsmekanisme mangler» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-06 | Fjernet: «siden tilgjengelige produkter er trukket tilbake» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra databasen ChEMBL | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde (revidert 2026-11-20; tidligere versjon er lagret i posten) | [ChEMBL CHEMBL2108106 (tocofersolan): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2108106) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Vedrop lagt inn som sitat | Avsnitt med kilder lagt til | [Vedrop — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/vedrop-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

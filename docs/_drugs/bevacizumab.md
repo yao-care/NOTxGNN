@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "BEVACIZUMAB"
 predicted_indications: ["epiglottis neoplasm", "benign neoplasm of tongue", "tumor of testis and paratestis", "benign neoplasm of hypopharynx", "benign neoplasm of floor of mouth", "cervical neuroblastoma", "cystic neoplasm", "nasal cavity inverting papilloma", "mesenchymoma", "schwannoma of jugular foramen"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Bevacizumab: predikert ny indikasjon Epiglottisneoplasme (epiglottis neoplasm) (evidensnivå L5). Opprinnelig indikasjon: Colorectal Neoplasms"
 ---
 
@@ -87,6 +87,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
+<!-- review:begin no-lsmpc-20261225-bevacizumab-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Abevmy (EMA-produktnummer EMEA/H/C/005327), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Abevmy i kombinasjon med fluoropyrimidin-basert kjemoterapi er indisert tilbehandling av voksne pasienter med metastaserende kolorektalkreft.
+> Abevmy i kombinasjon med paklitaksel er indisert til førstelinjebehandling av voksne pasienter med metastatisk brystkreft. Se avsnitt 5.1 for mer informasjon om human epidermal vekstfaktor reseptor 2 (HER2) status.
+
+Kilde: [Abevmy — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/abevmy-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/005327; preparatomtale oppdatert 07/07/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-bevacizumab-1 -->
+
 ## Cytotoksisitet
 
 | Punkt | Innhold |
@@ -127,11 +140,12 @@ Prediksjonen for epiglottisneoplasme bygger utelukkende på modellen (evidensniv
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Vegzelma (bevacizumab-adcd) prescribing information, CELLTRION USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4cdcccda-7b9a-49d0-ac50-f4605a3c0ebe) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Abevmy lagt inn som sitat | Avsnitt med kilder lagt til | [Abevmy — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/abevmy-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

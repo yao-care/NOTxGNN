@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 44
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Atosiban: predikert ny indikasjon Primær arvelig glaukom (evidensnivå L5). Opprinnelig indikasjon: Prematur fødselsrier (Obstetric Labor, Premature)"
 monitor_inn: "ATOSIBAN"
 predicted_indications: ["primary hereditary glaucoma", "open-angle glaucoma", "congenital hypotrichosis milia", "alopecia", "hypotrichosis simplex of the scalp", "vascular disease", "diffuse alopecia areata", "arterial thoracic outlet syndrome", "venous thoracic outlet syndrome", "visceral calciphylaxis"]
@@ -103,6 +103,22 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-atosiban-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Atosiban SUN (EMA-produktnummer EMEA/H/C/002329), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Atosiban er indisert for å utsette truende prematur fødsel hos gravide voksne kvinner med:
+> - regelmessige uteruskontraksjoner med minst 30 sekunders varighet og en hyppighet på ≥ 4 per 30 minutter,
+> - cervikal dilatasjon på 1 til 3 cm (0-3 hos nullipara) og en utflating på ≥ 50%,
+> - en gestasjonsalder fra 24 til 33 fullgåtte uker,
+> - en normal føtal hjertefrekvens.
+
+Kilde: [Atosiban SUN — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/atosiban-sun-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/002329; preparatomtale oppdatert 20/06/2024; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-atosiban-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Legemiddelinteraksjoner / farmakologisk målprofil**: Dataene viser bindingsprofil mot reseptorene V1A (AVPR1A), V1B (AVPR1B), V2 (AVPR2) og oksytocinreseptoren (OXTR). Dette er målreseptorer og ikke interaksjoner mellom legemidler.
@@ -141,6 +157,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-06 | Fjernet: «Begge godkjenningene har status avregistrert» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-12-01 | «markedsført i Norge, N gyldige av N» → fjernet | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Atosiban SUN lagt inn som sitat | Avsnitt med kilder lagt til | [Atosiban SUN — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/atosiban-sun-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

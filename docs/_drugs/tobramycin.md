@@ -5,7 +5,7 @@ parent: Moderat evidens (L3-L4)
 nav_order: 422
 evidence_level: L4
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Tobramycin: predikert ny indikasjon Eksposjonskeratitt (exposure keratitis) (evidensnivå L4). Opprinnelig indikasjon: Luftveisinfeksjoner"
 monitor_inn: "TOBRAMYCIN"
 predicted_indications: ["exposure keratitis", "non-human animal disease", "otitis externa", "postinfectious vasculitis", "post-bacterial disorder", "post-infectious syndrome", "infective urethral stricture", "Chagas cardiomyopathy", "infection-related hemolytic uremic syndrome", "epidemic keratoconjunctivitis"]
@@ -102,6 +102,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-tobramycin-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Tobi Podhaler (EMA-produktnummer EMEA/H/C/002155), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> TOBI Podhaler er indisert som suppresjonsbehandling av kronisk lungeinfeksjon forårsaket av Pseudomonas aeruginosa hos voksne og barn fra 6 år og eldre med cystisk fibrose.
+> Se pkt. 4.4 og 5.1 vedrørende dokumentasjon for de ulike aldersgruppene.
+
+Kilde: [Tobi Podhaler — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/tobi-podhaler-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/002155; preparatomtale oppdatert 11/05/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-tobramycin-1 -->
+
 ## Sikkerhetsmomenter
 
 - **Kontraindikasjoner fra kunnskapsgrafen (PrimeKG, ikke preparatomtale):** nyresykdom, myasthenia gravis og andre sykdommer i nevromuskulær overgang, parkinsonisme/Parkinsons sykdom, glaukom og okulær hypertensjon, diabetes mellitus og diabetisk ketoacidose, hyperkalsemi, nefrokalsinose, forstyrrelser i fosformetabolismen, *Clostridium difficile*-kolitt, nekrotiserende enterokolitt hos nyfødte, vertigo av sentralnervøs opprinnelse, samt flere øyeinfeksjoner (herpes simplex-keratitt, viral og soppinfeksjon i øyet, oftalmisk herpes zoster, okulær tuberkulose, konjunktivitt) og hornhinnepigmentering.
@@ -149,6 +162,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-12 | Fjernet: «Begge norske godkjenninger er avsluttet» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Tobi Podhaler (tobramycin) prescribing information, Viatris Specialty LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c4b5bb1f-e158-4ac1-9c35-e98a416c743a) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Tobi Podhaler lagt inn som sitat | Avsnitt med kilder lagt til | [Tobi Podhaler — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/tobi-podhaler-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

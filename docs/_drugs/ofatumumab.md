@@ -7,7 +7,7 @@ evidence_level: L2
 indication_count: 4
 monitor_inn: "OFATUMUMAB"
 predicted_indications: ["follicular lymphoma", "metastatic neoplasm", "malignant spiradenoma", "Langerhans cell histiocytosis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Ofatumumab: predikert ny indikasjon Follikulært lymfom (evidensnivå L2). Opprinnelig indikasjon: Multippel sklerose, relapserende-remitterende"
 ---
 
@@ -126,6 +126,18 @@ Merk: Godkjenningen gjelder MS. Follikulært lymfom er ikke en godkjent indikasj
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-ofatumumab-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Kesimpta (EMA-produktnummer EMEA/H/C/005410), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Kesimpta er indisert til behandling av voksne pasienter med relapserende former for multippel sklerose (RMS) med aktiv sykdom definert ved kliniske eller bildediagnostiske funn (se pkt. 5.1).
+
+Kilde: [Kesimpta — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/kesimpta-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/005410; preparatomtale oppdatert 10/11/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-ofatumumab-1 -->
+
 ## Sikkerhetsvurderinger
 
 **Legemiddelinteraksjoner:** Det er registrert 80 interaksjoner. Blant dem som er hentet frem, er de viktigste (alvorlighetsgrad «Major»):
@@ -166,6 +178,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-12-01 | «allerede markedsført for KLL» → har vært brukt ved KLL | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Kesimpta lagt inn som sitat | Avsnitt med kilder lagt til | [Kesimpta — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/kesimpta-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

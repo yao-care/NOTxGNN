@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 113
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Darolutamide: predikert ny indikasjon Homozygot familiær hypercholesterolemi (evidensnivå L5). Opprinnelig indikasjon: Kastrasjonsresistent prostatakreft"
 monitor_inn: "DAROLUTAMIDE"
 predicted_indications: ["homozygous familial hypercholesterolemia", "multiple endocrine neoplasia", "HIV infectious disease"]
@@ -99,6 +99,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-darolutamide-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Nubeqa (EMA-produktnummer EMEA/H/C/004790), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> NUBEQA er indisert til behandling av voksne menn med
+> - ikke-metastatisk, kastrasjonsresistent prostatakreft (nmCRPC), som har høy risiko for å utvikle metastatisk sykdom (se pkt. 5.1).
+
+Kilde: [Nubeqa — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/nubeqa-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/004790; preparatomtale oppdatert 15/12/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-darolutamide-1 -->
+
 ## Cytotoksisitet
 
 Darolutamid er et legemiddel mot kreft, men det er en hormonell/målrettet behandling (androgenreseptorhemmer) og ikke en konvensjonell cytostatika. Datagrunnlaget inneholder ingen toksisitetsdata.
@@ -168,6 +181,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Nubeqa (darolutamide) prescribing information, Bayer HealthCare Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1a7cb212-56e4-4b9d-a73d-bfee7fe4735e) |
 | 2026-12-01 | «markedsført, N av N gyldig» → fjernet (tabellen står rett over) | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | «godkjenningen ikke lenger gyldig» → fjernet; sikkerhetsinformasjon mangler | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Nubeqa lagt inn som sitat | Avsnitt med kilder lagt til | [Nubeqa — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/nubeqa-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

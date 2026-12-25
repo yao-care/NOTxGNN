@@ -6,7 +6,7 @@ nav_order: 348
 drugbank_id: DB01367
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Rasagiline: predikert ny indikasjon PLA2G6-assosiert nevrodegenerasjon (evidensnivå L5). Opprinnelig indikasjon: Parkinsons sykdom"
 monitor_inn: "RASAGILINE"
 predicted_indications: ["PLA2G6-associated neurodegeneration", "Rasmussen subacute encephalitis", "myelitis", "paralysis agitans, juvenile, of Hunt", "transaldolase deficiency", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis"]
@@ -104,6 +104,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-rasagiline-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Azilect (EMA-produktnummer EMEA/H/C/000574), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Behandling av Parkinsons sykdom hos voksne, som monoterapi (uten levodopa) eller som tilleggsbehandling (med levodopa) hos pasienter med doseavhengige fluktuasjoner.
+
+Kilde: [Azilect — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/azilect-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000574; preparatomtale oppdatert 08/04/2025; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-rasagiline-1 -->
+
 ## Sikkerhetsvurderinger
 
 Pakningsvedlegget er ikke tilgjengelig i de innsamlede dataene, så advarsler og kontraindikasjoner fra preparatomtalen kan ikke gjengis. Se pakningsvedlegget for fullstendig sikkerhetsinformasjon.
@@ -149,6 +161,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-06 | Fjernet: «Alle norske godkjenninger er dessuten opphevet» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Azilect (rasagiline mesylate) prescribing information, Teva Neuroscience, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a40d0e73-3f9f-4b01-979d-402c9cdaeb60) |
 | 2026-12-01 | «alle/begge gyldige, markedsført» → henvisning til hurtigoversikt og tabell | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Azilect lagt inn som sitat | Avsnitt med kilder lagt til | [Azilect — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/azilect-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

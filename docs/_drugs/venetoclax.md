@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 447
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 monitor_inn: "VENETOCLAX"
 predicted_indications: ["Hodgkins lymphoma", "chronic myelogenous leukemia, BCR-ABL1 positive", "Ewing sarcoma", "follicular lymphoma", "metastatic neoplasm", "malignant spiradenoma"]
 description: "Venetoclax: predikert ny indikasjon Hodgkins lymphoma (evidensnivå L5). Opprinnelig indikasjon: Leukemia, Lymphocytic, Chronic, B-Cell"
@@ -97,6 +97,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-venetoclax-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Venclyxto (EMA-produktnummer EMEA/H/C/004106), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Venclyxto er indisert til behandling av voksne pasienter med tidligere ubehandlet kronisk lymfatisk leukemi (KLL).
+> • i kombinasjon med akalabrutinib med eller uten obinutuzumab
+
+Kilde: [Venclyxto — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/venclyxto-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/004106; preparatomtale oppdatert 10/07/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-venetoclax-1 -->
+
 ## Cytotoksisitet
 
 | Punkt | Innhold |
@@ -159,6 +172,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-10-31 | Fjernet: «Samtidig er legemidlet kun avregistrert på det norske markedet, noe som begrenser praktisk relevans» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Venclexta (venetoclax) prescribing information, AbbVie Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b118a40d-6b56-cee3-10f6-ded821a97018) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Venclyxto lagt inn som sitat | Avsnitt med kilder lagt til | [Venclyxto — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/venclyxto-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

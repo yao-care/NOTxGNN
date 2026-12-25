@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 292
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Ocrelizumab: predikert ny indikasjon HER2-positiv brystkreft (evidensnivå L5). Opprinnelig indikasjon: Multippel sklerose"
 monitor_inn: "OCRELIZUMAB"
 predicted_indications: ["HER2 positive breast carcinoma", "normal breast-like subtype of breast carcinoma", "progesterone-receptor positive breast cancer", "breast tumor luminal A or B", "progesterone-receptor negative breast cancer"]
@@ -108,6 +108,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-ocrelizumab-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Ocrevus (EMA-produktnummer EMEA/H/C/004043), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Ocrevus er indisert til behandling av voksne pasienter og barn i alderen 10 år og eldre med relapserende former for multippel sklerose (RMS) med aktiv sykdom definert ved kliniske eller bildediagnostiske funn (se pkt. 5.1).
+
+Kilde: [Ocrevus — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/ocrevus-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/004043; preparatomtale oppdatert 26/11/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-ocrelizumab-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Legemiddelinteraksjoner**: Det ble funnet 100 registrerte interaksjoner. De fleste av de viste er av moderat alvorlighetsgrad:
@@ -151,6 +163,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Ocrevus (ocrelizumab) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9da42362-3bb5-4b83-b4bb-b59fd4e55f0d) |
 | 2026-12-01 | «markedsført, 1 av 1 gyldig» → fjernet | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | «markedsført, 1 av 1 gyldig» → fjernet | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Ocrevus lagt inn som sitat | Avsnitt med kilder lagt til | [Ocrevus — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/ocrevus-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

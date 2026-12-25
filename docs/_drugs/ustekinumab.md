@@ -5,7 +5,7 @@ parent: Høy evidens (L1-L2)
 nav_order: 442
 evidence_level: L2
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "USTEKINUMAB"
 predicted_indications: ["dermatitis", "neonatal dermatomyositis", "acne keloid", "acrodermatitis chronica atrophicans", "amyopathic dermatomyositis", "secondary interstitial lung disease specific to childhood associated with a connective tissue disease", "hydroa vacciniforme, familial", "severe nonproliferative diabetic retinopathy", "pityriasis lichenoides", "acute lichenoid pityriasis"]
 description: "Ustekinumab: predikert ny indikasjon Dermatitt (dermatitis) (evidensnivå L2). Opprinnelig indikasjon: Psoriasis"
@@ -128,6 +128,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-ustekinumab-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Fymskina (EMA-produktnummer EMEA/H/C/005805), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Crohns sykdom hos voksne
+> Fymskina er indisert til behandling av voksne pasienter med moderat til alvorlig aktiv Crohns sykdom som har hatt utilstrekkelig respons på, har mistet respons på eller ikke har tålt enten konvensjonell behandling eller en TNFα-antagonist.
+
+Kilde: [Fymskina — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/fymskina-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/005805; preparatomtale oppdatert 21/12/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-ustekinumab-1 -->
+
 ## Sikkerhetsvurderinger
 
 **Legemiddelinteraksjoner:** Totalt 100 interaksjoner er registrert. Hovedsakelig:
@@ -168,6 +181,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Selarsdi (ustekinumab-aekn) prescribing information, Teva Pharmaceuticals USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=87f75b59-e48b-47c7-a4c0-5fe5965660e7) |
 | 2026-11-24 | Rettet: «Det mekanistiske grunnlaget er bare delvis, siden sykdommen primært er Th2-drevet, og alle norske godkjenninger er kansellert.» → «Det mekanistiske grunnlaget er bare delvis, siden sykdommen primært er Th2-drevet.» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Fymskina lagt inn som sitat | Avsnitt med kilder lagt til | [Fymskina — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/fymskina-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

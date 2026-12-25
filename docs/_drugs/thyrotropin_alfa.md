@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 416
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Thyrotropin Alfa: predikert ny indikasjon Migrene (migraine disorder) (evidensnivå L5). Opprinnelig indikasjon: Thyreoideaneoplasmer (skjoldbruskkjertelkreft)"
 monitor_inn: "THYROTROPIN ALFA"
 predicted_indications: ["migraine disorder", "migraine with brainstem aura", "Raynaud disease", "atrophoderma vermiculata", "ulerythema ophryogenesis", "pulmonary hypertension", "kyphoscoliotic heart disease", "postural orthostatic tachycardia syndrome", "hyperthyroidism"]
@@ -100,6 +100,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-thyrotropin_alfa-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Thyrogen (EMA-produktnummer EMEA/H/C/000220), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Thyrogen indiseres til bruk med serumtyreoglobulin (Tg)-testing med eller uten radiojod- scintigrafi, til deteksjon av tyreoidearester og vel differensiert tyreoideakreft hos post- tyreoidektomipasienter som får hormonsuppresjonsbehandling (THST).
+> Lavrisikopasienter med vel differensiert tyreoideakreft som har ikke-detekterbare serum-Tg- nivåer på THST og ingen rh TSH-stimulert økning i Tg-nivåene, kan følges opp ved måling av rh TSH-stimulerte Tg-nivåer.
+
+Kilde: [Thyrogen — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/thyrogen-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000220; preparatomtale oppdatert 19/02/2025; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-thyrotropin_alfa-1 -->
+
 ## Sikkerhetsvurderinger
 
 **Legemiddelinteraksjoner:** Totalt 45 interaksjoner er registrert (kilde: DDInter). Av de 20 som er oppført i dataene er alle av alvorlighetsgrad **moderat**, og de gjelder i hovedsak antidiabetika:
@@ -155,6 +168,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Thyrogen (thyrotropin alfa) prescribing information, Genzyme Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b52dfa36-f90b-4e19-9b5e-26db9d04df2b) |
 | 2026-11-24 | Rettet: «Avklaring av den kansellerte markedsstatusen i Norge og eventuell tilgjengelighet av produktet» → «Avklaring av markedsstatusen i Norge og eventuell tilgjengelighet av produktet» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-12-01 | «markedsført i Norge, N gyldige av N» → fjernet | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Thyrogen lagt inn som sitat | Avsnitt med kilder lagt til | [Thyrogen — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/thyrogen-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

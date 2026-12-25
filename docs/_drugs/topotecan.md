@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 427
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Topotecan: predikert ny indikasjon Brystkreft hos kvinner (female breast carcinoma) (evidensnivå L5). Opprinnelig indikasjon: Livmorhalskreft, småcellet lungekreft"
 monitor_inn: "TOPOTECAN"
 predicted_indications: ["female breast carcinoma", "adult germ cell tumor"]
@@ -117,6 +117,20 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-topotecan-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Hycamtin (EMA-produktnummer EMEA/H/C/000123), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Topotekan som monoterapi er indisert til behandling av:
+> • pasienter med metastaserende ovarialkreft etter terapisvikt av førstelinjebehandling eller påfølgende behandling.
+> • pasienter med residiverende småcellet lungekreft (SCLC) hvor gjentatt terapi med førstelinjebehandling ikke er egnet (se pkt. 5.1).
+
+Kilde: [Hycamtin — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/hycamtin-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000123; preparatomtale oppdatert 20/01/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-topotecan-1 -->
+
 ## Cytotoksisitet
 
 | Punkt | Innhold |
@@ -186,6 +200,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-24 | Fjernet: «&#124; Antall tillatelser &#124; 3 (alle kansellert) &#124;» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-24 | Rettet: «I tillegg er det mulig BCRP-mediert resistens, og alle norske tillatelser er kansellert.» → «I tillegg er det mulig BCRP-mediert resistens.» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-24 | Rettet: «Avklaring av tilgjengelighet i Norge, siden alle tillatelser er kansellert» → «Avklaring av tilgjengelighet i Norge» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Hycamtin lagt inn som sitat | Avsnitt med kilder lagt til | [Hycamtin — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/hycamtin-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

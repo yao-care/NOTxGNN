@@ -6,7 +6,7 @@ nav_order: 237
 drugbank_id: DB12825
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Lefamulin: predikert ny indikasjon Diffus kutan leishmaniasis (evidensnivå L5). Opprinnelig indikasjon: Bakteriell lungebetennelse"
 monitor_inn: "Lefamulin"
 predicted_indications: ["leishmaniasis, diffuse cutaneous", "polyclonal hyperviscosity syndrome", "hyperamylasemia"]
@@ -109,6 +109,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-lefamulin-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Xenleta (EMA-produktnummer EMEA/H/C/005048), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Xenleta er indisert for behandling av samfunnservervet lungebetennelse (CAP) hos voksne når det vurderes uegnet å bruke antibakterielle midler som vanligvis anbefales for initial behandling av CAP eller når slike er mislykket (se pkt. 5.1).
+
+Kilde: [Xenleta — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/xenleta-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/005048; preparatomtale oppdatert 27/05/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-lefamulin-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Legemiddelinteraksjoner**: Det er registrert 100 interaksjoner i den interaksjonsdatabasen som er brukt. Blant de som er vist, er følgende klassifisert som **alvorlige (Major)**:
@@ -153,6 +165,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-06 | Fjernet: «I tillegg er produktet avregistrert i det norske markedet» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-12-01 | «… gyldig …, markedsført» → fjernet (tabellen står rett over) | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra databasen ChEMBL | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [ChEMBL CHEMBL3545309 (lefamulin acetate): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3545309) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Xenleta lagt inn som sitat | Avsnitt med kilder lagt til | [Xenleta — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/xenleta-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Høy evidens (L1-L2)
 nav_order: 207
 evidence_level: L2
 indication_count: 6
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Idelalisib: predikert ny indikasjon Mantelcellelymfom (evidensnivå L2). Opprinnelig indikasjon: Non-Hodgkin-lymfom"
 monitor_inn: "IDELALISIB"
 predicted_indications: ["mantle cell lymphoma", "Hodgkins lymphoma", "myeloid leukemia", "chronic myelogenous leukemia, BCR-ABL1 positive", "small intestinal Burkitt lymphoma", "colon adenocarcinoma"]
@@ -112,6 +112,20 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-idelalisib-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Zydelig (EMA-produktnummer EMEA/H/C/003843), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Zydelig er indisert i kombinasjon med rituksimab til behandling av voksne pasienter med kronisk lymfatisk leukemi (KLL):
+> • som har fått minst én behandling tidligere (se pkt. 4.4), eller
+> • som førstelinjebehandling ved 17p-delesjon eller TP53-mutasjon hos pasienter som ikke er egnet for noen andre behandlinger (se pkt. 4.4).
+
+Kilde: [Zydelig — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/zydelig-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/003843; preparatomtale oppdatert 21/10/2024; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-idelalisib-1 -->
+
 ## Cytotoksisitet
 
 | Punkt | Innhold |
@@ -170,6 +184,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Zydelig (idelalisib) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=efbdafa9-d18c-4e85-b4a2-1e620fc74e50) |
 | 2026-11-24 | Rettet: «Legemidlet har alvorlige sikkerhetsutfordringer, er kansellert på det norske markedet, og er i stor grad erstattet av nyere BTK-hemmere.» → «Legemidlet har alvorlige sikkerhetsutfordringer og er i stor grad erstattet av nyere BTK-hemmere.» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-24 | Rettet: «Avklaring av regulatorisk vei, siden preparatet er kansellert i Norge» → «Avklaring av regulatorisk vei» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Zydelig lagt inn som sitat | Avsnitt med kilder lagt til | [Zydelig — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/zydelig-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

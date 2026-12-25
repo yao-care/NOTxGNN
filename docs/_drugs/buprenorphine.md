@@ -6,7 +6,7 @@ nav_order: 71
 drugbank_id: DB00921
 evidence_level: L4
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Buprenorphine: predikert ny indikasjon Akutt intermitterende porfyri (evidensnivå L4). Opprinnelig indikasjon: Opioidrelaterte lidelser"
 monitor_inn: "BUPRENORPHINE"
 predicted_indications: ["acute intermittent porphyria", "lingual-facial-buccal dyskinesia", "chronic tic disorder", "continuous spikes and waves during sleep", "extrapyramidal and movement disease", "benign shuddering attacks"]
@@ -105,6 +105,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-buprenorphine-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Buprenorphine Neuraxpharm (EMA-produktnummer EMEA/H/C/006188), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Substitusjonsbehandling ved opiatavhengighet, i sammenheng med medisinsk, psykologisk og sosial behandling.
+> Behandling er beregnet på voksne og ungdom fra 15 år og eldre som har akseptert å bli behandlet for avhengighet.
+
+Kilde: [Buprenorphine Neuraxpharm — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/buprenorphine-neuraxpharm-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/006188; preparatomtale oppdatert 16/05/2025; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-buprenorphine-1 -->
+
 ## Sikkerhetsvurderinger
 
 Pakningsvedlegget (varsler og kontraindikasjoner) er ikke tilgjengelig i de innsamlede dataene. Se pakningsvedlegget for sikkerhetsinformasjon.
@@ -166,6 +179,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Sublocade (buprenorphine) prescribing information, Indivior Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6189fb21-9432-45f8-8481-0bfaf3ccde95) |
 | 2026-11-24 | Fjernet: «Alle fire godkjenningene har status kansellert.» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-24 | Rettet: «Avklaring av regulatorisk status, siden alle godkjenninger er kansellert» → «Avklaring av regulatorisk status» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Buprenorphine Neuraxpharm lagt inn som sitat | Avsnitt med kilder lagt til | [Buprenorphine Neuraxpharm — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/buprenorphine-neuraxpharm-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

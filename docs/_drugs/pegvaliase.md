@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 317
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Pegvaliase: predikert ny indikasjon Diabetisk retinopati (evidensnivå L5). Opprinnelig indikasjon: Fenylketonuri"
 monitor_inn: "PEGVALIASE"
 predicted_indications: ["diabetic retinopathy", "severe nonproliferative diabetic retinopathy", "diabetic cataract"]
@@ -102,6 +102,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-pegvaliase-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Palynziq (EMA-produktnummer EMEA/H/C/004744), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Palynziq er indisert for behandlingen av pasienter med fenylketonuri (PKU) som er 12 år og eldre, som har utilstrekkelig kontroll over fenylalaninnivået i blodet (fenylalaninnivå i blodet over 600 mikromol/l) til tross for tidligere behandling med tilgjengelige behandlingsalternativer.
+
+Kilde: [Palynziq — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/palynziq-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/004744; preparatomtale oppdatert 25/11/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-pegvaliase-1 -->
+
 ## Sikkerhetsvurderinger
 
 **Legemiddelinteraksjoner** (16 interaksjoner av moderat alvorlighetsgrad):
@@ -158,6 +170,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-06 | Fjernet: «Tillatelsen er registrert som avregistrert (BioMarin International Limited)» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-06 | Fjernet: «I tillegg er legemidlet ikke lenger markedsført i Norge» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Palynziq (pegvaliase-pqpz) prescribing information, BioMarin Pharmaceutical Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6dba844a-db02-44f8-8593-ce497ed9406c) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Palynziq lagt inn som sitat | Avsnitt med kilder lagt til | [Palynziq — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/palynziq-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

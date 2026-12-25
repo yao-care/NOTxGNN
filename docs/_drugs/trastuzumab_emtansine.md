@@ -5,7 +5,7 @@ parent: Kun kjente bruksområder (ingen nye prediksjoner)
 nav_order: 433
 evidence_level: N/A
 indication_count: 0
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Trastuzumab Emtansine: kjente bruksområder og markedsstatus i Norge; for tiden ingen ny kandidatindikasjon"
 predicted_indications: []
 ---
@@ -85,6 +85,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
+<!-- review:begin no-lsmpc-20261225-trastuzumab_emtansine-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Kadcyla (EMA-produktnummer EMEA/H/C/002389), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Tidlig brystkreft (EBC)
+> Kadcyla, som monoterapi, er indisert til adjuvant behandling av voksne pasienter med HER2-positiv tidlig brystkreft med invasiv restsykdom i brystet og/eller lymfeknuter, etter neoadjuvant taksanbasert og HER2-rettet behandling.
+
+Kilde: [Kadcyla — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/kadcyla-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/002389; preparatomtale oppdatert 16/06/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-trastuzumab_emtansine-1 -->
+
 ## Cytotoksisitet
 
 | Punkt | Innhold |
@@ -116,6 +129,18 @@ Data om advarsler og kontraindikasjoner fra preparatomtalen er ikke tilgjengelig
 Dette er hovedsakelig antikoagulantia og platehemmere (blødningsrisiko). Flere legemidler har interaksjoner av moderat alvorlighetsgrad, blant annet klaritromycin, metronidazol, naltrekson, rosuvastatin, simvastatin, tinidazol og kobicistat.
 
 ---
+
+<!-- review:begin log -->
+
+## Kontrollogg
+
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om.
+
+| Kontrolldato | Punkt | Tiltak | Kilde |
+|------|------|------|------|
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Kadcyla lagt inn som sitat | Avsnitt med kilder lagt til | [Kadcyla — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/kadcyla-epar-product-information_no.pdf) |
+
+<!-- review:end log -->
 
 ## Ansvarsfraskrivelse
 

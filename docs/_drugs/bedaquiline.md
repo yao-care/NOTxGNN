@@ -8,7 +8,7 @@ evidence_level: L5
 indication_count: 4
 monitor_inn: "Bedaquiline"
 predicted_indications: ["vulvovaginal candidiasis", "fascioliasis", "urea cycle disorder", "esophageal candidiasis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Bedaquiline: predikert ny indikasjon vulvovaginal candidiasis (evidensnivå L5). Opprinnelig indikasjon: Tuberculosis, Multidrug-Resistant"
 ---
 
@@ -79,6 +79,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
+<!-- review:begin no-lsmpc-20261225-bedaquiline-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Sirturo (EMA-produktnummer EMEA/H/C/002614), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> SIRTURO er indisert til bruk som del av et egnet kombinasjonsbehandlingsregime hos voksne og pediatriske pasienter (i alderen fra 2 år til under 18 år som veier minst 7 kg) med pulmonal tuberkulose (TB) forårsaket av Mycobacterium tuberculosis resistent mot minst rifampicin og isoniazid. Offisielle retningslinjer for aktuell bruk av antibakterielle midler må vurderes.
+
+Kilde: [Sirturo — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/sirturo-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/002614; preparatomtale oppdatert 03/06/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-bedaquiline-1 -->
+
 ## Sikkerhetsvurderinger
 
 **Legemiddelinteraksjoner** (100 interaksjoner funnet; et utvalg vises):
@@ -105,11 +117,12 @@ Prediksjonen bygger kun på modellscore (evidensnivå L5). Det finnes ingen klin
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Sirturo (bedaquiline fumarate) prescribing information, Janssen Products, LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1534c9ae-4948-4cf4-9f66-222a99db6d0e) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Sirturo lagt inn som sitat | Avsnitt med kilder lagt til | [Sirturo — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/sirturo-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

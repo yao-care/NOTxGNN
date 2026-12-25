@@ -8,7 +8,7 @@ indication_count: 2
 drugbank_id: DB00572
 monitor_inn: "Atropine"
 predicted_indications: ["migraine disorder", "migraine with brainstem aura"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Atropine Sulfate: predikert ny indikasjon migrene (migraine disorder) (evidensnivå L5). Opprinnelig indikasjon: Myopia"
 ---
 
@@ -91,6 +91,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
+<!-- review:begin no-lsmpc-20261225-atropine_sulfate-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Ryjunea (EMA-produktnummer EMEA/H/C/006324), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Ryjunea er indisert for å bremse progresjonen av myopi hos pediatriske pasienter. Behandling kan innledes hos barn i alderen 3–14 år, med progresjonshastighet på 0,5 D eller mer per år og en alvorlighetsgrad på -0,5 D til -6,0 D.
+
+Kilde: [Ryjunea — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/ryjunea-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/006324; preparatomtale oppdatert 22/07/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-atropine_sulfate-1 -->
+
 ## Sikkerhetsvurderinger
 
 Se preparatomtalen for sikkerhetsinformasjon.
@@ -111,11 +123,12 @@ Det finnes ingen kliniske studier og ingen direkte studier av atropin ved migren
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-12-21 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Atropen Auto-Injector (atropine) prescribing information, Meridian Medical Technologies LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e2d4307d-da8f-49f5-aac0-02355dd9ffb7) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Ryjunea lagt inn som sitat | Avsnitt med kilder lagt til | [Ryjunea — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/ryjunea-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

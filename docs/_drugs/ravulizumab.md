@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 350
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Ravulizumab: predikert ny indikasjon autosomal recessiv alvorlig medfødt nøytropeni på grunn av G6PC3-mangel (evidensnivå L5). Opprinnelig indikasjon: Paroksysmal nattlig hemoglobinuri"
 monitor_inn: "RAVULIZUMAB"
 predicted_indications: ["autosomal recessive severe congenital neutropenia due to G6PC3 deficiency", "cyclic hematopoiesis", "primary hyperoxaluria", "severe congenital neutropenia", "autosomal recessive severe congenital neutropenia due to CXCR2 deficiency", "primary immunodeficiency syndrome due to p14 deficiency", "pseudo-von Willebrand disease", "X-linked severe congenital neutropenia", "primary release disorder of platelets", "megaloblastic anemia (disease)"]
@@ -105,6 +105,21 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-ravulizumab-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Ultomiris (EMA-produktnummer EMEA/H/C/004954), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Paroksysmal nattlig hemoglobinuri (PNH)
+> Ultomiris er indisert til behandling av voksne og pediatriske pasienter med kroppsvekt på 10 kg eller mer med PNH:
+> - hos pasienter med hemolyse med kliniske symptomer som indikerer høy sykdomsaktivitet.
+> - hos pasienter som er klinisk stabile etter å ha vært behandlet med ekulizumab i minst de siste 6 månedene.
+
+Kilde: [Ultomiris — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/ultomiris-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/004954; preparatomtale oppdatert 21/07/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-ravulizumab-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Kontraindikasjoner fra kunnskapsgraf:** TxGNN-kunnskapsgrafen (PrimeKG) angir en kontraindikasjon-relasjon til **meningokokkinfeksjon**. Dette er hentet fra grafen og ikke fra preparatomtalen. Hemming av terminal komplement er generelt forbundet med økt risiko for alvorlige meningokokkinfeksjoner.
@@ -145,6 +160,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Ultomiris (ravulizumab) prescribing information, Alexion Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a9a590d9-0217-43c7-908d-e62a71279791) |
 | 2026-11-24 | Rettet: «Markedsføringstillatelsen i Norge er kansellert, og sikkerhetsdata fra preparatomtalen mangler.» → «Sikkerhetsdata fra preparatomtalen mangler.» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Ultomiris lagt inn som sitat | Avsnitt med kilder lagt til | [Ultomiris — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/ultomiris-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

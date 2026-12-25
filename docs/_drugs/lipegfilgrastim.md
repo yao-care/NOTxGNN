@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 247
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Lipegfilgrastim: predikert ny indikasjon Primær frigjøringsforstyrrelse i blodplater (evidensnivå L5). Opprinnelig indikasjon: Ikke tilgjengelig i dataene"
 monitor_inn: "LIPEGFILGRASTIM"
 predicted_indications: ["primary release disorder of platelets", "severe nonproliferative diabetic retinopathy", "pseudo-von Willebrand disease", "Glanzmann thrombasthenia", "diabetic retinopathy"]
@@ -101,6 +101,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-lipegfilgrastim-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Lonquex (EMA-produktnummer EMEA/H/C/002556), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Lonquex er indisert til voksne og barn i alderen 2 år og eldre for reduksjon i varighet av nøytropeni og forekomst av febril nøytropeni hos pasienter behandlet med cytotoksisk kjemoterapi mot malignitet (med unntak av kronisk myelogen leukemi og myelodysplastiske syndromer).
+
+Kilde: [Lonquex — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/lonquex-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/002556; preparatomtale oppdatert 15/06/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-lipegfilgrastim-1 -->
+
 ## Sikkerhetsvurderinger
 
 Se preparatomtalen (pakningsvedlegget) for sikkerhetsinformasjon. Dataene som er samlet inn for denne rapporten inneholder ingen opplysninger om advarsler, kontraindikasjoner eller legemiddelinteraksjoner.
@@ -144,6 +156,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-06 | Fjernet: «I tillegg er den eneste kjente tillatelsen avregistrert, og sikkerhetsdata mangler» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra databasen ChEMBL | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde (revidert 2026-11-20; tidligere versjon er lagret i posten) | [ChEMBL CHEMBL4594230 (lipegfilgrastim): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4594230) |
 | 2026-12-01 | «siden det ikke finnes noen gyldig tillatelse» → fjernet | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Lonquex lagt inn som sitat | Avsnitt med kilder lagt til | [Lonquex — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/lonquex-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

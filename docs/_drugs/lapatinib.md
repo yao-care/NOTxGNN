@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "LAPATINIB"
 predicted_indications: ["dermatofibrosarcoma protuberans"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Lapatinib: predikert ny indikasjon Dermatofibrosarcoma protuberans (evidensnivå L5). Opprinnelig indikasjon: Breast Neoplasms"
 ---
 
@@ -92,6 +92,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-lapatinib-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Tyverb (EMA-produktnummer EMEA/H/C/000795), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Tyverb er indisert til behandling av voksne brystkreftpasienter hvor tumor overuttrykker HER2 (ErbB2);
+> • i kombinasjon med kapecitabin hos pasienter med avansert eller metastatisk sykdom som har hatt progresjon etter behandling som har omfattet antracykliner og taksaner og behandling med trastuzumab i metastatisk setting (se pkt. 5.1).
+
+Kilde: [Tyverb — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/tyverb-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000795; preparatomtale oppdatert 06/01/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-lapatinib-1 -->
+
 ## Cytotoksisitet
 
 | Punkt | Innhold |
@@ -135,11 +148,12 @@ Prediksjonen bygger kun på en høy modellscore (0,9930). Det finnes ingen klini
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Tykerb (lapatinib) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=eee37f88-ec6a-4c30-b8aa-e2c71f93088c) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Tyverb lagt inn som sitat | Avsnitt med kilder lagt til | [Tyverb — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/tyverb-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

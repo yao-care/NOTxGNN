@@ -6,7 +6,7 @@ nav_order: 358
 drugbank_id: DB08864
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "RILPIVIRINE"
 predicted_indications: ["feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
 description: "Rilpivirine: predikert ny indikasjon Felint ervervet immunsviktsyndrom (feline acquired immunodeficiency syndrome) (evidensnivå L5). Opprinnelig indikasjon: HIV Infections"
@@ -110,6 +110,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-rilpivirine-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Edurant (EMA-produktnummer EMEA/H/C/002264), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> EDURANT, i kombinasjon med andre antiretrovirale legemidler, er indisert ved behandling av infeksjon med humant immunsviktvirus type 1 (hiv-1-infeksjon) hos voksne og pediatriske pasienter som veier minst 25 kg, uten kjente mutasjoner forbundet med resistens overfor klassen av ikke- nukleosid revers transkriptasehemmere (NNRTI-klassen), og med virusmengde ≤ 100 000 hiv-1-RNA kopier/ml (se pkt. 4.4 og 5.1).
+
+Kilde: [Edurant — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/edurant-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/002264; preparatomtale oppdatert 11/04/2025; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-rilpivirine-1 -->
+
 ## Sikkerhetsvurderinger
 
 **Kontraindikasjoner fra kunnskapsgrafen** (kunnskapsgrafrelasjoner, ikke preparatomtale): langt QT-syndrom (inkludert familiært), torsades de pointes, leversvikt, leversykdom, fettlever og ikke-alkoholisk steatohepatitt, nyresykdom, Fanconi-syndrom, pyoureter, galleblæresykdom, kronisk hepatitt B-virusinfeksjon, fedme (inkludert monogen), hypofosfatemi, osteomalaci, rakitt, laktacidose og patologisk fraktur.
@@ -145,6 +157,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Edurant (rilpivirine hydrochloride) prescribing information, Janssen Products, LP](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=03880372-2c68-45c6-a53a-f420c49541d6) |
 | 2026-11-24 | Fjernet: «Ytterligere én kansellert godkjenning (…EMEA/H/C/006491) er ikke vist i tabellen» | Rettet | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Edurant lagt inn som sitat | Avsnitt med kilder lagt til | [Edurant — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/edurant-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

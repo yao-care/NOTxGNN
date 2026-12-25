@@ -8,7 +8,7 @@ indication_count: 6
 drugbank_id: DB09083
 monitor_inn: "IVABRADINE"
 predicted_indications: ["hypertrichosis (disease)", "Ambras type hypertrichosis universalis congenita", "malformation syndrome with odontal and/or periodontal component", "syndrome with a Dandy-Walker malformation as major feature", "isolated genetic hair shaft abnormality", "nephrogenic syndrome of inappropriate antidiuresis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Ivabradine: predikert ny indikasjon Hypertrikose (hypertrichosis (disease)) (evidensnivå L5). Opprinnelig indikasjon: Angina Pectoris"
 ---
 
@@ -97,6 +97,21 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-ivabradine-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Corlentor (EMA-produktnummer EMEA/H/C/000598), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Symptomatisk behandling av kronisk stabil angina pectoris
+> Ivabradin er indisert til symptomatisk behandling av kronisk stabil angina pectoris hos voksne med koronarsykdom og normal sinusrytme og puls ≥70 slag/minutt. Ivabradin er indisert:
+> - hos voksne som har en kontraindikasjon eller intoleranse overfor betablokkere
+> - eller i kombinasjon med betablokkere hos pasienter som ikke kan kontrolleres tilfredsstillende med optimal dose betablokkere.
+
+Kilde: [Corlentor — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/corlentor-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000598; preparatomtale oppdatert 17/11/2025; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-ivabradine-1 -->
+
 ## Sikkerhetshensyn
 
 **Legemiddelinteraksjoner:** Interaksjonsdata viser 100 registrerte interaksjoner. Blant de oppførte er følgende klassifisert som alvorlige (Major):
@@ -125,11 +140,12 @@ Prediksjonen for hypertrikose er kun modellbasert (evidensnivå L5), uten klinis
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Corlanor (ivabradine) prescribing information, Amgen Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=92018a65-38f6-45f7-91d4-a34921b81d0d) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Corlentor lagt inn som sitat | Avsnitt med kilder lagt til | [Corlentor — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/corlentor-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

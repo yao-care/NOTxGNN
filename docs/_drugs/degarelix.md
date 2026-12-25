@@ -6,7 +6,7 @@ nav_order: 121
 evidence_level: L5
 indication_count: 10
 drugbank_id: DB06699
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Degarelix: predikert ny indikasjon Hypertrikose (hypertrichosis) (evidensnivå L5). Opprinnelig indikasjon: Prostatakreft (Prostatic Neoplasms)"
 monitor_inn: "DEGARELIX"
 predicted_indications: ["hypertrichosis (disease)", "Ambras type hypertrichosis universalis congenita", "syndrome with a Dandy-Walker malformation as major feature", "malformation syndrome with odontal and/or periodontal component", "isolated genetic hair shaft abnormality", "allergic urticaria", "cold urticaria", "familial male-limited precocious puberty", "centra precocious puberty 1", "familial isolated trichomegaly"]
@@ -115,6 +115,21 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-degarelix-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Degarelix Accord (EMA-produktnummer EMEA/H/C/006048), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Degarelix Accord er en gonadotropinfrisettende hormon (GnRH) -antagonist for bruk hos voksne mannlige pasienter:
+> - til behandling av avansert hormonavhengig prostatakreft,
+> - til behandling av høyrisiko lokalisert og lokalavansert hormonavhengig prostatakreft i kombinasjon med stråleterapi,
+> - som neoadjuvant behandling før stråleterapi ved høyrisiko lokalisert eller lokalavansert hormonavhengig prostatakreft.
+
+Kilde: [Degarelix Accord — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/degarelix-accord-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/006048; preparatomtale oppdatert 20/10/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-degarelix-1 -->
+
 ## Cytotoksisitet
 
 | Punkt | Innhold |
@@ -179,6 +194,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-24 | Fjernet: «I tillegg har legemidlet i dag kun kansellerte godkjenninger i Norge.» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-24 | Rettet: «Avklaring av årsaken til de kansellerte godkjenningene og eventuell tilgjengelighet i Norge» → «Avklaring av eventuell tilgjengelighet i Norge» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-12-01 | «markedsført, N av N gyldig» → fjernet (tabellen står rett over) | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Degarelix Accord lagt inn som sitat | Avsnitt med kilder lagt til | [Degarelix Accord — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/degarelix-accord-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "LOXAPINE"
 predicted_indications: ["retinal dystrophy with or without extraocular anomalies", "hydranencephaly (disease)", "myopia X-linked", "congenital disorder of glycosylation with defective fucosylation", "Charcot-Marie-Tooth disease, demyelinating, type 1G", "myopia 26, X-linked, female-limited", "polymicrogyria, perisylvian, with cerebellar hypoplasia and arthrogryposis", "syndromic myopia", "atypical glycine encephalopathy"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Loxapine: predikert ny indikasjon Retinal dystrofi med eller uten ekstraokulære anomalier (retinal dystrophy with or without extraocular anomalies) (evidensnivå L5). Opprinnelig indikasjon: Schizophr…"
 ---
 
@@ -78,6 +78,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
+<!-- review:begin no-lsmpc-20261225-loxapine-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Adasuve (EMA-produktnummer EMEA/H/C/002400), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> ADASUVE er indisert for rask kontroll av mild til moderat agitasjon hos voksne pasienter med schizofreni eller bipolar lidelse. Pasientene bør få ordinær behandling umiddelbart etter at de akutte symptomene på agitasjon er under kontroll.
+
+Kilde: [Adasuve — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/adasuve-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/002400; preparatomtale oppdatert 09/10/2025; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-loxapine-1 -->
+
 ## Sikkerhetsvurderinger
 
 **Legemiddelinteraksjoner** (100 interaksjoner registrert; utvalg av de mest alvorlige):
@@ -103,11 +115,12 @@ Prediksjonen bygger kun på modellscore, uten kliniske studier, litteratur eller
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: loxapine prescribing information, Chartwell RX, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3e412c36-66b0-444b-833b-cea79976844e) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Adasuve lagt inn som sitat | Avsnitt med kilder lagt til | [Adasuve — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/adasuve-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

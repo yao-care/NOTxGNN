@@ -6,7 +6,7 @@ nav_order: 321
 drugbank_id: DB00686
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Pentosan Polysulfate: predikert ny indikasjon Primær frigjøringsforstyrrelse i blodplater (evidensnivå L5). Opprinnelig indikasjon: Interstitiell cystitt"
 monitor_inn: "Pentosan polysulfate"
 predicted_indications: ["primary release disorder of platelets", "Glanzmann thrombasthenia", "pseudo-von Willebrand disease"]
@@ -106,6 +106,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-pentosan_polysulfate-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Elmiron (EMA-produktnummer EMEA/H/C/004246), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> elmiron er indisert til behandling av smertefullt blæresyndrom hos voksne, kjennetegnet av enten glomerulasjoner eller Hunners sår i urinblæren, moderate til sterke smerter, imperiøs vannlating og økt vannlatingshyppighet (se pkt. 4.4).
+
+Kilde: [Elmiron — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/elmiron-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/004246; preparatomtale oppdatert 04/08/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-pentosan_polysulfate-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Kontraindikasjoner fra kunnskapsgraf (ikke fra preparatomtale):** Kunnskapsgrafen (PrimeKG) knytter legemidlet til kontraindikasjon ved leversykdom, gallblæresykdom, trombocytopeni, blodkoagulasjonssykdom, hemofili og heparinindusert trombocytopeni. Flere av disse overlapper direkte med de predikerte blødnings- og blodplateforstyrrelsene.
@@ -146,6 +158,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-06 | Fjernet: «og godkjenningen i Norge er avregistrert» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Elmiron (pentosan polysulfate sodium) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f0ba651e-3d8a-11df-8fbe-119855d89593) |
 | 2026-12-01 | «markedsført, N av N gyldig» → fjernet (tabellen står rett over) | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Elmiron lagt inn som sitat | Avsnitt med kilder lagt til | [Elmiron — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/elmiron-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

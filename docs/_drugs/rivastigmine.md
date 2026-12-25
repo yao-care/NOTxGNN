@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 366
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "RIVASTIGMINE"
 predicted_indications: ["glaucoma"]
 description: "Rivastigmine: predikert ny indikasjon Glaukom (glaucoma) (evidensnivå L5). Opprinnelig indikasjon: Dementia"
@@ -109,6 +109,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-rivastigmine-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Exelon (EMA-produktnummer EMEA/H/C/000169), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Symptomatisk behandling av Alzheimers demens av mild til moderat alvorlig grad.
+> Symptomatisk behandling av demens av mild til moderat alvorlig grad hos pasienter med idiopatisk Parkinsons sykdom.
+
+Kilde: [Exelon — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/exelon-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000169; preparatomtale oppdatert 18/11/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-rivastigmine-1 -->
+
 ## Sikkerhetsvurderinger
 
 **Kontraindikasjoner fra kunnskapsgraf (ikke fra preparatomtale):**
@@ -154,6 +167,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-24 | Fjernet: «&#124; Antall tillatelser &#124; 6 (alle kansellert) &#124;» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-24 | Fjernet: «En sjette tillatelse (EMEA/H/C/001183, Rivastigmine Sandoz) er også kansellert.» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-24 | Rettet: «Alle norske tillatelser er kansellert, og sikkerhetsdata fra preparatomtale mangler, så prediksjonen kan ikke gå videre til sikkerhetsscreening.» → «Sikkerhetsdata fra preparatomtale mangler, så prediksjonen kan ikke gå videre til sikkerhetsscreening.» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Exelon lagt inn som sitat | Avsnitt med kilder lagt til | [Exelon — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/exelon-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

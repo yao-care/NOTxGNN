@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 70
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Bupivacaine: predikert ny indikasjon Akrodermatitis chronica atrophicans (evidensnivå L5). Opprinnelig indikasjon: Akutt smerte"
 monitor_inn: "BUPIVACAINE"
 predicted_indications: ["acrodermatitis chronica atrophicans", "neonatal dermatomyositis", "secondary interstitial lung disease specific to childhood associated with a connective tissue disease", "amyopathic dermatomyositis"]
@@ -103,6 +103,20 @@ Produsenten er Pacira Ireland Limited.
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-bupivacaine-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Exparel liposomal (EMA-produktnummer EMEA/H/C/004586), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> EXPAREL liposomal er indisert (se pkt. 5.1):
+> • hos voksne som brakial plexusnerveblokade eller femoralnerveblokade til behandling av postoperativ smerte
+> • hos voksne og barn i alderen 6 år og eldre som feltblokade til behandling av somatisk postoperativ smerte fra små til middels store kirurgisår.
+
+Kilde: [Exparel liposomal — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/exparel-liposomal-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/004586; preparatomtale oppdatert 13/08/2025; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-bupivacaine-1 -->
+
 ## Sikkerhetsmessige hensyn
 
 **Kontraindikasjoner fra kunnskapsgrafen** (basert på kunnskapsgrafen PrimeKG, ikke på preparatomtale), registrert for blant annet:
@@ -155,6 +169,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-06 | Fjernet: «Tillatelsen er trukket tilbake (status: cancelled), og p» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-06 | Fjernet: «Den eneste norske tillatelsen er trukket tilbake, og s» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Exparel (bupivacaine) prescribing information, Pacira Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=bb5a9e59-0f51-11df-8a39-0800200c9a66) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Exparel liposomal lagt inn som sitat | Avsnitt med kilder lagt til | [Exparel liposomal — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/exparel-liposomal-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

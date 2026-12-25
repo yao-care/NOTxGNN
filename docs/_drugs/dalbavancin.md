@@ -8,7 +8,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "Dalbavancin"
 predicted_indications: ["postinfectious vasculitis", "post-bacterial disorder", "post-infectious syndrome", "infective urethral stricture", "Chagas cardiomyopathy", "infection-related hemolytic uremic syndrome", "otitis externa", "ophthalmic herpes zoster", "infectious mononucleosis", "orbital cellulitis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Dalbavancin: predikert ny indikasjon postinfeksiøs vaskulitt (postinfectious vasculitis) (evidensnivå L5). Opprinnelig indikasjon: Soft Tissue Infections"
 ---
 
@@ -81,6 +81,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
+<!-- review:begin no-lsmpc-20261225-dalbavancin-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Xydalba (EMA-produktnummer EMEA/H/C/002840), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Xydalba er indisert til behandling av akutte bakterielle infeksjoner av hud og hudstrukturer (ABSSSI) hos voksne og pediatriske pasienter fra fødsel (se pkt. 4.4 og 5.1).
+
+Kilde: [Xydalba — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/xydalba-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/002840; preparatomtale oppdatert 20/11/2025; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-dalbavancin-1 -->
+
 ## Sikkerhetsmomenter
 
 - **Legemiddelinteraksjoner** (3 registrert, alle med alvorlighetsgrad moderat):
@@ -107,11 +119,12 @@ Prediksjonen bygger kun på modellberegning (evidensnivå L5), uten kliniske stu
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Dalvance (dalbavancin) prescribing information, Allergan, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4b4674d8-4d1e-4728-8465-d42ada33fa5c) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Xydalba lagt inn som sitat | Avsnitt med kilder lagt til | [Xydalba — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/xydalba-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

@@ -8,7 +8,7 @@ evidence_level: L5
 indication_count: 6
 monitor_inn: "Melphalan"
 predicted_indications: ["female breast carcinoma", "rectum mucinous adenocarcinoma", "colon mucinous adenocarcinoma", "gallbladder mucinous adenocarcinoma", "cervical mucinous adenocarcinoma", "endometrial mucinous adenocarcinoma"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Melphalan: predikert ny indikasjon Kvinnelig brystkarsinom (female breast carcinoma) (evidensnivå L5). Opprinnelig indikasjon: Multiple Myeloma"
 ---
 
@@ -112,6 +112,20 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-melphalan-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Phelinun (EMA-produktnummer EMEA/H/C/005173), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Høydose av PHELINUN brukt alene eller i kombinasjon med andre cytotoksiske legemidler og/eller total kroppsstråling er indisert ved behandling av:
+> - multippelt myelom,
+> - malignt lymfom (Hodgkins, ikke-Hodgkins lymfom),
+
+Kilde: [Phelinun — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/phelinun-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/005173; preparatomtale oppdatert 18/06/2025; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-melphalan-1 -->
+
 ## Cytotoksisitet
 
 | Punkt | Innhold |
@@ -156,11 +170,12 @@ Ingen studie i datagrunnlaget tester melfalan direkte som behandling av kvinneli
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Evomela (melphalan) prescribing information, Acrotech Biopharma Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=69f55869-dc11-408e-8fc7-47634269a52c) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Phelinun lagt inn som sitat | Avsnitt med kilder lagt til | [Phelinun — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/phelinun-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 2
 monitor_inn: "GOLIMUMAB"
 predicted_indications: ["hypermobility of coccyx", "Kummell disease"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Golimumab: predikert ny indikasjon Hypermobilitet i halebenet (hypermobility of coccyx) (evidensnivå L5). Opprinnelig indikasjon: Arthritis, Rheumatoid"
 ---
 
@@ -94,6 +94,21 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-golimumab-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Gobivaz (EMA-produktnummer EMEA/H/C/006560), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Revmatoid artritt (RA)
+> GOBIVAZ, i kombinasjon med metotreksat (MTX), er indisert til:
+> • behandling av moderat til alvorlig, aktiv revmatoid artritt hos voksne når responsen på sykdomsmodifiserende antirevmatiske legemidler (DMARD), inkludert MTX, har vært utilstrekkelig.
+> • behandling av alvorlig, aktiv og progredierende revmatoid artritt hos voksne som tidligere ikke er behandlet med MTX.
+
+Kilde: [Gobivaz — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/gobivaz-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/006560; preparatomtale oppdatert 25/09/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-golimumab-1 -->
+
 ## Sikkerhetsvurderinger
 
 **Legemiddelinteraksjoner** (100 registrerte; de viktigste er nevnt):
@@ -123,11 +138,12 @@ Prediksjonen bygger kun på en modellscore, uten kliniske studier eller publikas
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Simponi (golimumab) prescribing information, Janssen Biotech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=f86cb4a7-c358-4136-ae57-b32bda9bba00) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Gobivaz lagt inn som sitat | Avsnitt med kilder lagt til | [Gobivaz — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/gobivaz-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

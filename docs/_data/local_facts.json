@@ -21,13 +21,14 @@
   "items_current": 978
  },
  "reviews": {
-  "records": 1161,
-  "pages": 507,
-  "public_pages_with_records": 445,
+  "records": 1555,
+  "pages": 517,
+  "public_pages_with_records": 455,
   "by_action": {
    "annotate": 11,
    "correct": 615,
-   "mechanism": 535
+   "mechanism": 535,
+   "section": 394
   }
  },
  "fhir": {
@@ -50,7 +51,7 @@
    "l": "L5",
    "lt": 18,
    "lv": 18,
-   "r": 1,
+   "r": 2,
    "i": "Felint ervervet immunsviktsyndrom"
   },
   {
@@ -59,7 +60,7 @@
    "l": "L5",
    "lt": 16,
    "lv": 16,
-   "r": 1,
+   "r": 2,
    "i": "migraine with brainstem aura"
   },
   {
@@ -68,7 +69,7 @@
    "l": "L5",
    "lt": 14,
    "lv": 14,
-   "r": 1,
+   "r": 2,
    "i": "Esotropi"
   },
   {
@@ -77,7 +78,7 @@
    "l": "L4",
    "lt": 14,
    "lv": 14,
-   "r": 1,
+   "r": 2,
    "i": "Simian immunsviktvirus-infeksjon"
   },
   {
@@ -86,7 +87,7 @@
    "l": "L5",
    "lt": 13,
    "lv": 13,
-   "r": 4,
+   "r": 5,
    "i": "severe nonproliferative diabetic retinopathy"
   },
   {
@@ -95,7 +96,7 @@
    "l": "L2",
    "lt": 13,
    "lv": 12,
-   "r": 2,
+   "r": 3,
    "i": "Dermatitt"
   },
   {
@@ -104,7 +105,7 @@
    "l": "L5",
    "lt": 11,
    "lv": 11,
-   "r": 1,
+   "r": 2,
    "i": "Hypermobilitet i halebenet"
   }
  ],
@@ -172,7 +173,7 @@
    "l": "L3",
    "lt": 1,
    "lv": 1,
-   "r": 6,
+   "r": 7,
    "i": "restless legs syndrome"
   },
   {
@@ -181,7 +182,7 @@
    "l": "L5",
    "lt": 1,
    "lv": 1,
-   "r": 5,
+   "r": 6,
    "i": "renal tubular acidosis"
   },
   {
@@ -190,7 +191,7 @@
    "l": "L4",
    "lt": 1,
    "lv": 1,
-   "r": 5,
+   "r": 6,
    "i": "postmenopausal osteoporosis"
   },
   {
@@ -199,7 +200,7 @@
    "l": "L5",
    "lt": 1,
    "lv": 1,
-   "r": 5,
+   "r": 6,
    "i": "Sykdom i nesehulen"
   },
   {
@@ -208,7 +209,7 @@
    "l": "L5",
    "lt": 1,
    "lv": 1,
-   "r": 5,
+   "r": 6,
    "i": "bulbar polio"
   },
   {
@@ -217,7 +218,7 @@
    "l": "L5",
    "lt": 2,
    "lv": 2,
-   "r": 5,
+   "r": 6,
    "i": "bronchitis"
   }
  ],
@@ -227,88 +228,156 @@
   "l": "L1",
   "lt": 5,
   "lv": 5,
-  "r": 2,
+  "r": 3,
   "i": "Seboreisk dermatitt"
  },
  "recent_reviews": [
   {
-   "t": "Tyrosine",
-   "u": "/drugs/tyrosine/",
-   "s": "note: Tyrosin (handelsnavn Maapliv) er registr",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Tryptophan",
-   "u": "/drugs/tryptophan/",
-   "s": "note: Preparatet Maapliv var godkjent for beha",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Threonine",
-   "u": "/drugs/threonine/",
-   "s": "note: Treonin er en essensiell aminosyre som e",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Serine",
-   "u": "/drugs/serine/",
-   "s": "note: Serin er en aminosyre som i EU er godkje",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Phenylalanine",
-   "u": "/drugs/phenylalanine/",
-   "s": "note: Fenylalanin (handelsnavn Maapliv) var op",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Methionine",
-   "u": "/drugs/methionine/",
-   "s": "note: Metionin er en essensiell aminosyre som",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Histidine",
-   "u": "/drugs/histidine/",
-   "s": "note: Histidin er en aminosyre som inngår i Ma",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Glycine",
-   "u": "/drugs/glycine/",
-   "s": "note: Glycin (Maapliv) var opprinnelig godkjen",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Glutamic Acid",
-   "u": "/drugs/glutamic-acid/",
-   "s": "note: Glutaminsyre (handelsnavn Maapliv) var o",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Aspartic Acid",
-   "u": "/drugs/aspartic-acid/",
-   "s": "note: Asparaginsyre (i EMAs data del av Maapli",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Alanine",
-   "u": "/drugs/alanine/",
-   "s": "note: Alanin er en aminosyre som i produktet M",
-   "d": "2026-12-01"
-  },
-  {
    "t": "Zonisamide",
    "u": "/drugs/zonisamide/",
-   "s": "«sikkerhetsrisiko for tics, og markedsført 2 av 2» → bare tics-risikoen",
-   "d": "2026-12-01"
+   "s": "Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Zonegran lagt inn som sitat",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Ziconotide",
+   "u": "/drugs/ziconotide/",
+   "s": "Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Prialt lagt inn som sitat",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Zanubrutinib",
+   "u": "/drugs/zanubrutinib/",
+   "s": "Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Brukinsa lagt inn som sitat",
+   "d": "2026-12-25"
   },
   {
    "t": "Zanamivir",
    "u": "/drugs/zanamivir/",
-   "s": "«markedsført, N av N gyldig» → fjernet (tabellen står rett over)",
-   "d": "2026-12-01"
+   "s": "Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Dectova lagt inn som sitat",
+   "d": "2026-12-25"
   },
+  {
+   "t": "Vortioxetine",
+   "u": "/drugs/vortioxetine/",
+   "s": "Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Brintellix lagt inn som sitat",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vonicog Alfa",
+   "u": "/drugs/vonicog-alfa/",
+   "s": "Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Veyvondi lagt inn som sitat",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Volanesorsen Sodium",
+   "u": "/drugs/volanesorsen-sodium/",
+   "s": "Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Waylivra lagt inn som sitat",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vismodegib",
+   "u": "/drugs/vismodegib/",
+   "s": "Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Erivedge lagt inn som sitat",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vildagliptin",
+   "u": "/drugs/vildagliptin/",
+   "s": "Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Galvus lagt inn som sitat",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vestronidase Alfa",
+   "u": "/drugs/vestronidase-alfa/",
+   "s": "Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Mepsevii lagt inn som sitat",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Verteporfin",
+   "u": "/drugs/verteporfin/",
+   "s": "Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Visudyne lagt inn som sitat",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vernakalant",
+   "u": "/drugs/vernakalant/",
+   "s": "Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Brinavess lagt inn som sitat",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Venetoclax",
+   "u": "/drugs/venetoclax/",
+   "s": "Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Venclyxto lagt inn som sitat",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Varenicline",
+   "u": "/drugs/varenicline/",
+   "s": "Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Champix lagt inn som sitat",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Vandetanib",
+   "u": "/drugs/vandetanib/",
+   "s": "Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Caprelsa lagt inn som sitat",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Ustekinumab",
+   "u": "/drugs/ustekinumab/",
+   "s": "Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Fymskina lagt inn som sitat",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Upadacitinib",
+   "u": "/drugs/upadacitinib/",
+   "s": "Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Rinvoq lagt inn som sitat",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Tyrosine",
+   "u": "/drugs/tyrosine/",
+   "s": "Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Maapliv lagt inn som sitat",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Turoctocog Alfa Pegol",
+   "u": "/drugs/turoctocog-alfa-pegol/",
+   "s": "Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Esperoct lagt inn som sitat",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Turoctocog Alfa",
+   "u": "/drugs/turoctocog-alfa/",
+   "s": "Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for NovoEight lagt inn som sitat",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Tryptophan",
+   "u": "/drugs/tryptophan/",
+   "s": "Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Maapliv lagt inn som sitat",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Treprostinil",
+   "u": "/drugs/treprostinil/",
+   "s": "Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Trepulmix lagt inn som sitat",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Treosulfan",
+   "u": "/drugs/treosulfan/",
+   "s": "Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Trecondi lagt inn som sitat",
+   "d": "2026-12-25"
+  },
+  {
+   "t": "Travoprost",
+   "u": "/drugs/travoprost/",
+   "s": "Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Izba lagt inn som sitat",
+   "d": "2026-12-25"
+  }
+ ],
+ "recent_licence_reviews": [
   {
    "t": "Voxilaprevir",
    "u": "/drugs/voxilaprevir/",
@@ -316,113 +385,45 @@
    "d": "2026-12-01"
   },
   {
-   "t": "Vismodegib",
-   "u": "/drugs/vismodegib/",
-   "s": "«…, siden markedsført og 1 av 1 gyldig» → bare avklaringen",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Verteporfin",
-   "u": "/drugs/verteporfin/",
-   "s": "«… gyldig …, markedsført» → fjernet (tabellen står rett over)",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Vernakalant",
-   "u": "/drugs/vernakalant/",
+   "t": "Tezacaftor",
+   "u": "/drugs/tezacaftor/",
    "s": "«markedsført, N av N gyldig» → fjernet (tabellen står rett over)",
    "d": "2026-12-01"
   },
   {
-   "t": "Varenicline",
-   "u": "/drugs/varenicline/",
-   "s": "«… gyldig …, markedsført» → fjernet (tabellen står rett over)",
+   "t": "Reteplase",
+   "u": "/drugs/reteplase/",
+   "s": "«den eneste godkjenningen er kansellert» → Rapilysin er trukket tilbake",
    "d": "2026-12-01"
   },
   {
-   "t": "Upadacitinib",
-   "u": "/drugs/upadacitinib/",
-   "s": "«markedsført, N av N gyldig» → fjernet (tabellen står rett over)",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Turoctocog Alfa Pegol",
-   "u": "/drugs/turoctocog-alfa-pegol/",
-   "s": "«ikke lenger gyldig autorisert» → fjernet",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Treosulfan",
-   "u": "/drugs/treosulfan/",
+   "t": "Pibrentasvir",
+   "u": "/drugs/pibrentasvir/",
    "s": "«markedsført i Norge, N gyldige av N» → fjernet",
    "d": "2026-12-01"
   },
   {
-   "t": "Travoprost",
-   "u": "/drugs/travoprost/",
+   "t": "Phenylephrine",
+   "u": "/drugs/phenylephrine/",
+   "s": "«Omidria markedsført 1 av 1; sikkerhetsdata mangler» → sikkerhetsdata mangler",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Parathyroid Hormone",
+   "u": "/drugs/parathyroid-hormone/",
+   "s": "«den eneste norske tillatelsen er avregistrert» → Natpar-godkjenningen er trukket tilbake",
+   "d": "2026-12-01"
+  },
+  {
+   "t": "Norethisterone",
+   "u": "/drugs/norethisterone/",
    "s": "«markedsført, N av N gyldig» → fjernet (tabellen står rett over)",
    "d": "2026-12-01"
   },
   {
-   "t": "Trastuzumab Deruxtecan",
-   "u": "/drugs/trastuzumab-deruxtecan/",
-   "s": "«markedsført 1 av 1, og cytotoksisk nyttelast» → bare nyttelasten",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Thyrotropin Alfa",
-   "u": "/drugs/thyrotropin-alfa/",
-   "s": "«markedsført i Norge, N gyldige av N» → fjernet",
-   "d": "2026-12-01"
-  }
- ],
- "recent_licence_reviews": [
-  {
-   "t": "Tyrosine",
-   "u": "/drugs/tyrosine/",
-   "s": "note: Tyrosin (handelsnavn Maapliv) er registr",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Tryptophan",
-   "u": "/drugs/tryptophan/",
-   "s": "note: Preparatet Maapliv var godkjent for beha",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Threonine",
-   "u": "/drugs/threonine/",
-   "s": "note: Treonin er en essensiell aminosyre som e",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Serine",
-   "u": "/drugs/serine/",
-   "s": "note: Serin er en aminosyre som i EU er godkje",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Phenylalanine",
-   "u": "/drugs/phenylalanine/",
-   "s": "note: Fenylalanin (handelsnavn Maapliv) var op",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Methionine",
-   "u": "/drugs/methionine/",
-   "s": "note: Metionin er en essensiell aminosyre som",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Histidine",
-   "u": "/drugs/histidine/",
-   "s": "note: Histidin er en aminosyre som inngår i Ma",
-   "d": "2026-12-01"
-  },
-  {
-   "t": "Glycine",
-   "u": "/drugs/glycine/",
-   "s": "note: Glycin (Maapliv) var opprinnelig godkjen",
+   "t": "Norelgestromin",
+   "u": "/drugs/norelgestromin/",
+   "s": "«markedsført, N av N gyldig» → fjernet (tabellen står rett over)",
    "d": "2026-12-01"
   }
  ],

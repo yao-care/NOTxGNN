@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "CANAKINUMAB"
 predicted_indications: ["hepatic infarction", "hepatic veno-occlusive disease", "peliosis hepatis", "syndrome with combined immunodeficiency", "periodic fever-infantile enterocolitis-autoinflammatory syndrome", "extracutaneous mastocytoma", "Blau syndrome", "monosomy X", "liver angiosarcoma"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Canakinumab: predikert ny indikasjon Leverinfarkt (hepatic infarction) (evidensnivå L5). Opprinnelig indikasjon: Cryopyrin-Associated Periodic Syndromes"
 ---
 
@@ -86,6 +86,20 @@ Lisensen EMEA/H/C/001109 (Ilaris) gjelder enkeltstoffet.
 
 <!-- review:end no-lic-20261201s-canakinumab-1 -->
 
+<!-- review:begin no-lsmpc-20261225-canakinumab-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Ilaris (EMA-produktnummer EMEA/H/C/001109), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Periodisk febersyndrom
+> Ilaris er indisert til behandling av følgende autoinflammatoriske periodiske febersyndromer hos voksne, ungdom og barn fra 2 år og eldre:
+> Cryopyrinassosierte periodiske syndromer
+
+Kilde: [Ilaris — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/ilaris-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/001109; preparatomtale oppdatert 05/05/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-canakinumab-1 -->
+
 ## Sikkerhetsvurderinger
 
 **Legemiddelinteraksjoner** (100 registrerte interaksjoner; de viktigste er listet):
@@ -118,6 +132,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Ilaris (canakinumab) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7d271f3b-e4f9-4d80-8dcf-28d49123f80e) |
 | 2026-12-01 | «én lisens …; markedsstatus «Markedsført»» → lisensen gjelder enkeltstoffet | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Ilaris lagt inn som sitat | Avsnitt med kilder lagt til | [Ilaris — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/ilaris-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

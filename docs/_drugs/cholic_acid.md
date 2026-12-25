@@ -5,7 +5,7 @@ parent: Moderat evidens (L3-L4)
 nav_order: 98
 evidence_level: L4
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Cholic Acid: predikert ny indikasjon HIV-infeksjon (HIV infectious disease) (evidensnivå L4). Opprinnelig indikasjon: Fordøyelsessykdommer"
 monitor_inn: "CHOLIC ACID"
 predicted_indications: ["HIV infectious disease", "obsolete familial combined hyperlipidemia", "homozygous familial hypercholesterolemia", "biotin metabolic disease", "vitamin deficiency disorder", "hereditary hemochromatosis", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "hemosiderosis", "disorder of phenylalanine metabolism", "bone Paget disease"]
@@ -107,6 +107,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-cholic_acid-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Orphacol (EMA-produktnummer EMEA/H/C/001250), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Orphacol er indisert for behandling av medfødte feil i syntesen av primær gallesyre, på grunn av 3β-hydroksy-Δ5-C27-steroid-oksidoreduktasemangel eller Δ4-3-okso-steroid-5β-reduktasemangel hos spedbarn, barn og ungdom fra 1 måned til 18 år og voksne.
+
+Kilde: [Orphacol — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/orphacol-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/001250; preparatomtale oppdatert 19/10/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-cholic_acid-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Kontraindikasjoner fra kunnskapsgrafen** (PrimeKG, ikke preparatomtale): leversykdom, galleblæresykdom, diarésykdom, kolestase, godartet tilbakevendende intrahepatisk kolestase, familiær intrahepatisk kolestase, blindtarmbetennelse, sklerosende kolangitt, primær biliær kolangitt og Reynolds syndrom.
@@ -152,6 +164,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-06 | Fjernet: «Orphacol er i tillegg avregistrert i Norge» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Cholbam (cholic acid) prescribing information, Mirum Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5c6e4c9d-b85e-493f-9420-ab2fd0ff3723) |
 | 2026-12-01 | «markedsført i Europa som Orphacol» → står i EMAs data som Orphacol | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Orphacol lagt inn som sitat | Avsnitt med kilder lagt til | [Orphacol — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/orphacol-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Kun kjente bruksområder (ingen nye prediksjoner)
 nav_order: 282
 evidence_level: N/A
 indication_count: 0
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Netarsudil: kjente bruksområder og markedsstatus i Norge; for tiden ingen ny kandidatindikasjon"
 predicted_indications: []
 ---
@@ -82,6 +82,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
+<!-- review:begin no-lsmpc-20261225-netarsudil-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Rhokiinsa (EMA-produktnummer EMEA/H/C/004583), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Rhokiinsa er indisert for reduksjon av forhøyet intraokulært trykk (IOP) hos voksne pasienter med primært åpenvinklet glaukom eller okulær hypertensjon.
+
+Kilde: [Rhokiinsa — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/rhokiinsa-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/004583; preparatomtale oppdatert 12/10/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-netarsudil-1 -->
+
 ## Sikkerhetsmomenter
 
 - **Legemiddelinteraksjoner**: Spørringen er fullført. Det er ikke registrert klassiske legemiddelinteraksjoner, kun farmakologiske målproteiner: ROCK1 og ROCK2.
@@ -90,6 +102,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 For øvrig sikkerhetsinformasjon (advarsler og kontraindikasjoner) vises det til preparatomtalen.
 
 ---
+
+<!-- review:begin log -->
+
+## Kontrollogg
+
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om.
+
+| Kontrolldato | Punkt | Tiltak | Kilde |
+|------|------|------|------|
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Rhokiinsa lagt inn som sitat | Avsnitt med kilder lagt til | [Rhokiinsa — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/rhokiinsa-epar-product-information_no.pdf) |
+
+<!-- review:end log -->
 
 ## Ansvarsfraskrivelse
 

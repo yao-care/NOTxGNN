@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 309
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Panitumumab: predikert ny indikasjon Legemiddelindusert osteoporose (evidensnivå L5). Opprinnelig indikasjon: Kolorektal kreft (Colorectal Neoplasms)"
 monitor_inn: "PANITUMUMAB"
 predicted_indications: ["drug-induced osteoporosis", "severe nonproliferative diabetic retinopathy"]
@@ -104,6 +104,21 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-panitumumab-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Vectibix (EMA-produktnummer EMEA/H/C/000741), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Vectibix er indisert til behandling av voksne pasienter med metastatisk kolorektalkreft (mCRC) med villtype RAS:
+> • i førstelinjebehandling i kombinasjon med FOLFOX eller FOLFIRI.
+> • i andrelinjebehandling i kombinasjon med FOLFIRI for pasienter som har fått førstelinjebehandling med fluoropyrimidin-basert kjemoterapi (ekskludert irinotekan).
+> • som monoterapi når kjemoterapiregimer med fluoropyrimidin, oksaliplatin og irinotekan har sviktet.
+
+Kilde: [Vectibix — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/vectibix-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000741; preparatomtale oppdatert 07/05/2025; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-panitumumab-1 -->
+
 ## Cytotoksisitet
 
 | Punkt | Innhold |
@@ -166,6 +181,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-06 | Fjernet: «siden tillatelsen er trukket tilbake» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-12 | Tabell: Vectibix (EMEA/H/C/000741) er godkjent, ikke trukket tilbake | Erstattet av den programgenererte lisenstabellen (tidligere: Rettet) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Vectibix (panitumumab) prescribing information, Amgen, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e0fa4bca-f245-4d92-ae29-b0c630a315c2) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Vectibix lagt inn som sitat | Avsnitt med kilder lagt til | [Vectibix — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/vectibix-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

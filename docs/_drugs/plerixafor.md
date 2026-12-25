@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 330
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "PLERIXAFOR"
 predicted_indications: ["CMM7", "pediatric leptomeningeal melanoma", "epithelioid cell uveal melanoma", "bronchitis", "vulvar melanoma (disease)", "myeloid leukemia"]
 description: "Plerixafor: predikert ny indikasjon CMM7 (evidensnivå L5). Opprinnelig indikasjon: Multiple Myeloma"
@@ -115,6 +115,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-plerixafor-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Mozobil (EMA-produktnummer EMEA/H/C/001030), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Voksne pasienter
+> Mozobil er indisert i kombinasjon med granulocyttkolonistimulerende faktor (G-CSF) for å fremme mobilisering av hematopoietiske stamceller til perifert blod, for høsting og påfølgende autolog transplantasjon hos voksne pasienter med lymfom eller multippelt myelom der cellene mobiliseres dårlig (se pkt. 4.2).
+
+Kilde: [Mozobil — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/mozobil-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/001030; preparatomtale oppdatert 31/07/2024; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-plerixafor-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Kontraindikasjoner fra kunnskapsgrafen** (PrimeKG, ikke preparatomtale): trombocytopeni, nedsatt nyrefunksjon og leukemi. Dette er modellbaserte koblinger og må verifiseres mot preparatomtalen. Leukemi på listen er verdt å merke seg, siden plerixafor undersøkes ved leukemi i kliniske studier.
@@ -153,6 +166,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-20 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Mozobil (plerixafor) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0ed08d2b-5051-46b2-aa37-1d6275bf9003) |
 | 2026-11-24 | Rettet: «Begge godkjenninger er kansellert, og sikkerhetsdata fra preparatomtalen mangler.» → «Sikkerhetsdata fra preparatomtalen mangler.» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Mozobil lagt inn som sitat | Avsnitt med kilder lagt til | [Mozobil — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/mozobil-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

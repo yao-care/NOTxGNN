@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "EFAVIRENZ"
 predicted_indications: ["simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Efavirenz: predikert ny indikasjon Simian immunsviktvirus-infeksjon (simian immunodeficiency virus infection) (evidensnivå L5). Opprinnelig indikasjon: HIV Infections"
 ---
 
@@ -97,6 +97,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
+<!-- review:begin no-lsmpc-20261225-efavirenz-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Efavirenz Teva (EMA-produktnummer EMEA/H/C/002352), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Efavirenz er indisert ved antiviral kombinasjonsbehandling av humant immunsviktvirus-1 (hiv-1)-infiserte voksne, ungdommer og barn 3 år og eldre.
+> Efavirenz er ikke tilstrekkelig studert hos pasienter med fremskreden hiv sykdom, dvs. hos pasienter med CD4 tall &lt; 50 celler/mm3 eller mislykket behandling med regimer som inneholder proteasehemmere. Selv om det ikke er dokumentert kryssresistens mellom efavirenz og proteasehemmere, er det foreløpig ufullstendige data angående effekten av kombinasjonsbehandling basert på proteasehemmere etter at regimer som inneholder efavirenz har mislykkes.
+
+Kilde: [Efavirenz Teva — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/efavirenz-teva-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/002352; preparatomtale oppdatert 03/03/2023; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-efavirenz-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Legemiddelinteraksjoner**: 100 interaksjoner er registrert. Blant dem som er hentet ut, er dolasetron klassifisert som **alvorlig (Major)**. Flere er moderate, blant annet acarbose, famotidin, rabeprazol, hydrokortison, pioglitazon, loperamid, bupropion, aprepitant, triamcinolon, deksametason, betametason, klaritromycin og minocyklin.
@@ -120,11 +133,12 @@ Evidensen består av prekliniske makakstudier med et kimært virus og ingen klin
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-20 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: efavirenz prescribing information, Macleods Pharmaceuticals Limited](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=13ca3456-e5bf-4bb1-af95-b1378658a358) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Efavirenz Teva lagt inn som sitat | Avsnitt med kilder lagt til | [Efavirenz Teva — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/efavirenz-teva-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

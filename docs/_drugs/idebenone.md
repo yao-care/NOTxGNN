@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "IDEBENONE"
 predicted_indications: ["hepatic porphyria", "idiopathic copper-associated cirrhosis", "primitive portal vein thrombosis", "hepatoportal sclerosis", "hepatopulmonary syndrome", "early-onset familial noncirrhotic portal hypertension", "immune-mediated necrotizing myopathy", "osteogenesis imperfecta-retinopathy-seizures-intellectual disability syndrome", "antisynthetase syndrome", "focal myositis"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Idebenone: predikert ny indikasjon Hepatisk porfyri (hepatic porphyria) (evidensnivå L5). Opprinnelig indikasjon: Optic Atrophy, Hereditary, Leber"
 ---
 
@@ -98,6 +98,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-idebenone-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Raxone (EMA-produktnummer EMEA/H/C/003834), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Raxone er indisert for behandling av synshemming hos ungdom og voksne pasienter med Lebers hereditære optikusnevropati (LHON) (se pkt. 5.1).
+
+Kilde: [Raxone — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/raxone-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/003834; preparatomtale oppdatert 20/08/2025; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-idebenone-1 -->
+
 ## Sikkerhetsvurderinger
 
 Se preparatomtalen (pakningsvedlegget) for sikkerhetsinformasjon. Det ble ikke funnet registrerte legemiddelinteraksjoner i de innsamlede dataene.
@@ -127,6 +139,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra databasen ChEMBL | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde (revidert 2026-11-20; tidligere versjon er lagret i posten) | [ChEMBL CHEMBL252556 (idebenone): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL252556) |
 | 2026-11-24 | Fjernet: «Merk: Lisensen er oppført med status «kansellert» i de lokale postene, mens samlet markedsstatus er oppgitt som markedsført. Statusen bør verifiseres mot oppdatert registerinformasjon før den brukes i beslutninger.» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Raxone lagt inn som sitat | Avsnitt med kilder lagt til | [Raxone — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/raxone-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

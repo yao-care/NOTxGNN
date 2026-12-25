@@ -5,7 +5,7 @@ parent: Moderat evidens (L3-L4)
 nav_order: 62
 evidence_level: L4
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Bosentan: predikert ny indikasjon Revmatoid artritt (evidensnivå L4). Opprinnelig indikasjon: Pulmonal hypertensjon"
 monitor_inn: "BOSENTAN"
 predicted_indications: ["rheumatoid arthritis", "brachydactyly-syndactyly syndrome", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "pseudoxanthoma elasticum, forme fruste", "kyphoscoliotic heart disease", "elastoma", "gout", "hypertrichosis (disease)"]
@@ -111,6 +111,21 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-bosentan-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Stayveer (EMA-produktnummer EMEA/H/C/002644), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Behandling av pulmonal arteriell hypertensjon (PAH) for å forbedre treningskapasiteten og symptomer hos pasienter med WHO funksjonsklasse III. Effekten er vist ved:
+> - Primær (idiopatisk og arvelig) pulmonal arteriell hypertensjon
+> - Pulmonal arteriell hypertensjon sekundært til skleroderma uten signifikant interstitiell pulmonal lidelse
+> - Pulmonal arteriell hypertensjon forbundet med medfødte systemisk-til-pulmonal shunter og Eisenmengerfysiologi
+
+Kilde: [Stayveer — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/stayveer-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/002644; preparatomtale oppdatert 24/10/2024; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-bosentan-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Kontraindikasjoner/risikotilstander fra kunnskapsgrafen (ikke preparatomtale):** leversvikt, leversykdom, galleblæresykdom, trombocytopeni, kongestiv hjertesvikt, anemi (inkl. makrocytær anemi), hyperbilirubinemi (inkl. arvelig), Gilberts syndrom, legemiddelindusert leverskade, lungeødem og pulmonal venookklusiv sykdom.
@@ -156,6 +171,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Tracleer (bosentan) prescribing information, Actelion Pharmaceuticals US, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=749e42fb-2fe0-45dd-9268-b43bb3f4081c) |
 | 2026-12-01 | «markedsført, N av N gyldig» → fjernet (tabellen står rett over) | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | «markedsført i Norge, N gyldige av N» → fjernet | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Stayveer lagt inn som sitat | Avsnitt med kilder lagt til | [Stayveer — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/stayveer-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

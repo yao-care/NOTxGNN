@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 311
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "PANTOPRAZOLE"
 predicted_indications: ["duodenal obstruction"]
 description: "Pantoprazole: predikert ny indikasjon Duodenal obstruction (evidensnivå L5). Opprinnelig indikasjon: Gastroesophageal Reflux"
@@ -107,6 +107,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-pantoprazole-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Controloc Control (EMA-produktnummer EMEA/H/C/001097), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> CONTROLOC Control er indisert for korttidsbehandling av reflukssymptomer (f.eks. halsbrann, sure oppstøt) hos voksne.
+
+Kilde: [Controloc Control — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/controloc-control-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/001097; preparatomtale oppdatert 25/05/2023; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-pantoprazole-1 -->
+
 ## Sikkerhetsmomenter
 
 - **Kontraindikasjoner fra kunnskapsgraf (ikke preparatomtale):** Kunnskapsgrafen (PrimeKG) knytter pantoprazol til osteoporose, postmenopausal osteoporose, benbrudd og pernisiøs anemi. Dette er signaler fra modellen og må verifiseres mot preparatomtalen.
@@ -153,6 +165,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-06 | Fjernet: «(avregistrerte godkjenninger)» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Protonix I.V. (pantoprazole sodium) prescribing information, Cardinal Health 107, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3cde88e6-28f2-4cbe-8c3f-770b05cc0e1b) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Controloc Control lagt inn som sitat | Avsnitt med kilder lagt til | [Controloc Control — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/controloc-control-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

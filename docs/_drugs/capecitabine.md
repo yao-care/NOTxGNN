@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "CAPECITABINE"
 predicted_indications: ["gastric adenocarcinoma and proximal polyposis of the stomach"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Capecitabine: predikert ny indikasjon Gastrisk adenokarsinom og proksimal polypose i magesekken (gastric adenocarcinoma and proximal polyposis of the stomach) (evidensnivå L5). Opprinnelig indikasjon…"
 ---
 
@@ -84,6 +84,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
+<!-- review:begin no-lsmpc-20261225-capecitabine-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Capecitabine Accord (EMA-produktnummer EMEA/H/C/002386), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Capecitabine Accord er indisert for behandling for:
+> - som adjuvant behandling etter kirurgi hos pasienter med stadium III (Duke’s stadium C) kolonkreft (se pkt. 5.1).
+
+Kilde: [Capecitabine Accord — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/capecitabine-accord-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/002386; preparatomtale oppdatert 05/05/2025; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-capecitabine-1 -->
+
 ## Cytotoksisitet
 
 | Punkt | Innhold |
@@ -122,11 +135,12 @@ Prediksjonen har svært høy modellscore, men ingen kliniske studier eller publi
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Xeloda (capecitabine) prescribing information, H2-Pharma, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e702d84d-7162-4751-bf37-d724cc7e45a5) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Capecitabine Accord lagt inn som sitat | Avsnitt med kilder lagt til | [Capecitabine Accord — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/capecitabine-accord-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

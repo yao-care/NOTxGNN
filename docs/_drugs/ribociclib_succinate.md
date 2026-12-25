@@ -8,7 +8,7 @@ indication_count: 4
 drugbank_id: DB11730
 monitor_inn: "Ribociclib"
 predicted_indications: ["myeloid leukemia", "thrombocytopenia", "marcothrombocytopenia with mitral valve insufficiency", "hereditary thrombocytopenia with normal platelets"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Ribociclib Succinate: predikert ny indikasjon Myeloisk leukemi (myeloid leukemia) (evidensnivå L5). Opprinnelig indikasjon: Breast Neoplasms"
 ---
 
@@ -89,6 +89,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
+<!-- review:begin no-lsmpc-20261225-ribociclib_succinate-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Kisqali (EMA-produktnummer EMEA/H/C/004213), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Tidlig brystkreft
+> Kisqali, i kombinasjon med en aromatasehemmer, er indisert til adjuvant behandling av pasienter med hormonreseptor (HR)-positiv, human epidermal vekstfaktorreseptor 2 (HER2)-negativ tidlig brystkreft med høy risiko for tilbakefall (se pkt. 5.1 for seleksjonskriterier).
+
+Kilde: [Kisqali — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/kisqali-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/004213; preparatomtale oppdatert 19/08/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-ribociclib_succinate-1 -->
+
 ## Cytotoksisitet
 
 | Punkt | Innhold |
@@ -123,11 +136,12 @@ Prediksjonen har høy modellscore, men støttes bare av én preklinisk in vitro-
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-12-21 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Kisqali (ribociclib) prescribing information, Novartis Pharmaceuticals Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=aaeaef94-f3f5-4367-8ea2-b181d7be2da8) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Kisqali lagt inn som sitat | Avsnitt med kilder lagt til | [Kisqali — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/kisqali-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

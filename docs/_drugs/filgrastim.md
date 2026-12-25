@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "FILGRASTIM"
 predicted_indications: ["primary release disorder of platelets", "pseudo-von Willebrand disease", "Glanzmann thrombasthenia", "Scott syndrome", "hemorrhagic disorder due to a constitutional thrombocytopenia", "bleeding diathesis due to a collagen receptor defect", "C1 inhibitor deficiency", "serpinopathy with toxic serpin polymerization", "fetal and neonatal alloimmune thrombocytopenia", "platelet-type bleeding disorder"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Filgrastim: predikert ny indikasjon Primær frigjøringsforstyrrelse i blodplater (primary release disorder of platelets) (evidensnivå L5). Opprinnelig indikasjon: Hematopoietic Stem Cell Transplantati…"
 ---
 
@@ -100,6 +100,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-filgrastim-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Accofil (EMA-produktnummer EMEA/H/C/003956), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Accofil er indisert for reduksjon i varigheten av nøytropeni og forekomst av febril nøytropeni hos pasienter behandlet med konvensjonell cytotoksisk kjemoterapi for ondartethet (bortsett fra kronisk myeloid leukemi og myelodysplastiske syndromer) og for reduksjon i varigheten av nøytropeni hos pasienter som gjennomgår myeloablativ behandling etterfulgt av benmargstransplantasjon, hvor man anser at det finnes en økt risiko for forlenget, alvorlig nøytropeni. Sikkerhet og effekt av Accofil er lik hos voksne og barn som mottar cytotoksisk kjemoterapi.
+
+Kilde: [Accofil — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/accofil-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/003956; preparatomtale oppdatert 25/11/2025; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-filgrastim-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Legemiddelinteraksjoner:** Det er registrert 100 interaksjoner i dataene. De viste interaksjonene er alle av moderat alvorlighetsgrad, blant annet med jod-131-iobenguan, fludeoksyglukose (18F), ibritumomab tiuxetan, tositumomab, levamisol, merkaptopurin, abemaciklib, paklitaksel, acalabrutinib, aldesleukin, alemtuzumab, arsentrioksid, azacitidin og bendamustin.
@@ -125,11 +137,12 @@ Prediksjonen bygger kun på modellscore (evidensnivå L5), uten kliniske studier
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Releuko (filgrastim) prescribing information, Amneal Pharmaceuticals LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=74e1ec6e-1630-4654-895c-2bd355f939e7) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Accofil lagt inn som sitat | Avsnitt med kilder lagt til | [Accofil — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/accofil-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Moderat evidens (L3-L4)
 nav_order: 444
 evidence_level: L3
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "VANDETANIB"
 predicted_indications: ["renal cell carcinoma (disease)", "renal cell carcinoma associated with Xp11.2 translocations/TFE3 gene fusions", "renal cell carcinoma associated with neuroblastoma", "unclassified renal cell carcinoma", "renal pelvis carcinoma", "clear cell renal carcinoma", "childhood kidney cell carcinoma", "renal carcinoma", "angiolipoma", "familial spontaneous pneumothorax"]
 description: "Vandetanib: predikert ny indikasjon Nyrecellekarsinom (renal cell carcinoma (disease)) (evidensnivå L3). Opprinnelig indikasjon: Thyroid Neoplasms"
@@ -90,6 +90,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
+<!-- review:begin no-lsmpc-20261225-vandetanib-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Caprelsa (EMA-produktnummer EMEA/H/C/002315), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Caprelsa er indisert for behandling av aggressiv og symptomatisk RET (Rearranged during transfection)-mutert medullær tyroideakreft (MTC) hos pasienter med inoperabel, lokalavansert eller metastatisk sykdom.
+> Caprelsa er indisert hos voksne, ungdom og barn fra 5 år og oppover.
+
+Kilde: [Caprelsa — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/caprelsa-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/002315; preparatomtale oppdatert 05/08/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-vandetanib-1 -->
+
 ## Cytotoksisitet
 
 | Punkt | Innhold |
@@ -138,11 +151,12 @@ Evidensnivået er L3. Det bygger på én fullført fase 2-studie ved von Hippel-
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-20 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Caprelsa (vandetanib) prescribing information, Genzyme Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e5721cb8-4185-47b9-bbb3-1c587e558a03) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Caprelsa lagt inn som sitat | Avsnitt med kilder lagt til | [Caprelsa — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/caprelsa-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

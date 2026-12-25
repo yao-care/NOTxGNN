@@ -6,7 +6,7 @@ nav_order: 436
 drugbank_id: DB00374
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Treprostinil"
 predicted_indications: ["pulmonary arteriovenous malformation (disease)", "hypotrichosis simplex of the scalp", "congenital hypotrichosis milia", "malformation syndrome with odontal and/or periodontal component", "Ambras type hypertrichosis universalis congenita"]
 description: "Treprostinil: predikert ny indikasjon Pulmonary arteriovenous malformation (disease) (evidensnivå L5). Opprinnelig indikasjon: Hypertension, Pulmonary"
@@ -108,6 +108,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-treprostinil-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Trepulmix (EMA-produktnummer EMEA/H/C/005207), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Trepulmix er indisert til behandling av voksne pasienter i WHO-funksjonsklasse (FC) III eller IV med
+> − inoperabel kronisk tromboembolisk pulmonal hypertensjon (CTEPH) eller
+
+Kilde: [Trepulmix — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/trepulmix-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/005207; preparatomtale oppdatert 31/07/2025; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-treprostinil-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Kontraindikasjoner fra kunnskapsgraf (ikke preparatomtale):** TxGNN-kunnskapsgrafen (PrimeKG) knytter treprostinil til følgende sykdommer: nyresykdom, pyouretær, leversykdom, galleblæresykdom, hypotensive tilstander, blodkoagulasjonssykdom, lungesykdom og en foreldet sjelden pulmonal sykdom. Dette er grafbaserte relasjoner og må verifiseres mot preparatomtalen.
@@ -160,6 +173,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Tyvaso (treprostinil) prescribing information, United Therapeutics Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cbc31ab1-a80f-4b50-a3b1-39910b0fb609) |
 | 2026-11-24 | Fjernet: «Preparatet er i tillegg kun registrert som kansellert i Norge, noe som begrenser umiddelbar praktisk bruk.» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-24 | Rettet: «Avklare markedsstatus i Norge (kansellert godkjenning) og tilgjengelige administrasjonsveier» → «Avklare markedsstatus i Norge og tilgjengelige administrasjonsveier» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Trepulmix lagt inn som sitat | Avsnitt med kilder lagt til | [Trepulmix — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/trepulmix-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

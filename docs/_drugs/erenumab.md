@@ -5,7 +5,7 @@ parent: Kun kjente bruksområder (ingen nye prediksjoner)
 nav_order: 159
 evidence_level: N/A
 indication_count: 0
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Erenumab: kjente bruksområder og markedsstatus i Norge; for øyeblikket ingen ny kandidatindikasjon"
 predicted_indications: []
 ---
@@ -82,6 +82,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
+<!-- review:begin no-lsmpc-20261225-erenumab-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Aimovig (EMA-produktnummer EMEA/H/C/004447), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Aimovig er indisert for profylakse mot migrene hos voksne som har minst 4 migrenedager hver måned.
+
+Kilde: [Aimovig — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/aimovig-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/004447; preparatomtale oppdatert 05/10/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-erenumab-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Legemiddelinteraksjoner:** Dataene viser kun en farmakologisk målinteraksjon (erenumab binder CGRP-reseptoren) og ingen kliniske legemiddelinteraksjoner.
@@ -90,6 +102,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 For øvrig sikkerhetsinformasjon, se preparatomtalen.
 
 ---
+
+<!-- review:begin log -->
+
+## Kontrollogg
+
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om.
+
+| Kontrolldato | Punkt | Tiltak | Kilde |
+|------|------|------|------|
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Aimovig lagt inn som sitat | Avsnitt med kilder lagt til | [Aimovig — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/aimovig-epar-product-information_no.pdf) |
+
+<!-- review:end log -->
 
 ## Ansvarsfraskrivelse
 

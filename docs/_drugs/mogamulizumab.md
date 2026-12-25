@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 274
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Mogamulizumab: predikert ny indikasjon Urotelkarsinom i prostatisk uretra (evidensnivå L5). Opprinnelig indikasjon: Sézarys syndrom"
 monitor_inn: "MOGAMULIZUMAB"
 predicted_indications: ["prostatic urethra urothelial carcinoma", "kidney pelvis sarcomatoid transitional cell carcinoma", "infiltrating bladder urothelial carcinoma sarcomatoid variant", "renal pelvis papillary urothelial carcinoma", "human herpesvirus 8-related tumor", "ectomesenchymoma", "malignant cutaneous granular cell skin tumor"]
@@ -110,6 +110,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-mogamulizumab-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Poteligeo (EMA-produktnummer EMEA/H/C/004232), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> POTELIGEO er indisert til behandling av voksne med mycosis fungoides (MF) eller Sézarys syndrom (SS) som tidligere har fått minst én systemisk behandling.
+
+Kilde: [Poteligeo — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/poteligeo-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/004232; preparatomtale oppdatert 20/10/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-mogamulizumab-1 -->
+
 ## Cytotoksisitet
 
 | Punkt | Innhold |
@@ -169,6 +181,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-06 | Fjernet: «Det eneste norske markedsføringstillatelsen er avregistrert, og s» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Poteligeo (mogamulizumab-kpkc) prescribing information, Kyowa Kirin, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e53960ab-42a1-40d1-9c7d-eb013fe7f18f) |
 | 2026-12-01 | «markedsført, N av N gyldig» → fjernet (tabellen står rett over) | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Poteligeo lagt inn som sitat | Avsnitt med kilder lagt til | [Poteligeo — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/poteligeo-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

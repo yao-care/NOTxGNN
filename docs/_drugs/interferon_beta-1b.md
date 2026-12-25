@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 2
 monitor_inn: "INTERFERON BETA-1B"
 predicted_indications: ["hairy cell leukemia", "autoimmune disease of central nervous system"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Interferon Beta-1B: predikert ny indikasjon Hårcelleleukemi (hairy cell leukemia) (evidensnivå L5). Opprinnelig indikasjon: Multiple Sclerosis"
 ---
 
@@ -92,6 +92,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-interferon_beta-1b-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Betaferon (EMA-produktnummer EMEA/H/C/000081), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Betaferon er indisert for behandling av
+> • pasienter med enkeltstående demyeliniserende hendelse med en aktiv inflammatorisk prosess, hvis den er alvorlig nok til å kreve behandling med kortikosteroider intravenøst, dersom alternativ diagnose er utelukket, og dersom det fastslås at det foreligger en høy risiko for at de vil utvikle klinisk definitiv multippel sklerose (se pkt. 5.1).
+
+Kilde: [Betaferon — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/betaferon-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000081; preparatomtale oppdatert 23/11/2023; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-interferon_beta-1b-1 -->
+
 ## Sikkerhetshensyn
 
 - **Legemiddelinteraksjoner:** Det er registrert 100 interaksjoner i interaksjonsdatabasen. Blant de som er hentet ut, er den eneste med alvorlighetsgrad «alvorlig» **bupropion**. Resten er av moderat grad, blant annet akarbose, pioglitazon, rosiglitazon, klaritromycin, levofloksacin, minocyklin, naltrekson, orlistat, rosuvastatin, simvastatin, stanozolol, oksandrolon og oksymetolon.
@@ -117,11 +130,12 @@ Prediksjonen for hårcelleleukemi bygger kun på en høy modellscore (0,9916), u
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Betaseron (interferon beta-1b) prescribing information, Bayer HealthCare Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=66311f74-0472-4fa3-848a-06002ca0def5) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Betaferon lagt inn som sitat | Avsnitt med kilder lagt til | [Betaferon — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/betaferon-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

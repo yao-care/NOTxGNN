@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 5
 monitor_inn: "AMBRISENTAN"
 predicted_indications: ["pulmonary arteriovenous malformation (disease)", "malformation syndrome with odontal and/or periodontal component", "hypotrichosis simplex of the scalp", "hypertrichosis (disease)", "syndrome with a Dandy-Walker malformation as major feature"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Ambrisentan: predikert ny indikasjon pulmonal arteriovenøs malformasjon (pulmonary arteriovenous malformation (disease)) (evidensnivå L5). Opprinnelig indikasjon: Hypertension, Pulmonary"
 ---
 
@@ -93,6 +93,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-ambrisentan-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Ambrisentan Viatris (previously Ambrisentan Mylan) (EMA-produktnummer EMEA/H/C/004985), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Ambrisentan Viatris er indisert til behandling av pulmonal arteriell hypertensjon (PAH) hos voksne pasienter i WHO funksjonsklasse (FC) II til III, inkludert bruk i kombinasjonsbehandling (se pkt 5.1).
+> Effekt er vist ved idiopatisk PAH (IPAH) og ved PAH assosiert med bindevevssykdom.
+
+Kilde: [Ambrisentan Viatris (previously Ambrisentan Mylan) — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/ambrisentan-viatris-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/004985; preparatomtale oppdatert 03/09/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-ambrisentan-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Legemiddelinteraksjoner** (utvalg fra de innsamlede dataene, 100 registrerte interaksjoner i alt):
@@ -123,11 +136,12 @@ Ingen kliniske studier eller publikasjoner studerer direkte behandling av pulmon
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Letairis (ambrisentan) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=725d4e73-6c83-477a-adc6-0ae4a133a844) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Ambrisentan Viatris (previously Ambrisentan Mylan) lagt inn som sitat | Avsnitt med kilder lagt til | [Ambrisentan Viatris (previously Ambrisentan Mylan) — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/ambrisentan-viatris-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "LOMITAPIDE"
 predicted_indications: ["marcothrombocytopenia with mitral valve insufficiency", "hereditary thrombocytopenia with normal platelets", "dense granule disease", "transient neonatal thrombocytopenia", "thrombocytopenia", "primary release disorder of platelets", "pseudo-von Willebrand disease", "Glanzmann thrombasthenia", "platelet storage pool deficiency"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Lomitapide: predikert ny indikasjon Makrotrombocytopeni med mitralklaffinsuffisiens (marcothrombocytopenia with mitral valve insufficiency) (evidensnivå L5). Opprinnelig indikasjon: Hypercholesterole…"
 ---
 
@@ -80,6 +80,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
+<!-- review:begin no-lsmpc-20261225-lomitapide-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Lojuxta (EMA-produktnummer EMEA/H/C/002578), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Lojuxta er indisert som supplement til en fettfattig diett og andre lipidsenkende legemidler, med eller uten LDL-aferese for behandling av voksne og pediatriske pasienter i alderen 5 år og eldre med homozygot familiær hyperkolesterolemi (HoFH).
+> Genetisk bekreftelse av HoFH bør innhentes når det er mulig. Andre former for primær hyperlipoproteinemi og sekundære årsaker til hyperkolesterolemi (f.eks. nefrotisk syndrom, hypotyreoidisme) må utelukkes.
+
+Kilde: [Lojuxta — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/lojuxta-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/002578; preparatomtale oppdatert 25/06/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-lomitapide-1 -->
+
 ## Sikkerhetsvurderinger
 
 **Legemiddelinteraksjoner:** Interaksjonsoppslaget ga 100 treff. Blant dem er flere klassifisert som alvorlige (Major), blant annet:
@@ -116,11 +129,12 @@ Prediksjonen bygger kun på modellscore uten kliniske studier, litteratur eller 
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Juxtapid (lomitapide mesylate) prescribing information, Chiesi USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=61a0be9d-ee58-43e0-b5cb-141011835081) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Lojuxta lagt inn som sitat | Avsnitt med kilder lagt til | [Lojuxta — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/lojuxta-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 105
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Corifollitropin Alfa: predikert ny indikasjon Gastroduodenitt (evidensnivå L5). Opprinnelig indikasjon: Assistert reproduksjonsteknikk"
 monitor_inn: "CORIFOLLITROPIN ALFA"
 predicted_indications: ["gastroduodenitis", "migraine disorder", "peptic ulcer disease", "migraine with brainstem aura", "Raynaud disease", "pulmonary hypertension", "kyphoscoliotic heart disease"]
@@ -104,6 +104,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-corifollitropin_alfa-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Elonva (EMA-produktnummer EMEA/H/C/001106), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Elonva er indisert for kontrollert ovarial stimulering \[Controlled Ovarian Stimulation (COS)\] i kombinasjon med en gonadotropinfrisettende hormon- (GnRH) antagonist for utvikling av multiple follikler hos kvinner som deltar i medisinsk assisterte fertilitetsteknikkprogrammer \[Assisted Reproductive Technology (ART) program\].
+> Elonva er indisert for behandling av unge menn (14 år og eldre) med hypogonadotrop hypogonadisme, i kombinasjon med humant koriongonadotropin (hCG).
+
+Kilde: [Elonva — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/elonva-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/001106; preparatomtale oppdatert 04/12/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-corifollitropin_alfa-1 -->
+
 ## Sikkerhetsmomenter
 
 - **Legemiddelinteraksjoner:** Ingen interaksjoner funnet i de innsamlede dataene.
@@ -143,6 +156,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-06 | Fjernet: «en eneste norske tillatelsen er trukket tilbake, og d» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra databasen ChEMBL | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde (revidert 2026-11-20; tidligere versjon er lagret i posten) | [ChEMBL CHEMBL2108185 (corifollitropin alfa): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2108185) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Elonva lagt inn som sitat | Avsnitt med kilder lagt til | [Elonva — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/elonva-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

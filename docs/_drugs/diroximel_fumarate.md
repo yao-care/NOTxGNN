@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 128
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Diroximel Fumarate: predikert ny indikasjon Diabetisk katarakt (evidensnivå L5). Opprinnelig indikasjon: Multippel sklerose, relapserende-remitterende"
 monitor_inn: "DIROXIMEL FUMARATE"
 predicted_indications: ["diabetic cataract", "diabetic retinopathy", "severe nonproliferative diabetic retinopathy", "tetanic cataract", "immature cataract", "cortical cataract", "nuclear senile cataract", "craniostenosis cataract", "diabetes mellitus type 2 associated cataract", "mature cataract"]
@@ -100,6 +100,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-diroximel_fumarate-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Vumerity (EMA-produktnummer EMEA/H/C/005437), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Vumerity er indisert til behandling av voksne pasienter med relapserende-remitterende (attakkvis) multippel sklerose (RRMS) (se pkt. 5.1 for viktig informasjon om populasjonene der effekt har blitt fastslått).
+
+Kilde: [Vumerity — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/vumerity-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/005437; preparatomtale oppdatert 06/08/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-diroximel_fumarate-1 -->
+
 ## Sikkerhetsvurderinger
 
 **Legemiddelinteraksjoner** (100 interaksjoner funnet; alle nedenfor er klassifisert som moderate):
@@ -148,6 +160,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-06 | Fjernet: «Tillatelsen er registrert som avregistrert (innehaver: Biogen Netherlands B.V.)» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Vumerity (diroximel fumarate) prescribing information, Biogen Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2d74414f-6b83-4ea2-9a95-3cecabbce774) |
 | 2026-12-01 | «hypotetisk, markedsført 1 av 1» → hypotetisk | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Vumerity lagt inn som sitat | Avsnitt med kilder lagt til | [Vumerity — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/vumerity-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

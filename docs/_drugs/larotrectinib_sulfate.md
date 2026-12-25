@@ -8,7 +8,7 @@ indication_count: 2
 drugbank_id: DB14723
 monitor_inn: "Larotrectinib"
 predicted_indications: ["multiple endocrine neoplasia", "HER2 positive breast carcinoma"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Larotrectinib Sulfate: predikert ny indikasjon Multippel endokrin neoplasi (multiple endocrine neoplasia) (evidensnivå L5). Opprinnelig indikasjon: Abdominal Neoplasms"
 ---
 
@@ -84,6 +84,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
+<!-- review:begin no-lsmpc-20261225-larotrectinib_sulfate-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Vitrakvi (EMA-produktnummer EMEA/H/C/004919), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> VITRAKVI, som monoterapi, er indisert til behandling av voksne og pediatriske pasienter med solide tumorer med et nevrotrofisk tropomyosin-reseptorkinase (NTRK)-fusjonsgen
+> - som har en sykdom som er lokalavansert, metastatisk eller hvor kirurgisk reseksjon sannsynligvis vil føre til alvorlig morbiditet og
+
+Kilde: [Vitrakvi — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/vitrakvi-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/004919; preparatomtale oppdatert 04/08/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-larotrectinib_sulfate-1 -->
+
 ## Sikkerhetsvurderinger
 
 Se pakningsvedlegget for sikkerhetsinformasjon.
@@ -104,11 +117,12 @@ Ingen studie i dataene undersøker larotrectinib direkte ved multippel endokrin 
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-12-21 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Vitrakvi (larotrectinib) prescribing information, Bayer HealthCare Pharmaceuticals Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0c8ca614-58b2-4aa4-83d3-0387a8f782fd) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Vitrakvi lagt inn som sitat | Avsnitt med kilder lagt til | [Vitrakvi — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/vitrakvi-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

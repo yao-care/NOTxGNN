@@ -8,7 +8,7 @@ indication_count: 7
 drugbank_id: DB00091
 monitor_inn: "Cyclosporine"
 predicted_indications: ["granulomatous disease, chronic, autosomal recessive", "brain aneurysm", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "congenital ichthyosiform erythroderma", "fetal erythroblastosis", "brachydactyly-syndactyly syndrome", "prolapse of lacrimal gland"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Ciclosporin: predikert ny indikasjon Kronisk granulomatøs sykdom, autosomal recessiv (granulomatous disease, chronic, autosomal recessive) (evidensnivå L5). Opprinnelig indikasjon: Corneal Diseases"
 ---
 
@@ -85,6 +85,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
+<!-- review:begin no-lsmpc-20261225-ciclosporin-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Ikervis (EMA-produktnummer EMEA/H/C/002066), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Behandling av alvorlig keratitt hos voksne pasienter med tørt øye-sykdom som ikke er bedret til tross for behandling med tåreerstatninger (se pkt. 5.1).
+
+Kilde: [Ikervis — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/ikervis-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/002066; preparatomtale oppdatert 23/06/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-ciclosporin-1 -->
+
 ## Sikkerhetsvurderinger
 
 Se pakningsvedlegget for sikkerhetsinformasjon.
@@ -106,11 +118,12 @@ Prediksjonen bygger på en høy modellscore, men den eneste publikasjonen gjelde
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-12-22 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Cyclosporine, Modfied (cyclosporine) prescribing information, Apotex Corp.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5baaf78c-90f6-abcf-52c8-814490f3cf9f) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Ikervis lagt inn som sitat | Avsnitt med kilder lagt til | [Ikervis — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/ikervis-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

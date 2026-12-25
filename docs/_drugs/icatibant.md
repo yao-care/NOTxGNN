@@ -6,7 +6,7 @@ nav_order: 204
 drugbank_id: DB06196
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "ICATIBANT"
 predicted_indications: ["serpinopathy with toxic serpin polymerization", "pseudo-von Willebrand disease", "primary release disorder of platelets", "immune-mediated necrotizing myopathy", "antisynthetase syndrome", "Glanzmann thrombasthenia"]
 description: "Icatibant: predikert ny indikasjon Serpinopati med toksisk serpinpolymerisering (serpinopathy with toxic serpin polymerization) (evidensnivå L5). Opprinnelig indikasjon: Angioedemas, Hereditary"
@@ -92,6 +92,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
+<!-- review:begin no-lsmpc-20261225-icatibant-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Firazyr (EMA-produktnummer EMEA/H/C/000899), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Firazyr er indisert for symptomatisk behandling av akutte anfall av hereditært angioødem (HAE) hos voksne, ungdom og barn over 2 år med mangel på C1-esteraseinhibitor.
+
+Kilde: [Firazyr — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/firazyr-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000899; preparatomtale oppdatert 06/08/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-icatibant-1 -->
+
 ## Sikkerhetsvurderinger
 
 **Legemiddelinteraksjoner**: 12 interaksjonsposter er registrert. Ti av dem er av moderat alvorlighetsgrad og gjelder ACE-hemmere:
@@ -133,6 +145,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Firazyr (icatibant acetate) prescribing information, Takeda Pharmaceuticals America, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ed6657ca-ab68-477a-9968-e12dc928b540) |
 | 2026-12-01 | «alle/begge gyldige, markedsført» → henvisning til hurtigoversikt og tabell | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Firazyr lagt inn som sitat | Avsnitt med kilder lagt til | [Firazyr — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/firazyr-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

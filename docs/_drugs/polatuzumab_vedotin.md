@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 331
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Polatuzumab Vedotin: predikert ny indikasjon HER2-positivt brystkarsinom (evidensnivå L5). Opprinnelig indikasjon: B-cellelymfom"
 monitor_inn: "POLATUZUMAB VEDOTIN"
 predicted_indications: ["HER2 positive breast carcinoma"]
@@ -95,6 +95,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-polatuzumab_vedotin-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Polivy (EMA-produktnummer EMEA/H/C/004870), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Polivy, i kombinasjon med rituksimab, cyklofosfamid, doksorubicin og prednison (R-CHP), er indisert for behandling av voksne pasienter med tidligere ubehandlet diffust storcellet B-celle lymfom (DLBCL).
+> Polivy, i kombinasjon med bendamustin og rituksimab, er indisert for behandling av voksne pasienter med residivert/refraktært diffust storcellet B-celle lymfom (DLBCL) som ikke er kandidater for hematopoetisk stamcelletransplantasjon.
+
+Kilde: [Polivy — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/polivy-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/004870; preparatomtale oppdatert 20/10/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-polatuzumab_vedotin-1 -->
+
 ## Cytotoksisitet
 
 | Punkt | Innhold |
@@ -151,6 +164,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-06 | Fjernet: «I tillegg er den eneste norske tillatelsen avregistrert» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Polivy (polatuzumab vedotin) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=20a16ab2-f338-4abb-9dcd-254bd949a2bc) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Polivy lagt inn som sitat | Avsnitt med kilder lagt til | [Polivy — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/polivy-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

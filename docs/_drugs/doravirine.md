@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "DORAVIRINE"
 predicted_indications: ["feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Doravirine: predikert ny indikasjon Felint ervervet immunsviktsyndrom (feline acquired immunodeficiency syndrome) (evidensnivå L5). Opprinnelig indikasjon: HIV Infections"
 ---
 
@@ -79,6 +79,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
+<!-- review:begin no-lsmpc-20261225-doravirine-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Pifeltro (EMA-produktnummer EMEA/H/C/004747), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Pifeltro er indisert, i kombinasjon med andre antiretrovirale legemidler, til å behandle voksne og ungdom 12 år og eldre som veier minst 35 kg infisert med humant immunsviktvirus type 1 (hiv-1) uten tidligere påvist eller nåværende resistens mot klassen ikke-nukleosid revers transkriptasehemmer (NNRTI) (se pkt. 4.4 og 5.1).
+
+Kilde: [Pifeltro — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/pifeltro-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/004747; preparatomtale oppdatert 19/10/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-doravirine-1 -->
+
 ## Sikkerhetsmomenter
 
 - **Legemiddelinteraksjoner**: Det er registrert 59 interaksjoner i dataene. Blant dem som er oppført, er de viktigste klassifisert som **alvorlige (Major)**:
@@ -106,11 +118,12 @@ Prediksjonen bygger kun på modellscore uten kliniske studier eller litteratur (
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Pifeltro (doravirine) prescribing information, A-S Medication Solutions](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=ff06e5cc-f47a-4779-816b-0e5b13e88a25) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Pifeltro lagt inn som sitat | Avsnitt med kilder lagt til | [Pifeltro — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/pifeltro-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

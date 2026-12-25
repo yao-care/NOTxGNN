@@ -6,7 +6,7 @@ nav_order: 389
 drugbank_id: DB14754
 evidence_level: L2
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Solriamfetol"
 predicted_indications: ["attention deficit-hyperactivity disorder", "faciodigitogenital syndrome", "insomnia (disease)", "attention deficit hyperactivity disorder, inattentive type", "chondromyxoid fibroma", "specific developmental disorder", "variably protease-sensitive prionopathy", "multiple system atrophy", "postural orthostatic tachycardia syndrome", "disorder of peroxisomal alpha-, beta- and omega-oxidation"]
 description: "Solriamfetol: predikert ny indikasjon Oppmerksomhetssvikt/hyperaktivitetsforstyrrelse, ADHD (attention deficit-hyperactivity disorder) (evidensnivå L2). Opprinnelig indikasjon: Narcolepsy"
@@ -91,6 +91,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
+<!-- review:begin no-lsmpc-20261225-solriamfetol-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Sunosi (EMA-produktnummer EMEA/H/C/004893), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Sunosi er indisert til bedring av våkenhet og reduksjon av uttalt søvnighet på dagtid hos voksne pasienter med narkolepsi (med eller uten katapleksi).
+> Sunosi er indisert til bedring av våkenhet og reduksjon av uttalt søvnighet på dagtid (EDS) hos voksne pasienter med obstruktiv søvnapné (OSA), hvor EDS ikke har blitt godt nok behandlet med primærbehandling av OSA, slik som pustemaske (continuous positive airway pressure, CPAP).
+
+Kilde: [Sunosi — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/sunosi-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/004893; preparatomtale oppdatert 27/05/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-solriamfetol-1 -->
+
 ## Sikkerhetsmomenter
 
 Det er ikke registrert data om advarsler eller kontraindikasjoner i de innsamlede dataene.
@@ -117,11 +130,12 @@ For øvrig sikkerhetsinformasjon, se preparatomtalen.
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-20 | "Data om virkningsmekanisme (MOA) er ikke tilgjengelig i de innsamlede dataene. Vurderingen bygger derfor på kjent farmakologi" replaced with a sourced mechanism-of-action statement | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde (revidert 2026-11-20; tidligere versjon er lagret i posten) | [DailyMed: Sunosi (solriamfetol) prescribing information, Axsome Therapeutics, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=362f206b-73e7-4009-8c34-5a9df55679ab) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Sunosi lagt inn som sitat | Avsnitt med kilder lagt til | [Sunosi — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/sunosi-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

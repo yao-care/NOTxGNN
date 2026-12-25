@@ -5,7 +5,7 @@ parent: Moderat evidens (L3-L4)
 nav_order: 227
 evidence_level: L4
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Ketoconazole: predikert ny indikasjon Akne (evidensnivå L4). Opprinnelig indikasjon: Cushings syndrom"
 monitor_inn: "KETOCONAZOLE"
 predicted_indications: ["acne (disease)"]
@@ -106,6 +106,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-ketoconazole-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Ketoconazole Esteve (previously Ketoconazole HRA) (EMA-produktnummer EMEA/H/C/003906), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Ketoconazole Esteve er indisert til behandling av endogent Cushings syndrom hos voksne og ungdom over 12 år.
+
+Kilde: [Ketoconazole Esteve (previously Ketoconazole HRA) — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/ketoconazole-esteve-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/003906; preparatomtale oppdatert 05/05/2025; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-ketoconazole-1 -->
+
 ## Sikkerhetsvurderinger
 
 **Kontraindikasjoner og sykdommer som er knyttet til legemidlet i kunnskapsgrafen (PrimeKG, ikke preparatomtale):**
@@ -153,6 +165,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-06 | Fjernet: «Den eneste norske/europeiske godkjenningen er opphevet, og s» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: ketoconazole prescribing information, Bryant Ranch Prepack](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4baebcab-a237-42c0-9183-6f447a44e371) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Ketoconazole Esteve (previously Ketoconazole HRA) lagt inn som sitat | Avsnitt med kilder lagt til | [Ketoconazole Esteve (previously Ketoconazole HRA) — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/ketoconazole-esteve-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

@@ -838,6 +838,14 @@ errors += _news_links_errors()
 from build_news_synonyms import check as _news_syn_errors  # noqa: E402
 errors += _news_syn_errors()
 
+# 在地仿單（SmPC）區塊（2026-12-25；說明見 scripts/build_local_smpc_reviews.py，共用程式在
+#   tools/txgnn/.claude/local_smpc_lib.py，EMA adapter 在 tools/txgnn/.claude/local_smpc_ema.py）五項：
+#   (1) 鍵（EMA 產品編號）對不到不准靜默寫進頁面、(2) 區塊＝依紀錄的 url＋段落重新切出來的原文、
+#   (3) 公開頁沒有區塊也沒列待查就擋、同頁兩個同名標題就擋、(4) 沒有 data/ 時只比頁面與紀錄、
+#   (5) 節錄的文件語言不是本站語言就擋（EMA 同一份 EPAR 有 25 個語言版）。
+from build_local_smpc_reviews import gate_errors as _lsmpc_errors  # noqa: E402
+errors += _lsmpc_errors()
+
 if errors:
     print(f"docs SEO 守門：✗ {len(errors)} 項")
     for e in errors:

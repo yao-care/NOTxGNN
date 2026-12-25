@@ -6,7 +6,7 @@ nav_order: 343
 drugbank_id: DB00481
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Raloxifene: predikert ny indikasjon Duodenalt sår (evidensnivå L5). Opprinnelig indikasjon: Postmenopausal osteoporose"
 monitor_inn: "Raloxifene"
 predicted_indications: ["duodenal ulcer (disease)", "hypoalphalipoproteinemia", "duodenal obstruction", "duodenogastric reflux"]
@@ -102,6 +102,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-raloxifene-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Evista (EMA-produktnummer EMEA/H/C/000184), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Evista er indisert til behandling og forebyggelse av osteoporose hos postmenopausale kvinner. Det er vist en signifikant reduksjon i insidens av vertebrale frakturer, men ikke av hoftefrakturer.
+
+Kilde: [Evista — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/evista-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000184; preparatomtale oppdatert 01/04/2025; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-raloxifene-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Kontraindikasjoner fra kunnskapsgrafen (ikke fra preparatomtale):** Kunnskapsgrafen (PrimeKG) knytter raloxifen til følgende tilstander som kan utgjøre kontraindikasjoner: hypertensjon/hypertensive lidelser, leversykdom, gallblæresykdom, atrieflimmer, hypertriglyseridemi, tromboflebitt, koronarsykdom, hjerneslag og cerebrovaskulære sykdommer, hjerneinfarkt, lungeemboli, retinal arterieokklusjon, trombofili, nedsatt nyrefunksjon, transitorisk iskemisk anfall, vertebrobasilar insuffisiens og antifosfolipidsyndrom. Disse bør verifiseres mot preparatomtalen.
@@ -150,6 +162,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-06 | Fjernet: «siden legemidlet er markedsført i Norge med 3 gyldige tillatelser av 3» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-12 | Tabell: Optruma (EMEA/H/C/000185) er trukket tilbake, ikke godkjent | Erstattet av den programgenererte lisenstabellen (tidligere: Rettet) | [EMA – Medicines output (European public assessment reports)](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Evista (raloxifene hydrochloride) prescribing information, Eli Lilly and Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=fcaaa6dc-74e8-4fb8-800c-5574bf0f8de9) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Evista lagt inn som sitat | Avsnitt med kilder lagt til | [Evista — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/evista-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

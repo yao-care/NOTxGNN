@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 356
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Reslizumab: predikert ny indikasjon immunmediert trombocytopeni (evidensnivå L5). Opprinnelig indikasjon: Astma"
 monitor_inn: "RESLIZUMAB"
 predicted_indications: ["thrombocytopenia due to immune destruction", "primary release disorder of platelets"]
@@ -98,6 +98,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-reslizumab-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Cinqaero (EMA-produktnummer EMEA/H/C/003912), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> CINQAERO er indisert som tilleggsterapi hos voksne pasienter med alvorlig eosinofil astma som er utilstrekkelig kontrollert til tross for høye doser med inhalerte kortikosteroider pluss et annet legemiddel for vedlikeholdsbehandling (se pkt. 5.1).
+
+Kilde: [Cinqaero — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/cinqaero-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/003912; preparatomtale oppdatert 11/04/2025; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-reslizumab-1 -->
+
 ## Sikkerhetsvurderinger
 
 Se pakningsvedlegget for sikkerhetsinformasjon.
@@ -146,6 +158,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-06 | Fjernet: «I tillegg er legemidlets eneste godkjenning avregistrert» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Cinqair (reslizumab) prescribing information, Teva Respiratory, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=053b9158-2a5b-48b9-bf47-5fa78a35ec33) |
 | 2026-12-01 | «markedsført, N av N gyldig» → fjernet (tabellen står rett over) | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Cinqaero lagt inn som sitat | Avsnitt med kilder lagt til | [Cinqaero — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/cinqaero-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

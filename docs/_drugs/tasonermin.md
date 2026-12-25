@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 400
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Tasonermin: predikert ny indikasjon Prostatisk uretral urotelkarsinom (evidensnivå L5). Opprinnelig indikasjon: Sarkom"
 monitor_inn: "TASONERMIN"
 predicted_indications: ["prostatic urethra urothelial carcinoma", "kidney pelvis sarcomatoid transitional cell carcinoma", "infiltrating bladder urothelial carcinoma sarcomatoid variant", "renal pelvis papillary urothelial carcinoma", "HER2 positive breast carcinoma", "uterine ligament adenocarcinoma", "endocervical carcinoma", "uterine ligament serous adenocarcinoma", "adenoid cystic carcinoma of the cervix uteri", "uterine ligament clear cell adenocarcinoma"]
@@ -103,6 +103,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-tasonermin-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Beromun (EMA-produktnummer EMEA/H/C/000206), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Beromun er indisert til voksne, som tillegg til kirurgi for påfølgende fjerning av tumor for å forhindre eller forsinke amputasjon, eller palliativt ved bløtdelssarkomer i ekstremitetene som ikke lar seg fjerne kirurgisk. Brukes i kombinasjon med melfalan via mild hypertermisk isolert ekstremitetsperfusjon.
+
+Kilde: [Beromun — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/beromun-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000206; preparatomtale oppdatert 19/10/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-tasonermin-1 -->
+
 ## Cytotoksisitet
 
 | Punkt | Innhold |
@@ -159,6 +171,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-06 | Fjernet: «siden eneste godkjenning er avregistrert» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra databasen ChEMBL | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde (revidert 2026-11-20; tidligere versjon er lagret i posten) | [ChEMBL CHEMBL2107891 (tasonermin): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2107891) |
 | 2026-12-01 | «markedsført (1 av 1); toksisitet begrenser» → toksisitet begrenser | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Beromun lagt inn som sitat | Avsnitt med kilder lagt til | [Beromun — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/beromun-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

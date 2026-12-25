@@ -8,7 +8,7 @@ evidence_level: L5
 indication_count: 1
 monitor_inn: "Enoxaparin"
 predicted_indications: ["thrombophilia due to protein C deficiency, autosomal recessive"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Enoxaparin: predikert ny indikasjon Trombofili på grunn av protein C-mangel, autosomal recessiv (thrombophilia due to protein C deficiency… (evidensnivå L5). Opprinnelig indikasjon: Venous Thromboemb…"
 ---
 
@@ -81,6 +81,23 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
+<!-- review:begin no-lsmpc-20261225-enoxaparin-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Inhixa (EMA-produktnummer EMEA/H/C/004264), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Inhixa er indisert til voksne ved:
+> • Profylakse mot venøs tromboembolisme hos kirurgiske pasienter med moderat eller høy risiko, særlig ved ortopedisk eller generell kirurgi, inklusiv kreftkirurgi.
+> • Profylakse mot venøs tromboembolisme hos medisinske pasienter med akutt sykdom (som akutt hjertesvikt, respirasjonssvikt, alvorlige infeksjoner eller revmatisk sykdom) og redusert mobilitet som har økt risiko for venøs tromboembolisme.
+> • Behandling av dyp venetrombose (DVT) og pulmonal emboli (PE), unntatt tilfeller av PE der det er sannsynlig at trombolytisk behandling eller kirurgi er påkrevd.
+> • Utvidet behandling av dyp venetrombose (DVT) og pulmonal emboli (PE) og forebygging av tilbakefall hos kreftpasienter.
+> • Forebyggelse av trombedannelse i ekstrakorporal sirkulasjon under hemodialyse.
+
+Kilde: [Inhixa — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/inhixa-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/004264; preparatomtale oppdatert 16/07/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-enoxaparin-1 -->
+
 ## Sikkerhetsvurderinger
 
 **Legemiddelinteraksjoner:** Det er registrert én farmakologisk interaksjon, med målproteinet serpin family C member 1 (SERPINC1, antitrombin). Dette er enoxaparins forventede virkningsmål og ikke en interaksjon med et annet legemiddel.
@@ -105,11 +122,12 @@ Prediksjonen bygger kun på modellscore og generelle mekanistiske resonnementer.
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Lovenox (enoxaparin sodium) prescribing information, Sanofi-Aventis U.S. LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5017a927-2a24-4f27-89f9-27c805bf7d59) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Inhixa lagt inn som sitat | Avsnitt med kilder lagt til | [Inhixa — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/inhixa-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

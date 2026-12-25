@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 155
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Epinephrine: predikert ny indikasjon Obstruktiv lungesykdom (evidensnivå L5). Opprinnelig indikasjon: Anafylaksi"
 monitor_inn: "EPINEPHRINE"
 predicted_indications: ["obstructive lung disease", "Rienhoff syndrome", "respiratory malformation"]
@@ -125,6 +125,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-epinephrine-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Eurneffy (EMA-produktnummer EMEA/H/C/006139), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> EURneffy er indisert til akuttbehandling av allergiske reaksjoner (anafylaksi) forårsaket av insektstikk eller -bitt, matvarer, legemidler og andre allergener, i tillegg til idiopatisk eller treningsindusert anafylaksi. Behandling er indisert til voksne og barn fra 4 år og oppover med en kroppsvekt på 15 kg eller mer.
+
+Kilde: [Eurneffy — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/eurneffy-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/006139; preparatomtale oppdatert 10/11/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-epinephrine-1 -->
+
 ## Sikkerhetsvurderinger
 
 Informasjon fra preparatomtale (varsler og kontraindikasjoner) er ikke tilgjengelig i dataene. Se preparatomtalen for fullstendig sikkerhetsinformasjon.
@@ -187,6 +199,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Auvi-Q (epinephrine) prescribing information, Sportpharm LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=5f40988b-8365-4f7b-84d1-b88e053725cf) |
 | 2026-12-01 | «markedsført, N av N gyldig» → fjernet (tabellen står rett over) | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | «…, og markedsført med 1 av 1» → bare evidensbegrensningen | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Eurneffy lagt inn som sitat | Avsnitt med kilder lagt til | [Eurneffy — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/eurneffy-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

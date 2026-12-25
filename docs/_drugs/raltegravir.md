@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 344
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "RALTEGRAVIR"
 predicted_indications: ["feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
 description: "Raltegravir: predikert ny indikasjon Feline acquired immunodeficiency syndrome (evidensnivå L5). Opprinnelig indikasjon: HIV Infections"
@@ -111,6 +111,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-raltegravir-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Isentress (EMA-produktnummer EMEA/H/C/000860), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> ISENTRESS er indisert i kombinasjon med andre antiretrovirale legemidler til behandling av HIV-1-infeksjon (humant immunsviktvirus) (se pkt. 4.2, 4.4, 5.1 og 5.2).
+
+Kilde: [Isentress — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/isentress-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000860; preparatomtale oppdatert 17/11/2025; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-raltegravir-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Kontraindikasjoner fra kunnskapsgrafen (ikke fra preparatomtale):** Kunnskapsgrafen knytter raltegravir til muskelrelaterte tilstander, blant annet myopati, muskelsykdom, skjelettmuskelsykdom, familiær periodisk paralyse og rabdomyolyse, samt nodulær fasciitt. Disse bør vurderes nøye ved eventuell videre utredning.
@@ -160,6 +172,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-24 | Fjernet: «&#124; Antall autorisasjoner &#124; 1 (kansellert) &#124;» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-24 | Rettet: «I tillegg er den eneste norske autorisasjonen kansellert, og sikkerhetsdata fra preparatomtalen mangler.» → «I tillegg mangler sikkerhetsdata fra preparatomtalen.» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-24 | Rettet: «Avklaring av gjeldende regulatorisk status i Norge, siden autorisasjonen er kansellert» → «Avklaring av gjeldende regulatorisk status i Norge» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Isentress lagt inn som sitat | Avsnitt med kilder lagt til | [Isentress — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/isentress-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

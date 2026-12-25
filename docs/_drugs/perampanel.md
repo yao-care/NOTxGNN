@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 322
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "PERAMPANEL"
 predicted_indications: ["beta-ketothiolase deficiency"]
 description: "Perampanel: predikert ny indikasjon Beta-ketothiolase deficiency (evidensnivå L5). Opprinnelig indikasjon: Epilepsies, Partial"
@@ -105,6 +105,20 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-perampanel-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Fycompa (EMA-produktnummer EMEA/H/C/002434), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Fycompa (perampanel) er indisert for tilleggsbehandling av:
+> - partielle anfall (POS) med eller uten sekundære, generaliserte anfall hos pasienter fra 4 års alder og oppover.
+> - primære, generaliserte tonisk-kloniske anfall (PGTK) hos voksne og ungdom fra 7 års alder og oppover med idiopatisk generalisert epilepsi (IGE).
+
+Kilde: [Fycompa — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/fycompa-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/002434; preparatomtale oppdatert 10/07/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-perampanel-1 -->
+
 ## Sikkerhetsvurderinger
 
 **Legemiddelinteraksjoner**: Det er registrert 56 interaksjoner. De fleste er av moderat alvorlighetsgrad, og mange gjelder legemidler med sentralnervøs dempende effekt. Viktige eksempler:
@@ -150,6 +164,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Fycompa (perampanel) prescribing information, Eisai Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=71cf3309-e182-473c-8b0b-280cabd0e122) |
 | 2026-12-01 | «det eneste norske markedsføringsgrunnlaget er opphevet» → fjernet | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Fycompa lagt inn som sitat | Avsnitt med kilder lagt til | [Fycompa — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/fycompa-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

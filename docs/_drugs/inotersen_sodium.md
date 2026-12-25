@@ -8,7 +8,7 @@ indication_count: 10
 drugbank_id: DB14713
 monitor_inn: "Inotersen"
 predicted_indications: ["acute intermittent porphyria", "appendicitis", "IgG4-related pachymeningitis", "IgG4-related retroperitoneal fibrosis", "non-infectious meningitis", "peritonitis", "infectious meningitis", "IgG4-related aortitis", "IgG4-related mesenteritis", "eosinophilic angiocentric fibrosis"]
-last_modified_at: 2026-12-22
+last_modified_at: 2026-12-25
 description: "Inotersen Sodium: predikert ny indikasjon akutt intermittent porfyri (acute intermittent porphyria) (evidensnivå L5). Opprinnelig indikasjon: Amyloidosis"
 ---
 
@@ -84,6 +84,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
+<!-- review:begin no-lsmpc-20261225-inotersen_sodium-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Tegsedi (EMA-produktnummer EMEA/H/C/004782), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Tegsedi er indisert til behandling av polynevropati i stadium 1 eller 2 hos voksne pasienter med hereditær transtyretin amyloidose (hATTR).
+
+Kilde: [Tegsedi — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/tegsedi-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/004782; preparatomtale oppdatert 04/06/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-inotersen_sodium-1 -->
+
 ## Sikkerhetsmomenter
 
 Sikkerhetsdata fra preparatomtalen er ikke tilgjengelige i de sammenstilte dataene. Se preparatomtalen for informasjon om advarsler, kontraindikasjoner og interaksjoner.
@@ -107,11 +119,12 @@ Prediksjonen er rent beregningsbasert. Ingen kliniske studier eller publikasjone
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-12-21 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra databasen ChEMBL | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [ChEMBL CHEMBL4297537 (inotersen sodium): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4297537) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Tegsedi lagt inn som sitat | Avsnitt med kilder lagt til | [Tegsedi — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/tegsedi-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

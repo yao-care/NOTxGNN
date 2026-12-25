@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 6
 monitor_inn: "ATEZOLIZUMAB"
 predicted_indications: ["uterine ligament adenocarcinoma", "endocervical carcinoma", "adenoid cystic carcinoma of the cervix uteri", "uterine ligament serous adenocarcinoma", "signet ring cell variant cervical mucinous adenocarcinoma", "intestinal variant cervical mucinous adenocarcinoma"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Atezolizumab: predikert ny indikasjon Livmorligamentadenokarsinom (uterine ligament adenocarcinoma) (evidensnivå L5). Opprinnelig indikasjon: Carcinoma, Transitional Cell"
 ---
 
@@ -100,6 +100,22 @@ Merk: Tecentriq er et enkeltstoffprodukt.
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-atezolizumab-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Tecentriq (EMA-produktnummer EMEA/H/C/004143), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Urotelialt karsinom (UC)
+> Tecentriq som monoterapi er indisert til behandling av voksne pasienter med lokalavansert eller metastatisk UC:
+> • etter tidligere platinaholdig kjemoterapi, eller
+> • som ikke anses som egnet for cisplatin, og hvor tumor har et PD-L1-ekspresjon ≥ 5 % (se
+> pkt. 5.1).
+
+Kilde: [Tecentriq — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/tecentriq-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/004143; preparatomtale oppdatert 08/12/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-atezolizumab-1 -->
+
 ## Sikkerhetsvurderinger
 
 **Legemiddelinteraksjoner:** Det er registrert 75 interaksjoner. Blant dem som er hentet ut, er følgende av betydning:
@@ -133,6 +149,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Tecentriq (atezolizumab) prescribing information, Genentech, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6fa682c9-a312-4932-9831-f286908660ee) |
 | 2026-12-01 | «én gyldig lisens (enkeltstoff)» → Tecentriq er enkeltstoffprodukt | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Tecentriq lagt inn som sitat | Avsnitt med kilder lagt til | [Tecentriq — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/tecentriq-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

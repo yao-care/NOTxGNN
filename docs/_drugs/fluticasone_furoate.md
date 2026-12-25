@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 178
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Fluticasone Furoate: predikert ny indikasjon Atopisk eksem (evidensnivå L5). Opprinnelig indikasjon: Sesongbetinget og helårs allergisk rhinitt"
 monitor_inn: "FLUTICASONE FUROATE"
 predicted_indications: ["atopic eczema", "bronchitis", "2-hydroxyethyl methacrylate sensitization", "dermatitis, atopic", "contact dermatitis", "occupational dermatitis", "phototoxic dermatitis"]
@@ -108,6 +108,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-fluticasone_furoate-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Avamys (EMA-produktnummer EMEA/H/C/000770), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Avamys er indisert for voksne, ungdommer og barn (6 år og oppover)
+> Avamys er indisert for behandling av symptomer på allergisk rhinitt.
+
+Kilde: [Avamys — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/avamys-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000770; preparatomtale oppdatert 27/06/2025; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-fluticasone_furoate-1 -->
+
 ## Sikkerhetsvurderinger
 
 Informasjon fra preparatomtale (varsler og kontraindikasjoner) er ikke tilgjengelig i de innsamlede dataene. Se preparatomtalen for sikkerhetsinformasjon.
@@ -176,6 +189,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-24 | Fjernet: «Alle godkjenninger i de innsamlede dataene er kansellert.» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-24 | Rettet: «Det finnes ingen kliniske studier eller litteratur med effektdata, legemidlet er ikke tilgjengelig i dermatologisk formulering, og alle godkjenninger i Norge er kansellert.» → «Det finnes ingen kliniske studier eller litteratur med effektdata, og legemidlet er ikke tilgjengelig i dermatologisk formulering.» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-24 | Rettet: «Avklaring av regulatorisk status i Norge, siden alle godkjenninger er kansellert» → «Avklaring av regulatorisk status i Norge» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Avamys lagt inn som sitat | Avsnitt med kilder lagt til | [Avamys — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/avamys-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

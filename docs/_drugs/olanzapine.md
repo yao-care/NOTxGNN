@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 295
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 monitor_inn: "OLANZAPINE"
 predicted_indications: ["benign paroxysmal torticollis of infancy", "agoraphobia"]
 description: "Olanzapine: predikert ny indikasjon Benign paroxysmal torticollis of infancy (evidensnivå L5). Opprinnelig indikasjon: Schizophrenia"
@@ -110,6 +110,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-olanzapine-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Olanzapine Glenmark (EMA-produktnummer EMEA/H/C/001085), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Voksne
+> Olanzapin er indisert ved behandling av schizofreni.
+
+Kilde: [Olanzapine Glenmark — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/olanzapine-glenmark-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/001085; preparatomtale oppdatert 08/05/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-olanzapine-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Kontraindikasjoner/risikotilstander fra kunnskapsgrafen (ikke preparatomtale):** TxGNN-kunnskapsgrafen (PrimeKG) knytter olanzapin til blant annet følgende tilstander: ortostatisk hypotensjon, multippel systematrofi, leversvikt og leversykdom, levercirrhose, epilepsi, diabetes mellitus og diabetisk ketoacidose, hyperglykemi, hyperlipidemi og hypertriglyseridemi, fedme, nøytropeni og agranulocytose, benign prostatahyperplasi, sykdommer i galleblæren, koagulasjonssykdom, brystkreft hos kvinner, hjerneslag/cerebrovaskulære sykdommer, hjerteinfarkt og koronar trombose.
@@ -145,11 +158,12 @@ Støtten for agorafobi/panikklidelse er begrenset til én liten åpen studie, ka
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Weltruza (olanzapine) prescribing information, Teva Pharmaceuticals USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a23e99c7-fb76-46d2-95af-e03d5a4d1f2c) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Olanzapine Glenmark lagt inn som sitat | Avsnitt med kilder lagt til | [Olanzapine Glenmark — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/olanzapine-glenmark-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 300
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Orlistat: predikert ny indikasjon Hypervitaminose (evidensnivå L5). Opprinnelig indikasjon: Fedme"
 monitor_inn: "ORLISTAT"
 predicted_indications: ["hypervitaminosis"]
@@ -104,6 +104,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-orlistat-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Alli (previously Orlistat GSK) (EMA-produktnummer EMEA/H/C/000854), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> alli er indisert for vektreduksjon hos overvektige voksne ("body mass index (BMI) ≥28 kg/m2) og bør brukes i kombinasjon med en diett som er lettere kalori- og fettredusert.
+
+Kilde: [Alli (previously Orlistat GSK) — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/alli-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000854; preparatomtale oppdatert 05/12/2024; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-orlistat-1 -->
+
 ## Sikkerhetshensyn
 
 - **Kontraindikasjoner fra kunnskapsgrafen (TxGNN/PrimeKG, ikke preparatomtale):** leversvikt, primær hyperoksaluri, anorexia nervosa, bulimia nervosa, vitaminmangeltilstander, kolestase, godartet tilbakevendende intrahepatisk kolestase, familiær intrahepatisk kolestase og legemiddelindusert leverskade.
@@ -152,6 +164,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Xenical (orlistat) prescribing information, H2-Pharma LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=6240792b-9224-2d10-e053-2a91aa0a2c3e) |
 | 2026-12-01 | «markedsført, … gyldige» → henvisning til hurtigoversikt og tabell | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | «markedsført i Norge, N gyldige av N» → fjernet | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Alli (previously Orlistat GSK) lagt inn som sitat | Avsnitt med kilder lagt til | [Alli (previously Orlistat GSK) — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/alli-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

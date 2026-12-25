@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 305
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 monitor_inn: "PALBOCICLIB"
 predicted_indications: ["hyperthyroidism", "rheumatoid arthritis", "thrombotic disease", "resistance to thyroid hormone due to a mutation in thyroid hormone receptor beta"]
 description: "Palbociclib: predikert ny indikasjon Hyperthyroidism (evidensnivå L5). Opprinnelig indikasjon: Breast Neoplasms"
@@ -117,6 +117,21 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-palbociclib-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Ibrance (EMA-produktnummer EMEA/H/C/003853), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> IBRANCE er indisert til behandling av hormonreseptor (HR) positiv, human epidermal vekstfaktorreseptor 2 (HER2) negativ lokalavansert eller metastatisk brystkreft:
+> - i kombinasjon med en aromatasehemmer;
+> - i kombinasjon med fulvestrant hos kvinner som tidligere har fått endokrinbehandling (se
+> pkt. 5.1)
+
+Kilde: [Ibrance — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/ibrance-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/003853; preparatomtale oppdatert 19/05/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-palbociclib-1 -->
+
 ## Cytotoksisitet
 
 | Punkt | Innhold |
@@ -157,11 +172,12 @@ Revmatoid artritt har en plausibel biologisk begrunnelse, men evidensen er begre
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Ibrance (palbociclib) prescribing information, U.S. Pharmaceuticals](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=89a142d5-7e61-48bf-9e77-e2cd124c4792) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Ibrance lagt inn som sitat | Avsnitt med kilder lagt til | [Ibrance — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/ibrance-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

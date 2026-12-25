@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "DAPTOMYCIN"
 predicted_indications: ["osteoarthritis", "rheumatoid arthritis", "gout", "pseudoachondroplasia", "acromesomelic dysplasia, Hunter-Thompson type", "brachyolmia", "brachydactyly-syndactyly syndrome", "colobomatous microphthalmia-rhizomelic dysplasia syndrome", "brachyolmia-amelogenesis imperfecta syndrome"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Daptomycin: predikert ny indikasjon Slitasjegikt (osteoarthritis) (evidensnivå L5). Opprinnelig indikasjon: Soft Tissue Infections"
 ---
 
@@ -94,6 +94,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
+<!-- review:begin no-lsmpc-20261225-daptomycin-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Cubicin (EMA-produktnummer EMEA/H/C/000637), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Cubicin er indisert til behandling av følgende infeksjoner (se pkt. 4.4 og 5.1).
+
+Kilde: [Cubicin — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/cubicin-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000637; preparatomtale oppdatert 07/11/2025; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-daptomycin-1 -->
+
 ## Sikkerhetsvurderinger
 
 **Legemiddelinteraksjoner** (12 registrerte, hovedsakelig moderate):
@@ -121,11 +133,12 @@ Ingen studier undersøker daptomycin ved slitasjegikt som sykdom, og den tilgjen
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Dapzura Rt (daptomycin) prescribing information, Baxter Healthcare Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=cb1283e1-35b8-425c-b338-d9ac0c7161f8) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Cubicin lagt inn som sitat | Avsnitt med kilder lagt til | [Cubicin — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/cubicin-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

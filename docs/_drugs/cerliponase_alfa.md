@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 92
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Cerliponase Alfa: predikert ny indikasjon Scheie syndrom (evidensnivå L5). Opprinnelig indikasjon: Nevronale ceroid-lipofuscinoser"
 monitor_inn: "CERLIPONASE ALFA"
 predicted_indications: ["Scheie syndrome", "Hurler syndrome", "lysosomal storage disease with skeletal involvement", "cholesteryl ester storage disease", "Gaucher disease", "familial encephalopathy with neuroserpin inclusion bodies", "Wolman disease with hypolipoproteinemia and acanthocytosis", "proximal myopathy with extrapyramidal signs", "autosomal ichthyosis syndrome with fatal disease course"]
@@ -106,6 +106,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-cerliponase_alfa-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Brineura (EMA-produktnummer EMEA/H/C/004065), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Brineura er indisert til behandling av nevronal ceroid lipofuscinose type 2 (CLN2)-sykdom, også kjent som tripeptidyl-peptidase 1 (TPP1)-mangel.
+
+Kilde: [Brineura — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/brineura-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/004065; preparatomtale oppdatert 11/06/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-cerliponase_alfa-1 -->
+
 ## Sikkerhetsvurderinger
 
 Se preparatomtalen (pakningsvedlegget) for sikkerhetsinformasjon. Det er ikke funnet noen registrerte legemiddelinteraksjoner i datagrunnlaget.
@@ -149,6 +161,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-24 | Fjernet: «&#124; Antall markedsføringstillatelser &#124; 1 (0 gyldige, 1 kansellert) &#124;» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-24 | Fjernet: «I tillegg er den eneste norske tillatelsen kansellert.» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-24 | Rettet: «Avklaring av administrasjonsvei og markedstilgang i Norge, siden tillatelsen er kansellert» → «Avklaring av administrasjonsvei og markedstilgang i Norge» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Brineura lagt inn som sitat | Avsnitt med kilder lagt til | [Brineura — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/brineura-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

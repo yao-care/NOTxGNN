@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 8
 monitor_inn: "ARIPIPRAZOLE"
 predicted_indications: ["gaze palsy, familial horizontal, with progressive scoliosis", "Phelan-McDermid syndrome", "amelocerebrohypohidrotic syndrome", "distal 17p13.3 microdeletion syndrome", "trichotillomania", "Malan overgrowth syndrome", "retinal dystrophy with or without extraocular anomalies", "hydranencephaly (disease)"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Aripiprazole: predikert ny indikasjon Familiær horisontal blikkparese med progressiv skoliose (gaze palsy, familial horizontal, with progressive scoliosis) (evidensnivå L5)."
 ---
 
@@ -91,6 +91,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
+<!-- review:begin no-lsmpc-20261225-aripiprazole-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Abilify (EMA-produktnummer EMEA/H/C/000471), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> ABILIFY er indisert for behandling av schizofreni hos voksne og ungdom fra 15 år og eldre.
+> ABILIFY er indisert for behandling av moderat til alvorlig manisk episode ved bipolar I lidelse og for
+
+Kilde: [Abilify — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/abilify-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000471; preparatomtale oppdatert 12/01/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-aripiprazole-1 -->
+
 ## Sikkerhetsvurderinger
 
 **Legemiddelinteraksjoner:** 100 interaksjoner er registrert. Den eneste interaksjonen som er klassifisert som alvorlig (Major), er med **bupropion**. Blant interaksjonene med moderat alvorlighetsgrad finnes:
@@ -122,6 +135,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Abilify Asimtufii (aripiprazole) prescribing information, Otsuka America Pharmaceutical, Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=da4c07fd-1130-4341-bb44-63acfa4162be) |
 | 2026-12-01 | «alle 6 gyldige, enkeltstoffprodukter» → enkeltstoffprodukter, uten status | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Abilify lagt inn som sitat | Avsnitt med kilder lagt til | [Abilify — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/abilify-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

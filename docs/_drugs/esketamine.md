@@ -6,7 +6,7 @@ nav_order: 162
 drugbank_id: DB11823
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Esketamine: predikert ny indikasjon Agorafobi (evidensnivå L5). Opprinnelig indikasjon: Depressiv lidelse"
 monitor_inn: "Esketamine"
 predicted_indications: ["agoraphobia", "benign paroxysmal torticollis of infancy"]
@@ -95,6 +95,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-esketamine-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Spravato (EMA-produktnummer EMEA/H/C/004535), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Spravato, i kombinasjon med et SSRI eller SNRI, er indisert til voksne med behandlingsresistent klinisk depresjon som ikke har respondert på minst to forskjellige behandlinger med antidepressiver i den pågående moderate til alvorlige depressive episoden.
+> Spravato, i kombinasjon med oral antidepressiv behandling, er indisert til voksne med en moderat til alvorlig episode av klinisk depresjon, som akutt korttidsbehandling for rask reduksjon av depressive symptomer, som basert på klinisk vurdering utgjør en psykiatrisk nødsituasjon.
+
+Kilde: [Spravato — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/spravato-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/004535; preparatomtale oppdatert 10/09/2025; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-esketamine-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Sykdommer med kontraindikasjon i kunnskapsgrafen (PrimeKG, ikke preparatomtale):** karsykdom, arteriovenøs hemangiom/misdannelse.
@@ -142,6 +155,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-06 | Fjernet: «I tillegg er den eneste norske/europeiske godkjenningen avregistrert, og s» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Spravato (esketamine hydrochloride) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d81a6a79-a74a-44b7-822c-0dfa3036eaed) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Spravato lagt inn som sitat | Avsnitt med kilder lagt til | [Spravato — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/spravato-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

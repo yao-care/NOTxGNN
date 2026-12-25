@@ -8,7 +8,7 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "DOLUTEGRAVIR"
 predicted_indications: ["simian immunodeficiency virus infection", "feline acquired immunodeficiency syndrome", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Dolutegravir: predikert ny indikasjon Simianimmunsviktvirusinfeksjon (simian immunodeficiency virus infection) (evidensnivå L5). Opprinnelig indikasjon: HIV Infections"
 ---
 
@@ -95,6 +95,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
+<!-- review:begin no-lsmpc-20261225-dolutegravir-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Tivicay (EMA-produktnummer EMEA/H/C/002753), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Tivicay er indisert i kombinasjon med andre antiretrovirale legemidler til behandling av humant immunsviktvirus (hiv) hos voksne, ungdom og barn som er minst 6 år gamle eller eldre, og som veier minst 14 kg.
+
+Kilde: [Tivicay — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/tivicay-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/002753; preparatomtale oppdatert 17/12/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-dolutegravir-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Legemiddelinteraksjoner**: 62 interaksjoner er registrert i de sammenstilte dataene. Blant de viktigste (alvorlighetsgrad «Major») er polyvalente kationer som kan binde dolutegravir og redusere opptaket: aluminiumhydroksid, kalsiumsalter (acetat, karbonat, citrat, glubionat, gluconat, laktat, fosfat), jern, kaolin, attapulgitt, magaldrat og magnesiumsalter (karbonat, klorid, citrat). Interaksjoner med lavere alvorlighetsgrad («Minor») omfatter blant annet aprepitant, cimetidin, klaritromycin, klotrimazol og deksametason.
@@ -117,11 +129,12 @@ Prediksjonen gjelder en dyremodell for HIV og ikke en klinisk indikasjon hos men
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Tivicay (dolutegravir sodium) prescribing information, ViiV Healthcare Company](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=63df5af3-b8ac-4e76-9830-2dbb340af922) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Tivicay lagt inn som sitat | Avsnitt med kilder lagt til | [Tivicay — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/tivicay-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

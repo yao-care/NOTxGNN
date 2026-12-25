@@ -5,7 +5,7 @@ parent: Moderat evidens (L3-L4)
 nav_order: 63
 evidence_level: L3
 indication_count: 10
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Brentuximab Vedotin: predikert ny indikasjon Follikulært lymfom (evidensnivå L3). Opprinnelig indikasjon: Non-Hodgkin-lymfom og Hodgkin-lymfom"
 monitor_inn: "BRENTUXIMAB VEDOTIN"
 predicted_indications: ["follicular lymphoma", "myeloid leukemia", "acute lymphoblastic/lymphocytic leukemia", "B-cell neoplasm", "pregerminal center chronic lymphocytic leukemia/small lymphocytic lymphoma", "chronic lymphocytic leukemia/small lymphocytic lymphoma with immunoglobulin heavy chain variable-region gene somatic hypermutation", "Richter syndrome", "mantle cell lymphoma", "ganglioneuroblastoma (disease)", "vertebral anomalies and variable endocrine and T-cell dysfunction"]
@@ -116,6 +116,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-brentuximab_vedotin-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Adcetris (EMA-produktnummer EMEA/H/C/002455), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Hodgkins lymfom
+> ADCETRIS er indisert til voksne pasienter med tidligere ubehandlet CD30+ Hodgkins lymfom (HL) stadium III eller IV i kombinasjon med doksorubicin, vinblastin og dakarbazin (AVD) (se
+
+Kilde: [Adcetris — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/adcetris-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/002455; preparatomtale oppdatert 20/03/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-brentuximab_vedotin-1 -->
+
 ## Cytotoksisitet
 
 | Punkt | Innhold |
@@ -170,6 +183,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Adcetris (brentuximab vedotin) prescribing information, SEAGEN INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3904f8dd-1aef-3490-e48f-bd55f32ed67f) |
 | 2026-12-01 | «markedsført, 1 av 1 gyldig» → fjernet | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | «markedsført, 1 av 1 gyldig» → fjernet | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Adcetris lagt inn som sitat | Avsnitt med kilder lagt til | [Adcetris — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/adcetris-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

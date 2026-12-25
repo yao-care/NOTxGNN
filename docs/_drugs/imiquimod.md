@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "IMIQUIMOD"
 predicted_indications: ["pre-malignant neoplasm", "benign neoplasm of buccal mucosa", "cervical neuroblastoma", "odontogenic cyst", "benign neoplasm of tongue", "nasopharyngeal teratoma", "cystic neoplasm", "inner ear neoplasm", "neoplasm of major salivary gland", "schwannoma of jugular foramen"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Imiquimod: predikert ny indikasjon Premaligne neoplasmer (pre-malignant neoplasm) (evidensnivå L5). Opprinnelig indikasjon: Keratosis"
 ---
 
@@ -105,6 +105,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-imiquimod-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Aldara (EMA-produktnummer EMEA/H/C/000179), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Imiquimodkrem er indisert til lokalbehandling av:
+> Utvortes genitale og perianale veneriske vorter (condylomata acuminata) hos voksne
+
+Kilde: [Aldara — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/aldara-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000179; preparatomtale oppdatert 18/07/2025; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-imiquimod-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Legemiddelinteraksjoner:** 59 mulige interaksjoner er registrert, men alvorlighetsgrad er ikke klassifisert. Eksempler: pantoprazol, morfin, omeprazol, prednison, simvastatin, warfarin, klopidogrel, hydroksyklorokin og ibuprofen.
@@ -130,11 +143,12 @@ Imiquimod har en plausibel immunologisk virkningsmekanisme og er allerede brukt 
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-12-01 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra databasen ChEMBL | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde (revidert 2026-12-01; tidligere versjon er lagret i posten) | [ChEMBL CHEMBL1282 (imiquimod): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1282) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Aldara lagt inn som sitat | Avsnitt med kilder lagt til | [Aldara — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/aldara-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

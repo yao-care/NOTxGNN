@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 286
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "NIRAPARIB"
 predicted_indications: ["epiglottis neoplasm", "cystic neoplasm", "benign neoplasm of hypopharynx", "benign neoplasm of tongue", "benign neoplasm of floor of mouth", "cervical neuroblastoma", "tumor of testis and paratestis", "inner ear neoplasm", "pre-malignant neoplasm", "schwannoma of jugular foramen"]
 description: "Niraparib: predikert ny indikasjon Epiglottis neoplasm (evidensnivå L5). Opprinnelig indikasjon: Fallopian Tube Neoplasms"
@@ -104,6 +104,20 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
+<!-- review:begin no-lsmpc-20261225-niraparib-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Zejula (EMA-produktnummer EMEA/H/C/004249), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Zejula er indisert:
+> • som monoterapi til vedlikeholdsbehandling av voksne pasienter med fremskreden (FIGO stadium III eller IV) høygradig ovariekreft, kreft i eggleder eller primær peritonealkreft, med respons (fullstendig eller delvis) etter fullføring av førstelinje platinabasert kjemoterapi.
+> • som monoterapi til vedlikeholdsbehandling av voksne pasienter med tilbakefall av platinasensitiv, høygradig serøs kreft i ovarieepitel eller eggleder eller primær peritonealkreft, med respons (fullstendig eller delvis) på platinabasert kjemoterapi.
+
+Kilde: [Zejula — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/zejula-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/004249; preparatomtale oppdatert 10/06/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-niraparib-1 -->
+
 ## Cytotoksisitet
 
 | Punkt | Innhold |
@@ -163,6 +177,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-24 | Fjernet: «&#124; Antall tillatelser &#124; 2 (begge kansellert) &#124;» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-24 | Rettet: «Begge norske tillatelser er kansellert, og sikkerhetsdata fra preparatomtalen mangler.» → «Sikkerhetsdata fra preparatomtalen mangler.» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-24 | Rettet: «Avklare tillatelsesstatus i Norge, siden begge tillatelser er kansellert» → «Avklare tillatelsesstatus i Norge» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Zejula lagt inn som sitat | Avsnitt med kilder lagt til | [Zejula — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/zejula-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

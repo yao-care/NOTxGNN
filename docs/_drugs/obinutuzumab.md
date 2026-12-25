@@ -5,7 +5,7 @@ parent: Kun kjente bruksområder (ingen nye prediksjoner)
 nav_order: 291
 evidence_level: N/A
 indication_count: 0
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Obinutuzumab: kjente bruksområder og markedsstatus i Norge; for tiden ingen ny kandidatindikasjon"
 predicted_indications: []
 ---
@@ -83,6 +83,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
+<!-- review:begin no-lsmpc-20261225-obinutuzumab-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Gazyvaro (EMA-produktnummer EMEA/H/C/002799), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Kronisk lymfatisk leukemi (KLL)
+> Gazyvaro, i kombinasjon med klorambucil, er indisert til behandling av voksne pasienter med tidligere ubehandlet KLL og komorbide tilstander som gjør dem uegnet for fludarabin-basert terapi i full dose (se pkt. 5.1).
+
+Kilde: [Gazyvaro — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/gazyvaro-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/002799; preparatomtale oppdatert 17/03/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-obinutuzumab-1 -->
+
 ## Cytotoksisitet
 
 | Punkt | Innhold |
@@ -111,6 +124,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 Ytterligere sikkerhetsinformasjon (advarsler og kontraindikasjoner) finnes i pakningsvedlegget.
 
 ---
+
+<!-- review:begin log -->
+
+## Kontrollogg
+
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om.
+
+| Kontrolldato | Punkt | Tiltak | Kilde |
+|------|------|------|------|
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Gazyvaro lagt inn som sitat | Avsnitt med kilder lagt til | [Gazyvaro — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/gazyvaro-epar-product-information_no.pdf) |
+
+<!-- review:end log -->
 
 ## Ansvarsfraskrivelse
 

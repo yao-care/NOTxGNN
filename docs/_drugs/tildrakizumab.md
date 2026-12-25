@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 418
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Tildrakizumab: predikert ny indikasjon Alvorlig ikke-proliferativ diabetisk retinopati (evidensnivå L5). Opprinnelig indikasjon: Psoriasis"
 monitor_inn: "TILDRAKIZUMAB"
 predicted_indications: ["severe nonproliferative diabetic retinopathy", "diabetic retinopathy", "diabetic cataract", "drug-induced osteoporosis"]
@@ -100,6 +100,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-tildrakizumab-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Ilumetri (EMA-produktnummer EMEA/H/C/004514), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Ilumetri er indisert til behandling av moderat til alvorlig plakkpsoriasis hos voksne som er aktuelle for systemisk behandling.
+
+Kilde: [Ilumetri — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/ilumetri-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/004514; preparatomtale oppdatert 17/12/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-tildrakizumab-1 -->
+
 ## Sikkerhetsvurderinger
 
 Data fra pakningsvedlegget (advarsler og kontraindikasjoner) mangler, så det henvises til pakningsvedlegget for sikkerhetsinformasjon.
@@ -144,6 +156,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Ilumya (tildrakizumab-asmn) prescribing information, Sun Pharmaceutical Industries, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=c6a322bb-51b9-4f0e-8642-62a9682ffcde) |
 | 2026-11-24 | Rettet: «Den mekanistiske koblingen er spekulativ, og legemidlet har dessuten kun en kansellert godkjenning i Norge.» → «Den mekanistiske koblingen er spekulativ.» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Ilumetri lagt inn som sitat | Avsnitt med kilder lagt til | [Ilumetri — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/ilumetri-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

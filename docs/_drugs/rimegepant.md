@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 360
 evidence_level: L5
 indication_count: 5
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 monitor_inn: "RIMEGEPANT"
 predicted_indications: ["atrophoderma vermiculata", "ulerythema ophryogenesis", "heparin cofactor 2 deficiency", "antithrombin deficiency type 2", "factor 5 excess with spontaneous thrombosis"]
 description: "Rimegepant: predikert ny indikasjon Atrophoderma vermiculata (evidensnivå L5). Opprinnelig indikasjon: Migraine Disorders"
@@ -110,6 +110,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-rimegepant-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Vydura (EMA-produktnummer EMEA/H/C/005725), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> VYDURA er indisert for
+> • akutt behandling av migrene med eller uten aura hos voksne
+
+Kilde: [Vydura — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/vydura-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/005725; preparatomtale oppdatert 22/10/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-rimegepant-1 -->
+
 ## Sikkerhetsvurderinger
 
 **Legemiddelinteraksjoner:** Totalt 57 interaksjoner er identifisert. Eksempler på interaksjoner av alvorlig (major) grad:
@@ -153,6 +166,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-06 | Fjernet: «(avregistrert tillatelse)» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Nurtec Odt (rimegepant sulfate) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=9ef08e09-1098-35cc-e053-2a95a90a3e1d) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Vydura lagt inn som sitat | Avsnitt med kilder lagt til | [Vydura — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/vydura-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

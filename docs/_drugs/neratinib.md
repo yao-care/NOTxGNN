@@ -5,7 +5,7 @@ parent: Kun kjente bruksområder (ingen nye prediksjoner)
 nav_order: 281
 evidence_level: N/A
 indication_count: 0
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Neratinib: kjente bruksområder og markedsstatus i Norge; for øyeblikket ingen ny kandidatindikasjon"
 predicted_indications: []
 ---
@@ -85,6 +85,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
+<!-- review:begin no-lsmpc-20261225-neratinib-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Nerlynx (EMA-produktnummer EMEA/H/C/004030), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Nerlynx er indisert for forlenget tilleggsbehandling av voksne pasienter i tidlig stadium av hormonreseptorpositiv HER2-overuttrykt/forsterket brystkreft, som fullførte tilleggsbehandling med trastuzumab for mindre enn ett år siden.
+
+Kilde: [Nerlynx — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/nerlynx-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/004030; preparatomtale oppdatert 23/05/2025; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-neratinib-1 -->
+
 ## Cytotoksisitet
 
 | Punkt | Innhold |
@@ -108,6 +120,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 Syrehemmende midler (H2-blokkere og protonpumpehemmere) utgjør en tydelig gruppe blant de alvorlige interaksjonene og bør vurderes særskilt. For øvrig sikkerhetsinformasjon, se pakningsvedlegget.
 
 ---
+
+<!-- review:begin log -->
+
+## Kontrollogg
+
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om.
+
+| Kontrolldato | Punkt | Tiltak | Kilde |
+|------|------|------|------|
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Nerlynx lagt inn som sitat | Avsnitt med kilder lagt til | [Nerlynx — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/nerlynx-epar-product-information_no.pdf) |
+
+<!-- review:end log -->
 
 ## Ansvarsfraskrivelse
 

@@ -700,6 +700,845 @@
     "ChEMBL drug mechanism"
    ],
    "reason": "no single-ingredient US prescription label (nor combination label naming it in 12.1) for 'l' in openFDA, also after accepting prodrug/salt moieties and INN→USAN names; no approved ChEMBL molecule named 'l'"
+  },
+  {
+   "file": "acetylsalicylic_acid.md",
+   "drug": "acetylsalicylic_acid",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/001143",
+    "EMA-produktnummer: EMEA/H/C/001144",
+    "EMA-produktnummer: EMEA/H/C/004996"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 3 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
+  },
+  {
+   "file": "amikacin.md",
+   "drug": "amikacin",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/005264 → https://www.ema.europa.eu/no/documents/product-information/arikayce-liposomal-epar-product-information_no.pdf (HTTP 404)"
+   ],
+   "reason": "de norske preparatomtalene som ble funnet har ingen brukbar 4.1 Indikasjon(er)"
+  },
+  {
+   "file": "amlodipine.md",
+   "drug": "amlodipine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/000716",
+    "EMA-produktnummer: EMEA/H/C/000774",
+    "EMA-produktnummer: EMEA/H/C/000776",
+    "EMA-produktnummer: EMEA/H/C/001068",
+    "EMA-produktnummer: EMEA/H/C/001159",
+    "EMA-produktnummer: EMEA/H/C/001160",
+    "EMA-produktnummer: EMEA/H/C/001224",
+    "EMA-produktnummer: EMEA/H/C/004037"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 8 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
+  },
+  {
+   "file": "avelumab.md",
+   "drug": "avelumab",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/004338"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 1 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
+  },
+  {
+   "file": "avibactam.md",
+   "drug": "avibactam",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/004027",
+    "EMA-produktnummer: EMEA/H/C/006113"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 2 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
+  },
+  {
+   "file": "aztreonam.md",
+   "drug": "aztreonam",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/006113"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 1 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
+  },
+  {
+   "file": "bezlotoxumab.md",
+   "drug": "bezlotoxumab",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/004136"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 1 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
+  },
+  {
+   "file": "bictegravir.md",
+   "drug": "bictegravir",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/004449"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 1 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
+  },
+  {
+   "file": "brivaracetam.md",
+   "drug": "brivaracetam",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/003898 → https://www.ema.europa.eu/no/documents/product-information/briviact-italy-nubriveo-epar-product-information_no.pdf (HTTP 404)"
+   ],
+   "reason": "de norske preparatomtalene som ble funnet har ingen brukbar 4.1 Indikasjon(er)"
+  },
+  {
+   "file": "bupropion.md",
+   "drug": "bupropion",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/003687"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 1 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
+  },
+  {
+   "file": "ceftolozane.md",
+   "drug": "ceftolozane",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/003772"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 1 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
+  },
+  {
+   "file": "cholecalciferol.md",
+   "drug": "cholecalciferol",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/000619",
+    "EMA-produktnummer: EMEA/H/C/000759",
+    "EMA-produktnummer: EMEA/H/C/001180"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 3 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
+  },
+  {
+   "file": "cilastatin.md",
+   "drug": "cilastatin",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/004808"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 1 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
+  },
+  {
+   "file": "colecalciferol.md",
+   "drug": "colecalciferol",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/000619",
+    "EMA-produktnummer: EMEA/H/C/000759",
+    "EMA-produktnummer: EMEA/H/C/001180"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 3 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
+  },
+  {
+   "file": "cytarabine.md",
+   "drug": "cytarabine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/004282"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 1 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
+  },
+  {
+   "file": "daunorubicin.md",
+   "drug": "daunorubicin",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/004282"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 1 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
+  },
+  {
+   "file": "duvelisib.md",
+   "drug": "duvelisib",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/005381"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 1 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
+  },
+  {
+   "file": "elbasvir.md",
+   "drug": "elbasvir",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/004126"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 1 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
+  },
+  {
+   "file": "elvitegravir.md",
+   "drug": "elvitegravir",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/002574",
+    "EMA-produktnummer: EMEA/H/C/004042"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 2 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
+  },
+  {
+   "file": "ethinylestradiol.md",
+   "drug": "ethinylestradiol",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/000410"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 1 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
+  },
+  {
+   "file": "ezetimibe.md",
+   "drug": "ezetimibe",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/004959",
+    "EMA-produktnummer: EMEA/H/C/006517"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 2 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
+  },
+  {
+   "file": "fenofibrate.md",
+   "drug": "fenofibrate",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/001243",
+    "EMA-produktnummer: EMEA/H/C/002559"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 2 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
+  },
+  {
+   "file": "formoterol.md",
+   "drug": "formoterol",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/002348",
+    "EMA-produktnummer: EMEA/H/C/003745",
+    "EMA-produktnummer: EMEA/H/C/003890",
+    "EMA-produktnummer: EMEA/H/C/003969",
+    "EMA-produktnummer: EMEA/H/C/004245",
+    "EMA-produktnummer: EMEA/H/C/004257",
+    "EMA-produktnummer: EMEA/H/C/004702",
+    "EMA-produktnummer: EMEA/H/C/004882",
+    "EMA-produktnummer: EMEA/H/C/004983",
+    "EMA-produktnummer: EMEA/H/C/005311"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 10 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
+  },
+  {
+   "file": "gimeracil.md",
+   "drug": "gimeracil",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/001242"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 1 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
+  },
+  {
+   "file": "glecaprevir.md",
+   "drug": "glecaprevir",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/004430"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 1 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
+  },
+  {
+   "file": "glimepiride.md",
+   "drug": "glimepiride",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/000680"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 1 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
+  },
+  {
+   "file": "grazoprevir.md",
+   "drug": "grazoprevir",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/004126"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 1 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
+  },
+  {
+   "file": "imipenem.md",
+   "drug": "imipenem",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/004808"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 1 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
+  },
+  {
+   "file": "ketorolac.md",
+   "drug": "ketorolac",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/003702"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 1 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
+  },
+  {
+   "file": "l-arginine_hydrochloride.md",
+   "drug": "l-arginine_hydrochloride",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/004541"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 1 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
+  },
+  {
+   "file": "l-lysine_hydrochloride.md",
+   "drug": "l-lysine_hydrochloride",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/004541"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 1 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
+  },
+  {
+   "file": "ledipasvir.md",
+   "drug": "ledipasvir",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/003850"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 1 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
+  },
+  {
+   "file": "lidocaine.md",
+   "drug": "lidocaine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/002693"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 1 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
+  },
+  {
+   "file": "lopinavir.md",
+   "drug": "lopinavir",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/000368",
+    "EMA-produktnummer: EMEA/H/C/004025"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 2 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
+  },
+  {
+   "file": "lumacaftor.md",
+   "drug": "lumacaftor",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/003954"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 1 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
+  },
+  {
+   "file": "lusutrombopag.md",
+   "drug": "lusutrombopag",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/004720"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 1 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
+  },
+  {
+   "file": "meropenem.md",
+   "drug": "meropenem",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/004669"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 1 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
+  },
+  {
+   "file": "metformin.md",
+   "drug": "metformin",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/000655",
+    "EMA-produktnummer: EMEA/H/C/000807",
+    "EMA-produktnummer: EMEA/H/C/000861",
+    "EMA-produktnummer: EMEA/H/C/000862",
+    "EMA-produktnummer: EMEA/H/C/000896",
+    "EMA-produktnummer: EMEA/H/C/001049",
+    "EMA-produktnummer: EMEA/H/C/001050",
+    "EMA-produktnummer: EMEA/H/C/001235",
+    "EMA-produktnummer: EMEA/H/C/002059",
+    "EMA-produktnummer: EMEA/H/C/002279",
+    "EMA-produktnummer: EMEA/H/C/002654",
+    "EMA-produktnummer: EMEA/H/C/002656",
+    "EMA-produktnummer: EMEA/H/C/002672",
+    "EMA-produktnummer: EMEA/H/C/003770",
+    "EMA-produktnummer: EMEA/H/C/004162",
+    "EMA-produktnummer: EMEA/H/C/004314",
+    "EMA-produktnummer: EMEA/H/C/005678",
+    "EMA-produktnummer: EMEA/H/C/005738",
+    "EMA-produktnummer: EMEA/H/C/005778"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 19 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
+  },
+  {
+   "file": "methylphenidate.md",
+   "drug": "methylphenidate",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/005975"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 1 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
+  },
+  {
+   "file": "mometasone.md",
+   "drug": "mometasone",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/005061"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 1 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
+  },
+  {
+   "file": "norelgestromin.md",
+   "drug": "norelgestromin",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/000410"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 1 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
+  },
+  {
+   "file": "norethisterone.md",
+   "drug": "norethisterone",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/005267"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 1 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
+  },
+  {
+   "file": "oteracil.md",
+   "drug": "oteracil",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/001242"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 1 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
+  },
+  {
+   "file": "parathyroid_hormone.md",
+   "drug": "parathyroid_hormone",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/003861"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 1 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
+  },
+  {
+   "file": "phenylephrine.md",
+   "drug": "phenylephrine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/003702"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 1 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
+  },
+  {
+   "file": "pibrentasvir.md",
+   "drug": "pibrentasvir",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/004430"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 1 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
+  },
+  {
+   "file": "pravastatin.md",
+   "drug": "pravastatin",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/001243"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 1 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
+  },
+  {
+   "file": "prilocaine.md",
+   "drug": "prilocaine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/002693"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 1 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
+  },
+  {
+   "file": "pseudoephedrine.md",
+   "drug": "pseudoephedrine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/000772"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 1 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
+  },
+  {
+   "file": "relebactam.md",
+   "drug": "relebactam",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/004808"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 1 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
+  },
+  {
+   "file": "reteplase.md",
+   "drug": "reteplase",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/000105"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 1 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
+  },
+  {
+   "file": "sacubitril.md",
+   "drug": "sacubitril",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/004062",
+    "EMA-produktnummer: EMEA/H/C/004343"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 2 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
+  },
+  {
+   "file": "salmeterol.md",
+   "drug": "salmeterol",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/004881"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 1 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
+  },
+  {
+   "file": "simvastatin.md",
+   "drug": "simvastatin",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/002559"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 1 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
+  },
+  {
+   "file": "sodium_oxybate.md",
+   "drug": "sodium_oxybate",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/000593"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 1 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
+  },
+  {
+   "file": "sotatercept.md",
+   "drug": "sotatercept",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/005647"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 1 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
+  },
+  {
+   "file": "tazobactam.md",
+   "drug": "tazobactam",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/003772"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 1 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
+  },
+  {
+   "file": "tegafur.md",
+   "drug": "tegafur",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/001242"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 1 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
+  },
+  {
+   "file": "tezacaftor.md",
+   "drug": "tezacaftor",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/004682",
+    "EMA-produktnummer: EMEA/H/C/005269",
+    "EMA-produktnummer: EMEA/H/C/006382"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 3 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
+  },
+  {
+   "file": "tipiracil.md",
+   "drug": "tipiracil",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/003897"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 1 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
+  },
+  {
+   "file": "valsartan.md",
+   "drug": "valsartan",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/000716",
+    "EMA-produktnummer: EMEA/H/C/000774",
+    "EMA-produktnummer: EMEA/H/C/000776",
+    "EMA-produktnummer: EMEA/H/C/001068",
+    "EMA-produktnummer: EMEA/H/C/001159",
+    "EMA-produktnummer: EMEA/H/C/001160",
+    "EMA-produktnummer: EMEA/H/C/004037",
+    "EMA-produktnummer: EMEA/H/C/004062",
+    "EMA-produktnummer: EMEA/H/C/004343"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 9 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
+  },
+  {
+   "file": "velpatasvir.md",
+   "drug": "velpatasvir",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/004210",
+    "EMA-produktnummer: EMEA/H/C/004350"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 2 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
+  },
+  {
+   "file": "vilanterol.md",
+   "drug": "vilanterol",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/002673",
+    "EMA-produktnummer: EMEA/H/C/003754"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 2 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
+  },
+  {
+   "file": "voxilaprevir.md",
+   "drug": "voxilaprevir",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/004350"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 1 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
+  },
+  {
+   "file": "zidovudine.md",
+   "drug": "zidovudine",
+   "source": "local smpc",
+   "status": "open",
+   "added": "2026-12-25",
+   "issue": "Fant ingen norskspråklig preparatomtale punkt 4.1 for denne siden",
+   "searched": [
+    "EMA-produktnummer: EMEA/H/C/000190",
+    "EMA-produktnummer: EMEA/H/C/000338"
+   ],
+   "reason": "ingen godkjent enkeltvirkestoff-preparat blant de 2 EMA-produktnumrene for dette legemidlet (kombinasjonspreparater brukes ikke)"
   }
  ]
 }

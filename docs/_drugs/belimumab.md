@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 54
 evidence_level: L5
 indication_count: 6
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Belimumab: predikert ny indikasjon Primær frigjøringsforstyrrelse i blodplater (evidensnivå L5). Opprinnelig indikasjon: Systemisk lupus erythematosus"
 monitor_inn: "BELIMUMAB"
 predicted_indications: ["primary release disorder of platelets", "pseudo-von Willebrand disease", "Glanzmann thrombasthenia", "fetal and neonatal alloimmune thrombocytopenia", "severe nonproliferative diabetic retinopathy", "autosomal dominant macrothrombocytopenia"]
@@ -107,6 +107,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-belimumab-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Benlysta (EMA-produktnummer EMEA/H/C/002015), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Benlysta er indisert som tilleggsbehandling hos pasienter i alderen 5 år eller eldre med aktiv, autoantistoff-positiv systemisk lupus erythematosus (SLE) med høy sykdomsaktivitet (f.eks. positiv anti-dsDNA og lav komplement) til tross for standardbehandling (se pkt. 5.1).
+
+Kilde: [Benlysta — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/benlysta-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/002015; preparatomtale oppdatert 19/11/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-belimumab-1 -->
+
 ## Sikkerhetsvurderinger
 
 **Legemiddelinteraksjoner:** Totalt 69 interaksjoner er registrert. Blant dem som er oppført i dataene:
@@ -152,6 +164,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Benlysta (belimumab) prescribing information, GlaxoSmithKline LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2fa3c528-1777-4628-8a55-a69dae2381a3) |
 | 2026-12-01 | «markedsført, N av N gyldig» → fjernet (tabellen står rett over) | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
 | 2026-12-01 | «markedsført i Norge, N gyldige av N» → fjernet | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Benlysta lagt inn som sitat | Avsnitt med kilder lagt til | [Benlysta — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/benlysta-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

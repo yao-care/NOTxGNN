@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 307
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Palivizumab: predikert ny indikasjon Godartet svulst i tungen (evidensnivå L5). Opprinnelig indikasjon: Infeksjoner med respiratorisk syncytialvirus"
 monitor_inn: "PALIVIZUMAB"
 predicted_indications: ["benign neoplasm of tongue", "epiglottis neoplasm", "cervical neuroblastoma", "benign neoplasm of hypopharynx", "benign neoplasm of floor of mouth", "tumor of testis and paratestis", "cystic neoplasm", "schwannoma of jugular foramen", "mesenchymoma", "thyroglossal duct cyst"]
@@ -94,6 +94,21 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-palivizumab-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Synagis (EMA-produktnummer EMEA/H/C/000257), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Synagis er indisert til forebygging av alvorlige nedre luftveisinfeksjoner som krever sykehusinnleggelse, forårsaket av respiratorisk syncytialt virus (RS-virus) hos barn med stor risiko for RS-virussykdom:
+> • Barn født i 35 svangerskapsuke eller tidligere som var yngre enn 6 måneder i begynnelsen av RS-virussesongen.
+> • Barn under 2 år som har hatt behov for behandling for bronkopulmonal dysplasi de siste 6 månedene.
+> • Barn under 2 år med medfødt hjertesykdom som er av hemodynamisk betydning.
+
+Kilde: [Synagis — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/synagis-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000257; preparatomtale oppdatert 15/12/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-palivizumab-1 -->
+
 ## Sikkerhetsvurderinger
 
 Se pakningsvedlegget for sikkerhetsinformasjon. Ingen interaksjoner er funnet i de samlede dataene.
@@ -128,6 +143,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-06 | Fjernet: «Den eneste norske godkjenningen er avregistrert, og sikkerhetsdata mangler» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Synagis lagt inn som sitat | Avsnitt med kilder lagt til | [Synagis — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/synagis-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

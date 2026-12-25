@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 104
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Cobimetinib: predikert ny indikasjon Amyotrofisk lateral sklerose (evidensnivå L5). Opprinnelig indikasjon: Melanom"
 monitor_inn: "cobimetinib"
 predicted_indications: ["amyotrophic lateral sclerosis", "bilateral parasagittal parieto-occipital polymicrogyria", "axial spondylometaphyseal dysplasia", "Mills syndrome", "lower motor neuron syndrome with late-adult onset", "trichomegaly-retina pigmentary degeneration-dwarfism syndrome", "lethal arthrogryposis-anterior horn cell disease syndrome", "amyotrohpic lateral sclerosis type 22", "monomelic amyotrophy"]
@@ -117,6 +117,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-cobimetinib-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Cotellic (EMA-produktnummer EMEA/H/C/003960), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Cotellic er indisert i kombinasjon med vemurafenib til behandling av voksne pasienter med inoperabelt eller metastaserende melanom med en BRAF-V600 mutasjon (se pkt. 4.4 og 5.1).
+
+Kilde: [Cotellic — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/cotellic-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/003960; preparatomtale oppdatert 24/06/2025; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-cobimetinib-1 -->
+
 ## Cytotoksisitet
 
 | Punkt | Innhold |
@@ -183,6 +195,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-24 | Rettet: «Legemidlet har dessuten kun en kansellert autorisasjon i Norge, og systemisk MEK-hemming har tolerabilitetsutfordringer i en nevrodegenerativ pasientgruppe.» → «Systemisk MEK-hemming har dessuten tolerabilitetsutfordringer i en nevrodegenerativ pasientgruppe.» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-24 | Rettet: «Vurdering av markedstilgjengelighet i Norge gitt at autorisasjonen er kansellert» → «Vurdering av markedstilgjengelighet i Norge» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-12-01 | «markedsført, N av N gyldig» → fjernet (tabellen står rett over) | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Cotellic lagt inn som sitat | Avsnitt med kilder lagt til | [Cotellic — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/cotellic-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

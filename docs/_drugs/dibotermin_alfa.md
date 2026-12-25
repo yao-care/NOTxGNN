@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 126
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Dibotermin Alfa: predikert ny indikasjon Esotropi (evidensnivå L5). Opprinnelig indikasjon: Tibiafrakturer"
 monitor_inn: "DIBOTERMIN ALFA"
 predicted_indications: ["esotropia", "HER2 positive breast carcinoma", "progesterone-receptor positive breast cancer", "normal breast-like subtype of breast carcinoma", "breast tumor luminal A or B", "progesterone-receptor negative breast cancer", "non-syndromic esophageal malformation", "multifocal choroiditis", "atypical coarctation of aorta"]
@@ -105,6 +105,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-dibotermin_alfa-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Inductos (EMA-produktnummer EMEA/H/C/000408), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> InductOs er indisert ved intradiskal fusjon over ett nivå i lumbalcolumna, alternativt til autogent bengraft hos voksne med skivedegenerasjon, som har gjennomgått minst seks måneders ikke-kirurgisk behandling for tilstanden.
+> InductOs brukes til behandling av akutte tibiabrudd hos voksne, som et supplement til standardbehandling ved hjelp av reduksjon av åpne brudd og intramedullær fiksering med uborete nagler.
+
+Kilde: [Inductos — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/inductos-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000408; preparatomtale oppdatert 18/10/2021; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-dibotermin_alfa-1 -->
+
 ## Sikkerhetsmomenter
 
 Det er ikke funnet noen registrerte legemiddelinteraksjoner i de innsamlede dataene. For øvrig sikkerhetsinformasjon (advarsler og kontraindikasjoner) henvises det til preparatomtalen.
@@ -144,6 +157,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra databasen ChEMBL | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde (revidert 2026-11-20; tidligere versjon er lagret i posten) | [ChEMBL CHEMBL2109171 (dibotermin alfa): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2109171) |
 | 2026-11-24 | Fjernet: «Produktet er i tillegg kansellert i Norge.» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-12-01 | «markedsført, N av N gyldig» → fjernet (tabellen står rett over) | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Inductos lagt inn som sitat | Avsnitt med kilder lagt til | [Inductos — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/inductos-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

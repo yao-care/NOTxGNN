@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 9
 monitor_inn: "AVAPRITINIB"
 predicted_indications: ["axial spondylometaphyseal dysplasia", "bilateral parasagittal parieto-occipital polymicrogyria", "amyotrophic lateral sclerosis", "trichomegaly-retina pigmentary degeneration-dwarfism syndrome", "amyotrohpic lateral sclerosis type 22", "lower motor neuron syndrome with late-adult onset", "lethal arthrogryposis-anterior horn cell disease syndrome", "monomelic amyotrophy", "Mills syndrome"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Avapritinib: predikert ny indikasjon Aksial spondylometafysær dysplasi (axial spondylometaphyseal dysplasia) (evidensnivå L5). Opprinnelig indikasjon: Gastrointestinal Stromal Tumors"
 ---
 
@@ -78,6 +78,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
+<!-- review:begin no-lsmpc-20261225-avapritinib-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Ayvakyt (EMA-produktnummer EMEA/H/C/005208), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Inoperabel eller metastatisk gastrointestinal stromal tumor (GIST)
+> AYVAKYT er indisert som monoterapi til behandling av voksne pasienter med inoperabel eller metastatisk gastrointestinal stromal tumor (GIST) som har blodplatederivert vekstfaktor-reseptor alfa (PDGFRA) D842V-mutasjon.
+
+Kilde: [Ayvakyt — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/ayvakyt-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/005208; preparatomtale oppdatert 15/12/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-avapritinib-1 -->
+
 ## Sikkerhetsvurderinger
 
 Det finnes ikke tilgjengelige data om advarsler eller kontraindikasjoner i de innsamlede dataene. Se preparatomtalen for fullstendig sikkerhetsinformasjon.
@@ -113,11 +126,12 @@ Prediksjonen er kun basert på en modellscore uten kliniske studier, litteratur 
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Ayvakit (avapritinib) prescribing information, Blueprint Medicines Corporation](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=645c887c-8cd4-4623-8da9-ac223d71a8b9) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Ayvakyt lagt inn som sitat | Avsnitt med kilder lagt til | [Ayvakyt — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/ayvakyt-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

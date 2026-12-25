@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 420
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "TIPRANAVIR"
 predicted_indications: ["feline acquired immunodeficiency syndrome", "simian immunodeficiency virus infection", "neurodevelopmental disorder with ataxic gait, absent speech, and decreased cortical white matter", "obsolete familial combined hyperlipidemia", "fibroma of prostate", "Brenner tumor", "benign reproductive system neoplasm", "benign prostate phyllodes tumor"]
 description: "Tipranavir: predikert ny indikasjon Felint ervervet immunsviktsyndrom (feline acquired immunodeficiency syndrome) (evidensnivå L5). Opprinnelig indikasjon: HIV Infections"
@@ -102,6 +102,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-tipranavir-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Aptivus (EMA-produktnummer EMEA/H/C/000631), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Aptivus, administrert sammen med lavdose ritonavir, er indisert for antiretroviral kombinasjonsbehandling av HIV-1 infeksjon hos kraftig forbehandlede voksne og ungdom i alderen 12 år eller eldre som har kroppsoverflate (Body Surface Area – BSA) på ≥ 1,3 m2 eller ≥ 36 kg, og med virusresistens for multiple proteasehemmere. Aptivus skal bare brukes som del av en aktiv antiretroviral kombinasjonsbehandling hos pasienter som ikke har andre behandlingsalternativer.
+
+Kilde: [Aptivus — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/aptivus-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000631; preparatomtale oppdatert 23/04/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-tipranavir-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Kontraindikasjoner fra kunnskapsgrafen (PrimeKG, ikke preparatomtale):** leversvikt, leversykdom, galleblæresykdom, hyperglykemi, diabetes mellitus, diabetisk ketoacidose, kronisk og øvrig hepatitt C, kronisk hepatitt B, hepatitt, blodkoagulasjonsforstyrrelse, hemofili (inkludert symptomatisk hemofili hos kvinnelige bærere), hypertriglyseridemi, hyperbilirubinemi (inkludert arvelig form og Gilberts syndrom), skade, hjernekreft/hjernesvulst og intrakraniell blødning.
@@ -143,6 +155,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-06 | Fjernet: «Legemidlet er dessuten avregistrert i Norge» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-06 | Fjernet: «Legemidlet er i tillegg avregistrert i Norge, og k» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra databasen ChEMBL | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde (revidert 2026-11-20; tidligere versjon er lagret i posten) | [ChEMBL CHEMBL222559 (tipranavir): drug mechanism](https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL222559) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Aptivus lagt inn som sitat | Avsnitt med kilder lagt til | [Aptivus — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/aptivus-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

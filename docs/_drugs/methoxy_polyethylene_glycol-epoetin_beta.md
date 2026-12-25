@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 268
 evidence_level: L5
 indication_count: 7
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Methoxy Polyethylene Glycol-Epoetin Beta: predikert ny indikasjon Primær frigjøringsforstyrrelse i blodplater (evidensnivå L5). Opprinnelig indikasjon: Anemi"
 monitor_inn: "METHOXY POLYETHYLENE GLYCOL-EPOETIN BETA"
 predicted_indications: ["primary release disorder of platelets", "Glanzmann thrombasthenia", "pseudo-von Willebrand disease", "severe nonproliferative diabetic retinopathy", "heparin cofactor 2 deficiency", "antithrombin deficiency type 2", "factor 5 excess with spontaneous thrombosis"]
@@ -109,6 +109,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-methoxy_polyethylene_glycol-epoetin_beta-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Mircera (EMA-produktnummer EMEA/H/C/000739), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Behandling av symptomatisk anemi i forbindelse med kronisk nyreinsuffisiens (chronic kidney disease, CKD) til voksne pasienter (se pkt. 5.1).
+
+Kilde: [Mircera — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/mircera-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000739; preparatomtale oppdatert 09/07/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-methoxy_polyethylene_glycol-epoetin_beta-1 -->
+
 ## Sikkerhetsmomenter
 
 - **Legemiddelinteraksjoner**: Ingen interaksjoner ble funnet i de innsamlede dataene.
@@ -150,6 +162,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Mircera (methoxy polyethylene glycol-epoetin beta) prescribing information, Vifor (International) Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=22c56f2a-f73c-60e7-e054-00144ff88e88) |
 | 2026-11-24 | Rettet: «I tillegg er den eneste norske autorisasjonen kansellert, og tromboserisikoen ved ESA taler imot bruk i de predikerte tilstandene.» → «I tillegg taler tromboserisikoen ved ESA imot bruk i de predikerte tilstandene.» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-12-01 | «… gyldig …, markedsført» → fjernet (tabellen står rett over) | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Mircera lagt inn som sitat | Avsnitt med kilder lagt til | [Mircera — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/mircera-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

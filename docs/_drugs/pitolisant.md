@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 329
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Pitolisant: predikert ny indikasjon Insomni (evidensnivå L5). Opprinnelig indikasjon: Obstruktiv søvnapné (Ozawade)"
 monitor_inn: "PITOLISANT"
 predicted_indications: ["insomnia (disease)", "attention deficit-hyperactivity disorder", "faciodigitogenital syndrome"]
@@ -115,6 +115,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-pitolisant-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Ozawade (EMA-produktnummer EMEA/H/C/005117), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Ozawade er indisert for å forbedre våkenhet og redusere overdreven søvnighet på dagtid (EDS) hos voksne pasienter med obstruktiv søvnapné (OSA) hvis EDS ikke har blitt tilfredsstillende behandlet av, eller ikke har blitt tolerert av primærbehandling for OSA, for eksempel kontinuerlig positivt luftveistrykk ( CPAP).
+
+Kilde: [Ozawade — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/ozawade-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/005117; preparatomtale oppdatert 06/08/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-pitolisant-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Legemiddelinteraksjoner**: Det er registrert 100 mulige interaksjoner. Blant de 20 som er gjennomgått, er to klassifisert som **alvorlige (Major)**:
@@ -174,6 +186,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-06 | Fjernet: «I tillegg er begge norske tillatelser avregistrert» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-06 | Fjernet: «siden begge tillatelsene er avregistrert» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Wakix (pitolisant hydrochloride) prescribing information, Harmony Biosciences, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=8daa5562-824e-476c-9652-26ceef3d4b0e) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Ozawade lagt inn som sitat | Avsnitt med kilder lagt til | [Ozawade — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/ozawade-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

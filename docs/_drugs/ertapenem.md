@@ -6,7 +6,7 @@ nav_order: 161
 drugbank_id: DB00303
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "Ertapenem"
 predicted_indications: ["bacterial arthritis"]
 description: "Ertapenem: predikert ny indikasjon Bakteriell artritt (bacterial arthritis) (evidensnivå L5). Opprinnelig indikasjon: Bacterial Infections"
@@ -114,6 +114,23 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-ertapenem-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Invanz (EMA-produktnummer EMEA/H/C/000389), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Behandling
+> INVANZ er indisert til barn (i alderen 3 måneder til 17 år) og til voksne for behandling av følgende infeksjoner som skyldes bakterier som er, eller sannsynligvis er, følsomme for ertapenem, og hvor parenteral behandling er påkrevet (se pkt. 4.4 og 5.1):
+> • Intraabdominale infeksjoner
+> • Lungebetennelse ervervet utenfor sykehus
+> • Akutte gynekologiske infeksjoner
+> • Hud- og bløtvevsinfeksjoner i foten på grunn av diabetes (se pkt. 4.4)
+
+Kilde: [Invanz — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/invanz-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000389; preparatomtale oppdatert 21/11/2025; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-ertapenem-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Sykdommer med kontraindikasjon i kunnskapsgrafen** (fra TxGNN-kunnskapsgrafen PrimeKG, ikke fra preparatomtale): epilepsi, nyresykdom, pyoureter, *Clostridium difficile*-kolitt og perinatal nekrotiserende enterokolitt.
@@ -166,6 +183,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-06 | Fjernet: «siden begge godkjenningene er opphevet» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Invanz (ertapenem sodium) prescribing information, Merck Sharp & Dohme LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=33f3b99b-fa82-42e0-26bf-f49891ae3d22) |
 | 2026-12-01 | «alle/begge gyldige, markedsført» → henvisning til hurtigoversikt og tabell | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Invanz lagt inn som sitat | Avsnitt med kilder lagt til | [Invanz — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/invanz-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

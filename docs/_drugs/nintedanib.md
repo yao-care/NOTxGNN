@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 285
 evidence_level: L5
 indication_count: 3
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 monitor_inn: "NINTEDANIB"
 predicted_indications: ["dermatofibrosarcoma protuberans", "liposarcoma", "ovarian myxoid liposarcoma"]
 description: "Nintedanib: predikert ny indikasjon Dermatofibrosarcoma protuberans (evidensnivå L5). Opprinnelig indikasjon: Idiopathic Pulmonary Fibrosis"
@@ -97,6 +97,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-nintedanib-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Nintedanib Accord (EMA-produktnummer EMEA/H/C/006179), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Nintedanib Accord er indisert til behandling av idiopatisk lungefibrose (IPF) hos voksne pasienter.
+> Nintedanib Accord er også indisert til behandling av andre kroniske fibroserende interstitielle lungesykdommer (ILD) med en progressiv fenotype hos voksne (se pkt. 5.1).
+
+Kilde: [Nintedanib Accord — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/nintedanib-accord-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/006179; preparatomtale oppdatert 25/06/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-nintedanib-1 -->
+
 ## Cytotoksisitet
 
 | Punkt | Innhold |
@@ -138,11 +151,12 @@ Det finnes ingen kliniske studier eller litteratur som studerer nintedanib ved d
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Nintedanib Capsules, 100 Mg And 150 Mg (nintedanib) prescribing information, EXELAN PHARMACEUTICALS INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=60d8104e-cb6c-4f4f-8159-95ed57346ffa) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Nintedanib Accord lagt inn som sitat | Avsnitt med kilder lagt til | [Nintedanib Accord — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/nintedanib-accord-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 120
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Defibrotide: predikert ny indikasjon Pseudo-von Willebrands sykdom (evidensnivå L5). Opprinnelig indikasjon: Hepatisk veno-okklusiv sykdom"
 monitor_inn: "DEFIBROTIDE"
 predicted_indications: ["pseudo-von Willebrand disease", "primary release disorder of platelets", "Glanzmann thrombasthenia", "thrombotic thrombocytopenic purpura", "Scott syndrome", "bleeding diathesis due to a collagen receptor defect", "hemorrhagic disorder due to a constitutional thrombocytopenia", "congenital factor V deficiency", "fetal and neonatal alloimmune thrombocytopenia", "thrombocytopenic purpura"]
@@ -107,6 +107,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-defibrotide-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Defitelio (EMA-produktnummer EMEA/H/C/002393), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Defitelio er indisert for behandling av alvorlig venookklusiv leversykdom (VOD), også kjent som sinusoidalt obstruksjonssyndrom (SOS) i forbindelse med behandling med hematopoetisk stamcelletransplantasjon (HSCT).
+> Defitelio er indisert til voksne og ungdom, samt barn og spedbarn over 1 måneds alder.
+
+Kilde: [Defitelio — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/defitelio-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/002393; preparatomtale oppdatert 20/12/2023; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-defibrotide-1 -->
+
 ## Sikkerhetsvurderinger
 
 Data om advarsler og kontraindikasjoner er ikke tilgjengelige. Se preparatomtalen (pakningsvedlegget) for sikkerhetsinformasjon.
@@ -157,6 +170,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-06 | Fjernet: «Preparatet er dessuten avregistrert i Norge» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-06 | Fjernet: «siden den eneste godkjenningen er avregistrert» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Defitelio (defibrotide sodium) prescribing information, Jazz Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2c3db989-d7ad-41ed-9ebf-698dcf6c24ec) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Defitelio lagt inn som sitat | Avsnitt med kilder lagt til | [Defitelio — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/defitelio-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

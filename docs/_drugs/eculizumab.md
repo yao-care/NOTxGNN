@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 138
 evidence_level: L5
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Eculizumab: predikert ny indikasjon Syklisk hematopoese (evidensnivå L5). Opprinnelig indikasjon: Paroksysmal nattlig hemoglobinuri (PNH)"
 monitor_inn: "ECULIZUMAB"
 predicted_indications: ["cyclic hematopoiesis", "autosomal recessive severe congenital neutropenia due to JAGN1 deficiency", "X-linked severe congenital neutropenia", "congenital neutropenia-myelofibrosis-nephromegaly syndrome", "adult idiopathic neutropenia", "autosomal recessive severe congenital neutropenia due to CXCR2 deficiency", "primary immunodeficiency syndrome due to p14 deficiency", "autosomal recessive severe congenital neutropenia due to CSF3R deficiency", "severe congenital neutropenia", "primary release disorder of platelets"]
@@ -102,6 +102,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-eculizumab-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Bekemv (EMA-produktnummer EMEA/H/C/005652), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> BEKEMV er indisert til voksne og barn til behandling av
+> - Paroksysmal nattlig hemoglobinuri (PNH). Holdepunkter for klinisk effekt er demonstrert hos pasienter med hemolyse og klinisk(e) symptom(er) som indikerer høy sykdomsaktivitet, uavhengig av tidligere historie med transfusjoner (se pkt. 5.1).
+
+Kilde: [Bekemv — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/bekemv-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/005652; preparatomtale oppdatert 26/11/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-eculizumab-1 -->
+
 ## Sikkerhetsvurderinger
 
 **Legemiddelinteraksjoner:** Fire interaksjoner er funnet (alle av graden «Minor», fra DDInter), alle med humant immunglobulin G (intravenøst, subkutant, intramuskulært, og intravenøst/subkutant).
@@ -148,6 +161,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-24 | Rettet: «I tillegg er alle norske/europeiske godkjenninger i datagrunnlaget kansellert, og infeksjonsrisikoen ved komplementhemming er en bekymring hos nøytropene pasienter.» → «I tillegg er infeksjonsrisikoen ved komplementhemming en bekymring hos nøytropene pasienter.» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-24 | Rettet: «Avklaring av gjeldende markedsstatus i Norge, siden alle godkjenninger er registrert som kansellert» → «Avklaring av gjeldende markedsstatus i Norge» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-12-01 | «markedsført, N av N gyldig» → fjernet (tabellen står rett over) | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Bekemv lagt inn som sitat | Avsnitt med kilder lagt til | [Bekemv — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/bekemv-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

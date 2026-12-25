@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 441
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Upadacitinib: predikert ny indikasjon Kolobomatøs mikroftalmi-rhizomelisk dysplasi-syndrom (evidensnivå L5). Opprinnelig indikasjon: Revmatoid artritt"
 monitor_inn: "UPADACITINIB"
 predicted_indications: ["colobomatous microphthalmia-rhizomelic dysplasia syndrome", "brachydactyly-syndactyly syndrome"]
@@ -98,6 +98,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-upadacitinib-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Rinvoq (EMA-produktnummer EMEA/H/C/004760), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Revmatoid artritt
+> RINVOQ er indisert til behandling av moderat til alvorlig aktiv revmatoid artritt hos voksne pasienter som har respondert utilstrekkelig på eller er intolerante overfor ett eller flere sykdomsmodifiserende antirevmatiske legemidler (DMARDs). RINVOQ kan brukes som monoterapi eller i kombinasjon med metotreksat.
+
+Kilde: [Rinvoq — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/rinvoq-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/004760; preparatomtale oppdatert 03/11/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-upadacitinib-1 -->
+
 ## Sikkerhetsvurderinger
 
 **Legemiddelinteraksjoner**: Det er funnet 100 registrerte interaksjoner. Blant de 20 første i datagrunnlaget er de viktigste:
@@ -143,6 +156,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-06 | Fjernet: «I tillegg er den eneste norske godkjenningen avregistrert» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Rinvoq (upadacitinib) prescribing information, AbbVie Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2966aec7-2ef0-923c-d8ff-fe1a957bf095) |
 | 2026-12-01 | «markedsført, N av N gyldig» → fjernet (tabellen står rett over) | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Rinvoq lagt inn som sitat | Avsnitt med kilder lagt til | [Rinvoq — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/rinvoq-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

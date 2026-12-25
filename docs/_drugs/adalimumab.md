@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 3
 monitor_inn: "ADALIMUMAB"
 predicted_indications: ["hypermobility of coccyx", "Kummell disease", "vertebral disease"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Adalimumab: predikert ny indikasjon Hypermobilitet i halebenet (hypermobility of coccyx) (evidensnivå L5). Opprinnelig indikasjon: Hidradenitis Suppurativa"
 ---
 
@@ -102,6 +102,21 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-adalimumab-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Amgevita (EMA-produktnummer EMEA/H/C/004212), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Revmatoid artritt
+> AMGEVITA i kombinasjon med metotreksat er indisert til:
+> • behandling av moderat til alvorlig aktiv revmatoid artritt hos voksne pasienter når responsen på sykdomsmodifiserende antireumatiske legemidler (DMARDs) inkludert metotreksat ikke har vært tilstrekkelig.
+> • behandling av alvorlig, aktiv og progredierende revmatoid artritt hos voksne som ikke tidligere er behandlet med metotreksat.
+
+Kilde: [Amgevita — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/amgevita-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/004212; preparatomtale oppdatert 18/08/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-adalimumab-1 -->
+
 ## Sikkerhetsvurderinger
 
 **Legemiddelinteraksjoner** (100 interaksjoner er registrert; de viktigste er):
@@ -134,11 +149,12 @@ Prediksjonen bygger kun på modellscore (evidensnivå L5). Det finnes ingen klin
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Simlandi (adalimumab-ryvk) prescribing information, Teva Pharmaceuticals USA, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=12f609c9-2088-bb05-e063-6394a90a9ecc) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Amgevita lagt inn som sitat | Avsnitt med kilder lagt til | [Amgevita — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/amgevita-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

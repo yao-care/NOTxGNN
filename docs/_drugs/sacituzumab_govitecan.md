@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 373
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Sacituzumab Govitecan: predikert ny indikasjon Legemiddelindusert osteoporose (evidensnivå L5). Opprinnelig indikasjon: Brystkreft"
 monitor_inn: "SACITUZUMAB GOVITECAN"
 predicted_indications: ["drug-induced osteoporosis", "severe nonproliferative diabetic retinopathy", "diabetic retinopathy", "diabetic cataract"]
@@ -107,6 +107,22 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-sacituzumab_govitecan-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Trodelvy (EMA-produktnummer EMEA/H/C/005182), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Trippelnegativ brystkreft
+> Trodelvy er indisert:
+> • i kombinasjon med pembrolizumab til behandling av voksne pasienter med inoperabel lokalavansert eller metastatisk trippelnegativ brystkreft (TNBC) som ikke har fått tidligere systemisk behandling for metastatisk sykdom, og som har tumorer som uttrykker PD-L1 med en kombinert positiv skår (CPS) ≥ 10 (se pkt. 4.2 og 5.1).
+> • som monoterapi til behandling av voksne pasienter med inoperabel lokalavansert eller metastatisk trippelnegativ brystkreft (TNBC) som ikke har fått tidligere systemisk behandling for metastatisk sykdom, og som ikke er kandidater for behandling med PD-1- eller PD-L1- hemmer (se pkt. 5.1).
+> • som monoterapi til behandling av voksne pasienter med inoperabel eller metastatisk TNBC som har fått to eller flere tidligere systemiske behandlinger, hvorav minst én av dem for avansert sykdom (se pkt. 5.1).
+
+Kilde: [Trodelvy — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/trodelvy-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/005182; preparatomtale oppdatert 15/12/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-sacituzumab_govitecan-1 -->
+
 ## Cytotoksisitet
 
 | Punkt | Innhold |
@@ -173,6 +189,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Trodelvy (sacituzumab govitecan) prescribing information, Gilead Sciences, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=57a597d2-03f0-472e-b148-016d7169169d) |
 | 2026-11-24 | Rettet: «Legemidlets toksisitetsprofil er dessuten ugunstig for en kronisk, ikke-onkologisk tilstand, og den norske godkjenningen er kansellert.» → «Legemidlets toksisitetsprofil er dessuten ugunstig for en kronisk, ikke-onkologisk tilstand.» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-12-01 | «markedsført, N av N gyldig» → fjernet (tabellen står rett over) | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Trodelvy lagt inn som sitat | Avsnitt med kilder lagt til | [Trodelvy — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/trodelvy-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 365
 evidence_level: L5
 indication_count: 4
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Rivaroxaban: predikert ny indikasjon Revmatoid artritt (evidensnivå L5). Opprinnelig indikasjon: Leddproteseoperasjon (artroplastikk) og venøs tromboembolisme"
 monitor_inn: "RIVAROXABAN"
 predicted_indications: ["rheumatoid arthritis", "gout", "HIV infectious disease", "brachydactyly-syndactyly syndrome"]
@@ -101,6 +101,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-rivaroxaban-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Rivaroxaban Accord (EMA-produktnummer EMEA/H/C/005279), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Rivaroxaban Accord, administrert sammen med acetylsalisylsyre (ASA) alene, eller sammen med ASA og klopidogrel eller tiklopidin, er indisert til forebygging av aterotrombotiske hendelser hos voksne pasienter etter hendelser med akutt koronarsyndrom med forhøyede verdier av biomarkører for hjertet (se pkt. 4.3, 4.4 og 5.1).
+
+Kilde: [Rivaroxaban Accord — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/rivaroxaban-accord-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/005279; preparatomtale oppdatert 28/08/2025; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-rivaroxaban-1 -->
+
 ## Sikkerhetsvurderinger
 
 Følgende kontraindikasjoner er hentet fra TxGNNs kunnskapsgraf (PrimeKG), ikke fra preparatomtale:
@@ -146,6 +158,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Xarelto (rivaroxaban) prescribing information, Janssen Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10db92f9-2300-4a80-836b-673e1ae91610) |
 | 2026-11-24 | Fjernet: «Dessuten har alle fire godkjenningene i Norge status som kansellert.» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Rivaroxaban Accord lagt inn som sitat | Avsnitt med kilder lagt til | [Rivaroxaban Accord — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/rivaroxaban-accord-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

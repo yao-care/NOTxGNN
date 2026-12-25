@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 10
 monitor_inn: "ALIROCUMAB"
 predicted_indications: ["ichthyosis, X-linked, without steroid sulfatase deficiency", "disorder of other vitamins and cofactors metabolism and transport", "xanthomatosis (disease)", "46,XY disorder of sexual development due to dihydrotestosterone backdoor pathway biosynthesis defect", "cholesterol catabolic process disease", "46,XY disorder of sex development due to a cholesterol synthesis defect", "dappled diaphyseal dysplasia", "neutral lipid storage disease", "3-hydroxyacyl-CoA dehydrogenase deficiency", "spastic paraplegia-optic atrophy-neuropathy and spastic paraplegia-optic atrophy-neuropathy-related disorder"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Alirocumab: predikert ny indikasjon Ichtyose, X-bundet, uten steroidsulfatasemangel (ichthyosis, X-linked, without steroid sulfatase deficiency) (evidensnivå L5). Opprinnelig indikasjon: Dyslipidemia"
 ---
 
@@ -78,6 +78,21 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 <!-- licenses:end -->
 
+<!-- review:begin no-lsmpc-20261225-alirocumab-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Praluent (EMA-produktnummer EMEA/H/C/003882), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Primær hyperkolesterolemi og blandet dyslipidemi
+> Praluent er indisert hos voksne med primær hyperkolesterolemi (heterozygot familiær og ikke-familiær) eller blandet dyslipidemi, og hos pediatriske pasienter i alderen 8 år og eldre med heterozygot familiær hyperkolesterolemi (HeFH) som tilleggsbehandling til diett:
+> • i kombinasjon med et statin eller statin med annen lipidsenkende behandling hos pasienter som ikke oppnår LDL-C-mål med høyeste tolererte dose av et statin, eller
+> • alene eller i kombinasjon med annen lipidsenkende behandling hos pasienter som er statinintolerante, eller der et statin er kontraindisert.
+
+Kilde: [Praluent — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/praluent-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/003882; preparatomtale oppdatert 09/01/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-alirocumab-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Legemiddelinteraksjoner:** Den eneste registrerte oppføringen gjelder målproteinet PCSK9 (farmakologisk målrelasjon), ikke en klinisk interaksjon med andre legemidler.
@@ -101,11 +116,12 @@ Prediksjonen bygger kun på modellen. Det finnes ingen studier eller publikasjon
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-20 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Praluent (alirocumab) prescribing information, Regeneron Pharmaceuticals, Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7bcfbac2-e8ac-4569-8edc-bcde3b1fd172) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Praluent lagt inn som sitat | Avsnitt med kilder lagt til | [Praluent — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/praluent-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

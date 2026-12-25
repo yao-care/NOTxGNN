@@ -5,7 +5,7 @@ parent: Høy evidens (L1-L2)
 nav_order: 361
 evidence_level: L2
 indication_count: 10
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Risankizumab: predikert ny indikasjon Dermatitt (evidensnivå L2). Opprinnelig indikasjon: Psoriasis"
 monitor_inn: "RISANKIZUMAB"
 predicted_indications: ["dermatitis", "neonatal dermatomyositis", "amyopathic dermatomyositis", "acrodermatitis chronica atrophicans", "acne keloid", "secondary interstitial lung disease specific to childhood associated with a connective tissue disease", "hydroa vacciniforme, familial", "severe nonproliferative diabetic retinopathy", "pityriasis lichenoides", "acute lichenoid pityriasis"]
@@ -107,6 +107,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-risankizumab-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Skyrizi (EMA-produktnummer EMEA/H/C/004759), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Plakkpsoriasis hos voksne
+> Skyrizi er indisert til behandling av moderat til alvorlig plakkpsoriasis hos voksne som er kandidater for systemisk behandling.
+
+Kilde: [Skyrizi — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/skyrizi-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/004759; preparatomtale oppdatert 14/12/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-risankizumab-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Legemiddelinteraksjoner**: Totalt 78 interaksjoner er registrert. Blant de som er hentet ut, er følgende klassifisert som **alvorlige (Major)**: adalimumab, baricitinib, certolizumab pegol og kladribin. Flere er klassifisert som moderate, blant annet takrolimus, ciklosporin, azatioprin, anakinra, kanakinumab, denosumab, roflumilast, alemtuzumab og alefacept. I tillegg er det moderate interaksjoner med enkelte vaksiner (tetanustoksoid, miltbrannvaksine, levende kolera-vaksine). Sinkpreparater gir kun mindre (Minor) interaksjoner.
@@ -153,6 +166,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-06 | Fjernet: «(godkjenningen er annullert)» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Skyrizi (risankizumab-rzaa) prescribing information, AbbVie Inc.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7148c8eb-b39e-e20a-6494-a6df82392858) |
 | 2026-12-01 | «L2, og markedsført med 1 av 1» → L2 | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Skyrizi lagt inn som sitat | Avsnitt med kilder lagt til | [Skyrizi — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/skyrizi-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

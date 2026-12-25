@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 276
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Moroctocog Alfa: predikert ny indikasjon Primær frigjøringsforstyrrelse i blodplater (evidensnivå L5). Opprinnelig indikasjon: Hemofili A"
 monitor_inn: "MOROCTOCOG ALFA"
 predicted_indications: ["primary release disorder of platelets", "pseudo-von Willebrand disease", "Glanzmann thrombasthenia", "acquired coagulation factor deficiency", "Scott syndrome", "bleeding diathesis due to a collagen receptor defect", "hemorrhagic disorder due to a constitutional thrombocytopenia", "flood factor deficiency"]
@@ -104,6 +104,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-moroctocog_alfa-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for ReFacto AF (EMA-produktnummer EMEA/H/C/000232), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Behandling og blødningsprofylakse hos pasienter med hemofili A (arvelig faktor VIII mangel).
+> ReFacto AF kan brukes av voksne og barn i alle aldre, inkludert nyfødte.
+
+Kilde: [ReFacto AF — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/refacto-af-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000232; preparatomtale oppdatert 01/12/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-moroctocog_alfa-1 -->
+
 ## Sikkerhetsvurderinger
 
 Data om sikkerhet er ikke tilgjengelige i det kompilerte datagrunnlaget. Se preparatomtalen (pakningsvedlegget) for sikkerhetsinformasjon. Det er heller ikke funnet registrerte legemiddelinteraksjoner eller kontraindikasjoner fra kunnskapsgrafen.
@@ -146,6 +159,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-10-31 | Fjernet: «Preparatet er dessuten kun registrert som avregistrert i Norge» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-06 | Fjernet: «siden tillatelsen er avregistrert» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for ReFacto AF lagt inn som sitat | Avsnitt med kilder lagt til | [ReFacto AF — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/refacto-af-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

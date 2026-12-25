@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 355
 evidence_level: L5
 indication_count: 2
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Remimazolam: predikert ny indikasjon Insomni (evidensnivå L5). Opprinnelig indikasjon: Prosedyresedasjon (conscious sedation)"
 monitor_inn: "remimazolam"
 drugbank_id: DB12404
@@ -103,6 +103,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-remimazolam-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Byfavo (EMA-produktnummer EMEA/H/C/005246), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Remimazolam er indisert til voksne for sedasjon under prosedyrer.
+
+Kilde: [Byfavo — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/byfavo-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/005246; preparatomtale oppdatert 22/10/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-remimazolam-1 -->
+
 ## Sikkerhetsvurderinger
 
 Pakningsvedlegg med advarsler og kontraindikasjoner er ikke tilgjengelig i de sammenstilte dataene. Se preparatomtalen for fullstendig sikkerhetsinformasjon.
@@ -145,6 +157,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Byfavo (remimazolam besylate) prescribing information, Acacia Pharma, Ltd.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4e1838f2-b999-41a7-a761-d94f09aa531f) |
 | 2026-11-24 | Rettet: «Avklaring av godkjenningsstatus i Norge, siden eksisterende godkjenning er kansellert» → «Avklaring av godkjenningsstatus i Norge» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-12-01 | «markedsført, N av N gyldig» → fjernet (tabellen står rett over) | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Byfavo lagt inn som sitat | Avsnitt med kilder lagt til | [Byfavo — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/byfavo-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

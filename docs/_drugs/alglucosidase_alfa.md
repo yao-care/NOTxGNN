@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 24
 evidence_level: L5
 indication_count: 8
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Alglucosidase Alfa: predikert ny indikasjon Voksen polyglukosanlegemesykdom (evidensnivå L5). Opprinnelig indikasjon: Glykogenlagringssykdom type II"
 monitor_inn: "ALGLUCOSIDASE ALFA"
 predicted_indications: ["adult polyglucosan body disease", "congenital entropion", "congenital ectropion", "congenital Horner syndrome (disease)", "ptosis-vocal cord paralysis syndrome", "camptodactyly, myopia, and fibrosis of the medial rectus muscle of eye", "epiblepharon", "ptosis-strabismus-ectopic pupils syndrome"]
@@ -118,6 +118,19 @@ Modellen ga ytterligere ni prediksjoner. Ingen av dem har kliniske studier eller
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-alglucosidase_alfa-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Myozyme (EMA-produktnummer EMEA/H/C/000636), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Myozyme er indisert til langsiktig enzymerstatningsterapi (ERT) hos pasienter med en bekreftet diagnose på Pompes sykdom (syre---glukosidasemangel).
+> Myozyme er indikert hos voksne og pediatriske pasienter i alle aldre.
+
+Kilde: [Myozyme — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/myozyme-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000636; preparatomtale oppdatert 16/08/2024; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-alglucosidase_alfa-1 -->
+
 ## Sikkerhetsvurderinger
 
 For sikkerhetsinformasjon, se preparatomtalen (pakningsvedlegget). Data om advarsler og kontraindikasjoner var ikke tilgjengelige i de innsamlede dataene, og det ble ikke funnet registrerte legemiddelinteraksjoner.
@@ -162,6 +175,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-24 | Fjernet: «I tillegg er den eneste norske godkjenningen kansellert.» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-24 | Rettet: «Avklaring av tilgjengelighet og administrasjonsvei i Norge, gitt at produktet er kansellert» → «Avklaring av tilgjengelighet og administrasjonsvei i Norge» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-12-01 | «markedsført, N av N gyldig» → fjernet (tabellen står rett over) | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Myozyme lagt inn som sitat | Avsnitt med kilder lagt til | [Myozyme — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/myozyme-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

@@ -5,7 +5,7 @@ parent: Høy evidens (L1-L2)
 nav_order: 280
 evidence_level: L1
 indication_count: 10
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-25
 description: "Nepafenac: predikert ny indikasjon Øyesykdom (eye disease) (evidensnivå L1). Opprinnelig indikasjon: Postoperativ smerte"
 monitor_inn: "NEPAFENAC"
 predicted_indications: ["eye disease", "optic papillitis", "hypotrichosis simplex of the scalp", "seborrheic keratosis", "von Hippel anomaly", "congenital hypotrichosis milia", "mcpherson robertson cammarano syndrome", "lagophthalmos", "vulvar inverted follicular keratosis", "vitreous detachment"]
@@ -133,6 +133,20 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-nepafenac-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Nevanac (EMA-produktnummer EMEA/H/C/000818), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> NEVANAC 1 mg/ml er indisert til voksne til:
+> - Forebygging og behandling av postoperativ smerte og betennelse assosiert med kataraktkirurgi
+> - Reduksjon av risikoen for postoperativ makulaødem relatert til kataraktkirurgi hos pasienter med diabetes (se pkt. 5.1).
+
+Kilde: [Nevanac — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/nevanac-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000818; preparatomtale oppdatert 23/01/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-nepafenac-1 -->
+
 ## Sikkerhetsvurderinger
 
 Pakningsvedlegget er ikke tilgjengelig i de samlede dataene. Se pakningsvedlegget for fullstendig sikkerhetsinformasjon.
@@ -175,6 +189,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 |------|------|------|------|
 | 2026-11-06 | Fjernet: «siden den eneste tillatelsen er trukket tilbake» | Rettet (revidert 2026-11-24; tidligere versjon er lagret i posten) | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Ilevro (nepafenac) prescribing information, Harrow Eye, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=10f411d3-a81e-074a-e063-6294a90ab547) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Nevanac lagt inn som sitat | Avsnitt med kilder lagt til | [Nevanac — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/nevanac-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

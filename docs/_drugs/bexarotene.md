@@ -7,7 +7,7 @@ evidence_level: L5
 indication_count: 2
 monitor_inn: "BEXAROTENE"
 predicted_indications: ["primary cutaneous B-cell lymphoma", "lymphosarcoma"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Bexarotene: predikert ny indikasjon Primært kutant B-cellelymfom (primary cutaneous B-cell lymphoma) (evidensnivå L5). Opprinnelig indikasjon: Lymphoma, T-Cell, Cutaneous"
 ---
 
@@ -103,6 +103,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-bexarotene-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Targretin (EMA-produktnummer EMEA/H/C/000326), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Targretin er indisert til behandling av hudmanifestasjoner hos voksne pasienter med kutan T-celle lymfom (CTCL) i fremskreden tilstand, som er resistente mot minst én systemisk behandling.
+
+Kilde: [Targretin — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/targretin-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000326; preparatomtale oppdatert 12/08/2025; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-bexarotene-1 -->
+
 ## Cytotoksisitet
 
 | Punkt | Innhold |
@@ -147,11 +159,12 @@ Se preparatomtalen for fullstendig sikkerhetsinformasjon.
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-20 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Targretin (bexarotene) prescribing information, Bausch Health US, LLC](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=1d056725-0576-4338-8089-6336e768ccdc) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Targretin lagt inn som sitat | Avsnitt med kilder lagt til | [Targretin — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/targretin-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

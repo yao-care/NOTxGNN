@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 347
 evidence_level: L5
 indication_count: 1
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Ranolazine: predikert ny indikasjon Nefrogent syndrom med uhensiktsmessig antidiurese (NSIAD) (evidensnivå L5). Opprinnelig indikasjon: Angina pectoris"
 monitor_inn: "RANOLAZINE"
 predicted_indications: ["nephrogenic syndrome of inappropriate antidiuresis"]
@@ -99,6 +99,18 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-ranolazine-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Ranexa (previously Latixa) (EMA-produktnummer EMEA/H/C/000805), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Ranexa er indisert hos voksne som tilleggsterapi ved symptomatisk behandling av pasienter med stabil angina pectoris, som ikke er tilstrekkelig kontrollert eller som ikke tåler førstelinje-behandling mot angina (som for eksempel betablokkere og/eller kalsiumantagonister).
+
+Kilde: [Ranexa (previously Latixa) — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/ranexa-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/000805; preparatomtale oppdatert 10/04/2024; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-ranolazine-1 -->
+
 ## Sikkerhetsvurderinger
 
 - **Kontraindikasjoner fra kunnskapsgraf (ikke preparatomtale):** Kunnskapsgrafen (PrimeKG) knytter ranolazin til følgende tilstander: langt QT-syndrom, familiært langt QT-syndrom, torsades de pointes, nyresykdom, pyoureter og levercirrhose. Disse bør verifiseres mot preparatomtalen.
@@ -153,6 +165,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-24 | Rettet: «I tillegg er den eneste godkjenningen i Norge kansellert, og kunnskapsgrafen indikerer flere potensielle kontraindikasjoner (blant annet QT-forlengelse og nyresykdom).» → «I tillegg indikerer kunnskapsgrafen flere potensielle kontraindikasjoner (blant annet QT-forlengelse og nyresykdom).» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-24 | Rettet: «Avklaring av regulatorisk status og tilgjengelighet i Norge, siden godkjenningen er kansellert» → «Avklaring av regulatorisk status og tilgjengelighet i Norge» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-12-01 | «markedsført, N av N gyldig» → fjernet (tabellen står rett over) | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Ranexa (previously Latixa) lagt inn som sitat | Avsnitt med kilder lagt til | [Ranexa (previously Latixa) — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/ranexa-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

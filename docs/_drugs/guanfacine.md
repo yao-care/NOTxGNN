@@ -8,7 +8,7 @@ evidence_level: L5
 indication_count: 7
 monitor_inn: "Guanfacine"
 predicted_indications: ["faciodigitogenital syndrome", "specific developmental disorder", "chondromyxoid fibroma", "trichotillomania", "manic bipolar affective disorder", "restless legs syndrome", "Tourette syndrome"]
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Guanfacine: predikert ny indikasjon Aarskog-Scott-syndrom (faciodigitogenital syndrome) (evidensnivå L5). Opprinnelig indikasjon: Attention Deficit Disorder with Hyperactivity"
 ---
 
@@ -82,6 +82,19 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 Markedsstatus for guanfacin i Norge er registrert som markedsført.
 
+<!-- review:begin no-lsmpc-20261225-guanfacine-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Intuniv (EMA-produktnummer EMEA/H/C/003759), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> Intuniv er indisert til behandling av ADHD (attention deficit hyperactivity disorder)/ hyperkinetisk forstyrrelse hos barn og ungdom i alderen 6-17 år, hvor bruk av stimulantia ikke har vist seg egnet, ikke tolerert eller har vist seg å være ineffektive.
+> Intuniv skal brukes som del av et omfattende behandlingsprogram for ADHD som vanligvis omfatter psykologiske, pedagogiske og sosiale tiltak.
+
+Kilde: [Intuniv — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/intuniv-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/003759; preparatomtale oppdatert 18/11/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-guanfacine-1 -->
+
 ## Sikkerhetsvurderinger
 
 Pakningsvedlegg med advarsler og kontraindikasjoner er ikke tilgjengelig i dataene som er samlet inn for denne rapporten. Følgende farmakologiske opplysninger foreligger:
@@ -107,11 +120,12 @@ Prediksjonen har svært høy modellscore (0,9997), men mangler helt støtte fra 
 
 ## Kontrollogg
 
-Nedenfor er gjennomgangsloggen for denne siden. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse); modellprediksjoner, evidensnivåer og konklusjoner er ikke omskrevet.
+Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs data om sentrale EU-godkjenninger. Rettelser gjelder bare grunnleggende faktaopplysninger; modellens prediksjoner, evidensnivåer og konklusjoner er ikke skrevet om. Setningen om at data om virkningsmekanismen ikke var tilgjengelige, er erstattet med et utdrag fra den oppgitte offisielle preparatomtalen eller databasen (med uoffisiell oversettelse).
 
 | Kontrolldato | Punkt | Tiltak | Kilde |
 |------|------|------|------|
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Guanfacine Extended-Release (guanfacine) prescribing information, REMEDYREPACK INC.](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=3ec4fed6-cafc-49a0-9540-8d70ac435769) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Intuniv lagt inn som sitat | Avsnitt med kilder lagt til | [Intuniv — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/intuniv-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 

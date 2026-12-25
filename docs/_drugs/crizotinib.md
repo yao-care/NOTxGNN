@@ -5,7 +5,7 @@ parent: Kun modellprediksjon (L5)
 nav_order: 106
 evidence_level: L5
 indication_count: 9
-last_modified_at: 2026-11-24
+last_modified_at: 2026-12-25
 description: "Crizotinib: predikert ny indikasjon Fibromatose i gingiva (evidensnivå L5). Opprinnelig indikasjon: Ikke-småcellet lungekreft (Carcinoma, Non-Small-Cell Lung)"
 monitor_inn: "CRIZOTINIB"
 predicted_indications: ["fibromatosis, gingival", "fibroma of lung", "hamartoma of lung", "lung benign neoplasm", "pulmonary sulcus neoplasm", "lung germ cell tumor", "inclusion body myopathy with early-onset Paget disease with or without frontotemporal dementia", "junctional epidermolysis bullosa", "Leukomelanoderma-infantilism-intellectual disability-hypodontia-hypotrichosis syndrome"]
@@ -99,6 +99,23 @@ Kilde: EMA – Medicines output (sentralt godkjente legemidler til mennesker); p
 
 ---
 
+<!-- review:begin no-lsmpc-20261225-crizotinib-1 -->
+
+## Godkjente indikasjoner (EMA, norsk preparatomtale)
+
+Teksten nedenfor er sitert ordrett fra punkt 4.1 Indikasjon(er) i den norske preparatomtalen (SPC) for Xalkori (EMA-produktnummer EMEA/H/C/002489), slik European Medicines Agency (EPAR product information) har publisert den. Dette er den godkjente indikasjonen for selve legemidlet — ikke en prediksjon på denne siden. Andre preparater med samme virkestoff kan ha en annen godkjent indikasjon.
+
+> XALKORI er indisert som monoterapi til:
+> - førstelinjebehandling av voksne med anaplastisk lymfomkinase (ALK)-positiv avansert ikke- småcellet lungekreft (NSCLC)
+> - behandling av voksne med tidligere behandlet anaplastisk lymfomkinase (ALK)-positiv avansert ikke-småcellet lungekreft (NSCLC)
+> - behandling av voksne med ROS1-positiv avansert ikke-småcellet lungekreft (NSCLC)
+> - behandling av pediatriske pasienter (≥ 1 til &lt; 18 år) med tilbakevendende eller refraktært systemisk anaplastisk lymfomkinase (ALK)-positivt anaplastisk storcellet lymfom (ALCL)
+> - behandling av pediatriske pasienter (≥ 1 til &lt; 18 år) med tilbakevendende eller refraktær anaplastisk lymfomkinase (ALK)-positiv ikke-resekterbar myofibroblastisk tumor (IMT)
+
+Kilde: [Xalkori — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/xalkori-epar-product-information_no.pdf), punkt 4.1 Indikasjon(er); EMA-produktnummer EMEA/H/C/002489; preparatomtale oppdatert 26/11/2026; lest 2026-12-25.
+
+<!-- review:end no-lsmpc-20261225-crizotinib-1 -->
+
 ## Cytotoksisitet
 
 | Punkt | Innhold |
@@ -157,6 +174,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Xalkori (crizotinib) prescribing information, Pfizer Laboratories Div Pfizer Inc](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2a51b0de-47d6-455e-a94c-d2c737b04ff7) |
 | 2026-11-24 | Rettet: «I tillegg er den eneste norske godkjenningen kansellert, og viktige sikkerhetsdata fra preparatomtalen mangler.» → «I tillegg mangler viktige sikkerhetsdata fra preparatomtalen.» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-11-24 | Rettet: «Avklaring av hvorfor godkjenningen i Norge er kansellert, og av hvilke administrasjonsveier som er relevante» → «Avklaring av hvilke administrasjonsveier som er relevante» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
+| 2026-12-25 | Punkt 4.1 Indikasjon(er) i den norske preparatomtalen for Xalkori lagt inn som sitat | Avsnitt med kilder lagt til | [Xalkori — preparatomtale (EMA)](https://www.ema.europa.eu/no/documents/product-information/xalkori-epar-product-information_no.pdf) |
 
 <!-- review:end log -->
 
