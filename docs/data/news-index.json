@@ -1,7 +1,97 @@
 {
-  "generated": "2026-12-24T21:58:27.660062+00:00",
-  "count": 243,
+  "generated": "2026-12-25T02:27:44.167116+00:00",
+  "count": 244,
   "news": [
+    {
+      "id": "b7bd225d7bff",
+      "title": "Sterkt kaldt vær og risiko for hjerneslag: Ikke gå glipp av den gylne timen for akuttbehandling.",
+      "published": "2026-12-23T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRV9tLUNBeEJlQzRuRDBBLUFLT0o2c3U4NE5UdEZPVU5hWncycVV3NUoxTm9PNVIxMlk3cVMwTnVHb0N4bmdZTTBmLXZmWEFSbXV1SGJ3dFJRejV4cTliaGhWREIzNEszMkxuNkk0ZDRaenhjUldMTWxhU0cyWVctSjVRb1kzUUtWV1IwRTVsNkR5dUNaTGc?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "hjerneslag",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c38b33c54cbb",
+      "title": "Norsk studie viser lovende resultater for pasienter med føflekkreft (melanom) - Oslo Universitetssykehus",
+      "published": "2026-12-21T07:00:32+00:00",
+      "sources": [
+        {
+          "name": "Oslo Universitetssykehus",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcUJENGZocWdNLWZ1NmNqN1NnYWJRY0JGN2ZSVUc1Y2IzdTB0YWFBTm04NEJhTzhidHNXYmQwMk1NOUpBdFkyaWc1MnhyUnMzQmkwX1pUcVZUNlZ3MDV3SHZSM1lrTFZHemRyZjV0Si1aRTFrdUE3eGpTTVNtbUJCWEZkNGFKOEtOREhQVThzcw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "melanoma",
+          "keyword": "føflekkreft",
+          "related_drugs": [
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4801cf59399e",
+      "title": "Ny stor studie om ADHD-medisiner: – Jeg skulle ønske at jeg visste",
+      "published": "2026-12-08T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Aftenposten",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS3pUeXR0MXpMVWhyMW1BRTdhRzFQaWgydWN3UDFWX2pWLW80OWdPN01WeGhNYkJ4OXlvOHFUMWJTU3Naa19Walh5MWlKTUN4bExpU2pxaFBVWTdGY1Q5ZlBPaVJmRlF3cGEwVm8zUUZsblZSS2lFc2JIVXNNOFZNX2lZa25DVDhxa0tNMkV6R1NUOFljT3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "9163b80caa67",
       "title": "Ukontrollert diabetes: 5 organer som kan bli skadet",
@@ -126,46 +216,6 @@
               "slug": "regadenoson",
               "name": "Regadenoson",
               "url": "/drugs/regadenoson/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4801cf59399e",
-      "title": "Ny stor studie om ADHD-medisiner: – Jeg skulle ønske at jeg visste",
-      "published": "2026-12-08T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Aftenposten",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS3pUeXR0MXpMVWhyMW1BRTdhRzFQaWgydWN3UDFWX2pWLW80OWdPN01WeGhNYkJ4OXlvOHFUMWJTU3Naa19Walh5MWlKTUN4bExpU2pxaFBVWTdGY1Q5ZlBPaVJmRlF3cGEwVm8zUUZsblZSS2lFc2JIVXNNOFZNX2lZa25DVDhxa0tNMkV6R1NUOFljT3c?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "pitolisant",
-              "name": "Pitolisant",
-              "url": "/drugs/pitolisant/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "solriamfetol",
-              "name": "Solriamfetol",
-              "url": "/drugs/solriamfetol/"
             }
           ]
         }
@@ -2624,31 +2674,6 @@
               "slug": "vandetanib",
               "name": "Vandetanib",
               "url": "/drugs/vandetanib/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "c38b33c54cbb",
-      "title": "Norsk studie viser lovende resultater for pasienter med føflekkreft (melanom) - Oslo Universitetssykehus",
-      "published": "2026-12-21T07:00:32+00:00",
-      "sources": [
-        {
-          "name": "Oslo Universitetssykehus",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcUJENGZocWdNLWZ1NmNqN1NnYWJRY0JGN2ZSVUc1Y2IzdTB0YWFBTm04NEJhTzhidHNXYmQwMk1NOUpBdFkyaWc1MnhyUnMzQmkwX1pUcVZUNlZ3MDV3SHZSM1lrTFZHemRyZjV0Si1aRTFrdUE3eGpTTVNtbUJCWEZkNGFKOEtOREhQVThzcw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "melanoma",
-          "keyword": "føflekkreft",
-          "related_drugs": [
-            {
-              "slug": "carfilzomib",
-              "name": "Carfilzomib",
-              "url": "/drugs/carfilzomib/"
             }
           ]
         }

@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Dronedarone. 9 predikerte indikasjoner."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-25
 ---
 
 # Nyheter om Dronedarone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Dronedarone?">
-<strong>Dronedarone</strong> har for tiden <strong>37 nyhetssaker</strong> og 9 predikerte indikasjoner.
+<strong>Dronedarone</strong> har for tiden <strong>38 nyhetssaker</strong> og 9 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Dronedarone med de sis
 <p><a href="{{ '/drugs/dronedarone/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (37)
+## Relaterte nyheter (38)
+
+### [Sterkt kaldt vær og risiko for hjerneslag: Ikke gå glipp av den gylne timen for akuttbehandling.](https://news.google.com/rss/articles/CBMilgFBVV95cUxQRV9tLUNBeEJlQzRuRDBBLUFLT0o2c3U4NE5UdEZPVU5hWncycVV3NUoxTm9PNVIxMlk3cVMwTnVHb0N4bmdZTTBmLXZmWEFSbXV1SGJ3dFJRejV4cTliaGhWREIzNEszMkxuNkk0ZDRaenhjUldMTWxhU0cyWVctSjVRb1kzUUtWV1IwRTVsNkR5dUNaTGc?oc=5)
+
+2026-12-23 <span class="news-indication-tag">hjerneslag</span>
+
+<span class="news-basis">Sammenheng: “hjerneslag” → predikert indikasjon «hjerneslag (stroke disorder)» (L4)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxQRV9tLUNBeEJlQzRuRDBBLUFLT0o2c3U4NE5UdEZPVU5hWncycVV3NUoxTm9PNVIxMlk3cVMwTnVHb0N4bmdZTTBmLXZmWEFSbXV1SGJ3dFJRejV4cTliaGhWREIzNEszMkxuNkk0ZDRaenhjUldMTWxhU0cyWVctSjVRb1kzUUtWV1IwRTVsNkR5dUNaTGc?oc=5)
+
+---
 
 ### [3 små endringer du kan gjøre hver dag for å redusere risikoen for hjerteinfarkt og hjerneslag.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNR3BRTmdjU1lydlRGS0g1Vncydm5GM2NxbG5qblFUVXFnbmFkZno3R0V1V2wxTF9NUDczeGhmNi1lQndGUkFmTm5WaWRFNlFCdzJIMkotdmdFS2xqTE5KMVd2UXFDWVczU09sSTJ1OXhON2MzanR4TjJyaTJRZExSUW1DS1VydjdVNHdF?oc=5)
 

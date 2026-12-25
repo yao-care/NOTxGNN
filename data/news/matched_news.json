@@ -1,17 +1,56 @@
 {
-  "last_updated": "2026-12-24T21:58:27.528087+00:00",
-  "total_count": 265,
-  "matched_count": 243,
+  "last_updated": "2026-12-25T02:27:44.013808+00:00",
+  "total_count": 266,
+  "matched_count": 244,
   "news": [
     {
-      "id": "85a57c85cd1f",
-      "title": "Helse, Paracet | Lege advarer mot medisin «alle» bruker: – Veldig uheldig - Tønsbergs Blad",
-      "published": "2026-12-24T18:48:05+00:00",
+      "id": "5cef1f3ed00f",
+      "title": "Førsteamanuensis ved Bach Mai sykehus advarer mot 5 farlige sykdommer i den kalde årstiden.",
+      "published": "2026-12-24T23:24:16+00:00",
+      "summary": "Førsteamanuensis ved Bach Mai sykehus advarer mot 5 farlige sykdommer i den kalde årstiden.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcHpuWDA4bzdJMmprQnYyWGJrLTY4dlVlc2xFLUpTWkpBNWFvVmprRDJjLXZOQl9EWmZmS21mTVI0ZTlGZ21MTkxqOVlNWkRDVG5Ga3A3Rmlhb3g1X0JmeWI3Mk9sN2UxNEpoeV9XV1VMQW1oUThEV0p3LWg2ZXhiUVBXcjNNMTM1MVlUYnk5ckI1ZDVvb1VqSkliX1k?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "d393662c552f",
+      "title": "Helse, Forbruker | Lege advarer mot medisin «alle» bruker: – Veldig uheldig - Oppland Arbeiderblad",
+      "published": "2026-12-24T23:08:00+00:00",
       "summary": "",
       "sources": [
         {
-          "name": "Tønsbergs Blad",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOc1hwQTNQamQ0T05rSnhEZTAwU1dGa3d0bl90SF9ITVhaSzFacmFWNTQxRHpxd0J2bW1ZZUwwYjJHMVpvWFg3U190SFZDOHZvQjJnc1VSbkg1QVBmeFY3RXNGSDZGM1ZVem1kRWg0OVl2S2tOUldyWUd3SG5BN1Z6S1U1QU5zekdQX0lxaw?oc=5"
+          "name": "Oppland Arbeiderblad",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPT0wyeV9aUmw0aEozM2oxSS14S2dHN0VFS2pqREpGLVZTYlZMN2FoZHpZN3lYTmlRVW5hMHZLV2NpbnBObE1LYy13Z1FUUGdvTjhSRUROTzRxdURRY003TGU2N19wV0lIczdVSzdCOWxCYnNxUFZpTkRZVEVaNTd1N2hEUllveW5qNWFz?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "ce520e86b171",
+      "title": "Ikke gå glipp av den gylne timen i nevrologiske nødsituasjoner.",
+      "published": "2026-12-24T13:47:02+00:00",
+      "summary": "Ikke gå glipp av den gylne timen i nevrologiske nødsituasjoner.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbnAxVXVxbnRpY1o0dUZTVXlRXzJVTjd0Rkh1d0FHei1qYkJrNzNNc0txOVFmVTZUa2xLRk5fU0xEV1RvMmlOZWpiVmNNdy1XRDliczZ2OS1PaHoxUjN1RGZWSUlmN3hjTTZhM0J4MFpyb1F1UzhhNHZ3bFNITUt0Ng?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "ee240a9de70e",
+      "title": "Vær oppmerksom på nevrologiske hendelser i kaldt vær.",
+      "published": "2026-12-24T11:16:28+00:00",
+      "summary": "Vær oppmerksom på nevrologiske hendelser i kaldt vær.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNV2I1WDBaUGR0bVlJQUxHR2ZvajR1SGwzdFdEbnhHREZoV0FoTWRlSnRLUXhCbW5WM1N4NWlBdW9JRHVDQ1F1Y25XaFVITndOamc4T29HMXd3YXlXVUFiVkFHY0R0c0xvOUszRWxuWW9TZTEtSG9GMjFzbHlLLUJDY05WcHF5Wk9JMVE?oc=5"
         }
       ],
       "matched_keywords": []
@@ -30,19 +69,6 @@
       "matched_keywords": []
     },
     {
-      "id": "a58e0946bb66",
-      "title": "Vær oppmerksom på autoimmune sykdommer og kroniske allergier under intenst kaldt vær.",
-      "published": "2026-12-24T01:31:47+00:00",
-      "summary": "Vær oppmerksom på autoimmune sykdommer og kroniske allergier under intenst kaldt vær.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbENraGVzSVVoaDhCa0ZWYUxCS0sxUHJobVhmb083blNCVmEwdUpiTFhhX3dVNDRjdE1JQ2xCTUxyU3JDVUQ0czduLUViMW41LTNTNG5pWTM3QTF3SVJyOG1oQjZneUppNlduSmJSY1RMczBieVFQLW5SU3V4SlJwM0dNTVBVaHdp?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "e0397e298de4",
       "title": "Så mye bedre gikk det med menn som fikk statiner",
       "published": "2026-12-23T23:06:47+00:00",
@@ -56,55 +82,49 @@
       "matched_keywords": []
     },
     {
-      "id": "9163b80caa67",
-      "title": "Ukontrollert diabetes: 5 organer som kan bli skadet",
-      "published": "2026-12-23T11:32:09+00:00",
-      "summary": "Ukontrollert diabetes: 5 organer som kan bli skadet&nbsp;&nbsp;Vietnam.vn",
+      "id": "b7bd225d7bff",
+      "title": "Sterkt kaldt vær og risiko for hjerneslag: Ikke gå glipp av den gylne timen for akuttbehandling.",
+      "published": "2026-12-23T08:00:00+00:00",
+      "summary": "Sterkt kaldt vær og risiko for hjerneslag: Ikke gå glipp av den gylne timen for akuttbehandling.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQakVxSTNGT1hOeDlqX0RhTnNiazNZaGVhQW9PS3hlNmUtemdnSGlLSlZjTFE5MkdMQ3NtRV9iazBoakJldGVpNFdSYTBZNmVVNE1fQW1aeGFVOHNjajNNRnBuOGprb1ZNV1NWb19OMWtMNkw5VUw3NXgwZ3JNeDlzTVktVXlMSmZZZVlR?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRV9tLUNBeEJlQzRuRDBBLUFLT0o2c3U4NE5UdEZPVU5hWncycVV3NUoxTm9PNVIxMlk3cVMwTnVHb0N4bmdZTTBmLXZmWEFSbXV1SGJ3dFJRejV4cTliaGhWREIzNEszMkxuNkk0ZDRaenhjUldMTWxhU0cyWVctSjVRb1kzUUtWV1IwRTVsNkR5dUNaTGc?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetes"
+          "name": "stroke",
+          "keyword": "hjerneslag"
         }
       ]
     },
     {
-      "id": "ee9db7e6e783",
-      "title": "Korte videoer holder elevene sittende stille i timevis, så hvorfor klarer de ikke å konsentrere seg i timen?",
-      "published": "2026-12-23T00:46:13+00:00",
-      "summary": "Korte videoer holder elevene sittende stille i timevis, så hvorfor klarer de ikke å konsentrere seg i timen?&nbsp;&nbsp;Vietnam.vn",
+      "id": "fbc617d86d5b",
+      "title": "Ny kreftstudie vekker oppsikt – Forbergskog er blant de største eierne",
+      "published": "2026-12-23T06:28:53+00:00",
+      "summary": "Ny kreftstudie vekker oppsikt – Forbergskog er blant de største eierne&nbsp;&nbsp;banett.no",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNU0E5WG81SnF3ZXZFWHlicl9zdTJfa3FvSkxEN3hGMlJvdVMyRXc4NXpXbW9fVzdqSlVhMVhueDl3SEdvakQ4cEJwSFR5WHZYTVZJVmdQZHFEVGs2cGZ2V1ZzR0dubGJZRmVlOWxyMDlpOEZmT2dEaHVpNWRodHJhTmdSc1F3VkR0cWZTZWxHQjBxc0dFdjdNQU1GRWtzdkZpcFJldw?oc=5"
+          "name": "banett.no",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUERvWHg2NmxFR2I1bXVPajJBNjZoWWRjeUdxYmthbzBRTlNBVWd2SWZYVEhTU2wzOFgySmZwZHlEODZOSm1XRXVRVUdxY2M2UFBHSmwtV05yYVB2TUxBaWgzZmJicEhnVURvVUxFVmo5aUQyN0wxa0lPWnNMYzdLN3haWTg5anVfMzVIQjQyRmVHY21aTERqUHgwdUNzeEo2T1FpSFB4VVMtRzhZeFdHM1NLYmZGblN5?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "ebf4e2e3dba3",
-      "title": "Det er heller ikke risikofritt å slutte med ADHD-medisiner",
-      "published": "2026-12-22T22:49:31+00:00",
-      "summary": "Det er heller ikke risikofritt å slutte med ADHD-medisiner&nbsp;&nbsp;Aftenposten",
+      "id": "7799b1e931e9",
+      "title": "Nye funn om matallergi hos barn",
+      "published": "2026-12-22T23:01:36+00:00",
+      "summary": "Nye funn om matallergi hos barn&nbsp;&nbsp;Forskning.no",
       "sources": [
         {
-          "name": "Aftenposten",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWFBmYTNEV2ZBY3FRdzhYd0hiUi0yQlFfU1Nqcl9WZVhEaGh3ZU5BSkFBQ25PSzVOc0gyaG9FV1lhZGZuR3VlbjlGU1Y4Nk40bnNtdlFrLWV5LVRtSm10Ynp5MjVCcDJqak9rbXhqS21MYVRoeEdiMncwMWwxa1FWd0lZYXY1WTRTc25VQkZPdU4ydXlidVRTV3Q4QTZjWE1nMTlMMHU5YmdZdWM4MFRFcDJvdmY3NldVakNmVkJBNXdldy13c2c?oc=5"
+          "name": "Forskning.no",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQejA0QlpJSkxQdENoclVoRFhfR0xNeWsyMWlmN0xEamt5cThLRmE4OGpMTmQza2pNekV4OFNpVWY0RmpnUUUxdGpzQzhTUTdkUmEwTERMaXZPNjQ4QXJvdC1wNnlUVGt1ekZnREtKNXJZVGw3Z0VIckhPekVRYmkwTDhiSFJhVHdYbmhFNVRpaWFmQ0lB?oc=5"
         }
       ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD"
-        }
-      ]
+      "matched_keywords": []
     },
     {
       "id": "d7f7e85e0b6a",
@@ -146,32 +166,6 @@
       "matched_keywords": []
     },
     {
-      "id": "d47b47b35cf6",
-      "title": "Sannheten om påstanden om at IVF-babyer er mer utsatt for autisme: Ikke bare se på hvordan babyen ble unnfanget.",
-      "published": "2026-12-22T06:33:50+00:00",
-      "summary": "Sannheten om påstanden om at IVF-babyer er mer utsatt for autisme: Ikke bare se på hvordan babyen ble unnfanget.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYmEtRkxnWUZ6WmljQTlZaGtreHhRNXg5R19vNzk4SnNMcHBmVzA5eElRbU1KLUhDUHVjb0U1RG84QXBLQkkxeHdJWFh4VU8zREwxRVV2eTZQTGQ4VlB4dUVBU1pqa3hHdFhmR1l2d0tKNkg5VUUxVzhERXg5VDhaYmJVa0l0a0swRzBCVjhwb1dacjg0NGNrUW81ekdyYURoaHBXb3FZRWs?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "b10a5e54fbc6",
-      "title": "Fra dr. Google til dr. TikTok - Dagens Medisin",
-      "published": "2026-12-22T06:07:00+00:00",
-      "summary": "Fra dr. Google til dr. TikTok&nbsp;&nbsp;Dagens Medisin",
-      "sources": [
-        {
-          "name": "Dagens Medisin",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVFdUZ3hxY1ZLRU92VFBPbTBxeHRfaTIySjh5WnV4bm5RX3Bla1M1akxEeDhCRVdBVlduRnhRYy0wU1BaSldjelZzYjF2MnQtVzFHWXp2VFFJTkljNlVJTmlZZHVnVDFtM0NZTUYzNHRXdmV2WDdNWW5MS3hjT0cyYnpERy1NQXljUnBwVHI5aS1mU1RzdEsyelRkZ2V1OWE5ek9SNVNqZjRFdGVD?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "0b91ef16a6a6",
       "title": "Jeg har et etisk ansvar, men liten innflytelse over hvilke legemidler jeg gir",
       "published": "2026-12-22T02:04:00+00:00",
@@ -198,47 +192,47 @@
       "matched_keywords": []
     },
     {
-      "id": "2df3b27270b4",
-      "title": "Hysteri eller biologi? - Stavanger Aftenblad",
-      "published": "2026-12-21T11:23:03+00:00",
-      "summary": "Hysteri eller biologi?&nbsp;&nbsp;Stavanger Aftenblad",
+      "id": "dc52dc3b9b7d",
+      "title": "Beskytte samfunnet mot HPV-relaterte sykdommer: Når selvtilfredshet kan være en stor hindring.",
+      "published": "2026-12-21T13:14:57+00:00",
+      "summary": "Beskytte samfunnet mot HPV-relaterte sykdommer: Når selvtilfredshet kan være en stor hindring.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Stavanger Aftenblad",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1aWGRidGJoMnNWMzdvWEdBMUxPNkhQak1lblB5em9WUlZTY3VOSzItbHdmTEN3cV9oRXhYRjBKMklCaFBCcU1xMDROdzhqWlZGS3B5YTdpOElGTmlIVDNaanBMY3dOQWFMUGFPaDIwZ002YzlFRFQxbjBVZkhudw?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTlQ4Nk5OVEI5N3JYU1lNTndxTDVMbWNUOTluRkJQakZGZTZ3X0V4bTdvbmwwQURwRE80dXVtc19ydlhOZTRBTHdqTzdUZVU1YkV2QjRPV0RZUHdsemlMLVRkVFV4SlJqWDBpTU5Lay1kcXhOLXdWd3JhN1VsUzNGbVg3Qm5tSUNJbEdhdGJWVUp1bWxNSjdIQ3Zxelg2SXc3c3ln?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "f9aa81c77dac",
-      "title": "Dagens quiz: Mandag 21. desember 2026",
-      "published": "2026-12-21T04:00:00+00:00",
-      "summary": "Dagens quiz: Mandag 21. desember 2026&nbsp;&nbsp;Aftenposten",
+      "id": "a4421333a586",
+      "title": "Merkbare fremskritt innen kreftbehandling innen 2026",
+      "published": "2026-12-21T10:34:23+00:00",
+      "summary": "Merkbare fremskritt innen kreftbehandling innen 2026&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Aftenposten",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa0tnTmtvMC1wdEVZcHdXRVZsZHFEUUlFWFdPaU9LOUtXazNrdFJYSE5YTTBQSGJwUlJsT2l5aGgyc25jWFNVMFdMT2ZIRDF0eTBteXhEdE9oWk1FekdXYlBTcjg4bEZkTEZqYTc1cjV3NDU0bUpxem5IQWRudGVpWVphbmh1cXdtVnNtNkdGT0pHLWRp?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcXFoN3dxdVphVTVqc2JBTXdBejh0c1JMbzJRN3I1VEZmdW5vMUdLQnZYaldHNkoxZFpuQk8yYlc1c01zRHdxQjVPVGhFSW83WWpZWG03ODhfZzFpSWdNMk95b0cyRVM4cmR3d3BwdEhjUlhaUWxYNmtiUTZ5OEVkX0FXa1o5NFVLdnc?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "751b012ffb8b",
-      "title": "Anna har to barn med autisme og ADHD: – Jeg sliter med en følelse av urettferdighet over at jeg må ofre så mye",
-      "published": "2026-12-20T21:30:00+00:00",
-      "summary": "Anna har to barn med autisme og ADHD: – Jeg sliter med en følelse av urettferdighet over at jeg må ofre så mye&nbsp;&nbsp;kk.no",
+      "id": "c38b33c54cbb",
+      "title": "Norsk studie viser lovende resultater for pasienter med føflekkreft (melanom) - Oslo Universitetssykehus",
+      "published": "2026-12-21T07:00:32+00:00",
+      "summary": "Norsk studie viser lovende resultater for pasienter med føflekkreft (melanom)&nbsp;&nbsp;Oslo Universitetssykehus",
       "sources": [
         {
-          "name": "kk.no",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSkpoaHh4VE83RUY5bUtIOVQxTy1HWWtUdlY5eTRlWmpXdVBNdEdvLUdhM1FWUjhsT3hXdWFndVRLVjRab0U3Q3poaThFeGlNTkZCNC1LbFBQdjdlZEFlZjNpbEF0UmpONU9heGx4QjMyWmVvaUE5aFFNQk5BeVVvZ180bEZSZWd2RF9HZHY4cE4wNDVvMERMQThMTFEzOGpxN2FfNi02alZyRDRscUNmdjF6VHUxWndENVNSR3BySWRERmxsOENsWDE0cmRIWm5VRUhlLVVyaw?oc=5"
+          "name": "Oslo Universitetssykehus",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcUJENGZocWdNLWZ1NmNqN1NnYWJRY0JGN2ZSVUc1Y2IzdTB0YWFBTm04NEJhTzhidHNXYmQwMk1NOUpBdFkyaWc1MnhyUnMzQmkwX1pUcVZUNlZ3MDV3SHZSM1lrTFZHemRyZjV0Si1aRTFrdUE3eGpTTVNtbUJCWEZkNGFKOEtOREhQVThzcw?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD"
+          "name": "melanoma",
+          "keyword": "føflekkreft"
         }
       ]
     },
@@ -256,49 +250,30 @@
       "matched_keywords": []
     },
     {
-      "id": "9971e9bfdead",
-      "title": "(+) Folk med lite D-vitamin sover dårligere",
-      "published": "2026-12-20T05:00:00+00:00",
-      "summary": "(+) Folk med lite D-vitamin sover dårligere&nbsp;&nbsp;Psykologisk.no",
+      "id": "d867543002f0",
+      "title": "Overlegen kommer med to viktige råd i julehøytiden - RA Stavanger",
+      "published": "2026-12-18T21:29:04+00:00",
+      "summary": "Overlegen kommer med to viktige råd i julehøytiden&nbsp;&nbsp;RA Stavanger",
       "sources": [
         {
-          "name": "Psykologisk.no",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV3BjMkdfT2VMeWhHS2RXSlFrdnBLRG54WW1yaUxONjg0b1lVbW41ZXBJczNsQWpuTTZWV1EyQ0VfZDZ1MzNVdGVMekZEcnZIeWkzTGFjVzZqclZBd21ZbndTRlc3Q21Nc1J1TkoxSUUzQk13ejUzN1V5RlZER2pIRTk4aWlvcWJ6?oc=5"
+          "name": "RA Stavanger",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPODdOYmtPdUs1YTVJNlpKZElxRHFUalUzZmZxaHVqbEQyVjRGVXhHVWF2OGlIX19EMVpPRVZrYVEybV9rbjhycGtGa25ZYWU3d0dpX2VReFRHLURmUHc0SGxFbGFEZ2FPYWJZQko1R3N3SzE0UUZtTUowd1VJaEp4LUV4QjR0THpGcUtia3E0RDE0RUxHSHVsVVltcnJJTXJMUXZJRHVxZnAyY243czl0M0VRZTd1eVotajBUM3ptRElobzVNZTZUNTlnSFhWeDJKSTJvT25UUWdCaDRoeXlJTFR5WW1Qdw?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "cd4d7e8e6712",
-      "title": "Hjelper pillene? Medikamentell behandling av samtidige lidelser ved personlighetsforstyrrelser - Oslo Universitetssykehus",
-      "published": "2026-12-18T16:20:11+00:00",
-      "summary": "Hjelper pillene? Medikamentell behandling av samtidige lidelser ved personlighetsforstyrrelser&nbsp;&nbsp;Oslo Universitetssykehus",
+      "id": "0460359daf3a",
+      "title": "Caroline (45) endte opp i campingvogn i sprengkulda: – Kjentes ut som en ferie i starten - Avisa Gaula",
+      "published": "2026-12-18T13:01:03+00:00",
+      "summary": "Caroline (45) endte opp i campingvogn i sprengkulda: – Kjentes ut som en ferie i starten&nbsp;&nbsp;Avisa Gaula",
       "sources": [
         {
-          "name": "Oslo Universitetssykehus",
-          "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPdlZfQjROX1liWnFlbHo5MnEwR3k0VkM2STcwUm44cW5xNzRZN3Bqdl9NX1A0dUh5YS0yQlBpRWM2dUkzMXVBUGlqdVZuZjV5YXhuc1htdnd3SGtGR0M3TGVFalh6Sk9KeERqaTJpTGgycU1QalZIdnl0Z0xPdXYtMk1GYm10NURNV1phZ1hTcEFlR2ZFLUt1bThLS1FyY3hXaTNiaVNUTE14VENKV2FBMmZpNFpsd3Vvc2RnTWNaYTZwZUtGeVRIMkp0M3dwWVR3TFNUY3hHUXpDc1U0d1FpN1J3VFRhSF9ZRGhZWUptWmhCcS1Cbzl3TndCUGctZGJuRGc3RC1wR05TTUZxdjhj?oc=5"
+          "name": "Avisa Gaula",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQd1l6MUk4SkxzSU1MY0w1WmFhQUN0UHZ3S01uOFR1NFV2NGpSSUtWZzl2WV94NjlyQ3AtVTRydDgwem5VcjlwMzY2LUIxcEFLcmV0NkQ4c1JRSHJxUEZ4TGhTUnVJbWpvUHhjUFBidDAtd0JTdURjR3lnTnM2dk9hZzBXNE5XclZHWXYya211WFRPQQ?oc=5"
         }
       ],
       "matched_keywords": []
-    },
-    {
-      "id": "7d82c1205a72",
-      "title": "Ikke undervurder kløe etter å ha tatt medisiner; risikoen for anafylaktisk sjokk er livstruende.",
-      "published": "2026-12-18T11:42:37+00:00",
-      "summary": "Ikke undervurder kløe etter å ha tatt medisiner; risikoen for anafylaktisk sjokk er livstruende.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOb0x1QlFkQV9GMUR3dW5rUGVQak45Qnl0SDNnZnNhbWYxanBLc2U3YW1zQUdhTlhKTDh0LWx2cTJiVjVaZGVLcUdSNDgzMXJEZEhlR2xSWGNsUkYwU0VDY2xzQ0MzeTJMSkphM1JYMnYyMTZjYTktU0tGYzhoMGNLLVZpRVA3UWtkLTZyckN6cWN3OTZSUWVFSFVIeGhqdWNK?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "anaphylaxis",
-          "keyword": "anafylaktisk sjokk"
-        }
-      ]
     },
     {
       "id": "3561de7d0516",
@@ -309,19 +284,6 @@
         {
           "name": "Indre Akershus Blad",
           "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZU8tMDlUN0x5SUhhRGtaWnlPVUNMdmotNjdxX2FtSlczQ29XaDEwS2ptY0RtdmwtV0lsWkJueFctTkt5ejh4YjRlQi03c3RtTUJPd1YtbjNGRmp5TFphMVdxWVBGamlwQkZ4djkwSFhBZGFmT3ZOQ1VFc0JtbjRrYUU5ZDU0bC1ZQldlMFNlUFpWaHlDWW1YQzFobVdzYTQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "8e51e09761a0",
-      "title": "Tobakksrøyk påvirker øynene.",
-      "published": "2026-12-18T00:37:24+00:00",
-      "summary": "Tobakksrøyk påvirker øynene.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBrel9lM0pwTUhSTjRtc0Rwa2dsT0tRSHdua1FOZHRrczRIODJJWUlOcU91clNxQng5czdhUnFhMFVyTU5SdWV1Zm8zcnZ4VnVDakZFWWwtQkQ0MkpLTDZMMW1ESTdvUmxPWlE?oc=5"
         }
       ],
       "matched_keywords": []
@@ -383,6 +345,82 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "9163b80caa67",
+      "title": "Ukontrollert diabetes: 5 organer som kan bli skadet",
+      "published": "2026-12-23T11:32:09+00:00",
+      "summary": "Ukontrollert diabetes: 5 organer som kan bli skadet&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQakVxSTNGT1hOeDlqX0RhTnNiazNZaGVhQW9PS3hlNmUtemdnSGlLSlZjTFE5MkdMQ3NtRV9iazBoakJldGVpNFdSYTBZNmVVNE1fQW1aeGFVOHNjajNNRnBuOGprb1ZNV1NWb19OMWtMNkw5VUw3NXgwZ3JNeDlzTVktVXlMSmZZZVlR?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "diabetes mellitus",
+          "keyword": "diabetes"
+        }
+      ]
+    },
+    {
+      "id": "ebf4e2e3dba3",
+      "title": "Det er heller ikke risikofritt å slutte med ADHD-medisiner",
+      "published": "2026-12-22T22:49:31+00:00",
+      "summary": "Det er heller ikke risikofritt å slutte med ADHD-medisiner&nbsp;&nbsp;Aftenposten",
+      "sources": [
+        {
+          "name": "Aftenposten",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWFBmYTNEV2ZBY3FRdzhYd0hiUi0yQlFfU1Nqcl9WZVhEaGh3ZU5BSkFBQ25PSzVOc0gyaG9FV1lhZGZuR3VlbjlGU1Y4Nk40bnNtdlFrLWV5LVRtSm10Ynp5MjVCcDJqak9rbXhqS21MYVRoeEdiMncwMWwxa1FWd0lZYXY1WTRTc25VQkZPdU4ydXlidVRTV3Q4QTZjWE1nMTlMMHU5YmdZdWM4MFRFcDJvdmY3NldVakNmVkJBNXdldy13c2c?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD"
+        }
+      ]
+    },
+    {
+      "id": "751b012ffb8b",
+      "title": "Anna har to barn med autisme og ADHD: – Jeg sliter med en følelse av urettferdighet over at jeg må ofre så mye",
+      "published": "2026-12-20T21:30:00+00:00",
+      "summary": "Anna har to barn med autisme og ADHD: – Jeg sliter med en følelse av urettferdighet over at jeg må ofre så mye&nbsp;&nbsp;kk.no",
+      "sources": [
+        {
+          "name": "kk.no",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSkpoaHh4VE83RUY5bUtIOVQxTy1HWWtUdlY5eTRlWmpXdVBNdEdvLUdhM1FWUjhsT3hXdWFndVRLVjRab0U3Q3poaThFeGlNTkZCNC1LbFBQdjdlZEFlZjNpbEF0UmpONU9heGx4QjMyWmVvaUE5aFFNQk5BeVVvZ180bEZSZWd2RF9HZHY4cE4wNDVvMERMQThMTFEzOGpxN2FfNi02alZyRDRscUNmdjF6VHUxWndENVNSR3BySWRERmxsOENsWDE0cmRIWm5VRUhlLVVyaw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD"
+        }
+      ]
+    },
+    {
+      "id": "7d82c1205a72",
+      "title": "Ikke undervurder kløe etter å ha tatt medisiner; risikoen for anafylaktisk sjokk er livstruende.",
+      "published": "2026-12-18T11:42:37+00:00",
+      "summary": "Ikke undervurder kløe etter å ha tatt medisiner; risikoen for anafylaktisk sjokk er livstruende.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOb0x1QlFkQV9GMUR3dW5rUGVQak45Qnl0SDNnZnNhbWYxanBLc2U3YW1zQUdhTlhKTDh0LWx2cTJiVjVaZGVLcUdSNDgzMXJEZEhlR2xSWGNsUkYwU0VDY2xzQ0MzeTJMSkphM1JYMnYyMTZjYTktU0tGYzhoMGNLLVZpRVA3UWtkLTZyckN6cWN3OTZSUWVFSFVIeGhqdWNK?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "anaphylaxis",
+          "keyword": "anafylaktisk sjokk"
+        }
+      ]
     },
     {
       "id": "02b9fb755cd0",
@@ -1208,25 +1246,6 @@
           "type": "indication",
           "name": "cancer",
           "keyword": "kreft"
-        }
-      ]
-    },
-    {
-      "id": "c38b33c54cbb",
-      "title": "Norsk studie viser lovende resultater for pasienter med føflekkreft (melanom) - Oslo Universitetssykehus",
-      "published": "2026-12-21T07:00:32+00:00",
-      "summary": "Norsk studie viser lovende resultater for pasienter med føflekkreft (melanom)&nbsp;&nbsp;Oslo Universitetssykehus",
-      "sources": [
-        {
-          "name": "Oslo Universitetssykehus",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcUJENGZocWdNLWZ1NmNqN1NnYWJRY0JGN2ZSVUc1Y2IzdTB0YWFBTm04NEJhTzhidHNXYmQwMk1NOUpBdFkyaWc1MnhyUnMzQmkwX1pUcVZUNlZ3MDV3SHZSM1lrTFZHemRyZjV0Si1aRTFrdUE3eGpTTVNtbUJCWEZkNGFKOEtOREhQVThzcw?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "melanoma",
-          "keyword": "føflekkreft"
         }
       ]
     },
