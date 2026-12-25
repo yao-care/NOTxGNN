@@ -1,16 +1,16 @@
 {
-  "fetched_at": "2026-12-25T10:16:40.743228+00:00",
+  "fetched_at": "2026-12-25T17:39:19.330689+00:00",
   "source": "Google News Health RSS",
   "count": 100,
   "articles": [
     {
-      "id": "c2a0174f2b3e",
-      "title": "Lege advarer mot medisin «alle» bruker: – Veldig uheldig - Sandefjords Blad",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaFJqdjlGaU1scTZDWFhZQy1YTG5OY1dXS3JvX3lBMzRjd0FUcFNaTC0ybDNtclhyS01PTFNqbE1PdHNjUXY1S05peGQ3NzRkZGdZbG1YVFhaUVl2ck5QWHVmS2gwMnpkd2xVaE1RU3hTMnBsZUpSNVdFMEthVEotWHhBRERYeDhYUHRV?oc=5",
-      "published": "2026-12-25T07:20:39+00:00",
+      "id": "bd3454c8001a",
+      "title": "Helse, Smertestillende | Lege advarer mot medisin «alle» bruker: – Veldig uheldig - Haugesunds Avis",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQclFmaENMRFpqWVRCN1lCYnNzMl9pRkNnMkEwbnowWGtUTVhmc0NpYkdTNE16WXZERlNmNlF3MHNObGhkdm90V3hxX3lOSmJtOXdsUGFCOUdfV2FQeFFDZVU4T1hhNkVuZHBNQUtVRmRMdmRHNUdvcE5SMzVKd0MwMVM4TVp1Z0wweUZ1bGROZUM?oc=5",
+      "published": "2026-12-25T07:58:13+00:00",
       "source": {
-        "name": "Sandefjords Blad",
-        "url": "https://www.sb.no"
+        "name": "Haugesunds Avis",
+        "url": "https://www.h-avis.no"
       }
     },
     {
@@ -34,16 +34,6 @@
       }
     },
     {
-      "id": "0b91ef16a6a6",
-      "title": "Jeg har et etisk ansvar, men liten innflytelse over hvilke legemidler jeg gir - Sykepleien",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbTNsMFpKekhLWlpIdzFMNWs1ZXhBRW9CWDBXcExZQll3akl0SzlYSjdRdTZqSTJyX0R4NllfVnczMVQ0R1VlSU54Zm9DQUZlWlhQZ240amtRUDFpek1VdzlZbHFKOGYwVkxYZDc3TzlVbmFaWmctQ2VORmFpS1VySHBJLWxCeEdWWktmZWpsUTlWVG9HMWNrbmVSWDJFdXN5NFNmblZnbWN5bXVOVmhzLThmRjdUUQ?oc=5",
-      "published": "2026-12-22T02:04:00+00:00",
-      "source": {
-        "name": "Sykepleien",
-        "url": "https://sykepleien.no"
-      }
-    },
-    {
       "id": "c39dd6ee39f8",
       "title": "Digital portal for meir rettferdig tilgang til legemiddel - Helse Bergen",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSVJnZkNVNlpEYmhaXzdUcTFiSi1LcGktbnJWcU9CSVFac3UyOXRmeXdsMHlMVUhTMU42Wlg5Qy11NDRiWmU5aldDaDJ1RF9xdGMzenhNSF9QaGo1MjJRU3RMR0FNRHBXOEtDdm9RaTdYNzItTW92amZMUVpuZUY4bEpLMTMyY1lsYUZxTmt1VHpiQ1JrSjg2R1ljTmZnNkVqYzF4ZGN2N3VXWkRReGV6M21lNW15Q3RmRDI1S0RlOTcxRG1XU3VIYw?oc=5",
@@ -64,16 +54,6 @@
       }
     },
     {
-      "id": "702fea2f0b59",
-      "title": "Derfor er apotekene i Harstad tomme: – Norge er et lite marked - iHarstad",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9IYzNKQ2l1Y3VtT0dScERVZTZaal9fSTRrS0NPcVJIclBxa0daYVBKTUhldGFLNktaWGpjZFFlV3VfMmlvQko1b3Q3WmlNajNiMmhUOEd1Q1VZTXR4UFU2VjI5LXgtdThSTWZlQk1yQQ?oc=5",
-      "published": "2026-12-20T11:59:28+00:00",
-      "source": {
-        "name": "iHarstad",
-        "url": "https://www.iharstad.no"
-      }
-    },
-    {
       "id": "4f989bd3393b",
       "title": "Nedgang i bruk av vanedannande legemiddel hos eldre - Helsedirektoratet",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUTVvZ21Kd3VQOUhyWFhjX1BMcU1fSUtQcGdocGk5X3B6bFNsLU81SzBtRkZMaDVhT0U4aXhIai1sOUpMU2tKQTJCSDB5UUdJbjVaa2hRMXg0RGxXUTdrWGVPcDJveVdiOVlRT3duV2t0NkdZejB0TlBYTjlLT1VZaERqQXBac09tRU5PMnZVVUpRTXdxdWJR?oc=5",
@@ -81,6 +61,16 @@
       "source": {
         "name": "Helsedirektoratet",
         "url": "https://www.helsedirektoratet.no"
+      }
+    },
+    {
+      "id": "702fea2f0b59",
+      "title": "Derfor er apotekene i Harstad tomme: – Norge er et lite marked - iHarstad",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9IYzNKQ2l1Y3VtT0dScERVZTZaal9fSTRrS0NPcVJIclBxa0daYVBKTUhldGFLNktaWGpjZFFlV3VfMmlvQko1b3Q3WmlNajNiMmhUOEd1Q1VZTXR4UFU2VjI5LXgtdThSTWZlQk1yQQ?oc=5",
+      "published": "2026-12-20T11:59:28+00:00",
+      "source": {
+        "name": "iHarstad",
+        "url": "https://www.iharstad.no"
       }
     },
     {
@@ -124,16 +114,6 @@
       }
     },
     {
-      "id": "56254bb17b94",
-      "title": "Helse Midt-Norge har fått bedre styring på legemiddelarbeidet - Dagens Medisin",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUllDaXFGczFQMGg4bmYyeFBsc1FlclJleUtxVFNPajVhUUFtdDN1YnA1Vk9PZ1hUaUdHcjVySnNPaGRma3lkRTlmc1daQlRMelJ5YnlndTd5c3pUQ01vT28tcm1uOUpWMHo1ODdPUFNraUNfZ0Y5VC1vbDRBcU51anBBdk9uczJHbC1RVXJONXlzYUsxMGpqT0ZQQTQxcFBhOHpORU9RNGtTeUZBLVpnbWNyMnhZb1FYbGFXSVZsQzZUQ2F1aDhQcnZCMkpCSkJGdnFFc2FRT0s0dw?oc=5",
-      "published": "2026-12-16T07:37:10+00:00",
-      "source": {
-        "name": "Dagens Medisin",
-        "url": "https://www.dagensmedisin.no"
-      }
-    },
-    {
       "id": "f45aa4a1403c",
       "title": "Nye krav til legemiddeladministrasjon - KS",
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNN1RpcFVVc0s2bHk5RVJYbmR0blpWcWc2QTNHQVVDMXFRUHk3TVlUdnlTYWFwcW12b3VZaE8yanhlYUhma2Jhc1RaaHBSbGZKT2I4WmRxUDZSRkd3eGkyT1RlZFVYVjhkZWJzaDl0N2Q5djFJVjNaSE41b3MyYzc0dWZwLTBsTUk3SlB6d29IQzNubi0wNUk5U1F1Nm1fRVBvUEhLSTV2dkotUDNiY0t5MnlHYWM1QS1JenItV3JPQUg0czJld05hV0ZWVVpMVFlzZzBB?oc=5",
@@ -151,6 +131,26 @@
       "source": {
         "name": "SINTEF",
         "url": "https://www.sintef.no"
+      }
+    },
+    {
+      "id": "507d9b17ff55",
+      "title": "Ny praksis for legemiddelhåndtering gir resultater - Bergen kommune",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORWlIRlRMN21TREdXQUJEV2podDdJUElEblpOSGY2QUE4ajhpWUFnX1RuWWRra3dSMEdfWk1acUdRcE1ERzVPaEJXM2UxbEJsQkpCOGlNZGhoWmdfelZKWHNnblktYWs0S1FselRWbVk4LWw5QkFyQU5xeUNxLTdmaDdXdFhjRVFWdklUYkNvVFhrcXBMV2RPSkdnQmdUTDV2RE5jTUtUTU5iLVdIbDBtUlZVZ1ZJM3Zy?oc=5",
+      "published": "2026-09-16T07:00:00+00:00",
+      "source": {
+        "name": "Bergen kommune",
+        "url": "https://www.bergen.kommune.no"
+      }
+    },
+    {
+      "id": "3561de7d0516",
+      "title": "Medisinmangel, Helse | Nesten tomme for viktig medisin: – Forstår godt at det urovekkende - Indre Akershus Blad",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZU8tMDlUN0x5SUhhRGtaWnlPVUNMdmotNjdxX2FtSlczQ29XaDEwS2ptY0RtdmwtV0lsWkJueFctTkt5ejh4YjRlQi03c3RtTUJPd1YtbjNGRmp5TFphMVdxWVBGamlwQkZ4djkwSFhBZGFmT3ZOQ1VFc0JtbjRrYUU5ZDU0bC1ZQldlMFNlUFpWaHlDWW1YQzFobVdzYTQ?oc=5",
+      "published": "2026-12-18T10:10:23+00:00",
+      "source": {
+        "name": "Indre Akershus Blad",
+        "url": "https://www.indre.no"
       }
     },
     {
@@ -181,26 +181,6 @@
       "source": {
         "name": "Rådet for psykisk helse",
         "url": "https://psykiskhelse.no"
-      }
-    },
-    {
-      "id": "507d9b17ff55",
-      "title": "Ny praksis for legemiddelhåndtering gir resultater - Bergen kommune",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORWlIRlRMN21TREdXQUJEV2podDdJUElEblpOSGY2QUE4ajhpWUFnX1RuWWRra3dSMEdfWk1acUdRcE1ERzVPaEJXM2UxbEJsQkpCOGlNZGhoWmdfelZKWHNnblktYWs0S1FselRWbVk4LWw5QkFyQU5xeUNxLTdmaDdXdFhjRVFWdklUYkNvVFhrcXBMV2RPSkdnQmdUTDV2RE5jTUtUTU5iLVdIbDBtUlZVZ1ZJM3Zy?oc=5",
-      "published": "2026-09-16T07:00:00+00:00",
-      "source": {
-        "name": "Bergen kommune",
-        "url": "https://www.bergen.kommune.no"
-      }
-    },
-    {
-      "id": "3561de7d0516",
-      "title": "Medisinmangel, Helse | Nesten tomme for viktig medisin: – Forstår godt at det urovekkende - Indre Akershus Blad",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZU8tMDlUN0x5SUhhRGtaWnlPVUNMdmotNjdxX2FtSlczQ29XaDEwS2ptY0RtdmwtV0lsWkJueFctTkt5ejh4YjRlQi03c3RtTUJPd1YtbjNGRmp5TFphMVdxWVBGamlwQkZ4djkwSFhBZGFmT3ZOQ1VFc0JtbjRrYUU5ZDU0bC1ZQldlMFNlUFpWaHlDWW1YQzFobVdzYTQ?oc=5",
-      "published": "2026-12-18T10:10:23+00:00",
-      "source": {
-        "name": "Indre Akershus Blad",
-        "url": "https://www.indre.no"
       }
     },
     {
@@ -254,12 +234,12 @@
       }
     },
     {
-      "id": "8d5cb52d916f",
-      "title": "Skriftlig spørsmål fra Anne Grethe Hauan (FrP) til helse- og omsorgsministeren - Stortinget.no",
+      "id": "9d63483d4fb7",
+      "title": "Skriftlig spørsmål fra Anne Grethe Hauan (FrP) til helse- og omsorgsministeren - Stortinget",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQN1ZQaFpQZHJPMFUtU09IZjhWYTMzdUwxeURnM28xVDV3cllRa2NLbE1TQzRLemhORFFwN1NTMXJfQmhuX2xMa2kzb1REUDNUQVBmc1hSTGh0MEV1RUlFMkZ1TjdPRzFwXzRuam9Yc3IxM3pDOEtpcVF2OUdDa2cyUUFKN1V0d2xoUzhNNnJ6QS1EVXc1ejNSV0QwcGtKMEJnTW5ObGNSV1BoOVl1U3NOT1EyNEpmUE1zcnB4UA?oc=5",
       "published": "2026-09-27T19:11:13+00:00",
       "source": {
-        "name": "Stortinget.no",
+        "name": "Stortinget",
         "url": "https://www.stortinget.no"
       }
     },
@@ -294,16 +274,6 @@
       }
     },
     {
-      "id": "725394abdf29",
-      "title": "Vurderer ni nye medisiner - Sykepleien",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EZ2M3X24xdDV4VzVFZS1nM3VkZ2F0VE9UeHUwTmYtRmlucHNHSVZDTl9pMFRzdW45ckhmdHpzRVFUOElMVGRtZV9QMk53MEJ4OFlFZGlZSVFGU2s?oc=5",
-      "published": "2026-10-13T07:00:00+00:00",
-      "source": {
-        "name": "Sykepleien",
-        "url": "https://sykepleien.no"
-      }
-    },
-    {
       "id": "fbb63679103a",
       "title": "Ny legemiddelstrategi: Vil gi tryggere behandling og bedre beredskap - HealthTalk",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMmRkalRyWWg4SmIwcU52THAyWDBKaTZmZXI5TXB3VmVDS1hQbXkwMFhUZmVjQXQzNHBSb1F5VGFEc1pmRFZNRkg1RlFULXFFNzU3c3k1THBLUFFQamVHY0xLdWhnTW8yWG9XbFBjbXVsY19nTlFZb2puYm5wX2d5RmFkYk8wb3NBZ0hmak9GMV9Ya0tfOGJVWHZwWjVJZnRERW92blNTY2FqVkVHTFFTRTJRd29mNTZvV08zUTBMSFZPbUN0U1BoM0xR?oc=5",
@@ -311,6 +281,16 @@
       "source": {
         "name": "HealthTalk",
         "url": "https://www.healthtalk.no"
+      }
+    },
+    {
+      "id": "725394abdf29",
+      "title": "Vurderer ni nye medisiner - Sykepleien",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EZ2M3X24xdDV4VzVFZS1nM3VkZ2F0VE9UeHUwTmYtRmlucHNHSVZDTl9pMFRzdW45ckhmdHpzRVFUOElMVGRtZV9QMk53MEJ4OFlFZGlZSVFGU2s?oc=5",
+      "published": "2026-10-13T07:00:00+00:00",
+      "source": {
+        "name": "Sykepleien",
+        "url": "https://sykepleien.no"
       }
     },
     {
@@ -424,6 +404,16 @@
       }
     },
     {
+      "id": "9b068a8f5bb9",
+      "title": "Genterapi mot epilepsi - NHI.no",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1IQXV3b0dJOE9NT2hISzlBV2xoNGV1WURkVm53RTUwVVEzdF91bGRta2FVSjl4dkxGdmttSW9rbW1FRWExSWlVZkc2R0V5TUxnZ25GQjExVU5uVDgyWWJocmZRa0Fuc3ZMU09CV19IdkNTbHR1NGJocG5zcDI?oc=5",
+      "published": "2026-11-16T08:00:00+00:00",
+      "source": {
+        "name": "NHI.no",
+        "url": "https://nhi.no"
+      }
+    },
+    {
       "id": "79910d53ff5f",
       "title": "Mangel på reseptbelagt medisin hele vinteren - Oppland Arbeiderblad",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYTE3RW5UQ0FkRlpwZHpzdUY2UkVWRVhUVXQwR0N2VFpfenAtdmZUenJadUdJS21lVVo4TkVMamR1ZlZ6blFKVFNOSG5HNlVzNlBxclBIYTMwNnFqVldvZ2JDQU9iMHRicWxuQjVfV2pZa0thQ0dfdl8zb28yMmNGYUJ3?oc=5",
@@ -441,16 +431,6 @@
       "source": {
         "name": "VG",
         "url": "https://www.vg.no"
-      }
-    },
-    {
-      "id": "9b068a8f5bb9",
-      "title": "Genterapi mot epilepsi - NHI.no",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1IQXV3b0dJOE9NT2hISzlBV2xoNGV1WURkVm53RTUwVVEzdF91bGRta2FVSjl4dkxGdmttSW9rbW1FRWExSWlVZkc2R0V5TUxnZ25GQjExVU5uVDgyWWJocmZRa0Fuc3ZMU09CV19IdkNTbHR1NGJocG5zcDI?oc=5",
-      "published": "2026-11-16T08:00:00+00:00",
-      "source": {
-        "name": "NHI.no",
-        "url": "https://nhi.no"
       }
     },
     {
@@ -744,16 +724,6 @@
       }
     },
     {
-      "id": "b1eebf21b8c8",
-      "title": "Bør medisiner være gratis for de minste barna? - HealthTalk",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWXhtQ0hxZ2RLQkFiekkwcmp2T1duYzhxTGZJYVY3OXBHQnVNZDF2S1NaZm1RblVQZHF1bFRieEZlVGxTTTg3WXRQNV9FNlU1eTQ3T1VQa0JNN05sZGdkSWlQMWZ1cXRMOXZsUWxaN0ROWU9jd1ZUZFNLbmlxNEpmblFqc0FlX1liMk1DdmVsd1NvcmhrN1lmWXpDQllkUC1ZR244YXpCRVpzckl2Rlk3QnpkLWk2Zi16Q20tUU9yNklCN3Y3dWc?oc=5",
-      "published": "2026-03-02T08:00:00+00:00",
-      "source": {
-        "name": "HealthTalk",
-        "url": "https://www.healthtalk.no"
-      }
-    },
-    {
       "id": "750f0c972289",
       "title": "Helse, Legemidler | Cristian Brennhovd risikerer legemiddel-bot - Budstikka",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPS0FBZGs3OTlnZmdpei1LemYtMENBcnZTT2RiV0tINHdNcXcyYmJWZFRMdlNMNkl3TkRQSmZPZDJpRkk5VjZoNXB3VDJwQVV1YWJhaTRFR0JzMFRxSkZGaVgtN194Tzc0b2ZOVlR0QXB0SDMxWXhtSE43SFYwaTFUX1ZZamRFS2Vnc1c0?oc=5",
@@ -761,6 +731,16 @@
       "source": {
         "name": "Budstikka",
         "url": "https://www.budstikka.no"
+      }
+    },
+    {
+      "id": "b1eebf21b8c8",
+      "title": "Bør medisiner være gratis for de minste barna? - HealthTalk",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWXhtQ0hxZ2RLQkFiekkwcmp2T1duYzhxTGZJYVY3OXBHQnVNZDF2S1NaZm1RblVQZHF1bFRieEZlVGxTTTg3WXRQNV9FNlU1eTQ3T1VQa0JNN05sZGdkSWlQMWZ1cXRMOXZsUWxaN0ROWU9jd1ZUZFNLbmlxNEpmblFqc0FlX1liMk1DdmVsd1NvcmhrN1lmWXpDQllkUC1ZR244YXpCRVpzckl2Rlk3QnpkLWk2Zi16Q20tUU9yNklCN3Y3dWc?oc=5",
+      "published": "2026-03-02T08:00:00+00:00",
+      "source": {
+        "name": "HealthTalk",
+        "url": "https://www.healthtalk.no"
       }
     },
     {
@@ -944,13 +924,13 @@
       }
     },
     {
-      "id": "41ef47911575",
-      "title": "Innfører legemiddel til Stills sykdom og sJIA | Helse Midt-Norge RHF - NTB Kommunikasjon",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcmx6MTZPbFRCMGU5c0ptUVlwdEM4UHp4Wl9EV2ppb1pQa0VPdV9RVjRWQ015dlNpVHZMblM0Wldndm9WWEFVelNSbFBUa0tDRnhES3JWbng0dXVSem1jZGsyQ0l2eGRiUkF1aTNwbW5HazI1cHZyOVZwUDhUNWc2aElyUW1VdU9RZkpJQUh1TW83YzNTRW5sQVVEaUw3RnJEcUdVOUYtVnN4Rkt5M2NDc3VrNEMtOEhsOUE?oc=5",
-      "published": "2019-02-26T08:00:00+00:00",
+      "id": "1fe86eb2830d",
+      "title": "Doblet antall på seks år - Rådet for psykisk helse",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE52SEJnVFlOdzlMRklmT1FneWJwd3BUZ2tFSGtkMFFBUG8xaGJ5RDBudVh0NFJHb1NmSkV5dzlIdWxSWWJ4ZGVaRVN6aEI1QUh0WlNqNWlzb1ZNNUQ1emU5OWtqcm1ucmVVLUhZ?oc=5",
+      "published": "2023-11-27T08:00:00+00:00",
       "source": {
-        "name": "NTB Kommunikasjon",
-        "url": "https://kommunikasjon.ntb.no"
+        "name": "Rådet for psykisk helse",
+        "url": "https://psykiskhelse.no"
       }
     },
     {
@@ -964,13 +944,13 @@
       }
     },
     {
-      "id": "1fe86eb2830d",
-      "title": "Doblet antall på seks år - Rådet for psykisk helse",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE52SEJnVFlOdzlMRklmT1FneWJwd3BUZ2tFSGtkMFFBUG8xaGJ5RDBudVh0NFJHb1NmSkV5dzlIdWxSWWJ4ZGVaRVN6aEI1QUh0WlNqNWlzb1ZNNUQ1emU5OWtqcm1ucmVVLUhZ?oc=5",
-      "published": "2023-11-27T08:00:00+00:00",
+      "id": "41ef47911575",
+      "title": "Innfører legemiddel til Stills sykdom og sJIA | Helse Midt-Norge RHF - NTB Kommunikasjon",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcmx6MTZPbFRCMGU5c0ptUVlwdEM4UHp4Wl9EV2ppb1pQa0VPdV9RVjRWQ015dlNpVHZMblM0Wldndm9WWEFVelNSbFBUa0tDRnhES3JWbng0dXVSem1jZGsyQ0l2eGRiUkF1aTNwbW5HazI1cHZyOVZwUDhUNWc2aElyUW1VdU9RZkpJQUh1TW83YzNTRW5sQVVEaUw3RnJEcUdVOUYtVnN4Rkt5M2NDc3VrNEMtOEhsOUE?oc=5",
+      "published": "2019-02-26T08:00:00+00:00",
       "source": {
-        "name": "Rådet for psykisk helse",
-        "url": "https://psykiskhelse.no"
+        "name": "NTB Kommunikasjon",
+        "url": "https://kommunikasjon.ntb.no"
       }
     },
     {
@@ -984,6 +964,16 @@
       }
     },
     {
+      "id": "b5954a1d3d64",
+      "title": "Meld. St. 28 (2014–2015) - Regjeringen.no",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVFhoTmQ2UURJZE5Ubm40NElBeHRWM2RsdEhlVHJPTG9RSGc1c0t4SUpHdk8ydFdDcjYwbkpDanVvRXhVZkZTbEFkanVuM2JRWEtHVm5lLTRUYU5UVlk0bVBlc2Z5T09jdUc3NGlaZ180RzJtYV9mZlV5dGdPT0NnemtyY1c?oc=5",
+      "published": "2015-06-15T16:26:29+00:00",
+      "source": {
+        "name": "Regjeringen.no",
+        "url": "https://www.regjeringen.no"
+      }
+    },
+    {
       "id": "ece65b820d75",
       "title": "Legemiddelmangel - Direktoratet for samfunnssikkerhet og beredskap",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNekM1RWozbUNwak85M1QzcjlqQmZySkJMZVNnM3YwbzVqVWRDMVZNRlJVNF9NM3RPLThfNDdnQUJ2d2hLVFJZNHlsUTc2ZzZuVHdYWmdHamJEVFgxUHQzMlB0SlRfWTR0eWNaTmpSUXJlY2tJVmNOUHlpbGhwcjI1d0NSVDJMdnlLWVQ5Zkx4MWtrTGlNNWZqaUhMMDRVSkxXTVFOTTdFUEF1NjFHaG80OXNTZw?oc=5",
@@ -994,13 +984,23 @@
       }
     },
     {
-      "id": "b5954a1d3d64",
-      "title": "Meld. St. 28 (2014–2015) - Regjeringen.no",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVFhoTmQ2UURJZE5Ubm40NElBeHRWM2RsdEhlVHJPTG9RSGc1c0t4SUpHdk8ydFdDcjYwbkpDanVvRXhVZkZTbEFkanVuM2JRWEtHVm5lLTRUYU5UVlk0bVBlc2Z5T09jdUc3NGlaZ180RzJtYV9mZlV5dGdPT0NnemtyY1c?oc=5",
-      "published": "2015-06-15T16:26:29+00:00",
+      "id": "1ba6be71f1f3",
+      "title": "Folk i Innlandet bruker nest mest legemidler - NTB Kommunikasjon",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSFVTN0RkWHljZV9FVVdWcTFiblRlWFFTNVRyOVF5Y29GM3ZjR3BNVG9IT0MzejVJYUpDVXpuTkFfMEREV3ZhVUVtWEo2OFRfX05CamltdnFzYzFYYlE1bzRJYU90Mm5pMnl4UFJvaVBzcE15RlQzVkJfek9OWWIydEtKY0FtajlKcXYtd1JxbUgyS1d4aHZrR2dzQjRJUnktdGFKNURIUVdnQXAyVjJleDNnbzVQcVNSQnpZN3dNdjdiY0U?oc=5",
+      "published": "2025-02-11T08:00:00+00:00",
       "source": {
-        "name": "Regjeringen.no",
-        "url": "https://www.regjeringen.no"
+        "name": "NTB Kommunikasjon",
+        "url": "https://kommunikasjon.ntb.no"
+      }
+    },
+    {
+      "id": "78163b91b37e",
+      "title": "Skjerper rutiner for å skrive ut vanedannede medisiner - Larvik kommune",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNGQ4WnloR3otM0VTQ2FydUZjSUxMV0pJd3ZFMVJSamo0LWROZkstU2I2OVJMTFdDMDBBRTAzV3c0VHZnem85SGJnZ21fLUVHbWFGb3VGdmF6QzRfTzhWN3NtM1NmSEtOLVVpMlNaNGNrWEhjYlFQX2p2ckNNMnRnNkhBNTVwdGZ5T3FMVW94dXduMDV5NEZoZjNRNmtMV2MwdTMzb1M4WmRNOXl4cF9Ydnd3?oc=5",
+      "published": "2025-06-25T07:00:00+00:00",
+      "source": {
+        "name": "Larvik kommune",
+        "url": "https://www.larvik.kommune.no"
       }
     }
   ]

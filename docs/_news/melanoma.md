@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om melanom (melanoma)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om melanom (melanoma). 6 saker, 6 relaterte legemidler."
+description: "Helsenyheter om melanom (melanoma). 7 saker, 6 relaterte legemidler."
 permalink: /news/melanoma/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-25
 ---
 
 # Nyheter om melanom (melanoma)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om melanom (melanoma)?">
-<strong>melanom (melanoma)</strong> har for tiden <strong>6 nyhetssaker</strong> og 6 relaterte legemidler.
+<strong>melanom (melanoma)</strong> har for tiden <strong>7 nyhetssaker</strong> og 6 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,15 @@ Denne siden samler de siste helsenyhetene om «melanom» og viser separat legemi
 </ul>
 </div>
 
-## Relaterte nyheter (6)
+## Relaterte nyheter (7)
+
+### [Melanom påvist fra en mørk lesjon på høyre tå.](https://news.google.com/rss/articles/CBMinwFBVV95cUxPOWNyV1djNGMzckRHMTlkZk1INUlVQ3J6S00tWUFHNnVqYXN1VWtlSDk0SU5IZGNrOHRiVEY3UlpXQkJfZGtRbVpMcWg5UEpPMFI0WTdfSURMQTNILVF0cmxXUXlsakVfdTBaamRZeGo2Z2pfZElENVg4SU9BLVNzLWtjX0g4RVNyQnNwZm1aMG9ONEJSLUpMUzd1ZDJOdEE?oc=5)
+
+2026-12-22
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxPOWNyV1djNGMzckRHMTlkZk1INUlVQ3J6S00tWUFHNnVqYXN1VWtlSDk0SU5IZGNrOHRiVEY3UlpXQkJfZGtRbVpMcWg5UEpPMFI0WTdfSURMQTNILVF0cmxXUXlsakVfdTBaamRZeGo2Z2pfZElENVg4SU9BLVNzLWtjX0g4RVNyQnNwZm1aMG9ONEJSLUpMUzd1ZDJOdEE?oc=5)
+
+---
 
 ### [En mørk flekk på tåen som varte i 10 år ble diagnostisert som polar melanom.](https://news.google.com/rss/articles/CBMipwFBVV95cUxNLUx2NDNBXzJjUjg3djhIYkVEZGlVRXBmZklRbEhBNlpIZ3E0S2dpaVhmenpic0pqc1B3OFRJUE5JM1RwS3h0alE2X3RQVGZOdUYxV3NxVV9EN1pQT2NsRU5NVTRRbjdDU2MzTzB1elV5MFBHeE1qbFJ5d29jVDN5QllVSi0tMTVkZTA1RmxhVWdqVWpGY25FRTl1emVORHA1OUJMVU93cw?oc=5)
 

@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Trametinib. 1 predikerte indikasjoner."
 permalink: /news/trametinib/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-25
 ---
 
 # Nyheter om Trametinib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Trametinib?">
-<strong>Trametinib</strong> har for tiden <strong>6 nyhetssaker</strong> og 1 predikerte indikasjoner.
+<strong>Trametinib</strong> har for tiden <strong>7 nyhetssaker</strong> og 1 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Trametinib med de sist
 <p><a href="{{ '/drugs/trametinib/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (6)
+## Relaterte nyheter (7)
+
+### [Melanom påvist fra en mørk lesjon på høyre tå.](https://news.google.com/rss/articles/CBMinwFBVV95cUxPOWNyV1djNGMzckRHMTlkZk1INUlVQ3J6S00tWUFHNnVqYXN1VWtlSDk0SU5IZGNrOHRiVEY3UlpXQkJfZGtRbVpMcWg5UEpPMFI0WTdfSURMQTNILVF0cmxXUXlsakVfdTBaamRZeGo2Z2pfZElENVg4SU9BLVNzLWtjX0g4RVNyQnNwZm1aMG9ONEJSLUpMUzd1ZDJOdEE?oc=5)
+
+2026-12-22 <span class="news-indication-tag">melanom</span>
+
+<span class="news-basis">Sammenheng: “melanom” → opprinnelig indikasjon</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxPOWNyV1djNGMzckRHMTlkZk1INUlVQ3J6S00tWUFHNnVqYXN1VWtlSDk0SU5IZGNrOHRiVEY3UlpXQkJfZGtRbVpMcWg5UEpPMFI0WTdfSURMQTNILVF0cmxXUXlsakVfdTBaamRZeGo2Z2pfZElENVg4SU9BLVNzLWtjX0g4RVNyQnNwZm1aMG9ONEJSLUpMUzd1ZDJOdEE?oc=5)
+
+---
 
 ### [En mørk flekk på tåen som varte i 10 år ble diagnostisert som polar melanom.](https://news.google.com/rss/articles/CBMipwFBVV95cUxNLUx2NDNBXzJjUjg3djhIYkVEZGlVRXBmZklRbEhBNlpIZ3E0S2dpaVhmenpic0pqc1B3OFRJUE5JM1RwS3h0alE2X3RQVGZOdUYxV3NxVV9EN1pQT2NsRU5NVTRRbjdDU2MzTzB1elV5MFBHeE1qbFJ5d29jVDN5QllVSi0tMTVkZTA1RmxhVWdqVWpGY25FRTl1emVORHA1OUJMVU93cw?oc=5)
 
