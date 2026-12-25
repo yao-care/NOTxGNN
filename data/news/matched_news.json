@@ -1,8 +1,21 @@
 {
-  "last_updated": "2026-12-25T17:40:29.914155+00:00",
-  "total_count": 273,
+  "last_updated": "2026-12-25T22:46:17.251422+00:00",
+  "total_count": 262,
   "matched_count": 245,
   "news": [
+    {
+      "id": "13e25743c318",
+      "title": "Slår alarm om mangel på legemidler: – Krise - TV 2",
+      "published": "2026-12-25T18:23:51+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "TV 2",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUWdvam8tWlBsYmdVTW43MHp4d0hoenVja3Q2MmFXVzFlREk1R29ia041c1dMUGVLQ1lZVjZPZllBNUY2a2M3c0RDMHhMekY2NGJIZGJhdFh3SXhmVjdFU3h0STRZM0NGcFlJSVJ1a1g1ZmNmeVFISmozUXFkbGdGRE9Lcw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
     {
       "id": "bd3454c8001a",
       "title": "Helse, Smertestillende | Lege advarer mot medisin «alle» bruker: – Veldig uheldig - Haugesunds Avis",
@@ -17,137 +30,40 @@
       "matched_keywords": []
     },
     {
-      "id": "d231bb6c21bd",
-      "title": "Skuespilleren Bruce Willis mister gradvis evnen til å snakke.",
-      "published": "2026-12-25T02:26:07+00:00",
-      "summary": "Skuespilleren Bruce Willis mister gradvis evnen til å snakke.&nbsp;&nbsp;Vietnam.vn",
+      "id": "d8e217ed08a7",
+      "title": "Utvidelse av Bayesiansk-basert overvåking av blodkonsentrasjonen av legemidler i helseinstitusjoner.",
+      "published": "2026-12-25T02:26:24+00:00",
+      "summary": "Utvidelse av Bayesiansk-basert overvåking av blodkonsentrasjonen av legemidler i helseinstitusjoner.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5veFBjR0FXVHU3dlRUQmJNdlRCU1Q4X0RVSUY1QVB3VGJ5OUpWeTRNV3NYTVp0Tnl2NG91dHp6bk94NEp5Z1UtMnRWZ3BQQXFDRG5ETzE3b1ZBVnJWTmtPVU0zd3JJRGlYal9LTTRnNUtUUUJW?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZjVsRU1sbDI5WGlLSGJwUktVWWV5QjdURmhyY2JLT2FYZ3FveG1IWXlEcjVmY2lhR1I0RUtJbXA5S0szSlNtRy1pZkk4a2RDZVE2RVA4ZEZKd2ttNldZYU5vVThCSUpOS1l0eHo2TjNfSG0xZTh2TmhkZjg4bjEtdF9qOWJaY2ktcWVnYkRSSDRtZVc0S25XdWx4WXhfWldHZ2x2UE9HcjJjSGN6aG5z?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "eb85b80b5a0d",
-      "title": "Erik Solér er død",
-      "published": "2026-12-25T02:12:53+00:00",
-      "summary": "Erik Solér er død&nbsp;&nbsp;Document.no",
+      "id": "381d72d0b594",
+      "title": "Helse, Drangedal | Tone (55) om kreftdiagnosen: – Jeg tenkte først og fremst praktisk",
+      "published": "2026-12-24T06:00:00+00:00",
+      "summary": "Helse, Drangedal | Tone (55) om kreftdiagnosen: – Jeg tenkte først og fremst praktisk&nbsp;&nbsp;Drangedalsposten",
       "sources": [
         {
-          "name": "Document.no",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE83Y0E3MS1sQW9YalRocy1uN2Q2NXhmRlZ2YTdXVnlCNnVKRWpnVG5oTzFSdWNIZ3I2NTFMM2tzTUNMVjdxNEY3SndETW9MTlIxRk9xeU91aGJyY2dwVDFrMlNR?oc=5"
+          "name": "Drangedalsposten",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNS05LZDljTUhhRnE2TExNeFYtcFlRWW1vN3p2Y2tMQ25QYUl1bGx4VmVWYS12VTFxUjZkY0RfTlV5cDJMc2ZhTktPTGtjTkpTTlBJQ3dwaHBLN1VTcnBSbVlQdi1GSEdUb2JWMHgyaE0wZlkyclJHMEhXMVRSSDJQZXNMNUhiS1RwaG1mMkNvMnllSi1KWGVvVGlCWkZEVnlFeDh3U29zRllKUUEw?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "747c8d57d3fa",
-      "title": "Fikk diagnosen tykktarmskreft i en alder av 17 år.",
-      "published": "2026-12-25T01:52:41+00:00",
-      "summary": "Fikk diagnosen tykktarmskreft i en alder av 17 år.&nbsp;&nbsp;Vietnam.vn",
+      "id": "5e2d65e40390",
+      "title": "Den unge mannen fikk diagnosen leukemi i en alder av 24 år, og er nå frisk etter 12 år.",
+      "published": "2026-12-23T03:48:46+00:00",
+      "summary": "Den unge mannen fikk diagnosen leukemi i en alder av 24 år, og er nå frisk etter 12 år.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82V0N3VHk2ZEh0VUxhMEw2c1A4NlFjVmg3LTNKVnNSQXRmcW93ZHlQR2ZYamJvdjFQZmt1Q0hfbC1GcVdDWkZsa1MtZGJuXzlCYVNhb3FyaHpmdjFKbm9nMXhfLXhXUms3RzJNeA?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "b48ff24459ee",
-      "title": "Vær oppmerksom på helvetesild i hode-, ansikt- og nakkeområdet hos personer med underliggende sykdommer.",
-      "published": "2026-12-25T00:46:05+00:00",
-      "summary": "Vær oppmerksom på helvetesild i hode-, ansikt- og nakkeområdet hos personer med underliggende sykdommer.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMnY5MlREZFZJVXY1dXdtZGVIbkhvM3pNSmZTNHRSVjlidDhIV180bXU5VDlGeGlOQXdwVHVYMTZqRFhOZXhKMWN1UHM5d3FQdnFSM3NadFdIV0NzR185ZDBaWVpRZHQyX2ZtZWtzZFRSYlMtLThreUJweVpjM052VHlYc2FuM1Q0b2VKd2dNU3RuTDNJ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "2772e0bc8979",
-      "title": "Ondartet kreft oppdaget fra uvanlige tegn på foten.",
-      "published": "2026-12-24T10:38:20+00:00",
-      "summary": "Ondartet kreft oppdaget fra uvanlige tegn på foten.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQT0R4aERaNENpcGdsRHF0ZU8tT3phMlRJR1BFRDRZQ1hEQy03Qmp3dTdjaWhSbXB6dEwzVS1jVWpMX2FUMmFtMi13YWxlZ2NvcEgxVlROVDVSbGNVTTFmRGhxaVJSWDFGbExLTUd5TGVuMnVUR0hQaE9ETUsxV1R3VTB6VQ?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "kreft"
-        }
-      ]
-    },
-    {
-      "id": "3f69f7c3b163",
-      "title": "(+) Nøkkelen til god søvn begynner allerede tidlig på dagen",
-      "published": "2026-12-24T05:00:00+00:00",
-      "summary": "(+) Nøkkelen til god søvn begynner allerede tidlig på dagen&nbsp;&nbsp;Psykologisk.no",
-      "sources": [
-        {
-          "name": "Psykologisk.no",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdGJiVEc2OURPcmhTakxGSVNVbEVsRTQ3dHl4NlpYMnJSNFo1ajJYbnFuSldSZmpERzRWNzhSUGlaWTJrbUptWUlGYnhSLVlocjM0aHAzUmtGdjJUYjJDMnRWTVNRSFhQZFhpMUFNU3VSa25uMkxubzIwejVEREExZzNRcEd4OUs3UHhYYmdCN3hSS1F0QXlpc0xTS2FmUQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "8a260e3cb59f",
-      "title": "10 vitenskapelige gjennombrudd i 2026: Fra AI-revolusjonen i matematikk til kreftbehandlinger.",
-      "published": "2026-12-24T03:40:14+00:00",
-      "summary": "10 vitenskapelige gjennombrudd i 2026: Fra AI-revolusjonen i matematikk til kreftbehandlinger.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOGVHNFl4YUc4TzJ1YVlRa043UjVHN1J3SUxlRktsMmkydm5leXU2MHRrVEtxaUJrR0o5S1RERVdLbGR3WS10aUVNTGFKSkZIYzJQdmFGNkprdlNmdWhvc2kxMzlGcW5Ka2VMUmhaTHdVWlNCWUJTbFhwU3Uyc09SVW1KYU5uRktCTnR3M1dlaWJLdVpDUm5vTkpYYUZVZzNhYnB4N1FYaVduWi1rUTdjbUNOSno?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "e0397e298de4",
-      "title": "Så mye bedre gikk det med menn som fikk statiner",
-      "published": "2026-12-23T23:06:47+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Forskning.no",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNDFqaUZlSVVTUTRhX1loLWhoZXRmTUpkVHl3cEZJU1hDLUJaYXZ1em5kMk9laWNfM2w1eW1WSmZBUXhrQ0tMMlNGdHRDLVRfWVItb1NCZnlkbW5fdDNXY0xTZ010OWRYUmN2RElicXNJVEFoanN2WWNXdU9hR3p5V19vcHBZRnFvRm9JekozNjhRQ3h2MWFHZHdESk5RN2xYYm8yYk92QUktTlBoN1p5eVlYSk1CYmR0QnlwYQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "5e7bc3783675",
-      "title": "Nestleder i byens folkekomité, Nguyen Thi Hoang: Prioriter utviklingen av spesialiserte avdelinger med et høyt antall pasienter som krever henvisning til sykehus på høyere nivå.",
-      "published": "2026-12-23T20:17:46+00:00",
-      "summary": "Nestleder i byens folkekomité, Nguyen Thi Hoang: Prioriter utviklingen av spesialiserte avdelinger med et høyt antall pasienter som krever henvisning til sykehus på høyere nivå.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNeWIxTmROWHdEU056dGUzNFNhRTd0cHV3Zm83YVpQMjRBankteFdvNk5tYU10cldWcTE4bXllOUdRMzhqdjRTckpId3d2bzVRbjR4RGlXNkwxb0JmdVY1NFNqTEFEYUVpeFhWM2Jycm9IYVNVTzlZQ0cwNzRPNUdONi11MHNSYnF6c09TY0E5UGI5UncxNmdtdmRoZjhNTnBmWk90Zk85a1ZLcDNkbm5CUUE0M005NFdsbUs4VnBiRnFJelNHcnp3UXRCRXlWTTVFaEtCNFp3XzRYS1E?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "fa652b81ecc9",
-      "title": "Astra Zeneca avbryter utviklingsprogram",
-      "published": "2026-12-23T07:19:27+00:00",
-      "summary": "Astra Zeneca avbryter utviklingsprogram&nbsp;&nbsp;MEDWATCH.no",
-      "sources": [
-        {
-          "name": "MEDWATCH.no",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBMUTRiRzB2eU1kNnU1Y0UyeDlpT0dnanRiZVZLVTRXRHhKOXdLM21qWGFTV2tMYWxobl9EZ2VzSGFQNGpUcHgtQi1ySUs3NWF4R1lyMWtYTzdUTXRWNWF5VjAwUnJBOEhXUlN4a3ZCN2pqbHM?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNnJJcnFTNXpzeGNfWnBhb0RXT2ZoVDQ1RnZ5RTNyaXYtQmUwdG90T2U4YzNGemlycHVWN3dYZXVaNEdLVjVjSi1QRExxOHI1ZmtUeERxVXdYcWZGZGROMDZnUGp6cGlyQTROZHlGaEpoVWlKaHRRaXZ3MS1aS0lhaklDS1B5S2dsMkZXZWlB?oc=5"
         }
       ],
       "matched_keywords": []
@@ -192,87 +108,43 @@
       "matched_keywords": []
     },
     {
-      "id": "701636d68032",
-      "title": "14 måneder gammel gutt svelger batteri, leger utfører akutt endoskopi.",
-      "published": "2026-12-22T09:25:38+00:00",
-      "summary": "14 måneder gammel gutt svelger batteri, leger utfører akutt endoskopi.&nbsp;&nbsp;Vietnam.vn",
+      "id": "6c134132c3ae",
+      "title": "Sju kreftformer inne på yrkessykdomslista fra nyttår",
+      "published": "2026-12-22T12:51:52+00:00",
+      "summary": "Sju kreftformer inne på yrkessykdomslista fra nyttår&nbsp;&nbsp;Fagbladet",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdmtVTjdLYUpMbHItUHlJSzQxcXlVUkNITmM1STlQWHlMVThmYkdCdUZ0U2lNaUVsYmMyLWRvRDlod2E0bmxjUnJJLThYZGpGZVN4aHNuSC1aaWtvYlJzQk1GemR5M01JLXh4OWZ6Z0FRaW4wLTBveV91RHlTSXFUamJja2JqUQ?oc=5"
+          "name": "Fagbladet",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNV2VjQ3pXelV2bW1MQTltcjhBMXB6VjVuT1lVRk5hRktOUGt1YzhqNnBuSFdZSlMzUlZJN1ZMOVo1M2hMUDJFbnVCaTdYS2RYTHJNZG02TXA2Uk9CcV8xLV9qUUsyWVpFUVdHWjNpZjBORmhSMUNWZE9sUEdraXpJWDBfVWVYY2NObVlBWmxsMUlHMUoxLXJz?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "213236e6b9e9",
-      "title": "Robotkirurgi gir flere muligheter for pasienter med avansert kreft.",
-      "published": "2026-12-22T07:47:17+00:00",
-      "summary": "Robotkirurgi gir flere muligheter for pasienter med avansert kreft.&nbsp;&nbsp;Vietnam.vn",
+      "id": "0accbe95c13c",
+      "title": "Proaktiv HIV-forebygging blant unge MSM",
+      "published": "2026-12-22T06:00:17+00:00",
+      "summary": "Proaktiv HIV-forebygging blant unge MSM&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMWJBWWlBbHNTeFdaNjh0Zkg1RVdKQU5mTmJCQXRXc0Jjb2tzLTEyczF1NG9Sb2ZDcE5ZMTNzOU11MUc5ZXBDQl9tVVZjdy01dDM5MjUwSWNUQlkybE9IYUlQdE8wMUR2b3JxUXp0b0R0Z05wLUtNS2lqSUlURGJtUmVWM2V6bDBqamQ3Uw?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "kreft"
-        }
-      ]
-    },
-    {
-      "id": "e886e39a8b8d",
-      "title": "– Det føles feil å jobbe jul uten Rakel",
-      "published": "2026-12-22T05:29:01+00:00",
-      "summary": "– Det føles feil å jobbe jul uten Rakel&nbsp;&nbsp;Sykepleien",
-      "sources": [
-        {
-          "name": "Sykepleien",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1teXhOQkNxZmRocHlTN1FBSmJwNzVWaFR4ZTk5T2dUOUJORnFmVUlQaWd3SHg4R2Z4a1pEdXl6dHk2Yk13RjlDVkVxYlBPTUtXZks3eU5rdENldFZhb2pNdzlVTWh3dWVv?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9uQTNnSHlVT212d0JMZXpGMkdCSTlNZjBOVklDd1pucE5LNkcxM0RKeHozbWNVOW44UUlaOU9nMUFWcndMbnBmQjMyN2JCdzhyNDJLNHp4UEI5ZHFFbldOVk9kOHJ2SzlTVV9fdXhrWXN1VjF5?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "e03b1f30dfb3",
-      "title": "Melanom påvist fra en mørk lesjon på høyre tå.",
-      "published": "2026-12-22T04:45:09+00:00",
-      "summary": "Melanom påvist fra en mørk lesjon på høyre tå.&nbsp;&nbsp;Vietnam.vn",
+      "id": "b5b3070a54da",
+      "title": "Helse, 110 | Gladnyhet for brannfolk: Syv nye kreftsykdommer på yrkessykdomslisten",
+      "published": "2026-12-21T19:24:06+00:00",
+      "summary": "Helse, 110 | Gladnyhet for brannfolk: Syv nye kreftsykdommer på yrkessykdomslisten&nbsp;&nbsp;Bergensavisen",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOWNyV1djNGMzckRHMTlkZk1INUlVQ3J6S00tWUFHNnVqYXN1VWtlSDk0SU5IZGNrOHRiVEY3UlpXQkJfZGtRbVpMcWg5UEpPMFI0WTdfSURMQTNILVF0cmxXUXlsakVfdTBaamRZeGo2Z2pfZElENVg4SU9BLVNzLWtjX0g4RVNyQnNwZm1aMG9ONEJSLUpMUzd1ZDJOdEE?oc=5"
+          "name": "Bergensavisen",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRjV2UjJqV291d3ZuSy03eHllN21RRlBoU1FGbWp5VzlVUngtV3pTWlpfQTRINGZZWV9yNDRxLWFYTlhSS0doQVJ2T01BVXduakRRZFRSa1l0c1NoMFJmMXlPZGFiQmdkc0llcU5mczFjY0VrVDBEYmFCcWNLQnVRVGF2amxrR3p0OXE2eDFyT0dMRHhnYjZVOG1fRnlqRTU5aXc?oc=5"
         }
       ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "melanoma",
-          "keyword": "melanom"
-        }
-      ]
-    },
-    {
-      "id": "8caf98f69593",
-      "title": "Tegn på kreft fra mørke striper på hender og tånegler.",
-      "published": "2026-12-22T01:37:12+00:00",
-      "summary": "Tegn på kreft fra mørke striper på hender og tånegler.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNc25Bdy1vTklHOGJ2Q3VxX2sxWGVVM0ZxMkFUcEdzUkNFU2hOVjhPYmdmZkFrZnI3Mm1ZWURHSXNKNkxuVUR6UTRuMGNDU0ZDQ1ozZ0FpRDJneHJleDdjWEh6R2hDQTdUODBqOVNXQ2hFVkNEQTlBQXV2WDJka0wtazlPOA?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "kreft"
-        }
-      ]
+      "matched_keywords": []
     },
     {
       "id": "3b6badf474c0",
@@ -301,102 +173,6 @@
       "matched_keywords": []
     },
     {
-      "id": "a4421333a586",
-      "title": "Merkbare fremskritt innen kreftbehandling innen 2026",
-      "published": "2026-12-21T10:34:23+00:00",
-      "summary": "Merkbare fremskritt innen kreftbehandling innen 2026&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcXFoN3dxdVphVTVqc2JBTXdBejh0c1JMbzJRN3I1VEZmdW5vMUdLQnZYaldHNkoxZFpuQk8yYlc1c01zRHdxQjVPVGhFSW83WWpZWG03ODhfZzFpSWdNMk95b0cyRVM4cmR3d3BwdEhjUlhaUWxYNmtiUTZ5OEVkX0FXa1o5NFVLdnc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "e108d30f7f4f",
-      "title": "En mørk flekk på tåen som varte i 10 år ble diagnostisert som polar melanom.",
-      "published": "2026-12-21T09:45:35+00:00",
-      "summary": "En mørk flekk på tåen som varte i 10 år ble diagnostisert som polar melanom.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLUx2NDNBXzJjUjg3djhIYkVEZGlVRXBmZklRbEhBNlpIZ3E0S2dpaVhmenpic0pqc1B3OFRJUE5JM1RwS3h0alE2X3RQVGZOdUYxV3NxVV9EN1pQT2NsRU5NVTRRbjdDU2MzTzB1elV5MFBHeE1qbFJ5d29jVDN5QllVSi0tMTVkZTA1RmxhVWdqVWpGY25FRTl1emVORHA1OUJMVU93cw?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "melanoma",
-          "keyword": "melanom"
-        }
-      ]
-    },
-    {
-      "id": "f3dc4de3033a",
-      "title": "En mann med en mørk flekk på tåen som hadde vært der i 10 år, fikk plutselig diagnosen farlig kreft.",
-      "published": "2026-12-21T07:02:21+00:00",
-      "summary": "En mann med en mørk flekk på tåen som hadde vært der i 10 år, fikk plutselig diagnosen farlig kreft.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSFprdlY1OFJqekFCWVRJMThvUER5anNCT2E3UlZXYklkNGJ1d08xS3lTN3BBcVpEQ0JZN0hoNEt4bEFRM2JPUENRX1Bxb1J6YlBEUEdJVnFQYUVQRmF3X3ZiT3BieTdBTWRiZzUxLWZSX25fNzFMYWMxWU9LSnBHdWFPLVduYWEzeUVRVG9UVUFWYzBSWkk1Qmg0Sk1UUXhlSUdn?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "kreft"
-        }
-      ]
-    },
-    {
-      "id": "c38b33c54cbb",
-      "title": "Norsk studie viser lovende resultater for pasienter med føflekkreft (melanom) - Oslo Universitetssykehus",
-      "published": "2026-12-21T07:00:32+00:00",
-      "summary": "Norsk studie viser lovende resultater for pasienter med føflekkreft (melanom)&nbsp;&nbsp;Oslo Universitetssykehus",
-      "sources": [
-        {
-          "name": "Oslo Universitetssykehus",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcUJENGZocWdNLWZ1NmNqN1NnYWJRY0JGN2ZSVUc1Y2IzdTB0YWFBTm04NEJhTzhidHNXYmQwMk1NOUpBdFkyaWc1MnhyUnMzQmkwX1pUcVZUNlZ3MDV3SHZSM1lrTFZHemRyZjV0Si1aRTFrdUE3eGpTTVNtbUJCWEZkNGFKOEtOREhQVThzcw?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "melanoma",
-          "keyword": "føflekkreft"
-        }
-      ]
-    },
-    {
-      "id": "4e106c13ff88",
-      "title": "Financial Times om vinneren i S&P 500: – Aksjen har gått 700 prosent i år",
-      "published": "2026-12-21T06:49:07+00:00",
-      "summary": "Financial Times om vinneren i S&amp;P 500: – Aksjen har gått 700 prosent i år&nbsp;&nbsp;Finansavisen",
-      "sources": [
-        {
-          "name": "Finansavisen",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTTJvTXF2c2RLRGF4SF9oUGlBZzhOcW1tcU0yM0lPSDItVlFLRmVtbUFvUzFNQ3lUTzZYU2o5MEZfYnNKX2hFRkN5Y2wtaU94SnRDZDgya0pYWlFkLUFGOF9yNl9sYmVQMENzdGNObWRGUk1VSVc4VnF0VjRLZVM5a2tsVWhTbVdWOWlWMHl1R3FaVjA5LVBNck9FcE1tbUtmNTJHTHZsZmtxUnEtREVmNm1HcGJVdGJBMmhfRUpXZGNhLV9uQVNleg?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "6bb7d34ee68b",
-      "title": "Ei tydeleg stemme: – Eg har aldri tenkt å halde kjeft",
-      "published": "2026-12-20T14:00:00+00:00",
-      "summary": "Ei tydeleg stemme: – Eg har aldri tenkt å halde kjeft&nbsp;&nbsp;nyss.no",
-      "sources": [
-        {
-          "name": "nyss.no",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYXFPSFFLdUdZTGJweFB1eUpFWDFDSzB1UzVJM0xWOVFHbmxrWEZ5ZXpkMElnZE9YNFNHVjhNUklpZ2p6RkV6bXhtSjMtSWxoM19YREY3VXZ3TTlYYUhCNUFhUmUyT1hDaHBBUm9SUklxb2tlQlpxbGljMGwyTkNNZWItVUdYSGJlSjl4dTYyTjRKQk4xVlNfNEZzSjItWnduLThtcg?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
       "id": "702fea2f0b59",
       "title": "Derfor er apotekene i Harstad tomme: – Norge er et lite marked",
       "published": "2026-12-20T11:59:28+00:00",
@@ -405,58 +181,6 @@
         {
           "name": "iHarstad",
           "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9IYzNKQ2l1Y3VtT0dScERVZTZaal9fSTRrS0NPcVJIclBxa0daYVBKTUhldGFLNktaWGpjZFFlV3VfMmlvQko1b3Q3WmlNajNiMmhUOEd1Q1VZTXR4UFU2VjI5LXgtdThSTWZlQk1yQQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "2415bce12ac2",
-      "title": "– Takk for at jeg har fått være leder gjennom 13 år",
-      "published": "2026-12-18T19:50:23+00:00",
-      "summary": "– Takk for at jeg har fått være leder gjennom 13 år&nbsp;&nbsp;Verdinytt",
-      "sources": [
-        {
-          "name": "Verdinytt",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSWdCZkt4cHgyeDFxQ2YzRk9oSXp6RkFwemhJTHNiWFB6dHBBTnF0NGhuQ0lIYzNqTklhaGM3YkxWcHBTbU9jbzljZV8wTXdUbmJoakR5SkFmSEctU011MGxzU0Q3bmlTT29fY2JCUnB0cG5seUk1MlBvZzgySXNCOV80bUI?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "574dc6f017d3",
-      "title": "KOMMENTAR: Vedum og Senterpartiet - Stavanger Aftenblad",
-      "published": "2026-12-18T19:07:04+00:00",
-      "summary": "KOMMENTAR: Vedum og Senterpartiet&nbsp;&nbsp;Stavanger Aftenblad",
-      "sources": [
-        {
-          "name": "Stavanger Aftenblad",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUkluR0RBa0hEVW1QZzlQOTJpeU9ma2hJQTY3T21SSFZ2bWkxdndnLUpDV0ZKZ2ZsWTZEdmJYSGpidXlNWGlaVHN3MU9PTGNFWEs1UFgzTUtVT21zWlh6VHB2Vy1FODhxeDJYcHFPTDM0aVJBSUNPWnd4dHhoSEhQY2FrMURrLTd6SFJWeEUtS3M?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "24a9529b19ae",
-      "title": "(+) Vedum gir seg som Sp-leiar",
-      "published": "2026-12-18T18:57:47+00:00",
-      "summary": "(+) Vedum gir seg som Sp-leiar&nbsp;&nbsp;Grannar",
-      "sources": [
-        {
-          "name": "Grannar",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAtaTFGcmY3UEZUeV80NkowX25jM3pqa05PQmRnbVoyWTQwaFctejZnWmNuNjhfTTBDX1ZQMlkwYlQ3QkpfX1BCRGxMWlhuVEVFRExzdWRxanhEY0UzTTZ0andZWUhZdVZqWkI2Nnc4U0VhUDhpNGVKNg?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "e0d2953ddbf1",
-      "title": "Vedum gir seg som partileder i Senterpartiet",
-      "published": "2026-12-18T17:58:41+00:00",
-      "summary": "Vedum gir seg som partileder i Senterpartiet&nbsp;&nbsp;Finansavisen",
-      "sources": [
-        {
-          "name": "Finansavisen",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMHdFR2ZSV2xnUDhfV2poZ0toZ0dvRk5melZEZTd3X0habzJCVmd0RDIxR1JzXzNyMnNTckJCekx1Z1lXMzIzQ3Z1ck9uQktTOEJSTFFWQm9FNk9TRUhnQ2JDUVk3TEJhVVJELVVyaTU4M0tsWUMyYTFGNzFDQ2Nmam1BRDZtZmhReGo5OXpIbmh0X3ozRXdoZlJobVhvTFB4ZWc?oc=5"
         }
       ],
       "matched_keywords": []
@@ -518,6 +242,139 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "2772e0bc8979",
+      "title": "Ondartet kreft oppdaget fra uvanlige tegn på foten.",
+      "published": "2026-12-24T10:38:20+00:00",
+      "summary": "Ondartet kreft oppdaget fra uvanlige tegn på foten.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQT0R4aERaNENpcGdsRHF0ZU8tT3phMlRJR1BFRDRZQ1hEQy03Qmp3dTdjaWhSbXB6dEwzVS1jVWpMX2FUMmFtMi13YWxlZ2NvcEgxVlROVDVSbGNVTTFmRGhxaVJSWDFGbExLTUd5TGVuMnVUR0hQaE9ETUsxV1R3VTB6VQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kreft"
+        }
+      ]
+    },
+    {
+      "id": "213236e6b9e9",
+      "title": "Robotkirurgi gir flere muligheter for pasienter med avansert kreft.",
+      "published": "2026-12-22T07:47:17+00:00",
+      "summary": "Robotkirurgi gir flere muligheter for pasienter med avansert kreft.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMWJBWWlBbHNTeFdaNjh0Zkg1RVdKQU5mTmJCQXRXc0Jjb2tzLTEyczF1NG9Sb2ZDcE5ZMTNzOU11MUc5ZXBDQl9tVVZjdy01dDM5MjUwSWNUQlkybE9IYUlQdE8wMUR2b3JxUXp0b0R0Z05wLUtNS2lqSUlURGJtUmVWM2V6bDBqamQ3Uw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kreft"
+        }
+      ]
+    },
+    {
+      "id": "e03b1f30dfb3",
+      "title": "Melanom påvist fra en mørk lesjon på høyre tå.",
+      "published": "2026-12-22T04:45:09+00:00",
+      "summary": "Melanom påvist fra en mørk lesjon på høyre tå.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOWNyV1djNGMzckRHMTlkZk1INUlVQ3J6S00tWUFHNnVqYXN1VWtlSDk0SU5IZGNrOHRiVEY3UlpXQkJfZGtRbVpMcWg5UEpPMFI0WTdfSURMQTNILVF0cmxXUXlsakVfdTBaamRZeGo2Z2pfZElENVg4SU9BLVNzLWtjX0g4RVNyQnNwZm1aMG9ONEJSLUpMUzd1ZDJOdEE?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "melanoma",
+          "keyword": "melanom"
+        }
+      ]
+    },
+    {
+      "id": "8caf98f69593",
+      "title": "Tegn på kreft fra mørke striper på hender og tånegler.",
+      "published": "2026-12-22T01:37:12+00:00",
+      "summary": "Tegn på kreft fra mørke striper på hender og tånegler.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNc25Bdy1vTklHOGJ2Q3VxX2sxWGVVM0ZxMkFUcEdzUkNFU2hOVjhPYmdmZkFrZnI3Mm1ZWURHSXNKNkxuVUR6UTRuMGNDU0ZDQ1ozZ0FpRDJneHJleDdjWEh6R2hDQTdUODBqOVNXQ2hFVkNEQTlBQXV2WDJka0wtazlPOA?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kreft"
+        }
+      ]
+    },
+    {
+      "id": "e108d30f7f4f",
+      "title": "En mørk flekk på tåen som varte i 10 år ble diagnostisert som polar melanom.",
+      "published": "2026-12-21T09:45:35+00:00",
+      "summary": "En mørk flekk på tåen som varte i 10 år ble diagnostisert som polar melanom.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNLUx2NDNBXzJjUjg3djhIYkVEZGlVRXBmZklRbEhBNlpIZ3E0S2dpaVhmenpic0pqc1B3OFRJUE5JM1RwS3h0alE2X3RQVGZOdUYxV3NxVV9EN1pQT2NsRU5NVTRRbjdDU2MzTzB1elV5MFBHeE1qbFJ5d29jVDN5QllVSi0tMTVkZTA1RmxhVWdqVWpGY25FRTl1emVORHA1OUJMVU93cw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "melanoma",
+          "keyword": "melanom"
+        }
+      ]
+    },
+    {
+      "id": "f3dc4de3033a",
+      "title": "En mann med en mørk flekk på tåen som hadde vært der i 10 år, fikk plutselig diagnosen farlig kreft.",
+      "published": "2026-12-21T07:02:21+00:00",
+      "summary": "En mann med en mørk flekk på tåen som hadde vært der i 10 år, fikk plutselig diagnosen farlig kreft.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSFprdlY1OFJqekFCWVRJMThvUER5anNCT2E3UlZXYklkNGJ1d08xS3lTN3BBcVpEQ0JZN0hoNEt4bEFRM2JPUENRX1Bxb1J6YlBEUEdJVnFQYUVQRmF3X3ZiT3BieTdBTWRiZzUxLWZSX25fNzFMYWMxWU9LSnBHdWFPLVduYWEzeUVRVG9UVUFWYzBSWkk1Qmg0Sk1UUXhlSUdn?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kreft"
+        }
+      ]
+    },
+    {
+      "id": "c38b33c54cbb",
+      "title": "Norsk studie viser lovende resultater for pasienter med føflekkreft (melanom) - Oslo Universitetssykehus",
+      "published": "2026-12-21T07:00:32+00:00",
+      "summary": "Norsk studie viser lovende resultater for pasienter med føflekkreft (melanom)&nbsp;&nbsp;Oslo Universitetssykehus",
+      "sources": [
+        {
+          "name": "Oslo Universitetssykehus",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcUJENGZocWdNLWZ1NmNqN1NnYWJRY0JGN2ZSVUc1Y2IzdTB0YWFBTm04NEJhTzhidHNXYmQwMk1NOUpBdFkyaWc1MnhyUnMzQmkwX1pUcVZUNlZ3MDV3SHZSM1lrTFZHemRyZjV0Si1aRTFrdUE3eGpTTVNtbUJCWEZkNGFKOEtOREhQVThzcw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "melanoma",
+          "keyword": "føflekkreft"
+        }
+      ]
     },
     {
       "id": "b7bd225d7bff",
