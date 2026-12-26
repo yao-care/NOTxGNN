@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Rotigotine. 10 predikerte indikasjoner."
 permalink: /news/rotigotine/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Nyheter om Rotigotine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Rotigotine?">
-<strong>Rotigotine</strong> har for tiden <strong>23 nyhetssaker</strong> og 10 predikerte indikasjoner.
+<strong>Rotigotine</strong> har for tiden <strong>26 nyhetssaker</strong> og 10 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Rotigotine med de sist
 <p><a href="{{ '/drugs/rotigotine/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (23)
+## Relaterte nyheter (26)
+
+### [Flere kvinner får diagnosen ADHD. Professor har sett hvordan den perfekte storm rammer på et bestemt tidspunkt i livet - Illustrert Vitenskap](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQem9pMTIzWWNJX18zV0w3LWJNa3BlZmszaGI3dWJ4cXRFNF96Yl9OampWXzhkQlc2YzRxb3ppWFJsdW5rNnFjb0g3ZndGeEwwdjdHQUcwUUFCc1dUYXJOUFN3aG8xOVJyVVJObHM3d0NqNDcwVm4tWFN2aGRPRzNwTmx6YjZ2NllvYkxnM1FUUmFyV3h0NTUtdURheVdmWkpaWUNSaVl3aXZQV3I4RkNTSnFaV0Z4VVhtZjRNSVRDYmtreDBsV0hwN2VBVHVWYmJ4dkxLUGNxVXE2ZlZ2eWc?oc=5)
+
+2026-12-26 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Sammenheng: “ADHD” → predikert indikasjon «ADHD (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Kilde: [Illustrert Vitenskap](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQem9pMTIzWWNJX18zV0w3LWJNa3BlZmszaGI3dWJ4cXRFNF96Yl9OampWXzhkQlc2YzRxb3ppWFJsdW5rNnFjb0g3ZndGeEwwdjdHQUcwUUFCc1dUYXJOUFN3aG8xOVJyVVJObHM3d0NqNDcwVm4tWFN2aGRPRzNwTmx6YjZ2NllvYkxnM1FUUmFyV3h0NTUtdURheVdmWkpaWUNSaVl3aXZQV3I4RkNTSnFaV0Z4VVhtZjRNSVRDYmtreDBsV0hwN2VBVHVWYmJ4dkxLUGNxVXE2ZlZ2eWc?oc=5)
+
+---
+
+### [Det er heller ikke risikofritt å slutte med ADHD-medisiner](https://news.google.com/rss/articles/CBMivAFBVV95cUxPYmZvNFgzVW1jVmxlSjFWRmNWX0k5REdfNGxHLWZLenlwbnI1R25qUzNWVjBtMEJZWndEMjR6TDNqX2RONy0wV2hSNUh1R3UxbG1oR2IxOWZ0Q1d2MTkwQUVSSVZSb3QzeUtyTllpdWF3VWFTZl8yd2JiZzlEM1RISXhiLXpGekNoZDRpem1PN0V2ajR0U3dlSGxWdzBtQWJKYllWZ3BlcmpISm5JZlNDMzRsUUVLajdJa3N5ZQ?oc=5)
+
+2026-12-22 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Sammenheng: “ADHD” → predikert indikasjon «ADHD (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Kilde: [Aftenposten](https://news.google.com/rss/articles/CBMivAFBVV95cUxPYmZvNFgzVW1jVmxlSjFWRmNWX0k5REdfNGxHLWZLenlwbnI1R25qUzNWVjBtMEJZWndEMjR6TDNqX2RONy0wV2hSNUh1R3UxbG1oR2IxOWZ0Q1d2MTkwQUVSSVZSb3QzeUtyTllpdWF3VWFTZl8yd2JiZzlEM1RISXhiLXpGekNoZDRpem1PN0V2ajR0U3dlSGxWdzBtQWJKYllWZ3BlcmpISm5JZlNDMzRsUUVLajdJa3N5ZQ?oc=5)
+
+---
 
 ### [Det er heller ikke risikofritt å slutte med ADHD-medisiner](https://news.google.com/rss/articles/CBMixgFBVV95cUxQWFBmYTNEV2ZBY3FRdzhYd0hiUi0yQlFfU1Nqcl9WZVhEaGh3ZU5BSkFBQ25PSzVOc0gyaG9FV1lhZGZuR3VlbjlGU1Y4Nk40bnNtdlFrLWV5LVRtSm10Ynp5MjVCcDJqak9rbXhqS21MYVRoeEdiMncwMWwxa1FWd0lZYXY1WTRTc25VQkZPdU4ydXlidVRTV3Q4QTZjWE1nMTlMMHU5YmdZdWM4MFRFcDJvdmY3NldVakNmVkJBNXdldy13c2c?oc=5)
 
@@ -51,6 +71,16 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Rotigotine med de sist
 <span class="news-basis">Sammenheng: “ADHD” → predikert indikasjon «ADHD (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Kilde: [Aftenposten](https://news.google.com/rss/articles/CBMixgFBVV95cUxQWFBmYTNEV2ZBY3FRdzhYd0hiUi0yQlFfU1Nqcl9WZVhEaGh3ZU5BSkFBQ25PSzVOc0gyaG9FV1lhZGZuR3VlbjlGU1Y4Nk40bnNtdlFrLWV5LVRtSm10Ynp5MjVCcDJqak9rbXhqS21MYVRoeEdiMncwMWwxa1FWd0lZYXY1WTRTc25VQkZPdU4ydXlidVRTV3Q4QTZjWE1nMTlMMHU5YmdZdWM4MFRFcDJvdmY3NldVakNmVkJBNXdldy13c2c?oc=5)
+
+---
+
+### [Studie: Tidlig ADHD-diagnose gir bedre skolegang - TV 2](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTG53YzQzUTdmQXpYUWVYTm44VXYxOE5ncDFMeXJoWHZIRndLS0JMVkVGNllsZkRzZi1UT3RZLUlZa1pIU2d3UTdyVFo0TzFKZHVac3ByY05meTdkM3pFa1RadG5Kbktfd3FHbmUzWWJTMkcxRGRwOG9VTjN1ME9vakE3a01LWkUwVzRj?oc=5)
+
+2026-12-21 <span class="news-indication-tag">ADHD</span>
+
+<span class="news-basis">Sammenheng: “ADHD” → predikert indikasjon «ADHD (attention deficit-hyperactivity disorder)» (L5)</span>
+
+Kilde: [TV 2](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTG53YzQzUTdmQXpYUWVYTm44VXYxOE5ncDFMeXJoWHZIRndLS0JMVkVGNllsZkRzZi1UT3RZLUlZa1pIU2d3UTdyVFo0TzFKZHVac3ByY05meTdkM3pFa1RadG5Kbktfd3FHbmUzWWJTMkcxRGRwOG9VTjN1ME9vakE3a01LWkUwVzRj?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om ADHD (attention deficit-hyperactivity disorder)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om ADHD (attention deficit-hyperactivity disorder). 21 saker, 5 relaterte legemidler."
+description: "Helsenyheter om ADHD (attention deficit-hyperactivity disorder). 24 saker, 5 relaterte legemidler."
 permalink: /news/attention-deficit-hyperactivity-disorder/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Nyheter om ADHD (attention deficit-hyperactivity disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om ADHD (attention deficit-hyperactivity disorder)?">
-<strong>ADHD (attention deficit-hyperactivity disorder)</strong> har for tiden <strong>21 nyhetssaker</strong> og 5 relaterte legemidler.
+<strong>ADHD (attention deficit-hyperactivity disorder)</strong> har for tiden <strong>24 nyhetssaker</strong> og 5 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">
@@ -41,13 +41,37 @@ Denne siden samler de siste helsenyhetene om «ADHD» og viser separat legemidle
 </ul>
 </div>
 
-## Relaterte nyheter (21)
+## Relaterte nyheter (24)
+
+### [Flere kvinner får diagnosen ADHD. Professor har sett hvordan den perfekte storm rammer på et bestemt tidspunkt i livet - Illustrert Vitenskap](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQem9pMTIzWWNJX18zV0w3LWJNa3BlZmszaGI3dWJ4cXRFNF96Yl9OampWXzhkQlc2YzRxb3ppWFJsdW5rNnFjb0g3ZndGeEwwdjdHQUcwUUFCc1dUYXJOUFN3aG8xOVJyVVJObHM3d0NqNDcwVm4tWFN2aGRPRzNwTmx6YjZ2NllvYkxnM1FUUmFyV3h0NTUtdURheVdmWkpaWUNSaVl3aXZQV3I4RkNTSnFaV0Z4VVhtZjRNSVRDYmtreDBsV0hwN2VBVHVWYmJ4dkxLUGNxVXE2ZlZ2eWc?oc=5)
+
+2026-12-26
+
+Kilde: [Illustrert Vitenskap](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQem9pMTIzWWNJX18zV0w3LWJNa3BlZmszaGI3dWJ4cXRFNF96Yl9OampWXzhkQlc2YzRxb3ppWFJsdW5rNnFjb0g3ZndGeEwwdjdHQUcwUUFCc1dUYXJOUFN3aG8xOVJyVVJObHM3d0NqNDcwVm4tWFN2aGRPRzNwTmx6YjZ2NllvYkxnM1FUUmFyV3h0NTUtdURheVdmWkpaWUNSaVl3aXZQV3I4RkNTSnFaV0Z4VVhtZjRNSVRDYmtreDBsV0hwN2VBVHVWYmJ4dkxLUGNxVXE2ZlZ2eWc?oc=5)
+
+---
+
+### [Det er heller ikke risikofritt å slutte med ADHD-medisiner](https://news.google.com/rss/articles/CBMivAFBVV95cUxPYmZvNFgzVW1jVmxlSjFWRmNWX0k5REdfNGxHLWZLenlwbnI1R25qUzNWVjBtMEJZWndEMjR6TDNqX2RONy0wV2hSNUh1R3UxbG1oR2IxOWZ0Q1d2MTkwQUVSSVZSb3QzeUtyTllpdWF3VWFTZl8yd2JiZzlEM1RISXhiLXpGekNoZDRpem1PN0V2ajR0U3dlSGxWdzBtQWJKYllWZ3BlcmpISm5JZlNDMzRsUUVLajdJa3N5ZQ?oc=5)
+
+2026-12-22
+
+Kilde: [Aftenposten](https://news.google.com/rss/articles/CBMivAFBVV95cUxPYmZvNFgzVW1jVmxlSjFWRmNWX0k5REdfNGxHLWZLenlwbnI1R25qUzNWVjBtMEJZWndEMjR6TDNqX2RONy0wV2hSNUh1R3UxbG1oR2IxOWZ0Q1d2MTkwQUVSSVZSb3QzeUtyTllpdWF3VWFTZl8yd2JiZzlEM1RISXhiLXpGekNoZDRpem1PN0V2ajR0U3dlSGxWdzBtQWJKYllWZ3BlcmpISm5JZlNDMzRsUUVLajdJa3N5ZQ?oc=5)
+
+---
 
 ### [Det er heller ikke risikofritt å slutte med ADHD-medisiner](https://news.google.com/rss/articles/CBMixgFBVV95cUxQWFBmYTNEV2ZBY3FRdzhYd0hiUi0yQlFfU1Nqcl9WZVhEaGh3ZU5BSkFBQ25PSzVOc0gyaG9FV1lhZGZuR3VlbjlGU1Y4Nk40bnNtdlFrLWV5LVRtSm10Ynp5MjVCcDJqak9rbXhqS21MYVRoeEdiMncwMWwxa1FWd0lZYXY1WTRTc25VQkZPdU4ydXlidVRTV3Q4QTZjWE1nMTlMMHU5YmdZdWM4MFRFcDJvdmY3NldVakNmVkJBNXdldy13c2c?oc=5)
 
 2026-12-22
 
 Kilde: [Aftenposten](https://news.google.com/rss/articles/CBMixgFBVV95cUxQWFBmYTNEV2ZBY3FRdzhYd0hiUi0yQlFfU1Nqcl9WZVhEaGh3ZU5BSkFBQ25PSzVOc0gyaG9FV1lhZGZuR3VlbjlGU1Y4Nk40bnNtdlFrLWV5LVRtSm10Ynp5MjVCcDJqak9rbXhqS21MYVRoeEdiMncwMWwxa1FWd0lZYXY1WTRTc25VQkZPdU4ydXlidVRTV3Q4QTZjWE1nMTlMMHU5YmdZdWM4MFRFcDJvdmY3NldVakNmVkJBNXdldy13c2c?oc=5)
+
+---
+
+### [Studie: Tidlig ADHD-diagnose gir bedre skolegang - TV 2](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTG53YzQzUTdmQXpYUWVYTm44VXYxOE5ncDFMeXJoWHZIRndLS0JMVkVGNllsZkRzZi1UT3RZLUlZa1pIU2d3UTdyVFo0TzFKZHVac3ByY05meTdkM3pFa1RadG5Kbktfd3FHbmUzWWJTMkcxRGRwOG9VTjN1ME9vakE3a01LWkUwVzRj?oc=5)
+
+2026-12-21
+
+Kilde: [TV 2](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTG53YzQzUTdmQXpYUWVYTm44VXYxOE5ncDFMeXJoWHZIRndLS0JMVkVGNllsZkRzZi1UT3RZLUlZa1pIU2d3UTdyVFo0TzFKZHVac3ByY05meTdkM3pFa1RadG5Kbktfd3FHbmUzWWJTMkcxRGRwOG9VTjN1ME9vakE3a01LWkUwVzRj?oc=5)
 
 ---
 

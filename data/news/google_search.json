@@ -1,330 +1,265 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-26T16:15:42.479070+00:00",
-  "count": 38,
+  "fetched_at": "2026-12-26T20:47:42.028089+00:00",
+  "count": 18,
   "queries": [
-    "koronarsykdom",
-    "kortisonindusert osteoporose",
-    "kransåresykdom",
-    "kreft",
-    "kronisk bihulebetennelse",
-    "kronisk hepatitt B",
-    "kronisk hepatitt C",
-    "kronisk myelogen leukemi",
-    "kronisk rhinosinusitt",
-    "kronisk sinusitt",
-    "kronisk ticslidelse",
-    "krupp",
-    "kryptokokkmeningitt",
-    "kuldeallergi",
-    "kuldeurtikaria",
-    "kutant T-cellelymfom",
-    "kviser",
-    "kyssesyke",
-    "lagoftalmus",
-    "langerhanscellehistiocytose",
-    "laryngitt",
-    "laryngotrakeitt",
-    "lavt antall blodplater",
-    "leverikte",
-    "lewylegemedemens",
-    "likfingre",
-    "livmorligamentadenokarsinom",
-    "livmorpolypp",
-    "luftrørsforsnevring",
-    "lumbal spinalstenose",
-    "lungehamartom",
-    "lungehinnekreft",
-    "lungehypertensjon",
-    "lymfangiektasi",
-    "lymfangioleiomyomatose",
-    "lymfosarkom",
-    "magesekklammelse",
-    "magesår",
-    "magesårsykdom",
-    "malaria tropica",
-    "malign nefrosklerose",
-    "malignt glaukom",
-    "malignt melanom",
-    "mangel på vitamin D",
-    "manisk bipolar lidelse",
-    "manisk episode",
-    "medial halscyste",
-    "median arcuate ligament-syndrom",
-    "megaloblastanemi",
-    "melanom",
-    "meningokokker",
-    "meningokokkinfeksjon",
-    "meningokokksepsis",
-    "mesoteliom i lungehinnen",
-    "metakromatisk leukodystrofi",
-    "metastaser",
-    "metastatisk kreft",
-    "methemoglobinemi",
-    "migrene",
-    "moderat multiminicore-sykdom med håndaffeksjon"
+    "vasospastisk angina",
+    "venesykdom",
+    "venookklusiv leversykdom",
+    "ventrikkelseptumdefekt",
+    "venøs tromboembolisme",
+    "vibrio",
+    "vibrioinfeksjon",
+    "viral hjernehinnebetennelse",
+    "vitamin D-mangel",
+    "vitaminmangel",
+    "von Gierkes sykdom",
+    "yrkesrelatert eksem",
+    "ytre øregangsbetennelse",
+    "Øyesykdom",
+    "åpenvinkelglaukom",
+    "åreknuter",
+    "åreknuter i bekkenet",
+    "øsofaguskandidiasis",
+    "øsofagussår",
+    "øsofagusvaricer uten blødning",
+    "16p11.2-mikrodelesjonssyndrom",
+    "22q13-deletjonssyndrom",
+    "ADA-mangel",
+    "ADHD",
+    "AL-amyloidose",
+    "ALCAPA",
+    "Aarskog-Scott-syndrom",
+    "Aarskog-syndrom",
+    "Aarskogs syndrom",
+    "Abnormal gastrinsekresjon",
+    "Adenomatoid tumor i pleura",
+    "Agorafobi",
+    "Akne",
+    "Akrodermatitis chronica atrophicans",
+    "Akutt intermittent porfyri",
+    "Akutt intermitterende porfyri",
+    "Alvorlig ikke-proliferativ diabetisk retinopati",
+    "Amenoré",
+    "Amyotrofisk lateral sklerose",
+    "Anafylaksi",
+    "Ankyloserende spondylitt",
+    "Atrofoderma vermiculata",
+    "Autoimmun oofoitt",
+    "Autosomal trombocytopeni med normale blodplater",
+    "Bacteroidaceae-infeksjon",
+    "Bakteriell artritt",
+    "Bekhterev",
+    "Bekhterevs sykdom",
+    "Benign paroksysmal torticollis hos spedbarn",
+    "Bilateral parasagittal parieto-occipital polymikrogyri",
+    "Blau syndrom",
+    "Blaus syndrom",
+    "Brakydaktyli-syndaktyli-syndrom",
+    "Brenner-tumor",
+    "Bronkitt",
+    "Brystkreft hos kvinner",
+    "Bulbær polio",
+    "Bulbær poliomyelitt",
+    "C1-hemmermangel",
+    "CETP-mangel"
   ],
-  "failed": 7,
+  "failed": 0,
   "news": [
     {
-      "id": "d394cca06905",
-      "title": "To eldre pasienter gjennomgikk mitralventilreparasjon uten åpen hjertekirurgi. - Vietnam.vn",
-      "published": "2026-12-26T14:00:56+00:00",
-      "summary": "To eldre pasienter gjennomgikk mitralventilreparasjon uten åpen hjertekirurgi.&nbsp;&nbsp;Vietnam.vn",
+      "id": "07d9a32493b1",
+      "title": "Hvordan er vitamin D relatert til overlevelsesraten for kreftpasienter? - Vietnam.vn",
+      "published": "2026-12-24T12:37:04+00:00",
+      "summary": "Hvordan er vitamin D relatert til overlevelsesraten for kreftpasienter?&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWW82Ynczbmh0eWFLZW40UlNjb25pSXhlSnZvSlltaEpXNkIzdVlGbnN0ZmhBQTVLRFNEY0V3bDgzUW9Sb1VTV0ZrZzZ4Q3c3WWpDdHBjUERiZTUwX29HaUp5R2xPOGpZVXZ3X1Y2dGFZMzVwenNKcjhoYTFwcEVJa0owQXNXOW1lOEJPQ1JvTkRtbVZjZGF5Zm5la1U?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeEljRTFmMUNXY3JubnNtZzBmd0dDSDY5MDRzNnBKSkZYZlpBS1cxM2lRRy1YMmdTSFlXcEhIX3d0VGdfajRfbWJjam9ESndZR0FvRDYyZDZRYWxHRGZHalFXcG15LW5IWk5PUnRtOWZlbmtiaWpyT2x2Wk5QZWVILWpodnlrYkk4Vzd3R0VwcDJrZ2ZiWFE?oc=5"
         }
       ],
-      "query": "koronarsykdom"
+      "query": "vitamin D-mangel"
     },
     {
-      "id": "4f9fc2b4de3e",
-      "title": "(+) Bjørnar (74) mistet kona til kreft – 15 år senere fikk han selv kreft - folkebladet.no",
-      "published": "2026-12-26T10:31:26+00:00",
-      "summary": "(+) Bjørnar (74) mistet kona til kreft – 15 år senere fikk han selv kreft&nbsp;&nbsp;folkebladet.no",
+      "id": "9971e9bfdead",
+      "title": "(+) Folk med lite D-vitamin sover dårligere - Psykologisk.no",
+      "published": "2026-12-20T05:00:00+00:00",
+      "summary": "(+) Folk med lite D-vitamin sover dårligere&nbsp;&nbsp;Psykologisk.no",
       "sources": [
         {
-          "name": "folkebladet.no",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMlpHOTM4emRTelVDeHhKbXBlR19GRkRkZkpLeDhhSHVHVFVrdjJzQlg5Y1lNQ2JYVnRNUGVLUWZXdDAyNWN0dnF2dTA0R3NSUEh4U1RYZUFGTzdJaG1KQTRvLWVfYy1vb0lCYzYyVjYwMk9oNl9sd00yQlhzSFZCYWRFY2F0NXZSRlNYdVhYcWlBZkJNTGV5cTVkbnJmRjR3WkxDWUdDRlhNd0ZWRG1ZQg?oc=5"
+          "name": "Psykologisk.no",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV3BjMkdfT2VMeWhHS2RXSlFrdnBLRG54WW1yaUxONjg0b1lVbW41ZXBJczNsQWpuTTZWV1EyQ0VfZDZ1MzNVdGVMekZEcnZIeWkzTGFjVzZqclZBd21ZbndTRlc3Q21Nc1J1TkoxSUUzQk13ejUzN1V5RlZER2pIRTk4aWlvcWJ6?oc=5"
         }
       ],
-      "query": "kreft"
+      "query": "vitamin D-mangel"
     },
     {
-      "id": "7ad0585df459",
-      "title": "Kreft, UNN | – Da jeg så telefonnummeret, skjønte jeg at helvete var løs - Nordlys",
-      "published": "2026-12-26T06:55:02+00:00",
-      "summary": "Kreft, UNN | – Da jeg så telefonnummeret, skjønte jeg at helvete var løs&nbsp;&nbsp;Nordlys",
+      "id": "e99612f9231c",
+      "title": "Loppa lever med kronisk øyesykdom: – Relativt vanlig - Hest.no",
+      "published": "2026-12-20T11:55:27+00:00",
+      "summary": "Loppa lever med kronisk øyesykdom: – Relativt vanlig&nbsp;&nbsp;Hest.no",
       "sources": [
         {
-          "name": "Nordlys",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZEZPbEZfOU1saTJUUmNERHJtUUFxOVBDN3FRbVlwbFMxcmNsalQ3Z0NubFptRzFheUhrMVREaVZkb0gtN2k4d1VaLVU0bkVKSWsyZEJTWVdBc0FicUFrUXA1NHh4eTZkQUxkYmNFSVFHSGNLellWSUtpbEtZMm9mS2ZfYklsbG1pV0M0eEd5RlVQLXA1MUlsMg?oc=5"
+          "name": "Hest.no",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZzVkV1R6S21qbVBBQm5wYVUwdnVEQ0IweWJXWXBkS2QxU1VfMDlGZ1JOdzM3UFZVVEpwWVJFeHB1Z3lCN3dBSlctMXR0Vl9MVGRWNWEtNng2bUMxX2NlVk5QeTE0SGIweDdUSElHZmx2ZU5icENISlJJeDJHcUJqaUFR?oc=5"
         }
       ],
-      "query": "kreft"
+      "query": "Øyesykdom"
     },
     {
-      "id": "063789cba7c0",
-      "title": "Ny test: Kan inneholde stoffer som knyttes til kreft - DinSide",
-      "published": "2026-12-26T05:18:34+00:00",
-      "summary": "Ny test: Kan inneholde stoffer som knyttes til kreft&nbsp;&nbsp;DinSide",
+      "id": "c0630603bcf5",
+      "title": "Dagligvarekjedene er tatt med buksene nede. Skam dere! - Finansavisen",
+      "published": "2026-12-23T12:53:17+00:00",
+      "summary": "Dagligvarekjedene er tatt med buksene nede. Skam dere!&nbsp;&nbsp;Finansavisen",
       "sources": [
         {
-          "name": "DinSide",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMVZic0JSWGVoc1ZCN2FKaGxrdkhBVnpub2VtU1FueU04WHdQZHltS3o0SmVzaDFXOHNZM2x3YTA0WWF0N1RIQlh4cUlwakZNYzc5WGhtQ0VkUmk4SkhYTHRsbkhSS280QVhGMkYyR0UxeFlRbUF2TVpNSUdtYkc1amFxTG9ocWV0eEZDUnpLQUtJM2tCOXFEbw?oc=5"
+          "name": "Finansavisen",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZVJ3aXdPZU0tYVlwcXI0Ry15U3RJZC1oT3hUcWd4M182UHUzRkpBcEpvSVNqeFI4TThEWWJGQ0l5SHBRYjJnWTY5MEpnekZQTl8tbGVZSTh3MzFSMzJ6bkJmd09nNWJIaWJDY3p2SEMtd3poOFp5MkpUZFpGUDFIMWFIMm1YNmNxVWVwYnI5VnFYbVdLM20xYWhZRjdQSW5HOXM5YUN5bllZZHc?oc=5"
         }
       ],
-      "query": "kreft"
+      "query": "åreknuter"
     },
     {
-      "id": "a0490302aecb",
-      "title": "Kreft, Randaberg | Dette har fått Anne gjennom den tøffe tiden: – Det gjelder å se de positive sidene - Bygdebladet",
-      "published": "2026-12-26T04:00:00+00:00",
-      "summary": "Kreft, Randaberg | Dette har fått Anne gjennom den tøffe tiden: – Det gjelder å se de positive sidene&nbsp;&nbsp;Bygdebladet",
+      "id": "6531e8daa993",
+      "title": "Bakrommets alko ego Fernet Brancas hyllest av utelivet i hovedstaden - Dagsavisen",
+      "published": "2026-12-23T09:24:38+00:00",
+      "summary": "Bakrommets alko ego Fernet Brancas hyllest av utelivet i hovedstaden&nbsp;&nbsp;Dagsavisen",
       "sources": [
         {
-          "name": "Bygdebladet",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbTR1MHVUT3ZsSXFCd2VoQUh5STRTUWwxOWpka3Q0M1psRG9UX3U3VUx5clhJMU5sczFBYjl5R1BnaU1WOEg1QWNoWXFDWGE3SGlwN0ZWMG1sXzJKWEVGYTNtT1g2WHZQMThwYV9fdzVXRTFjLVF0aU4yV2h6U1hET05aSnk5Uk9yTnlWT243TG16NGk5LVJxb2c5ZXk2M1dvVzYyNTY3Mk13TEZ1Yjc1R2ItMVZQNjl1OXBSSFZn?oc=5"
+          "name": "Dagsavisen",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZmxVS3pnUVhsQmFPZ25uV0Zxa21RdFpEUklsS09IMmxZc0gxZ01XZ0dISURnX3I4bUVhOFRaR0VtWEFoRC1BSWkzODVCS3dWZGtpb3RFX2QtYUdDaXRaSkFINjhZV1NUczd5anpSdFduYmRLNnNlTXA1R1YxZFRHUmszUjNvNzV6X0tsamNKeXpxSjRrVDZ1ZWtNNkV2c2hrN1dCYXJzR2dKY25ybF9reUUxVQ?oc=5"
         }
       ],
-      "query": "kreft"
+      "query": "åreknuter"
     },
     {
-      "id": "eab4ee1d0cdb",
-      "title": "(+) Tallak (22) fikk sjokkbeskjeden: – Jeg tenkte at dette stemmer ikke - agderposten.no",
-      "published": "2026-12-26T03:00:00+00:00",
-      "summary": "(+) Tallak (22) fikk sjokkbeskjeden: – Jeg tenkte at dette stemmer ikke&nbsp;&nbsp;agderposten.no",
-      "sources": [
-        {
-          "name": "agderposten.no",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcUFrZXp0VHNFbkpISjBJcVZqTWZOaVFqRmVZczByZTJIUHkyTmdnT0V0OTI4UkR1eWRHbnowVWotc2tsUjA0UnlSTWRpdHhtblV6ZWN1REphVXd3LTQyNnZnYXpxOHd6U0xpMktBVXQtNDBXakhjSUthQVhxX0Jpc0IzTU9HLVpZcFNzdkFWc0NQMVVzemtHaU5EcVA5QTJvcDhDcHBvYw?oc=5"
-        }
-      ],
-      "query": "kreft"
-    },
-    {
-      "id": "e46f81a07a24",
-      "title": "Fikk diagnosen tykktarmskreft i en alder av 17 år. - Vietnam.vn",
-      "published": "2026-12-26T02:42:23+00:00",
-      "summary": "Fikk diagnosen tykktarmskreft i en alder av 17 år.&nbsp;&nbsp;Vietnam.vn",
+      "id": "f7b236e34628",
+      "title": "Med temperaturene som stuper, advarer leger om fem prinsipper for å beskytte kardiovaskulær helse og forhindre hjerneslag. - Vietnam.vn",
+      "published": "2026-12-20T07:57:23+00:00",
+      "summary": "Med temperaturene som stuper, advarer leger om fem prinsipper for å beskytte kardiovaskulær helse og forhindre hjerneslag.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zeUU0UzFfQ09HZ2NGMnV5N0JBdWt4OXNzdDBWSEJQQ0ppN3F5TWdCZjdVYWtUbjZWZnlOZXpBV0lGd3lQNG5ZSWVIdlZsVW41aXFxd19tV242Z0FyWjI0VmxpZ0MzazBYYXc?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUEtxU0Z2bE9rQ1dHT0h1NTNWbEdZUXBtSC05bkJKODE3TUhYejZvTzlOSWR6UWdUa0ZNU0hxT2ZCcVNqc2pHbUF1MTVEVmtzbExaay14a1YwdVdrWTZoOEhKV1Znek1kclYyZ0dMT2k4SUsxWVUyTVc4akdyQmE3MU51SlllQnFLbVJHbmZTM3RjQ21NNThmczFrdXg1U2FEUGFxTA?oc=5"
         }
       ],
-      "query": "kreft"
+      "query": "åreknuter"
     },
     {
-      "id": "03fa626224a6",
-      "title": "Helse, Moelv | Børre (75) mistet kona brått: – Livet må gå videre - Ringsaker Blad",
-      "published": "2026-12-25T23:55:17+00:00",
-      "summary": "Helse, Moelv | Børre (75) mistet kona brått: – Livet må gå videre&nbsp;&nbsp;Ringsaker Blad",
+      "id": "e7068732704f",
+      "title": "Flere kvinner får diagnosen ADHD. Professor har sett hvordan den perfekte storm rammer på et bestemt tidspunkt i livet - Illustrert Vitenskap",
+      "published": "2026-12-26T08:00:00+00:00",
+      "summary": "Flere kvinner får diagnosen ADHD. Professor har sett hvordan den perfekte storm rammer på et bestemt tidspunkt i livet&nbsp;&nbsp;Illustrert Vitenskap",
       "sources": [
         {
-          "name": "Ringsaker Blad",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQVlhdUctNjFiY0dOYVZiVkhkQmQ2cTNsM1pRN2xnYUJsZ2RGM2pBMDdCM2pPZkROdFBkZUYycEN0N2Y5aVRfM2Eyck5Eb1NCUWtObkVDS3Q2QkJOTVFQQ1dIWkFhVWFZaWMyTmtQaTdtU1Z4VWRwRDlrT1ppb1gwWWlEY1FRMDNhenQ1WHJaTTFoMWc?oc=5"
+          "name": "Illustrert Vitenskap",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQem9pMTIzWWNJX18zV0w3LWJNa3BlZmszaGI3dWJ4cXRFNF96Yl9OampWXzhkQlc2YzRxb3ppWFJsdW5rNnFjb0g3ZndGeEwwdjdHQUcwUUFCc1dUYXJOUFN3aG8xOVJyVVJObHM3d0NqNDcwVm4tWFN2aGRPRzNwTmx6YjZ2NllvYkxnM1FUUmFyV3h0NTUtdURheVdmWkpaWUNSaVl3aXZQV3I4RkNTSnFaV0Z4VVhtZjRNSVRDYmtreDBsV0hwN2VBVHVWYmJ4dkxLUGNxVXE2ZlZ2eWc?oc=5"
         }
       ],
-      "query": "kreft"
+      "query": "ADHD"
     },
     {
-      "id": "cb83aa365675",
-      "title": "Helse, Rotnes | Kreftprøven lå lenge på bordet – den reddet trolig livet til Ådne (59) - Varingen",
-      "published": "2026-12-25T23:05:00+00:00",
-      "summary": "Helse, Rotnes | Kreftprøven lå lenge på bordet – den reddet trolig livet til Ådne (59)&nbsp;&nbsp;Varingen",
+      "id": "2a50807cee28",
+      "title": "– For meg har diagnosen alltid vært en styrke - vaganavisa.no",
+      "published": "2026-12-25T20:00:00+00:00",
+      "summary": "– For meg har diagnosen alltid vært en styrke&nbsp;&nbsp;vaganavisa.no",
       "sources": [
         {
-          "name": "Varingen",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcVpQelNrZldHdjRtM3R4NXFBVVAyaW1ueEVCZURyeUlMa2tpZmlzaTJYbHp3ZjI4THZmVVFtVTRJRVdDeUZGa2FTWU94RXZkemNjN0xQMVU1cGpBWG9KUGNldmdxU2didFZCamFJYjhIa2w1a3JYQUlRaUdlV2tmN0tHQ21jdURkVXRjaUkwOU1xMW5ROFNPeTdUYkFPWFRxNXU2cmJUSQ?oc=5"
+          "name": "vaganavisa.no",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaFU0cWVKdV8tc2tCWTc5eHctd0plc1hEbzcxVWp2UGc4d210WXlpY3kzSW5IeHVrSFhla2FpMHJyRzQtNEJfWDZmSjYyMVp4Z1VoYlM3Mld3S2FwZDhXZ042aTAzM3NILS15VVQ5MUU3WVFqOVRwZGtjZDdDSlRQQkFleVc0LXVzRVd2Zmo1TlRiQUJHNVVjUGtlZUE4RndIaTk3Zmx6ZHdTM2pEX1ZzNVZIaVVSOVVYNUNNZE9wWF9MUTZkdUZ3VkJSRUc?oc=5"
         }
       ],
-      "query": "kreft"
+      "query": "ADHD"
     },
     {
-      "id": "4a9f2fd8196b",
-      "title": "An Giang styrker kreftscreening og tidlig oppdagelse. - Vietnam.vn",
-      "published": "2026-12-25T13:46:01+00:00",
-      "summary": "An Giang styrker kreftscreening og tidlig oppdagelse.&nbsp;&nbsp;Vietnam.vn",
+      "id": "ebfa3a5d3a34",
+      "title": "Slik påvirket covid-perioden barn og unges mentale helse - Forskning.no",
+      "published": "2026-12-24T23:02:39+00:00",
+      "summary": "Slik påvirket covid-perioden barn og unges mentale helse&nbsp;&nbsp;Forskning.no",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOGg2VlVDRHBVWmpCLWpTM3RsTlZsVXEyZEdkYzhVd0ZCRGhaR2Q5SDdlX0hxQndFNFZ5SFZyQUpOaF92T1pzYV9xd1E3d2p2ZUZzeUlfRUJjMzJmVUl4VjNtV0FjT3hnMjYtM2tKUmYwSko1R0lhS0JKeVBOTjJqMXZB?oc=5"
+          "name": "Forskning.no",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcFhYNUlUT3dXeGpZM252S253LVVRUGJzRVR6Z2JvQU42V3ctMXhrMWIxQ1JtWmkyaUgyNkRVS1NKRURvUEhESVo3di1LTXRiOWRqYThob1JkbkJPSFlUbUNPdmlObnN1ck9sWjNiRkFKUE0xeFplamtGdHNaTTNROXBrUWh3bzVUSkpjOHQ2aHRNSkluT0M4cUstYmV5OEZ0S0RiQ3JSSkhOaXZRWk9jR3dGcVp1RnlF?oc=5"
         }
       ],
-      "query": "kreft"
+      "query": "ADHD"
     },
     {
-      "id": "b61d2b834844",
-      "title": "Sofie (24) opplevde det verste et barn kan oppleve: - Det blir aldri det samme - Telemarksavisa",
-      "published": "2026-12-25T12:50:06+00:00",
-      "summary": "Sofie (24) opplevde det verste et barn kan oppleve: - Det blir aldri det samme&nbsp;&nbsp;Telemarksavisa",
-      "sources": [
-        {
-          "name": "Telemarksavisa",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWU9kRWZlYnRQQmdsNlJhYU1TWVFiU2g0cl8xLVBZY3llTzl3aGd2VUxWSFQ2RXBPMzZTRjR4MXJwR0xZQmtObFFJWUd2bEY3MjNqSm1qbTRvZXNqQmJLdzhSYUVFX3hqZEJadkphQl95MUJIbnZGbDBrVDZjRDBWcTI3UHZlMWtUUU1z?oc=5"
-        }
-      ],
-      "query": "kreft"
-    },
-    {
-      "id": "f57759e3ba30",
-      "title": "Sport, Svømming | Smiler igjen etter sykdomsmarerittet: – Hatt lyst til å gi opp flere ganger - Halden Arbeiderblad",
-      "published": "2026-12-20T17:54:36+00:00",
-      "summary": "Sport, Svømming | Smiler igjen etter sykdomsmarerittet: – Hatt lyst til å gi opp flere ganger&nbsp;&nbsp;Halden Arbeiderblad",
-      "sources": [
-        {
-          "name": "Halden Arbeiderblad",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMTJOT0NNV3RHd0ZSdmJBZVo1aEQxVkc2N1hYVWszcVNsbzRvOEJPNzNUS0oxSVJ4MVZwaHFSM0doVlRMbDgwQmJjOTAwOHNRZnF6SURvekpfQWFoSVlVc2RYMXAtWVEwcWhYNkpvZ1FTZU1MQ21NSUJtV0tnZHIyRFJENDNjN0lFR2NtbENoeHNxNFRnbUFvRmgtdEdYNFduV3daUm1nUElmbFhyamRJMw?oc=5"
-        }
-      ],
-      "query": "kronisk bihulebetennelse"
-    },
-    {
-      "id": "02b9fb755cd0",
-      "title": "Få kontroll på hepatitt B før det er for sent. - Vietnam.vn",
-      "published": "2026-12-24T12:20:26+00:00",
-      "summary": "Få kontroll på hepatitt B før det er for sent.&nbsp;&nbsp;Vietnam.vn",
+      "id": "ee9db7e6e783",
+      "title": "Korte videoer holder elevene sittende stille i timevis, så hvorfor klarer de ikke å konsentrere seg i timen? - Vietnam.vn",
+      "published": "2026-12-23T00:46:13+00:00",
+      "summary": "Korte videoer holder elevene sittende stille i timevis, så hvorfor klarer de ikke å konsentrere seg i timen?&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE14aG9xcHpTM0J2bXZJODZDZ2tBWTNLZzJWWnZNN0JPNXZnVk1ISTJQSVJGVnBjRzNYSnhfSkZNc3l0SVVXN0lNZjZVUzJpcWR1a0pTYVpHY3Q2REZjbm9BcnhBdWFhZnNsUjhFRGI1M1FnTEE?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNU0E5WG81SnF3ZXZFWHlicl9zdTJfa3FvSkxEN3hGMlJvdVMyRXc4NXpXbW9fVzdqSlVhMVhueDl3SEdvakQ4cEJwSFR5WHZYTVZJVmdQZHFEVGs2cGZ2V1ZzR0dubGJZRmVlOWxyMDlpOEZmT2dEaHVpNWRodHJhTmdSc1F3VkR0cWZTZWxHQjBxc0dFdjdNQU1GRWtzdkZpcFJldw?oc=5"
         }
       ],
-      "query": "kronisk hepatitt B"
+      "query": "ADHD"
     },
     {
-      "id": "8a260e3cb59f",
-      "title": "10 vitenskapelige gjennombrudd i 2026: Fra AI-revolusjonen i matematikk til kreftbehandlinger. - Vietnam.vn",
-      "published": "2026-12-24T03:40:14+00:00",
-      "summary": "10 vitenskapelige gjennombrudd i 2026: Fra AI-revolusjonen i matematikk til kreftbehandlinger.&nbsp;&nbsp;Vietnam.vn",
+      "id": "1d40cbf64ed0",
+      "title": "Det er heller ikke risikofritt å slutte med ADHD-medisiner - Aftenposten",
+      "published": "2026-12-22T22:49:31+00:00",
+      "summary": "Det er heller ikke risikofritt å slutte med ADHD-medisiner&nbsp;&nbsp;Aftenposten",
+      "sources": [
+        {
+          "name": "Aftenposten",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYmZvNFgzVW1jVmxlSjFWRmNWX0k5REdfNGxHLWZLenlwbnI1R25qUzNWVjBtMEJZWndEMjR6TDNqX2RONy0wV2hSNUh1R3UxbG1oR2IxOWZ0Q1d2MTkwQUVSSVZSb3QzeUtyTllpdWF3VWFTZl8yd2JiZzlEM1RISXhiLXpGekNoZDRpem1PN0V2ajR0U3dlSGxWdzBtQWJKYllWZ3BlcmpISm5JZlNDMzRsUUVLajdJa3N5ZQ?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "b10a5e54fbc6",
+      "title": "Fra dr. Google til dr. TikTok - Dagens Medisin",
+      "published": "2026-12-22T06:07:00+00:00",
+      "summary": "Fra dr. Google til dr. TikTok&nbsp;&nbsp;Dagens Medisin",
+      "sources": [
+        {
+          "name": "Dagens Medisin",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVFdUZ3hxY1ZLRU92VFBPbTBxeHRfaTIySjh5WnV4bm5RX3Bla1M1akxEeDhCRVdBVlduRnhRYy0wU1BaSldjelZzYjF2MnQtVzFHWXp2VFFJTkljNlVJTmlZZHVnVDFtM0NZTUYzNHRXdmV2WDdNWW5MS3hjT0cyYnpERy1NQXljUnBwVHI5aS1mU1RzdEsyelRkZ2V1OWE5ek9SNVNqZjRFdGVD?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "59069a5e4c12",
+      "title": "Studie: Tidlig ADHD-diagnose gir bedre skolegang - TV 2",
+      "published": "2026-12-21T03:40:30+00:00",
+      "summary": "Studie: Tidlig ADHD-diagnose gir bedre skolegang&nbsp;&nbsp;TV 2",
+      "sources": [
+        {
+          "name": "TV 2",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTG53YzQzUTdmQXpYUWVYTm44VXYxOE5ncDFMeXJoWHZIRndLS0JMVkVGNllsZkRzZi1UT3RZLUlZa1pIU2d3UTdyVFo0TzFKZHVac3ByY05meTdkM3pFa1RadG5Kbktfd3FHbmUzWWJTMkcxRGRwOG9VTjN1ME9vakE3a01LWkUwVzRj?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "751b012ffb8b",
+      "title": "Anna har to barn med autisme og ADHD: – Jeg sliter med en følelse av urettferdighet over at jeg må ofre så mye - kk.no",
+      "published": "2026-12-20T21:30:00+00:00",
+      "summary": "Anna har to barn med autisme og ADHD: – Jeg sliter med en følelse av urettferdighet over at jeg må ofre så mye&nbsp;&nbsp;kk.no",
+      "sources": [
+        {
+          "name": "kk.no",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSkpoaHh4VE83RUY5bUtIOVQxTy1HWWtUdlY5eTRlWmpXdVBNdEdvLUdhM1FWUjhsT3hXdWFndVRLVjRab0U3Q3poaThFeGlNTkZCNC1LbFBQdjdlZEFlZjNpbEF0UmpONU9heGx4QjMyWmVvaUE5aFFNQk5BeVVvZ180bEZSZWd2RF9HZHY4cE4wNDVvMERMQThMTFEzOGpxN2FfNi02alZyRDRscUNmdjF6VHUxWndENVNSR3BySWRERmxsOENsWDE0cmRIWm5VRUhlLVVyaw?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "d231bb6c21bd",
+      "title": "Skuespilleren Bruce Willis mister gradvis evnen til å snakke. - Vietnam.vn",
+      "published": "2026-12-25T02:26:07+00:00",
+      "summary": "Skuespilleren Bruce Willis mister gradvis evnen til å snakke.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOGVHNFl4YUc4TzJ1YVlRa043UjVHN1J3SUxlRktsMmkydm5leXU2MHRrVEtxaUJrR0o5S1RERVdLbGR3WS10aUVNTGFKSkZIYzJQdmFGNkprdlNmdWhvc2kxMzlGcW5Ka2VMUmhaTHdVWlNCWUJTbFhwU3Uyc09SVW1KYU5uRktCTnR3M1dlaWJLdVpDUm5vTkpYYUZVZzNhYnB4N1FYaVduWi1rUTdjbUNOSno?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5veFBjR0FXVHU3dlRUQmJNdlRCU1Q4X0RVSUY1QVB3VGJ5OUpWeTRNV3NYTVp0Tnl2NG91dHp6bk94NEp5Z1UtMnRWZ3BQQXFDRG5ETzE3b1ZBVnJWTmtPVU0zd3JJRGlYal9LTTRnNUtUUUJW?oc=5"
         }
       ],
-      "query": "kronisk hepatitt B"
-    },
-    {
-      "id": "3b6d5472baf4",
-      "title": "(+) – Det gjekk ikkje lange tida før hjarta hans gjekk i stans - sunnhordland.no",
-      "published": "2026-12-24T20:00:00+00:00",
-      "summary": "(+) – Det gjekk ikkje lange tida før hjarta hans gjekk i stans&nbsp;&nbsp;sunnhordland.no",
-      "sources": [
-        {
-          "name": "sunnhordland.no",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYTlWNWI5Y0N5VzJKcFlnbEhWeEhua2xnWkZlQXFhM01BaF92NVhpSU1hVXZSdUhwWklzUUp3OTduLTBmaGQ1dTQ5Nkp4RHdUWkU2OThOMmRva1BMb1VEbkpoN1ZncnBmczBYU0F3dlc0MElfeDZsY1cwaFNIdXk5ejhVWS1jMm9DelpnVFZ3NjRiYzNGQ3Fqb3JyRkpRNnlrbVJPbXdIZTR3NW5pRlBGVllpUVk?oc=5"
-        }
-      ],
-      "query": "kronisk myelogen leukemi"
-    },
-    {
-      "id": "db2c77d601bd",
-      "title": "Denguefeber er på vei opp blant voksne, noe som vekker bekymring for risikoen for alvorlige komplikasjoner. - Vietnam.vn",
-      "published": "2026-12-23T05:55:23+00:00",
-      "summary": "Denguefeber er på vei opp blant voksne, noe som vekker bekymring for risikoen for alvorlige komplikasjoner.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSTgtV1FpamVNV2dtczhjS2V5NXI3cUFLQjZfMGczdS1GM3F0VVlkT2dEaXRUMXNCSG83R0VhY21hZjVNTzNsWGpSZTFDRkVkVlFXMWFUMDRqUEtRSHpRZTY4Q2pzbHFxMC1INXF2QmVjWWFUWFNHSV9FN2VvWXRKTGhKSFdDdktIRXBkQ1A0ZUJIZHZIOEk2ZmRR?oc=5"
-        }
-      ],
-      "query": "kronisk rhinosinusitt"
-    },
-    {
-      "id": "bc3d81377e4b",
-      "title": "Mestre strategiske teknologier for å heve Vietnams helsetjenesters kapasitet. - Vietnam.vn",
-      "published": "2026-12-23T05:46:48+00:00",
-      "summary": "Mestre strategiske teknologier for å heve Vietnams helsetjenesters kapasitet.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQcUNlUlNKMFplMVRFLTJIb3kzdFpQNXR2OUVxLUZjZlRGQjFiTllfN2lVZGFfMVFoWGJqUGpoNVh5ZmZnWW8xUkp0eWt0VXZUTENESkpYMkIxcEp3cmFsUzNDd2xIVy04ZnJ2cnpyakpGR0Z6UF9lTEk0Mk5WRmJ5eHpRb0trN1FLS053ek13RQ?oc=5"
-        }
-      ],
-      "query": "kronisk rhinosinusitt"
-    },
-    {
-      "id": "2151072d54ff",
-      "title": "Den 92 år gamle kvinnen er i bedring etter operasjonen for endetarmskreft. - Vietnam.vn",
-      "published": "2026-12-20T08:00:00+00:00",
-      "summary": "Den 92 år gamle kvinnen er i bedring etter operasjonen for endetarmskreft.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQU2tteXg3enBOTXhVejJCU1Y3eVVPQlY0M216cXhvSmZnZVQ3bGE3TFotam5kS1dqWVp6UExsRFFBTWFpWkJkck9xck0yaHNZNFlyaVloX2ZsNEY0ZFdpWG9va2o3aEFGZTJaX0dHaXo3dkpTaFhFeFdLYlpPdlhCbGkzWnljRFRMQjJDRTcwSQ?oc=5"
-        }
-      ],
-      "query": "kronisk rhinosinusitt"
-    },
-    {
-      "id": "8fef6c5ce3bc",
-      "title": "Å ta en kald dusj kan utløse en anafylaktisk reaksjon hos personer med kald urtikaria. - Vietnam.vn",
-      "published": "2026-12-25T01:27:38+00:00",
-      "summary": "Å ta en kald dusj kan utløse en anafylaktisk reaksjon hos personer med kald urtikaria.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdFU5dkRHbGlabVlKRk1fVmFJUk9iNlgzdmlDMHQ4MGpxUGN6Sm1ubUJvOHhhNnpYZXkxVHpzbS0xQUZraC10bUpLNnpHTlBVbGpPR3htdmhJOEVVZ19BX3ZlR0hzMDRiaF9sVC1oWTJtSUNWUnFzUHViYXF5aC16MmJZbnltMTdDbnhuTFdxLXhMTFhBNnlV?oc=5"
-        }
-      ],
-      "query": "kuldeurtikaria"
-    },
-    {
-      "id": "03dd38f3f3a5",
-      "title": "Citius fikk 9,2 millioner dollar i LYMPHIR-inntekter mens underskuddet økte - Securities.io",
-      "published": "2026-12-23T22:44:02+00:00",
-      "summary": "Citius fikk 9,2 millioner dollar i LYMPHIR-inntekter mens underskuddet økte&nbsp;&nbsp;Securities.io",
-      "sources": [
-        {
-          "name": "Securities.io",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOVFxWjltQXlwalRaN1ZRU3JiSmQ0ZHBXOU8wd0Z0V2tLX1UwYnA1N3c1elh1ekhmV3c1ekFuTlZYN3hXMmhFSllyQ2NJV3A5cmJNSW1aaTlJeWlSbWJfNmIzTmVCcTBuSzRYQ3Y2ZlBHMzBlYzNpZVhLOUVaRW9Zb25obk15aU5jcFVnZk5R?oc=5"
-        }
-      ],
-      "query": "kutant T-cellelymfom"
+      "query": "Amyotrofisk lateral sklerose"
     },
     {
       "id": "80ce6c282b7b",
@@ -337,228 +272,33 @@
           "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNi1RQm5nWHRrYVZtVjJhS2tMTll1bW5jMlZ6N0FTci1WTWIzN3B6TTZmNERlS1RrVTJYX3pyTnptS1lLWnZ6NjR2VzhFN2tNLVNtcFpGQlFKOE9aUk9ZN25RSGVKT0hVb2Q4OUdtLWQtWGxCdFA3UERUaTRNUmdodkNHYnZmbVBjNmhvQ2UwQXExdFJVWHBrZXljZw?oc=5"
         }
       ],
-      "query": "magesår"
+      "query": "Anafylaksi"
     },
     {
-      "id": "1e48af878c91",
-      "title": "Akuttbehandling for en 15 måneder gammel baby som svelget et farlig knappebatteri. - Vietnam.vn",
-      "published": "2026-12-25T09:44:43+00:00",
-      "summary": "Akuttbehandling for en 15 måneder gammel baby som svelget et farlig knappebatteri.&nbsp;&nbsp;Vietnam.vn",
+      "id": "8fef6c5ce3bc",
+      "title": "Å ta en kald dusj kan utløse en anafylaktisk reaksjon hos personer med kald urtikaria. - Vietnam.vn",
+      "published": "2026-12-25T01:27:38+00:00",
+      "summary": "Å ta en kald dusj kan utløse en anafylaktisk reaksjon hos personer med kald urtikaria.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSDJhSW1OeVgxZmdaVk1hbV9fUi1qaUVaVDJENGdtTFJLM18ycU9GdkR1b2lQY1M2cGlweDV2VUxvX1ZyRWc1LU1yMkhZMm5vSjlyQjJOYmdGbm5IRWU5a0FFbTlEakxQMkpRX1pEN2VpaWlCNy1WSENlYmpaRWtLcEln?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdFU5dkRHbGlabVlKRk1fVmFJUk9iNlgzdmlDMHQ4MGpxUGN6Sm1ubUJvOHhhNnpYZXkxVHpzbS0xQUZraC10bUpLNnpHTlBVbGpPR3htdmhJOEVVZ19BX3ZlR0hzMDRiaF9sVC1oWTJtSUNWUnFzUHViYXF5aC16MmJZbnltMTdDbnhuTFdxLXhMTFhBNnlV?oc=5"
         }
       ],
-      "query": "magesår"
+      "query": "Anafylaksi"
     },
     {
-      "id": "a5082a1e90f6",
-      "title": "Medisinens vekst og fall? - Tidsskrift for Den norske legeforening",
-      "published": "2026-12-25T08:00:00+00:00",
-      "summary": "Medisinens vekst og fall?&nbsp;&nbsp;Tidsskrift for Den norske legeforening",
-      "sources": [
-        {
-          "name": "Tidsskrift for Den norske legeforening",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBVQU40bFRTc3RYNms2T2JoRWpLSUJEQ184dmlrR09iRGU0NjlXTUVlSjN2NmNnNFFjLThfQ3N3TFViODlsLXJ2enlVamRSNDF2N0VRZlBKS1VTbWo2VF9VU3lSOFQ4b0sybGx5VklUNHdRQ01u?oc=5"
-        }
-      ],
-      "query": "magesår"
-    },
-    {
-      "id": "fab62eb04c25",
-      "title": "Et 15 måneder gammelt barn fikk brannskader og magesår i spiserøret etter å ha svelget et knappebatteri. - Vietnam.vn",
-      "published": "2026-12-24T10:34:25+00:00",
-      "summary": "Et 15 måneder gammelt barn fikk brannskader og magesår i spiserøret etter å ha svelget et knappebatteri.&nbsp;&nbsp;Vietnam.vn",
+      "id": "3239b15244cc",
+      "title": "Foreldre bør være oppmerksomme på eventuelle uvanlige tegn angående barnets gange. - Vietnam.vn",
+      "published": "2026-12-26T03:33:43+00:00",
+      "summary": "Foreldre bør være oppmerksomme på eventuelle uvanlige tegn angående barnets gange.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTHZlaURRN1RvZE5LdkVnb21rUDlwR2l5cklzQTJ6Y1dwUE1NdmJiOHE0VnlENWs3VHFwUzVncldJWm9KMTZHaTRWUUZhTWdlaHpmS0tPVmFoYmlTRWRjczlFLW12Zll4MUlZblk2SFg5ZzRTYkgycUVmb3NfemVHX216OW1MaktyLTVPRUJod2FybGhX?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbjVDMEI0WTBjSlhFWmJybmxIdDlSUnJPTGltNUp2cF95XzhxSkx6d05WSkVvUExqQzRRdjZJN0I1VUxMM0I1X1RKOWdFb3ExSkdYc1hoSVNXVzF3NENPTV9Hc0xSTFpFTGZ1aUtiT1FreFQwdWd5aVJYM2ExMTR4dVhHNjJ6MHktYjNUQzVZQ0IzWHBV?oc=5"
         }
       ],
-      "query": "magesår"
-    },
-    {
-      "id": "160bea069ffd",
-      "title": "En mannlig student ble innlagt på sykehus med perforert mage etter å ha opplevd langvarige magesmerter før en eksamen. - Vietnam.vn",
-      "published": "2026-12-24T05:59:04+00:00",
-      "summary": "En mannlig student ble innlagt på sykehus med perforert mage etter å ha opplevd langvarige magesmerter før en eksamen.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOXZZNUZ3Tk5jcFB5M3BlMUdLNVJscDUycEw4aGtjTHVxc1JZWjQ4WmM3NUNPaE1qMWhNWG5lTDJ2TGsxb3Z0VHlLN0RtaEVMRzAtUWxGaWhqN1JYRm9SN0xadzBsemxMdVVSRzlzTkJ3LV9FMVJZTkNvRzBHa0lBaEc1LXRQcFRESmVuNUJPSUZEbGJ1UW4yazh2a1lqZVU?oc=5"
-        }
-      ],
-      "query": "magesår"
-    },
-    {
-      "id": "25cbad658a58",
-      "title": "Lege advarer mot medisin «alle» bruker: – Veldig uheldig - Nettavisen",
-      "published": "2026-12-24T04:08:39+00:00",
-      "summary": "Lege advarer mot medisin «alle» bruker: – Veldig uheldig&nbsp;&nbsp;Nettavisen",
-      "sources": [
-        {
-          "name": "Nettavisen",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOEtoVEpzZDJmT2ZXdjRYTnpHSE8tVkluNEhsbF9wMGgwWGl5X3MxVUlsdm9kX1J4UlB3X21mNzhaaDVOVExraFNOdmdaLVBqWFBEQUhkSG5odUxRX3cwNG5WWW53YTNxYjRub1UwWVJYSzdxWWFDN18tcXI5QUMwenFkc3l5NkFoOTRocGpHRlJZdlN0RnJmOHZmNnNpWjFvV0UzSF9ZS2Z0YUtJT0M2OFdVek16Qi1tS0xBLWFB?oc=5"
-        }
-      ],
-      "query": "magesår"
-    },
-    {
-      "id": "111ffefb0ea9",
-      "title": "En mannlig student som led av magesmerter i tre uker mens han studerte til eksamen, utviklet hull i magen. - Vietnam.vn",
-      "published": "2026-12-23T15:27:25+00:00",
-      "summary": "En mannlig student som led av magesmerter i tre uker mens han studerte til eksamen, utviklet hull i magen.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQZV8td1NOVFhzRzNGd3Jnb0t3aDk3QTNjQVVRSlNUY0NEQS1tOEVENVJXdUxHWTBpUVYtUVlBTHJIb2MyS2NBa256RWhvbFNFcUJUaDROYlIxc1JmSGNfM0t5dDZ6d3UzeDJiOUthem1ZMmppeDFmVjc0Y2FneV9abVNKSVZfWjNJd2c?oc=5"
-        }
-      ],
-      "query": "magesår"
-    },
-    {
-      "id": "58e59723ae44",
-      "title": "Rett før eksamenene ble en mannlig student i Ho Chi Minh-byen innlagt på sykehus med hull i magen. - Vietnam.vn",
-      "published": "2026-12-23T13:38:41+00:00",
-      "summary": "Rett før eksamenene ble en mannlig student i Ho Chi Minh-byen innlagt på sykehus med hull i magen.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUlhDdXlZSENvVXRpUHg2M0s0dzItbExIczd6SVVEZWpSVmQyVzZKczJScXU3aW5Ld1hORGluVjNiSHI2a1hhYlRLM3pkQXNwb2owWk9XM0YtUXBKVnRpSHVkYnM1c2FXRXZ1aE1xS3R6aHVVdTJwN1psM2FTTUVaYUF1dk1uVjI5bWc?oc=5"
-        }
-      ],
-      "query": "magesår"
-    },
-    {
-      "id": "1d737d71ae2f",
-      "title": "To politibetjenter fra Si Ma Cai kommune donerte raskt blod for å redde en kritisk syk pasient. - Vietnam.vn",
-      "published": "2026-12-23T11:12:00+00:00",
-      "summary": "To politibetjenter fra Si Ma Cai kommune donerte raskt blod for å redde en kritisk syk pasient.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObjJ0T1g2cWtrb3ZzTUZvZ1dSWEdZUXRCS3Y3UEhTTUo5a3ZUbG1icUVFdW1abmNjLXJmRVBLLVppRVA2TTg1ZlduYTRCQ3JocHhGUWFIbjV1U2VRWllmSmc1azFyODlYQXZQM3VONVZ1RkNCMGM5ak9qQ1UweVhjd1BReERVVDJSWFd6MmJjZ3RYcm5qZHhTemkyR3JscUNE?oc=5"
-        }
-      ],
-      "query": "magesår"
-    },
-    {
-      "id": "c38b33c54cbb",
-      "title": "Norsk studie viser lovende resultater for pasienter med føflekkreft (melanom) - Oslo Universitetssykehus",
-      "published": "2026-12-21T07:00:32+00:00",
-      "summary": "Norsk studie viser lovende resultater for pasienter med føflekkreft (melanom)&nbsp;&nbsp;Oslo Universitetssykehus",
-      "sources": [
-        {
-          "name": "Oslo Universitetssykehus",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcUJENGZocWdNLWZ1NmNqN1NnYWJRY0JGN2ZSVUc1Y2IzdTB0YWFBTm04NEJhTzhidHNXYmQwMk1NOUpBdFkyaWc1MnhyUnMzQmkwX1pUcVZUNlZ3MDV3SHZSM1lrTFZHemRyZjV0Si1aRTFrdUE3eGpTTVNtbUJCWEZkNGFKOEtOREhQVThzcw?oc=5"
-        }
-      ],
-      "query": "malignt melanom"
-    },
-    {
-      "id": "e886e39a8b8d",
-      "title": "– Det føles feil å jobbe jul uten Rakel - Sykepleien",
-      "published": "2026-12-22T05:29:01+00:00",
-      "summary": "– Det føles feil å jobbe jul uten Rakel&nbsp;&nbsp;Sykepleien",
-      "sources": [
-        {
-          "name": "Sykepleien",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1teXhOQkNxZmRocHlTN1FBSmJwNzVWaFR4ZTk5T2dUOUJORnFmVUlQaWd3SHg4R2Z4a1pEdXl6dHk2Yk13RjlDVkVxYlBPTUtXZks3eU5rdENldFZhb2pNdzlVTWh3dWVv?oc=5"
-        }
-      ],
-      "query": "manisk episode"
-    },
-    {
-      "id": "e03b1f30dfb3",
-      "title": "Melanom påvist fra en mørk lesjon på høyre tå. - Vietnam.vn",
-      "published": "2026-12-22T04:45:09+00:00",
-      "summary": "Melanom påvist fra en mørk lesjon på høyre tå.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOWNyV1djNGMzckRHMTlkZk1INUlVQ3J6S00tWUFHNnVqYXN1VWtlSDk0SU5IZGNrOHRiVEY3UlpXQkJfZGtRbVpMcWg5UEpPMFI0WTdfSURMQTNILVF0cmxXUXlsakVfdTBaamRZeGo2Z2pfZElENVg4SU9BLVNzLWtjX0g4RVNyQnNwZm1aMG9ONEJSLUpMUzd1ZDJOdEE?oc=5"
-        }
-      ],
-      "query": "melanom"
-    },
-    {
-      "id": "2f7a869a25a5",
-      "title": "Sju nye krefttyper oppføres på yrkessykdomslista - Aftenposten",
-      "published": "2026-12-21T14:43:38+00:00",
-      "summary": "Sju nye krefttyper oppføres på yrkessykdomslista&nbsp;&nbsp;Aftenposten",
-      "sources": [
-        {
-          "name": "Aftenposten",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNk5HdktKU3FuRmp0NlMtTjdOemJuTXZEeUV6ckZwbjJTOXZYczd2OXYtZlhKdEtnQnB1VG8xRTRHNmlQcnNHNHlYbU9URGw5b29ZUzVpNVlMdWxjUnB2T0dKUGJ6Njhoc1c4MnMtc0lKaGgwa21yTlAzWTN2VEhhb0g1LWpiQmtsX3ZlNDZFdjlobUwyODRZ?oc=5"
-        }
-      ],
-      "query": "melanom"
-    },
-    {
-      "id": "f3dc4de3033a",
-      "title": "En mann med en mørk flekk på tåen som hadde vært der i 10 år, fikk plutselig diagnosen farlig kreft. - Vietnam.vn",
-      "published": "2026-12-21T07:02:21+00:00",
-      "summary": "En mann med en mørk flekk på tåen som hadde vært der i 10 år, fikk plutselig diagnosen farlig kreft.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSFprdlY1OFJqekFCWVRJMThvUER5anNCT2E3UlZXYklkNGJ1d08xS3lTN3BBcVpEQ0JZN0hoNEt4bEFRM2JPUENRX1Bxb1J6YlBEUEdJVnFQYUVQRmF3X3ZiT3BieTdBTWRiZzUxLWZSX25fNzFMYWMxWU9LSnBHdWFPLVduYWEzeUVRVG9UVUFWYzBSWkk1Qmg0Sk1UUXhlSUdn?oc=5"
-        }
-      ],
-      "query": "melanom"
-    },
-    {
-      "id": "4e106c13ff88",
-      "title": "Financial Times om vinneren i S&P 500: – Aksjen har gått 700 prosent i år - Finansavisen",
-      "published": "2026-12-21T06:49:07+00:00",
-      "summary": "Financial Times om vinneren i S&amp;P 500: – Aksjen har gått 700 prosent i år&nbsp;&nbsp;Finansavisen",
-      "sources": [
-        {
-          "name": "Finansavisen",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTTJvTXF2c2RLRGF4SF9oUGlBZzhOcW1tcU0yM0lPSDItVlFLRmVtbUFvUzFNQ3lUTzZYU2o5MEZfYnNKX2hFRkN5Y2wtaU94SnRDZDgya0pYWlFkLUFGOF9yNl9sYmVQMENzdGNObWRGUk1VSVc4VnF0VjRLZVM5a2tsVWhTbVdWOWlWMHl1R3FaVjA5LVBNck9FcE1tbUtmNTJHTHZsZmtxUnEtREVmNm1HcGJVdGJBMmhfRUpXZGNhLV9uQVNleg?oc=5"
-        }
-      ],
-      "query": "melanom"
-    },
-    {
-      "id": "891f3ecceabf",
-      "title": "Et 22 cm langt fremmedlegeme satt fast i endetarmen til en 31 år gammel mann, som ble innlagt på sykehus. - Vietnam.vn",
-      "published": "2026-12-20T18:38:05+00:00",
-      "summary": "Et 22 cm langt fremmedlegeme satt fast i endetarmen til en 31 år gammel mann, som ble innlagt på sykehus.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYXZBdktsWUNWMGRLQ21FR3gteTFySU9pdGNRVHoxamY4OUt6YXNEUUl2TGdvbkJLMUpZVTY0bm0yN1h3YXdRTnV5Q1R3WTItTEtHMlA1ZlBlZ19OelpBSzJJemZEaVdDVUpuek05MUllZnR6cThrMG8tLUpZTWxZV2R5aHhHNXZxQ01zVUlMei1rQnFaUmEwMWZkSHhtMDlV?oc=5"
-        }
-      ],
-      "query": "melanom"
-    },
-    {
-      "id": "213236e6b9e9",
-      "title": "Robotkirurgi gir flere muligheter for pasienter med avansert kreft. - Vietnam.vn",
-      "published": "2026-12-22T07:47:17+00:00",
-      "summary": "Robotkirurgi gir flere muligheter for pasienter med avansert kreft.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMWJBWWlBbHNTeFdaNjh0Zkg1RVdKQU5mTmJCQXRXc0Jjb2tzLTEyczF1NG9Sb2ZDcE5ZMTNzOU11MUc5ZXBDQl9tVVZjdy01dDM5MjUwSWNUQlkybE9IYUlQdE8wMUR2b3JxUXp0b0R0Z05wLUtNS2lqSUlURGJtUmVWM2V6bDBqamQ3Uw?oc=5"
-        }
-      ],
-      "query": "metastaser"
-    },
-    {
-      "id": "80428bfcda23",
-      "title": "Etter å ha opplevd blodig avføring, fikk en 17 år gammel gutt diagnosen endetarmskreft. - Vietnam.vn",
-      "published": "2026-12-25T01:46:26+00:00",
-      "summary": "Etter å ha opplevd blodig avføring, fikk en 17 år gammel gutt diagnosen endetarmskreft.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZ2hxeUdzOUhZYnU2aGpkMXRrR0taSngwLUEyZko1YU5uM1lselNyMnE4VUZJZXdVTTNMWlFSSThUMkpaUUM2LTZmcjVtR1VQSkpJTGRkSzdYUnpmRmlXby1KY0ZDUGRkME1GTW1SUkhCRFJLQ1FwR2trQ0RSX3hSbENwanpHaWFVX2Jja2FEVExLYlk?oc=5"
-        }
-      ],
-      "query": "metastatisk kreft"
+      "query": "Bekhterevs sykdom"
     }
   ]
 }
