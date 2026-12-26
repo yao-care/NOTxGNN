@@ -1,174 +1,226 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-25T22:45:14.638336+00:00",
-  "count": 8,
+  "fetched_at": "2026-12-26T02:55:07.885895+00:00",
+  "count": 12,
   "queries": [
-    "HIV-infeksjon",
-    "Hemoglobinopati",
-    "Heparinkofaktor 2-mangel",
-    "Hirayamas sykdom",
-    "Hjernestamme-infarkt",
-    "Hjernestamme­infarkt",
-    "Hjertefibrosarkom",
-    "Hodgkin lymfom",
-    "Hodgkins lymfom",
-    "Homozygot familiær hyperkolesterolemi",
-    "Humant herpesvirus 8-relatert svulst",
-    "Hurler syndrom",
-    "Hurlers syndrom",
-    "Hyperamylasemi",
-    "Hyperfosfatemi",
-    "Hypermobilitet av coccyx",
-    "Hypertrikose",
-    "Hypervitaminose",
-    "Hypoalfalipoproteinemi",
-    "Hypotrichosis simplex i hodebunnen",
-    "INAD",
-    "Intrakraniell arteriosklerose",
-    "K-vitaminmangelblødning",
-    "Kaliummangelsykdom",
-    "Kolobomatøs mikroftalmi-rhizomelisk dysplasi-syndrom",
-    "Korsakoffs syndrom",
-    "Kostmanns syndrom",
-    "Krabbe sykdom",
-    "Krabbes sykdom",
-    "Kronisk hepatitt C-virusinfeksjon",
-    "Kvinnelig brystkarsinom",
-    "LAL-mangel",
-    "Langerhans celle histiocytose",
-    "Laubry-Pezzi syndrom",
-    "Legemiddelindusert osteoporose",
-    "Lepra",
-    "Lesch-Nyhan syndrom",
-    "Lesch-Nyhans syndrom",
-    "Leverinfarkt",
-    "Leverporfyri",
-    "Lewy body demens",
-    "Liposarkom",
-    "Livmorkorpus perivaskulært epiteloidcelletumor",
-    "Luftveismisdannelse",
-    "Lungeblastom",
-    "Lyme borreliose",
-    "Lysosomal lagringssykdom med skjelettaffeksjon",
-    "MALS",
-    "MEN1",
-    "MEN2",
-    "MGUS",
-    "MPS III",
-    "MRSA",
-    "Makrotrombocytopeni med mitralklaffinsuffisiens",
-    "Malans syndrom",
-    "Malign hypertensiv nyresykdom",
-    "Mantelcellelymfom",
-    "May-Thurner syndrom",
-    "May-Thurners syndrom",
-    "Medulloblastom med utbredt nodularitet"
+    "duodenalsår",
+    "dystymi",
+    "eggledersvangerskap",
+    "ekinokokkose",
+    "eksem",
+    "eksokrin pankreasinsuffisiens",
+    "eksposisjonskeratitt",
+    "ekstrauterin graviditet",
+    "endogen depresjon",
+    "endometriepolypp",
+    "eosinofili-myalgi-syndrom",
+    "epidemisk keratokonjunktivitt",
+    "epiglottitt",
+    "erythroblastosis fetalis",
+    "faktor V-mangel",
+    "faktor XI-mangel",
+    "faktor XIII-mangel",
+    "falciparummalaria",
+    "falsk krupp",
+    "familiær horisontal blikkparese med progressiv skoliose",
+    "familiær middelhavsfeber",
+    "felint ervervet immunsviktsyndrom",
+    "fibroepitelial polypp",
+    "fibromyalgi",
+    "flassende hodebunn",
+    "flekkskallethet",
+    "flekkvis hårtap",
+    "flåttbåren borreliose",
+    "fokal stiv-lem-syndrom",
+    "forhøyet sinkkonsentrasjon i plasma",
+    "forsnevring i kransårene",
+    "forstadier til kreft",
+    "fototoksisk dermatitt",
+    "fototoksisk reaksjon",
+    "føflekkreft",
+    "galaktosemi",
+    "galleblæreadenoskvamøst karsinom",
+    "gallerefluks",
+    "glasslegemeavløsning",
+    "glasslegemeløsning",
+    "glossodyni",
+    "glykogenlagringssykdom",
+    "glykogenose",
+    "glykogenose type 1",
+    "godartet svulst i tungen",
+    "gonokokk-uretritt",
+    "gonoré",
+    "graviditetsassosiert osteoporose",
+    "grønn stær",
+    "gule stafylokokker",
+    "haleben smerter",
+    "helvetesild i øyet",
+    "hemangioendoteliom",
+    "hemofili",
+    "hemofili C",
+    "hemoglobin SC-sykdom",
+    "hemokromatose",
+    "hemolytisk uremisk syndrom",
+    "hemosiderose",
+    "hepatitt A"
   ],
-  "failed": 1,
+  "failed": 0,
   "news": [
     {
-      "id": "0accbe95c13c",
-      "title": "Proaktiv HIV-forebygging blant unge MSM - Vietnam.vn",
-      "published": "2026-12-22T06:00:17+00:00",
-      "summary": "Proaktiv HIV-forebygging blant unge MSM&nbsp;&nbsp;Vietnam.vn",
+      "id": "a9505445df99",
+      "title": "Kjemikalierester fra sigarettrøyk kan absorberes gjennom huden til små barn. - Vietnam.vn",
+      "published": "2026-12-24T01:54:47+00:00",
+      "summary": "Kjemikalierester fra sigarettrøyk kan absorberes gjennom huden til små barn.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9uQTNnSHlVT212d0JMZXpGMkdCSTlNZjBOVklDd1pucE5LNkcxM0RKeHozbWNVOW44UUlaOU9nMUFWcndMbnBmQjMyN2JCdzhyNDJLNHp4UEI5ZHFFbldOVk9kOHJ2SzlTVV9fdXhrWXN1VjF5?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQbjZsSFVKZWU0UDZxT2JLNGFiTFlZUERIeVdyS2ppWmszQXVCMy1JLVM4TTJxVGpJaWRuaGowVjN1RlVHcFhONWdHV2V1V2h6WW5RbG0zdm9EdW1iSFhHTGxlN1lncEtIWVZzWWZDMkFUMG9hODhrOVpReDByUkM5aklZYXhmZlF3d2c?oc=5"
         }
       ],
-      "query": "HIV-infeksjon"
+      "query": "eksem"
     },
     {
-      "id": "381d72d0b594",
-      "title": "Helse, Drangedal | Tone (55) om kreftdiagnosen: – Jeg tenkte først og fremst praktisk - Drangedalsposten",
-      "published": "2026-12-24T06:00:00+00:00",
-      "summary": "Helse, Drangedal | Tone (55) om kreftdiagnosen: – Jeg tenkte først og fremst praktisk&nbsp;&nbsp;Drangedalsposten",
+      "id": "7799b1e931e9",
+      "title": "Nye funn om matallergi hos barn - Forskning.no",
+      "published": "2026-12-22T23:01:36+00:00",
+      "summary": "Nye funn om matallergi hos barn&nbsp;&nbsp;Forskning.no",
       "sources": [
         {
-          "name": "Drangedalsposten",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNS05LZDljTUhhRnE2TExNeFYtcFlRWW1vN3p2Y2tMQ25QYUl1bGx4VmVWYS12VTFxUjZkY0RfTlV5cDJMc2ZhTktPTGtjTkpTTlBJQ3dwaHBLN1VTcnBSbVlQdi1GSEdUb2JWMHgyaE0wZlkyclJHMEhXMVRSSDJQZXNMNUhiS1RwaG1mMkNvMnllSi1KWGVvVGlCWkZEVnlFeDh3U29zRllKUUEw?oc=5"
+          "name": "Forskning.no",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQejA0QlpJSkxQdENoclVoRFhfR0xNeWsyMWlmN0xEamt5cThLRmE4OGpMTmQza2pNekV4OFNpVWY0RmpnUUUxdGpzQzhTUTdkUmEwTERMaXZPNjQ4QXJvdC1wNnlUVGt1ekZnREtKNXJZVGw3Z0VIckhPekVRYmkwTDhiSFJhVHdYbmhFNVRpaWFmQ0lB?oc=5"
         }
       ],
-      "query": "Hodgkin lymfom"
+      "query": "eksem"
     },
     {
-      "id": "6c134132c3ae",
-      "title": "Sju kreftformer inne på yrkessykdomslista fra nyttår - Fagbladet",
-      "published": "2026-12-22T12:51:52+00:00",
-      "summary": "Sju kreftformer inne på yrkessykdomslista fra nyttår&nbsp;&nbsp;Fagbladet",
-      "sources": [
-        {
-          "name": "Fagbladet",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNV2VjQ3pXelV2bW1MQTltcjhBMXB6VjVuT1lVRk5hRktOUGt1YzhqNnBuSFdZSlMzUlZJN1ZMOVo1M2hMUDJFbnVCaTdYS2RYTHJNZG02TXA2Uk9CcV8xLV9qUUsyWVpFUVdHWjNpZjBORmhSMUNWZE9sUEdraXpJWDBfVWVYY2NObVlBWmxsMUlHMUoxLXJz?oc=5"
-        }
-      ],
-      "query": "Hodgkin lymfom"
-    },
-    {
-      "id": "2f7a869a25a5",
-      "title": "Sju nye krefttyper oppføres på yrkessykdomslista - Aftenposten",
-      "published": "2026-12-21T14:43:38+00:00",
-      "summary": "Sju nye krefttyper oppføres på yrkessykdomslista&nbsp;&nbsp;Aftenposten",
-      "sources": [
-        {
-          "name": "Aftenposten",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNk5HdktKU3FuRmp0NlMtTjdOemJuTXZEeUV6ckZwbjJTOXZYczd2OXYtZlhKdEtnQnB1VG8xRTRHNmlQcnNHNHlYbU9URGw5b29ZUzVpNVlMdWxjUnB2T0dKUGJ6Njhoc1c4MnMtc0lKaGgwa21yTlAzWTN2VEhhb0g1LWpiQmtsX3ZlNDZFdjlobUwyODRZ?oc=5"
-        }
-      ],
-      "query": "Hodgkin lymfom"
-    },
-    {
-      "id": "5e2d65e40390",
-      "title": "Den unge mannen fikk diagnosen leukemi i en alder av 24 år, og er nå frisk etter 12 år. - Vietnam.vn",
-      "published": "2026-12-23T03:48:46+00:00",
-      "summary": "Den unge mannen fikk diagnosen leukemi i en alder av 24 år, og er nå frisk etter 12 år.&nbsp;&nbsp;Vietnam.vn",
+      "id": "91de850757ba",
+      "title": "Det er ikke for sent for mamma å lage en helseberedskapsplan for hele familien. - Vietnam.vn",
+      "published": "2026-12-24T02:16:46+00:00",
+      "summary": "Det er ikke for sent for mamma å lage en helseberedskapsplan for hele familien.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNnJJcnFTNXpzeGNfWnBhb0RXT2ZoVDQ1RnZ5RTNyaXYtQmUwdG90T2U4YzNGemlycHVWN3dYZXVaNEdLVjVjSi1QRExxOHI1ZmtUeERxVXdYcWZGZGROMDZnUGp6cGlyQTROZHlGaEpoVWlKaHRRaXZ3MS1aS0lhaklDS1B5S2dsMkZXZWlB?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORVU4eDZRdkR0X1hPWGhGQXQ1SU1uYVpQY1NOOGROVk9DRTBVQzY5Q2hvVWZ3a2xES2FzbFB2eDgwZzNzRHlNQ2VUeDhLeXkzTzFESl96ODVkNzV4cmc3bnNRS0x2eXV1MGV5SUxzSlJMVEc4Sk5nblkzVDcteDU1S3NTSFBoUGp5MnBFak5EMA?oc=5"
         }
       ],
-      "query": "Hodgkins lymfom"
+      "query": "forstadier til kreft"
     },
     {
-      "id": "b5b3070a54da",
-      "title": "Helse, 110 | Gladnyhet for brannfolk: Syv nye kreftsykdommer på yrkessykdomslisten - Bergensavisen",
-      "published": "2026-12-21T19:24:06+00:00",
-      "summary": "Helse, 110 | Gladnyhet for brannfolk: Syv nye kreftsykdommer på yrkessykdomslisten&nbsp;&nbsp;Bergensavisen",
-      "sources": [
-        {
-          "name": "Bergensavisen",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRjV2UjJqV291d3ZuSy03eHllN21RRlBoU1FGbWp5VzlVUngtV3pTWlpfQTRINGZZWV9yNDRxLWFYTlhSS0doQVJ2T01BVXduakRRZFRSa1l0c1NoMFJmMXlPZGFiQmdkc0llcU5mczFjY0VrVDBEYmFCcWNLQnVRVGF2amxrR3p0OXE2eDFyT0dMRHhnYjZVOG1fRnlqRTU5aXc?oc=5"
-        }
-      ],
-      "query": "Hodgkins lymfom"
-    },
-    {
-      "id": "3b6badf474c0",
-      "title": "Smertefrie hovne lymfeknuter: Når bør du sjekkes for kreftrisiko? - Vietnam.vn",
-      "published": "2026-12-21T19:07:49+00:00",
-      "summary": "Smertefrie hovne lymfeknuter: Når bør du sjekkes for kreftrisiko?&nbsp;&nbsp;Vietnam.vn",
+      "id": "5cd5f4eb15bd",
+      "title": "Hvor rangerer forebyggende helsehjelp i unge menneskers langsiktige planer? - Vietnam.vn",
+      "published": "2026-12-22T17:21:12+00:00",
+      "summary": "Hvor rangerer forebyggende helsehjelp i unge menneskers langsiktige planer?&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM3JycS1xejZlWUZ1ejVUdi1STzE4ZVBuUU9OT0FwNXdzaTVEdi1IM0xyLU9ubG5ZMi1PeC02N0JhSDdIYWdBN0hiaHo1VjZKcHF3Qk51Q3hCbGFLWlBRaGJuNl9fYU12aWlENGxqR3NaZkNNeGQzeFNOTXdxQjdRaG1MU2FiVlRk?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaGtDOVB1aUhLbDdWdmI5cWhjMWxZTWQwTThNRFZuMmtRelFnM2FKMU40UmVwbzd4SjRDbm1rZlpBOEJjb2NTV3JoRFNMdmRUR2UzRE43cUlfRl9RcHc4SER1WWVLM2hEV0dRRnZSZHpDa0V1UXlDWEF5Tm9mblRoR3lSaXgzMmZvMW94ajFTM04yc2FDMkFB?oc=5"
         }
       ],
-      "query": "Hodgkins lymfom"
+      "query": "forstadier til kreft"
     },
     {
-      "id": "d8e217ed08a7",
-      "title": "Utvidelse av Bayesiansk-basert overvåking av blodkonsentrasjonen av legemidler i helseinstitusjoner. - Vietnam.vn",
-      "published": "2026-12-25T02:26:24+00:00",
-      "summary": "Utvidelse av Bayesiansk-basert overvåking av blodkonsentrasjonen av legemidler i helseinstitusjoner.&nbsp;&nbsp;Vietnam.vn",
+      "id": "dc52dc3b9b7d",
+      "title": "Beskytte samfunnet mot HPV-relaterte sykdommer: Når selvtilfredshet kan være en stor hindring. - Vietnam.vn",
+      "published": "2026-12-21T13:14:57+00:00",
+      "summary": "Beskytte samfunnet mot HPV-relaterte sykdommer: Når selvtilfredshet kan være en stor hindring.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZjVsRU1sbDI5WGlLSGJwUktVWWV5QjdURmhyY2JLT2FYZ3FveG1IWXlEcjVmY2lhR1I0RUtJbXA5S0szSlNtRy1pZkk4a2RDZVE2RVA4ZEZKd2ttNldZYU5vVThCSUpOS1l0eHo2TjNfSG0xZTh2TmhkZjg4bjEtdF9qOWJaY2ktcWVnYkRSSDRtZVc0S25XdWx4WXhfWldHZ2x2UE9HcjJjSGN6aG5z?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTlQ4Nk5OVEI5N3JYU1lNTndxTDVMbWNUOTluRkJQakZGZTZ3X0V4bTdvbmwwQURwRE80dXVtc19ydlhOZTRBTHdqTzdUZVU1YkV2QjRPV0RZUHdsemlMLVRkVFV4SlJqWDBpTU5Lay1kcXhOLXdWd3JhN1VsUzNGbVg3Qm5tSUNJbEdhdGJWVUp1bWxNSjdIQ3Zxelg2SXc3c3ln?oc=5"
         }
       ],
-      "query": "MRSA"
+      "query": "forstadier til kreft"
+    },
+    {
+      "id": "a4421333a586",
+      "title": "Merkbare fremskritt innen kreftbehandling innen 2026 - Vietnam.vn",
+      "published": "2026-12-21T10:34:23+00:00",
+      "summary": "Merkbare fremskritt innen kreftbehandling innen 2026&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNcXFoN3dxdVphVTVqc2JBTXdBejh0c1JMbzJRN3I1VEZmdW5vMUdLQnZYaldHNkoxZFpuQk8yYlc1c01zRHdxQjVPVGhFSW83WWpZWG03ODhfZzFpSWdNMk95b0cyRVM4cmR3d3BwdEhjUlhaUWxYNmtiUTZ5OEVkX0FXa1o5NFVLdnc?oc=5"
+        }
+      ],
+      "query": "forstadier til kreft"
+    },
+    {
+      "id": "fbc617d86d5b",
+      "title": "Ny kreftstudie vekker oppsikt – Forbergskog er blant de største eierne - banett.no",
+      "published": "2026-12-23T06:28:53+00:00",
+      "summary": "Ny kreftstudie vekker oppsikt – Forbergskog er blant de største eierne&nbsp;&nbsp;banett.no",
+      "sources": [
+        {
+          "name": "banett.no",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUERvWHg2NmxFR2I1bXVPajJBNjZoWWRjeUdxYmthbzBRTlNBVWd2SWZYVEhTU2wzOFgySmZwZHlEODZOSm1XRXVRVUdxY2M2UFBHSmwtV05yYVB2TUxBaWgzZmJicEhnVURvVUxFVmo5aUQyN0wxa0lPWnNMYzdLN3haWTg5anVfMzVIQjQyRmVHY21aTERqUHgwdUNzeEo2T1FpSFB4VVMtRzhZeFdHM1NLYmZGblN5?oc=5"
+        }
+      ],
+      "query": "føflekkreft"
+    },
+    {
+      "id": "c38b33c54cbb",
+      "title": "Norsk studie viser lovende resultater for pasienter med føflekkreft (melanom) - Oslo Universitetssykehus",
+      "published": "2026-12-21T07:00:32+00:00",
+      "summary": "Norsk studie viser lovende resultater for pasienter med føflekkreft (melanom)&nbsp;&nbsp;Oslo Universitetssykehus",
+      "sources": [
+        {
+          "name": "Oslo Universitetssykehus",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcUJENGZocWdNLWZ1NmNqN1NnYWJRY0JGN2ZSVUc1Y2IzdTB0YWFBTm04NEJhTzhidHNXYmQwMk1NOUpBdFkyaWc1MnhyUnMzQmkwX1pUcVZUNlZ3MDV3SHZSM1lrTFZHemRyZjV0Si1aRTFrdUE3eGpTTVNtbUJCWEZkNGFKOEtOREhQVThzcw?oc=5"
+        }
+      ],
+      "query": "føflekkreft"
+    },
+    {
+      "id": "9163b80caa67",
+      "title": "Ukontrollert diabetes: 5 organer som kan bli skadet - Vietnam.vn",
+      "published": "2026-12-23T11:32:09+00:00",
+      "summary": "Ukontrollert diabetes: 5 organer som kan bli skadet&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQakVxSTNGT1hOeDlqX0RhTnNiazNZaGVhQW9PS3hlNmUtemdnSGlLSlZjTFE5MkdMQ3NtRV9iazBoakJldGVpNFdSYTBZNmVVNE1fQW1aeGFVOHNjajNNRnBuOGprb1ZNV1NWb19OMWtMNkw5VUw3NXgwZ3JNeDlzTVktVXlMSmZZZVlR?oc=5"
+        }
+      ],
+      "query": "grønn stær"
+    },
+    {
+      "id": "6d4cba4e5d4d",
+      "title": "Kjent fra TV: Nå har han fått fjernet begge øynene - Dagens.no",
+      "published": "2026-12-20T13:48:29+00:00",
+      "summary": "Kjent fra TV: Nå har han fått fjernet begge øynene&nbsp;&nbsp;Dagens.no",
+      "sources": [
+        {
+          "name": "Dagens.no",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYVNQeUkyT0UtZUtvU2lZb2g0TVZNakVCbzdzWkQ3S3ctcFR2MHZlNU1neXNSc3NxSmtvdC1sLXVzY2xiZC1JSndZcEhBcG9VUjlCRFRCblhYVU5veF9ZejhiTWdqbTRSMXhYRTl4SkdMU2dPM1IzWUNYdV9pQy1aeVJmZVJsZw?oc=5"
+        }
+      ],
+      "query": "grønn stær"
+    },
+    {
+      "id": "f37c184ba02e",
+      "title": "Helse, Etseskader | Flekken var stor som ei krone – nå har Brita vært gjennom tolv operasjoner - Fremover",
+      "published": "2026-12-25T07:21:13+00:00",
+      "summary": "Helse, Etseskader | Flekken var stor som ei krone – nå har Brita vært gjennom tolv operasjoner&nbsp;&nbsp;Fremover",
+      "sources": [
+        {
+          "name": "Fremover",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQR3lMS0JfcHFnVnVyc1lTTFpVdFltWUNZbXVHMXd6alBPcG90bWJTWFB4U2NzUDBCRmxmQklQR0EyNGkxUVpUWmt2Uzc0NndvaXBhVjljRmVRbWVYTUtCd1lVZFBGY2xkVHYzUUp0TnpuZllaUUFLUnVXZzZXbml6UVpqTW9MVGZYa0FBME0tMU1ua25PRXF4TmV0OWhEYS1jXzEyZTdyVTdSVU1zbkZF?oc=5"
+        }
+      ],
+      "query": "gule stafylokokker"
+    },
+    {
+      "id": "bb61a394d84e",
+      "title": "Norway - www.sobi.com",
+      "published": "2026-12-22T08:57:38+00:00",
+      "summary": "Norway&nbsp;&nbsp;www.sobi.com",
+      "sources": [
+        {
+          "name": "www.sobi.com",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeklmR1B6VGdPMHJtSGJnS3lCX3J4TEEtdjV4OHowSHFCNTNoekZteGRLV0FoQ0dfdkJNTGcyd3VtZHlIQlJCLWN6YWU5ZmREOTRJOWl1RVpsWlJ0Z2M4cm43RGgxamtHbDZlSnFBYy1pNl9URHlMN1psbVZ4NEtJVVJ1anp0WVVy?oc=5"
+        }
+      ],
+      "query": "hemofili"
     }
   ]
 }
