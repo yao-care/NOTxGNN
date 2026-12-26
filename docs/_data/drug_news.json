@@ -295,12 +295,12 @@
     {
       "url": "/news/clofarabine/",
       "title": "Nyheter om Clofarabine",
-      "count": 42
+      "count": 46
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
-      "count": 42
+      "count": 46
     }
   ],
   "/drugs/clopidogrel/": [
@@ -348,12 +348,12 @@
     {
       "url": "/news/cytarabine/",
       "title": "Nyheter om Cytarabine",
-      "count": 43
+      "count": 47
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
-      "count": 42
+      "count": 46
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
@@ -377,24 +377,24 @@
     {
       "url": "/news/dasatinib/",
       "title": "Nyheter om Dasatinib",
-      "count": 42
+      "count": 46
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
-      "count": 42
+      "count": 46
     }
   ],
   "/drugs/daunorubicin/": [
     {
       "url": "/news/daunorubicin/",
       "title": "Nyheter om Daunorubicin",
-      "count": 43
+      "count": 47
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
-      "count": 42
+      "count": 46
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
@@ -430,24 +430,24 @@
     {
       "url": "/news/docetaxel/",
       "title": "Nyheter om Docetaxel",
-      "count": 42
+      "count": 46
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
-      "count": 42
+      "count": 46
     }
   ],
   "/drugs/doxorubicin/": [
     {
       "url": "/news/doxorubicin/",
       "title": "Nyheter om Doxorubicin",
-      "count": 42
+      "count": 46
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
-      "count": 42
+      "count": 46
     }
   ],
   "/drugs/dronedarone/": [
@@ -567,12 +567,12 @@
     {
       "url": "/news/everolimus/",
       "title": "Nyheter om Everolimus",
-      "count": 42
+      "count": 46
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
-      "count": 42
+      "count": 46
     }
   ],
   "/drugs/fosaprepitant/": [
@@ -723,12 +723,12 @@
     {
       "url": "/news/idelalisib/",
       "title": "Nyheter om Idelalisib",
-      "count": 42
+      "count": 46
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
-      "count": 42
+      "count": 46
     }
   ],
   "/drugs/iloprost/": [
@@ -747,12 +747,12 @@
     {
       "url": "/news/imatinib/",
       "title": "Nyheter om Imatinib",
-      "count": 42
+      "count": 46
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
-      "count": 42
+      "count": 46
     }
   ],
   "/drugs/imipenem/": [
@@ -887,24 +887,24 @@
     {
       "url": "/news/lenalidomide/",
       "title": "Nyheter om Lenalidomide",
-      "count": 42
+      "count": 46
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
-      "count": 42
+      "count": 46
     }
   ],
   "/drugs/lenvatinib/": [
     {
       "url": "/news/lenvatinib/",
       "title": "Nyheter om Lenvatinib",
-      "count": 42
+      "count": 46
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
-      "count": 42
+      "count": 46
     }
   ],
   "/drugs/lipegfilgrastim/": [
@@ -1024,12 +1024,12 @@
     {
       "url": "/news/mercaptopurine/",
       "title": "Nyheter om Mercaptopurine",
-      "count": 43
+      "count": 47
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
-      "count": 42
+      "count": 46
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
@@ -1106,7 +1106,7 @@
     {
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
-      "count": 42
+      "count": 46
     },
     {
       "url": "/news/metastatic-neoplasm/",
@@ -1160,6 +1160,18 @@
       "count": 1
     }
   ],
+  "/drugs/oxybutynin/": [
+    {
+      "url": "/news/oxybutynin/",
+      "title": "Nyheter om Oxybutynin",
+      "count": 1
+    },
+    {
+      "url": "/news/peptic-ulcer-disease/",
+      "title": "Nyheter om magesår (peptic ulcer disease)",
+      "count": 1
+    }
+  ],
   "/drugs/paliperidone/": [
     {
       "url": "/news/paliperidone/",
@@ -1188,36 +1200,36 @@
     {
       "url": "/news/panobinostat/",
       "title": "Nyheter om Panobinostat",
-      "count": 42
+      "count": 46
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
-      "count": 42
+      "count": 46
     }
   ],
   "/drugs/pazopanib/": [
     {
       "url": "/news/pazopanib/",
       "title": "Nyheter om Pazopanib",
-      "count": 42
+      "count": 46
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
-      "count": 42
+      "count": 46
     }
   ],
   "/drugs/pegaspargase/": [
     {
       "url": "/news/pegaspargase/",
       "title": "Nyheter om Pegaspargase",
-      "count": 42
+      "count": 46
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
-      "count": 42
+      "count": 46
     }
   ],
   "/drugs/pegfilgrastim/": [
@@ -1424,12 +1436,12 @@
     {
       "url": "/news/regorafenib/",
       "title": "Nyheter om Regorafenib",
-      "count": 42
+      "count": 46
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
-      "count": 42
+      "count": 46
     }
   ],
   "/drugs/reslizumab/": [
@@ -1588,12 +1600,12 @@
     {
       "url": "/news/sunitinib/",
       "title": "Nyheter om Sunitinib",
-      "count": 42
+      "count": 46
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
-      "count": 42
+      "count": 46
     }
   ],
   "/drugs/tacrolimus/": [
@@ -1814,12 +1826,12 @@
     {
       "url": "/news/vandetanib/",
       "title": "Nyheter om Vandetanib",
-      "count": 44
+      "count": 48
     },
     {
       "url": "/news/cancer/",
       "title": "Nyheter om kreft (cancer)",
-      "count": 42
+      "count": 46
     },
     {
       "url": "/news/renal-carcinoma/",

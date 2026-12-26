@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Lenalidomide. 4 predikerte indikasjoner."
 permalink: /news/lenalidomide/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-26
 ---
 
 # Nyheter om Lenalidomide
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Lenalidomide?">
-<strong>Lenalidomide</strong> har for tiden <strong>42 nyhetssaker</strong> og 4 predikerte indikasjoner.
+<strong>Lenalidomide</strong> har for tiden <strong>46 nyhetssaker</strong> og 4 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,47 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Lenalidomide med de si
 <p><a href="{{ '/drugs/lenalidomide/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (42)
+## Relaterte nyheter (46)
+
+### [(+) Bjørnar (74) mistet kona til kreft – 15 år senere fikk han selv kreft](https://news.google.com/rss/articles/CBMisAFBVV95cUxNMlpHOTM4emRTelVDeHhKbXBlR19GRkRkZkpLeDhhSHVHVFVrdjJzQlg5Y1lNQ2JYVnRNUGVLUWZXdDAyNWN0dnF2dTA0R3NSUEh4U1RYZUFGTzdJaG1KQTRvLWVfYy1vb0lCYzYyVjYwMk9oNl9sd00yQlhzSFZCYWRFY2F0NXZSRlNYdVhYcWlBZkJNTGV5cTVkbnJmRjR3WkxDWUdDRlhNd0ZWRG1ZQg?oc=5)
+
+2026-12-26 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Myeloid leukemi (myeloid leukemia)» (L2)</span>
+
+Kilde: [folkebladet.no](https://news.google.com/rss/articles/CBMisAFBVV95cUxNMlpHOTM4emRTelVDeHhKbXBlR19GRkRkZkpLeDhhSHVHVFVrdjJzQlg5Y1lNQ2JYVnRNUGVLUWZXdDAyNWN0dnF2dTA0R3NSUEh4U1RYZUFGTzdJaG1KQTRvLWVfYy1vb0lCYzYyVjYwMk9oNl9sd00yQlhzSFZCYWRFY2F0NXZSRlNYdVhYcWlBZkJNTGV5cTVkbnJmRjR3WkxDWUdDRlhNd0ZWRG1ZQg?oc=5)
+
+---
+
+### [Kreft, UNN | – Da jeg så telefonnummeret, skjønte jeg at helvete var løs](https://news.google.com/rss/articles/CBMimAFBVV95cUxOZEZPbEZfOU1saTJUUmNERHJtUUFxOVBDN3FRbVlwbFMxcmNsalQ3Z0NubFptRzFheUhrMVREaVZkb0gtN2k4d1VaLVU0bkVKSWsyZEJTWVdBc0FicUFrUXA1NHh4eTZkQUxkYmNFSVFHSGNLellWSUtpbEtZMm9mS2ZfYklsbG1pV0M0eEd5RlVQLXA1MUlsMg?oc=5)
+
+2026-12-26 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Myeloid leukemi (myeloid leukemia)» (L2)</span>
+
+Kilde: [Nordlys](https://news.google.com/rss/articles/CBMimAFBVV95cUxOZEZPbEZfOU1saTJUUmNERHJtUUFxOVBDN3FRbVlwbFMxcmNsalQ3Z0NubFptRzFheUhrMVREaVZkb0gtN2k4d1VaLVU0bkVKSWsyZEJTWVdBc0FicUFrUXA1NHh4eTZkQUxkYmNFSVFHSGNLellWSUtpbEtZMm9mS2ZfYklsbG1pV0M0eEd5RlVQLXA1MUlsMg?oc=5)
+
+---
+
+### [Ny test: Kan inneholde stoffer som knyttes til kreft](https://news.google.com/rss/articles/CBMimAFBVV95cUxNMVZic0JSWGVoc1ZCN2FKaGxrdkhBVnpub2VtU1FueU04WHdQZHltS3o0SmVzaDFXOHNZM2x3YTA0WWF0N1RIQlh4cUlwakZNYzc5WGhtQ0VkUmk4SkhYTHRsbkhSS280QVhGMkYyR0UxeFlRbUF2TVpNSUdtYkc1amFxTG9ocWV0eEZDUnpLQUtJM2tCOXFEbw?oc=5)
+
+2026-12-26 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Myeloid leukemi (myeloid leukemia)» (L2)</span>
+
+Kilde: [DinSide](https://news.google.com/rss/articles/CBMimAFBVV95cUxNMVZic0JSWGVoc1ZCN2FKaGxrdkhBVnpub2VtU1FueU04WHdQZHltS3o0SmVzaDFXOHNZM2x3YTA0WWF0N1RIQlh4cUlwakZNYzc5WGhtQ0VkUmk4SkhYTHRsbkhSS280QVhGMkYyR0UxeFlRbUF2TVpNSUdtYkc1amFxTG9ocWV0eEZDUnpLQUtJM2tCOXFEbw?oc=5)
+
+---
+
+### [Kreft, Randaberg | Dette har fått Anne gjennom den tøffe tiden: – Det gjelder å se de positive sidene](https://news.google.com/rss/articles/CBMivgFBVV95cUxQbTR1MHVUT3ZsSXFCd2VoQUh5STRTUWwxOWpka3Q0M1psRG9UX3U3VUx5clhJMU5sczFBYjl5R1BnaU1WOEg1QWNoWXFDWGE3SGlwN0ZWMG1sXzJKWEVGYTNtT1g2WHZQMThwYV9fdzVXRTFjLVF0aU4yV2h6U1hET05aSnk5Uk9yTnlWT243TG16NGk5LVJxb2c5ZXk2M1dvVzYyNTY3Mk13TEZ1Yjc1R2ItMVZQNjl1OXBSSFZn?oc=5)
+
+2026-12-26 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Myeloid leukemi (myeloid leukemia)» (L2)</span>
+
+Kilde: [Bygdebladet](https://news.google.com/rss/articles/CBMivgFBVV95cUxQbTR1MHVUT3ZsSXFCd2VoQUh5STRTUWwxOWpka3Q0M1psRG9UX3U3VUx5clhJMU5sczFBYjl5R1BnaU1WOEg1QWNoWXFDWGE3SGlwN0ZWMG1sXzJKWEVGYTNtT1g2WHZQMThwYV9fdzVXRTFjLVF0aU4yV2h6U1hET05aSnk5Uk9yTnlWT243TG16NGk5LVJxb2c5ZXk2M1dvVzYyNTY3Mk13TEZ1Yjc1R2ItMVZQNjl1OXBSSFZn?oc=5)
+
+---
 
 ### [Fra kreft til kosmos: 11 måter AI endret vitenskapen i 2026](https://news.google.com/rss/articles/CBMiogFBVV95cUxOZTRPSVhsWHAwZFpFbnZBNTg2cGZnOG5kS3A5RVZDQU1zczBwdHFwUllOc2U5ME1PcUh6THc0ejFYOWRxNnJvWm42REpTb0VIdkVXczczd05Db2xyM0NmSEFNZEV5NHUtYWlhUVBhQ0hGWmNWdDY1RU1TMlRYcWc2enFUTndocWdnS1ZnbVBrc19fcVRqb2R5akRLcHpZWXlGekE?oc=5)
 
