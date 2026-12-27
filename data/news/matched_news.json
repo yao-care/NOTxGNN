@@ -1,53 +1,8 @@
 {
-  "last_updated": "2026-12-26T20:49:05.172141+00:00",
-  "total_count": 274,
+  "last_updated": "2026-12-27T00:37:04.015870+00:00",
+  "total_count": 279,
   "matched_count": 254,
   "news": [
-    {
-      "id": "e7068732704f",
-      "title": "Flere kvinner får diagnosen ADHD. Professor har sett hvordan den perfekte storm rammer på et bestemt tidspunkt i livet - Illustrert Vitenskap",
-      "published": "2026-12-26T08:00:00+00:00",
-      "summary": "Flere kvinner får diagnosen ADHD. Professor har sett hvordan den perfekte storm rammer på et bestemt tidspunkt i livet&nbsp;&nbsp;Illustrert Vitenskap",
-      "sources": [
-        {
-          "name": "Illustrert Vitenskap",
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQem9pMTIzWWNJX18zV0w3LWJNa3BlZmszaGI3dWJ4cXRFNF96Yl9OampWXzhkQlc2YzRxb3ppWFJsdW5rNnFjb0g3ZndGeEwwdjdHQUcwUUFCc1dUYXJOUFN3aG8xOVJyVVJObHM3d0NqNDcwVm4tWFN2aGRPRzNwTmx6YjZ2NllvYkxnM1FUUmFyV3h0NTUtdURheVdmWkpaWUNSaVl3aXZQV3I4RkNTSnFaV0Z4VVhtZjRNSVRDYmtreDBsV0hwN2VBVHVWYmJ4dkxLUGNxVXE2ZlZ2eWc?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD"
-        }
-      ]
-    },
-    {
-      "id": "3239b15244cc",
-      "title": "Foreldre bør være oppmerksomme på eventuelle uvanlige tegn angående barnets gange.",
-      "published": "2026-12-26T03:33:43+00:00",
-      "summary": "Foreldre bør være oppmerksomme på eventuelle uvanlige tegn angående barnets gange.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbjVDMEI0WTBjSlhFWmJybmxIdDlSUnJPTGltNUp2cF95XzhxSkx6d05WSkVvUExqQzRRdjZJN0I1VUxMM0I1X1RKOWdFb3ExSkdYc1hoSVNXVzF3NENPTV9Hc0xSTFpFTGZ1aUtiT1FreFQwdWd5aVJYM2ExMTR4dVhHNjJ6MHktYjNUQzVZQ0IzWHBV?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "2a50807cee28",
-      "title": "– For meg har diagnosen alltid vært en styrke",
-      "published": "2026-12-25T20:00:00+00:00",
-      "summary": "– For meg har diagnosen alltid vært en styrke&nbsp;&nbsp;vaganavisa.no",
-      "sources": [
-        {
-          "name": "vaganavisa.no",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaFU0cWVKdV8tc2tCWTc5eHctd0plc1hEbzcxVWp2UGc4d210WXlpY3kzSW5IeHVrSFhla2FpMHJyRzQtNEJfWDZmSjYyMVp4Z1VoYlM3Mld3S2FwZDhXZ042aTAzM3NILS15VVQ5MUU3WVFqOVRwZGtjZDdDSlRQQkFleVc0LXVzRVd2Zmo1TlRiQUJHNVVjUGtlZUE4RndIaTk3Zmx6ZHdTM2pEX1ZzNVZIaVVSOVVYNUNNZE9wWF9MUTZkdUZ3VkJSRUc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
     {
       "id": "13e25743c318",
       "title": "Slår alarm om mangel på legemidler: – Krise - TV 2",
@@ -62,14 +17,14 @@
       "matched_keywords": []
     },
     {
-      "id": "80ce6c282b7b",
-      "title": "Vær forsiktig med autoimmune sykdommer, inkludert Raynauds syndrom, som kan forårsake koldbrann i alvorlig kaldt vær.",
-      "published": "2026-12-25T11:35:32+00:00",
-      "summary": "Vær forsiktig med autoimmune sykdommer, inkludert Raynauds syndrom, som kan forårsake koldbrann i alvorlig kaldt vær.&nbsp;&nbsp;Vietnam.vn",
+      "id": "772bfe3fad52",
+      "title": "«Long Chau-folket» sår vedvarende sinnsro og opprettholder helse for samfunnet.",
+      "published": "2026-12-25T15:22:04+00:00",
+      "summary": "«Long Chau-folket» sår vedvarende sinnsro og opprettholder helse for samfunnet.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNi1RQm5nWHRrYVZtVjJhS2tMTll1bW5jMlZ6N0FTci1WTWIzN3B6TTZmNERlS1RrVTJYX3pyTnptS1lLWnZ6NjR2VzhFN2tNLVNtcFpGQlFKOE9aUk9ZN25RSGVKT0hVb2Q4OUdtLWQtWGxCdFA3UERUaTRNUmdodkNHYnZmbVBjNmhvQ2UwQXExdFJVWHBrZXljZw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORGc0ZWQyMnRDbjA0NnpkZ0llWDIxYnNDb3FBUkhpSlliTHQwcHpGZmNfUkd4aV9YdldmRi0yS1c1dHJOWVVTVTAweHNBbjFodWRiNlNOaFJIakZjR29sMzRQNWNiR0NpTkFqNkFZNDNWdW9FVjcyZFpvajFqR1dMTmRkR3VBVExyeDN2c3lPb2xqUU5IOEE?oc=5"
         }
       ],
       "matched_keywords": []
@@ -88,14 +43,79 @@
       "matched_keywords": []
     },
     {
-      "id": "d231bb6c21bd",
-      "title": "Skuespilleren Bruce Willis mister gradvis evnen til å snakke.",
-      "published": "2026-12-25T02:26:07+00:00",
-      "summary": "Skuespilleren Bruce Willis mister gradvis evnen til å snakke.&nbsp;&nbsp;Vietnam.vn",
+      "id": "11de31c372f8",
+      "title": "Fra 1. april 2027 vil det kun være ett kontaktpunkt for styring av mattrygghet.",
+      "published": "2026-12-25T05:01:53+00:00",
+      "summary": "Fra 1. april 2027 vil det kun være ett kontaktpunkt for styring av mattrygghet.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5veFBjR0FXVHU3dlRUQmJNdlRCU1Q4X0RVSUY1QVB3VGJ5OUpWeTRNV3NYTVp0Tnl2NG91dHp6bk94NEp5Z1UtMnRWZ3BQQXFDRG5ETzE3b1ZBVnJWTmtPVU0zd3JJRGlYal9LTTRnNUtUUUJW?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTXJSVWtXQzdweVl6bEZZNTJGMjZ4MHhHWTdJbzJXeHFIWEJCelpWZW5LUFR2amNWRWYxVDA2TDNBdmlOUkgtMlhST25DdzRjbGFGTnNjaFp4RE92S3pjZnY3Zm1Wak9IcmZ0Y00wdDBhby03RnZrVU5NX3pkcW1ha29fMjVQSVdsbDI0?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b9660555dc52",
+      "title": "Online konsultasjon: Forebygg farlige luftveissykdommer, nyt ferien til det fulle.",
+      "published": "2026-12-25T02:32:21+00:00",
+      "summary": "Online konsultasjon: Forebygg farlige luftveissykdommer, nyt ferien til det fulle.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZUt4OXo1ZlRGZ1g3N2dqM2hfd2RWQzdweTRoNE1UdWVIV0Y4RTZNalc0MUtqLXlHU1ZjS3JWS3dCMk5hOUpXTWRVbHNkX21ucTlBMlNiamZSWThMd1doUlJsbUN2dW02YWs0bVBtVEl3Tmg3NzVTcTFBZmxjYVA4bmppMXVySTEtdF95eERJLXU2ekF5LV9J?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "cf57ede68c9b",
+      "title": "Befolkningspolitikk som innbyggerne vil dra nytte av, fra og med 2027.",
+      "published": "2026-12-25T02:32:18+00:00",
+      "summary": "Befolkningspolitikk som innbyggerne vil dra nytte av, fra og med 2027.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY1JyWVZ5TlhmU21Na3NfWG52YzY5TGpBYXQtdzVkY3g2STdqQ1RNcUZUVXVMWUtyWGNQeVVqNGtrQ3I3TVVFRXhrMzlYZ3dCM0haWW5TQlN4dzJISnNSZFJ5NGpua2huemJpNEY4SC04cFBwbUx6VGxZcTBXMUY2Z0xTcExPMTc3WEE?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "289de8078aa0",
+      "title": "Denguefeber: Pasienter må være spesielt årvåkne selv etter at feberen har avtatt.",
+      "published": "2026-12-25T02:26:22+00:00",
+      "summary": "Denguefeber: Pasienter må være spesielt årvåkne selv etter at feberen har avtatt.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNalBqWnhnSmZTRXBIVi1UMXpVMnNzRjA4YzBWdWdQSXlDX3J1UlVnZU1BLWlrREg4RTEwYVVIMFJLalR0cE5tYzI2Ym1SSkVkdkVFazdxNU1ETHRSQmVFMTBieG93UE5ORWNnMlJTYmNNSjVqdVpURm9xVTBMUk92RllMTjU5Qm1aRUUtbC1VRHBNTWM?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "80428bfcda23",
+      "title": "Etter å ha opplevd blodig avføring, fikk en 17 år gammel gutt diagnosen endetarmskreft.",
+      "published": "2026-12-25T01:46:26+00:00",
+      "summary": "Etter å ha opplevd blodig avføring, fikk en 17 år gammel gutt diagnosen endetarmskreft.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZ2hxeUdzOUhZYnU2aGpkMXRrR0taSngwLUEyZko1YU5uM1lselNyMnE4VUZJZXdVTTNMWlFSSThUMkpaUUM2LTZmcjVtR1VQSkpJTGRkSzdYUnpmRmlXby1KY0ZDUGRkME1GTW1SUkhCRFJLQ1FwR2trQ0RSX3hSbENwanpHaWFVX2Jja2FEVExLYlk?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "b0d03404c27c",
+      "title": "Tidlig oppdagelse av akutt rhinosinusitt er avgjørende for å unngå å forveksle den med forkjølelse.",
+      "published": "2026-12-25T01:29:21+00:00",
+      "summary": "Tidlig oppdagelse av akutt rhinosinusitt er avgjørende for å unngå å forveksle den med forkjølelse.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNEw0Y0RLY2lWbmRVVTdMVldMZ0xCVFdVbjhmbThiZV9zbXk2eWJnb1dXZTlpQ0NjbnRXZHVDVVcwbVhWeVV2SU9vT1Q5ekI0V2xybENNMDNXUVhnMmxfcVlJc205OTN6WkF2a1Q3eWVUUWsydWtWeWd6d2VqeFNhbS1tU0NMZU00NDd5eGdfOE53dU1rel9DU2doYw?oc=5"
         }
       ],
       "matched_keywords": []
@@ -120,27 +140,27 @@
       ]
     },
     {
-      "id": "ebfa3a5d3a34",
-      "title": "Slik påvirket covid-perioden barn og unges mentale helse",
-      "published": "2026-12-24T23:02:39+00:00",
-      "summary": "Slik påvirket covid-perioden barn og unges mentale helse&nbsp;&nbsp;Forskning.no",
+      "id": "3d1fce76a33a",
+      "title": "Xuan Phuong Ward fremmer bevissthet og deltakelse på Vietnams befolkningsdag.",
+      "published": "2026-12-25T01:03:14+00:00",
+      "summary": "Xuan Phuong Ward fremmer bevissthet og deltakelse på Vietnams befolkningsdag.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Forskning.no",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcFhYNUlUT3dXeGpZM252S253LVVRUGJzRVR6Z2JvQU42V3ctMXhrMWIxQ1JtWmkyaUgyNkRVS1NKRURvUEhESVo3di1LTXRiOWRqYThob1JkbkJPSFlUbUNPdmlObnN1ck9sWjNiRkFKUE0xeFplamtGdHNaTTNROXBrUWh3bzVUSkpjOHQ2aHRNSkluT0M4cUstYmV5OEZ0S0RiQ3JSSkhOaXZRWk9jR3dGcVp1RnlF?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMmFHNVNJZUJBV05adXRjbjR0MDIyaTJWb0FpMGdQelhrRzdVQWdyVHZXUHhnekNLLXhXZzlPLXJmTWM1cG0xNVpEeVNJSHBuWUc0Ujg1dHEyVU9TQV9FX2Q1WkJZa2pDR19xZk8tcXlSUFlNUjFCY09FVXd3Um1LNWgwNWF0Vm11N09JY2V2ajFmQQ?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "07d9a32493b1",
-      "title": "Hvordan er vitamin D relatert til overlevelsesraten for kreftpasienter?",
-      "published": "2026-12-24T12:37:04+00:00",
-      "summary": "Hvordan er vitamin D relatert til overlevelsesraten for kreftpasienter?&nbsp;&nbsp;Vietnam.vn",
+      "id": "90e195f4a0a6",
+      "title": "Implementering av gratis pneumokokkvaksinasjon for barn.",
+      "published": "2026-12-24T03:36:12+00:00",
+      "summary": "Implementering av gratis pneumokokkvaksinasjon for barn.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeEljRTFmMUNXY3JubnNtZzBmd0dDSDY5MDRzNnBKSkZYZlpBS1cxM2lRRy1YMmdTSFlXcEhIX3d0VGdfajRfbWJjam9ESndZR0FvRDYyZDZRYWxHRGZHalFXcG15LW5IWk5PUnRtOWZlbmtiaWpyT2x2Wk5QZWVILWpodnlrYkk4Vzd3R0VwcDJrZ2ZiWFE?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPc1RCelBEYXFUT1g1U1o3TXllcGFHQmxfZ2xnMEhkMUlMNUFtRHVlS1BqZDF0RTVVUXA2dDBKWnlGZ21pNzVmMExCTE54QllWRGx5UU5kaHRxSXNsVkMzV1pHdDVFalNINHE4YmhHV1p1MTJVR1RVdU83RHk2b3hvQWplZw?oc=5"
         }
       ],
       "matched_keywords": []
@@ -159,62 +179,49 @@
       "matched_keywords": []
     },
     {
-      "id": "c0630603bcf5",
-      "title": "Dagligvarekjedene er tatt med buksene nede. Skam dere!",
-      "published": "2026-12-23T12:53:17+00:00",
-      "summary": "Dagligvarekjedene er tatt med buksene nede. Skam dere!&nbsp;&nbsp;Finansavisen",
-      "sources": [
-        {
-          "name": "Finansavisen",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZVJ3aXdPZU0tYVlwcXI0Ry15U3RJZC1oT3hUcWd4M182UHUzRkpBcEpvSVNqeFI4TThEWWJGQ0l5SHBRYjJnWTY5MEpnekZQTl8tbGVZSTh3MzFSMzJ6bkJmd09nNWJIaWJDY3p2SEMtd3poOFp5MkpUZFpGUDFIMWFIMm1YNmNxVWVwYnI5VnFYbVdLM20xYWhZRjdQSW5HOXM5YUN5bllZZHc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "6531e8daa993",
-      "title": "Bakrommets alko ego Fernet Brancas hyllest av utelivet i hovedstaden",
-      "published": "2026-12-23T09:24:38+00:00",
-      "summary": "Bakrommets alko ego Fernet Brancas hyllest av utelivet i hovedstaden&nbsp;&nbsp;Dagsavisen",
-      "sources": [
-        {
-          "name": "Dagsavisen",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZmxVS3pnUVhsQmFPZ25uV0Zxa21RdFpEUklsS09IMmxZc0gxZ01XZ0dISURnX3I4bUVhOFRaR0VtWEFoRC1BSWkzODVCS3dWZGtpb3RFX2QtYUdDaXRaSkFINjhZV1NUczd5anpSdFduYmRLNnNlTXA1R1YxZFRHUmszUjNvNzV6X0tsamNKeXpxSjRrVDZ1ZWtNNkV2c2hrN1dCYXJzR2dKY25ybF9reUUxVQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "ee9db7e6e783",
-      "title": "Korte videoer holder elevene sittende stille i timevis, så hvorfor klarer de ikke å konsentrere seg i timen?",
-      "published": "2026-12-23T00:46:13+00:00",
-      "summary": "Korte videoer holder elevene sittende stille i timevis, så hvorfor klarer de ikke å konsentrere seg i timen?&nbsp;&nbsp;Vietnam.vn",
+      "id": "dd5c13945244",
+      "title": "Titusenvis av leger forbereder seg til å ta den faglige kompetanseeksamenen.",
+      "published": "2026-12-23T13:00:30+00:00",
+      "summary": "Titusenvis av leger forbereder seg til å ta den faglige kompetanseeksamenen.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNU0E5WG81SnF3ZXZFWHlicl9zdTJfa3FvSkxEN3hGMlJvdVMyRXc4NXpXbW9fVzdqSlVhMVhueDl3SEdvakQ4cEJwSFR5WHZYTVZJVmdQZHFEVGs2cGZ2V1ZzR0dubGJZRmVlOWxyMDlpOEZmT2dEaHVpNWRodHJhTmdSc1F3VkR0cWZTZWxHQjBxc0dFdjdNQU1GRWtzdkZpcFJldw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObGNJUGhuVnNETnRJTXZBQVFIRWNYQ1kweUcyT1JjZEctSVNsam9ZdVFYVFhKT256ZFotMXBqemktSkZmT1puaHVrMkpsVkJuRmJfYVhWaTRBOXQxMDVKbTEzMF9JTEk1R05lTEI3RWxQOEdwX1lKR0xFekVDMVhtQ3JvYTQzbU9YODNia1ZhOC00MnNIN2ZGdkwzeloyR240QVNz?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "1d40cbf64ed0",
-      "title": "Det er heller ikke risikofritt å slutte med ADHD-medisiner",
-      "published": "2026-12-22T22:49:31+00:00",
-      "summary": "Det er heller ikke risikofritt å slutte med ADHD-medisiner&nbsp;&nbsp;Aftenposten",
+      "id": "9163b80caa67",
+      "title": "Ukontrollert diabetes: 5 organer som kan bli skadet",
+      "published": "2026-12-23T11:32:09+00:00",
+      "summary": "Ukontrollert diabetes: 5 organer som kan bli skadet&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Aftenposten",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYmZvNFgzVW1jVmxlSjFWRmNWX0k5REdfNGxHLWZLenlwbnI1R25qUzNWVjBtMEJZWndEMjR6TDNqX2RONy0wV2hSNUh1R3UxbG1oR2IxOWZ0Q1d2MTkwQUVSSVZSb3QzeUtyTllpdWF3VWFTZl8yd2JiZzlEM1RISXhiLXpGekNoZDRpem1PN0V2ajR0U3dlSGxWdzBtQWJKYllWZ3BlcmpISm5JZlNDMzRsUUVLajdJa3N5ZQ?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQakVxSTNGT1hOeDlqX0RhTnNiazNZaGVhQW9PS3hlNmUtemdnSGlLSlZjTFE5MkdMQ3NtRV9iazBoakJldGVpNFdSYTBZNmVVNE1fQW1aeGFVOHNjajNNRnBuOGprb1ZNV1NWb19OMWtMNkw5VUw3NXgwZ3JNeDlzTVktVXlMSmZZZVlR?oc=5"
         }
       ],
       "matched_keywords": [
         {
           "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD"
+          "name": "diabetes mellitus",
+          "keyword": "diabetes"
         }
       ]
+    },
+    {
+      "id": "7799b1e931e9",
+      "title": "Nye funn om matallergi hos barn",
+      "published": "2026-12-22T23:01:36+00:00",
+      "summary": "Nye funn om matallergi hos barn&nbsp;&nbsp;Forskning.no",
+      "sources": [
+        {
+          "name": "Forskning.no",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQejA0QlpJSkxQdENoclVoRFhfR0xNeWsyMWlmN0xEamt5cThLRmE4OGpMTmQza2pNekV4OFNpVWY0RmpnUUUxdGpzQzhTUTdkUmEwTERMaXZPNjQ4QXJvdC1wNnlUVGt1ekZnREtKNXJZVGw3Z0VIckhPekVRYmkwTDhiSFJhVHdYbmhFNVRpaWFmQ0lB?oc=5"
+        }
+      ],
+      "matched_keywords": []
     },
     {
       "id": "d7f7e85e0b6a",
@@ -256,55 +263,56 @@
       "matched_keywords": []
     },
     {
-      "id": "b10a5e54fbc6",
-      "title": "Fra dr. Google til dr. TikTok - Dagens Medisin",
-      "published": "2026-12-22T06:07:00+00:00",
-      "summary": "Fra dr. Google til dr. TikTok&nbsp;&nbsp;Dagens Medisin",
+      "id": "6186249209ab",
+      "title": "Økt antall eldre pasienter innlagt på sykehus under kuldeperioden.",
+      "published": "2026-12-22T11:33:07+00:00",
+      "summary": "Økt antall eldre pasienter innlagt på sykehus under kuldeperioden.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Dagens Medisin",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVFdUZ3hxY1ZLRU92VFBPbTBxeHRfaTIySjh5WnV4bm5RX3Bla1M1akxEeDhCRVdBVlduRnhRYy0wU1BaSldjelZzYjF2MnQtVzFHWXp2VFFJTkljNlVJTmlZZHVnVDFtM0NZTUYzNHRXdmV2WDdNWW5MS3hjT0cyYnpERy1NQXljUnBwVHI5aS1mU1RzdEsyelRkZ2V1OWE5ek9SNVNqZjRFdGVD?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNmhnZnhWa1NySEpBSWdFWUVYa2Nmd0lPMm0wZzF5alJ5ckhJbWlYYUVFREtLOGlDUmRyMmh2ZVlVaDgyUkpKNXkxNHZBaUk1emlWams3a0tlQW9qdW1ReXc0a09tcVJxNW5BTnZFT3pCdTFoY2NXcTczYmU2MlpxNktIUy1iOU53?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "59069a5e4c12",
-      "title": "Studie: Tidlig ADHD-diagnose gir bedre skolegang - TV 2",
-      "published": "2026-12-21T03:40:30+00:00",
-      "summary": "Studie: Tidlig ADHD-diagnose gir bedre skolegang&nbsp;&nbsp;TV 2",
+      "id": "2bc4039b77fa",
+      "title": "165 krenkende kosmetiske produkter ble tilbakekalt, hvorav Cosmetic Garden alene sto for 122 produkter.",
+      "published": "2026-12-22T06:40:56+00:00",
+      "summary": "165 krenkende kosmetiske produkter ble tilbakekalt, hvorav Cosmetic Garden alene sto for 122 produkter.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbEVieFBkZ1REMEhHYWpXd08tbWktblQxMkhRMy1Za1NEbnozLTNLNzlHdGZrODdWXzdjZnZIMWlrSFI5a0xwaUszeTNyeTQ2NXFuOVhDOFlndWp3Q28xaEhlZ3FlYVRRV0IxYmdwbU9VcmFlTU1pRjBFQm9tU21MekFia1kzSVpOQXROcGoxSVdhd1A4TjltMl9JQ3JwR29HR3c?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "d9ac5b455847",
+      "title": "Long Chau har vært blant de 10 beste arbeidsplassene i helsevesenet i tre år på rad.",
+      "published": "2026-12-22T03:03:17+00:00",
+      "summary": "Long Chau har vært blant de 10 beste arbeidsplassene i helsevesenet i tre år på rad.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOTNrZDM1SGVfSjNxclRZUVo4S2NQOC1kZERvUEptRGpvMjhaVm1QTVpsLVNnZENzc1RVWDhLcjFjYnhISkJfaFI5X0xKUmdMem1UNmlQRUhsMVl6M0VBVmFWNFpqYjV3eUlpVEQwM0NBWnB5NEk3TUhDaEVMNFJpdDVQNjd3eHNIcVBDWDMxUWJEczNRX25ibDhmY09BZ0d0aW4wSkRR?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "91d3f2f004a3",
+      "title": "Våknet døv på det ene øret - TV 2",
+      "published": "2026-12-20T13:56:49+00:00",
+      "summary": "Våknet døv på det ene øret&nbsp;&nbsp;TV 2",
       "sources": [
         {
           "name": "TV 2",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTG53YzQzUTdmQXpYUWVYTm44VXYxOE5ncDFMeXJoWHZIRndLS0JMVkVGNllsZkRzZi1UT3RZLUlZa1pIU2d3UTdyVFo0TzFKZHVac3ByY05meTdkM3pFa1RadG5Kbktfd3FHbmUzWWJTMkcxRGRwOG9VTjN1ME9vakE3a01LWkUwVzRj?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA0OU90SHp5SXdQZ3A0eHROSm1hNUZBN0xLcnBBMERUMV90S1hodlpVcFdSUDg2eVJtVTBlLTJsZ29Va0tveklpSUI3RDNhTFlwVXZrbDRjS19ZX2EwZlJmaEVTdXJtSWZZNkRjT1Z5S1lGWUNSOUl5TQ?oc=5"
         }
       ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD"
-        }
-      ]
-    },
-    {
-      "id": "751b012ffb8b",
-      "title": "Anna har to barn med autisme og ADHD: – Jeg sliter med en følelse av urettferdighet over at jeg må ofre så mye",
-      "published": "2026-12-20T21:30:00+00:00",
-      "summary": "Anna har to barn med autisme og ADHD: – Jeg sliter med en følelse av urettferdighet over at jeg må ofre så mye&nbsp;&nbsp;kk.no",
-      "sources": [
-        {
-          "name": "kk.no",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSkpoaHh4VE83RUY5bUtIOVQxTy1HWWtUdlY5eTRlWmpXdVBNdEdvLUdhM1FWUjhsT3hXdWFndVRLVjRab0U3Q3poaThFeGlNTkZCNC1LbFBQdjdlZEFlZjNpbEF0UmpONU9heGx4QjMyWmVvaUE5aFFNQk5BeVVvZ180bEZSZWd2RF9HZHY4cE4wNDVvMERMQThMTFEzOGpxN2FfNi02alZyRDRscUNmdjF6VHUxWndENVNSR3BySWRERmxsOENsWDE0cmRIWm5VRUhlLVVyaw?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD"
-        }
-      ]
+      "matched_keywords": []
     },
     {
       "id": "702fea2f0b59",
@@ -320,52 +328,14 @@
       "matched_keywords": []
     },
     {
-      "id": "e99612f9231c",
-      "title": "Loppa lever med kronisk øyesykdom: – Relativt vanlig",
-      "published": "2026-12-20T11:55:27+00:00",
-      "summary": "Loppa lever med kronisk øyesykdom: – Relativt vanlig&nbsp;&nbsp;Hest.no",
-      "sources": [
-        {
-          "name": "Hest.no",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZzVkV1R6S21qbVBBQm5wYVUwdnVEQ0IweWJXWXBkS2QxU1VfMDlGZ1JOdzM3UFZVVEpwWVJFeHB1Z3lCN3dBSlctMXR0Vl9MVGRWNWEtNng2bUMxX2NlVk5QeTE0SGIweDdUSElHZmx2ZU5icENISlJJeDJHcUJqaUFR?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "eye disease",
-          "keyword": "Øyesykdom"
-        }
-      ]
-    },
-    {
-      "id": "f7b236e34628",
-      "title": "Med temperaturene som stuper, advarer leger om fem prinsipper for å beskytte kardiovaskulær helse og forhindre hjerneslag.",
-      "published": "2026-12-20T07:57:23+00:00",
-      "summary": "Med temperaturene som stuper, advarer leger om fem prinsipper for å beskytte kardiovaskulær helse og forhindre hjerneslag.&nbsp;&nbsp;Vietnam.vn",
+      "id": "84156ec366ee",
+      "title": "Naturen spår betydelige vitenskapelige gjennombrudd i 2027.",
+      "published": "2026-12-20T02:48:56+00:00",
+      "summary": "Naturen spår betydelige vitenskapelige gjennombrudd i 2027.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUEtxU0Z2bE9rQ1dHT0h1NTNWbEdZUXBtSC05bkJKODE3TUhYejZvTzlOSWR6UWdUa0ZNU0hxT2ZCcVNqc2pHbUF1MTVEVmtzbExaay14a1YwdVdrWTZoOEhKV1Znek1kclYyZ0dMT2k4SUsxWVUyTVc4akdyQmE3MU51SlllQnFLbVJHbmZTM3RjQ21NNThmczFrdXg1U2FEUGFxTA?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "hjerneslag"
-        }
-      ]
-    },
-    {
-      "id": "9971e9bfdead",
-      "title": "(+) Folk med lite D-vitamin sover dårligere",
-      "published": "2026-12-20T05:00:00+00:00",
-      "summary": "(+) Folk med lite D-vitamin sover dårligere&nbsp;&nbsp;Psykologisk.no",
-      "sources": [
-        {
-          "name": "Psykologisk.no",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV3BjMkdfT2VMeWhHS2RXSlFrdnBLRG54WW1yaUxONjg0b1lVbW41ZXBJczNsQWpuTTZWV1EyQ0VfZDZ1MzNVdGVMekZEcnZIeWkzTGFjVzZqclZBd21ZbndTRlc3Q21Nc1J1TkoxSUUzQk13ejUzN1V5RlZER2pIRTk4aWlvcWJ6?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaV9CVGJjR0d1dGNSZnhISWdSaGs0bmkwYXU2OEhRN1A3dl9WNHZwWURmYjdhZUNIMVU2ancxV1lNMmVmbGVYTXFVeldZSGVWZVg4eEVZUVBuaGRUSG4yWEktQXNLS2lCOVU2azlvSWx0RUdOWFZzQ0dXUDJGWXlVZkc5Z2s3WUtCVU5rV21heGNjUQ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -414,6 +384,120 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "e7068732704f",
+      "title": "Flere kvinner får diagnosen ADHD. Professor har sett hvordan den perfekte storm rammer på et bestemt tidspunkt i livet - Illustrert Vitenskap",
+      "published": "2026-12-26T08:00:00+00:00",
+      "summary": "Flere kvinner får diagnosen ADHD. Professor har sett hvordan den perfekte storm rammer på et bestemt tidspunkt i livet&nbsp;&nbsp;Illustrert Vitenskap",
+      "sources": [
+        {
+          "name": "Illustrert Vitenskap",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQem9pMTIzWWNJX18zV0w3LWJNa3BlZmszaGI3dWJ4cXRFNF96Yl9OampWXzhkQlc2YzRxb3ppWFJsdW5rNnFjb0g3ZndGeEwwdjdHQUcwUUFCc1dUYXJOUFN3aG8xOVJyVVJObHM3d0NqNDcwVm4tWFN2aGRPRzNwTmx6YjZ2NllvYkxnM1FUUmFyV3h0NTUtdURheVdmWkpaWUNSaVl3aXZQV3I4RkNTSnFaV0Z4VVhtZjRNSVRDYmtreDBsV0hwN2VBVHVWYmJ4dkxLUGNxVXE2ZlZ2eWc?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD"
+        }
+      ]
+    },
+    {
+      "id": "1d40cbf64ed0",
+      "title": "Det er heller ikke risikofritt å slutte med ADHD-medisiner",
+      "published": "2026-12-22T22:49:31+00:00",
+      "summary": "Det er heller ikke risikofritt å slutte med ADHD-medisiner&nbsp;&nbsp;Aftenposten",
+      "sources": [
+        {
+          "name": "Aftenposten",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYmZvNFgzVW1jVmxlSjFWRmNWX0k5REdfNGxHLWZLenlwbnI1R25qUzNWVjBtMEJZWndEMjR6TDNqX2RONy0wV2hSNUh1R3UxbG1oR2IxOWZ0Q1d2MTkwQUVSSVZSb3QzeUtyTllpdWF3VWFTZl8yd2JiZzlEM1RISXhiLXpGekNoZDRpem1PN0V2ajR0U3dlSGxWdzBtQWJKYllWZ3BlcmpISm5JZlNDMzRsUUVLajdJa3N5ZQ?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD"
+        }
+      ]
+    },
+    {
+      "id": "59069a5e4c12",
+      "title": "Studie: Tidlig ADHD-diagnose gir bedre skolegang - TV 2",
+      "published": "2026-12-21T03:40:30+00:00",
+      "summary": "Studie: Tidlig ADHD-diagnose gir bedre skolegang&nbsp;&nbsp;TV 2",
+      "sources": [
+        {
+          "name": "TV 2",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTG53YzQzUTdmQXpYUWVYTm44VXYxOE5ncDFMeXJoWHZIRndLS0JMVkVGNllsZkRzZi1UT3RZLUlZa1pIU2d3UTdyVFo0TzFKZHVac3ByY05meTdkM3pFa1RadG5Kbktfd3FHbmUzWWJTMkcxRGRwOG9VTjN1ME9vakE3a01LWkUwVzRj?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD"
+        }
+      ]
+    },
+    {
+      "id": "751b012ffb8b",
+      "title": "Anna har to barn med autisme og ADHD: – Jeg sliter med en følelse av urettferdighet over at jeg må ofre så mye",
+      "published": "2026-12-20T21:30:00+00:00",
+      "summary": "Anna har to barn med autisme og ADHD: – Jeg sliter med en følelse av urettferdighet over at jeg må ofre så mye&nbsp;&nbsp;kk.no",
+      "sources": [
+        {
+          "name": "kk.no",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSkpoaHh4VE83RUY5bUtIOVQxTy1HWWtUdlY5eTRlWmpXdVBNdEdvLUdhM1FWUjhsT3hXdWFndVRLVjRab0U3Q3poaThFeGlNTkZCNC1LbFBQdjdlZEFlZjNpbEF0UmpONU9heGx4QjMyWmVvaUE5aFFNQk5BeVVvZ180bEZSZWd2RF9HZHY4cE4wNDVvMERMQThMTFEzOGpxN2FfNi02alZyRDRscUNmdjF6VHUxWndENVNSR3BySWRERmxsOENsWDE0cmRIWm5VRUhlLVVyaw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD"
+        }
+      ]
+    },
+    {
+      "id": "e99612f9231c",
+      "title": "Loppa lever med kronisk øyesykdom: – Relativt vanlig",
+      "published": "2026-12-20T11:55:27+00:00",
+      "summary": "Loppa lever med kronisk øyesykdom: – Relativt vanlig&nbsp;&nbsp;Hest.no",
+      "sources": [
+        {
+          "name": "Hest.no",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZzVkV1R6S21qbVBBQm5wYVUwdnVEQ0IweWJXWXBkS2QxU1VfMDlGZ1JOdzM3UFZVVEpwWVJFeHB1Z3lCN3dBSlctMXR0Vl9MVGRWNWEtNng2bUMxX2NlVk5QeTE0SGIweDdUSElHZmx2ZU5icENISlJJeDJHcUJqaUFR?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "eye disease",
+          "keyword": "Øyesykdom"
+        }
+      ]
+    },
+    {
+      "id": "f7b236e34628",
+      "title": "Med temperaturene som stuper, advarer leger om fem prinsipper for å beskytte kardiovaskulær helse og forhindre hjerneslag.",
+      "published": "2026-12-20T07:57:23+00:00",
+      "summary": "Med temperaturene som stuper, advarer leger om fem prinsipper for å beskytte kardiovaskulær helse og forhindre hjerneslag.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUEtxU0Z2bE9rQ1dHT0h1NTNWbEdZUXBtSC05bkJKODE3TUhYejZvTzlOSWR6UWdUa0ZNU0hxT2ZCcVNqc2pHbUF1MTVEVmtzbExaay14a1YwdVdrWTZoOEhKV1Znek1kclYyZ0dMT2k4SUsxWVUyTVc4akdyQmE3MU51SlllQnFLbVJHbmZTM3RjQ21NNThmczFrdXg1U2FEUGFxTA?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "hjerneslag"
+        }
+      ]
     },
     {
       "id": "4f9fc2b4de3e",
@@ -602,25 +686,6 @@
           "type": "indication",
           "name": "melanoma",
           "keyword": "føflekkreft"
-        }
-      ]
-    },
-    {
-      "id": "9163b80caa67",
-      "title": "Ukontrollert diabetes: 5 organer som kan bli skadet",
-      "published": "2026-12-23T11:32:09+00:00",
-      "summary": "Ukontrollert diabetes: 5 organer som kan bli skadet&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQakVxSTNGT1hOeDlqX0RhTnNiazNZaGVhQW9PS3hlNmUtemdnSGlLSlZjTFE5MkdMQ3NtRV9iazBoakJldGVpNFdSYTBZNmVVNE1fQW1aeGFVOHNjajNNRnBuOGprb1ZNV1NWb19OMWtMNkw5VUw3NXgwZ3JNeDlzTVktVXlMSmZZZVlR?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "diabetes mellitus",
-          "keyword": "diabetes"
         }
       ]
     },
