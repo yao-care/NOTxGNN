@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Dronedarone?">
-<strong>Dronedarone</strong> har for tiden <strong>39 nyhetssaker</strong> og 9 predikerte indikasjoner.
+<strong>Dronedarone</strong> har for tiden <strong>41 nyhetssaker</strong> og 9 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,17 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Dronedarone med de sis
 <p><a href="{{ '/drugs/dronedarone/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (39)
+## Relaterte nyheter (41)
+
+### [Vitenskapelig workshop «Landet med blomstrende steiner» om diagnose og behandling av cerebrovaskulære sykdommer og hjerneslag.](https://news.google.com/rss/articles/CBMisgFBVV95cUxOcTRmQm0xaTFhVnVvXzBTSEtTRmt1SmlDdmE1a2hJT1htcEFRdzIteC1MNW9mWmlzTEpobzFHUWktck10MFdpcXZVS1pxeS1QNXBISUJQbFpwRk5vcmZ5eE5hY19sMW1UWGdja3BDNTJnal8yY3dCVkdYa21TZi1VWE1iaFRkc1N3UkJqR2VWdDgwbjhHWDBmY21KMWNkdE91X0tOWXc1eDM4N3l5VFB5Vk93?oc=5)
+
+2026-12-26 <span class="news-indication-tag">hjerneslag</span>
+
+<span class="news-basis">Sammenheng: “hjerneslag” → predikert indikasjon «hjerneslag (stroke disorder)» (L4)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMisgFBVV95cUxOcTRmQm0xaTFhVnVvXzBTSEtTRmt1SmlDdmE1a2hJT1htcEFRdzIteC1MNW9mWmlzTEpobzFHUWktck10MFdpcXZVS1pxeS1QNXBISUJQbFpwRk5vcmZ5eE5hY19sMW1UWGdja3BDNTJnal8yY3dCVkdYa21TZi1VWE1iaFRkc1N3UkJqR2VWdDgwbjhHWDBmY21KMWNkdE91X0tOWXc1eDM4N3l5VFB5Vk93?oc=5)
+
+---
 
 ### [Ansiktslammelse i kaldt vær: Vær forsiktig med risikoen for hjerneslag.](https://news.google.com/rss/articles/CBMihAFBVV95cUxPNUltbFFGS1FUYjhFcG5iMjZPZUpHcnNhTll2WU5nRjZXZjdCWEJsdGF1RVV0akhrSU8taDVESzQ2NU1EcHhVRUFwTEYxUUkyQmxsMHVHQ3U0Qmw1RTNrMG1jMFMwX3RZaS1xbmg5djc0RmtLZmpVVjJ1aHQ0VG10UnR0Q3A?oc=5)
 
@@ -50,6 +60,16 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Dronedarone med de sis
 <span class="news-basis">Sammenheng: “hjerneslag” → predikert indikasjon «hjerneslag (stroke disorder)» (L4)</span>
 
 Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxPNUltbFFGS1FUYjhFcG5iMjZPZUpHcnNhTll2WU5nRjZXZjdCWEJsdGF1RVV0akhrSU8taDVESzQ2NU1EcHhVRUFwTEYxUUkyQmxsMHVHQ3U0Qmw1RTNrMG1jMFMwX3RZaS1xbmg5djc0RmtLZmpVVjJ1aHQ0VG10UnR0Q3A?oc=5)
+
+---
+
+### [Nord-Vietnam opplever kraftig kulde: Leger ved Bach Mai-sykehuset advarer om at hjerneslag lett kan forveksles med forkjølelse.](https://news.google.com/rss/articles/CBMingFBVV95cUxPNUZ0alFyeTFGNjJYVS1raXhzUzNKRHRxaUkwelNRemIxRDFLaVpXSjljMVNqazVzTUdTaUlRdV9Id2lYTFRTdlBNRGJnWm10S2tTV20wX0c1a3BISkhzRXVHODlIWklCWE1jcDBMcUNQTXZlMC1yV3hfM2ZBTmZRTkRaOWl1bnoyOG9PQXFsQVI2cEtGcDZsMTladTFDQQ?oc=5)
+
+2026-12-25 <span class="news-indication-tag">hjerneslag</span>
+
+<span class="news-basis">Sammenheng: “hjerneslag” → predikert indikasjon «hjerneslag (stroke disorder)» (L4)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPNUZ0alFyeTFGNjJYVS1raXhzUzNKRHRxaUkwelNRemIxRDFLaVpXSjljMVNqazVzTUdTaUlRdV9Id2lYTFRTdlBNRGJnWm10S2tTV20wX0c1a3BISkhzRXVHODlIWklCWE1jcDBMcUNQTXZlMC1yV3hfM2ZBTmZRTkRaOWl1bnoyOG9PQXFsQVI2cEtGcDZsMTladTFDQQ?oc=5)
 
 ---
 

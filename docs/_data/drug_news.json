@@ -116,17 +116,17 @@
     {
       "url": "/news/atosiban/",
       "title": "Nyheter om Atosiban",
-      "count": 13
+      "count": 14
+    },
+    {
+      "url": "/news/alopecia/",
+      "title": "Nyheter om hårtap (alopecia)",
+      "count": 7
     },
     {
       "url": "/news/vascular-disease/",
       "title": "Nyheter om karsykdommer (vascular disease)",
       "count": 7
-    },
-    {
-      "url": "/news/alopecia/",
-      "title": "Nyheter om hårtap (alopecia)",
-      "count": 6
     }
   ],
   "/drugs/benralizumab/": [
@@ -162,12 +162,12 @@
     {
       "url": "/news/bimatoprost/",
       "title": "Nyheter om Bimatoprost",
-      "count": 8
+      "count": 9
     },
     {
       "url": "/news/alopecia/",
       "title": "Nyheter om hårtap (alopecia)",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/hypertension/",
@@ -273,7 +273,7 @@
     {
       "url": "/news/cilastatin/",
       "title": "Nyheter om Cilastatin",
-      "count": 11
+      "count": 10
     },
     {
       "url": "/news/salmonellosis/",
@@ -284,11 +284,6 @@
       "url": "/news/staphylococcus-aureus-infection/",
       "title": "Nyheter om MRSA (staphylococcus aureus infection)",
       "count": 2
-    },
-    {
-      "url": "/news/sinusitis/",
-      "title": "Nyheter om bihulebetennelse (sinusitis)",
-      "count": 1
     }
   ],
   "/drugs/clofarabine/": [
@@ -454,12 +449,12 @@
     {
       "url": "/news/dronedarone/",
       "title": "Nyheter om Dronedarone",
-      "count": 39
+      "count": 41
     },
     {
       "url": "/news/stroke/",
       "title": "Nyheter om hjerneslag (stroke)",
-      "count": 39
+      "count": 41
     }
   ],
   "/drugs/dupilumab/": [
@@ -759,17 +754,12 @@
     {
       "url": "/news/imipenem/",
       "title": "Nyheter om Imipenem",
-      "count": 9
+      "count": 8
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Nyheter om salmonella (salmonellosis)",
       "count": 8
-    },
-    {
-      "url": "/news/sinusitis/",
-      "title": "Nyheter om bihulebetennelse (sinusitis)",
-      "count": 1
     }
   ],
   "/drugs/inclisiran/": [
@@ -1843,12 +1833,12 @@
     {
       "url": "/news/varenicline/",
       "title": "Nyheter om Varenicline",
-      "count": 11
+      "count": 12
     },
     {
       "url": "/news/alopecia/",
       "title": "Nyheter om hårtap (alopecia)",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/migraine-disorder/",

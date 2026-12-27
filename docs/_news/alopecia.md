@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om hårtap (alopecia)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om hårtap (alopecia). 6 saker, 3 relaterte legemidler."
+description: "Helsenyheter om hårtap (alopecia). 7 saker, 3 relaterte legemidler."
 permalink: /news/alopecia/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
 # Nyheter om hårtap (alopecia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om hårtap (alopecia)?">
-<strong>hårtap (alopecia)</strong> har for tiden <strong>6 nyhetssaker</strong> og 3 relaterte legemidler.
+<strong>hårtap (alopecia)</strong> har for tiden <strong>7 nyhetssaker</strong> og 3 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ Denne siden samler de siste helsenyhetene om «hårtap» og viser separat legemi
 </ul>
 </div>
 
-## Relaterte nyheter (6)
+## Relaterte nyheter (7)
+
+### [Alopecia, Hårtap | Leah (15) mistet alt håret i løpet av to måneder](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ01LQU1HQzM5Q3UxTmFFTElNYlUyYWhTNW5sSEJXZWFWMUFKZ2FWdElSMHRHa2JFWllvODBNdlVmYzY0dFNZcWZDTVhJOFVGUDdUZnRrem1oOFhvbWV5aXR4NXJNMUEwQ2RPb3NqS0ltQXBRcFI5Sm85ZGN1SkV0anVFOEVLUXVtMldj?oc=5)
+
+2026-12-27
+
+Kilde: [Nordlys](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ01LQU1HQzM5Q3UxTmFFTElNYlUyYWhTNW5sSEJXZWFWMUFKZ2FWdElSMHRHa2JFWllvODBNdlVmYzY0dFNZcWZDTVhJOFVGUDdUZnRrem1oOFhvbWV5aXR4NXJNMUEwQ2RPb3NqS0ltQXBRcFI5Sm85ZGN1SkV0anVFOEVLUXVtMldj?oc=5)
+
+---
 
 ### [TV-personlighet Mayoo Indiran forteller om hvordan han mistet håret, og hva løsningen hans ble. Se alle episoder av «Hårtap» nå!](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPSFVjRm96ZWtMSHgzZkJla2ZjaExEcVBCb1BNek1JZ04taXFOWGU5YUxNQmh1a19MaHcxMlZ3NU5BeTd0b25rdkZCQkI4TEZiSnpFSUctcmRRcjdLUy1Ydzhlbk9rbWg2M2swc2EwbURMcTZNaEFlemJ3OHhwWkpwSDV3cnI2UDhlZk1iSkRlMXY2THVLT1Y1amRSUklDS0trTVJ2NG53OVdpMk9kdzZsMkNkVTZsU1llX09saTB6Wl8zR2VjaDVtcGxFVlRIclhCNkVsdzdJUWd3YloySnFJekNuNjhsYnlyVWRBNTRmQ2prR1ZCaXRqUk5n?oc=5)
 

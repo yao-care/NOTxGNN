@@ -1,8 +1,18 @@
 {
-  "fetched_at": "2026-12-27T07:03:15.671751+00:00",
+  "fetched_at": "2026-12-27T13:58:20.492108+00:00",
   "source": "Google News Health RSS",
   "count": 100,
   "articles": [
+    {
+      "id": "0e39ded59b24",
+      "title": "Sju råd for riktig bruk av medisiner kan redde liv - Sol",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9qNHdZc0RjZzRGZVA2bWhUdnozYnJaNW1VVVhydUZUODNHaG1LdDhEeHp6eGNjeU1RU3JYU1J1VXJGQ1Y2LTNDS29yaFQ3TFRZN3phRXdldzA?oc=5",
+      "published": "2026-12-27T08:38:55+00:00",
+      "source": {
+        "name": "Sol",
+        "url": "https://sol.no"
+      }
+    },
     {
       "id": "74088abcff3d",
       "title": "Helt tomme for viktig medisin: – Måttet sende kunder videre - Fredriksstad Blad",
@@ -44,13 +54,13 @@
       }
     },
     {
-      "id": "bd3454c8001a",
-      "title": "Helse, Smertestillende | Lege advarer mot medisin «alle» bruker: – Veldig uheldig - Haugesunds Avis",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQclFmaENMRFpqWVRCN1lCYnNzMl9pRkNnMkEwbnowWGtUTVhmc0NpYkdTNE16WXZERlNmNlF3MHNObGhkdm90V3hxX3lOSmJtOXdsUGFCOUdfV2FQeFFDZVU4T1hhNkVuZHBNQUtVRmRMdmRHNUdvcE5SMzVKd0MwMVM4TVp1Z0wweUZ1bGROZUM?oc=5",
-      "published": "2026-12-25T07:58:13+00:00",
+      "id": "c2a0174f2b3e",
+      "title": "Lege advarer mot medisin «alle» bruker: – Veldig uheldig - Sandefjords Blad",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaFJqdjlGaU1scTZDWFhZQy1YTG5OY1dXS3JvX3lBMzRjd0FUcFNaTC0ybDNtclhyS01PTFNqbE1PdHNjUXY1S05peGQ3NzRkZGdZbG1YVFhaUVl2ck5QWHVmS2gwMnpkd2xVaE1RU3hTMnBsZUpSNVdFMEthVEotWHhBRERYeDhYUHRV?oc=5",
+      "published": "2026-12-25T07:20:39+00:00",
       "source": {
-        "name": "Haugesunds Avis",
-        "url": "https://www.h-avis.no"
+        "name": "Sandefjords Blad",
+        "url": "https://www.sb.no"
       }
     },
     {
@@ -94,26 +104,6 @@
       }
     },
     {
-      "id": "bd82a7a47345",
-      "title": "Hvilke spørsmål bør eldre stille legen sin når de tar flere medisiner? - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVU9rbmRVdHZ1b0ZtTUFwcnN3Q3RlUG1PVm5qZkotMDNuNU1pc0dTYmkwOWZBaVFoaWVMUG9yVnV4M2FHSEJvRExDNm9XME54bFRYRjdnbTUyTU5ZdUY4NFFwN1dHWVc4SFB5dGJaZS1VeGllaEpRWWNlRUpWbXVBQm1mQUlfSFU?oc=5",
-      "published": "2026-12-27T01:33:44+00:00",
-      "source": {
-        "name": "Vietnam.vn",
-        "url": "https://www.vietnam.vn"
-      }
-    },
-    {
-      "id": "702fea2f0b59",
-      "title": "Derfor er apotekene i Harstad tomme: – Norge er et lite marked - iHarstad",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9IYzNKQ2l1Y3VtT0dScERVZTZaal9fSTRrS0NPcVJIclBxa0daYVBKTUhldGFLNktaWGpjZFFlV3VfMmlvQko1b3Q3WmlNajNiMmhUOEd1Q1VZTXR4UFU2VjI5LXgtdThSTWZlQk1yQQ?oc=5",
-      "published": "2026-12-20T11:59:28+00:00",
-      "source": {
-        "name": "iHarstad",
-        "url": "https://www.iharstad.no"
-      }
-    },
-    {
       "id": "434c45e25973",
       "title": "Trening som medisin: Fra kunnskap til praksis - Rådet for psykisk helse",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Wa0NDYk5mX1c4R2dCSnl4U183ZE5CX0EyUFFpQzFHdTBvTlFpT2RtV2pqLWhuNHRLUm1ZaWRLaG1lbjNwck8zck9QT25ub3ZNVFBzT3JRcmVYZEZaZUhJWm1vbUNuR0I3UDRKZy14UXdRblVEYXN5ZQ?oc=5",
@@ -131,6 +121,16 @@
       "source": {
         "name": "NTB Kommunikasjon",
         "url": "https://kommunikasjon.ntb.no"
+      }
+    },
+    {
+      "id": "bd82a7a47345",
+      "title": "Hvilke spørsmål bør eldre stille legen sin når de tar flere medisiner? - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVU9rbmRVdHZ1b0ZtTUFwcnN3Q3RlUG1PVm5qZkotMDNuNU1pc0dTYmkwOWZBaVFoaWVMUG9yVnV4M2FHSEJvRExDNm9XME54bFRYRjdnbTUyTU5ZdUY4NFFwN1dHWVc4SFB5dGJaZS1VeGllaEpRWWNlRUpWbXVBQm1mQUlfSFU?oc=5",
+      "published": "2026-12-27T01:33:44+00:00",
+      "source": {
+        "name": "Vietnam.vn",
+        "url": "https://www.vietnam.vn"
       }
     },
     {
@@ -181,6 +181,16 @@
       "source": {
         "name": "Rådet for psykisk helse",
         "url": "https://psykiskhelse.no"
+      }
+    },
+    {
+      "id": "56254bb17b94",
+      "title": "Helse Midt-Norge har fått bedre styring på legemiddelarbeidet - Dagens Medisin",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUllDaXFGczFQMGg4bmYyeFBsc1FlclJleUtxVFNPajVhUUFtdDN1YnA1Vk9PZ1hUaUdHcjVySnNPaGRma3lkRTlmc1daQlRMelJ5YnlndTd5c3pUQ01vT28tcm1uOUpWMHo1ODdPUFNraUNfZ0Y5VC1vbDRBcU51anBBdk9uczJHbC1RVXJONXlzYUsxMGpqT0ZQQTQxcFBhOHpORU9RNGtTeUZBLVpnbWNyMnhZb1FYbGFXSVZsQzZUQ2F1aDhQcnZCMkpCSkJGdnFFc2FRT0s0dw?oc=5",
+      "published": "2026-12-16T08:00:00+00:00",
+      "source": {
+        "name": "Dagens Medisin",
+        "url": "https://www.dagensmedisin.no"
       }
     },
     {
@@ -414,16 +424,6 @@
       }
     },
     {
-      "id": "045a69caf1f7",
-      "title": "- Vi er bekymret - kk.no",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LNnZoVHNWZ1Ytelc5dDRpUkhHckNhZmtuM3dRejh0WFEzVjg0bTdGNkZHWm5QVmUyZFJfbWxfN3g0bzBLckNRNmlVR00tbExlZU5tZ3B2T0c0RGs?oc=5",
-      "published": "2026-12-22T13:06:00+00:00",
-      "source": {
-        "name": "kk.no",
-        "url": "https://www.kk.no"
-      }
-    },
-    {
       "id": "79910d53ff5f",
       "title": "Mangel på reseptbelagt medisin hele vinteren - Oppland Arbeiderblad",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYTE3RW5UQ0FkRlpwZHpzdUY2UkVWRVhUVXQwR0N2VFpfenAtdmZUenJadUdJS21lVVo4TkVMamR1ZlZ6blFKVFNOSG5HNlVzNlBxclBIYTMwNnFqVldvZ2JDQU9iMHRicWxuQjVfV2pZa0thQ0dfdl8zb28yMmNGYUJ3?oc=5",
@@ -441,6 +441,16 @@
       "source": {
         "name": "VG",
         "url": "https://www.vg.no"
+      }
+    },
+    {
+      "id": "045a69caf1f7",
+      "title": "- Vi er bekymret - kk.no",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LNnZoVHNWZ1Ytelc5dDRpUkhHckNhZmtuM3dRejh0WFEzVjg0bTdGNkZHWm5QVmUyZFJfbWxfN3g0bzBLckNRNmlVR00tbExlZU5tZ3B2T0c0RGs?oc=5",
+      "published": "2026-12-22T13:06:00+00:00",
+      "source": {
+        "name": "kk.no",
+        "url": "https://www.kk.no"
       }
     },
     {
@@ -584,6 +594,16 @@
       }
     },
     {
+      "id": "45d8ab89d3de",
+      "title": "Helse, Lege | Flere medisiner fases ut: – Haster med å kontakte lege - Halden Arbeiderblad",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNlFLdVVZTTFoOEo2Tk9QMm1DS2x0SFU0NFFqSVNDcUpVYlpnVkhqUmF4THJDUnp0N1ZiMHhDSG94UlNlbm9WSlQ1a1NJcDdOa1F5Q0RlQ041MzI2X1RzQkNjdGxpSHp6RnkyVFB5N3NZd2RBUWd1QmVZejNFaXl6TjM4MXlaNFoxVVhCT2ItdkU0V0ZZcXc?oc=5",
+      "published": "2026-05-10T07:00:00+00:00",
+      "source": {
+        "name": "Halden Arbeiderblad",
+        "url": "https://www.ha-halden.no"
+      }
+    },
+    {
       "id": "adc754afb40c",
       "title": "(+) Timer etter omtale i Dagens Medisin var autorisasjonen på plass: – Brannslukking - Dagens Medisin",
       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPeVdJbTg1S1VGdTZMTVkxNUlRcEg0OTZfOVItYzdBWUh0V1NqaE9sZmh4eF9ISEsxT1VHbjZwV2VpOUpvZGg3MzRQT0UySTd3bjJnQ1NkVVJlbW91Qm9rWXRDSHpmd2x1bUp4c2lVVWNCTlFSbnpPczU5Yzd6VU5nb25hVlZkLWR0YVBCR3VoMkd6R1VGZVhzSU1nMS00ZzJHMTlzTWh6and6eDdsOEpoOE44ZnJyVEZEZS1wMW0zRDNnekVzUmhkMng5MGY4eXBLOWR5NExMT0w3MXZJNFpNNVZCMA?oc=5",
@@ -621,16 +641,6 @@
       "source": {
         "name": "Tønsbergs Blad",
         "url": "https://www.tb.no"
-      }
-    },
-    {
-      "id": "5c41d054f6e6",
-      "title": "Sverige åpner for økt betalingsvilje – LMI ber Vestre følge med - HealthTalk",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbjhlcld4OWlDNTNXZmkxZEZjZzlNWmRSdS1pdVkxRy1pSDhnOWNmOUJHSzBEOEMzWG1mQVZQNF80eFU1SFN1Yi0wTk5PQWRueWRTRkpsSDZUbERiSHI4RmFZYmZySm5EanptOXIxMFBHT0tsdmFtNU02VUFlVmxIN3Q5anhGWmlDb2dhMXE3T2wzTW5oM0VzZ2NyQUN6TDEzcDJISGFKUGhvLWktM1VkNUE5NHhYVmpCUklIZTk2Q0QzN19UdHc?oc=5",
-      "published": "2026-06-26T07:00:00+00:00",
-      "source": {
-        "name": "HealthTalk",
-        "url": "https://www.healthtalk.no"
       }
     },
     {
@@ -844,16 +854,6 @@
       }
     },
     {
-      "id": "d2c2e78c09fc",
-      "title": "Nasjonal fagkonferanse – trening som medisin 2025 - Rådet for psykisk helse",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OTjl4ZElwMVlSSXVGdEo2SXNwc1JYeGJBUkkwLU9iQ0hET0doTDZsUjhtWlBhWkVlTTZIczZxU0RaMG5kSlNTWmUxUnplZjRpb2p4T2RKOVdPTWI0dXp4anI2VkJnRWs4T05kVw?oc=5",
-      "published": "2025-04-25T07:00:00+00:00",
-      "source": {
-        "name": "Rådet for psykisk helse",
-        "url": "https://psykiskhelse.no"
-      }
-    },
-    {
       "id": "6ac22dd28a4b",
       "title": "Reagerer på anbefaling om bruk av legemidler - Rådet for psykisk helse",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9WRk95djlWSWNKNjk2aDZjNWl0U3JoSHNneHppQ1B1bnJyUlZ6WXVVQ2JkZldvSm1GOGs3RE9VU0dVc1g1X3pqZUFOdzlpUWVFZ2tGWmZJT3RJbE92SWxWQVFTNFpJTnQ5cjBlVHA2Zm9qYzA?oc=5",
@@ -914,16 +914,6 @@
       }
     },
     {
-      "id": "612112db7cef",
-      "title": "Ja til legemiddel for brystkreft - NTB Kommunikasjon",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObFZLVGQ1c1I3dmxnNC1rZGZ1d1JUa2g4eFFpNWZ1UG9UNFdMR1hiZVFwcE9XdU1GTlNCRHpZYlNyU251NlVpcUVRZmZJOXozMzZ6bVFEZU9xUlVnVEd4MXVlTGllS0o4MHRMa0JjcVJqdFc3c0FJVThtZ1RubEk3WEh5dHRYOGJKVnRHbjYzVGtCTWZjQVBmSVJ6dHJaSnFnS2EwOVFVWHo?oc=5",
-      "published": "2019-06-24T07:00:00+00:00",
-      "source": {
-        "name": "NTB Kommunikasjon",
-        "url": "https://kommunikasjon.ntb.no"
-      }
-    },
-    {
       "id": "9178f5f72059",
       "title": "ADHD-legemidler i morsmelk - Farmasøytisk institutt - Det matematisk-naturvitenskapelige fakultet",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ3kyZ0UxeXVfaVpJSnpuQmZLWENxY0NtUlA1YTRYMTB2SjlzVnNkNzlwbVRKLVltYUF3VVJOREZ4bUVuM2FqSUZlRkdOWDJKNWRvYVZNX0d0al82NDNJZEYzb3IxbnRSNWF0YXpQRW8zTjY1clBOUE5pY1FXWDJQMFplZWZkbERZUV9jdjRsdTFfejY4dzc0eGJqZ1h5WVJUY191R2dmSQ?oc=5",
@@ -931,6 +921,16 @@
       "source": {
         "name": "Det matematisk-naturvitenskapelige fakultet",
         "url": "https://www.mn.uio.no"
+      }
+    },
+    {
+      "id": "612112db7cef",
+      "title": "Ja til legemiddel for brystkreft - NTB Kommunikasjon",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObFZLVGQ1c1I3dmxnNC1rZGZ1d1JUa2g4eFFpNWZ1UG9UNFdMR1hiZVFwcE9XdU1GTlNCRHpZYlNyU251NlVpcUVRZmZJOXozMzZ6bVFEZU9xUlVnVEd4MXVlTGllS0o4MHRMa0JjcVJqdFc3c0FJVThtZ1RubEk3WEh5dHRYOGJKVnRHbjYzVGtCTWZjQVBmSVJ6dHJaSnFnS2EwOVFVWHo?oc=5",
+      "published": "2019-06-24T07:00:00+00:00",
+      "source": {
+        "name": "NTB Kommunikasjon",
+        "url": "https://kommunikasjon.ntb.no"
       }
     },
     {
@@ -994,13 +994,13 @@
       }
     },
     {
-      "id": "47a9238d00bd",
-      "title": "Det finnes legemidler som vil få flere i jobb helt gratis (+) - Dagens Næringsliv | DN",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQT2x2eHhvLUZvb0RaWHY3aElqVWx5VXN2R2tFNV9fWmlPOXc0NjlLQ1JkelFldE1RQTRsdkxRTWVVZjhRaHFOU2tpQ25FelBOSjlmY3FDaXo4a0hkWUhOV2FsaEg0V2VXOUstbUhrZ3hGaUFBZktQS014d2l4MGhRX3I1LUF3QmlYSTAyRVEwWEFDUkVUcndFb2tWZzF3WW1WdzBGcW4tdnVmUTQ0dnBmTjVWaTYxN2RjVlRkZ2k0N0hvc3dSYWp3?oc=5",
-      "published": "2025-06-20T07:00:00+00:00",
+      "id": "787ea84a529c",
+      "title": "(+) Studie: Nye legemidler fortrenger mer helse enn de genererer - Dagens Medisin",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZWppZTdqcEdaLXVQQVpnU0d2dnEzTzBJMU9BSDB2OXg5NUJ3MndpSklZUTVUNGxiR3lpU3VxbE01Q3JRMXBIVFhJQkVjcU40V3VzUjV1UlRHSW93U3pwWTZDS29xWXVqbXlFMG15Z3V2X29GTGtfb0M3Y0JpdmE0LVp4TEhoWUZub1M5Z0VYZVFuZU0wbE5tWmczc3JjdUhjTVlxSDA0Wm1kbTBST1ppZlhZNWVRLS1JRkR2Y05jNFFTREhld3ZxZnhfeHJEMTVmQVZrOTN3dV95enZVT1pMeWNTOXNtc2o2M3EyOUFyT1NQZw?oc=5",
+      "published": "2025-02-07T08:00:00+00:00",
       "source": {
-        "name": "Dagens Næringsliv | DN",
-        "url": "https://www.dn.no"
+        "name": "Dagens Medisin",
+        "url": "https://www.dagensmedisin.no"
       }
     }
   ]

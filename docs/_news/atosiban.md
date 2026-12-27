@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Atosiban. 10 predikerte indikasjoner."
 permalink: /news/atosiban/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
 # Nyheter om Atosiban
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Atosiban?">
-<strong>Atosiban</strong> har for tiden <strong>13 nyhetssaker</strong> og 10 predikerte indikasjoner.
+<strong>Atosiban</strong> har for tiden <strong>14 nyhetssaker</strong> og 10 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Atosiban med de siste 
 <p><a href="{{ '/drugs/atosiban/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (13)
+## Relaterte nyheter (14)
+
+### [Alopecia, Hårtap | Leah (15) mistet alt håret i løpet av to måneder](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ01LQU1HQzM5Q3UxTmFFTElNYlUyYWhTNW5sSEJXZWFWMUFKZ2FWdElSMHRHa2JFWllvODBNdlVmYzY0dFNZcWZDTVhJOFVGUDdUZnRrem1oOFhvbWV5aXR4NXJNMUEwQ2RPb3NqS0ltQXBRcFI5Sm85ZGN1SkV0anVFOEVLUXVtMldj?oc=5)
+
+2026-12-27 <span class="news-indication-tag">alopecia</span>
+
+<span class="news-basis">Sammenheng: “alopecia” → predikert indikasjon «alopecia» (L5)</span>
+
+Kilde: [Nordlys](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ01LQU1HQzM5Q3UxTmFFTElNYlUyYWhTNW5sSEJXZWFWMUFKZ2FWdElSMHRHa2JFWllvODBNdlVmYzY0dFNZcWZDTVhJOFVGUDdUZnRrem1oOFhvbWV5aXR4NXJNMUEwQ2RPb3NqS0ltQXBRcFI5Sm85ZGN1SkV0anVFOEVLUXVtMldj?oc=5)
+
+---
 
 ### [TV-personlighet Mayoo Indiran forteller om hvordan han mistet håret, og hva løsningen hans ble. Se alle episoder av «Hårtap» nå!](https://news.google.com/rss/articles/CBMi-gFBVV95cUxPSFVjRm96ZWtMSHgzZkJla2ZjaExEcVBCb1BNek1JZ04taXFOWGU5YUxNQmh1a19MaHcxMlZ3NU5BeTd0b25rdkZCQkI4TEZiSnpFSUctcmRRcjdLUy1Ydzhlbk9rbWg2M2swc2EwbURMcTZNaEFlemJ3OHhwWkpwSDV3cnI2UDhlZk1iSkRlMXY2THVLT1Y1amRSUklDS0trTVJ2NG53OVdpMk9kdzZsMkNkVTZsU1llX09saTB6Wl8zR2VjaDVtcGxFVlRIclhCNkVsdzdJUWd3YloySnFJekNuNjhsYnlyVWRBNTRmQ2prR1ZCaXRqUk5n?oc=5)
 

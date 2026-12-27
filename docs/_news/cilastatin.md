@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Cilastatin. 9 predikerte indikasjoner."
 permalink: /news/cilastatin/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-27
 ---
 
 # Nyheter om Cilastatin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-19
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Cilastatin?">
-<strong>Cilastatin</strong> har for tiden <strong>11 nyhetssaker</strong> og 9 predikerte indikasjoner.
+<strong>Cilastatin</strong> har for tiden <strong>10 nyhetssaker</strong> og 9 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Cilastatin med de sist
 <li>Staphylococcus aureus-infeksjon (staphylococcus aureus infection)</li>
 <li>chronic rhinosinusitis</li>
 <li>chronic ethmoidal sinusitis</li>
-<li class="indication-matched">sinusitis<span class="indication-tag">📰 bihulebetennelse</span></li>
+<li>sinusitis</li>
 <li>paranasal sinus neoplasm (disease)</li>
 <li>paratyfoidfeber (paratyphoid fever)</li>
 <li>Bronkitt (bronchitis)</li>
@@ -41,7 +41,7 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Cilastatin med de sist
 <p><a href="{{ '/drugs/cilastatin/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (11)
+## Relaterte nyheter (10)
 
 ### [Nyheter, Salmonella | Kastet flere tonn med kebabkjøtt etter salmonellafunn - Moss Avis](https://news.google.com/rss/articles/CBMilwFBVV95cUxQMGVvMnNLR0ltYVU2SmdIQ0diTVc5U2tWaWd6cTFpVHh6SHc1X0Vod2FRc0o4eXcweVk5WUNnT3lsbmtzVm16ci1LRGtISGRTeDY1Tk5zblVHSk1MRXhOcF9nWURKbVd0SjBqRTZBTDVjbXlyUTRRZ0N2bEZzMm5Rc3QtVE5PTm1HekdadlRMWUM1MU1LRkM0?oc=5)
 
@@ -140,16 +140,6 @@ Kilde: [adressa.no](https://news.google.com/rss/articles/CBMilAFBVV95cUxOLWhjSEF
 <span class="news-basis">Sammenheng: “salmonella” → predikert indikasjon «salmonellosis» (L5)</span>
 
 Kilde: [bladet.no](https://news.google.com/rss/articles/CBMiowFBVV95cUxQc3hxdFZJTXZiYVA3YzlWZTA2QjNVWElIVjkxdXA4Q3pJUi1LLWxzRUJ0MVpyZEw5X2xRQWhOQ0NFMnpyY2VWQWZnT2lLT0N3a0dFcXNqMEpjTnRlRUdJVThDend2V2lJNDdwSUtqUTF4SXV5LW1uSWhkZUt3WnhlR3NCMnVIM1lyb2dBZUg1TDBsYmh0MW9adW1GSURnZ3hjZ3c4?oc=5)
-
----
-
-### [Bihulebetennelse i kaldt vær: Prisen for egenbehandlingsvaner.](https://news.google.com/rss/articles/CBMihgFBVV95cUxPZjFYaXU1MEZiM3FJa1RaT3E0SGFyZUpKM0VFTHpoNFlLYU1vdkY4VGNKTExiOVF2R0l3eHNUTzNaUDBIUlZRX3ZPYUhuRHo0ckRzdjBNUml3ZmVxYi1yQXpZaEQ3VWlBQ1FkbFpLd2NHT1JzMjZmVEJtRlNxRlVDakxXZDJmZw?oc=5)
-
-2026-11-27 <span class="news-indication-tag">bihulebetennelse</span>
-
-<span class="news-basis">Sammenheng: “bihulebetennelse” → predikert indikasjon «sinusitis» (L5)</span>
-
-Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxPZjFYaXU1MEZiM3FJa1RaT3E0SGFyZUpKM0VFTHpoNFlLYU1vdkY4VGNKTExiOVF2R0l3eHNUTzNaUDBIUlZRX3ZPYUhuRHo0ckRzdjBNUml3ZmVxYi1yQXpZaEQ3VWlBQ1FkbFpLd2NHT1JzMjZmVEJtRlNxRlVDakxXZDJmZw?oc=5)
 
 ---
 
