@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27T00:35:55.779353+00:00",
+  "fetched_at": "2026-12-27T07:03:15.671751+00:00",
   "source": "Google News Health RSS",
   "count": 100,
   "articles": [
@@ -34,16 +34,6 @@
       }
     },
     {
-      "id": "bd3454c8001a",
-      "title": "Helse, Smertestillende | Lege advarer mot medisin «alle» bruker: – Veldig uheldig - Haugesunds Avis",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQclFmaENMRFpqWVRCN1lCYnNzMl9pRkNnMkEwbnowWGtUTVhmc0NpYkdTNE16WXZERlNmNlF3MHNObGhkdm90V3hxX3lOSmJtOXdsUGFCOUdfV2FQeFFDZVU4T1hhNkVuZHBNQUtVRmRMdmRHNUdvcE5SMzVKd0MwMVM4TVp1Z0wweUZ1bGROZUM?oc=5",
-      "published": "2026-12-25T07:58:13+00:00",
-      "source": {
-        "name": "Haugesunds Avis",
-        "url": "https://www.h-avis.no"
-      }
-    },
-    {
       "id": "c39dd6ee39f8",
       "title": "Digital portal for meir rettferdig tilgang til legemiddel - Helse Bergen",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSVJnZkNVNlpEYmhaXzdUcTFiSi1LcGktbnJWcU9CSVFac3UyOXRmeXdsMHlMVUhTMU42Wlg5Qy11NDRiWmU5aldDaDJ1RF9xdGMzenhNSF9QaGo1MjJRU3RMR0FNRHBXOEtDdm9RaTdYNzItTW92amZMUVpuZUY4bEpLMTMyY1lsYUZxTmt1VHpiQ1JrSjg2R1ljTmZnNkVqYzF4ZGN2N3VXWkRReGV6M21lNW15Q3RmRDI1S0RlOTcxRG1XU3VIYw?oc=5",
@@ -54,13 +44,13 @@
       }
     },
     {
-      "id": "4f989bd3393b",
-      "title": "Nedgang i bruk av vanedannande legemiddel hos eldre - Helsedirektoratet",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUTVvZ21Kd3VQOUhyWFhjX1BMcU1fSUtQcGdocGk5X3B6bFNsLU81SzBtRkZMaDVhT0U4aXhIai1sOUpMU2tKQTJCSDB5UUdJbjVaa2hRMXg0RGxXUTdrWGVPcDJveVdiOVlRT3duV2t0NkdZejB0TlBYTjlLT1VZaERqQXBac09tRU5PMnZVVUpRTXdxdWJR?oc=5",
-      "published": "2026-06-11T06:10:14+00:00",
+      "id": "bd3454c8001a",
+      "title": "Helse, Smertestillende | Lege advarer mot medisin «alle» bruker: – Veldig uheldig - Haugesunds Avis",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQclFmaENMRFpqWVRCN1lCYnNzMl9pRkNnMkEwbnowWGtUTVhmc0NpYkdTNE16WXZERlNmNlF3MHNObGhkdm90V3hxX3lOSmJtOXdsUGFCOUdfV2FQeFFDZVU4T1hhNkVuZHBNQUtVRmRMdmRHNUdvcE5SMzVKd0MwMVM4TVp1Z0wweUZ1bGROZUM?oc=5",
+      "published": "2026-12-25T07:58:13+00:00",
       "source": {
-        "name": "Helsedirektoratet",
-        "url": "https://www.helsedirektoratet.no"
+        "name": "Haugesunds Avis",
+        "url": "https://www.h-avis.no"
       }
     },
     {
@@ -74,6 +64,16 @@
       }
     },
     {
+      "id": "4f989bd3393b",
+      "title": "Nedgang i bruk av vanedannande legemiddel hos eldre - Helsedirektoratet",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUTVvZ21Kd3VQOUhyWFhjX1BMcU1fSUtQcGdocGk5X3B6bFNsLU81SzBtRkZMaDVhT0U4aXhIai1sOUpMU2tKQTJCSDB5UUdJbjVaa2hRMXg0RGxXUTdrWGVPcDJveVdiOVlRT3duV2t0NkdZejB0TlBYTjlLT1VZaERqQXBac09tRU5PMnZVVUpRTXdxdWJR?oc=5",
+      "published": "2026-06-11T06:10:14+00:00",
+      "source": {
+        "name": "Helsedirektoratet",
+        "url": "https://www.helsedirektoratet.no"
+      }
+    },
+    {
       "id": "3fb851cccd40",
       "title": "Legemiddelbruk i Norge - Folkehelseinstituttet - FHI",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5qQ3duRnFiNmRhOU1xcG1Vcm81QXctQzg5cV9fSlNjdjdINl9ZZDVXSlhTQ01uSHI4Q1FUQXp6LV9aNHpvLTlrSFh6UmRqSHU2elNhcm13RW9WTU8wMnNyZVZTRU5oS3Z1R29xNDdaTzZUbVJjd2FN?oc=5",
@@ -84,16 +84,6 @@
       }
     },
     {
-      "id": "702fea2f0b59",
-      "title": "Derfor er apotekene i Harstad tomme: – Norge er et lite marked - iHarstad",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9IYzNKQ2l1Y3VtT0dScERVZTZaal9fSTRrS0NPcVJIclBxa0daYVBKTUhldGFLNktaWGpjZFFlV3VfMmlvQko1b3Q3WmlNajNiMmhUOEd1Q1VZTXR4UFU2VjI5LXgtdThSTWZlQk1yQQ?oc=5",
-      "published": "2026-12-20T11:59:28+00:00",
-      "source": {
-        "name": "iHarstad",
-        "url": "https://www.iharstad.no"
-      }
-    },
-    {
       "id": "80f4a2769fce",
       "title": "Pasient fikk nesten fire ganger så mye medisin – BUP slår alarm - Trønder-Avisa",
       "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWjVzWllyQ1VNUFBfV2h0MHFoRThpYkRNNnRLT1hsZUVnMkJTd1Jla0Q4Y3VkQkRKOVdDLXpkOVM2VktqRGpaTE9EelAyXzB4TmtweHc3Umh2ai1IMktWR1hTNkF4eThlQ3Z1cnNSYkN3aHUtdmdERS13RU1HOEJHNS1mSVVleEoxZUxoOWlnc2t0eXNaY00xcG90RQ?oc=5",
@@ -101,6 +91,26 @@
       "source": {
         "name": "Trønder-Avisa",
         "url": "https://www.t-a.no"
+      }
+    },
+    {
+      "id": "bd82a7a47345",
+      "title": "Hvilke spørsmål bør eldre stille legen sin når de tar flere medisiner? - Vietnam.vn",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVU9rbmRVdHZ1b0ZtTUFwcnN3Q3RlUG1PVm5qZkotMDNuNU1pc0dTYmkwOWZBaVFoaWVMUG9yVnV4M2FHSEJvRExDNm9XME54bFRYRjdnbTUyTU5ZdUY4NFFwN1dHWVc4SFB5dGJaZS1VeGllaEpRWWNlRUpWbXVBQm1mQUlfSFU?oc=5",
+      "published": "2026-12-27T01:33:44+00:00",
+      "source": {
+        "name": "Vietnam.vn",
+        "url": "https://www.vietnam.vn"
+      }
+    },
+    {
+      "id": "702fea2f0b59",
+      "title": "Derfor er apotekene i Harstad tomme: – Norge er et lite marked - iHarstad",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9IYzNKQ2l1Y3VtT0dScERVZTZaal9fSTRrS0NPcVJIclBxa0daYVBKTUhldGFLNktaWGpjZFFlV3VfMmlvQko1b3Q3WmlNajNiMmhUOEd1Q1VZTXR4UFU2VjI5LXgtdThSTWZlQk1yQQ?oc=5",
+      "published": "2026-12-20T11:59:28+00:00",
+      "source": {
+        "name": "iHarstad",
+        "url": "https://www.iharstad.no"
       }
     },
     {
@@ -144,16 +154,6 @@
       }
     },
     {
-      "id": "507d9b17ff55",
-      "title": "Ny praksis for legemiddelhåndtering gir resultater - Bergen kommune",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORWlIRlRMN21TREdXQUJEV2podDdJUElEblpOSGY2QUE4ajhpWUFnX1RuWWRra3dSMEdfWk1acUdRcE1ERzVPaEJXM2UxbEJsQkpCOGlNZGhoWmdfelZKWHNnblktYWs0S1FselRWbVk4LWw5QkFyQU5xeUNxLTdmaDdXdFhjRVFWdklUYkNvVFhrcXBMV2RPSkdnQmdUTDV2RE5jTUtUTU5iLVdIbDBtUlZVZ1ZJM3Zy?oc=5",
-      "published": "2026-09-16T07:00:00+00:00",
-      "source": {
-        "name": "Bergen kommune",
-        "url": "https://www.bergen.kommune.no"
-      }
-    },
-    {
       "id": "1a09e5514715",
       "title": "Nasjonal fagkonferanse – trening som medisin 2026 - Rådet for psykisk helse",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBOS1RZSDZKaURRRG5Fd1RfNng5VUpNZk1kcHZ0MFRnakc4MDY3aExxYVdxSUNVa0ZFX1pCVG5NaXhXNkk0TXhNQTZVWG5hbXVRekZGeDI2S3cxNWJXTktqenNHS1VaM0wtU3JXcHZhLVFqNVppUlJORkZzRFg?oc=5",
@@ -181,6 +181,16 @@
       "source": {
         "name": "Rådet for psykisk helse",
         "url": "https://psykiskhelse.no"
+      }
+    },
+    {
+      "id": "507d9b17ff55",
+      "title": "Ny praksis for legemiddelhåndtering gir resultater - Bergen kommune",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORWlIRlRMN21TREdXQUJEV2podDdJUElEblpOSGY2QUE4ajhpWUFnX1RuWWRra3dSMEdfWk1acUdRcE1ERzVPaEJXM2UxbEJsQkpCOGlNZGhoWmdfelZKWHNnblktYWs0S1FselRWbVk4LWw5QkFyQU5xeUNxLTdmaDdXdFhjRVFWdklUYkNvVFhrcXBMV2RPSkdnQmdUTDV2RE5jTUtUTU5iLVdIbDBtUlZVZ1ZJM3Zy?oc=5",
+      "published": "2026-09-16T07:00:00+00:00",
+      "source": {
+        "name": "Bergen kommune",
+        "url": "https://www.bergen.kommune.no"
       }
     },
     {
@@ -334,6 +344,16 @@
       }
     },
     {
+      "id": "d8edf8d21b09",
+      "title": "Ny rapport gjør forskere bekymret for medisinering av eldre med demens - Forskning.no",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONEhlYkdnblA4R3lmSDNESmh5TDJVZTFzVjdOU1p3WnFDdTNBVkdhMWFhNDJCUGtzb3FtYWlMSE0zYjFIVkdwdjBaWVVVUWV4NmhnRlZsYl82VkhyVDJ2czV5OXBRUDlmWmtjSVlWeGljQmVDLXFZbHl2and1ZHJkbHlSZ3NITUtZbGltTTQyZzZmVTdYYk9tMkxzUVlxRVFqZC1yRm1PQmVhUUMzdG9PV1dMbm80N1pFUERwTmZOaUpjSHVhVHdwNUpMTU9IQUJ3dWRBNGl3TQ?oc=5",
+      "published": "2026-05-29T07:00:00+00:00",
+      "source": {
+        "name": "Forskning.no",
+        "url": "https://www.forskning.no"
+      }
+    },
+    {
       "id": "03bb3e8c2f9d",
       "title": "Splittet ekspertgruppe: – Jeg føler meg brukt - HealthTalk",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcHctSEE0TWhyVl9MLTJLekl2S0lwdXJjT1ZWV1pRanRhT0dCSzhxZWE4cG9EV0F2N2Mtd3FHdW1LYjB4NDRrOWU3VDRSMU4wTHpwNlFJSUE3ZU5OMkxpQ3oydUpRTEpjSGVXa3NzcTl6ekNJS21BM3g4WllHaUMxcTFvb0VzVS0tN01YM0RRYjBBaVh3YXlmdWtyZWgySWNXbTFNbWJaSVBvaEQz?oc=5",
@@ -401,16 +421,6 @@
       "source": {
         "name": "kk.no",
         "url": "https://www.kk.no"
-      }
-    },
-    {
-      "id": "9b068a8f5bb9",
-      "title": "Genterapi mot epilepsi - NHI.no",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1IQXV3b0dJOE9NT2hISzlBV2xoNGV1WURkVm53RTUwVVEzdF91bGRta2FVSjl4dkxGdmttSW9rbW1FRWExSWlVZkc2R0V5TUxnZ25GQjExVU5uVDgyWWJocmZRa0Fuc3ZMU09CV19IdkNTbHR1NGJocG5zcDI?oc=5",
-      "published": "2026-11-16T08:00:00+00:00",
-      "source": {
-        "name": "NHI.no",
-        "url": "https://nhi.no"
       }
     },
     {
@@ -494,16 +504,6 @@
       }
     },
     {
-      "id": "1c60dcb0592e",
-      "title": "ADHD-medisin i Lyngdal: Lavest andel – sterkest vekst - Lyngdals Avis",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeHNRcUtpcDczRFdsRXVqX0lMVG9nbjhnWW4zS0lrQVNsYkxpX2VoRWc4dy0xbkU2dTkwXzVEb3hxUEEyZFkxdU9rNEpybE52NnZoenlFZjVqYm1jbFM2RU0yanhQX1J5bmhjWXlzSUJmZUNqXzlST2tmdW5QZFR1ZTVWRGRPR2RpOGRLcl85ejdYOGZaSkpn?oc=5",
-      "published": "2026-09-23T07:00:00+00:00",
-      "source": {
-        "name": "Lyngdals Avis",
-        "url": "https://www.lyngdalsavis.no"
-      }
-    },
-    {
       "id": "2695f1d78878",
       "title": "Europa savner styring av digital helse. HTA kan være nøkkelen - Dagens Medisin",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQS1jb3FqZnFDZnJBRWZ2WDVrQ01iQXhpVjMydHppdEVjSVc3MWJGeXBkLXlCYnZZVHJLYWdEQmMyRWxVSDRUZmgtY003b29VMGgxTUliMzlXNHN1NmV6dEFQM2VYUzU0ZTNRNmUySHRvUEpVcDVlWC1QcGVJZlZidDlvUkt4bmotV2JEa3hFNTFaQ2NhQmM4SS1Jd09zNU00TWczY2xPR3M5ZjVnRjJjbDlHajhXNFpic1E?oc=5",
@@ -511,6 +511,16 @@
       "source": {
         "name": "Dagens Medisin",
         "url": "https://www.dagensmedisin.no"
+      }
+    },
+    {
+      "id": "1c60dcb0592e",
+      "title": "ADHD-medisin i Lyngdal: Lavest andel – sterkest vekst - Lyngdals Avis",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeHNRcUtpcDczRFdsRXVqX0lMVG9nbjhnWW4zS0lrQVNsYkxpX2VoRWc4dy0xbkU2dTkwXzVEb3hxUEEyZFkxdU9rNEpybE52NnZoenlFZjVqYm1jbFM2RU0yanhQX1J5bmhjWXlzSUJmZUNqXzlST2tmdW5QZFR1ZTVWRGRPR2RpOGRLcl85ejdYOGZaSkpn?oc=5",
+      "published": "2026-09-23T07:00:00+00:00",
+      "source": {
+        "name": "Lyngdals Avis",
+        "url": "https://www.lyngdalsavis.no"
       }
     },
     {
@@ -904,16 +914,6 @@
       }
     },
     {
-      "id": "9178f5f72059",
-      "title": "ADHD-legemidler i morsmelk - Farmasøytisk institutt - Det matematisk-naturvitenskapelige fakultet",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ3kyZ0UxeXVfaVpJSnpuQmZLWENxY0NtUlA1YTRYMTB2SjlzVnNkNzlwbVRKLVltYUF3VVJOREZ4bUVuM2FqSUZlRkdOWDJKNWRvYVZNX0d0al82NDNJZEYzb3IxbnRSNWF0YXpQRW8zTjY1clBOUE5pY1FXWDJQMFplZWZkbERZUV9jdjRsdTFfejY4dzc0eGJqZ1h5WVJUY191R2dmSQ?oc=5",
-      "published": "2025-12-02T08:00:00+00:00",
-      "source": {
-        "name": "Det matematisk-naturvitenskapelige fakultet",
-        "url": "https://www.mn.uio.no"
-      }
-    },
-    {
       "id": "612112db7cef",
       "title": "Ja til legemiddel for brystkreft - NTB Kommunikasjon",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObFZLVGQ1c1I3dmxnNC1rZGZ1d1JUa2g4eFFpNWZ1UG9UNFdMR1hiZVFwcE9XdU1GTlNCRHpZYlNyU251NlVpcUVRZmZJOXozMzZ6bVFEZU9xUlVnVEd4MXVlTGllS0o4MHRMa0JjcVJqdFc3c0FJVThtZ1RubEk3WEh5dHRYOGJKVnRHbjYzVGtCTWZjQVBmSVJ6dHJaSnFnS2EwOVFVWHo?oc=5",
@@ -921,6 +921,16 @@
       "source": {
         "name": "NTB Kommunikasjon",
         "url": "https://kommunikasjon.ntb.no"
+      }
+    },
+    {
+      "id": "9178f5f72059",
+      "title": "ADHD-legemidler i morsmelk - Farmasøytisk institutt - Det matematisk-naturvitenskapelige fakultet",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ3kyZ0UxeXVfaVpJSnpuQmZLWENxY0NtUlA1YTRYMTB2SjlzVnNkNzlwbVRKLVltYUF3VVJOREZ4bUVuM2FqSUZlRkdOWDJKNWRvYVZNX0d0al82NDNJZEYzb3IxbnRSNWF0YXpQRW8zTjY1clBOUE5pY1FXWDJQMFplZWZkbERZUV9jdjRsdTFfejY4dzc0eGJqZ1h5WVJUY191R2dmSQ?oc=5",
+      "published": "2025-12-02T08:00:00+00:00",
+      "source": {
+        "name": "Det matematisk-naturvitenskapelige fakultet",
+        "url": "https://www.mn.uio.no"
       }
     },
     {
@@ -984,23 +994,13 @@
       }
     },
     {
-      "id": "787ea84a529c",
-      "title": "(+) Studie: Nye legemidler fortrenger mer helse enn de genererer - Dagens Medisin",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZWppZTdqcEdaLXVQQVpnU0d2dnEzTzBJMU9BSDB2OXg5NUJ3MndpSklZUTVUNGxiR3lpU3VxbE01Q3JRMXBIVFhJQkVjcU40V3VzUjV1UlRHSW93U3pwWTZDS29xWXVqbXlFMG15Z3V2X29GTGtfb0M3Y0JpdmE0LVp4TEhoWUZub1M5Z0VYZVFuZU0wbE5tWmczc3JjdUhjTVlxSDA0Wm1kbTBST1ppZlhZNWVRLS1JRkR2Y05jNFFTREhld3ZxZnhfeHJEMTVmQVZrOTN3dV95enZVT1pMeWNTOXNtc2o2M3EyOUFyT1NQZw?oc=5",
-      "published": "2025-02-07T08:00:00+00:00",
+      "id": "47a9238d00bd",
+      "title": "Det finnes legemidler som vil få flere i jobb helt gratis (+) - Dagens Næringsliv | DN",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQT2x2eHhvLUZvb0RaWHY3aElqVWx5VXN2R2tFNV9fWmlPOXc0NjlLQ1JkelFldE1RQTRsdkxRTWVVZjhRaHFOU2tpQ25FelBOSjlmY3FDaXo4a0hkWUhOV2FsaEg0V2VXOUstbUhrZ3hGaUFBZktQS014d2l4MGhRX3I1LUF3QmlYSTAyRVEwWEFDUkVUcndFb2tWZzF3WW1WdzBGcW4tdnVmUTQ0dnBmTjVWaTYxN2RjVlRkZ2k0N0hvc3dSYWp3?oc=5",
+      "published": "2025-06-20T07:00:00+00:00",
       "source": {
-        "name": "Dagens Medisin",
-        "url": "https://www.dagensmedisin.no"
-      }
-    },
-    {
-      "id": "e9850f696bdd",
-      "title": "Helse, Legemiddel | Den sovjetiske propagandaplakaten - og det nordnorske helsevesenet - Nordnorsk debatt",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWTNobTZwbG9hMDhEMERNazBxRTVpRU1aRjBkd09oci1OTlcxMG5vNU9WYzJMVHZ1MWdLMERyb3VmUkdKZWR6U1daQXBHQXlxYzcyY2RkYjZ6WEZuOTFBWnBiQmNTZV9Hd3lTNHBtWnI4STQyRUE0NVNmNzVvbVlGUXJnRUdPZlFkYVNlQnZ5ZmJMTWZHNmdLN2JJMExWdzhYZDhHelB4ZGJKUkt3M0hz?oc=5",
-      "published": "2024-09-06T07:00:00+00:00",
-      "source": {
-        "name": "Nordnorsk debatt",
-        "url": "https://www.nordnorskdebatt.no"
+        "name": "Dagens Næringsliv | DN",
+        "url": "https://www.dn.no"
       }
     }
   ]

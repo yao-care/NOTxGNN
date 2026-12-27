@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om spredning (metastatic neoplasm)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om spredning (metastatic neoplasm). 16 saker, 2 relaterte legemidler."
+description: "Helsenyheter om spredning (metastatic neoplasm). 17 saker, 2 relaterte legemidler."
 permalink: /news/metastatic-neoplasm/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-27
 ---
 
 # Nyheter om spredning (metastatic neoplasm)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om spredning (metastatic neoplasm)?">
-<strong>spredning (metastatic neoplasm)</strong> har for tiden <strong>16 nyhetssaker</strong> og 2 relaterte legemidler.
+<strong>spredning (metastatic neoplasm)</strong> har for tiden <strong>17 nyhetssaker</strong> og 2 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,15 @@ Denne siden samler de siste helsenyhetene om «spredning» og viser separat lege
 </ul>
 </div>
 
-## Relaterte nyheter (16)
+## Relaterte nyheter (17)
+
+### [Sesongmessig influensautbrudd øker, risiko for spredning under Tet-ferien: Proaktiv forebygging for å unngå lungebetennelse og respirasjonssvikt.](https://news.google.com/rss/articles/CBMivwFBVV95cUxQUXdLYkVPUEwzZFZ3ejRIU3lGYldtZnZxMjJEekNmdnQ2eDFiTm1JNnJLbTdnWFdibHpaamwzVE5PRU1XNEVFWE4yS2Y3LWl4eGR3c0lGU2JDdGtYSjN2bGlpMEFBR0tReVUtdVd0d1NkQVQyVlIyUjVxMDE0UWFUOWl2NEJmZWZZVkRqT3Q4V2Z6NVRWQmdtMUQ3X18tbFZJZnkwb25VUzM5cWExRFlXMmR5eXp0b00yNTBEdTN2cw?oc=5)
+
+2026-12-24
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMivwFBVV95cUxQUXdLYkVPUEwzZFZ3ejRIU3lGYldtZnZxMjJEekNmdnQ2eDFiTm1JNnJLbTdnWFdibHpaamwzVE5PRU1XNEVFWE4yS2Y3LWl4eGR3c0lGU2JDdGtYSjN2bGlpMEFBR0tReVUtdVd0d1NkQVQyVlIyUjVxMDE0UWFUOWl2NEJmZWZZVkRqT3Q4V2Z6NVRWQmdtMUQ3X18tbFZJZnkwb25VUzM5cWExRFlXMmR5eXp0b00yNTBEdTN2cw?oc=5)
+
+---
 
 ### [Ea Ô kommunepartikomité: Fokuserer på nyskapende propagandaarbeid og spredning av positiv informasjon.](https://news.google.com/rss/articles/CBMirAFBVV95cUxPMU1FaDlRTm45Z0lRZExrVVh6QUxJRTE1U3ZNSDJWUHZxcm9ENnV5M2l4cFQ3X2dzYm1jcUk1c0syeHFBUEozVjFCbi16ZW5heHVxUjZGOTNXcEd5bTk3WlhSQWFwNWFUd0RiVjBTVVJPY3QyMmxtdVZjU2VOX0Z4NjB0VGZkeHQ1cURKeFB1aUJVNURaUWZUZE1sbVMydVVXalFTRmNPeG1yaXds?oc=5)
 

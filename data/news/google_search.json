@@ -1,278 +1,213 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-27T00:35:59.004361+00:00",
-  "count": 18,
+  "fetched_at": "2026-12-27T07:03:19.888517+00:00",
+  "count": 25,
   "queries": [
-    "Urinveisinfeksjon",
-    "Visceral kalsifylaksi",
-    "Voksen polyglukosanlegemesykdom",
-    "Vulvær inversert follikulær keratose",
-    "WHIM-syndrom",
-    "Wernicke-Korsakoffs syndrom",
-    "Wernickes encefalopati",
-    "Willis-Ekboms sykdom",
-    "X-bundet iktyose",
-    "abdominalt svangerskap",
-    "abstinensdelirium",
-    "acne keloidalis",
-    "adenosarkom",
-    "adenosindeaminasemangel",
-    "aggressiv systemisk mastocytose",
-    "aksial spondylometafysær dysplasi",
-    "akutt cor pulmonale",
-    "akutt glaukom",
-    "akutt hepatisk porfyri",
-    "akutt kvinnelig bekkenperitonitt",
-    "akutt monocyttleukemi",
-    "aldersbetinget grå stær",
-    "alderspletter",
-    "aldersrelatert katarakt",
-    "aldersvorter",
-    "allergisk astma",
-    "allergisk elveblest",
-    "allergisk urticaria",
-    "alopesi",
-    "alvorlig medfødt nøytropeni",
-    "anafylaktisk reaksjon",
-    "anafylaktisk sjokk",
-    "aneurisme i hjernen",
-    "angiodysplasi",
-    "angiolipom",
-    "angioødem",
-    "anstrengelsesutløst anafylaksi",
-    "antisyntetasesyndrom",
-    "appendisitt",
-    "arbeidsrelatert eksem",
-    "argininemi",
-    "arvelig angioødem",
-    "arvelig blodproppfare",
-    "arvelig hemokromatose",
-    "arvelig håravfall",
-    "arvelig trombocytopeni med normale blodplater",
-    "attakkvis MS",
-    "autosomal recessiv familiær Middelhavsfeber",
-    "autosomalt ikthyosesyndrom med dødelig sykdomsforløp",
-    "badeører",
-    "bakteriell hjernehinnebetennelse",
-    "barnelupus",
-    "basilarismigrene",
-    "bekkenperitonitt",
-    "bekkenvaricer",
-    "beta-ketotiolase-mangel",
-    "betennelse i blindtarmen",
-    "betennelse i bukhinnen",
-    "bihulebetennelse",
-    "bilateral parasagittal parieto-oksipital polymikrogyri"
+    "stiff person-syndrom",
+    "strupekatarr",
+    "strupelokkbetennelse",
+    "svangerskap utenfor livmoren",
+    "svangerskapsforgiftning",
+    "svulst",
+    "syklisk nøytropeni",
+    "synsnervebetennelse",
+    "sår i spiserøret",
+    "tarmobstruksjon",
+    "tarmslyng",
+    "telogent effluvium",
+    "tendinitt",
+    "testotoksikose",
+    "tett nese",
+    "thoracic outlet syndrom",
+    "thyreoglossuscyste",
+    "tiamin-responsivt dysfunksjonssyndrom",
+    "tolvfingertarmsår",
+    "torgskrekk",
+    "trakealstenose",
+    "trange kransårer",
+    "trangvinkelglaukom",
+    "trigeminoautonom hodepine",
+    "trikotillomani",
+    "trombocytopeni",
+    "trombocytopenisk purpura",
+    "trombofili",
+    "trombotisk trombocytopenisk purpura",
+    "tumor",
+    "tvangslidelse",
+    "tvangstanker",
+    "tyfoidfeber",
+    "tyfus",
+    "tyreotoksisk periodisk paralyse",
+    "tørre øyne",
+    "ulcussykdom",
+    "underlivssopp",
+    "ureasyklusdefekt",
+    "ureasyklussykdom",
+    "urinsyregikt",
+    "urogenital schistosomiasis",
+    "urogenital tuberkulose",
+    "urolige bein",
+    "urotelialt karsinom",
+    "urotelkreft",
+    "uteblitt menstruasjon",
+    "vaginal candidiasis",
+    "vaginal soppinfeksjon",
+    "varicer",
+    "vasospastisk angina",
+    "venesykdom",
+    "venookklusiv leversykdom",
+    "ventrikkelseptumdefekt",
+    "venøs tromboembolisme",
+    "vibrio",
+    "vibrioinfeksjon",
+    "viral hjernehinnebetennelse",
+    "vitamin D-mangel",
+    "vitaminmangel"
   ],
   "failed": 0,
   "news": [
     {
-      "id": "11de31c372f8",
-      "title": "Fra 1. april 2027 vil det kun være ett kontaktpunkt for styring av mattrygghet. - Vietnam.vn",
-      "published": "2026-12-25T05:01:53+00:00",
-      "summary": "Fra 1. april 2027 vil det kun være ett kontaktpunkt for styring av mattrygghet.&nbsp;&nbsp;Vietnam.vn",
+      "id": "ac88c22c0bb4",
+      "title": "Håpet er å finne effektive kreftbehandlinger ved bruk av pasientens egne tumorceller. - Vietnam.vn",
+      "published": "2026-12-26T18:23:17+00:00",
+      "summary": "Håpet er å finne effektive kreftbehandlinger ved bruk av pasientens egne tumorceller.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTXJSVWtXQzdweVl6bEZZNTJGMjZ4MHhHWTdJbzJXeHFIWEJCelpWZW5LUFR2amNWRWYxVDA2TDNBdmlOUkgtMlhST25DdzRjbGFGTnNjaFp4RE92S3pjZnY3Zm1Wak9IcmZ0Y00wdDBhby03RnZrVU5NX3pkcW1ha29fMjVQSVdsbDI0?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVU1Pc1F2TF83TmQ1RGxERW9VMWFMTWVkdHRyUlY4VHFIS0FaV015Q19EN2Jva2MxYzRsa0dGeFhZU1lGWEVISFlLVW85RnhrOGwzTzFlaENUMnUydTY4QjE3RW40X3NvOXdfdVpkQXk5dVZ6V09jdjRGbXdlLVZxX0JmZzByM0laakE4WTFqMFJ6Slh5bmdSNEs0bEdRVEU4RFE0NjU0ZDFGckU0TVE?oc=5"
         }
       ],
-      "query": "anafylaktisk reaksjon"
+      "query": "svulst"
     },
     {
-      "id": "b9660555dc52",
-      "title": "Online konsultasjon: Forebygg farlige luftveissykdommer, nyt ferien til det fulle. - Vietnam.vn",
-      "published": "2026-12-25T02:32:21+00:00",
-      "summary": "Online konsultasjon: Forebygg farlige luftveissykdommer, nyt ferien til det fulle.&nbsp;&nbsp;Vietnam.vn",
+      "id": "7a50cc2026f2",
+      "title": "En 11 år gammel gutt hadde anfall i tre måneder, og legene oppdaget en stor svulst i hjernen hans. - Vietnam.vn",
+      "published": "2026-12-25T16:43:46+00:00",
+      "summary": "En 11 år gammel gutt hadde anfall i tre måneder, og legene oppdaget en stor svulst i hjernen hans.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZUt4OXo1ZlRGZ1g3N2dqM2hfd2RWQzdweTRoNE1UdWVIV0Y4RTZNalc0MUtqLXlHU1ZjS3JWS3dCMk5hOUpXTWRVbHNkX21ucTlBMlNiamZSWThMd1doUlJsbUN2dW02YWs0bVBtVEl3Tmg3NzVTcTFBZmxjYVA4bmppMXVySTEtdF95eERJLXU2ekF5LV9J?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdlpVSlBISEtISXNwYU5SeTA3T3Z3Z1hlNzJrVFRxV0FTTmdIUm1IRGg4ZUljVWpQZTJ1S01HMzh1NF9MaHB6eUtqMGk1aHV6Q3MyRlNtY2VGbGxBdHNYdXdIYmlVNlNRWW9MWUVyQnU5eTBIOWxId1lXZFpoUjRIS2lQdHFMcUZBU3NGenBqM0gxUGZsVl9KQ21mOFpuLS1RR1E?oc=5"
         }
       ],
-      "query": "anafylaktisk reaksjon"
+      "query": "svulst"
     },
     {
-      "id": "cf57ede68c9b",
-      "title": "Befolkningspolitikk som innbyggerne vil dra nytte av, fra og med 2027. - Vietnam.vn",
-      "published": "2026-12-25T02:32:18+00:00",
-      "summary": "Befolkningspolitikk som innbyggerne vil dra nytte av, fra og med 2027.&nbsp;&nbsp;Vietnam.vn",
+      "id": "65db829a20e8",
+      "title": "Helse, Arbeidsliv | – Jeg skylder noen livet - Hamar Arbeiderblad",
+      "published": "2026-12-25T01:15:00+00:00",
+      "summary": "Helse, Arbeidsliv | – Jeg skylder noen livet&nbsp;&nbsp;Hamar Arbeiderblad",
+      "sources": [
+        {
+          "name": "Hamar Arbeiderblad",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xMzBDZkI5OUU2dHhzQUphV21iMXZ2alpzQzlxc3FrRXpSbXg3NG9ScXdxM0U3SWNsRjYwRTVsTXlnRWk3X3Rhd1UtUm9TQ1NVdFdxeGVCVUV0OHFzQzlyTy02MlU1M1g5?oc=5"
+        }
+      ],
+      "query": "svulst"
+    },
+    {
+      "id": "f43a0f72fe3d",
+      "title": "Kim Nhas nåværende situasjon etter helsetap. - Vietnam.vn",
+      "published": "2026-12-24T12:29:38+00:00",
+      "summary": "Kim Nhas nåværende situasjon etter helsetap.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY1JyWVZ5TlhmU21Na3NfWG52YzY5TGpBYXQtdzVkY3g2STdqQ1RNcUZUVXVMWUtyWGNQeVVqNGtrQ3I3TVVFRXhrMzlYZ3dCM0haWW5TQlN4dzJISnNSZFJ5NGpua2huemJpNEY4SC04cFBwbUx6VGxZcTBXMUY2Z0xTcExPMTc3WEE?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeTFtV1BEemRoOV85bUxabE9adjJFVS13OUFEclB4c2xyS0x0Q1lxNXVDQmhpYllqYnlWOWI5eHVOX0tmS3V0TEJIYUxlNUdUOThRTHV5bGVOVHlBcFdFWmFSRk9TX1JLZVVFQi1vbzNYTWdKb1VBOU9idWF5TUNTRkFmUQ?oc=5"
         }
       ],
-      "query": "anafylaktisk reaksjon"
+      "query": "svulst"
     },
     {
-      "id": "289de8078aa0",
-      "title": "Denguefeber: Pasienter må være spesielt årvåkne selv etter at feberen har avtatt. - Vietnam.vn",
-      "published": "2026-12-25T02:26:22+00:00",
-      "summary": "Denguefeber: Pasienter må være spesielt årvåkne selv etter at feberen har avtatt.&nbsp;&nbsp;Vietnam.vn",
+      "id": "6ff56057bf0a",
+      "title": "Etter å ha opplevd vedvarende tinnitus, oppdaget kvinnen at hun hadde en hjernesvulst. - Vietnam.vn",
+      "published": "2026-12-24T04:03:23+00:00",
+      "summary": "Etter å ha opplevd vedvarende tinnitus, oppdaget kvinnen at hun hadde en hjernesvulst.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNalBqWnhnSmZTRXBIVi1UMXpVMnNzRjA4YzBWdWdQSXlDX3J1UlVnZU1BLWlrREg4RTEwYVVIMFJLalR0cE5tYzI2Ym1SSkVkdkVFazdxNU1ETHRSQmVFMTBieG93UE5ORWNnMlJTYmNNSjVqdVpURm9xVTBMUk92RllMTjU5Qm1aRUUtbC1VRHBNTWM?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1rZzlCQXNFVjlIcmtSYkNqVlRrV1UteG9MWHIzXzFPYTFpOXl6dHJ3NTRSZDRHem42TWlybDZtSzdmU0k5VUNoRzl4Z2prNG9Ram5Ua0RqWjJxbUVMUHd1eHBaanFRc2ctc0hEVnFXWmJJNnQ4NjYxNU9CNFZ4QQ?oc=5"
         }
       ],
-      "query": "anafylaktisk reaksjon"
+      "query": "svulst"
     },
     {
-      "id": "80428bfcda23",
-      "title": "Etter å ha opplevd blodig avføring, fikk en 17 år gammel gutt diagnosen endetarmskreft. - Vietnam.vn",
-      "published": "2026-12-25T01:46:26+00:00",
-      "summary": "Etter å ha opplevd blodig avføring, fikk en 17 år gammel gutt diagnosen endetarmskreft.&nbsp;&nbsp;Vietnam.vn",
+      "id": "592546f5943d",
+      "title": "Medisinsk nyhetsoppdatering, 24. desember: Ikke undervurder risikoen for nervesvulster. - Vietnam.vn",
+      "published": "2026-12-24T03:46:37+00:00",
+      "summary": "Medisinsk nyhetsoppdatering, 24. desember: Ikke undervurder risikoen for nervesvulster.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZ2hxeUdzOUhZYnU2aGpkMXRrR0taSngwLUEyZko1YU5uM1lselNyMnE4VUZJZXdVTTNMWlFSSThUMkpaUUM2LTZmcjVtR1VQSkpJTGRkSzdYUnpmRmlXby1KY0ZDUGRkME1GTW1SUkhCRFJLQ1FwR2trQ0RSX3hSbENwanpHaWFVX2Jja2FEVExLYlk?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObjRvN09DMi1wWlU4S2M2VkFYOGNsVjI4WWN6TE5vNFZEQWhKSjRBM0lVdjUwMmM0UHk4MEdxamhtX0JXU2tlWWNjVy0tRXFLSE5vYXV5YmEzUVZJREtNOFFJT2lncWZMVUxPYU5mSlowTDVLcFJyWjBFdGJrQXc2TjI4MHhYVl9GZ0dUbmZWQV9fandzUFUzYUdB?oc=5"
         }
       ],
-      "query": "anafylaktisk reaksjon"
+      "query": "svulst"
     },
     {
-      "id": "8fef6c5ce3bc",
-      "title": "Å ta en kald dusj kan utløse en anafylaktisk reaksjon hos personer med kald urtikaria. - Vietnam.vn",
-      "published": "2026-12-25T01:27:38+00:00",
-      "summary": "Å ta en kald dusj kan utløse en anafylaktisk reaksjon hos personer med kald urtikaria.&nbsp;&nbsp;Vietnam.vn",
+      "id": "3247b93590d9",
+      "title": "Vær oppmerksom på tinnitus og hørselstap, da dette kan være tegn på en svulst på den åttende hjernenerven. - Vietnam.vn",
+      "published": "2026-12-24T03:17:47+00:00",
+      "summary": "Vær oppmerksom på tinnitus og hørselstap, da dette kan være tegn på en svulst på den åttende hjernenerven.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdFU5dkRHbGlabVlKRk1fVmFJUk9iNlgzdmlDMHQ4MGpxUGN6Sm1ubUJvOHhhNnpYZXkxVHpzbS0xQUZraC10bUpLNnpHTlBVbGpPR3htdmhJOEVVZ19BX3ZlR0hzMDRiaF9sVC1oWTJtSUNWUnFzUHViYXF5aC16MmJZbnltMTdDbnhuTFdxLXhMTFhBNnlV?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHAycVZKNksxVXgwbFM3UVA0OGZwUEl5T3JKNHdtdW5YTmtTaDRiZzdKRlpCM0U3V0FyYWNCV1UxWWRublJTRnpyU3o4SmxpVnpMNlcxSU1fWkFqejFjYTgwME1nbW9MTlAxbExUV3FPNnpTSHg3MFFrNk1GN0JtalgyTnhaTThTaWtnTjBUZEt2alVLMzRkNnpvQVA?oc=5"
         }
       ],
-      "query": "anafylaktisk reaksjon"
+      "query": "svulst"
     },
     {
-      "id": "3d1fce76a33a",
-      "title": "Xuan Phuong Ward fremmer bevissthet og deltakelse på Vietnams befolkningsdag. - Vietnam.vn",
-      "published": "2026-12-25T01:03:14+00:00",
-      "summary": "Xuan Phuong Ward fremmer bevissthet og deltakelse på Vietnams befolkningsdag.&nbsp;&nbsp;Vietnam.vn",
+      "id": "dc74d3bec2e2",
+      "title": "Kirurgi for å fjerne en 11 kg tung svulst i eggstokkene. - Vietnam.vn",
+      "published": "2026-12-23T15:46:05+00:00",
+      "summary": "Kirurgi for å fjerne en 11 kg tung svulst i eggstokkene.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMmFHNVNJZUJBV05adXRjbjR0MDIyaTJWb0FpMGdQelhrRzdVQWdyVHZXUHhnekNLLXhXZzlPLXJmTWM1cG0xNVpEeVNJSHBuWUc0Ujg1dHEyVU9TQV9FX2Q1WkJZa2pDR19xZk8tcXlSUFlNUjFCY09FVXd3Um1LNWgwNWF0Vm11N09JY2V2ajFmQQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5xcDhGbENpZ29ReEJjcE5UcXJQX0VlckNVTV9RVUVKbnRvTDM2UkoteHVmbDA1a1FDeXZJeTZlX3dZY25TVHJzcUItNjlsVTNqb0ZKWDJ0OHVyUk9uU3VfdDJVWkhlTUxlU056bXEtSFdyZ3ZtWFNzVQ?oc=5"
         }
       ],
-      "query": "anafylaktisk reaksjon"
+      "query": "svulst"
     },
     {
-      "id": "dd5c13945244",
-      "title": "Titusenvis av leger forbereder seg til å ta den faglige kompetanseeksamenen. - Vietnam.vn",
-      "published": "2026-12-23T13:00:30+00:00",
-      "summary": "Titusenvis av leger forbereder seg til å ta den faglige kompetanseeksamenen.&nbsp;&nbsp;Vietnam.vn",
+      "id": "580247bf23d1",
+      "title": "Kvinnen ble overrasket over å oppdage en hjernesvulst, siden hun trodde at tinnitusen skyldtes alder. - Vietnam.vn",
+      "published": "2026-12-22T06:33:48+00:00",
+      "summary": "Kvinnen ble overrasket over å oppdage en hjernesvulst, siden hun trodde at tinnitusen skyldtes alder.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxObGNJUGhuVnNETnRJTXZBQVFIRWNYQ1kweUcyT1JjZEctSVNsam9ZdVFYVFhKT256ZFotMXBqemktSkZmT1puaHVrMkpsVkJuRmJfYVhWaTRBOXQxMDVKbTEzMF9JTEk1R05lTEI3RWxQOEdwX1lKR0xFekVDMVhtQ3JvYTQzbU9YODNia1ZhOC00MnNIN2ZGdkwzeloyR240QVNz?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNDNNUndKVHBMTXZOSjREWXJnQ3VkTk1ad1dMUkpJU2hLZGdUVHJCZnp3TmJhRE5yOTFfWVg3MVdEc2gta1ZzT0hnaU13U2N4Yy1RTDFNV3dDcWVHclU5NE83UG13aXNOQ0FHa3ZhbWh1clpRaWZpeVoyVjlKZkNEcHBfSlpWQm1Wd2NFYzRFNjhJUXJPaVlGSlZYUGlrdw?oc=5"
         }
       ],
-      "query": "anafylaktisk reaksjon"
+      "query": "svulst"
     },
     {
-      "id": "9163b80caa67",
-      "title": "Ukontrollert diabetes: 5 organer som kan bli skadet - Vietnam.vn",
-      "published": "2026-12-23T11:32:09+00:00",
-      "summary": "Ukontrollert diabetes: 5 organer som kan bli skadet&nbsp;&nbsp;Vietnam.vn",
+      "id": "d0e8dc576614",
+      "title": "Kim Nha har en hjernesvulst. - Vietnam.vn",
+      "published": "2026-12-22T03:41:16+00:00",
+      "summary": "Kim Nha har en hjernesvulst.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQakVxSTNGT1hOeDlqX0RhTnNiazNZaGVhQW9PS3hlNmUtemdnSGlLSlZjTFE5MkdMQ3NtRV9iazBoakJldGVpNFdSYTBZNmVVNE1fQW1aeGFVOHNjajNNRnBuOGprb1ZNV1NWb19OMWtMNkw5VUw3NXgwZ3JNeDlzTVktVXlMSmZZZVlR?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBtVlJfbFhGU2FrazRXb1VzeDJSZVFnNlFwMWswbWtPeDlHWGxCYi1pcThWcHc5RUx5THdaX3h4T2xGaDA3YTBfX2UybC0xYnhVbEU1N0tB?oc=5"
         }
       ],
-      "query": "anafylaktisk reaksjon"
+      "query": "svulst"
     },
     {
-      "id": "2bc4039b77fa",
-      "title": "165 krenkende kosmetiske produkter ble tilbakekalt, hvorav Cosmetic Garden alene sto for 122 produkter. - Vietnam.vn",
-      "published": "2026-12-22T06:40:56+00:00",
-      "summary": "165 krenkende kosmetiske produkter ble tilbakekalt, hvorav Cosmetic Garden alene sto for 122 produkter.&nbsp;&nbsp;Vietnam.vn",
+      "id": "dc77a4d1903a",
+      "title": "Proaktive tiltak for å forebygge sykdom hos barn under sesongskifter. - Vietnam.vn",
+      "published": "2026-12-26T06:14:18+00:00",
+      "summary": "Proaktive tiltak for å forebygge sykdom hos barn under sesongskifter.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbEVieFBkZ1REMEhHYWpXd08tbWktblQxMkhRMy1Za1NEbnozLTNLNzlHdGZrODdWXzdjZnZIMWlrSFI5a0xwaUszeTNyeTQ2NXFuOVhDOFlndWp3Q28xaEhlZ3FlYVRRV0IxYmdwbU9VcmFlTU1pRjBFQm9tU21MekFia1kzSVpOQXROcGoxSVdhd1A4TjltMl9JQ3JwR29HR3c?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1GVDhlek1sRnFjcWRnUi10QjVhYlRIcEdKUk9wTk9JYVdZOWU1ZkJkajhLT0dMamRDeGRrSE94VGxnR2dsdVVuVVcyZ0JzeUVyUkJLN3JrREZZVmZ2VTk2VnZmM05RNTB1LU5UUWw5MkwyRzQz?oc=5"
         }
       ],
-      "query": "anafylaktisk reaksjon"
-    },
-    {
-      "id": "772bfe3fad52",
-      "title": "«Long Chau-folket» sår vedvarende sinnsro og opprettholder helse for samfunnet. - Vietnam.vn",
-      "published": "2026-12-25T15:22:04+00:00",
-      "summary": "«Long Chau-folket» sår vedvarende sinnsro og opprettholder helse for samfunnet.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORGc0ZWQyMnRDbjA0NnpkZ0llWDIxYnNDb3FBUkhpSlliTHQwcHpGZmNfUkd4aV9YdldmRi0yS1c1dHJOWVVTVTAweHNBbjFodWRiNlNOaFJIakZjR29sMzRQNWNiR0NpTkFqNkFZNDNWdW9FVjcyZFpvajFqR1dMTmRkR3VBVExyeDN2c3lPb2xqUU5IOEE?oc=5"
-        }
-      ],
-      "query": "anafylaktisk sjokk"
-    },
-    {
-      "id": "7799b1e931e9",
-      "title": "Nye funn om matallergi hos barn - Forskning.no",
-      "published": "2026-12-22T23:01:36+00:00",
-      "summary": "Nye funn om matallergi hos barn&nbsp;&nbsp;Forskning.no",
-      "sources": [
-        {
-          "name": "Forskning.no",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQejA0QlpJSkxQdENoclVoRFhfR0xNeWsyMWlmN0xEamt5cThLRmE4OGpMTmQza2pNekV4OFNpVWY0RmpnUUUxdGpzQzhTUTdkUmEwTERMaXZPNjQ4QXJvdC1wNnlUVGt1ekZnREtKNXJZVGw3Z0VIckhPekVRYmkwTDhiSFJhVHdYbmhFNVRpaWFmQ0lB?oc=5"
-        }
-      ],
-      "query": "anafylaktisk sjokk"
-    },
-    {
-      "id": "6186249209ab",
-      "title": "Økt antall eldre pasienter innlagt på sykehus under kuldeperioden. - Vietnam.vn",
-      "published": "2026-12-22T11:33:07+00:00",
-      "summary": "Økt antall eldre pasienter innlagt på sykehus under kuldeperioden.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNmhnZnhWa1NySEpBSWdFWUVYa2Nmd0lPMm0wZzF5alJ5ckhJbWlYYUVFREtLOGlDUmRyMmh2ZVlVaDgyUkpKNXkxNHZBaUk1emlWams3a0tlQW9qdW1ReXc0a09tcVJxNW5BTnZFT3pCdTFoY2NXcTczYmU2MlpxNktIUy1iOU53?oc=5"
-        }
-      ],
-      "query": "anafylaktisk sjokk"
-    },
-    {
-      "id": "d9ac5b455847",
-      "title": "Long Chau har vært blant de 10 beste arbeidsplassene i helsevesenet i tre år på rad. - Vietnam.vn",
-      "published": "2026-12-22T03:03:17+00:00",
-      "summary": "Long Chau har vært blant de 10 beste arbeidsplassene i helsevesenet i tre år på rad.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOTNrZDM1SGVfSjNxclRZUVo4S2NQOC1kZERvUEptRGpvMjhaVm1QTVpsLVNnZENzc1RVWDhLcjFjYnhISkJfaFI5X0xKUmdMem1UNmlQRUhsMVl6M0VBVmFWNFpqYjV3eUlpVEQwM0NBWnB5NEk3TUhDaEVMNFJpdDVQNjd3eHNIcVBDWDMxUWJEczNRX25ibDhmY09BZ0d0aW4wSkRR?oc=5"
-        }
-      ],
-      "query": "anafylaktisk sjokk"
-    },
-    {
-      "id": "84156ec366ee",
-      "title": "Naturen spår betydelige vitenskapelige gjennombrudd i 2027. - Vietnam.vn",
-      "published": "2026-12-20T02:48:56+00:00",
-      "summary": "Naturen spår betydelige vitenskapelige gjennombrudd i 2027.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaV9CVGJjR0d1dGNSZnhISWdSaGs0bmkwYXU2OEhRN1A3dl9WNHZwWURmYjdhZUNIMVU2ancxV1lNMmVmbGVYTXFVeldZSGVWZVg4eEVZUVBuaGRUSG4yWEktQXNLS2lCOVU2azlvSWx0RUdOWFZzQ0dXUDJGWXlVZkc5Z2s3WUtCVU5rV21heGNjUQ?oc=5"
-        }
-      ],
-      "query": "arvelig angioødem"
-    },
-    {
-      "id": "90e195f4a0a6",
-      "title": "Implementering av gratis pneumokokkvaksinasjon for barn. - Vietnam.vn",
-      "published": "2026-12-24T03:36:12+00:00",
-      "summary": "Implementering av gratis pneumokokkvaksinasjon for barn.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPc1RCelBEYXFUT1g1U1o3TXllcGFHQmxfZ2xnMEhkMUlMNUFtRHVlS1BqZDF0RTVVUXA2dDBKWnlGZ21pNzVmMExCTE54QllWRGx5UU5kaHRxSXNsVkMzV1pHdDVFalNINHE4YmhHV1p1MTJVR1RVdU83RHk2b3hvQWplZw?oc=5"
-        }
-      ],
-      "query": "bakteriell hjernehinnebetennelse"
+      "query": "tett nese"
     },
     {
       "id": "b0d03404c27c",
@@ -285,20 +220,176 @@
           "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNEw0Y0RLY2lWbmRVVTdMVldMZ0xCVFdVbjhmbThiZV9zbXk2eWJnb1dXZTlpQ0NjbnRXZHVDVVcwbVhWeVV2SU9vT1Q5ekI0V2xybENNMDNXUVhnMmxfcVlJc205OTN6WkF2a1Q3eWVUUWsydWtWeWd6d2VqeFNhbS1tU0NMZU00NDd5eGdfOE53dU1rel9DU2doYw?oc=5"
         }
       ],
-      "query": "bihulebetennelse"
+      "query": "tett nese"
     },
     {
-      "id": "91d3f2f004a3",
-      "title": "Våknet døv på det ene øret - TV 2",
-      "published": "2026-12-20T13:56:49+00:00",
-      "summary": "Våknet døv på det ene øret&nbsp;&nbsp;TV 2",
+      "id": "8e93dfbce016",
+      "title": "Mannen prøvde å snyte seg på grunn av tett nese, og fikk farlige komplikasjoner. - Vietnam.vn",
+      "published": "2026-12-24T11:37:00+00:00",
+      "summary": "Mannen prøvde å snyte seg på grunn av tett nese, og fikk farlige komplikasjoner.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "TV 2",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA0OU90SHp5SXdQZ3A0eHROSm1hNUZBN0xLcnBBMERUMV90S1hodlpVcFdSUDg2eVJtVTBlLTJsZ29Va0tveklpSUI3RDNhTFlwVXZrbDRjS19ZX2EwZlJmaEVTdXJtSWZZNkRjT1Z5S1lGWUNSOUl5TQ?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWjBNNkc5a1BJd1lSazcwNDY0X01SQlc1cm1pWGVoNEZrUTFWV1ByS2MzUThUeFVzZDh4VTA1NENyVlljS0Q4MWFmMDBIcWZpVXdsajktSmdXZVcwNkEtUk5zQjBvRDIzZlpIZ0gyT3gwbXAyejZscWZZVHVXU0ZHWnNaTlpzbGlFMzhOMFhMWXA?oc=5"
         }
       ],
-      "query": "bihulebetennelse"
+      "query": "tett nese"
+    },
+    {
+      "id": "6fc24791d0d5",
+      "title": "Sesongmessig influensautbrudd øker, risiko for spredning under Tet-ferien: Proaktiv forebygging for å unngå lungebetennelse og respirasjonssvikt. - Vietnam.vn",
+      "published": "2026-12-24T10:19:01+00:00",
+      "summary": "Sesongmessig influensautbrudd øker, risiko for spredning under Tet-ferien: Proaktiv forebygging for å unngå lungebetennelse og respirasjonssvikt.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUXdLYkVPUEwzZFZ3ejRIU3lGYldtZnZxMjJEekNmdnQ2eDFiTm1JNnJLbTdnWFdibHpaamwzVE5PRU1XNEVFWE4yS2Y3LWl4eGR3c0lGU2JDdGtYSjN2bGlpMEFBR0tReVUtdVd0d1NkQVQyVlIyUjVxMDE0UWFUOWl2NEJmZWZZVkRqT3Q4V2Z6NVRWQmdtMUQ3X18tbFZJZnkwb25VUzM5cWExRFlXMmR5eXp0b00yNTBEdTN2cw?oc=5"
+        }
+      ],
+      "query": "tett nese"
+    },
+    {
+      "id": "c60230a6f0b2",
+      "title": "Sesonginfluensa er på vei oppover; vær årvåken over risikoen for komplikasjoner og behandlingsfeil. - Vietnam.vn",
+      "published": "2026-12-24T08:43:47+00:00",
+      "summary": "Sesonginfluensa er på vei oppover; vær årvåken over risikoen for komplikasjoner og behandlingsfeil.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZDdIU3VxNE40dWk3TWtDX2ZNYTFFMVJ6WGZ1WWxSekx1UU8wOVJ5YThxSXY3czJPUXowX2hQTXZhVzNrcmw3dVZzX3djR3h3TkRGdEQ5b1NwcE1zZEUzd1RLM2RKeU9MTldha3hDR183QkNXQ3N5empmU3ZBbE81djE0NmVtRGVZdk1VTjFjbE1WdmNqdEZzR19yenAwUXhYOWVkV21n?oc=5"
+        }
+      ],
+      "query": "tett nese"
+    },
+    {
+      "id": "c312fc3a4d9c",
+      "title": "Med økningen av sesonginfluensa, hvilke symptomer berettiger et besøk på sykehuset? - Vietnam.vn",
+      "published": "2026-12-24T06:41:21+00:00",
+      "summary": "Med økningen av sesonginfluensa, hvilke symptomer berettiger et besøk på sykehuset?&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2cGlxUTRBRktjZzNzSnY4UElfTHBUNFZ0QkJHWTF5bEFfcU93aVVDQmljSGdMU1hBaVByQVBNY1VPajRZWjRQNFB4R1BrMGpENWpxY2plNHFXUGxIQTZHNlkzWldzZ0JITlEwMVF5d1JPUzJLRWo0?oc=5"
+        }
+      ],
+      "query": "tett nese"
+    },
+    {
+      "id": "3936f724baea",
+      "title": "En 49 år gammel mann er i kritisk tilstand etter å ha snøt seg etter en motorsykkelulykke. - Vietnam.vn",
+      "published": "2026-12-24T05:00:53+00:00",
+      "summary": "En 49 år gammel mann er i kritisk tilstand etter å ha snøt seg etter en motorsykkelulykke.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNlFpUjY2di1FbFdKOXpneUo4aHVnWXZTdmRmRU45T1JSQjRnLW84bGpSSXQtdjZnczdKbXFDdExlUzdsVEF6LUQ2YzZUUWVjLXRxUmNTaUNBWWEzS191alBldFlSa1RaaG9WTkY5dWFZX2F0aHNpQzh3b1lrZkdKUk5MM0k?oc=5"
+        }
+      ],
+      "query": "tett nese"
+    },
+    {
+      "id": "e2a0f73227a4",
+      "title": "Er du «alltid» forkjølet på vinteren? - Bergens Tidende",
+      "published": "2026-12-23T08:52:33+00:00",
+      "summary": "Er du «alltid» forkjølet på vinteren?&nbsp;&nbsp;Bergens Tidende",
+      "sources": [
+        {
+          "name": "Bergens Tidende",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPazBBVmtRbFYzNFppMGwzMXZiNmdFeVdwU3RFNTB2TTM0NlRuNzJKbUc5eGtISTNJVlpUMmw2SlBsZDN1X2NYQTBHME1sUDZPSk9VbkMyY3hkZFpwZDVLZkUxV25lOWlFSzRQOTBra3RNN2laaHVQbG1lTWo4dEgzVQ?oc=5"
+        }
+      ],
+      "query": "tett nese"
+    },
+    {
+      "id": "b778453728c0",
+      "title": "– Det er mange luftveisinfeksjoner - venneslatidende.no",
+      "published": "2026-12-22T18:00:00+00:00",
+      "summary": "– Det er mange luftveisinfeksjoner&nbsp;&nbsp;venneslatidende.no",
+      "sources": [
+        {
+          "name": "venneslatidende.no",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSkc0SWhFbkJnMjFoNVRaTzBjV2pfVXU2X1lpVDhOSm1MZ21QV0stWWNibW14Y3B1OGJZUXBqVzFlZHJwMi03SVpwWnI5WVhnb20tRlE1LUFrUUw0RVhEX2tlYzFpTVBlb1RyYXI4OGpoRXdhRlgtOTBhRUxReW82Vmo3YkRhY0k?oc=5"
+        }
+      ],
+      "query": "tett nese"
+    },
+    {
+      "id": "4d20f9d321fc",
+      "title": "Kjære dagbok, i dag reiser jeg fra barna mine - NRK",
+      "published": "2026-12-21T14:32:12+00:00",
+      "summary": "Kjære dagbok, i dag reiser jeg fra barna mine&nbsp;&nbsp;NRK",
+      "sources": [
+        {
+          "name": "NRK",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTUpWRVI3N1ZqeGcyeG5OVEhsdEItYmtxM0wyeGpIYXB6R1NiTzd6UkdjUm1WTGtoY2hZdFRKcHVHdHhUYzFsZGF4MkF6RnJ5WFFQYVVaVGs3VmZaX3dJdWZOZllDQ3JKNVA2TVoxcFBoRzFLdmdjcEhHT3RxNWFCajFWaXI2MFk?oc=5"
+        }
+      ],
+      "query": "tvangslidelse"
+    },
+    {
+      "id": "d22bea250d1d",
+      "title": "Å våkne opp med skjev munn og øyne som ikke lukker seg helt: Vær oppmerksom på risikoen for ansiktslammelse. - Vietnam.vn",
+      "published": "2026-12-27T01:08:10+00:00",
+      "summary": "Å våkne opp med skjev munn og øyne som ikke lukker seg helt: Vær oppmerksom på risikoen for ansiktslammelse.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQR0Y4SUhMZmVKN09BNDUwY01SWnBEMXRoN0JvSjB5NkhGRDU1M0JVMnlwWWdKanpRRURWSnliMy1iVDQ4VkEwY1A3YjJNbUVxdnZPUWZkVEZjTXoxR2xWa0wycFU1YmlkRjIxTEtHUTgwQ2Jnd2diZy0tREtQbFJONzQ3a1FTVGZUUmpaNS1zNXpoZ3c?oc=5"
+        }
+      ],
+      "query": "tørre øyne"
+    },
+    {
+      "id": "6aca7eb3ae8e",
+      "title": "Ansiktslammelse i kaldt vær: Vær forsiktig med risikoen for hjerneslag. - Vietnam.vn",
+      "published": "2026-12-25T11:24:18+00:00",
+      "summary": "Ansiktslammelse i kaldt vær: Vær forsiktig med risikoen for hjerneslag.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNUltbFFGS1FUYjhFcG5iMjZPZUpHcnNhTll2WU5nRjZXZjdCWEJsdGF1RVV0akhrSU8taDVESzQ2NU1EcHhVRUFwTEYxUUkyQmxsMHVHQ3U0Qmw1RTNrMG1jMFMwX3RZaS1xbmg5djc0RmtLZmpVVjJ1aHQ0VG10UnR0Q3A?oc=5"
+        }
+      ],
+      "query": "tørre øyne"
+    },
+    {
+      "id": "76c908cd8d79",
+      "title": "Helene Bøksle: – Plutselig sa pappa: «Nå må du gjøre det du frykter mest.» - kk.no",
+      "published": "2026-12-24T08:00:00+00:00",
+      "summary": "Helene Bøksle: – Plutselig sa pappa: «Nå må du gjøre det du frykter mest.»&nbsp;&nbsp;kk.no",
+      "sources": [
+        {
+          "name": "kk.no",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZmlKdnRBbVE4V3RGVklobmloUG5kWXRQVUVoek1WVm5JTVhydlFqZTZHMFR3bEJXZkY5OXAzcXVtbTI0dllBbC1naFYwcndtSEhUUVo3N0xuVmRweFlSalhJVW9TTmZMZ1pldXNoTzFUdUJ0dDQ5WHNGeW5MZGVBaG1HOExPc0JFcnlQaWhmWQ?oc=5"
+        }
+      ],
+      "query": "tørre øyne"
+    },
+    {
+      "id": "90b882dd0546",
+      "title": "6 grupper mennesker som er mest sårbare for fare under ekstremt kaldt vær. - Vietnam.vn",
+      "published": "2026-12-21T11:01:35+00:00",
+      "summary": "6 grupper mennesker som er mest sårbare for fare under ekstremt kaldt vær.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNa3ZHNWNJdWxrY19iQi1RbHcwYzhjNmdkUW9Sa0FEeTFMX2huQ3laa0ZQWlhLb0VOT0RpODM2Q0RaclVpTzBEeHd6S05fcEFSTFA3X25mSDRMaWNPUnpSelRWb3ZlaXNlcTF6MUdHcG5xY1d6ODc4ZkM1X3hwY05IWlVBaHRqY2s?oc=5"
+        }
+      ],
+      "query": "tørre øyne"
+    },
+    {
+      "id": "07d9a32493b1",
+      "title": "Hvordan er vitamin D relatert til overlevelsesraten for kreftpasienter? - Vietnam.vn",
+      "published": "2026-12-24T12:37:04+00:00",
+      "summary": "Hvordan er vitamin D relatert til overlevelsesraten for kreftpasienter?&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeEljRTFmMUNXY3JubnNtZzBmd0dDSDY5MDRzNnBKSkZYZlpBS1cxM2lRRy1YMmdTSFlXcEhIX3d0VGdfajRfbWJjam9ESndZR0FvRDYyZDZRYWxHRGZHalFXcG15LW5IWk5PUnRtOWZlbmtiaWpyT2x2Wk5QZWVILWpodnlrYkk4Vzd3R0VwcDJrZ2ZiWFE?oc=5"
+        }
+      ],
+      "query": "vitamin D-mangel"
     }
   ]
 }

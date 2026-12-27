@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om hjerneslag (stroke)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om hjerneslag (stroke). 38 saker, 1 relaterte legemidler."
+description: "Helsenyheter om hjerneslag (stroke). 39 saker, 1 relaterte legemidler."
 permalink: /news/stroke/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-27
 ---
 
 # Nyheter om hjerneslag (stroke)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om hjerneslag (stroke)?">
-<strong>hjerneslag (stroke)</strong> har for tiden <strong>38 nyhetssaker</strong> og 1 relaterte legemidler.
+<strong>hjerneslag (stroke)</strong> har for tiden <strong>39 nyhetssaker</strong> og 1 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Denne siden samler de siste helsenyhetene om «hjerneslag» og viser separat leg
 </ul>
 </div>
 
-## Relaterte nyheter (38)
+## Relaterte nyheter (39)
+
+### [Ansiktslammelse i kaldt vær: Vær forsiktig med risikoen for hjerneslag.](https://news.google.com/rss/articles/CBMihAFBVV95cUxPNUltbFFGS1FUYjhFcG5iMjZPZUpHcnNhTll2WU5nRjZXZjdCWEJsdGF1RVV0akhrSU8taDVESzQ2NU1EcHhVRUFwTEYxUUkyQmxsMHVHQ3U0Qmw1RTNrMG1jMFMwX3RZaS1xbmg5djc0RmtLZmpVVjJ1aHQ0VG10UnR0Q3A?oc=5)
+
+2026-12-25
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxPNUltbFFGS1FUYjhFcG5iMjZPZUpHcnNhTll2WU5nRjZXZjdCWEJsdGF1RVV0akhrSU8taDVESzQ2NU1EcHhVRUFwTEYxUUkyQmxsMHVHQ3U0Qmw1RTNrMG1jMFMwX3RZaS1xbmg5djc0RmtLZmpVVjJ1aHQ0VG10UnR0Q3A?oc=5)
+
+---
 
 ### [Sterkt kaldt vær og risiko for hjerneslag: Ikke gå glipp av den gylne timen for akuttbehandling.](https://news.google.com/rss/articles/CBMilgFBVV95cUxQRV9tLUNBeEJlQzRuRDBBLUFLT0o2c3U4NE5UdEZPVU5hWncycVV3NUoxTm9PNVIxMlk3cVMwTnVHb0N4bmdZTTBmLXZmWEFSbXV1SGJ3dFJRejV4cTliaGhWREIzNEszMkxuNkk0ZDRaenhjUldMTWxhU0cyWVctSjVRb1kzUUtWV1IwRTVsNkR5dUNaTGc?oc=5)
 

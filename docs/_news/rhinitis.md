@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om tett nese (rhinitis)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om tett nese (rhinitis). 1 saker, 5 relaterte legemidler."
+description: "Helsenyheter om tett nese (rhinitis). 2 saker, 5 relaterte legemidler."
 permalink: /news/rhinitis/
-last_modified_at: 2026-12-08
+last_modified_at: 2026-12-27
 ---
 
 # Nyheter om tett nese (rhinitis)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-08
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om tett nese (rhinitis)?">
-<strong>tett nese (rhinitis)</strong> har for tiden <strong>1 nyhetssaker</strong> og 5 relaterte legemidler.
+<strong>tett nese (rhinitis)</strong> har for tiden <strong>2 nyhetssaker</strong> og 5 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,15 @@ Denne siden samler de siste helsenyhetene om «tett nese» og viser separat lege
 </ul>
 </div>
 
-## Relaterte nyheter (1)
+## Relaterte nyheter (2)
+
+### [Mannen prøvde å snyte seg på grunn av tett nese, og fikk farlige komplikasjoner.](https://news.google.com/rss/articles/CBMikAFBVV95cUxPWjBNNkc5a1BJd1lSazcwNDY0X01SQlc1cm1pWGVoNEZrUTFWV1ByS2MzUThUeFVzZDh4VTA1NENyVlljS0Q4MWFmMDBIcWZpVXdsajktSmdXZVcwNkEtUk5zQjBvRDIzZlpIZ0gyT3gwbXAyejZscWZZVHVXU0ZHWnNaTlpzbGlFMzhOMFhMWXA?oc=5)
+
+2026-12-24
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxPWjBNNkc5a1BJd1lSazcwNDY0X01SQlc1cm1pWGVoNEZrUTFWV1ByS2MzUThUeFVzZDh4VTA1NENyVlljS0Q4MWFmMDBIcWZpVXdsajktSmdXZVcwNkEtUk5zQjBvRDIzZlpIZ0gyT3gwbXAyejZscWZZVHVXU0ZHWnNaTlpzbGlFMzhOMFhMWXA?oc=5)
+
+---
 
 ### [Sport, Langrenn | Våknet med tett nese og vurderte å stå over: – Jeg hadde ikke forventet å vinne](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdWE3aE1OZ2tXWVlOZ3RzczNHT3VFeGRIajBTZlZDNUVrNWFtdG03SmNmSWRCZXJJbnp0amNOUzY3Z0xjdWdoTjEtVXR0R1lQRWNCcy1PWjJ3allIOEF3OXhTZnF1aVpjLWd5OEVoTjRneDAzenhJMVVnYmp2OEJIYjZmNVhPc1BOckFlQ2pJMFhPLVp3WkFaS3FsYnFNYWt5ODJEMHc5SV9XVDlxUVQwMmdIZVByZDJJREtv?oc=5)
 

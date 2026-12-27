@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Dasatinib. 9 predikerte indikasjoner."
 permalink: /news/dasatinib/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-27
 ---
 
 # Nyheter om Dasatinib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Dasatinib?">
-<strong>Dasatinib</strong> har for tiden <strong>46 nyhetssaker</strong> og 9 predikerte indikasjoner.
+<strong>Dasatinib</strong> har for tiden <strong>48 nyhetssaker</strong> og 9 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Dasatinib med de siste
 <p><a href="{{ '/drugs/dasatinib/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (46)
+## Relaterte nyheter (48)
 
 ### [(+) Bjørnar (74) mistet kona til kreft – 15 år senere fikk han selv kreft](https://news.google.com/rss/articles/CBMisAFBVV95cUxNMlpHOTM4emRTelVDeHhKbXBlR19GRkRkZkpLeDhhSHVHVFVrdjJzQlg5Y1lNQ2JYVnRNUGVLUWZXdDAyNWN0dnF2dTA0R3NSUEh4U1RYZUFGTzdJaG1KQTRvLWVfYy1vb0lCYzYyVjYwMk9oNl9sd00yQlhzSFZCYWRFY2F0NXZSRlNYdVhYcWlBZkJNTGV5cTVkbnJmRjR3WkxDWUdDRlhNd0ZWRG1ZQg?oc=5)
 
@@ -83,6 +83,16 @@ Kilde: [Bygdebladet](https://news.google.com/rss/articles/CBMivgFBVV95cUxQbTR1MH
 
 ---
 
+### [En 11 år gammel gutt hadde anfall i tre måneder, og legene oppdaget en stor svulst i hjernen hans.](https://news.google.com/rss/articles/CBMiogFBVV95cUxPdlpVSlBISEtISXNwYU5SeTA3T3Z3Z1hlNzJrVFRxV0FTTmdIUm1IRGg4ZUljVWpQZTJ1S01HMzh1NF9MaHB6eUtqMGk1aHV6Q3MyRlNtY2VGbGxBdHNYdXdIYmlVNlNRWW9MWUVyQnU5eTBIOWxId1lXZFpoUjRIS2lQdHFMcUZBU3NGenBqM0gxUGZsVl9KQ21mOFpuLS1RR1E?oc=5)
+
+2026-12-25 <span class="news-indication-tag">svulst</span>
+
+<span class="news-basis">Sammenheng: “svulst” → predikert indikasjon «Ewing-sarkom (Ewing sarcoma)» (L2)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxPdlpVSlBISEtISXNwYU5SeTA3T3Z3Z1hlNzJrVFRxV0FTTmdIUm1IRGg4ZUljVWpQZTJ1S01HMzh1NF9MaHB6eUtqMGk1aHV6Q3MyRlNtY2VGbGxBdHNYdXdIYmlVNlNRWW9MWUVyQnU5eTBIOWxId1lXZFpoUjRIS2lQdHFMcUZBU3NGenBqM0gxUGZsVl9KQ21mOFpuLS1RR1E?oc=5)
+
+---
+
 ### [Fra kreft til kosmos: 11 måter AI endret vitenskapen i 2026](https://news.google.com/rss/articles/CBMiogFBVV95cUxOZTRPSVhsWHAwZFpFbnZBNTg2cGZnOG5kS3A5RVZDQU1zczBwdHFwUllOc2U5ME1PcUh6THc0ejFYOWRxNnJvWm42REpTb0VIdkVXczczd05Db2xyM0NmSEFNZEV5NHUtYWlhUVBhQ0hGWmNWdDY1RU1TMlRYcWc2enFUTndocWdnS1ZnbVBrc19fcVRqb2R5akRLcHpZWXlGekE?oc=5)
 
 2026-12-24 <span class="news-indication-tag">kreft</span>
@@ -120,6 +130,16 @@ Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxNUXZaWFF
 <span class="news-basis">Sammenheng: “svulst” → predikert indikasjon «Ewing-sarkom (Ewing sarcoma)» (L2)</span>
 
 Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHAycVZKNksxVXgwbFM3UVA0OGZwUEl5T3JKNHdtdW5YTmtTaDRiZzdKRlpCM0U3V0FyYWNCV1UxWWRublJTRnpyU3o4SmxpVnpMNlcxSU1fWkFqejFjYTgwME1nbW9MTlAxbExUV3FPNnpTSHg3MFFrNk1GN0JtalgyTnhaTThTaWtnTjBUZEt2alVLMzRkNnpvQVA?oc=5)
+
+---
+
+### [Kirurgi for å fjerne en 11 kg tung svulst i eggstokkene.](https://news.google.com/rss/articles/CBMieEFVX3lxTE5xcDhGbENpZ29ReEJjcE5UcXJQX0VlckNVTV9RVUVKbnRvTDM2UkoteHVmbDA1a1FDeXZJeTZlX3dZY25TVHJzcUItNjlsVTNqb0ZKWDJ0OHVyUk9uU3VfdDJVWkhlTUxlU056bXEtSFdyZ3ZtWFNzVQ?oc=5)
+
+2026-12-23 <span class="news-indication-tag">svulst</span>
+
+<span class="news-basis">Sammenheng: “svulst” → predikert indikasjon «Ewing-sarkom (Ewing sarcoma)» (L2)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMieEFVX3lxTE5xcDhGbENpZ29ReEJjcE5UcXJQX0VlckNVTV9RVUVKbnRvTDM2UkoteHVmbDA1a1FDeXZJeTZlX3dZY25TVHJzcUItNjlsVTNqb0ZKWDJ0OHVyUk9uU3VfdDJVWkhlTUxlU056bXEtSFdyZ3ZtWFNzVQ?oc=5)
 
 ---
 
