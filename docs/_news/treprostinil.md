@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Treprostinil. 5 predikerte indikasjoner."
 permalink: /news/treprostinil/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
 # Nyheter om Treprostinil
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Treprostinil?">
-<strong>Treprostinil</strong> har for tiden <strong>2 nyhetssaker</strong> og 5 predikerte indikasjoner.
+<strong>Treprostinil</strong> har for tiden <strong>3 nyhetssaker</strong> og 5 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Treprostinil med de si
 <p><a href="{{ '/drugs/treprostinil/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (2)
+## Relaterte nyheter (3)
+
+### [Helse, Høyt blodtrykk | Hjertelegen advarer: – Oppdages ikke før du får hjerneslag](https://news.google.com/rss/articles/CBMinAFBVV95cUxPUmdObHNXMjByTzJDLUh1alRaX0ZoeHR6d0xzU0pVS0tnbjJQemRWSUZaQ00xN0hqSmwyWFUzT1FDeUhJNmNTZHRPVldFZms2WDF5LWp5WWhVTWk2ZG8tYkNUYW1pb3llcENkNzJLUFQ2NU9wTTF3Q3l3NEg0bnVrNk5ER0dlQzJEV2NIRmlrb21TQzZlZmJFSUJPdTU?oc=5)
+
+2026-12-24 <span class="news-indication-tag">høyt blodtrykk</span> <span class="news-indication-tag">hjerneslag</span>
+
+<span class="news-basis">Sammenheng: “høyt blodtrykk” → opprinnelig indikasjon</span>
+
+Kilde: [Lofotposten](https://news.google.com/rss/articles/CBMinAFBVV95cUxPUmdObHNXMjByTzJDLUh1alRaX0ZoeHR6d0xzU0pVS0tnbjJQemRWSUZaQ00xN0hqSmwyWFUzT1FDeUhJNmNTZHRPVldFZms2WDF5LWp5WWhVTWk2ZG8tYkNUYW1pb3llcENkNzJLUFQ2NU9wTTF3Q3l3NEg0bnVrNk5ER0dlQzJEV2NIRmlrb21TQzZlZmJFSUJPdTU?oc=5)
+
+---
 
 ### [Can Tho City General Hospital lanserer et program for å kontrollere hypertensjon og diabetes.](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUXM2eno5UkVOQ2hXeGhSaEFZa3h4b3FRbDhMQndZZnEtOHV0VXgzZWhDR2ZQX3puOEVfNTRjakhrQXdfXy1LdVI0YXV5UXc2UmdOTjg4Um9kWGZsYTdzY1psWWE3dTNGZTI2Z0RSYmVlNjF3R3NUeFJHbWlBa1ByaHlLaWFTUzBiTFBmaFNPT2FyTnR0OGVjLVdaSmVBVWJONWkweDNpYlhFVURwWkJZczd0NjZmTV81NG1z?oc=5)
 

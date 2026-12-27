@@ -38,6 +38,16 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Ofatumumab med de sist
 
 ## Relaterte nyheter (50)
 
+### [(+) Bjørnar (74) mistet kona til kreft – 15 år senere fikk han selv kreft](https://news.google.com/rss/articles/CBMipAFBVV95cUxOT2JDM0Fjc1dVNGsyUGZEVzQtSl95Y3QwNUEzREpKRHZxMFZGS1pZY2hKVkh2OWRYaWVsSmFUSVVXV1hlQXhWWE92V0xhTWt6ektqa0FabmFVV3c5WjQ2RUpPLXNCTFZmdzdmaFpBaTF2cUc5R2tFaEQ2ejY0b3llSmkwd2c3aEhGVWNJV0JPS0U3QWphZHBYVzhTZ2FlRGR1ZEVQWQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
+
+Kilde: [ht.no](https://news.google.com/rss/articles/CBMipAFBVV95cUxOT2JDM0Fjc1dVNGsyUGZEVzQtSl95Y3QwNUEzREpKRHZxMFZGS1pZY2hKVkh2OWRYaWVsSmFUSVVXV1hlQXhWWE92V0xhTWt6ektqa0FabmFVV3c5WjQ2RUpPLXNCTFZmdzdmaFpBaTF2cUc5R2tFaEQ2ejY0b3llSmkwd2c3aEhGVWNJV0JPS0U3QWphZHBYVzhTZ2FlRGR1ZEVQWQ?oc=5)
+
+---
+
 ### [(+) Bjørnar (74) mistet kona til kreft – 15 år senere fikk han selv kreft](https://news.google.com/rss/articles/CBMisAFBVV95cUxNMlpHOTM4emRTelVDeHhKbXBlR19GRkRkZkpLeDhhSHVHVFVrdjJzQlg5Y1lNQ2JYVnRNUGVLUWZXdDAyNWN0dnF2dTA0R3NSUEh4U1RYZUFGTzdJaG1KQTRvLWVfYy1vb0lCYzYyVjYwMk9oNl9sd00yQlhzSFZCYWRFY2F0NXZSRlNYdVhYcWlBZkJNTGV5cTVkbnJmRjR3WkxDWUdDRlhNd0ZWRG1ZQg?oc=5)
 
 2026-12-26 <span class="news-indication-tag">kreft</span>
@@ -525,16 +535,6 @@ Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxPZFA2STJ
 <span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
 
 Kilde: [Dagsavisen](https://news.google.com/rss/articles/CBMiigFBVV95cUxQcjlobFVNMjU0OWZHV0luOWRneV83alh6TFpIdXJEd3Y1QndvUDVHRmVkaGd3UW02ckNsTm8tcER2d3A2dEt1MHJHRXFoQ0ZsNnBVV2NtcjNmY2VHcklHQi02M3B6dFU2Z05pcFAyTVBrbVp5X2hQNGFpTnJkQVVXdFRDTlNuVTdTdFE?oc=5)
-
----
-
-### [En nyretransplantasjonsmottaker oppdaget kreft fra en liten lilla flekk på neglen sin.](https://news.google.com/rss/articles/CBMijgFBVV95cUxPeWNoMl9DMm1xSEhMaTQ5TUk0WTZLZWk1cDNJMXI5OF9zSVlGcjBpZElyTzdBaWtPbTFTSndVNmNoWnlSdDNQZ3plNG5FdmFxVnEzdHhtc0I1XzY0Ul9uRjB6ZEF3MUdxSXAxS2k4bFNLdlFXdGx2NHY2WldXTTdCQ245TkNYUF9TM0xZTG53?oc=5)
-
-2026-12-07 <span class="news-indication-tag">kreft</span>
-
-<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
-
-Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxPeWNoMl9DMm1xSEhMaTQ5TUk0WTZLZWk1cDNJMXI5OF9zSVlGcjBpZElyTzdBaWtPbTFTSndVNmNoWnlSdDNQZ3plNG5FdmFxVnEzdHhtc0I1XzY0Ul9uRjB6ZEF3MUdxSXAxS2k4bFNLdlFXdGx2NHY2WldXTTdCQ245TkNYUF9TM0xZTG53?oc=5)
 
 ---
 

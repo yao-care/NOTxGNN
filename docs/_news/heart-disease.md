@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nyheter om hjerte- og karsykdom (heart disease)"
+title: "Nyheter om hjertesvikt (heart disease)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om hjerte- og karsykdom (heart disease). 7 saker, 1 relaterte legemidler."
+description: "Helsenyheter om hjertesvikt (heart disease). 8 saker, 1 relaterte legemidler."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-19
+last_modified_at: 2026-12-27
 ---
 
-# Nyheter om hjerte- og karsykdom (heart disease)
+# Nyheter om hjertesvikt (heart disease)
 
 [← Tilbake til nyhetsoversikten]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Hvilke nyheter finnes om hjerte- og karsykdom (heart disease)?">
-<strong>hjerte- og karsykdom (heart disease)</strong> har for tiden <strong>7 nyhetssaker</strong> og 1 relaterte legemidler.
+<p class="key-answer" data-question="Hvilke nyheter finnes om hjertesvikt (heart disease)?">
+<strong>hjertesvikt (heart disease)</strong> har for tiden <strong>8 nyhetssaker</strong> og 1 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">
-Denne siden samler de siste helsenyhetene om «hjerte- og karsykdom» og viser separat legemidlene i NOTxGNN-databasen der de predikerte indikasjonene omfatter denne sykdommen, og dem der den opprinnelige indikasjonen nevner den.
+Denne siden samler de siste helsenyhetene om «hjertesvikt» og viser separat legemidlene i NOTxGNN-databasen der de predikerte indikasjonene omfatter denne sykdommen, og dem der den opprinnelige indikasjonen nevner den.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ Denne siden samler de siste helsenyhetene om «hjerte- og karsykdom» og viser s
 </ul>
 </div>
 
-## Relaterte nyheter (7)
+## Relaterte nyheter (8)
+
+### [Ultrabearbeidet mat dobler risikoen for uhelbredelig hjertesvikt.](https://news.google.com/rss/articles/CBMikAFBVV95cUxOSjNOSXRqRnlKLXpVNUtaazIxQ0hyYWNRYUtDZkF4VDZjVk5jVnNEaTBaME9XYnRRYUJvdkMwTzRnZFFkQXBtb0w2RG9UMmNvaTR6Y0M3MEFtRGM5MEdGalVFWjVTeEd0N2dva1c0eFBXWVF1N0I0SmVxbmp6bU5hQk82azIwRVM5bmtRQjRURzk?oc=5)
+
+2026-12-24
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxOSjNOSXRqRnlKLXpVNUtaazIxQ0hyYWNRYUtDZkF4VDZjVk5jVnNEaTBaME9XYnRRYUJvdkMwTzRnZFFkQXBtb0w2RG9UMmNvaTR6Y0M3MEFtRGM5MEdGalVFWjVTeEd0N2dva1c0eFBXWVF1N0I0SmVxbmp6bU5hQk82azIwRVM5bmtRQjRURzk?oc=5)
+
+---
 
 ### [Kan skiftarbeid påvirke risikoen for hjerte- og karsykdom?](https://news.google.com/rss/articles/CBMiugFBVV95cUxPNmJvNnp1WE9laktzY2ZqOUs0SENwaXVCMUlfRHZjcllZUjhJRlNWbWpraTZHN3ZKMmtxZlBHWl9YUFFoWW5RWnBLN3drN1JxREtZcWN3LXBjWllISVM3Q0lmLV9KZ29TVUMwUm5MX1MzREJxSUw2M01CTUFLckxzbm9nNWhFZjJRT1lVRUZZNjhUVmhYZ3ppWERvUll5ak5QemdxeXZ2THZ4cldMZGxoV0w2Qm9JSDMwUGc?oc=5)
 

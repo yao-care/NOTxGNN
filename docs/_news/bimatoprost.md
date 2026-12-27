@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Bimatoprost?">
-<strong>Bimatoprost</strong> har for tiden <strong>9 nyhetssaker</strong> og 10 predikerte indikasjoner.
+<strong>Bimatoprost</strong> har for tiden <strong>10 nyhetssaker</strong> og 10 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Bimatoprost med de sis
 <p><a href="{{ '/drugs/bimatoprost/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (9)
+## Relaterte nyheter (10)
 
 ### [Alopecia, Hårtap | Leah (15) mistet alt håret i løpet av to måneder](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ01LQU1HQzM5Q3UxTmFFTElNYlUyYWhTNW5sSEJXZWFWMUFKZ2FWdElSMHRHa2JFWllvODBNdlVmYzY0dFNZcWZDTVhJOFVGUDdUZnRrem1oOFhvbWV5aXR4NXJNMUEwQ2RPb3NqS0ltQXBRcFI5Sm85ZGN1SkV0anVFOEVLUXVtMldj?oc=5)
 
@@ -51,6 +51,16 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Bimatoprost med de sis
 <span class="news-basis">Sammenheng: “alopecia” → predikert indikasjon «alopecia» (L5)</span>
 
 Kilde: [Nordlys](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ01LQU1HQzM5Q3UxTmFFTElNYlUyYWhTNW5sSEJXZWFWMUFKZ2FWdElSMHRHa2JFWllvODBNdlVmYzY0dFNZcWZDTVhJOFVGUDdUZnRrem1oOFhvbWV5aXR4NXJNMUEwQ2RPb3NqS0ltQXBRcFI5Sm85ZGN1SkV0anVFOEVLUXVtMldj?oc=5)
+
+---
+
+### [Helse, Høyt blodtrykk | Hjertelegen advarer: – Oppdages ikke før du får hjerneslag](https://news.google.com/rss/articles/CBMinAFBVV95cUxPUmdObHNXMjByTzJDLUh1alRaX0ZoeHR6d0xzU0pVS0tnbjJQemRWSUZaQ00xN0hqSmwyWFUzT1FDeUhJNmNTZHRPVldFZms2WDF5LWp5WWhVTWk2ZG8tYkNUYW1pb3llcENkNzJLUFQ2NU9wTTF3Q3l3NEg0bnVrNk5ER0dlQzJEV2NIRmlrb21TQzZlZmJFSUJPdTU?oc=5)
+
+2026-12-24 <span class="news-indication-tag">høyt blodtrykk</span> <span class="news-indication-tag">hjerneslag</span>
+
+<span class="news-basis">Sammenheng: “høyt blodtrykk” → opprinnelig indikasjon</span>
+
+Kilde: [Lofotposten](https://news.google.com/rss/articles/CBMinAFBVV95cUxPUmdObHNXMjByTzJDLUh1alRaX0ZoeHR6d0xzU0pVS0tnbjJQemRWSUZaQ00xN0hqSmwyWFUzT1FDeUhJNmNTZHRPVldFZms2WDF5LWp5WWhVTWk2ZG8tYkNUYW1pb3llcENkNzJLUFQ2NU9wTTF3Q3l3NEg0bnVrNk5ER0dlQzJEV2NIRmlrb21TQzZlZmJFSUJPdTU?oc=5)
 
 ---
 

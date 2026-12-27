@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om diabetes (diabetes mellitus)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om diabetes (diabetes mellitus). 8 saker, 14 relaterte legemidler."
+description: "Helsenyheter om diabetes (diabetes mellitus). 9 saker, 14 relaterte legemidler."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
 # Nyheter om diabetes (diabetes mellitus)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> har for tiden <strong>8 nyhetssaker</strong> og 14 relaterte legemidler.
+<strong>diabetes (diabetes mellitus)</strong> har for tiden <strong>9 nyhetssaker</strong> og 14 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,15 @@ Denne siden samler de siste helsenyhetene om «diabetes» og viser separat legem
 </ul>
 </div>
 
-## Relaterte nyheter (8)
+## Relaterte nyheter (9)
+
+### [Deilige retter til Tet (månårsnyttår) som personer med hjerte- og karsykdommer og diabetes bør spise med måte.](https://news.google.com/rss/articles/CBMijAFBVV95cUxOOFphcmtBZTZwWnN0U0pLdTBFcE5vTHUtbUhqU1E4UmM3MU9EQ0k5YmZFRUFrYlhQSGFueVhOSDZuellJQUxzWUZwU1hNUG1vZ2VrXzQxYTJkSzJFZHpienZWTzJPd1FVVmNTNXZBVXdBLUlBRE16WXkxY3J3dHNrMlJXU0ExemtSQXd3Tg?oc=5)
+
+2026-12-25
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxOOFphcmtBZTZwWnN0U0pLdTBFcE5vTHUtbUhqU1E4UmM3MU9EQ0k5YmZFRUFrYlhQSGFueVhOSDZuellJQUxzWUZwU1hNUG1vZ2VrXzQxYTJkSzJFZHpienZWTzJPd1FVVmNTNXZBVXdBLUlBRE16WXkxY3J3dHNrMlJXU0ExemtSQXd3Tg?oc=5)
+
+---
 
 ### [Ukontrollert diabetes: 5 organer som kan bli skadet](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQakVxSTNGT1hOeDlqX0RhTnNiazNZaGVhQW9PS3hlNmUtemdnSGlLSlZjTFE5MkdMQ3NtRV9iazBoakJldGVpNFdSYTBZNmVVNE1fQW1aeGFVOHNjajNNRnBuOGprb1ZNV1NWb19OMWtMNkw5VUw3NXgwZ3JNeDlzTVktVXlMSmZZZVlR?oc=5)
 

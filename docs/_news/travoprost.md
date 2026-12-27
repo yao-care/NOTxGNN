@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Travoprost. 10 predikerte indikasjoner."
 permalink: /news/travoprost/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
 # Nyheter om Travoprost
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Travoprost?">
-<strong>Travoprost</strong> har for tiden <strong>9 nyhetssaker</strong> og 10 predikerte indikasjoner.
+<strong>Travoprost</strong> har for tiden <strong>12 nyhetssaker</strong> og 10 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Travoprost med de sist
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (9)
+## Relaterte nyheter (12)
+
+### [Lam Dong-provinsen tilbyr gratis screening for hjerte- og karsykdommer for innbyggere.](https://news.google.com/rss/articles/CBMikgFBVV95cUxQdm9VUEhYRUxIRlpNakktb2ctelcyVk05NS1iQVI1UkRQcjlmS2ZVS3V3b3o5T1pKcV9PNGR0dF9YbTFlWEo1cm9VYWx2MlotcUtYcGpYay1uZk15Ym13a0otZWVUNzlaU2hkUU5iUlBXRDZvYUx2aXNVYTBIWElpb0piZHdWSXhneHhEZmdiLXY0UQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">karsykdommer</span>
+
+<span class="news-basis">Sammenheng: “karsykdommer” → predikert indikasjon «vascular disease» (L5)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxQdm9VUEhYRUxIRlpNakktb2ctelcyVk05NS1iQVI1UkRQcjlmS2ZVS3V3b3o5T1pKcV9PNGR0dF9YbTFlWEo1cm9VYWx2MlotcUtYcGpYay1uZk15Ym13a0otZWVUNzlaU2hkUU5iUlBXRDZvYUx2aXNVYTBIWElpb0piZHdWSXhneHhEZmdiLXY0UQ?oc=5)
+
+---
+
+### [Deilige retter til Tet (månårsnyttår) som personer med hjerte- og karsykdommer og diabetes bør spise med måte.](https://news.google.com/rss/articles/CBMijAFBVV95cUxOOFphcmtBZTZwWnN0U0pLdTBFcE5vTHUtbUhqU1E4UmM3MU9EQ0k5YmZFRUFrYlhQSGFueVhOSDZuellJQUxzWUZwU1hNUG1vZ2VrXzQxYTJkSzJFZHpienZWTzJPd1FVVmNTNXZBVXdBLUlBRE16WXkxY3J3dHNrMlJXU0ExemtSQXd3Tg?oc=5)
+
+2026-12-25 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">karsykdommer</span>
+
+<span class="news-basis">Sammenheng: “karsykdommer” → predikert indikasjon «vascular disease» (L5)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxOOFphcmtBZTZwWnN0U0pLdTBFcE5vTHUtbUhqU1E4UmM3MU9EQ0k5YmZFRUFrYlhQSGFueVhOSDZuellJQUxzWUZwU1hNUG1vZ2VrXzQxYTJkSzJFZHpienZWTzJPd1FVVmNTNXZBVXdBLUlBRE16WXkxY3J3dHNrMlJXU0ExemtSQXd3Tg?oc=5)
+
+---
+
+### [Helse, Høyt blodtrykk | Hjertelegen advarer: – Oppdages ikke før du får hjerneslag](https://news.google.com/rss/articles/CBMinAFBVV95cUxPUmdObHNXMjByTzJDLUh1alRaX0ZoeHR6d0xzU0pVS0tnbjJQemRWSUZaQ00xN0hqSmwyWFUzT1FDeUhJNmNTZHRPVldFZms2WDF5LWp5WWhVTWk2ZG8tYkNUYW1pb3llcENkNzJLUFQ2NU9wTTF3Q3l3NEg0bnVrNk5ER0dlQzJEV2NIRmlrb21TQzZlZmJFSUJPdTU?oc=5)
+
+2026-12-24 <span class="news-indication-tag">høyt blodtrykk</span> <span class="news-indication-tag">hjerneslag</span>
+
+<span class="news-basis">Sammenheng: “høyt blodtrykk” → opprinnelig indikasjon</span>
+
+Kilde: [Lofotposten](https://news.google.com/rss/articles/CBMinAFBVV95cUxPUmdObHNXMjByTzJDLUh1alRaX0ZoeHR6d0xzU0pVS0tnbjJQemRWSUZaQ00xN0hqSmwyWFUzT1FDeUhJNmNTZHRPVldFZms2WDF5LWp5WWhVTWk2ZG8tYkNUYW1pb3llcENkNzJLUFQ2NU9wTTF3Q3l3NEg0bnVrNk5ER0dlQzJEV2NIRmlrb21TQzZlZmJFSUJPdTU?oc=5)
+
+---
 
 ### [Can Tho City General Hospital lanserer et program for å kontrollere hypertensjon og diabetes.](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUXM2eno5UkVOQ2hXeGhSaEFZa3h4b3FRbDhMQndZZnEtOHV0VXgzZWhDR2ZQX3puOEVfNTRjakhrQXdfXy1LdVI0YXV5UXc2UmdOTjg4Um9kWGZsYTdzY1psWWE3dTNGZTI2Z0RSYmVlNjF3R3NUeFJHbWlBa1ByaHlLaWFTUzBiTFBmaFNPT2FyTnR0OGVjLVdaSmVBVWJONWkweDNpYlhFVURwWkJZczd0NjZmTV81NG1z?oc=5)
 

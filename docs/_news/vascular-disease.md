@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om karsykdommer (vascular disease)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om karsykdommer (vascular disease). 7 saker, 4 relaterte legemidler."
+description: "Helsenyheter om karsykdommer (vascular disease). 9 saker, 4 relaterte legemidler."
 permalink: /news/vascular-disease/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-27
 ---
 
 # Nyheter om karsykdommer (vascular disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om karsykdommer (vascular disease)?">
-<strong>karsykdommer (vascular disease)</strong> har for tiden <strong>7 nyhetssaker</strong> og 4 relaterte legemidler.
+<strong>karsykdommer (vascular disease)</strong> har for tiden <strong>9 nyhetssaker</strong> og 4 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">
@@ -40,7 +40,23 @@ Denne siden samler de siste helsenyhetene om «karsykdommer» og viser separat l
 </ul>
 </div>
 
-## Relaterte nyheter (7)
+## Relaterte nyheter (9)
+
+### [Lam Dong-provinsen tilbyr gratis screening for hjerte- og karsykdommer for innbyggere.](https://news.google.com/rss/articles/CBMikgFBVV95cUxQdm9VUEhYRUxIRlpNakktb2ctelcyVk05NS1iQVI1UkRQcjlmS2ZVS3V3b3o5T1pKcV9PNGR0dF9YbTFlWEo1cm9VYWx2MlotcUtYcGpYay1uZk15Ym13a0otZWVUNzlaU2hkUU5iUlBXRDZvYUx2aXNVYTBIWElpb0piZHdWSXhneHhEZmdiLXY0UQ?oc=5)
+
+2026-12-27
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxQdm9VUEhYRUxIRlpNakktb2ctelcyVk05NS1iQVI1UkRQcjlmS2ZVS3V3b3o5T1pKcV9PNGR0dF9YbTFlWEo1cm9VYWx2MlotcUtYcGpYay1uZk15Ym13a0otZWVUNzlaU2hkUU5iUlBXRDZvYUx2aXNVYTBIWElpb0piZHdWSXhneHhEZmdiLXY0UQ?oc=5)
+
+---
+
+### [Deilige retter til Tet (månårsnyttår) som personer med hjerte- og karsykdommer og diabetes bør spise med måte.](https://news.google.com/rss/articles/CBMijAFBVV95cUxOOFphcmtBZTZwWnN0U0pLdTBFcE5vTHUtbUhqU1E4UmM3MU9EQ0k5YmZFRUFrYlhQSGFueVhOSDZuellJQUxzWUZwU1hNUG1vZ2VrXzQxYTJkSzJFZHpienZWTzJPd1FVVmNTNXZBVXdBLUlBRE16WXkxY3J3dHNrMlJXU0ExemtSQXd3Tg?oc=5)
+
+2026-12-25
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxOOFphcmtBZTZwWnN0U0pLdTBFcE5vTHUtbUhqU1E4UmM3MU9EQ0k5YmZFRUFrYlhQSGFueVhOSDZuellJQUxzWUZwU1hNUG1vZ2VrXzQxYTJkSzJFZHpienZWTzJPd1FVVmNTNXZBVXdBLUlBRE16WXkxY3J3dHNrMlJXU0ExemtSQXd3Tg?oc=5)
+
+---
 
 ### [Tam Minh Duc General Hospital oppdaterer sin kunnskap om diagnostisk avbildning, hjerte- og karsykdommer og diabetes.](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYVRmWnBmTWFwNk5aRnVzM0R2OFJ4VXFfN3lxNnNmWHFQX0l2VExLQjNWLUV4N2Y4WjFHbFJIeWdkbHBxaHZ5UFBPdzNoMlREaGJIQWtpa2FTV2ZGN3Q5NDgwX0trUHU4eEF6bzV3VHRPU1ZQZDBnZGwyUlJoX09Lb3hwQ1ppRUtnLU9Cd01oQUd3ZGVHd1VEZ0otOTlaMEZNcVZNbGJyTk5DcmZDMzl3aGM5eGtZV1NXTjd1RnBPYm9SdnB1WEhlVg?oc=5)
 

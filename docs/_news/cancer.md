@@ -50,6 +50,14 @@ Denne siden samler de siste helsenyhetene om «kreft» og viser separat legemidl
 
 ## Relaterte nyheter (48)
 
+### [(+) Bjørnar (74) mistet kona til kreft – 15 år senere fikk han selv kreft](https://news.google.com/rss/articles/CBMipAFBVV95cUxOT2JDM0Fjc1dVNGsyUGZEVzQtSl95Y3QwNUEzREpKRHZxMFZGS1pZY2hKVkh2OWRYaWVsSmFUSVVXV1hlQXhWWE92V0xhTWt6ektqa0FabmFVV3c5WjQ2RUpPLXNCTFZmdzdmaFpBaTF2cUc5R2tFaEQ2ejY0b3llSmkwd2c3aEhGVWNJV0JPS0U3QWphZHBYVzhTZ2FlRGR1ZEVQWQ?oc=5)
+
+2026-12-26
+
+Kilde: [ht.no](https://news.google.com/rss/articles/CBMipAFBVV95cUxOT2JDM0Fjc1dVNGsyUGZEVzQtSl95Y3QwNUEzREpKRHZxMFZGS1pZY2hKVkh2OWRYaWVsSmFUSVVXV1hlQXhWWE92V0xhTWt6ektqa0FabmFVV3c5WjQ2RUpPLXNCTFZmdzdmaFpBaTF2cUc5R2tFaEQ2ejY0b3llSmkwd2c3aEhGVWNJV0JPS0U3QWphZHBYVzhTZ2FlRGR1ZEVQWQ?oc=5)
+
+---
+
 ### [(+) Bjørnar (74) mistet kona til kreft – 15 år senere fikk han selv kreft](https://news.google.com/rss/articles/CBMisAFBVV95cUxNMlpHOTM4emRTelVDeHhKbXBlR19GRkRkZkpLeDhhSHVHVFVrdjJzQlg5Y1lNQ2JYVnRNUGVLUWZXdDAyNWN0dnF2dTA0R3NSUEh4U1RYZUFGTzdJaG1KQTRvLWVfYy1vb0lCYzYyVjYwMk9oNl9sd00yQlhzSFZCYWRFY2F0NXZSRlNYdVhYcWlBZkJNTGV5cTVkbnJmRjR3WkxDWUdDRlhNd0ZWRG1ZQg?oc=5)
 
 2026-12-26
@@ -423,14 +431,6 @@ Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ0N4Ymx
 2026-12-01
 
 Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMndWc0NrQXM5SnFXa25wcWllOGJYSlhrV0lfSUR6SnQwQndNcktmMlRzYmRSWEZNMTFGaUlsWDJpeEJOc3pzR2RLVHBBMjQ0SU5ncVNEMlYyLXF4U0ZQaU9ybW1FUmVDNE9JWnVYN002eUV5S1hmeFZONmloeWtvNWFxbGpaRlA5MmdCMEN5ZHhFSFF3eHRBOGkyWVhxNFFPOTlRRFU3Wl8?oc=5)
-
----
-
-### [Å avkode immunforsvarets aldring åpner nye veier i kampen mot kreft.](https://news.google.com/rss/articles/CBMihAFBVV95cUxOZFMzNXhBZUNPRVR1Qzh4c2hWVmZobU5JOXM4dVRGMTlTdVlkaDBHUlZuak1UcE9HdkFfd0hjR2NsTTBDdUNxd1pWdVlWVDVCZ25mX0dHV0xyVzRXY0N3VHJ1dk5nRVB6UndaUnFzc0tISjJFTHFvWlVzQ0FwdjIyOFdRVk8?oc=5)
-
-2026-11-27
-
-Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxOZFMzNXhBZUNPRVR1Qzh4c2hWVmZobU5JOXM4dVRGMTlTdVlkaDBHUlZuak1UcE9HdkFfd0hjR2NsTTBDdUNxd1pWdVlWVDVCZ25mX0dHV0xyVzRXY0N3VHJ1dk5nRVB6UndaUnFzc0tISjJFTHFvWlVzQ0FwdjIyOFdRVk8?oc=5)
 
 ---
 

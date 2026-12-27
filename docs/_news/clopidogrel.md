@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Clopidogrel. 7 predikerte indikasjoner."
 permalink: /news/clopidogrel/
-last_modified_at: 2026-12-20
+last_modified_at: 2026-12-27
 ---
 
 # Nyheter om Clopidogrel
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-20
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Clopidogrel?">
-<strong>Clopidogrel</strong> har for tiden <strong>12 nyhetssaker</strong> og 7 predikerte indikasjoner.
+<strong>Clopidogrel</strong> har for tiden <strong>14 nyhetssaker</strong> og 7 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,27 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Clopidogrel med de sis
 <p><a href="{{ '/drugs/clopidogrel/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (12)
+## Relaterte nyheter (14)
+
+### [Lam Dong-provinsen tilbyr gratis screening for hjerte- og karsykdommer for innbyggere.](https://news.google.com/rss/articles/CBMikgFBVV95cUxQdm9VUEhYRUxIRlpNakktb2ctelcyVk05NS1iQVI1UkRQcjlmS2ZVS3V3b3o5T1pKcV9PNGR0dF9YbTFlWEo1cm9VYWx2MlotcUtYcGpYay1uZk15Ym13a0otZWVUNzlaU2hkUU5iUlBXRDZvYUx2aXNVYTBIWElpb0piZHdWSXhneHhEZmdiLXY0UQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">karsykdommer</span>
+
+<span class="news-basis">Sammenheng: “karsykdommer” → opprinnelig indikasjon</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxQdm9VUEhYRUxIRlpNakktb2ctelcyVk05NS1iQVI1UkRQcjlmS2ZVS3V3b3o5T1pKcV9PNGR0dF9YbTFlWEo1cm9VYWx2MlotcUtYcGpYay1uZk15Ym13a0otZWVUNzlaU2hkUU5iUlBXRDZvYUx2aXNVYTBIWElpb0piZHdWSXhneHhEZmdiLXY0UQ?oc=5)
+
+---
+
+### [Deilige retter til Tet (månårsnyttår) som personer med hjerte- og karsykdommer og diabetes bør spise med måte.](https://news.google.com/rss/articles/CBMijAFBVV95cUxOOFphcmtBZTZwWnN0U0pLdTBFcE5vTHUtbUhqU1E4UmM3MU9EQ0k5YmZFRUFrYlhQSGFueVhOSDZuellJQUxzWUZwU1hNUG1vZ2VrXzQxYTJkSzJFZHpienZWTzJPd1FVVmNTNXZBVXdBLUlBRE16WXkxY3J3dHNrMlJXU0ExemtSQXd3Tg?oc=5)
+
+2026-12-25 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">karsykdommer</span>
+
+<span class="news-basis">Sammenheng: “karsykdommer” → opprinnelig indikasjon</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxOOFphcmtBZTZwWnN0U0pLdTBFcE5vTHUtbUhqU1E4UmM3MU9EQ0k5YmZFRUFrYlhQSGFueVhOSDZuellJQUxzWUZwU1hNUG1vZ2VrXzQxYTJkSzJFZHpienZWTzJPd1FVVmNTNXZBVXdBLUlBRE16WXkxY3J3dHNrMlJXU0ExemtSQXd3Tg?oc=5)
+
+---
 
 ### [Tam Minh Duc General Hospital oppdaterer sin kunnskap om diagnostisk avbildning, hjerte- og karsykdommer og diabetes.](https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYVRmWnBmTWFwNk5aRnVzM0R2OFJ4VXFfN3lxNnNmWHFQX0l2VExLQjNWLUV4N2Y4WjFHbFJIeWdkbHBxaHZ5UFBPdzNoMlREaGJIQWtpa2FTV2ZGN3Q5NDgwX0trUHU4eEF6bzV3VHRPU1ZQZDBnZGwyUlJoX09Lb3hwQ1ppRUtnLU9Cd01oQUd3ZGVHd1VEZ0otOTlaMEZNcVZNbGJyTk5DcmZDMzl3aGM5eGtZV1NXTjd1RnBPYm9SdnB1WEhlVg?oc=5)
 

@@ -3,7 +3,7 @@ layout: default
 title: "Nyheter om hjerneslag (stroke)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om hjerneslag (stroke). 41 saker, 1 relaterte legemidler."
+description: "Helsenyheter om hjerneslag (stroke). 43 saker, 1 relaterte legemidler."
 permalink: /news/stroke/
 last_modified_at: 2026-12-27
 ---
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om hjerneslag (stroke)?">
-<strong>hjerneslag (stroke)</strong> har for tiden <strong>41 nyhetssaker</strong> og 1 relaterte legemidler.
+<strong>hjerneslag (stroke)</strong> har for tiden <strong>43 nyhetssaker</strong> og 1 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">
@@ -30,13 +30,21 @@ Denne siden samler de siste helsenyhetene om «hjerneslag» og viser separat leg
 </ul>
 </div>
 
-## Relaterte nyheter (41)
+## Relaterte nyheter (43)
 
 ### [Vitenskapelig workshop «Landet med blomstrende steiner» om diagnose og behandling av cerebrovaskulære sykdommer og hjerneslag.](https://news.google.com/rss/articles/CBMisgFBVV95cUxOcTRmQm0xaTFhVnVvXzBTSEtTRmt1SmlDdmE1a2hJT1htcEFRdzIteC1MNW9mWmlzTEpobzFHUWktck10MFdpcXZVS1pxeS1QNXBISUJQbFpwRk5vcmZ5eE5hY19sMW1UWGdja3BDNTJnal8yY3dCVkdYa21TZi1VWE1iaFRkc1N3UkJqR2VWdDgwbjhHWDBmY21KMWNkdE91X0tOWXc1eDM4N3l5VFB5Vk93?oc=5)
 
 2026-12-26
 
 Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMisgFBVV95cUxOcTRmQm0xaTFhVnVvXzBTSEtTRmt1SmlDdmE1a2hJT1htcEFRdzIteC1MNW9mWmlzTEpobzFHUWktck10MFdpcXZVS1pxeS1QNXBISUJQbFpwRk5vcmZ5eE5hY19sMW1UWGdja3BDNTJnal8yY3dCVkdYa21TZi1VWE1iaFRkc1N3UkJqR2VWdDgwbjhHWDBmY21KMWNkdE91X0tOWXc1eDM4N3l5VFB5Vk93?oc=5)
+
+---
+
+### [Advarsel om økt risiko for hjerneslag, hjerteinfarkt og respirasjonssvikt i dager med intens kulde.](https://news.google.com/rss/articles/CBMirAFBVV95cUxNeEtfaTQ4WDlCWDJUX0g1bDFXRGk4TlZfYzdhMjNtSHdMQS16LWt2SG1XcHdicFJ1bUlnNEFIN2h3VlNmclMwV2FYN2E3NWxPTlJuZU1NbzE4T29BNVh2SVc1OTVROVplMk1TRl9saXBDU19Cak5MbDJZYnNIbXRCUHVlVmhDWHlTM0tTNWFUQkhUUXJUekxITWVMYjNSRXllUGVWSmRkOFc4aWJ5?oc=5)
+
+2026-12-26
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxNeEtfaTQ4WDlCWDJUX0g1bDFXRGk4TlZfYzdhMjNtSHdMQS16LWt2SG1XcHdicFJ1bUlnNEFIN2h3VlNmclMwV2FYN2E3NWxPTlJuZU1NbzE4T29BNVh2SVc1OTVROVplMk1TRl9saXBDU19Cak5MbDJZYnNIbXRCUHVlVmhDWHlTM0tTNWFUQkhUUXJUekxITWVMYjNSRXllUGVWSmRkOFc4aWJ5?oc=5)
 
 ---
 
@@ -53,6 +61,14 @@ Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMihAFBVV95cUxPNUltbFF
 2026-12-25
 
 Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPNUZ0alFyeTFGNjJYVS1raXhzUzNKRHRxaUkwelNRemIxRDFLaVpXSjljMVNqazVzTUdTaUlRdV9Id2lYTFRTdlBNRGJnWm10S2tTV20wX0c1a3BISkhzRXVHODlIWklCWE1jcDBMcUNQTXZlMC1yV3hfM2ZBTmZRTkRaOWl1bnoyOG9PQXFsQVI2cEtGcDZsMTladTFDQQ?oc=5)
+
+---
+
+### [Helse, Høyt blodtrykk | Hjertelegen advarer: – Oppdages ikke før du får hjerneslag](https://news.google.com/rss/articles/CBMinAFBVV95cUxPUmdObHNXMjByTzJDLUh1alRaX0ZoeHR6d0xzU0pVS0tnbjJQemRWSUZaQ00xN0hqSmwyWFUzT1FDeUhJNmNTZHRPVldFZms2WDF5LWp5WWhVTWk2ZG8tYkNUYW1pb3llcENkNzJLUFQ2NU9wTTF3Q3l3NEg0bnVrNk5ER0dlQzJEV2NIRmlrb21TQzZlZmJFSUJPdTU?oc=5)
+
+2026-12-24
+
+Kilde: [Lofotposten](https://news.google.com/rss/articles/CBMinAFBVV95cUxPUmdObHNXMjByTzJDLUh1alRaX0ZoeHR6d0xzU0pVS0tnbjJQemRWSUZaQ00xN0hqSmwyWFUzT1FDeUhJNmNTZHRPVldFZms2WDF5LWp5WWhVTWk2ZG8tYkNUYW1pb3llcENkNzJLUFQ2NU9wTTF3Q3l3NEg0bnVrNk5ER0dlQzJEV2NIRmlrb21TQzZlZmJFSUJPdTU?oc=5)
 
 ---
 

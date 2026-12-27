@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Valsartan. 6 predikerte indikasjoner."
 permalink: /news/valsartan/
-last_modified_at: 2026-12-24
+last_modified_at: 2026-12-27
 ---
 
 # Nyheter om Valsartan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Valsartan?">
-<strong>Valsartan</strong> har for tiden <strong>8 nyhetssaker</strong> og 6 predikerte indikasjoner.
+<strong>Valsartan</strong> har for tiden <strong>10 nyhetssaker</strong> og 6 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Valsartan med de siste
 <p><a href="{{ '/drugs/valsartan/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (8)
+## Relaterte nyheter (10)
+
+### [Helse, Høyt blodtrykk | Hjertelegen advarer: – Oppdages ikke før du får hjerneslag](https://news.google.com/rss/articles/CBMinAFBVV95cUxPUmdObHNXMjByTzJDLUh1alRaX0ZoeHR6d0xzU0pVS0tnbjJQemRWSUZaQ00xN0hqSmwyWFUzT1FDeUhJNmNTZHRPVldFZms2WDF5LWp5WWhVTWk2ZG8tYkNUYW1pb3llcENkNzJLUFQ2NU9wTTF3Q3l3NEg0bnVrNk5ER0dlQzJEV2NIRmlrb21TQzZlZmJFSUJPdTU?oc=5)
+
+2026-12-24 <span class="news-indication-tag">høyt blodtrykk</span> <span class="news-indication-tag">hjerneslag</span>
+
+<span class="news-basis">Sammenheng: “høyt blodtrykk” → opprinnelig indikasjon</span>
+
+Kilde: [Lofotposten](https://news.google.com/rss/articles/CBMinAFBVV95cUxPUmdObHNXMjByTzJDLUh1alRaX0ZoeHR6d0xzU0pVS0tnbjJQemRWSUZaQ00xN0hqSmwyWFUzT1FDeUhJNmNTZHRPVldFZms2WDF5LWp5WWhVTWk2ZG8tYkNUYW1pb3llcENkNzJLUFQ2NU9wTTF3Q3l3NEg0bnVrNk5ER0dlQzJEV2NIRmlrb21TQzZlZmJFSUJPdTU?oc=5)
+
+---
+
+### [Ultrabearbeidet mat dobler risikoen for uhelbredelig hjertesvikt.](https://news.google.com/rss/articles/CBMikAFBVV95cUxOSjNOSXRqRnlKLXpVNUtaazIxQ0hyYWNRYUtDZkF4VDZjVk5jVnNEaTBaME9XYnRRYUJvdkMwTzRnZFFkQXBtb0w2RG9UMmNvaTR6Y0M3MEFtRGM5MEdGalVFWjVTeEd0N2dva1c0eFBXWVF1N0I0SmVxbmp6bU5hQk82azIwRVM5bmtRQjRURzk?oc=5)
+
+2026-12-24 <span class="news-indication-tag">hjertesvikt</span>
+
+<span class="news-basis">Sammenheng: “hjertesvikt” → predikert indikasjon «chronic pulmonary heart disease» (L4)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxOSjNOSXRqRnlKLXpVNUtaazIxQ0hyYWNRYUtDZkF4VDZjVk5jVnNEaTBaME9XYnRRYUJvdkMwTzRnZFFkQXBtb0w2RG9UMmNvaTR6Y0M3MEFtRGM5MEdGalVFWjVTeEd0N2dva1c0eFBXWVF1N0I0SmVxbmp6bU5hQk82azIwRVM5bmtRQjRURzk?oc=5)
+
+---
 
 ### [Can Tho City General Hospital lanserer et program for å kontrollere hypertensjon og diabetes.](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUXM2eno5UkVOQ2hXeGhSaEFZa3h4b3FRbDhMQndZZnEtOHV0VXgzZWhDR2ZQX3puOEVfNTRjakhrQXdfXy1LdVI0YXV5UXc2UmdOTjg4Um9kWGZsYTdzY1psWWE3dTNGZTI2Z0RSYmVlNjF3R3NUeFJHbWlBa1ByaHlLaWFTUzBiTFBmaFNPT2FyTnR0OGVjLVdaSmVBVWJONWkweDNpYlhFVURwWkJZczd0NjZmTV81NG1z?oc=5)
 
