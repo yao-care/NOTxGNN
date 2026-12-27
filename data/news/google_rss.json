@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27T19:37:57.291015+00:00",
+  "fetched_at": "2026-12-27T23:42:58.268625+00:00",
   "source": "Google News Health RSS",
   "count": 100,
   "articles": [
@@ -34,16 +34,6 @@
       }
     },
     {
-      "id": "d7f7e85e0b6a",
-      "title": "Helt tomme for viktig medisin: – Et landsdekkende problem - Tidens Krav",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOemFSazJWRDZRalVXdkwzWVF4OXBjNzdIY0NYWWRDTFVINWtTbVFhTDVEdS1IblNiLVFYZGd0ZUs1Q1dILWRUel9aT0tmdVdqX1BaVmJReEtrU3pybEdfa1JTTThaWTJrUzJSdlUxRHcxaDlWS1RYZWJUT2xpeTN3d1ozTlJ4WXZBNzkwZTNrVQ?oc=5",
-      "published": "2026-12-22T19:36:24+00:00",
-      "source": {
-        "name": "Tidens Krav",
-        "url": "https://www.tk.no"
-      }
-    },
-    {
       "id": "c39dd6ee39f8",
       "title": "Digital portal for meir rettferdig tilgang til legemiddel - Helse Bergen",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSVJnZkNVNlpEYmhaXzdUcTFiSi1LcGktbnJWcU9CSVFac3UyOXRmeXdsMHlMVUhTMU42Wlg5Qy11NDRiWmU5aldDaDJ1RF9xdGMzenhNSF9QaGo1MjJRU3RMR0FNRHBXOEtDdm9RaTdYNzItTW92amZMUVpuZUY4bEpLMTMyY1lsYUZxTmt1VHpiQ1JrSjg2R1ljTmZnNkVqYzF4ZGN2N3VXWkRReGV6M21lNW15Q3RmRDI1S0RlOTcxRG1XU3VIYw?oc=5",
@@ -51,6 +41,16 @@
       "source": {
         "name": "Helse Bergen",
         "url": "https://www.helse-bergen.no"
+      }
+    },
+    {
+      "id": "d7f7e85e0b6a",
+      "title": "Helt tomme for viktig medisin: – Et landsdekkende problem - Tidens Krav",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOemFSazJWRDZRalVXdkwzWVF4OXBjNzdIY0NYWWRDTFVINWtTbVFhTDVEdS1IblNiLVFYZGd0ZUs1Q1dILWRUel9aT0tmdVdqX1BaVmJReEtrU3pybEdfa1JTTThaWTJrUzJSdlUxRHcxaDlWS1RYZWJUT2xpeTN3d1ozTlJ4WXZBNzkwZTNrVQ?oc=5",
+      "published": "2026-12-22T19:36:24+00:00",
+      "source": {
+        "name": "Tidens Krav",
+        "url": "https://www.tk.no"
       }
     },
     {
@@ -104,6 +104,16 @@
       }
     },
     {
+      "id": "702fea2f0b59",
+      "title": "Derfor er apotekene i Harstad tomme: – Norge er et lite marked - iHarstad",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9IYzNKQ2l1Y3VtT0dScERVZTZaal9fSTRrS0NPcVJIclBxa0daYVBKTUhldGFLNktaWGpjZFFlV3VfMmlvQko1b3Q3WmlNajNiMmhUOEd1Q1VZTXR4UFU2VjI5LXgtdThSTWZlQk1yQQ?oc=5",
+      "published": "2026-12-20T11:59:28+00:00",
+      "source": {
+        "name": "iHarstad",
+        "url": "https://www.iharstad.no"
+      }
+    },
+    {
       "id": "434c45e25973",
       "title": "Trening som medisin: Fra kunnskap til praksis - Rådet for psykisk helse",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Wa0NDYk5mX1c4R2dCSnl4U183ZE5CX0EyUFFpQzFHdTBvTlFpT2RtV2pqLWhuNHRLUm1ZaWRLaG1lbjNwck8zck9QT25ub3ZNVFBzT3JRcmVYZEZaZUhJWm1vbUNuR0I3UDRKZy14UXdRblVEYXN5ZQ?oc=5",
@@ -144,16 +154,6 @@
       }
     },
     {
-      "id": "56254bb17b94",
-      "title": "Helse Midt-Norge har fått bedre styring på legemiddelarbeidet - Dagens Medisin",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUllDaXFGczFQMGg4bmYyeFBsc1FlclJleUtxVFNPajVhUUFtdDN1YnA1Vk9PZ1hUaUdHcjVySnNPaGRma3lkRTlmc1daQlRMelJ5YnlndTd5c3pUQ01vT28tcm1uOUpWMHo1ODdPUFNraUNfZ0Y5VC1vbDRBcU51anBBdk9uczJHbC1RVXJONXlzYUsxMGpqT0ZQQTQxcFBhOHpORU9RNGtTeUZBLVpnbWNyMnhZb1FYbGFXSVZsQzZUQ2F1aDhQcnZCMkpCSkJGdnFFc2FRT0s0dw?oc=5",
-      "published": "2026-12-16T08:00:00+00:00",
-      "source": {
-        "name": "Dagens Medisin",
-        "url": "https://www.dagensmedisin.no"
-      }
-    },
-    {
       "id": "1a09e5514715",
       "title": "Nasjonal fagkonferanse – trening som medisin 2026 - Rådet for psykisk helse",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBOS1RZSDZKaURRRG5Fd1RfNng5VUpNZk1kcHZ0MFRnakc4MDY3aExxYVdxSUNVa0ZFX1pCVG5NaXhXNkk0TXhNQTZVWG5hbXVRekZGeDI2S3cxNWJXTktqenNHS1VaM0wtU3JXcHZhLVFqNVppUlJORkZzRFg?oc=5",
@@ -184,6 +184,16 @@
       }
     },
     {
+      "id": "56254bb17b94",
+      "title": "Helse Midt-Norge har fått bedre styring på legemiddelarbeidet - Dagens Medisin",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUllDaXFGczFQMGg4bmYyeFBsc1FlclJleUtxVFNPajVhUUFtdDN1YnA1Vk9PZ1hUaUdHcjVySnNPaGRma3lkRTlmc1daQlRMelJ5YnlndTd5c3pUQ01vT28tcm1uOUpWMHo1ODdPUFNraUNfZ0Y5VC1vbDRBcU51anBBdk9uczJHbC1RVXJONXlzYUsxMGpqT0ZQQTQxcFBhOHpORU9RNGtTeUZBLVpnbWNyMnhZb1FYbGFXSVZsQzZUQ2F1aDhQcnZCMkpCSkJGdnFFc2FRT0s0dw?oc=5",
+      "published": "2026-12-16T08:00:00+00:00",
+      "source": {
+        "name": "Dagens Medisin",
+        "url": "https://www.dagensmedisin.no"
+      }
+    },
+    {
       "id": "507d9b17ff55",
       "title": "Ny praksis for legemiddelhåndtering gir resultater - Bergen kommune",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORWlIRlRMN21TREdXQUJEV2podDdJUElEblpOSGY2QUE4ajhpWUFnX1RuWWRra3dSMEdfWk1acUdRcE1ERzVPaEJXM2UxbEJsQkpCOGlNZGhoWmdfelZKWHNnblktYWs0S1FselRWbVk4LWw5QkFyQU5xeUNxLTdmaDdXdFhjRVFWdklUYkNvVFhrcXBMV2RPSkdnQmdUTDV2RE5jTUtUTU5iLVdIbDBtUlZVZ1ZJM3Zy?oc=5",
@@ -211,16 +221,6 @@
       "source": {
         "name": "Helse Bergen",
         "url": "https://www.helse-bergen.no"
-      }
-    },
-    {
-      "id": "bd82a7a47345",
-      "title": "Hvilke spørsmål bør eldre stille legen sin når de tar flere medisiner? - Vietnam.vn",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVU9rbmRVdHZ1b0ZtTUFwcnN3Q3RlUG1PVm5qZkotMDNuNU1pc0dTYmkwOWZBaVFoaWVMUG9yVnV4M2FHSEJvRExDNm9XME54bFRYRjdnbTUyTU5ZdUY4NFFwN1dHWVc4SFB5dGJaZS1VeGllaEpRWWNlRUpWbXVBQm1mQUlfSFU?oc=5",
-      "published": "2026-12-27T01:33:44+00:00",
-      "source": {
-        "name": "Vietnam.vn",
-        "url": "https://www.vietnam.vn"
       }
     },
     {
@@ -344,6 +344,16 @@
       }
     },
     {
+      "id": "d8edf8d21b09",
+      "title": "Ny rapport gjør forskere bekymret for medisinering av eldre med demens - Forskning.no",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONEhlYkdnblA4R3lmSDNESmh5TDJVZTFzVjdOU1p3WnFDdTNBVkdhMWFhNDJCUGtzb3FtYWlMSE0zYjFIVkdwdjBaWVVVUWV4NmhnRlZsYl82VkhyVDJ2czV5OXBRUDlmWmtjSVlWeGljQmVDLXFZbHl2and1ZHJkbHlSZ3NITUtZbGltTTQyZzZmVTdYYk9tMkxzUVlxRVFqZC1yRm1PQmVhUUMzdG9PV1dMbm80N1pFUERwTmZOaUpjSHVhVHdwNUpMTU9IQUJ3dWRBNGl3TQ?oc=5",
+      "published": "2026-05-29T07:00:00+00:00",
+      "source": {
+        "name": "Forskning.no",
+        "url": "https://www.forskning.no"
+      }
+    },
+    {
       "id": "03bb3e8c2f9d",
       "title": "Splittet ekspertgruppe: – Jeg føler meg brukt - HealthTalk",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcHctSEE0TWhyVl9MLTJLekl2S0lwdXJjT1ZWV1pRanRhT0dCSzhxZWE4cG9EV0F2N2Mtd3FHdW1LYjB4NDRrOWU3VDRSMU4wTHpwNlFJSUE3ZU5OMkxpQ3oydUpRTEpjSGVXa3NzcTl6ekNJS21BM3g4WllHaUMxcTFvb0VzVS0tN01YM0RRYjBBaVh3YXlmdWtyZWgySWNXbTFNbWJaSVBvaEQz?oc=5",
@@ -454,16 +464,6 @@
       }
     },
     {
-      "id": "045a69caf1f7",
-      "title": "- Vi er bekymret - kk.no",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LNnZoVHNWZ1Ytelc5dDRpUkhHckNhZmtuM3dRejh0WFEzVjg0bTdGNkZHWm5QVmUyZFJfbWxfN3g0bzBLckNRNmlVR00tbExlZU5tZ3B2T0c0RGs?oc=5",
-      "published": "2026-12-22T13:06:00+00:00",
-      "source": {
-        "name": "kk.no",
-        "url": "https://www.kk.no"
-      }
-    },
-    {
       "id": "d579e1790a59",
       "title": "Helse og omsorg | Barn i Strand får ADHD-medisin nesten dobbelt så ofte som i Stavanger - Strandbuen",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVWc1a1cyemFsVWZjVmZ1UVpBVS1ITkdsM3p6b1hVT2ptODhQUzJxc2JyZ3oyamFWX2VKaXZtc05Pd3o1X0drUG4zZlZ2NjZUdGh4OC1nd1FRdFQ5YmpybmhDeS1GUHhBbHdJODBNOE1oM1RxZFFiUm9ncS10M3Rvb0NEOHZkN0RzOU1SZk1Ld1R4WllPMnBYRFFtcVI5ek1WeDNNdGt2YklvSU01N3c?oc=5",
@@ -471,6 +471,16 @@
       "source": {
         "name": "Strandbuen",
         "url": "https://www.strandbuen.no"
+      }
+    },
+    {
+      "id": "045a69caf1f7",
+      "title": "- Vi er bekymret - kk.no",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LNnZoVHNWZ1Ytelc5dDRpUkhHckNhZmtuM3dRejh0WFEzVjg0bTdGNkZHWm5QVmUyZFJfbWxfN3g0bzBLckNRNmlVR00tbExlZU5tZ3B2T0c0RGs?oc=5",
+      "published": "2026-12-22T13:06:00+00:00",
+      "source": {
+        "name": "kk.no",
+        "url": "https://www.kk.no"
       }
     },
     {
@@ -574,6 +584,16 @@
       }
     },
     {
+      "id": "45d8ab89d3de",
+      "title": "Helse, Lege | Flere medisiner fases ut: – Haster med å kontakte lege - Halden Arbeiderblad",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNlFLdVVZTTFoOEo2Tk9QMm1DS2x0SFU0NFFqSVNDcUpVYlpnVkhqUmF4THJDUnp0N1ZiMHhDSG94UlNlbm9WSlQ1a1NJcDdOa1F5Q0RlQ041MzI2X1RzQkNjdGxpSHp6RnkyVFB5N3NZd2RBUWd1QmVZejNFaXl6TjM4MXlaNFoxVVhCT2ItdkU0V0ZZcXc?oc=5",
+      "published": "2026-05-10T07:00:00+00:00",
+      "source": {
+        "name": "Halden Arbeiderblad",
+        "url": "https://www.ha-halden.no"
+      }
+    },
+    {
       "id": "adc754afb40c",
       "title": "(+) Timer etter omtale i Dagens Medisin var autorisasjonen på plass: – Brannslukking - Dagens Medisin",
       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPeVdJbTg1S1VGdTZMTVkxNUlRcEg0OTZfOVItYzdBWUh0V1NqaE9sZmh4eF9ISEsxT1VHbjZwV2VpOUpvZGg3MzRQT0UySTd3bjJnQ1NkVVJlbW91Qm9rWXRDSHpmd2x1bUp4c2lVVWNCTlFSbnpPczU5Yzd6VU5nb25hVlZkLWR0YVBCR3VoMkd6R1VGZVhzSU1nMS00ZzJHMTlzTWh6and6eDdsOEpoOE44ZnJyVEZEZS1wMW0zRDNnekVzUmhkMng5MGY4eXBLOWR5NExMT0w3MXZJNFpNNVZCMA?oc=5",
@@ -581,6 +601,16 @@
       "source": {
         "name": "Dagens Medisin",
         "url": "https://www.dagensmedisin.no"
+      }
+    },
+    {
+      "id": "4358c045f263",
+      "title": "Helse, Medisiner | Flere medisiner fases ut: – Haster med å kontakte lege - Hamar Arbeiderblad",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSzFNMk8wd1lBVlhwUi1GSUJZcWM2M0VBNmpwSnVvYzlpdlBFTm94ZWJEUHZYeXhOaXpYdmhLSUVzbE5rZURqMW43bVMtUC1aNldERTBPdGdYVmU5cTRIeVBpbkpuaXZLb2FJUWZ1Ykw1NTlPaXh0OUJKYUcyWG9HMjM3cDlnQlREX2Z2SmRxUQ?oc=5",
+      "published": "2026-04-29T07:00:00+00:00",
+      "source": {
+        "name": "Hamar Arbeiderblad",
+        "url": "https://www.h-a.no"
       }
     },
     {
@@ -701,26 +731,6 @@
       "source": {
         "name": "Dagens Medisin",
         "url": "https://www.dagensmedisin.no"
-      }
-    },
-    {
-      "id": "63ea1a1f9a09",
-      "title": "Helse, Medisin | Mer effektivt enn tabletter og vaksinering - Oppland Arbeiderblad",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNekJtTXF6Y2VuZzQxU1FXbHNsY2JKQ05IWjdzek0wWlg2ckVxRkJMQmV3clh4UmhyeDV4bXlUUnNoVVJlX3NqMDZhMWNGUFhVVkpuMHFOVk1mRk9MYVNjN0lNNGhSS2pMM2xBRnFmcWJ2Ml8yTk5SLWZCWTJEN0RjSA?oc=5",
-      "published": "2026-04-04T07:00:00+00:00",
-      "source": {
-        "name": "Oppland Arbeiderblad",
-        "url": "https://www.oa.no"
-      }
-    },
-    {
-      "id": "6bae80839252",
-      "title": "Er alternativ medisin nøkkelen til å oppnå globale helsemål? - FN-sambandet",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTVczVVJ2WXoyZTNjaTlPUUdDMWhhOTFCVHlEVkJFTzNlYVJJV3pnR1NtSXNjX1VlVk8wRGQtbEFxWFdENHlwN1RsN0tPb0xCX0VJMnB3VUNoNEdpcUtHMDNuVVJOWW5HMzZ5WFZtdWd3OC1iTGtqZ2xhbFp1UnNSMGc1LTRxRmFyT0NUbU9R?oc=5",
-      "published": "2023-08-18T07:00:00+00:00",
-      "source": {
-        "name": "FN-sambandet",
-        "url": "https://fn.no"
       }
     },
     {
@@ -864,16 +874,6 @@
       }
     },
     {
-      "id": "41ef47911575",
-      "title": "Innfører legemiddel til Stills sykdom og sJIA | Helse Midt-Norge RHF - NTB Kommunikasjon",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcmx6MTZPbFRCMGU5c0ptUVlwdEM4UHp4Wl9EV2ppb1pQa0VPdV9RVjRWQ015dlNpVHZMblM0Wldndm9WWEFVelNSbFBUa0tDRnhES3JWbng0dXVSem1jZGsyQ0l2eGRiUkF1aTNwbW5HazI1cHZyOVZwUDhUNWc2aElyUW1VdU9RZkpJQUh1TW83YzNTRW5sQVVEaUw3RnJEcUdVOUYtVnN4Rkt5M2NDc3VrNEMtOEhsOUE?oc=5",
-      "published": "2019-02-26T08:00:00+00:00",
-      "source": {
-        "name": "NTB Kommunikasjon",
-        "url": "https://kommunikasjon.ntb.no"
-      }
-    },
-    {
       "id": "1fe86eb2830d",
       "title": "Doblet antall på seks år - Rådet for psykisk helse",
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE52SEJnVFlOdzlMRklmT1FneWJwd3BUZ2tFSGtkMFFBUG8xaGJ5RDBudVh0NFJHb1NmSkV5dzlIdWxSWWJ4ZGVaRVN6aEI1QUh0WlNqNWlzb1ZNNUQ1emU5OWtqcm1ucmVVLUhZ?oc=5",
@@ -881,6 +881,16 @@
       "source": {
         "name": "Rådet for psykisk helse",
         "url": "https://psykiskhelse.no"
+      }
+    },
+    {
+      "id": "41ef47911575",
+      "title": "Innfører legemiddel til Stills sykdom og sJIA | Helse Midt-Norge RHF - NTB Kommunikasjon",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcmx6MTZPbFRCMGU5c0ptUVlwdEM4UHp4Wl9EV2ppb1pQa0VPdV9RVjRWQ015dlNpVHZMblM0Wldndm9WWEFVelNSbFBUa0tDRnhES3JWbng0dXVSem1jZGsyQ0l2eGRiUkF1aTNwbW5HazI1cHZyOVZwUDhUNWc2aElyUW1VdU9RZkpJQUh1TW83YzNTRW5sQVVEaUw3RnJEcUdVOUYtVnN4Rkt5M2NDc3VrNEMtOEhsOUE?oc=5",
+      "published": "2019-02-26T08:00:00+00:00",
+      "source": {
+        "name": "NTB Kommunikasjon",
+        "url": "https://kommunikasjon.ntb.no"
       }
     },
     {
@@ -921,16 +931,6 @@
       "source": {
         "name": "Direktoratet for samfunnssikkerhet og beredskap",
         "url": "https://www.dsb.no"
-      }
-    },
-    {
-      "id": "6a5f46c11d9d",
-      "title": "Østfoldinger bruker mest legemidler | Apotekforeningen - NTB Kommunikasjon",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSmE3QnlCX3ZYQk9Kd3p1em0wVjFBLUptSDNKVENBM3poMXgwQ2F5dVM2ZGt2RTM3M2IyR1UzOWVwd2IySk81ZUUxRUFQSXhXZFItaWRRczZlcmJWWTAwUzZhVzBHZkNhM1hFSmRVUWhYckJaaHlVTlRpQUV3SDJtTVpwRHdxczc5Q2c0b0lObGtPT1Q2NWFHdl9ndEN3VGY2Y01aVW1Jb1NibmZnYzdTWlpYVjF3bFE?oc=5",
-      "published": "2025-02-11T08:00:00+00:00",
-      "source": {
-        "name": "NTB Kommunikasjon",
-        "url": "https://kommunikasjon.ntb.no"
       }
     },
     {

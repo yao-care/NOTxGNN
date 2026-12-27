@@ -1,66 +1,8 @@
 {
-  "last_updated": "2026-12-27T19:39:29.090036+00:00",
-  "total_count": 293,
+  "last_updated": "2026-12-27T23:44:06.521735+00:00",
+  "total_count": 283,
   "matched_count": 266,
   "news": [
-    {
-      "id": "116cbe71111c",
-      "title": "Det er verken influensa eller covid: Derfor blir mange likevel skikkelig syke nå",
-      "published": "2026-12-27T17:03:18+00:00",
-      "summary": "Det er verken influensa eller covid: Derfor blir mange likevel skikkelig syke nå&nbsp;&nbsp;Dagens.no",
-      "sources": [
-        {
-          "name": "Dagens.no",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbXpMaVViNGVnNl90blM4UUpLcGRhLTJnejFSZUpNOHVTMWVYcUdrNld4MVBtYlhSbmZQSGlSRWV0QlprRTZzNHEyVXB4ZmxUUDF3aXczQU9zckpkcnJFQ2FFZVZvMEhEbEw1eUdBeHk2a0xmcEVxVGd6ckZfRlRVZUd5dHdrZ2pSbXZ6Y29QSkFncnlFek9aUGpQOGptMlNqT21fQXhJLUtSX0lPZVNj?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "a9d82b5fbc88",
-      "title": "Teater, Mobbing | Broren fant ham etter forsøket: – Hvis du dør, så dør jeg",
-      "published": "2026-12-27T16:55:48+00:00",
-      "summary": "Teater, Mobbing | Broren fant ham etter forsøket: – Hvis du dør, så dør jeg&nbsp;&nbsp;Nidaros",
-      "sources": [
-        {
-          "name": "Nidaros",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUFQyRjdPa0RuT0xLM3ptd3ctQ25FRFBVR0RvMnBYWDRDMlpueWNGMzRoVHhZTW9hejg4VmJ4MERUdW56cjE4dW1XUW9LcklmbEJweGdRazJaXzVVTUVLV3JxMU9vVmlEdHhZWjBKbVFQS1lKM2pad2YyZVA3U3phamkzaVhia2VLaTlYR0xyV3ctdnJEZFE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "f6f403853fbd",
-      "title": "Mange tror de er i overgangsalderen eller har vitaminmangel, men nevrobiologen ser ofte en helt annen årsak",
-      "published": "2026-12-27T10:59:25+00:00",
-      "summary": "Mange tror de er i overgangsalderen eller har vitaminmangel, men nevrobiologen ser ofte en helt annen årsak&nbsp;&nbsp;kk.no",
-      "sources": [
-        {
-          "name": "kk.no",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPai12ZjAyYUFnZGxhb0ZIRHIxdmxPUlB1SXl4SDd2TDM3SU5XUWpwVmNLUkJpMUdMTGNUNlgxMWJUYXJzSHVsbFpCckpabEZXZlhaQUhYVms1V2ZqSldmSHdELWdOVEwzeDEzOHJlaWh2XzlHakhPMm40RllIZlRuZ002WnRzT0p0bDVQTFRBSDBMY0Vzb3pVdFpadXYxbTctc09GOU15UGxWcHdNMFVQTG9HMFgzencxT3p3QjlhdmMxMlByVjA1d1U5aEtmSENYNFhWenFn?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "vitamin deficiency disorder",
-          "keyword": "vitaminmangel"
-        }
-      ]
-    },
-    {
-      "id": "2812b8f74ee5",
-      "title": "Sjögrens syndrom får sin første medikamentelle behandling",
-      "published": "2026-12-27T09:25:01+00:00",
-      "summary": "Sjögrens syndrom får sin første medikamentelle behandling&nbsp;&nbsp;NHI.no",
-      "sources": [
-        {
-          "name": "NHI.no",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbDQyMzBxOGsyN2stMWp1YUhJS0pvTGFqdjF5c3hHZFlQckRhaVZGRDJJZmYzTEkwSXNjUkJmN3NreURuUEFWSFkzVWxXVEJtU3BqYlBKVl8zSUpNRFpyQUV0WWNKR01aV1J5MExfM1dWemlNRkhfQTZMRDA0OFFJUkpBTGRUajYxSy1jNFpSaUlYU3llXzBibVpITm5SbmJoZUNxMW1LeVlOcmM?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
     {
       "id": "0e39ded59b24",
       "title": "Sju råd for riktig bruk av medisiner kan redde liv",
@@ -75,40 +17,14 @@
       "matched_keywords": []
     },
     {
-      "id": "bd82a7a47345",
-      "title": "Hvilke spørsmål bør eldre stille legen sin når de tar flere medisiner?",
-      "published": "2026-12-27T01:33:44+00:00",
-      "summary": "",
+      "id": "80c533f6c279",
+      "title": "Fortsatt uten mål og meningSkolens tilbud til unge med nevrodiagnoser og ufrivillig skolefravær",
+      "published": "2026-12-26T10:25:12+00:00",
+      "summary": "Fortsatt uten mål og meningSkolens tilbud til unge med nevrodiagnoser og ufrivillig skolefravær&nbsp;&nbsp;Utdanningsnytt",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVU9rbmRVdHZ1b0ZtTUFwcnN3Q3RlUG1PVm5qZkotMDNuNU1pc0dTYmkwOWZBaVFoaWVMUG9yVnV4M2FHSEJvRExDNm9XME54bFRYRjdnbTUyTU5ZdUY4NFFwN1dHWVc4SFB5dGJaZS1VeGllaEpRWWNlRUpWbXVBQm1mQUlfSFU?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "d22bea250d1d",
-      "title": "Å våkne opp med skjev munn og øyne som ikke lukker seg helt: Vær oppmerksom på risikoen for ansiktslammelse.",
-      "published": "2026-12-27T01:08:10+00:00",
-      "summary": "Å våkne opp med skjev munn og øyne som ikke lukker seg helt: Vær oppmerksom på risikoen for ansiktslammelse.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQR0Y4SUhMZmVKN09BNDUwY01SWnBEMXRoN0JvSjB5NkhGRDU1M0JVMnlwWWdKanpRRURWSnliMy1iVDQ4VkEwY1A3YjJNbUVxdnZPUWZkVEZjTXoxR2xWa0wycFU1YmlkRjIxTEtHUTgwQ2Jnd2diZy0tREtQbFJONzQ3a1FTVGZUUmpaNS1zNXpoZ3c?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "dc77a4d1903a",
-      "title": "Proaktive tiltak for å forebygge sykdom hos barn under sesongskifter.",
-      "published": "2026-12-26T06:14:18+00:00",
-      "summary": "Proaktive tiltak for å forebygge sykdom hos barn under sesongskifter.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1GVDhlek1sRnFjcWRnUi10QjVhYlRIcEdKUk9wTk9JYVdZOWU1ZkJkajhLT0dMamRDeGRrSE94VGxnR2dsdVVuVVcyZ0JzeUVyUkJLN3JrREZZVmZ2VTk2VnZmM05RNTB1LU5UUWw5MkwyRzQz?oc=5"
+          "name": "Utdanningsnytt",
+          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQUVN2RkoyTzAwaVRGMmM0V0VPdGlMRk9iRDl4Q0pMVTFadHdSUkhHdkpxZVkxa3o3cVpRSTJVb2Vfanh6UDNEWC1MMm9mMlgwNUNwUUpSSFZsZFREUTBIN3dBSzNlaktxcEplN0txMlI5RHBhYUNVQTV0YVFtQnEtU3c3RHRMMmFPOTZLN0V3TnhQbEFrZ3hIWUROWWVuTFhjMnJFZlBYblh6aXpIdmlLMjZUam56MW4zOXhuQ2dTUnFhNDFaVDFNUXFnejNMN2NRc21PSnlhX3dRZnhyTXBlTXU2ZTBGUVRKVFBxNnpaeDQ2NDQtSlhtem92TG1HTDBQNUU4?oc=5"
         }
       ],
       "matched_keywords": []
@@ -127,25 +43,6 @@
       "matched_keywords": []
     },
     {
-      "id": "6aca7eb3ae8e",
-      "title": "Ansiktslammelse i kaldt vær: Vær forsiktig med risikoen for hjerneslag.",
-      "published": "2026-12-25T11:24:18+00:00",
-      "summary": "Ansiktslammelse i kaldt vær: Vær forsiktig med risikoen for hjerneslag.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNUltbFFGS1FUYjhFcG5iMjZPZUpHcnNhTll2WU5nRjZXZjdCWEJsdGF1RVV0akhrSU8taDVESzQ2NU1EcHhVRUFwTEYxUUkyQmxsMHVHQ3U0Qmw1RTNrMG1jMFMwX3RZaS1xbmg5djc0RmtLZmpVVjJ1aHQ0VG10UnR0Q3A?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "hjerneslag"
-        }
-      ]
-    },
-    {
       "id": "c2a0174f2b3e",
       "title": "Lege advarer mot medisin «alle» bruker: – Veldig uheldig - Sandefjords Blad",
       "published": "2026-12-25T07:20:39+00:00",
@@ -159,117 +56,14 @@
       "matched_keywords": []
     },
     {
-      "id": "07d9a32493b1",
-      "title": "Hvordan er vitamin D relatert til overlevelsesraten for kreftpasienter?",
-      "published": "2026-12-24T12:37:04+00:00",
-      "summary": "Hvordan er vitamin D relatert til overlevelsesraten for kreftpasienter?&nbsp;&nbsp;Vietnam.vn",
+      "id": "a58e0946bb66",
+      "title": "Vær oppmerksom på autoimmune sykdommer og kroniske allergier under intenst kaldt vær.",
+      "published": "2026-12-24T01:31:47+00:00",
+      "summary": "Vær oppmerksom på autoimmune sykdommer og kroniske allergier under intenst kaldt vær.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeEljRTFmMUNXY3JubnNtZzBmd0dDSDY5MDRzNnBKSkZYZlpBS1cxM2lRRy1YMmdTSFlXcEhIX3d0VGdfajRfbWJjam9ESndZR0FvRDYyZDZRYWxHRGZHalFXcG15LW5IWk5PUnRtOWZlbmtiaWpyT2x2Wk5QZWVILWpodnlrYkk4Vzd3R0VwcDJrZ2ZiWFE?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "8e93dfbce016",
-      "title": "Mannen prøvde å snyte seg på grunn av tett nese, og fikk farlige komplikasjoner.",
-      "published": "2026-12-24T11:37:00+00:00",
-      "summary": "Mannen prøvde å snyte seg på grunn av tett nese, og fikk farlige komplikasjoner.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWjBNNkc5a1BJd1lSazcwNDY0X01SQlc1cm1pWGVoNEZrUTFWV1ByS2MzUThUeFVzZDh4VTA1NENyVlljS0Q4MWFmMDBIcWZpVXdsajktSmdXZVcwNkEtUk5zQjBvRDIzZlpIZ0gyT3gwbXAyejZscWZZVHVXU0ZHWnNaTlpzbGlFMzhOMFhMWXA?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "rhinitis",
-          "keyword": "tett nese"
-        }
-      ]
-    },
-    {
-      "id": "6fc24791d0d5",
-      "title": "Sesongmessig influensautbrudd øker, risiko for spredning under Tet-ferien: Proaktiv forebygging for å unngå lungebetennelse og respirasjonssvikt.",
-      "published": "2026-12-24T10:19:01+00:00",
-      "summary": "Sesongmessig influensautbrudd øker, risiko for spredning under Tet-ferien: Proaktiv forebygging for å unngå lungebetennelse og respirasjonssvikt.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUXdLYkVPUEwzZFZ3ejRIU3lGYldtZnZxMjJEekNmdnQ2eDFiTm1JNnJLbTdnWFdibHpaamwzVE5PRU1XNEVFWE4yS2Y3LWl4eGR3c0lGU2JDdGtYSjN2bGlpMEFBR0tReVUtdVd0d1NkQVQyVlIyUjVxMDE0UWFUOWl2NEJmZWZZVkRqT3Q4V2Z6NVRWQmdtMUQ3X18tbFZJZnkwb25VUzM5cWExRFlXMmR5eXp0b00yNTBEdTN2cw?oc=5"
-        }
-      ],
-      "matched_keywords": [
-        {
-          "type": "indication",
-          "name": "metastatic neoplasm",
-          "keyword": "spredning"
-        }
-      ]
-    },
-    {
-      "id": "c60230a6f0b2",
-      "title": "Sesonginfluensa er på vei oppover; vær årvåken over risikoen for komplikasjoner og behandlingsfeil.",
-      "published": "2026-12-24T08:43:47+00:00",
-      "summary": "Sesonginfluensa er på vei oppover; vær årvåken over risikoen for komplikasjoner og behandlingsfeil.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZDdIU3VxNE40dWk3TWtDX2ZNYTFFMVJ6WGZ1WWxSekx1UU8wOVJ5YThxSXY3czJPUXowX2hQTXZhVzNrcmw3dVZzX3djR3h3TkRGdEQ5b1NwcE1zZEUzd1RLM2RKeU9MTldha3hDR183QkNXQ3N5empmU3ZBbE81djE0NmVtRGVZdk1VTjFjbE1WdmNqdEZzR19yenAwUXhYOWVkV21n?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "76c908cd8d79",
-      "title": "Helene Bøksle: – Plutselig sa pappa: «Nå må du gjøre det du frykter mest.»",
-      "published": "2026-12-24T08:00:00+00:00",
-      "summary": "Helene Bøksle: – Plutselig sa pappa: «Nå må du gjøre det du frykter mest.»&nbsp;&nbsp;kk.no",
-      "sources": [
-        {
-          "name": "kk.no",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZmlKdnRBbVE4V3RGVklobmloUG5kWXRQVUVoek1WVm5JTVhydlFqZTZHMFR3bEJXZkY5OXAzcXVtbTI0dllBbC1naFYwcndtSEhUUVo3N0xuVmRweFlSalhJVW9TTmZMZ1pldXNoTzFUdUJ0dDQ5WHNGeW5MZGVBaG1HOExPc0JFcnlQaWhmWQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "b96858d8d1fe",
-      "title": "Vær oppmerksom på risikoen for perifer ansiktsnerveparalyse (kranial nerve VII-parese) når været blir veldig kaldt.",
-      "published": "2026-12-24T08:00:00+00:00",
-      "summary": "Vær oppmerksom på risikoen for perifer ansiktsnerveparalyse (kranial nerve VII-parese) når været blir veldig kaldt.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZXlmN29RUnRuUFgxaFJNZTRwaE5UaDRyQ1NOLVhCWk9LdHdtOFJuMEI2YnJWdElMbFNaMjNnZ1hsSmt1a1VMSE1VS1Q3eGpVdXZmWXBNS3FyTER2NjlsTVphUk9wWlhjcjdWVmJwOWhLV1hvRWEwSDdTX0J4YnQ4YjlFTlBIYzROWl84aElQVVZpVjVqU2toYWRoLU9CR25WV1Jka1I4TTJOMlhiMHc?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "c312fc3a4d9c",
-      "title": "Med økningen av sesonginfluensa, hvilke symptomer berettiger et besøk på sykehuset?",
-      "published": "2026-12-24T06:41:21+00:00",
-      "summary": "Med økningen av sesonginfluensa, hvilke symptomer berettiger et besøk på sykehuset?&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA2cGlxUTRBRktjZzNzSnY4UElfTHBUNFZ0QkJHWTF5bEFfcU93aVVDQmljSGdMU1hBaVByQVBNY1VPajRZWjRQNFB4R1BrMGpENWpxY2plNHFXUGxIQTZHNlkzWldzZ0JITlEwMVF5d1JPUzJLRWo0?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "3936f724baea",
-      "title": "En 49 år gammel mann er i kritisk tilstand etter å ha snøt seg etter en motorsykkelulykke.",
-      "published": "2026-12-24T05:00:53+00:00",
-      "summary": "En 49 år gammel mann er i kritisk tilstand etter å ha snøt seg etter en motorsykkelulykke.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNlFpUjY2di1FbFdKOXpneUo4aHVnWXZTdmRmRU45T1JSQjRnLW84bGpSSXQtdjZnczdKbXFDdExlUzdsVEF6LUQ2YzZUUWVjLXRxUmNTaUNBWWEzS191alBldFlSa1RaaG9WTkY5dWFZX2F0aHNpQzh3b1lrZkdKUk5MM0k?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNbENraGVzSVVoaDhCa0ZWYUxCS0sxUHJobVhmb083blNCVmEwdUpiTFhhX3dVNDRjdE1JQ2xCTUxyU3JDVUQ0czduLUViMW41LTNTNG5pWTM3QTF3SVJyOG1oQjZneUppNlduSmJSY1RMczBieVFQLW5SU3V4SlJwM0dNTVBVaHdp?oc=5"
         }
       ],
       "matched_keywords": []
@@ -288,27 +82,53 @@
       "matched_keywords": []
     },
     {
-      "id": "c0630603bcf5",
-      "title": "Dagligvarekjedene er tatt med buksene nede. Skam dere!",
-      "published": "2026-12-23T12:53:17+00:00",
-      "summary": "Dagligvarekjedene er tatt med buksene nede. Skam dere!&nbsp;&nbsp;Finansavisen",
+      "id": "070fc6359fd0",
+      "title": "Kultur, Film | Fra feelgood til isende grøss – dette kan du kose deg med i jula",
+      "published": "2026-12-23T15:05:17+00:00",
+      "summary": "Kultur, Film | Fra feelgood til isende grøss – dette kan du kose deg med i jula&nbsp;&nbsp;Namdalsavisa",
       "sources": [
         {
-          "name": "Finansavisen",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZVJ3aXdPZU0tYVlwcXI0Ry15U3RJZC1oT3hUcWd4M182UHUzRkpBcEpvSVNqeFI4TThEWWJGQ0l5SHBRYjJnWTY5MEpnekZQTl8tbGVZSTh3MzFSMzJ6bkJmd09nNWJIaWJDY3p2SEMtd3poOFp5MkpUZFpGUDFIMWFIMm1YNmNxVWVwYnI5VnFYbVdLM20xYWhZRjdQSW5HOXM5YUN5bllZZHc?oc=5"
+          "name": "Namdalsavisa",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS2daM3BsQ0FYaWNXQW1LQ0RlZmpWVHM5cFNmQjBZZzFTRmtpX0EyVExnTHZoXzdidURkOFdQTW5qV3plblJ2VTF4czdHS2FnXzdUczBMSU9HM1lidjQwV1E5cFRvaWdqS2pQZm54ZlNjYTFxV3JFUTdlSzNQZ3RJYmoxRmM1NXhnN2g1Nm5HbkRnMm5raUtUMy04dWM3V3pJa01QaWVrRmE?oc=5"
         }
       ],
       "matched_keywords": []
     },
     {
-      "id": "e2a0f73227a4",
-      "title": "Er du «alltid» forkjølet på vinteren? - Bergens Tidende",
-      "published": "2026-12-23T08:52:33+00:00",
-      "summary": "Er du «alltid» forkjølet på vinteren?&nbsp;&nbsp;Bergens Tidende",
+      "id": "da6ec568541d",
+      "title": "Apotekene mangler et av de mest kjente legemidlene: – Kommer trolig på nyåret - KRS - Avisen Kristiansand",
+      "published": "2026-12-23T14:24:58+00:00",
+      "summary": "Apotekene mangler et av de mest kjente legemidlene: – Kommer trolig på nyåret&nbsp;&nbsp;KRS - Avisen Kristiansand",
       "sources": [
         {
-          "name": "Bergens Tidende",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPazBBVmtRbFYzNFppMGwzMXZiNmdFeVdwU3RFNTB2TTM0NlRuNzJKbUc5eGtISTNJVlpUMmw2SlBsZDN1X2NYQTBHME1sUDZPSk9VbkMyY3hkZFpwZDVLZkUxV25lOWlFSzRQOTBra3RNN2laaHVQbG1lTWo4dEgzVQ?oc=5"
+          "name": "KRS - Avisen Kristiansand",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPXzB5ajVkeWxmWGJoMzZpYjBONFBoRFlOR1J1WGtWenZPWHo5bWxTYUxHQW9lZ2V6N1NUVS1helRkSjdEMlluYWxlR1d2LU5QYmZCUjJDS29kWkxETmUwQy1NbHp2dUNIS0NldUlHX1FEVTlqTmpUX2xER2pFUFpYNDM3aVJ6Q0hRMFBlRDRteHFNYUNuRmExdXdSZWU3aE9xeDZaQjFYd0VQZWJL?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "49774a30058e",
+      "title": "Ikke lov å le på julaften: Julegudstjeneste",
+      "published": "2026-12-22T23:05:00+00:00",
+      "summary": "Ikke lov å le på julaften: Julegudstjeneste&nbsp;&nbsp;VGTV",
+      "sources": [
+        {
+          "name": "VGTV",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9nTnBsU0UxNTh2aC1IMGJ1SF8ycUdpWmdPbkN5MFJ4S05GRkhfRzJSdHkybnZub29KVVIwNGRYbVFXM3NzZ0FENEhiU0JwSnFkLXF3eDhVWEhZTlZORkVlNkRVQi1XR3g0ZFpLWWhZX2hDblh3SHd4WmJ4Q2JFQQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "1fa14ecef4c2",
+      "title": "Helse, Larvik | Helt tomme for viktig medisin: – Kritisk for den det gjelder",
+      "published": "2026-12-22T20:27:56+00:00",
+      "summary": "Helse, Larvik | Helt tomme for viktig medisin: – Kritisk for den det gjelder&nbsp;&nbsp;Østlands-Posten",
+      "sources": [
+        {
+          "name": "Østlands-Posten",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRDAzQ1Zpa2tBWk5NaGFvb19yUXV2MVoyOUNqanFhdWQ0czlXdF9DNWtvelFwYnNQYWJQTDhPN1pCSkxfeGdhMzFUYzFHM1pZelpQYjdLekswTnZ6RHhOaHd0aE1UU0NXSEtiRkdMSXR4T3BlZ2pwQVZqd2xYUjcxRExleHFUalcwcVhFdVRHRURmUQ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -329,25 +149,16 @@
     {
       "id": "74088abcff3d",
       "title": "Helt tomme for viktig medisin: – Måttet sende kunder videre - Fredriksstad Blad",
-      "published": "2026-12-22T18:37:44+00:00",
+      "published": "2026-12-22T17:03:26+00:00",
       "summary": "",
       "sources": [
         {
           "name": "Fredriksstad Blad",
           "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNV1BpZHpZZ3VfbEVkeG0zSW1NVUYwRnNTTVo4Wk03d0hfSk1iSWp5bEVaZV9kWjlRY0k3VGRpam9hRFh4Q3NVY01lNHpxdDk0UWJkLVRBRU1aOHYxTFl2bnhQeEg3ajd6NGMzOTFXWHI5bDFSb0E3amp1akdVdE5qMEljS1VhN0NYT0RiNnJxNk5jRkR0?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "b778453728c0",
-      "title": "– Det er mange luftveisinfeksjoner",
-      "published": "2026-12-22T18:00:00+00:00",
-      "summary": "– Det er mange luftveisinfeksjoner&nbsp;&nbsp;venneslatidende.no",
-      "sources": [
+        },
         {
-          "name": "venneslatidende.no",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSkc0SWhFbkJnMjFoNVRaTzBjV2pfVXU2X1lpVDhOSm1MZ21QV0stWWNibW14Y3B1OGJZUXBqVzFlZHJwMi03SVpwWnI5WVhnb20tRlE1LUFrUUw0RVhEX2tlYzFpTVBlb1RyYXI4OGpoRXdhRlgtOTBhRUxReW82Vmo3YkRhY0k?oc=5"
+          "name": "Nettavisen",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSGxDTVQ4VzE3R1lyS0RHTkQ4S0JGbkFaQnBYeTljSVl6dmtqMDBzTHBaRWJGVFdkU19RZkxuZmFWYU9qakpxVHVNa1VwQVJiRzFJa0N0ODh6UEJ5WkxPUVQ0QVhENlZHd09BMzUxeFFBRFp3TXZKQWl2YlE4aFlrQTc3cEVUQk1ONmctUTYwcWcxMFhfMVZIdm5MRTlmLVNxTjY5MmozaDA?oc=5"
         }
       ],
       "matched_keywords": []
@@ -366,27 +177,14 @@
       "matched_keywords": []
     },
     {
-      "id": "4d20f9d321fc",
-      "title": "Kjære dagbok, i dag reiser jeg fra barna mine",
-      "published": "2026-12-21T14:32:12+00:00",
-      "summary": "Kjære dagbok, i dag reiser jeg fra barna mine&nbsp;&nbsp;NRK",
+      "id": "702fea2f0b59",
+      "title": "Derfor er apotekene i Harstad tomme: – Norge er et lite marked",
+      "published": "2026-12-20T11:59:28+00:00",
+      "summary": "",
       "sources": [
         {
-          "name": "NRK",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTUpWRVI3N1ZqeGcyeG5OVEhsdEItYmtxM0wyeGpIYXB6R1NiTzd6UkdjUm1WTGtoY2hZdFRKcHVHdHhUYzFsZGF4MkF6RnJ5WFFQYVVaVGs3VmZaX3dJdWZOZllDQ3JKNVA2TVoxcFBoRzFLdmdjcEhHT3RxNWFCajFWaXI2MFk?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "90b882dd0546",
-      "title": "6 grupper mennesker som er mest sårbare for fare under ekstremt kaldt vær.",
-      "published": "2026-12-21T11:01:35+00:00",
-      "summary": "6 grupper mennesker som er mest sårbare for fare under ekstremt kaldt vær.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNa3ZHNWNJdWxrY19iQi1RbHcwYzhjNmdkUW9Sa0FEeTFMX2huQ3laa0ZQWlhLb0VOT0RpODM2Q0RaclVpTzBEeHd6S05fcEFSTFA3X25mSDRMaWNPUnpSelRWb3ZlaXNlcTF6MUdHcG5xY1d6ODc4ZkM1X3hwY05IWlVBaHRqY2s?oc=5"
+          "name": "iHarstad",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9IYzNKQ2l1Y3VtT0dScERVZTZaal9fSTRrS0NPcVJIclBxa0daYVBKTUhldGFLNktaWGpjZFFlV3VfMmlvQko1b3Q3WmlNajNiMmhUOEd1Q1VZTXR4UFU2VjI5LXgtdThSTWZlQk1yQQ?oc=5"
         }
       ],
       "matched_keywords": []
@@ -429,6 +227,82 @@
         }
       ],
       "matched_keywords": []
+    },
+    {
+      "id": "f6f403853fbd",
+      "title": "Mange tror de er i overgangsalderen eller har vitaminmangel, men nevrobiologen ser ofte en helt annen årsak",
+      "published": "2026-12-27T10:59:25+00:00",
+      "summary": "Mange tror de er i overgangsalderen eller har vitaminmangel, men nevrobiologen ser ofte en helt annen årsak&nbsp;&nbsp;kk.no",
+      "sources": [
+        {
+          "name": "kk.no",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPai12ZjAyYUFnZGxhb0ZIRHIxdmxPUlB1SXl4SDd2TDM3SU5XUWpwVmNLUkJpMUdMTGNUNlgxMWJUYXJzSHVsbFpCckpabEZXZlhaQUhYVms1V2ZqSldmSHdELWdOVEwzeDEzOHJlaWh2XzlHakhPMm40RllIZlRuZ002WnRzT0p0bDVQTFRBSDBMY0Vzb3pVdFpadXYxbTctc09GOU15UGxWcHdNMFVQTG9HMFgzencxT3p3QjlhdmMxMlByVjA1d1U5aEtmSENYNFhWenFn?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "vitamin deficiency disorder",
+          "keyword": "vitaminmangel"
+        }
+      ]
+    },
+    {
+      "id": "6aca7eb3ae8e",
+      "title": "Ansiktslammelse i kaldt vær: Vær forsiktig med risikoen for hjerneslag.",
+      "published": "2026-12-25T11:24:18+00:00",
+      "summary": "Ansiktslammelse i kaldt vær: Vær forsiktig med risikoen for hjerneslag.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNUltbFFGS1FUYjhFcG5iMjZPZUpHcnNhTll2WU5nRjZXZjdCWEJsdGF1RVV0akhrSU8taDVESzQ2NU1EcHhVRUFwTEYxUUkyQmxsMHVHQ3U0Qmw1RTNrMG1jMFMwX3RZaS1xbmg5djc0RmtLZmpVVjJ1aHQ0VG10UnR0Q3A?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "hjerneslag"
+        }
+      ]
+    },
+    {
+      "id": "8e93dfbce016",
+      "title": "Mannen prøvde å snyte seg på grunn av tett nese, og fikk farlige komplikasjoner.",
+      "published": "2026-12-24T11:37:00+00:00",
+      "summary": "Mannen prøvde å snyte seg på grunn av tett nese, og fikk farlige komplikasjoner.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWjBNNkc5a1BJd1lSazcwNDY0X01SQlc1cm1pWGVoNEZrUTFWV1ByS2MzUThUeFVzZDh4VTA1NENyVlljS0Q4MWFmMDBIcWZpVXdsajktSmdXZVcwNkEtUk5zQjBvRDIzZlpIZ0gyT3gwbXAyejZscWZZVHVXU0ZHWnNaTlpzbGlFMzhOMFhMWXA?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "rhinitis",
+          "keyword": "tett nese"
+        }
+      ]
+    },
+    {
+      "id": "6fc24791d0d5",
+      "title": "Sesongmessig influensautbrudd øker, risiko for spredning under Tet-ferien: Proaktiv forebygging for å unngå lungebetennelse og respirasjonssvikt.",
+      "published": "2026-12-24T10:19:01+00:00",
+      "summary": "Sesongmessig influensautbrudd øker, risiko for spredning under Tet-ferien: Proaktiv forebygging for å unngå lungebetennelse og respirasjonssvikt.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUXdLYkVPUEwzZFZ3ejRIU3lGYldtZnZxMjJEekNmdnQ2eDFiTm1JNnJLbTdnWFdibHpaamwzVE5PRU1XNEVFWE4yS2Y3LWl4eGR3c0lGU2JDdGtYSjN2bGlpMEFBR0tReVUtdVd0d1NkQVQyVlIyUjVxMDE0UWFUOWl2NEJmZWZZVkRqT3Q4V2Z6NVRWQmdtMUQ3X18tbFZJZnkwb25VUzM5cWExRFlXMmR5eXp0b00yNTBEdTN2cw?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "metastatic neoplasm",
+          "keyword": "spredning"
+        }
+      ]
     },
     {
       "id": "28661202cca6",
