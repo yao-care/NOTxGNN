@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om vitaminmangel (vitamin deficiency disorder). 1 saker, 2 relaterte legemidler."
 permalink: /news/vitamin-deficiency-disorder/
-last_modified_at: 2026-12-03
+last_modified_at: 2026-12-27
 ---
 
 # Nyheter om vitaminmangel (vitamin deficiency disorder)
@@ -34,7 +34,7 @@ Denne siden samler de siste helsenyhetene om «vitaminmangel» og viser separat 
 
 ### [Mange tror de er i overgangsalderen eller har vitaminmangel, men nevrobiologen ser ofte en helt annen årsak](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPai12ZjAyYUFnZGxhb0ZIRHIxdmxPUlB1SXl4SDd2TDM3SU5XUWpwVmNLUkJpMUdMTGNUNlgxMWJUYXJzSHVsbFpCckpabEZXZlhaQUhYVms1V2ZqSldmSHdELWdOVEwzeDEzOHJlaWh2XzlHakhPMm40RllIZlRuZ002WnRzT0p0bDVQTFRBSDBMY0Vzb3pVdFpadXYxbTctc09GOU15UGxWcHdNMFVQTG9HMFgzencxT3p3QjlhdmMxMlByVjA1d1U5aEtmSENYNFhWenFn?oc=5)
 
-2026-12-02
+2026-12-27
 
 Kilde: [kk.no](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPai12ZjAyYUFnZGxhb0ZIRHIxdmxPUlB1SXl4SDd2TDM3SU5XUWpwVmNLUkJpMUdMTGNUNlgxMWJUYXJzSHVsbFpCckpabEZXZlhaQUhYVms1V2ZqSldmSHdELWdOVEwzeDEzOHJlaWh2XzlHakhPMm40RllIZlRuZ002WnRzT0p0bDVQTFRBSDBMY0Vzb3pVdFpadXYxbTctc09GOU15UGxWcHdNMFVQTG9HMFgzencxT3p3QjlhdmMxMlByVjA1d1U5aEtmSENYNFhWenFn?oc=5)
 

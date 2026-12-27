@@ -1,7 +1,112 @@
 {
-  "generated": "2026-12-27T14:28:03.881324+00:00",
+  "generated": "2026-12-27T19:39:29.242320+00:00",
   "count": 266,
   "news": [
+    {
+      "id": "f6f403853fbd",
+      "title": "Mange tror de er i overgangsalderen eller har vitaminmangel, men nevrobiologen ser ofte en helt annen årsak",
+      "published": "2026-12-27T10:59:25+00:00",
+      "sources": [
+        {
+          "name": "kk.no",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPai12ZjAyYUFnZGxhb0ZIRHIxdmxPUlB1SXl4SDd2TDM3SU5XUWpwVmNLUkJpMUdMTGNUNlgxMWJUYXJzSHVsbFpCckpabEZXZlhaQUhYVms1V2ZqSldmSHdELWdOVEwzeDEzOHJlaWh2XzlHakhPMm40RllIZlRuZ002WnRzT0p0bDVQTFRBSDBMY0Vzb3pVdFpadXYxbTctc09GOU15UGxWcHdNMFVQTG9HMFgzencxT3p3QjlhdmMxMlByVjA1d1U5aEtmSENYNFhWenFn?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "vitamin deficiency disorder",
+          "keyword": "vitaminmangel",
+          "related_drugs": [
+            {
+              "slug": "brodalumab",
+              "name": "Brodalumab",
+              "url": "/drugs/brodalumab/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6aca7eb3ae8e",
+      "title": "Ansiktslammelse i kaldt vær: Vær forsiktig med risikoen for hjerneslag.",
+      "published": "2026-12-25T11:24:18+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNUltbFFGS1FUYjhFcG5iMjZPZUpHcnNhTll2WU5nRjZXZjdCWEJsdGF1RVV0akhrSU8taDVESzQ2NU1EcHhVRUFwTEYxUUkyQmxsMHVHQ3U0Qmw1RTNrMG1jMFMwX3RZaS1xbmg5djc0RmtLZmpVVjJ1aHQ0VG10UnR0Q3A?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "hjerneslag",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8e93dfbce016",
+      "title": "Mannen prøvde å snyte seg på grunn av tett nese, og fikk farlige komplikasjoner.",
+      "published": "2026-12-24T11:37:00+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWjBNNkc5a1BJd1lSazcwNDY0X01SQlc1cm1pWGVoNEZrUTFWV1ByS2MzUThUeFVzZDh4VTA1NENyVlljS0Q4MWFmMDBIcWZpVXdsajktSmdXZVcwNkEtUk5zQjBvRDIzZlpIZ0gyT3gwbXAyejZscWZZVHVXU0ZHWnNaTlpzbGlFMzhOMFhMWXA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "rhinitis",
+          "keyword": "tett nese",
+          "related_drugs": [
+            {
+              "slug": "prilocaine",
+              "name": "Prilocaine",
+              "url": "/drugs/prilocaine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "6fc24791d0d5",
+      "title": "Sesongmessig influensautbrudd øker, risiko for spredning under Tet-ferien: Proaktiv forebygging for å unngå lungebetennelse og respirasjonssvikt.",
+      "published": "2026-12-24T10:19:01+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUXdLYkVPUEwzZFZ3ejRIU3lGYldtZnZxMjJEekNmdnQ2eDFiTm1JNnJLbTdnWFdibHpaamwzVE5PRU1XNEVFWE4yS2Y3LWl4eGR3c0lGU2JDdGtYSjN2bGlpMEFBR0tReVUtdVd0d1NkQVQyVlIyUjVxMDE0UWFUOWl2NEJmZWZZVkRqT3Q4V2Z6NVRWQmdtMUQ3X18tbFZJZnkwb25VUzM5cWExRFlXMmR5eXp0b00yNTBEdTN2cw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "metastatic neoplasm",
+          "keyword": "spredning",
+          "related_drugs": [
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "venetoclax",
+              "name": "Venetoclax",
+              "url": "/drugs/venetoclax/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "28661202cca6",
       "title": "Lam Dong-provinsen tilbyr gratis screening for hjerte- og karsykdommer for innbyggere.",
@@ -641,86 +746,6 @@
               "slug": "vandetanib",
               "name": "Vandetanib",
               "url": "/drugs/vandetanib/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "6aca7eb3ae8e",
-      "title": "Ansiktslammelse i kaldt vær: Vær forsiktig med risikoen for hjerneslag.",
-      "published": "2026-12-25T11:24:18+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNUltbFFGS1FUYjhFcG5iMjZPZUpHcnNhTll2WU5nRjZXZjdCWEJsdGF1RVV0akhrSU8taDVESzQ2NU1EcHhVRUFwTEYxUUkyQmxsMHVHQ3U0Qmw1RTNrMG1jMFMwX3RZaS1xbmg5djc0RmtLZmpVVjJ1aHQ0VG10UnR0Q3A?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "hjerneslag",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "8e93dfbce016",
-      "title": "Mannen prøvde å snyte seg på grunn av tett nese, og fikk farlige komplikasjoner.",
-      "published": "2026-12-24T11:37:00+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWjBNNkc5a1BJd1lSazcwNDY0X01SQlc1cm1pWGVoNEZrUTFWV1ByS2MzUThUeFVzZDh4VTA1NENyVlljS0Q4MWFmMDBIcWZpVXdsajktSmdXZVcwNkEtUk5zQjBvRDIzZlpIZ0gyT3gwbXAyejZscWZZVHVXU0ZHWnNaTlpzbGlFMzhOMFhMWXA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "rhinitis",
-          "keyword": "tett nese",
-          "related_drugs": [
-            {
-              "slug": "prilocaine",
-              "name": "Prilocaine",
-              "url": "/drugs/prilocaine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "6fc24791d0d5",
-      "title": "Sesongmessig influensautbrudd øker, risiko for spredning under Tet-ferien: Proaktiv forebygging for å unngå lungebetennelse og respirasjonssvikt.",
-      "published": "2026-12-24T10:19:01+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUXdLYkVPUEwzZFZ3ejRIU3lGYldtZnZxMjJEekNmdnQ2eDFiTm1JNnJLbTdnWFdibHpaamwzVE5PRU1XNEVFWE4yS2Y3LWl4eGR3c0lGU2JDdGtYSjN2bGlpMEFBR0tReVUtdVd0d1NkQVQyVlIyUjVxMDE0UWFUOWl2NEJmZWZZVkRqT3Q4V2Z6NVRWQmdtMUQ3X18tbFZJZnkwb25VUzM5cWExRFlXMmR5eXp0b00yNTBEdTN2cw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "metastatic neoplasm",
-          "keyword": "spredning",
-          "related_drugs": [
-            {
-              "slug": "ofatumumab",
-              "name": "Ofatumumab",
-              "url": "/drugs/ofatumumab/"
-            },
-            {
-              "slug": "venetoclax",
-              "name": "Venetoclax",
-              "url": "/drugs/venetoclax/"
             }
           ]
         }
@@ -9724,31 +9749,6 @@
               "slug": "venetoclax",
               "name": "Venetoclax",
               "url": "/drugs/venetoclax/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "f6f403853fbd",
-      "title": "Mange tror de er i overgangsalderen eller har vitaminmangel, men nevrobiologen ser ofte en helt annen årsak",
-      "published": "2026-12-02T21:30:00+00:00",
-      "sources": [
-        {
-          "name": "kk.no",
-          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPai12ZjAyYUFnZGxhb0ZIRHIxdmxPUlB1SXl4SDd2TDM3SU5XUWpwVmNLUkJpMUdMTGNUNlgxMWJUYXJzSHVsbFpCckpabEZXZlhaQUhYVms1V2ZqSldmSHdELWdOVEwzeDEzOHJlaWh2XzlHakhPMm40RllIZlRuZ002WnRzT0p0bDVQTFRBSDBMY0Vzb3pVdFpadXYxbTctc09GOU15UGxWcHdNMFVQTG9HMFgzencxT3p3QjlhdmMxMlByVjA1d1U5aEtmSENYNFhWenFn?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "vitamin deficiency disorder",
-          "keyword": "vitaminmangel",
-          "related_drugs": [
-            {
-              "slug": "brodalumab",
-              "name": "Brodalumab",
-              "url": "/drugs/brodalumab/"
             }
           ]
         }
