@@ -1,8 +1,18 @@
 {
-  "fetched_at": "2026-12-27T23:42:58.268625+00:00",
+  "fetched_at": "2026-12-28T06:02:06.981570+00:00",
   "source": "Google News Health RSS",
   "count": 100,
   "articles": [
+    {
+      "id": "d98f74066350",
+      "title": "Nettavisen, Helse | Lege advarer mot medisin «alle» bruker: – Veldig uheldig - Rana No",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSExuWXJXaVVuS01YNGpQa3F3UnUxeFF5dHkza1dTZ0NrZ1p6eHRQZWlXcGZIelJhRm9RXzg3b0hKSkswbE9tallfTmRRUnhGNEI1SUNwejFaYjVoQUpXNjhPdHM0VmF3dzVUS2RuYUM2ZGJhVjBSMENsQTlOWDZfNG5UMFRlRmZlT0w4YlhDQk8zZw?oc=5",
+      "published": "2026-12-27T08:33:31+00:00",
+      "source": {
+        "name": "Rana No",
+        "url": "https://www.ranano.no"
+      }
+    },
     {
       "id": "0e39ded59b24",
       "title": "Sju råd for riktig bruk av medisiner kan redde liv - Sol",
@@ -54,13 +64,13 @@
       }
     },
     {
-      "id": "c2a0174f2b3e",
-      "title": "Lege advarer mot medisin «alle» bruker: – Veldig uheldig - Sandefjords Blad",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaFJqdjlGaU1scTZDWFhZQy1YTG5OY1dXS3JvX3lBMzRjd0FUcFNaTC0ybDNtclhyS01PTFNqbE1PdHNjUXY1S05peGQ3NzRkZGdZbG1YVFhaUVl2ck5QWHVmS2gwMnpkd2xVaE1RU3hTMnBsZUpSNVdFMEthVEotWHhBRERYeDhYUHRV?oc=5",
-      "published": "2026-12-25T07:20:39+00:00",
+      "id": "0b91ef16a6a6",
+      "title": "Jeg har et etisk ansvar, men liten innflytelse over hvilke legemidler jeg gir - Sykepleien",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbTNsMFpKekhLWlpIdzFMNWs1ZXhBRW9CWDBXcExZQll3akl0SzlYSjdRdTZqSTJyX0R4NllfVnczMVQ0R1VlSU54Zm9DQUZlWlhQZ240amtRUDFpek1VdzlZbHFKOGYwVkxYZDc3TzlVbmFaWmctQ2VORmFpS1VySHBJLWxCeEdWWktmZWpsUTlWVG9HMWNrbmVSWDJFdXN5NFNmblZnbWN5bXVOVmhzLThmRjdUUQ?oc=5",
+      "published": "2026-12-22T02:04:00+00:00",
       "source": {
-        "name": "Sandefjords Blad",
-        "url": "https://www.sb.no"
+        "name": "Sykepleien",
+        "url": "https://sykepleien.no"
       }
     },
     {
@@ -74,16 +84,6 @@
       }
     },
     {
-      "id": "e0397e298de4",
-      "title": "Så mye bedre gikk det med menn som fikk statiner - Forskning.no",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNDFqaUZlSVVTUTRhX1loLWhoZXRmTUpkVHl3cEZJU1hDLUJaYXZ1em5kMk9laWNfM2w1eW1WSmZBUXhrQ0tMMlNGdHRDLVRfWVItb1NCZnlkbW5fdDNXY0xTZ010OWRYUmN2RElicXNJVEFoanN2WWNXdU9hR3p5V19vcHBZRnFvRm9JekozNjhRQ3h2MWFHZHdESk5RN2xYYm8yYk92QUktTlBoN1p5eVlYSk1CYmR0QnlwYQ?oc=5",
-      "published": "2026-12-23T23:06:47+00:00",
-      "source": {
-        "name": "Forskning.no",
-        "url": "https://www.forskning.no"
-      }
-    },
-    {
       "id": "3fb851cccd40",
       "title": "Legemiddelbruk i Norge - Folkehelseinstituttet - FHI",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5qQ3duRnFiNmRhOU1xcG1Vcm81QXctQzg5cV9fSlNjdjdINl9ZZDVXSlhTQ01uSHI4Q1FUQXp6LV9aNHpvLTlrSFh6UmRqSHU2elNhcm13RW9WTU8wMnNyZVZTRU5oS3Z1R29xNDdaTzZUbVJjd2FN?oc=5",
@@ -91,6 +91,16 @@
       "source": {
         "name": "Folkehelseinstituttet - FHI",
         "url": "https://www.fhi.no"
+      }
+    },
+    {
+      "id": "e0397e298de4",
+      "title": "Så mye bedre gikk det med menn som fikk statiner - Forskning.no",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNDFqaUZlSVVTUTRhX1loLWhoZXRmTUpkVHl3cEZJU1hDLUJaYXZ1em5kMk9laWNfM2w1eW1WSmZBUXhrQ0tMMlNGdHRDLVRfWVItb1NCZnlkbW5fdDNXY0xTZ010OWRYUmN2RElicXNJVEFoanN2WWNXdU9hR3p5V19vcHBZRnFvRm9JekozNjhRQ3h2MWFHZHdESk5RN2xYYm8yYk92QUktTlBoN1p5eVlYSk1CYmR0QnlwYQ?oc=5",
+      "published": "2026-12-23T23:06:47+00:00",
+      "source": {
+        "name": "Forskning.no",
+        "url": "https://www.forskning.no"
       }
     },
     {
@@ -164,16 +174,6 @@
       }
     },
     {
-      "id": "4cb59c666e4f",
-      "title": "Norge i Europatoppen med å innføre viktige, nye legemidler - NTB Kommunikasjon",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWGdUS0xWenVsYmh5eG00LWtFX1NIcVYzNy11U0VEdGNidU8ya0lTSDl3amN6eUljeDlXM2xHZkdPTGNnX2Q4cHliS2xpWjdsLTFabXlVc1ZPMmszNDlxa2RjVVpEOEdkak55NmtRbnplbDlNN1RzRUtxLUxSVnRDTE0tSEFJZnJRT0FMcHlCTUNpY3JrZy1oam4yNFRBUkg1ZUstdUVSOTRUc3NVaTBMeDQyMHhSYm0wdmVtTndRRzg0YUprbHBaaFJFT1h6T3ItVm9VdA?oc=5",
-      "published": "2026-05-19T07:00:00+00:00",
-      "source": {
-        "name": "NTB Kommunikasjon",
-        "url": "https://kommunikasjon.ntb.no"
-      }
-    },
-    {
       "id": "1775cd443365",
       "title": "Ny forskning: Eldre kan trenge lavere doser av antipsykotiske legemidler - Rådet for psykisk helse",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZkhzSjlZdzVkakVoTUgtNWt6cWJPQ1l0ZnMzSW5zbEZKUGdCUS1HX1JZa1NhMVdialkxQmJhajJJYXJ6bWRsa191dk9tRGFsM3FVTXlrVVVZQmJlQy13RlpGbE5KSkdMUmRyN2xGQmpHcDhkbXVnLU9EU2FpUHN1R0JXYzJzOFNPYXJtUHduS2d2Ymo5WFp2WTdZTW4?oc=5",
@@ -181,6 +181,16 @@
       "source": {
         "name": "Rådet for psykisk helse",
         "url": "https://psykiskhelse.no"
+      }
+    },
+    {
+      "id": "4cb59c666e4f",
+      "title": "Norge i Europatoppen med å innføre viktige, nye legemidler - NTB Kommunikasjon",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQWGdUS0xWenVsYmh5eG00LWtFX1NIcVYzNy11U0VEdGNidU8ya0lTSDl3amN6eUljeDlXM2xHZkdPTGNnX2Q4cHliS2xpWjdsLTFabXlVc1ZPMmszNDlxa2RjVVpEOEdkak55NmtRbnplbDlNN1RzRUtxLUxSVnRDTE0tSEFJZnJRT0FMcHlCTUNpY3JrZy1oam4yNFRBUkg1ZUstdUVSOTRUc3NVaTBMeDQyMHhSYm0wdmVtTndRRzg0YUprbHBaaFJFT1h6T3ItVm9VdA?oc=5",
+      "published": "2026-05-19T07:00:00+00:00",
+      "source": {
+        "name": "NTB Kommunikasjon",
+        "url": "https://kommunikasjon.ntb.no"
       }
     },
     {
@@ -344,16 +354,6 @@
       }
     },
     {
-      "id": "d8edf8d21b09",
-      "title": "Ny rapport gjør forskere bekymret for medisinering av eldre med demens - Forskning.no",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxONEhlYkdnblA4R3lmSDNESmh5TDJVZTFzVjdOU1p3WnFDdTNBVkdhMWFhNDJCUGtzb3FtYWlMSE0zYjFIVkdwdjBaWVVVUWV4NmhnRlZsYl82VkhyVDJ2czV5OXBRUDlmWmtjSVlWeGljQmVDLXFZbHl2and1ZHJkbHlSZ3NITUtZbGltTTQyZzZmVTdYYk9tMkxzUVlxRVFqZC1yRm1PQmVhUUMzdG9PV1dMbm80N1pFUERwTmZOaUpjSHVhVHdwNUpMTU9IQUJ3dWRBNGl3TQ?oc=5",
-      "published": "2026-05-29T07:00:00+00:00",
-      "source": {
-        "name": "Forskning.no",
-        "url": "https://www.forskning.no"
-      }
-    },
-    {
       "id": "03bb3e8c2f9d",
       "title": "Splittet ekspertgruppe: – Jeg føler meg brukt - HealthTalk",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcHctSEE0TWhyVl9MLTJLekl2S0lwdXJjT1ZWV1pRanRhT0dCSzhxZWE4cG9EV0F2N2Mtd3FHdW1LYjB4NDRrOWU3VDRSMU4wTHpwNlFJSUE3ZU5OMkxpQ3oydUpRTEpjSGVXa3NzcTl6ekNJS21BM3g4WllHaUMxcTFvb0VzVS0tN01YM0RRYjBBaVh3YXlmdWtyZWgySWNXbTFNbWJaSVBvaEQz?oc=5",
@@ -424,6 +424,16 @@
       }
     },
     {
+      "id": "9b068a8f5bb9",
+      "title": "Genterapi mot epilepsi - NHI.no",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1IQXV3b0dJOE9NT2hISzlBV2xoNGV1WURkVm53RTUwVVEzdF91bGRta2FVSjl4dkxGdmttSW9rbW1FRWExSWlVZkc2R0V5TUxnZ25GQjExVU5uVDgyWWJocmZRa0Fuc3ZMU09CV19IdkNTbHR1NGJocG5zcDI?oc=5",
+      "published": "2026-11-16T08:00:00+00:00",
+      "source": {
+        "name": "NHI.no",
+        "url": "https://nhi.no"
+      }
+    },
+    {
       "id": "e247abf555d8",
       "title": "Professor om nye medisiner: –⁠ Dårligst i Europa - VG",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYzNkUlBnNFRSZ1hicnZ3UjNjMUFncDk4NXdTdDVwTlRSUjRzdWYyVlJnODdYOF9mYmdUTVlRcC1kSFFVNHotaDNDa3B6SmZqSHNsN2lKV3Zkc0w3a0p6SE1kUW1Oc1BXLTRoRjNHeXZLU0RZWDlCQXhtOEdFMnY5NXVFQzQ?oc=5",
@@ -474,16 +484,6 @@
       }
     },
     {
-      "id": "045a69caf1f7",
-      "title": "- Vi er bekymret - kk.no",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LNnZoVHNWZ1Ytelc5dDRpUkhHckNhZmtuM3dRejh0WFEzVjg0bTdGNkZHWm5QVmUyZFJfbWxfN3g0bzBLckNRNmlVR00tbExlZU5tZ3B2T0c0RGs?oc=5",
-      "published": "2026-12-22T13:06:00+00:00",
-      "source": {
-        "name": "kk.no",
-        "url": "https://www.kk.no"
-      }
-    },
-    {
       "id": "89f8d70e06e5",
       "title": "Apotekene er en del av ferieberedskapen - NTB Kommunikasjon",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZHI5MFA1WVQyODBwWnFsT1RGN2Jwb21fZmhUUUpvbVBVS3RRMHBFY2UtbHFReUl4c3p0TDBxcDh0Sm9GTDdkQWtidDI3VlpXcmw0MndiRDREZThmSloyeDRvaE5YUUlnZmNiV2FlYkVkeG9VVUthTmFCdHgtaGkzRGFmZTdUZkM1MHh5VkItRWNPb0E1d0s4WXJ6dy1nUHlwSHlUaGR6M0M4TkNKV2tKN01TVmh0anUyRE4waQ?oc=5",
@@ -501,6 +501,16 @@
       "source": {
         "name": "Aftenposten",
         "url": "https://www.aftenposten.no"
+      }
+    },
+    {
+      "id": "045a69caf1f7",
+      "title": "- Vi er bekymret - kk.no",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LNnZoVHNWZ1Ytelc5dDRpUkhHckNhZmtuM3dRejh0WFEzVjg0bTdGNkZHWm5QVmUyZFJfbWxfN3g0bzBLckNRNmlVR00tbExlZU5tZ3B2T0c0RGs?oc=5",
+      "published": "2026-12-22T13:06:00+00:00",
+      "source": {
+        "name": "kk.no",
+        "url": "https://www.kk.no"
       }
     },
     {
@@ -581,16 +591,6 @@
       "source": {
         "name": "HealthTalk",
         "url": "https://www.healthtalk.no"
-      }
-    },
-    {
-      "id": "45d8ab89d3de",
-      "title": "Helse, Lege | Flere medisiner fases ut: – Haster med å kontakte lege - Halden Arbeiderblad",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNlFLdVVZTTFoOEo2Tk9QMm1DS2x0SFU0NFFqSVNDcUpVYlpnVkhqUmF4THJDUnp0N1ZiMHhDSG94UlNlbm9WSlQ1a1NJcDdOa1F5Q0RlQ041MzI2X1RzQkNjdGxpSHp6RnkyVFB5N3NZd2RBUWd1QmVZejNFaXl6TjM4MXlaNFoxVVhCT2ItdkU0V0ZZcXc?oc=5",
-      "published": "2026-05-10T07:00:00+00:00",
-      "source": {
-        "name": "Halden Arbeiderblad",
-        "url": "https://www.ha-halden.no"
       }
     },
     {
@@ -754,16 +754,6 @@
       }
     },
     {
-      "id": "79c49dcbf98a",
-      "title": "Norge venter mens helse blir sikkerhetspolitikk - Dagens Medisin",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbnBkZVpYX3BvV2xTai0tRWg3cF9XaEpzcS1PTmdjTU5rRkE2Qkh1OHkybFdIQlpCVjZGTUlkbFkyaW1hanZBUERST2U2N1lZMXlpUVBSU003ekNtN2lWYTZ3Sm9WZExzTU5zZU1QRFpHY3BQNjM3Uy1OYmdnMXc0WURsc0tuMDRHU0ZtbU1OYzlacmdFVFRyaWJ4VEd6d2FaV19mZ1RR?oc=5",
-      "published": "2026-01-09T08:00:00+00:00",
-      "source": {
-        "name": "Dagens Medisin",
-        "url": "https://www.dagensmedisin.no"
-      }
-    },
-    {
       "id": "9a816f56a278",
       "title": "– En pille med samme helsegevinst som trening, ville vært verdens mest solgte legemiddel - Rådet for psykisk helse",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZjkwcGZUTVRwWk15Yms3VHNEOWNjaHAzank5d0xhc3VSSkViN2RBNDZGZDBXMTdIQ1ZIWGE1WC0ycjgwREpnNHFVNlRyRV9ia2VPX0lFdGhkaFQ1RDZqY2V5TzlQMXNxbXRpZGdKUGRneXFCQUVyaXRpNkFKaFFrWTJ5ZDBjeU9JSzJ0aXBQVGZyY3BxNFRONmtCdS1PVnZtRlFv?oc=5",
@@ -771,6 +761,16 @@
       "source": {
         "name": "Rådet for psykisk helse",
         "url": "https://psykiskhelse.no"
+      }
+    },
+    {
+      "id": "79c49dcbf98a",
+      "title": "Norge venter mens helse blir sikkerhetspolitikk - Dagens Medisin",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbnBkZVpYX3BvV2xTai0tRWg3cF9XaEpzcS1PTmdjTU5rRkE2Qkh1OHkybFdIQlpCVjZGTUlkbFkyaW1hanZBUERST2U2N1lZMXlpUVBSU003ekNtN2lWYTZ3Sm9WZExzTU5zZU1QRFpHY3BQNjM3Uy1OYmdnMXc0WURsc0tuMDRHU0ZtbU1OYzlacmdFVFRyaWJ4VEd6d2FaV19mZ1RR?oc=5",
+      "published": "2026-01-09T08:00:00+00:00",
+      "source": {
+        "name": "Dagens Medisin",
+        "url": "https://www.dagensmedisin.no"
       }
     },
     {
@@ -874,16 +874,6 @@
       }
     },
     {
-      "id": "1fe86eb2830d",
-      "title": "Doblet antall på seks år - Rådet for psykisk helse",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE52SEJnVFlOdzlMRklmT1FneWJwd3BUZ2tFSGtkMFFBUG8xaGJ5RDBudVh0NFJHb1NmSkV5dzlIdWxSWWJ4ZGVaRVN6aEI1QUh0WlNqNWlzb1ZNNUQ1emU5OWtqcm1ucmVVLUhZ?oc=5",
-      "published": "2023-11-27T08:00:00+00:00",
-      "source": {
-        "name": "Rådet for psykisk helse",
-        "url": "https://psykiskhelse.no"
-      }
-    },
-    {
       "id": "41ef47911575",
       "title": "Innfører legemiddel til Stills sykdom og sJIA | Helse Midt-Norge RHF - NTB Kommunikasjon",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcmx6MTZPbFRCMGU5c0ptUVlwdEM4UHp4Wl9EV2ppb1pQa0VPdV9RVjRWQ015dlNpVHZMblM0Wldndm9WWEFVelNSbFBUa0tDRnhES3JWbng0dXVSem1jZGsyQ0l2eGRiUkF1aTNwbW5HazI1cHZyOVZwUDhUNWc2aElyUW1VdU9RZkpJQUh1TW83YzNTRW5sQVVEaUw3RnJEcUdVOUYtVnN4Rkt5M2NDc3VrNEMtOEhsOUE?oc=5",
@@ -891,6 +881,16 @@
       "source": {
         "name": "NTB Kommunikasjon",
         "url": "https://kommunikasjon.ntb.no"
+      }
+    },
+    {
+      "id": "1fe86eb2830d",
+      "title": "Doblet antall på seks år - Rådet for psykisk helse",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE52SEJnVFlOdzlMRklmT1FneWJwd3BUZ2tFSGtkMFFBUG8xaGJ5RDBudVh0NFJHb1NmSkV5dzlIdWxSWWJ4ZGVaRVN6aEI1QUh0WlNqNWlzb1ZNNUQ1emU5OWtqcm1ucmVVLUhZ?oc=5",
+      "published": "2023-11-27T08:00:00+00:00",
+      "source": {
+        "name": "Rådet for psykisk helse",
+        "url": "https://psykiskhelse.no"
       }
     },
     {
@@ -924,6 +924,16 @@
       }
     },
     {
+      "id": "6a5f46c11d9d",
+      "title": "Østfoldinger bruker mest legemidler | Apotekforeningen - NTB Kommunikasjon",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSmE3QnlCX3ZYQk9Kd3p1em0wVjFBLUptSDNKVENBM3poMXgwQ2F5dVM2ZGt2RTM3M2IyR1UzOWVwd2IySk81ZUUxRUFQSXhXZFItaWRRczZlcmJWWTAwUzZhVzBHZkNhM1hFSmRVUWhYckJaaHlVTlRpQUV3SDJtTVpwRHdxczc5Q2c0b0lObGtPT1Q2NWFHdl9ndEN3VGY2Y01aVW1Jb1NibmZnYzdTWlpYVjF3bFE?oc=5",
+      "published": "2025-02-11T08:00:00+00:00",
+      "source": {
+        "name": "NTB Kommunikasjon",
+        "url": "https://kommunikasjon.ntb.no"
+      }
+    },
+    {
       "id": "ece65b820d75",
       "title": "Legemiddelmangel - Direktoratet for samfunnssikkerhet og beredskap",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNekM1RWozbUNwak85M1QzcjlqQmZySkJMZVNnM3YwbzVqVWRDMVZNRlJVNF9NM3RPLThfNDdnQUJ2d2hLVFJZNHlsUTc2ZzZuVHdYWmdHamJEVFgxUHQzMlB0SlRfWTR0eWNaTmpSUXJlY2tJVmNOUHlpbGhwcjI1d0NSVDJMdnlLWVQ5Zkx4MWtrTGlNNWZqaUhMMDRVSkxXTVFOTTdFUEF1NjFHaG80OXNTZw?oc=5",
@@ -931,16 +941,6 @@
       "source": {
         "name": "Direktoratet for samfunnssikkerhet og beredskap",
         "url": "https://www.dsb.no"
-      }
-    },
-    {
-      "id": "1ba6be71f1f3",
-      "title": "Folk i Innlandet bruker nest mest legemidler - NTB Kommunikasjon",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSFVTN0RkWHljZV9FVVdWcTFiblRlWFFTNVRyOVF5Y29GM3ZjR3BNVG9IT0MzejVJYUpDVXpuTkFfMEREV3ZhVUVtWEo2OFRfX05CamltdnFzYzFYYlE1bzRJYU90Mm5pMnl4UFJvaVBzcE15RlQzVkJfek9OWWIydEtKY0FtajlKcXYtd1JxbUgyS1d4aHZrR2dzQjRJUnktdGFKNURIUVdnQXAyVjJleDNnbzVQcVNSQnpZN3dNdjdiY0U?oc=5",
-      "published": "2025-02-11T08:00:00+00:00",
-      "source": {
-        "name": "NTB Kommunikasjon",
-        "url": "https://kommunikasjon.ntb.no"
       }
     },
     {
@@ -994,13 +994,13 @@
       }
     },
     {
-      "id": "b1dbae72f776",
-      "title": "(+) Så mye bruker Sykehus-Norge på legemidler - Dagens Medisin",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNGxvVFF5bTZIazJVazV0anhYcUppN1Noai0zTGk1OS05aGFDZXRWamtWQnp4YXp6dEdaRDRGWkxqbXNVZU45SHZhYnRYNldzTkZTNkkwaHZVdjRGbUp4bFExd1hObzBza0VpSWFodkRWUzlHNEhxM3JHOUNsaVg3bWd4TlN5TTBHLVpDVFRJYldUNUVjUmxBSlhzT1Bwck9wSU1fMlJYaDlNQVF2SElLSjJjZDJnRE1XdGlvYmF3Vl9jRVNrT2VHS015Yw?oc=5",
-      "published": "2025-03-20T07:00:00+00:00",
+      "id": "f3356486e70f",
+      "title": "Tiltak på regionalt/lokalt nivå - Helsedirektoratet",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZDRkWkpYbWFlMWJBQ2dPODhJQ2VUeHgyazJleGdMd2d5ZFR5aUFTNjBSZXlqM0hwMDZYVlZRR3YwS2ZEX1BJNkFfUkRZYTBxeHBsODM2U3hzTDRxRDRpOFhZWVlUeEhGN1FsbU1RR24yMENfQjNZRnVQVGdPWlg1dW1pa0NPVGhaRWZORW45U1FfMkQ1MklPd1NEbXFjRXFCQkJzdUViTXpWMjdVRXhTanFZQXh3TkV1OU1NVQ?oc=5",
+      "published": "2019-08-15T21:36:33+00:00",
       "source": {
-        "name": "Dagens Medisin",
-        "url": "https://www.dagensmedisin.no"
+        "name": "Helsedirektoratet",
+        "url": "https://www.helsedirektoratet.no"
       }
     }
   ]

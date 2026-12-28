@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Dronedarone. 9 predikerte indikasjoner."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Nyheter om Dronedarone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Dronedarone?">
-<strong>Dronedarone</strong> har for tiden <strong>43 nyhetssaker</strong> og 9 predikerte indikasjoner.
+<strong>Dronedarone</strong> har for tiden <strong>48 nyhetssaker</strong> og 9 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,57 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Dronedarone med de sis
 <p><a href="{{ '/drugs/dronedarone/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (43)
+## Relaterte nyheter (48)
+
+### [Slag med balltre og hendelser med våpen registrert som «lav» og «middels» alvorlighetsgrad - Bodø Nu](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPX3Q3UTJkMHZNQzdmS1BVRmxlX0E0TlNicEJCYnpVZ3NUaGhzT3l6NXRwRExxbFNBWEhVd3ZoUkZKb215b3ByWlN3YjFkS3M3Wm5vaURlSG5SamFPYTNsTHRLakdRd1QxeU5yRUpNYmdiMjZoQ3ZpU0dZLXdhTXA0eDc5Q1JtOERrWXd5VHd3RjRGQ3N1YU5vajVWZkVyamg3RmtlNEgxemNIaW5KX0NkS3hVQTVDWVg5SDFHNmhZVDA?oc=5)
+
+2026-12-28 <span class="news-indication-tag">slag</span>
+
+<span class="news-basis">Sammenheng: “slag” → predikert indikasjon «hjerneslag (stroke disorder)» (L4)</span>
+
+Kilde: [Bodø Nu](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPX3Q3UTJkMHZNQzdmS1BVRmxlX0E0TlNicEJCYnpVZ3NUaGhzT3l6NXRwRExxbFNBWEhVd3ZoUkZKb215b3ByWlN3YjFkS3M3Wm5vaURlSG5SamFPYTNsTHRLakdRd1QxeU5yRUpNYmdiMjZoQ3ZpU0dZLXdhTXA0eDc5Q1JtOERrWXd5VHd3RjRGQ3N1YU5vajVWZkVyamg3RmtlNEgxemNIaW5KX0NkS3hVQTVDWVg5SDFHNmhZVDA?oc=5)
+
+---
+
+### [Fødselstall, Befolkningstall | Færre gjør som Mia og Mathias: – Liker at ting går slag i slag](https://news.google.com/rss/articles/CBMioAFBVV95cUxOaTBjMXBrYXlYUjc0M0NvbE51OUtyZFRKcVZmZ0ZGak1kNm1OcEQ4dXVtWHE5LTVxUnc2X3BobnFyZUlybUtCTGVXMkN1QmNnMDZveEs5NU41ZmZIcktKRzNGU0FRRXNhdUNpU1NqZWY3bWlrZXZSTEpoSmJVRXVZb0RRQzA3NjhHeDB2VEFmVFN5TDdjUzhwUlRuTHBnU2d3?oc=5)
+
+2026-12-27 <span class="news-indication-tag">slag</span>
+
+<span class="news-basis">Sammenheng: “slag” → predikert indikasjon «hjerneslag (stroke disorder)» (L4)</span>
+
+Kilde: [Glåmdalen](https://news.google.com/rss/articles/CBMioAFBVV95cUxOaTBjMXBrYXlYUjc0M0NvbE51OUtyZFRKcVZmZ0ZGak1kNm1OcEQ4dXVtWHE5LTVxUnc2X3BobnFyZUlybUtCTGVXMkN1QmNnMDZveEs5NU41ZmZIcktKRzNGU0FRRXNhdUNpU1NqZWY3bWlrZXZSTEpoSmJVRXVZb0RRQzA3NjhHeDB2VEFmVFN5TDdjUzhwUlRuTHBnU2d3?oc=5)
+
+---
+
+### [Israel drepte Hizbollah-topp: –⁠ Nok et slag](https://news.google.com/rss/articles/CBMimwFBVV95cUxNWnFReWRiWnpUeEx3TWxJa0dvQXNQX01JVlBfVjZFVlo5d0hhRjRwLUljclBkSkxRb2ljRnRkTnU1WTdpQ0w2SXNGS0FHWS1MTDZFbmRmOUdOWUdUbjhIOV8xZ0ZLdXVPN3pSd0ZMdkNudjBYNjFaZ2dmWTFjWmdsSjAwZmItdXNZbGdFSEllTE5OWmE0Y0xmcERnQQ?oc=5)
+
+2026-12-27 <span class="news-indication-tag">slag</span>
+
+<span class="news-basis">Sammenheng: “slag” → predikert indikasjon «hjerneslag (stroke disorder)» (L4)</span>
+
+Kilde: [VG](https://news.google.com/rss/articles/CBMimwFBVV95cUxNWnFReWRiWnpUeEx3TWxJa0dvQXNQX01JVlBfVjZFVlo5d0hhRjRwLUljclBkSkxRb2ljRnRkTnU1WTdpQ0w2SXNGS0FHWS1MTDZFbmRmOUdOWUdUbjhIOV8xZ0ZLdXVPN3pSd0ZMdkNudjBYNjFaZ2dmWTFjWmdsSjAwZmItdXNZbGdFSEllTE5OWmE0Y0xmcERnQQ?oc=5)
+
+---
+
+### [Min mor fikk hjerneslag og ble sendt hjem av en lege som knapt kunne norsk](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaFczYllDM2RVRGFIQnFmbi13a3dSOFBBQWg0UDdHQ0htMDF0ZVJiM0Q3Y19oREdCdVA5cURoMV9LS2N0a21BTzh0OTZGWnhUWlFlbVVsM2UtYktsSnZHLW50UmVrR0N4ZHcySTdPWTlLNTFiZXR6WWEwVkI2c3FRYVV6dTVtaDZHZ2gxNEg0Z01aZ19yd0p6cndWcklvWXpCb2ZNUGhWUlhOZ2s?oc=5)
+
+2026-12-27 <span class="news-indication-tag">hjerneslag</span>
+
+<span class="news-basis">Sammenheng: “hjerneslag” → predikert indikasjon «hjerneslag (stroke disorder)» (L4)</span>
+
+Kilde: [Document.no](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaFczYllDM2RVRGFIQnFmbi13a3dSOFBBQWg0UDdHQ0htMDF0ZVJiM0Q3Y19oREdCdVA5cURoMV9LS2N0a21BTzh0OTZGWnhUWlFlbVVsM2UtYktsSnZHLW50UmVrR0N4ZHcySTdPWTlLNTFiZXR6WWEwVkI2c3FRYVV6dTVtaDZHZ2gxNEg0Z01aZ19yd0p6cndWcklvWXpCb2ZNUGhWUlhOZ2s?oc=5)
+
+---
+
+### [Tydelig rørt om faren: - Et slag jeg aldri helt har kommet over](https://news.google.com/rss/articles/CBMiogFBVV95cUxOQVdIZDU1U0FkZnhJSG52dDN3TDdlZklQRkt0YkpVd1RXX0ljcW9uYVYxNTRUXzd3NFBaZVlJTktQSThsMEp2b2daQ0x5UFZUUEZnaEpNaFhkdHdxZTBtVTltaE93d2RvdDNMY3FVRGRjX0NaMEJXQUdHLUtqa081RDVLd3J0VFNad2Jzd2VsSEx5cl8xRi1RSlVzWVBZdjFVMEE?oc=5)
+
+2026-12-27 <span class="news-indication-tag">slag</span>
+
+<span class="news-basis">Sammenheng: “slag” → predikert indikasjon «hjerneslag (stroke disorder)» (L4)</span>
+
+Kilde: [Dagbladet](https://news.google.com/rss/articles/CBMiogFBVV95cUxOQVdIZDU1U0FkZnhJSG52dDN3TDdlZklQRkt0YkpVd1RXX0ljcW9uYVYxNTRUXzd3NFBaZVlJTktQSThsMEp2b2daQ0x5UFZUUEZnaEpNaFhkdHdxZTBtVTltaE93d2RvdDNMY3FVRGRjX0NaMEJXQUdHLUtqa081RDVLd3J0VFNad2Jzd2VsSEx5cl8xRi1RSlVzWVBZdjFVMEE?oc=5)
+
+---
 
 ### [Vitenskapelig workshop «Landet med blomstrende steiner» om diagnose og behandling av cerebrovaskulære sykdommer og hjerneslag.](https://news.google.com/rss/articles/CBMisgFBVV95cUxOcTRmQm0xaTFhVnVvXzBTSEtTRmt1SmlDdmE1a2hJT1htcEFRdzIteC1MNW9mWmlzTEpobzFHUWktck10MFdpcXZVS1pxeS1QNXBISUJQbFpwRk5vcmZ5eE5hY19sMW1UWGdja3BDNTJnal8yY3dCVkdYa21TZi1VWE1iaFRkc1N3UkJqR2VWdDgwbjhHWDBmY21KMWNkdE91X0tOWXc1eDM4N3l5VFB5Vk93?oc=5)
 

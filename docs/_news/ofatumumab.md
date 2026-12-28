@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Ofatumumab. 4 predikerte indikasjoner."
 permalink: /news/ofatumumab/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Nyheter om Ofatumumab
@@ -38,6 +38,46 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Ofatumumab med de sist
 
 ## Relaterte nyheter (50)
 
+### [Hai Phong forebygger proaktivt denguefeber: Vær forsiktig med risikoen for spredning innen familier.](https://news.google.com/rss/articles/CBMiswFBVV95cUxNSTVwNE5pUEMweVhlUVp3cEpoOHpjOUViR0ZXUUNnOVNDUDJwU2JmR2JSYzR4aEw0U2hVbDRIRTA4RHh5cjFWR2dKRldHUjRwdEhQM0h1QVVtSHdvMS1FdUc4bjRYdThld2Z2S1NJS1ZtdzFzNlJrdTExWTA1NGxNSi1QLUYyeEl6RjJtbTlNN1BrREJRSVNOOTZQUzhwZkl4OS16b1A1VkMyY1Uxd0syUGE4UQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">spredning</span>
+
+<span class="news-basis">Sammenheng: “spredning” → predikert indikasjon «metastatic neoplasm» (L5)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxNSTVwNE5pUEMweVhlUVp3cEpoOHpjOUViR0ZXUUNnOVNDUDJwU2JmR2JSYzR4aEw0U2hVbDRIRTA4RHh5cjFWR2dKRldHUjRwdEhQM0h1QVVtSHdvMS1FdUc4bjRYdThld2Z2S1NJS1ZtdzFzNlJrdTExWTA1NGxNSi1QLUYyeEl6RjJtbTlNN1BrREJRSVNOOTZQUzhwZkl4OS16b1A1VkMyY1Uxd0syUGE4UQ?oc=5)
+
+---
+
+### [War Thunder-forumet stenges etter 17 lekkasjer av konfidensielle dokumenter, med risiko for spredning til Discord.](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTXRuZDJEQjBtTkhkUUtWZU9DVzZGZzJRVE5PM2RXR1pKZWZUY2xGbWNObkRwMDEzWm5Hdk5pOUFCM3E1NFRIb0FYM0VXV3JHYWFYZ1Y3d1U3OVJQMlIwbTRFU0RCTGcyZV9SLWkyUUJjRmhkcXJCYTlQdzJLRkdSRXphb1dfUFdmWmVscGdOVFRvOHhfbEhycFdibERUVXFrTjN2MkljMHJvZw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">spredning</span>
+
+<span class="news-basis">Sammenheng: “spredning” → predikert indikasjon «metastatic neoplasm» (L5)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTXRuZDJEQjBtTkhkUUtWZU9DVzZGZzJRVE5PM2RXR1pKZWZUY2xGbWNObkRwMDEzWm5Hdk5pOUFCM3E1NFRIb0FYM0VXV3JHYWFYZ1Y3d1U3OVJQMlIwbTRFU0RCTGcyZV9SLWkyUUJjRmhkcXJCYTlQdzJLRkdSRXphb1dfUFdmWmVscGdOVFRvOHhfbEhycFdibERUVXFrTjN2MkljMHJvZw?oc=5)
+
+---
+
+### [Uvanlige symptomer vedvarte i tre måneder, noe som førte til at mannen oppdaget at han hadde kreft.](https://news.google.com/rss/articles/CBMimgFBVV95cUxQX3NFREtHQWZxN0RMeXpkOVFwX2ZhV3hrNHppRWdIcFB2ZkVBVmRmaHRTWHdNVS1QTFgyR3BxSU50aTVfd19LTzJjUW1lWklVaFRCT2xCZmxfWEM5N0Fza2IyY2szbkJDZzlqd0N6MFZrUlM5M3dkQVFSRk9lRmJBQzFWV19ScFZwVldSYmp5TDFWaHd1VUlkSzRB?oc=5)
+
+2026-12-28 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxQX3NFREtHQWZxN0RMeXpkOVFwX2ZhV3hrNHppRWdIcFB2ZkVBVmRmaHRTWHdNVS1QTFgyR3BxSU50aTVfd19LTzJjUW1lWklVaFRCT2xCZmxfWEM5N0Fza2IyY2szbkJDZzlqd0N6MFZrUlM5M3dkQVFSRk9lRmJBQzFWV19ScFZwVldSYmp5TDFWaHd1VUlkSzRB?oc=5)
+
+---
+
+### [Stort kreft-gjennombrudd i 2026: – Noe vi vil snakke om i årene som kommer](https://news.google.com/rss/articles/CBMivAFBVV95cUxQY2VweHNBeWlleDhqbFFDdVBPQ1RDbElUQmRacXNQUmdBNlhGRVc1cFk1VV9zbncwR0RzNHlGVHhkWFZQZVJJd0s2RXNDMlhvbXMyRzJnbUt3Q3dRVmJORmlwc0RWY3pqNi1PdGYzWVJCeWVadWg4T252TWxqVWFmbVhTSzNqbHdYM3Jfa3pzVUY1WGxLV3RZT19LRzdIcUpmUmRTUUZMODdBRUdHRjBaa3Z1N0p5WnVPQlR1Zw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
+
+Kilde: [Forskning.no](https://news.google.com/rss/articles/CBMivAFBVV95cUxQY2VweHNBeWlleDhqbFFDdVBPQ1RDbElUQmRacXNQUmdBNlhGRVc1cFk1VV9zbncwR0RzNHlGVHhkWFZQZVJJd0s2RXNDMlhvbXMyRzJnbUt3Q3dRVmJORmlwc0RWY3pqNi1PdGYzWVJCeWVadWg4T252TWxqVWFmbVhTSzNqbHdYM3Jfa3pzVUY1WGxLV3RZT19LRzdIcUpmUmRTUUZMODdBRUdHRjBaa3Z1N0p5WnVPQlR1Zw?oc=5)
+
+---
+
 ### [(+) Bjørnar (74) mistet kona til kreft – 15 år senere fikk han selv kreft](https://news.google.com/rss/articles/CBMipAFBVV95cUxOT2JDM0Fjc1dVNGsyUGZEVzQtSl95Y3QwNUEzREpKRHZxMFZGS1pZY2hKVkh2OWRYaWVsSmFUSVVXV1hlQXhWWE92V0xhTWt6ektqa0FabmFVV3c5WjQ2RUpPLXNCTFZmdzdmaFpBaTF2cUc5R2tFaEQ2ejY0b3llSmkwd2c3aEhGVWNJV0JPS0U3QWphZHBYVzhTZ2FlRGR1ZEVQWQ?oc=5)
 
 2026-12-26 <span class="news-indication-tag">kreft</span>
@@ -45,6 +85,16 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Ofatumumab med de sist
 <span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
 
 Kilde: [ht.no](https://news.google.com/rss/articles/CBMipAFBVV95cUxOT2JDM0Fjc1dVNGsyUGZEVzQtSl95Y3QwNUEzREpKRHZxMFZGS1pZY2hKVkh2OWRYaWVsSmFUSVVXV1hlQXhWWE92V0xhTWt6ektqa0FabmFVV3c5WjQ2RUpPLXNCTFZmdzdmaFpBaTF2cUc5R2tFaEQ2ejY0b3llSmkwd2c3aEhGVWNJV0JPS0U3QWphZHBYVzhTZ2FlRGR1ZEVQWQ?oc=5)
+
+---
+
+### [Kvinner i hovedstaden: Spredning av en grønn livsstil med utgangspunkt i hver familie.](https://news.google.com/rss/articles/CBMigwFBVV95cUxNOXZaT2NyQVFYWkNMOGUwTGFhZUlxTXJqaEhsOW91cWFrazlVSVNxNkFBS0pUaWxReEtCUWZXY2ZuR01SOHZ5d05WMjVNSGtSM0FRYy1kcGR1eG9STl8wVHV3TFZJczFQdm5sYWI5azdEUzhLVm45WWNSVlhtWXBwNTZuSQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">spredning</span>
+
+<span class="news-basis">Sammenheng: “spredning” → predikert indikasjon «metastatic neoplasm» (L5)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxNOXZaT2NyQVFYWkNMOGUwTGFhZUlxTXJqaEhsOW91cWFrazlVSVNxNkFBS0pUaWxReEtCUWZXY2ZuR01SOHZ5d05WMjVNSGtSM0FRYy1kcGR1eG9STl8wVHV3TFZJczFQdm5sYWI5azdEUzhLVm45WWNSVlhtWXBwNTZuSQ?oc=5)
 
 ---
 
@@ -485,56 +535,6 @@ Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxQN21UVUV
 <span class="news-basis">Sammenheng: “svulst” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
 
 Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNU2MxQmhHZlM4RUQ4LWJfUl9WZmlGNTRudHFoMVdrbGlxdTEwR25fUlhnNjBWZ2VQbW1Ob05JY3piRnloUW5sNjM1OU9Eb3ozUVp0WjlXYTQ0TUFUNjN0LTRyclR3YTcwVVR3Mm9aczlMdDlIOThoLVVqRXIwRDE4a2JPNGV4WFQxdUo4QXUxNklYM3ZwZXdEMzVR?oc=5)
-
----
-
-### [En merkelig svulst plaget den unge jenta i mange år.](https://news.google.com/rss/articles/CBMidkFVX3lxTFBLUHlKTEJFNHZpWldoZFBCV18wVFhhZUZfSjk2OXM5V1JGVTNUNEprSjJwVnFRZnhSVVBBZWJST1VNSk4teXlhUVhjT0hTODV4WmF6YnVLVmctSy1HR0Q1b1FmbmJtLW04RWFnandVTEh6czlrUUE?oc=5)
-
-2026-12-08 <span class="news-indication-tag">svulst</span>
-
-<span class="news-basis">Sammenheng: “svulst” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
-
-Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMidkFVX3lxTFBLUHlKTEJFNHZpWldoZFBCV18wVFhhZUZfSjk2OXM5V1JGVTNUNEprSjJwVnFRZnhSVVBBZWJST1VNSk4teXlhUVhjT0hTODV4WmF6YnVLVmctSy1HR0Q1b1FmbmJtLW04RWFnandVTEh6czlrUUE?oc=5)
-
----
-
-### [Et samarbeid mellom flere sykehus førte til fullstendig fjerning av en svulst nær øyelokket til en 18 år gammel jente.](https://news.google.com/rss/articles/CBMiowFBVV95cUxQUTZnZ1BWS3ptZ1gzeUM0eFg2enoyQ2JoVmJFd1kxSGpfZ3RGLVJfaU1vNEdCc0VWNHRMbnRHOVdsM01TdlFIdVRxdXJXLUF1bU0xYW9HbmxSSkRIMnQ0YWRoUFF0Z2NaSTNtTUtncHFtNy1nNTlrakxPV1Y4NVMxNDlubEZWUndsVWxhVFh3SWxZTlJJc3V3MDVqWW53aVRrNXFV?oc=5)
-
-2026-12-08 <span class="news-indication-tag">svulst</span>
-
-<span class="news-basis">Sammenheng: “svulst” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
-
-Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxQUTZnZ1BWS3ptZ1gzeUM0eFg2enoyQ2JoVmJFd1kxSGpfZ3RGLVJfaU1vNEdCc0VWNHRMbnRHOVdsM01TdlFIdVRxdXJXLUF1bU0xYW9HbmxSSkRIMnQ0YWRoUFF0Z2NaSTNtTUtncHFtNy1nNTlrakxPV1Y4NVMxNDlubEZWUndsVWxhVFh3SWxZTlJJc3V3MDVqWW53aVRrNXFV?oc=5)
-
----
-
-### [Byens politiske og sosiale organisasjoners emuleringsblokk: Spredning av den patriotiske emuleringsbevegelsen.](https://news.google.com/rss/articles/CBMiswFBVV95cUxNN0xFZlJQTE12ay1qS1M1ZEtMOW9BSmRqMTFQSVQ2elk1cFBJOWo1ZWVqcW9tdW5hbzJCWmIta0J5ckhyY25XcmNTRVhCclAzaUF4a1l5RW5mX21wd2xVWmJuVFA3Q01aUjJ1MzBmVEt5ZUlnUWtKdzQ1U3p0dHY0RzhXOWp1VDRzZmkxNXNZWmt1aGtWOHNTWk1hNlUta0FSVjJCZ3EzdUlGX1JHNDlicERNRQ?oc=5)
-
-2026-12-07 <span class="news-indication-tag">spredning</span>
-
-<span class="news-basis">Sammenheng: “spredning” → predikert indikasjon «metastatic neoplasm» (L5)</span>
-
-Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxNN0xFZlJQTE12ay1qS1M1ZEtMOW9BSmRqMTFQSVQ2elk1cFBJOWo1ZWVqcW9tdW5hbzJCWmIta0J5ckhyY25XcmNTRVhCclAzaUF4a1l5RW5mX21wd2xVWmJuVFA3Q01aUjJ1MzBmVEt5ZUlnUWtKdzQ1U3p0dHY0RzhXOWp1VDRzZmkxNXNZWmt1aGtWOHNTWk1hNlUta0FSVjJCZ3EzdUlGX1JHNDlicERNRQ?oc=5)
-
----
-
-### [En ung mann i Hanoi oppdager at han har kreft fra en rødlilla flekk på fingeren.](https://news.google.com/rss/articles/CBMilAFBVV95cUxPZFA2STJ6eF9fOGRsMkJBWkUyclBjVHlzWFdKVVJLbTljaVg3MVk2bnJjSGRqbEFMMVdCZkJoU1lJcDNJczMxdEtSbXV4WktBMmFaZVN6aUlyVm85bFdpUWlSdUxsWHg3ZzF3VjhEWHZvdmkxTjJQV0U2eXZHTVdOQm5HMldZQk5PcEQ0NnBhM3RyM3cy?oc=5)
-
-2026-12-07 <span class="news-indication-tag">kreft</span>
-
-<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
-
-Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxPZFA2STJ6eF9fOGRsMkJBWkUyclBjVHlzWFdKVVJLbTljaVg3MVk2bnJjSGRqbEFMMVdCZkJoU1lJcDNJczMxdEtSbXV4WktBMmFaZVN6aUlyVm85bFdpUWlSdUxsWHg3ZzF3VjhEWHZvdmkxTjJQV0U2eXZHTVdOQm5HMldZQk5PcEQ0NnBhM3RyM3cy?oc=5)
-
----
-
-### [Nye funn om kreft hos offshorearbeidere](https://news.google.com/rss/articles/CBMiigFBVV95cUxQcjlobFVNMjU0OWZHV0luOWRneV83alh6TFpIdXJEd3Y1QndvUDVHRmVkaGd3UW02ckNsTm8tcER2d3A2dEt1MHJHRXFoQ0ZsNnBVV2NtcjNmY2VHcklHQi02M3B6dFU2Z05pcFAyTVBrbVp5X2hQNGFpTnJkQVVXdFRDTlNuVTdTdFE?oc=5)
-
-2026-12-07 <span class="news-indication-tag">kreft</span>
-
-<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
-
-Kilde: [Dagsavisen](https://news.google.com/rss/articles/CBMiigFBVV95cUxQcjlobFVNMjU0OWZHV0luOWRneV83alh6TFpIdXJEd3Y1QndvUDVHRmVkaGd3UW02ckNsTm8tcER2d3A2dEt1MHJHRXFoQ0ZsNnBVV2NtcjNmY2VHcklHQi02M3B6dFU2Z05pcFAyTVBrbVp5X2hQNGFpTnJkQVVXdFRDTlNuVTdTdFE?oc=5)
 
 ---
 

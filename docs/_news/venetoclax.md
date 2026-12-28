@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Venetoclax. 6 predikerte indikasjoner."
 permalink: /news/venetoclax/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Nyheter om Venetoclax
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Venetoclax?">
-<strong>Venetoclax</strong> har for tiden <strong>17 nyhetssaker</strong> og 6 predikerte indikasjoner.
+<strong>Venetoclax</strong> har for tiden <strong>20 nyhetssaker</strong> og 6 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,37 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Venetoclax med de sist
 <p><a href="{{ '/drugs/venetoclax/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (17)
+## Relaterte nyheter (20)
+
+### [Hai Phong forebygger proaktivt denguefeber: Vær forsiktig med risikoen for spredning innen familier.](https://news.google.com/rss/articles/CBMiswFBVV95cUxNSTVwNE5pUEMweVhlUVp3cEpoOHpjOUViR0ZXUUNnOVNDUDJwU2JmR2JSYzR4aEw0U2hVbDRIRTA4RHh5cjFWR2dKRldHUjRwdEhQM0h1QVVtSHdvMS1FdUc4bjRYdThld2Z2S1NJS1ZtdzFzNlJrdTExWTA1NGxNSi1QLUYyeEl6RjJtbTlNN1BrREJRSVNOOTZQUzhwZkl4OS16b1A1VkMyY1Uxd0syUGE4UQ?oc=5)
+
+2026-12-28 <span class="news-indication-tag">spredning</span>
+
+<span class="news-basis">Sammenheng: “spredning” → predikert indikasjon «metastatic neoplasm» (L5)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxNSTVwNE5pUEMweVhlUVp3cEpoOHpjOUViR0ZXUUNnOVNDUDJwU2JmR2JSYzR4aEw0U2hVbDRIRTA4RHh5cjFWR2dKRldHUjRwdEhQM0h1QVVtSHdvMS1FdUc4bjRYdThld2Z2S1NJS1ZtdzFzNlJrdTExWTA1NGxNSi1QLUYyeEl6RjJtbTlNN1BrREJRSVNOOTZQUzhwZkl4OS16b1A1VkMyY1Uxd0syUGE4UQ?oc=5)
+
+---
+
+### [War Thunder-forumet stenges etter 17 lekkasjer av konfidensielle dokumenter, med risiko for spredning til Discord.](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTXRuZDJEQjBtTkhkUUtWZU9DVzZGZzJRVE5PM2RXR1pKZWZUY2xGbWNObkRwMDEzWm5Hdk5pOUFCM3E1NFRIb0FYM0VXV3JHYWFYZ1Y3d1U3OVJQMlIwbTRFU0RCTGcyZV9SLWkyUUJjRmhkcXJCYTlQdzJLRkdSRXphb1dfUFdmWmVscGdOVFRvOHhfbEhycFdibERUVXFrTjN2MkljMHJvZw?oc=5)
+
+2026-12-28 <span class="news-indication-tag">spredning</span>
+
+<span class="news-basis">Sammenheng: “spredning” → predikert indikasjon «metastatic neoplasm» (L5)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTXRuZDJEQjBtTkhkUUtWZU9DVzZGZzJRVE5PM2RXR1pKZWZUY2xGbWNObkRwMDEzWm5Hdk5pOUFCM3E1NFRIb0FYM0VXV3JHYWFYZ1Y3d1U3OVJQMlIwbTRFU0RCTGcyZV9SLWkyUUJjRmhkcXJCYTlQdzJLRkdSRXphb1dfUFdmWmVscGdOVFRvOHhfbEhycFdibERUVXFrTjN2MkljMHJvZw?oc=5)
+
+---
+
+### [Kvinner i hovedstaden: Spredning av en grønn livsstil med utgangspunkt i hver familie.](https://news.google.com/rss/articles/CBMigwFBVV95cUxNOXZaT2NyQVFYWkNMOGUwTGFhZUlxTXJqaEhsOW91cWFrazlVSVNxNkFBS0pUaWxReEtCUWZXY2ZuR01SOHZ5d05WMjVNSGtSM0FRYy1kcGR1eG9STl8wVHV3TFZJczFQdm5sYWI5azdEUzhLVm45WWNSVlhtWXBwNTZuSQ?oc=5)
+
+2026-12-26 <span class="news-indication-tag">spredning</span>
+
+<span class="news-basis">Sammenheng: “spredning” → predikert indikasjon «metastatic neoplasm» (L5)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxNOXZaT2NyQVFYWkNMOGUwTGFhZUlxTXJqaEhsOW91cWFrazlVSVNxNkFBS0pUaWxReEtCUWZXY2ZuR01SOHZ5d05WMjVNSGtSM0FRYy1kcGR1eG9STl8wVHV3TFZJczFQdm5sYWI5azdEUzhLVm45WWNSVlhtWXBwNTZuSQ?oc=5)
+
+---
 
 ### [Sesongmessig influensautbrudd øker, risiko for spredning under Tet-ferien: Proaktiv forebygging for å unngå lungebetennelse og respirasjonssvikt.](https://news.google.com/rss/articles/CBMivwFBVV95cUxQUXdLYkVPUEwzZFZ3ejRIU3lGYldtZnZxMjJEekNmdnQ2eDFiTm1JNnJLbTdnWFdibHpaamwzVE5PRU1XNEVFWE4yS2Y3LWl4eGR3c0lGU2JDdGtYSjN2bGlpMEFBR0tReVUtdVd0d1NkQVQyVlIyUjVxMDE0UWFUOWl2NEJmZWZZVkRqT3Q4V2Z6NVRWQmdtMUQ3X18tbFZJZnkwb25VUzM5cWExRFlXMmR5eXp0b00yNTBEdTN2cw?oc=5)
 

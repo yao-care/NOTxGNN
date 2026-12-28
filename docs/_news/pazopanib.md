@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Pazopanib. 6 predikerte indikasjoner."
 permalink: /news/pazopanib/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-28
 ---
 
 # Nyheter om Pazopanib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Pazopanib?">
-<strong>Pazopanib</strong> har for tiden <strong>48 nyhetssaker</strong> og 6 predikerte indikasjoner.
+<strong>Pazopanib</strong> har for tiden <strong>50 nyhetssaker</strong> og 6 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Pazopanib med de siste
 <p><a href="{{ '/drugs/pazopanib/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (48)
+## Relaterte nyheter (50)
+
+### [Uvanlige symptomer vedvarte i tre måneder, noe som førte til at mannen oppdaget at han hadde kreft.](https://news.google.com/rss/articles/CBMimgFBVV95cUxQX3NFREtHQWZxN0RMeXpkOVFwX2ZhV3hrNHppRWdIcFB2ZkVBVmRmaHRTWHdNVS1QTFgyR3BxSU50aTVfd19LTzJjUW1lWklVaFRCT2xCZmxfWEM5N0Fza2IyY2szbkJDZzlqd0N6MFZrUlM5M3dkQVFSRk9lRmJBQzFWV19ScFZwVldSYmp5TDFWaHd1VUlkSzRB?oc=5)
+
+2026-12-28 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Liposarkom (liposarcoma)» (L2)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxQX3NFREtHQWZxN0RMeXpkOVFwX2ZhV3hrNHppRWdIcFB2ZkVBVmRmaHRTWHdNVS1QTFgyR3BxSU50aTVfd19LTzJjUW1lWklVaFRCT2xCZmxfWEM5N0Fza2IyY2szbkJDZzlqd0N6MFZrUlM5M3dkQVFSRk9lRmJBQzFWV19ScFZwVldSYmp5TDFWaHd1VUlkSzRB?oc=5)
+
+---
+
+### [Stort kreft-gjennombrudd i 2026: – Noe vi vil snakke om i årene som kommer](https://news.google.com/rss/articles/CBMivAFBVV95cUxQY2VweHNBeWlleDhqbFFDdVBPQ1RDbElUQmRacXNQUmdBNlhGRVc1cFk1VV9zbncwR0RzNHlGVHhkWFZQZVJJd0s2RXNDMlhvbXMyRzJnbUt3Q3dRVmJORmlwc0RWY3pqNi1PdGYzWVJCeWVadWg4T252TWxqVWFmbVhTSzNqbHdYM3Jfa3pzVUY1WGxLV3RZT19LRzdIcUpmUmRTUUZMODdBRUdHRjBaa3Z1N0p5WnVPQlR1Zw?oc=5)
+
+2026-12-27 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Liposarkom (liposarcoma)» (L2)</span>
+
+Kilde: [Forskning.no](https://news.google.com/rss/articles/CBMivAFBVV95cUxQY2VweHNBeWlleDhqbFFDdVBPQ1RDbElUQmRacXNQUmdBNlhGRVc1cFk1VV9zbncwR0RzNHlGVHhkWFZQZVJJd0s2RXNDMlhvbXMyRzJnbUt3Q3dRVmJORmlwc0RWY3pqNi1PdGYzWVJCeWVadWg4T252TWxqVWFmbVhTSzNqbHdYM3Jfa3pzVUY1WGxLV3RZT19LRzdIcUpmUmRTUUZMODdBRUdHRjBaa3Z1N0p5WnVPQlR1Zw?oc=5)
+
+---
 
 ### [(+) Bjørnar (74) mistet kona til kreft – 15 år senere fikk han selv kreft](https://news.google.com/rss/articles/CBMipAFBVV95cUxOT2JDM0Fjc1dVNGsyUGZEVzQtSl95Y3QwNUEzREpKRHZxMFZGS1pZY2hKVkh2OWRYaWVsSmFUSVVXV1hlQXhWWE92V0xhTWt6ektqa0FabmFVV3c5WjQ2RUpPLXNCTFZmdzdmaFpBaTF2cUc5R2tFaEQ2ejY0b3llSmkwd2c3aEhGVWNJV0JPS0U3QWphZHBYVzhTZ2FlRGR1ZEVQWQ?oc=5)
 
