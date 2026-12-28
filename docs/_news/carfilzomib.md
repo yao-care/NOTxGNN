@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Carfilzomib. 5 predikerte indikasjoner."
 permalink: /news/carfilzomib/
-last_modified_at: 2026-12-21
+last_modified_at: 2026-12-28
 ---
 
 # Nyheter om Carfilzomib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-21
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Carfilzomib?">
-<strong>Carfilzomib</strong> har for tiden <strong>4 nyhetssaker</strong> og 5 predikerte indikasjoner.
+<strong>Carfilzomib</strong> har for tiden <strong>5 nyhetssaker</strong> og 5 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -37,7 +37,17 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Carfilzomib med de sis
 <p><a href="{{ '/drugs/carfilzomib/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (4)
+## Relaterte nyheter (5)
+
+### [(+) Norsk studie med lovende behandlingsresultater for føflekkreft - Dagens Medisin](https://news.google.com/rss/articles/CBMizAFBVV95cUxNN3cyUFMtNVZ5aXpaNEdFSVRoeWR3SGluYmg4dUhQekVYSmFiR3NIaDV3MFU2TXAzdFo2dUw2NGZWSjRVYzZlXzdKU3Z3ZmluRTBnTGRWSnlwa1owbGxsbkZNdmlCYVhRV3ZrcW1DX3c2a09GV3VVaG9fa0xXMV9qT3RaUG9xR3ZOQjNCeURGeVJHTURYSjY0RUYtMzZRc3VKbkFNTGRmUVhQZjFaMW9FT2d6UzRLUENnOGI1NnQ4X1EyUW9EaVZud1F5ci0?oc=5)
+
+2026-12-28 <span class="news-indication-tag">føflekkreft</span>
+
+<span class="news-basis">Sammenheng: “føflekkreft” → predikert indikasjon «melanoma» (L5)</span>
+
+Kilde: [Dagens Medisin](https://news.google.com/rss/articles/CBMizAFBVV95cUxNN3cyUFMtNVZ5aXpaNEdFSVRoeWR3SGluYmg4dUhQekVYSmFiR3NIaDV3MFU2TXAzdFo2dUw2NGZWSjRVYzZlXzdKU3Z3ZmluRTBnTGRWSnlwa1owbGxsbkZNdmlCYVhRV3ZrcW1DX3c2a09GV3VVaG9fa0xXMV9qT3RaUG9xR3ZOQjNCeURGeVJHTURYSjY0RUYtMzZRc3VKbkFNTGRmUVhQZjFaMW9FT2d6UzRLUENnOGI1NnQ4X1EyUW9EaVZud1F5ci0?oc=5)
+
+---
 
 ### [Norsk studie viser lovende resultater for pasienter med føflekkreft (melanom) - Oslo Universitetssykehus](https://news.google.com/rss/articles/CBMijwFBVV95cUxPcUJENGZocWdNLWZ1NmNqN1NnYWJRY0JGN2ZSVUc1Y2IzdTB0YWFBTm04NEJhTzhidHNXYmQwMk1NOUpBdFkyaWc1MnhyUnMzQmkwX1pUcVZUNlZ3MDV3SHZSM1lrTFZHemRyZjV0Si1aRTFrdUE3eGpTTVNtbUJCWEZkNGFKOEtOREhQVThzcw?oc=5)
 

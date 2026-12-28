@@ -64,6 +64,16 @@ Kilde: [Forskning.no](https://news.google.com/rss/articles/CBMivAFBVV95cUxQY2Vwe
 
 ---
 
+### [Mann oppdager kreft fra en svart flekk på tåen sin](https://news.google.com/rss/articles/CBMihwFBVV95cUxQX2hTWFdCZkhjZTY5MnA0SHVUcXAyR3lOcU9pNVpIUnFBLXYzS21jRmo1VktzWWRJM2FIb25CdmFYS2ZiM1JtTklQbDFGX0hHdTcyWF9FZDM1NjBGOVlWTDdLLURUY0lMMHI0OTNtWTZCUml4c29kNEstcGRza0l3NzREWEVWN00?oc=5)
+
+2026-12-27 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Hodgkins lymfom (Hodgkins lymphoma)» (L3)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxQX2hTWFdCZkhjZTY5MnA0SHVUcXAyR3lOcU9pNVpIUnFBLXYzS21jRmo1VktzWWRJM2FIb25CdmFYS2ZiM1JtTklQbDFGX0hHdTcyWF9FZDM1NjBGOVlWTDdLLURUY0lMMHI0OTNtWTZCUml4c29kNEstcGRza0l3NzREWEVWN00?oc=5)
+
+---
+
 ### [(+) Bjørnar (74) mistet kona til kreft – 15 år senere fikk han selv kreft](https://news.google.com/rss/articles/CBMipAFBVV95cUxOT2JDM0Fjc1dVNGsyUGZEVzQtSl95Y3QwNUEzREpKRHZxMFZGS1pZY2hKVkh2OWRYaWVsSmFUSVVXV1hlQXhWWE92V0xhTWt6ektqa0FabmFVV3c5WjQ2RUpPLXNCTFZmdzdmaFpBaTF2cUc5R2tFaEQ2ejY0b3llSmkwd2c3aEhGVWNJV0JPS0U3QWphZHBYVzhTZ2FlRGR1ZEVQWQ?oc=5)
 
 2026-12-26 <span class="news-indication-tag">kreft</span>
@@ -531,16 +541,6 @@ Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZmlBelh
 <span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Hodgkins lymfom (Hodgkins lymphoma)» (L3)</span>
 
 Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxNSU9QUE0zMFFvam1pbnVpNWZiR1JLMmVsSG5jRUY4M09fMFZneGhuaVduXzhlQXBsWnBmdVVGU0VRRnNCbjZGYlNlQlBkWHNqRktlblhPQlB3TkZUbTd4bVd6d0NoVWpGUVNQeGphdDhYMXhhMXUtUDdRWGMweG5Bb2xEUU43NEsxaDZmcExMdHBaZXduUXY0Zm1pRXdTNnV5SUFSS2RrQWxJQzhF?oc=5)
-
----
-
-### [En 56 år gammel kvinne oppdaget at hun hadde tre typer kreft samtidig, basert på symptomer mange overser.](https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ0N4YmxHYXRXeENqVkFqTXlaWXlFMXhKT1RLTDhEWXpEcmYwT1FPSVMybHBhUjI0cFpQbDlMRGhwZWVfWlItMW00SG4xUUxyRzZoVVNvakZmOFlQNDFvT0xhUC12aHV2UWRpekNhY2lSNnVoM3ktenJDZ2R6UzZrQWRFYk9PU2xUcHFMRnNJczZZNlR2RC1ObnFqeS00dkNFYUZBdmdwa2dfbU9vSm05bXFvOWZvdTg?oc=5)
-
-2026-12-01 <span class="news-indication-tag">kreft</span>
-
-<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Hodgkins lymfom (Hodgkins lymphoma)» (L3)</span>
-
-Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ0N4YmxHYXRXeENqVkFqTXlaWXlFMXhKT1RLTDhEWXpEcmYwT1FPSVMybHBhUjI0cFpQbDlMRGhwZWVfWlItMW00SG4xUUxyRzZoVVNvakZmOFlQNDFvT0xhUC12aHV2UWRpekNhY2lSNnVoM3ktenJDZ2R6UzZrQWRFYk9PU2xUcHFMRnNJczZZNlR2RC1ObnFqeS00dkNFYUZBdmdwa2dfbU9vSm05bXFvOWZvdTg?oc=5)
 
 ---
 

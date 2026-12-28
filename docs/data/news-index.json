@@ -1,7 +1,281 @@
 {
-  "generated": "2026-12-28T06:03:38.677700+00:00",
-  "count": 276,
+  "generated": "2026-12-28T16:22:11.151995+00:00",
+  "count": 279,
   "news": [
+    {
+      "id": "72efbb6677f6",
+      "title": "(+) Norsk studie med lovende behandlingsresultater for føflekkreft - Dagens Medisin",
+      "published": "2026-12-28T09:23:36+00:00",
+      "sources": [
+        {
+          "name": "Dagens Medisin",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNN3cyUFMtNVZ5aXpaNEdFSVRoeWR3SGluYmg4dUhQekVYSmFiR3NIaDV3MFU2TXAzdFo2dUw2NGZWSjRVYzZlXzdKU3Z3ZmluRTBnTGRWSnlwa1owbGxsbkZNdmlCYVhRV3ZrcW1DX3c2a09GV3VVaG9fa0xXMV9qT3RaUG9xR3ZOQjNCeURGeVJHTURYSjY0RUYtMzZRc3VKbkFNTGRmUVhQZjFaMW9FT2d6UzRLUENnOGI1NnQ4X1EyUW9EaVZud1F5ci0?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "melanoma",
+          "keyword": "føflekkreft",
+          "related_drugs": [
+            {
+              "slug": "carfilzomib",
+              "name": "Carfilzomib",
+              "url": "/drugs/carfilzomib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c57833fef129",
+      "title": "Sykdom, Multippel sklerose (MS) | Sykdommen stanser ikke Stig: – Har gått på noen smeller - Indre Akershus Blad",
+      "published": "2026-12-27T19:00:00+00:00",
+      "sources": [
+        {
+          "name": "Indre Akershus Blad",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPLXNEYmlWRmNMY0xsUnpMaUFtdTBVR1oyRk1waUYxVWw4VUFJbVZTbDk4cHNlbTZqNWVKSWdEajEyWFFaX2lpSE1uTDFwbXhqd3pIMnM3YmJNSFpYR3R4NkpacnFNVlNlNVpmdzFmbkhoSkF1ZWs0d1AtV2JzeW1fQ09XbW1FSExERWQ1S0xEUm4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "multiple sclerosis",
+          "keyword": "multippel sklerose",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "0275cca75f53",
+      "title": "Mann oppdager kreft fra en svart flekk på tåen sin",
+      "published": "2026-12-27T01:08:10+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQX2hTWFdCZkhjZTY5MnA0SHVUcXAyR3lOcU9pNVpIUnFBLXYzS21jRmo1VktzWWRJM2FIb25CdmFYS2ZiM1JtTklQbDFGX0hHdTcyWF9FZDM1NjBGOVlWTDdLLURUY0lMMHI0OTNtWTZCUml4c29kNEstcGRza0l3NzREWEVWN00?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kreft",
+          "related_drugs": [
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "imatinib",
+              "name": "Imatinib",
+              "url": "/drugs/imatinib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "pegaspargase",
+              "name": "Pegaspargase",
+              "url": "/drugs/pegaspargase/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2359e5d3c055",
+      "title": "(+) Bjørnar (74) mistet kona til kreft – 15 år senere fikk han selv kreft",
+      "published": "2026-12-26T20:00:00+00:00",
+      "sources": [
+        {
+          "name": "ht.no",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOT2JDM0Fjc1dVNGsyUGZEVzQtSl95Y3QwNUEzREpKRHZxMFZGS1pZY2hKVkh2OWRYaWVsSmFUSVVXV1hlQXhWWE92V0xhTWt6ektqa0FabmFVV3c5WjQ2RUpPLXNCTFZmdzdmaFpBaTF2cUc5R2tFaEQ2ejY0b3llSmkwd2c3aEhGVWNJV0JPS0U3QWphZHBYVzhTZ2FlRGR1ZEVQWQ?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kreft",
+          "related_drugs": [
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "imatinib",
+              "name": "Imatinib",
+              "url": "/drugs/imatinib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "pegaspargase",
+              "name": "Pegaspargase",
+              "url": "/drugs/pegaspargase/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "0f2a4a4ebd03",
       "title": "Hai Phong forebygger proaktivt denguefeber: Vær forsiktig med risikoen for spredning innen familier.",
@@ -692,121 +966,6 @@
               "slug": "travoprost",
               "name": "Travoprost",
               "url": "/drugs/travoprost/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2359e5d3c055",
-      "title": "(+) Bjørnar (74) mistet kona til kreft – 15 år senere fikk han selv kreft",
-      "published": "2026-12-26T20:00:00+00:00",
-      "sources": [
-        {
-          "name": "ht.no",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOT2JDM0Fjc1dVNGsyUGZEVzQtSl95Y3QwNUEzREpKRHZxMFZGS1pZY2hKVkh2OWRYaWVsSmFUSVVXV1hlQXhWWE92V0xhTWt6ektqa0FabmFVV3c5WjQ2RUpPLXNCTFZmdzdmaFpBaTF2cUc5R2tFaEQ2ejY0b3llSmkwd2c3aEhGVWNJV0JPS0U3QWphZHBYVzhTZ2FlRGR1ZEVQWQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "kreft",
-          "related_drugs": [
-            {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "daunorubicin",
-              "name": "Daunorubicin",
-              "url": "/drugs/daunorubicin/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "idelalisib",
-              "name": "Idelalisib",
-              "url": "/drugs/idelalisib/"
-            },
-            {
-              "slug": "imatinib",
-              "name": "Imatinib",
-              "url": "/drugs/imatinib/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "ofatumumab",
-              "name": "Ofatumumab",
-              "url": "/drugs/ofatumumab/"
-            },
-            {
-              "slug": "panobinostat",
-              "name": "Panobinostat",
-              "url": "/drugs/panobinostat/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "pegaspargase",
-              "name": "Pegaspargase",
-              "url": "/drugs/pegaspargase/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vandetanib",
-              "name": "Vandetanib",
-              "url": "/drugs/vandetanib/"
             }
           ]
         }

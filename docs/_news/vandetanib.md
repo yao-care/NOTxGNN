@@ -64,6 +64,16 @@ Kilde: [Forskning.no](https://news.google.com/rss/articles/CBMivAFBVV95cUxQY2Vwe
 
 ---
 
+### [Mann oppdager kreft fra en svart flekk på tåen sin](https://news.google.com/rss/articles/CBMihwFBVV95cUxQX2hTWFdCZkhjZTY5MnA0SHVUcXAyR3lOcU9pNVpIUnFBLXYzS21jRmo1VktzWWRJM2FIb25CdmFYS2ZiM1JtTklQbDFGX0hHdTcyWF9FZDM1NjBGOVlWTDdLLURUY0lMMHI0OTNtWTZCUml4c29kNEstcGRza0l3NzREWEVWN00?oc=5)
+
+2026-12-27 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «nyrecellekarsinom (renal cell carcinoma (disease))» (L3)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxQX2hTWFdCZkhjZTY5MnA0SHVUcXAyR3lOcU9pNVpIUnFBLXYzS21jRmo1VktzWWRJM2FIb25CdmFYS2ZiM1JtTklQbDFGX0hHdTcyWF9FZDM1NjBGOVlWTDdLLURUY0lMMHI0OTNtWTZCUml4c29kNEstcGRza0l3NzREWEVWN00?oc=5)
+
+---
+
 ### [(+) Bjørnar (74) mistet kona til kreft – 15 år senere fikk han selv kreft](https://news.google.com/rss/articles/CBMipAFBVV95cUxOT2JDM0Fjc1dVNGsyUGZEVzQtSl95Y3QwNUEzREpKRHZxMFZGS1pZY2hKVkh2OWRYaWVsSmFUSVVXV1hlQXhWWE92V0xhTWt6ektqa0FabmFVV3c5WjQ2RUpPLXNCTFZmdzdmaFpBaTF2cUc5R2tFaEQ2ejY0b3llSmkwd2c3aEhGVWNJV0JPS0U3QWphZHBYVzhTZ2FlRGR1ZEVQWQ?oc=5)
 
 2026-12-26 <span class="news-indication-tag">kreft</span>
@@ -531,16 +541,6 @@ Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxNYkYyeGx
 <span class="news-basis">Sammenheng: “svulst” → predikert indikasjon «nyrecellekarsinom (renal cell carcinoma (disease))» (L3)</span>
 
 Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZmlBelhWQlEzVUpIR0hGUGxaMU94XzVIejR5M3dSWlFJbURQVEpINUNwOGtpNllnZjNzaGxhTHJaMGRPd2MzQ3RyYkwzNzZQY1haSV9wLTlid2tEMmNyMDVZSmZrU0l5bFpsQ0ozeUEwTk9LMWNNdVdxRTBxUU1YRS1LX3J4enp3RzRIMTdad3Bha2l6blhNTU40Ny1TRGdCR2xGRUc4Vk0?oc=5)
-
----
-
-### [En 66 år gammel mann oppdaget at han hadde metastatisk kreft i bukspyttkjertelen basert på to symptomer mange vietnamesere overser.](https://news.google.com/rss/articles/CBMirAFBVV95cUxNSU9QUE0zMFFvam1pbnVpNWZiR1JLMmVsSG5jRUY4M09fMFZneGhuaVduXzhlQXBsWnBmdVVGU0VRRnNCbjZGYlNlQlBkWHNqRktlblhPQlB3TkZUbTd4bVd6d0NoVWpGUVNQeGphdDhYMXhhMXUtUDdRWGMweG5Bb2xEUU43NEsxaDZmcExMdHBaZXduUXY0Zm1pRXdTNnV5SUFSS2RrQWxJQzhF?oc=5)
-
-2026-12-02 <span class="news-indication-tag">kreft</span> <span class="news-indication-tag">metastatisk kreft</span>
-
-<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «nyrecellekarsinom (renal cell carcinoma (disease))» (L3)</span>
-
-Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxNSU9QUE0zMFFvam1pbnVpNWZiR1JLMmVsSG5jRUY4M09fMFZneGhuaVduXzhlQXBsWnBmdVVGU0VRRnNCbjZGYlNlQlBkWHNqRktlblhPQlB3TkZUbTd4bVd6d0NoVWpGUVNQeGphdDhYMXhhMXUtUDdRWGMweG5Bb2xEUU43NEsxaDZmcExMdHBaZXduUXY0Zm1pRXdTNnV5SUFSS2RrQWxJQzhF?oc=5)
 
 ---
 

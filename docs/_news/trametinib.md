@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Trametinib. 1 predikerte indikasjoner."
 permalink: /news/trametinib/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-28
 ---
 
 # Nyheter om Trametinib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-25
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Trametinib?">
-<strong>Trametinib</strong> har for tiden <strong>7 nyhetssaker</strong> og 1 predikerte indikasjoner.
+<strong>Trametinib</strong> har for tiden <strong>8 nyhetssaker</strong> og 1 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,17 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Trametinib med de sist
 <p><a href="{{ '/drugs/trametinib/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (7)
+## Relaterte nyheter (8)
+
+### [(+) Norsk studie med lovende behandlingsresultater for føflekkreft - Dagens Medisin](https://news.google.com/rss/articles/CBMizAFBVV95cUxNN3cyUFMtNVZ5aXpaNEdFSVRoeWR3SGluYmg4dUhQekVYSmFiR3NIaDV3MFU2TXAzdFo2dUw2NGZWSjRVYzZlXzdKU3Z3ZmluRTBnTGRWSnlwa1owbGxsbkZNdmlCYVhRV3ZrcW1DX3c2a09GV3VVaG9fa0xXMV9qT3RaUG9xR3ZOQjNCeURGeVJHTURYSjY0RUYtMzZRc3VKbkFNTGRmUVhQZjFaMW9FT2d6UzRLUENnOGI1NnQ4X1EyUW9EaVZud1F5ci0?oc=5)
+
+2026-12-28 <span class="news-indication-tag">føflekkreft</span>
+
+<span class="news-basis">Sammenheng: “føflekkreft” → opprinnelig indikasjon</span>
+
+Kilde: [Dagens Medisin](https://news.google.com/rss/articles/CBMizAFBVV95cUxNN3cyUFMtNVZ5aXpaNEdFSVRoeWR3SGluYmg4dUhQekVYSmFiR3NIaDV3MFU2TXAzdFo2dUw2NGZWSjRVYzZlXzdKU3Z3ZmluRTBnTGRWSnlwa1owbGxsbkZNdmlCYVhRV3ZrcW1DX3c2a09GV3VVaG9fa0xXMV9qT3RaUG9xR3ZOQjNCeURGeVJHTURYSjY0RUYtMzZRc3VKbkFNTGRmUVhQZjFaMW9FT2d6UzRLUENnOGI1NnQ4X1EyUW9EaVZud1F5ci0?oc=5)
+
+---
 
 ### [Melanom påvist fra en mørk lesjon på høyre tå.](https://news.google.com/rss/articles/CBMinwFBVV95cUxPOWNyV1djNGMzckRHMTlkZk1INUlVQ3J6S00tWUFHNnVqYXN1VWtlSDk0SU5IZGNrOHRiVEY3UlpXQkJfZGtRbVpMcWg5UEpPMFI0WTdfSURMQTNILVF0cmxXUXlsakVfdTBaamRZeGo2Z2pfZElENVg4SU9BLVNzLWtjX0g4RVNyQnNwZm1aMG9ONEJSLUpMUzd1ZDJOdEE?oc=5)
 

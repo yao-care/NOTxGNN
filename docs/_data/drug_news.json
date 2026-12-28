@@ -236,13 +236,13 @@
   "/drugs/carfilzomib/": [
     {
       "url": "/news/melanoma/",
-      "title": "Nyheter om melanom (melanoma)",
-      "count": 7
+      "title": "Nyheter om føflekkreft (melanoma)",
+      "count": 8
     },
     {
       "url": "/news/carfilzomib/",
       "title": "Nyheter om Carfilzomib",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/catumaxomab/": [
@@ -286,6 +286,18 @@
       "count": 2
     }
   ],
+  "/drugs/cladribine/": [
+    {
+      "url": "/news/cladribine/",
+      "title": "Nyheter om Cladribine",
+      "count": 1
+    },
+    {
+      "url": "/news/multiple-sclerosis/",
+      "title": "Nyheter om multippel sklerose (multiple sclerosis)",
+      "count": 1
+    }
+  ],
   "/drugs/clofarabine/": [
     {
       "url": "/news/clofarabine/",
@@ -319,12 +331,12 @@
     {
       "url": "/news/cobimetinib/",
       "title": "Nyheter om Cobimetinib",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/melanoma/",
-      "title": "Nyheter om melanom (melanoma)",
-      "count": 7
+      "title": "Nyheter om føflekkreft (melanoma)",
+      "count": 8
     }
   ],
   "/drugs/crizotinib/": [
@@ -795,12 +807,12 @@
     {
       "url": "/news/ipilimumab/",
       "title": "Nyheter om Ipilimumab",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/melanoma/",
-      "title": "Nyheter om melanom (melanoma)",
-      "count": 7
+      "title": "Nyheter om føflekkreft (melanoma)",
+      "count": 8
     }
   ],
   "/drugs/irbesartan/": [
@@ -1075,6 +1087,18 @@
       "count": 1
     }
   ],
+  "/drugs/natalizumab/": [
+    {
+      "url": "/news/natalizumab/",
+      "title": "Nyheter om Natalizumab",
+      "count": 1
+    },
+    {
+      "url": "/news/multiple-sclerosis/",
+      "title": "Nyheter om multippel sklerose (multiple sclerosis)",
+      "count": 1
+    }
+  ],
   "/drugs/nepafenac/": [
     {
       "url": "/news/nepafenac/",
@@ -1085,6 +1109,18 @@
       "url": "/news/eye-disease/",
       "title": "Nyheter om Øyesykdom (eye disease)",
       "count": 2
+    }
+  ],
+  "/drugs/ocrelizumab/": [
+    {
+      "url": "/news/ocrelizumab/",
+      "title": "Nyheter om Ocrelizumab",
+      "count": 1
+    },
+    {
+      "url": "/news/multiple-sclerosis/",
+      "title": "Nyheter om multippel sklerose (multiple sclerosis)",
+      "count": 1
     }
   ],
   "/drugs/ofatumumab/": [
@@ -1102,6 +1138,11 @@
       "url": "/news/metastatic-neoplasm/",
       "title": "Nyheter om spredning (metastatic neoplasm)",
       "count": 20
+    },
+    {
+      "url": "/news/multiple-sclerosis/",
+      "title": "Nyheter om multippel sklerose (multiple sclerosis)",
+      "count": 1
     }
   ],
   "/drugs/olanzapine/": [
@@ -1250,12 +1291,12 @@
     {
       "url": "/news/pembrolizumab/",
       "title": "Nyheter om Pembrolizumab",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/melanoma/",
-      "title": "Nyheter om melanom (melanoma)",
-      "count": 7
+      "title": "Nyheter om føflekkreft (melanoma)",
+      "count": 8
     }
   ],
   "/drugs/pibrentasvir/": [
@@ -1746,12 +1787,12 @@
     {
       "url": "/news/trametinib/",
       "title": "Nyheter om Trametinib",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/melanoma/",
-      "title": "Nyheter om melanom (melanoma)",
-      "count": 7
+      "title": "Nyheter om føflekkreft (melanoma)",
+      "count": 8
     }
   ],
   "/drugs/travoprost/": [

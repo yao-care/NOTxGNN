@@ -78,6 +78,26 @@ Kilde: [Forskning.no](https://news.google.com/rss/articles/CBMivAFBVV95cUxQY2Vwe
 
 ---
 
+### [Sykdom, Multippel sklerose (MS) | Sykdommen stanser ikke Stig: – Har gått på noen smeller - Indre Akershus Blad](https://news.google.com/rss/articles/CBMikAFBVV95cUxPLXNEYmlWRmNMY0xsUnpMaUFtdTBVR1oyRk1waUYxVWw4VUFJbVZTbDk4cHNlbTZqNWVKSWdEajEyWFFaX2lpSE1uTDFwbXhqd3pIMnM3YmJNSFpYR3R4NkpacnFNVlNlNVpmdzFmbkhoSkF1ZWs0d1AtV2JzeW1fQ09XbW1FSExERWQ1S0xEUm4?oc=5)
+
+2026-12-27 <span class="news-indication-tag">multippel sklerose</span>
+
+<span class="news-basis">Sammenheng: “multippel sklerose” → opprinnelig indikasjon</span>
+
+Kilde: [Indre Akershus Blad](https://news.google.com/rss/articles/CBMikAFBVV95cUxPLXNEYmlWRmNMY0xsUnpMaUFtdTBVR1oyRk1waUYxVWw4VUFJbVZTbDk4cHNlbTZqNWVKSWdEajEyWFFaX2lpSE1uTDFwbXhqd3pIMnM3YmJNSFpYR3R4NkpacnFNVlNlNVpmdzFmbkhoSkF1ZWs0d1AtV2JzeW1fQ09XbW1FSExERWQ1S0xEUm4?oc=5)
+
+---
+
+### [Mann oppdager kreft fra en svart flekk på tåen sin](https://news.google.com/rss/articles/CBMihwFBVV95cUxQX2hTWFdCZkhjZTY5MnA0SHVUcXAyR3lOcU9pNVpIUnFBLXYzS21jRmo1VktzWWRJM2FIb25CdmFYS2ZiM1JtTklQbDFGX0hHdTcyWF9FZDM1NjBGOVlWTDdLLURUY0lMMHI0OTNtWTZCUml4c29kNEstcGRza0l3NzREWEVWN00?oc=5)
+
+2026-12-27 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxQX2hTWFdCZkhjZTY5MnA0SHVUcXAyR3lOcU9pNVpIUnFBLXYzS21jRmo1VktzWWRJM2FIb25CdmFYS2ZiM1JtTklQbDFGX0hHdTcyWF9FZDM1NjBGOVlWTDdLLURUY0lMMHI0OTNtWTZCUml4c29kNEstcGRza0l3NzREWEVWN00?oc=5)
+
+---
+
 ### [(+) Bjørnar (74) mistet kona til kreft – 15 år senere fikk han selv kreft](https://news.google.com/rss/articles/CBMipAFBVV95cUxOT2JDM0Fjc1dVNGsyUGZEVzQtSl95Y3QwNUEzREpKRHZxMFZGS1pZY2hKVkh2OWRYaWVsSmFUSVVXV1hlQXhWWE92V0xhTWt6ektqa0FabmFVV3c5WjQ2RUpPLXNCTFZmdzdmaFpBaTF2cUc5R2tFaEQ2ejY0b3llSmkwd2c3aEhGVWNJV0JPS0U3QWphZHBYVzhTZ2FlRGR1ZEVQWQ?oc=5)
 
 2026-12-26 <span class="news-indication-tag">kreft</span>
@@ -515,26 +535,6 @@ Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxOWEFNQkV
 <span class="news-basis">Sammenheng: “svulst” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
 
 Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPcjRyZGZRdXZwOXNjLWRtazNfSlBfVFYycWxwX2x1Qy1TeEdvZGpZbDlvN1FlLVVJZmVoUlIyU3RtS3JmRW9yQ1dtZ2dqdUp4Rk5ndXRXdWx0anVMYk42RTBjUnlJdG1Gd0U2RU56Mm5CdUpPdUl6bUpvYmY1dEprMTZvMHQzNnd5NWJyalFmbFFFZVliampNZ0U3LVVhQQ?oc=5)
-
----
-
-### [To sykehus samarbeidet om å fjerne en svulst nær øyelokket til en 18 år gammel jente.](https://news.google.com/rss/articles/CBMikgFBVV95cUxQN21UVUVIRkI5czVBMlNmNm9BR09EYXZ1ejg1dHItS1AwZldSVDRIMEJSd3ozRkFRX25KRXNlakV3Z3YzQkdMbHc5ME5VOHhra1lEd21SSURqOVJ4Umg5NmxiQnp3cGdRM3ZJU2E2WU1wa2taaUhGTy03dEZVWV8zY05MYTRTcVhRRkhRN3paOVh3Zw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">svulst</span>
-
-<span class="news-basis">Sammenheng: “svulst” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
-
-Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxQN21UVUVIRkI5czVBMlNmNm9BR09EYXZ1ejg1dHItS1AwZldSVDRIMEJSd3ozRkFRX25KRXNlakV3Z3YzQkdMbHc5ME5VOHhra1lEd21SSURqOVJ4Umg5NmxiQnp3cGdRM3ZJU2E2WU1wa2taaUhGTy03dEZVWV8zY05MYTRTcVhRRkhRN3paOVh3Zw?oc=5)
-
----
-
-### [Intersykehussamarbeid for behandling av en svulst nær øyelokket hos en pasient med skrumplever.](https://news.google.com/rss/articles/CBMimgFBVV95cUxNU2MxQmhHZlM4RUQ4LWJfUl9WZmlGNTRudHFoMVdrbGlxdTEwR25fUlhnNjBWZ2VQbW1Ob05JY3piRnloUW5sNjM1OU9Eb3ozUVp0WjlXYTQ0TUFUNjN0LTRyclR3YTcwVVR3Mm9aczlMdDlIOThoLVVqRXIwRDE4a2JPNGV4WFQxdUo4QXUxNklYM3ZwZXdEMzVR?oc=5)
-
-2026-12-08 <span class="news-indication-tag">svulst</span>
-
-<span class="news-basis">Sammenheng: “svulst” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
-
-Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNU2MxQmhHZlM4RUQ4LWJfUl9WZmlGNTRudHFoMVdrbGlxdTEwR25fUlhnNjBWZ2VQbW1Ob05JY3piRnloUW5sNjM1OU9Eb3ozUVp0WjlXYTQ0TUFUNjN0LTRyclR3YTcwVVR3Mm9aczlMdDlIOThoLVVqRXIwRDE4a2JPNGV4WFQxdUo4QXUxNklYM3ZwZXdEMzVR?oc=5)
 
 ---
 

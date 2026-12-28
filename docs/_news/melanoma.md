@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nyheter om melanom (melanoma)"
+title: "Nyheter om føflekkreft (melanoma)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om melanom (melanoma). 7 saker, 6 relaterte legemidler."
+description: "Helsenyheter om føflekkreft (melanoma). 8 saker, 6 relaterte legemidler."
 permalink: /news/melanoma/
-last_modified_at: 2026-12-25
+last_modified_at: 2026-12-28
 ---
 
-# Nyheter om melanom (melanoma)
+# Nyheter om føflekkreft (melanoma)
 
 [← Tilbake til nyhetsoversikten]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Hvilke nyheter finnes om melanom (melanoma)?">
-<strong>melanom (melanoma)</strong> har for tiden <strong>7 nyhetssaker</strong> og 6 relaterte legemidler.
+<p class="key-answer" data-question="Hvilke nyheter finnes om føflekkreft (melanoma)?">
+<strong>føflekkreft (melanoma)</strong> har for tiden <strong>8 nyhetssaker</strong> og 6 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">
-Denne siden samler de siste helsenyhetene om «melanom» og viser separat legemidlene i NOTxGNN-databasen der de predikerte indikasjonene omfatter denne sykdommen, og dem der den opprinnelige indikasjonen nevner den.
+Denne siden samler de siste helsenyhetene om «føflekkreft» og viser separat legemidlene i NOTxGNN-databasen der de predikerte indikasjonene omfatter denne sykdommen, og dem der den opprinnelige indikasjonen nevner den.
 </div>
 
 <div class="related-drugs-card">
@@ -41,7 +41,15 @@ Denne siden samler de siste helsenyhetene om «melanom» og viser separat legemi
 </ul>
 </div>
 
-## Relaterte nyheter (7)
+## Relaterte nyheter (8)
+
+### [(+) Norsk studie med lovende behandlingsresultater for føflekkreft - Dagens Medisin](https://news.google.com/rss/articles/CBMizAFBVV95cUxNN3cyUFMtNVZ5aXpaNEdFSVRoeWR3SGluYmg4dUhQekVYSmFiR3NIaDV3MFU2TXAzdFo2dUw2NGZWSjRVYzZlXzdKU3Z3ZmluRTBnTGRWSnlwa1owbGxsbkZNdmlCYVhRV3ZrcW1DX3c2a09GV3VVaG9fa0xXMV9qT3RaUG9xR3ZOQjNCeURGeVJHTURYSjY0RUYtMzZRc3VKbkFNTGRmUVhQZjFaMW9FT2d6UzRLUENnOGI1NnQ4X1EyUW9EaVZud1F5ci0?oc=5)
+
+2026-12-28
+
+Kilde: [Dagens Medisin](https://news.google.com/rss/articles/CBMizAFBVV95cUxNN3cyUFMtNVZ5aXpaNEdFSVRoeWR3SGluYmg4dUhQekVYSmFiR3NIaDV3MFU2TXAzdFo2dUw2NGZWSjRVYzZlXzdKU3Z3ZmluRTBnTGRWSnlwa1owbGxsbkZNdmlCYVhRV3ZrcW1DX3c2a09GV3VVaG9fa0xXMV9qT3RaUG9xR3ZOQjNCeURGeVJHTURYSjY0RUYtMzZRc3VKbkFNTGRmUVhQZjFaMW9FT2d6UzRLUENnOGI1NnQ4X1EyUW9EaVZud1F5ci0?oc=5)
+
+---
 
 ### [Melanom påvist fra en mørk lesjon på høyre tå.](https://news.google.com/rss/articles/CBMinwFBVV95cUxPOWNyV1djNGMzckRHMTlkZk1INUlVQ3J6S00tWUFHNnVqYXN1VWtlSDk0SU5IZGNrOHRiVEY3UlpXQkJfZGtRbVpMcWg5UEpPMFI0WTdfSURMQTNILVF0cmxXUXlsakVfdTBaamRZeGo2Z2pfZElENVg4SU9BLVNzLWtjX0g4RVNyQnNwZm1aMG9ONEJSLUpMUzd1ZDJOdEE?oc=5)
 
