@@ -1,17 +1,211 @@
 {
-  "last_updated": "2026-12-29T01:01:43.692212+00:00",
-  "total_count": 299,
-  "matched_count": 279,
+  "last_updated": "2026-12-29T08:11:16.845724+00:00",
+  "total_count": 294,
+  "matched_count": 281,
   "news": [
     {
-      "id": "af1a47c582e7",
-      "title": "– Jeg går nesten alltid fire fjelltopper før jobb",
-      "published": "2026-12-28T14:16:22+00:00",
-      "summary": "– Jeg går nesten alltid fire fjelltopper før jobb&nbsp;&nbsp;bygdanytt.no",
+      "id": "7099c3f415c1",
+      "title": "Vi behandler urinveisinfeksjon hver dag. Vi kan ikke forebygge at den blir alvorlig - Dagens Medisin",
+      "published": "2026-12-28T05:32:00+00:00",
+      "summary": "Vi behandler urinveisinfeksjon hver dag. Vi kan ikke forebygge at den blir alvorlig&nbsp;&nbsp;Dagens Medisin",
       "sources": [
         {
-          "name": "bygdanytt.no",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQb3hJcm5DQU8wTlpkcWs2V1dYRWFtbnZ5SktwNll5MEw3bzIyWXVlVGNZak9Kei1yTGJVRVdnMWlHMXFSd3RyNFppYk9acVlYMzFhWEJoU0prMjAxYkhkYi16S1VxSF9OSWVtelplNnZEYVlnTUhEaDBFeTB6OXJlb1pfSWVIbTljcUQ3cC1OS00wVnpPNkp5dkNuSEcyajd0Skdn?oc=5"
+          "name": "Dagens Medisin",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOQ1VtcklUanU3MHlNLXdYNWQ2N2RvTy12RVNJWHlDMm1oek5rZmYtOGZEUS1KbDFwSU9hQmw1eFhfRmVjZlVJZVg2VFROT0ZXcTVGN2xBazNfWDYtRE5YWkRyODZkUC03NEtwUGs3MnRsdV9FQzhIZkpQXzZWREItcUNaVjJ5cVhBalR2T1JaR080Ny1aNkRHc09ZRXl4QnFoRC1NOGozaTNLdFFvZHhZdkVweGlvQzI4bG1DbU9Ma25HZDFhUmhJRXhqY1Mxb254WFhJbHZJNjJsUVQ0WTRHR0o4NVdPNjlWeDE2bjBkcGoySXV3?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "urinary tract infection",
+          "keyword": "Urinveisinfeksjon"
+        }
+      ]
+    },
+    {
+      "id": "f33a0346baff",
+      "title": "Folkesykdom rammer stadig flere – nye medisiner kan gi revolusjon: – Vanvittige resultater",
+      "published": "2026-12-28T04:56:15+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Nettavisen",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQXzlTVFE4R1l5ZEJoeXFRX05YYXVLdDVWSE1Sc2xZVU8tbmM5bXhoWDJrVUFvWm9jSjhFMWQ5S29jNkFZRDRFTUpmS1RBS0lLekt4cHR5TXJaTWdaODRNTENPU0FSaloybmJRaWx0VjNUamtyUjlEdFJwYmJYTU93ZXpEdUZCT0gxOXppcFV4amJiU1NrakItSTVpYmJrbnZRS0hYLXFJRFlkQ2JnZFVTUnFIMWdDMEk5MWdQRXFwTFhPNVBoMlFaSS1YQVhiRWxtMWZiRkRMU1A4alEzelI3Mg?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "0e39ded59b24",
+      "title": "Sju råd for riktig bruk av medisiner kan redde liv",
+      "published": "2026-12-27T08:38:55+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Sol",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9qNHdZc0RjZzRGZVA2bWhUdnozYnJaNW1VVVhydUZUODNHaG1LdDhEeHp6eGNjeU1RU3JYU1J1VXJGQ1Y2LTNDS29yaFQ3TFRZN3phRXdldzA?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "d98f74066350",
+      "title": "Nettavisen, Helse | Lege advarer mot medisin «alle» bruker: – Veldig uheldig - Rana No",
+      "published": "2026-12-27T08:33:31+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Rana No",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSExuWXJXaVVuS01YNGpQa3F3UnUxeFF5dHkza1dTZ0NrZ1p6eHRQZWlXcGZIelJhRm9RXzg3b0hKSkswbE9tallfTmRRUnhGNEI1SUNwejFaYjVoQUpXNjhPdHM0VmF3dzVUS2RuYUM2ZGJhVjBSMENsQTlOWDZfNG5UMFRlRmZlT0w4YlhDQk8zZw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "49a3e8e2e505",
+      "title": "Modum, Kreft | Stine (48) og mamma Laila vant kampen sammen",
+      "published": "2026-12-26T17:00:00+00:00",
+      "summary": "Modum, Kreft | Stine (48) og mamma Laila vant kampen sammen&nbsp;&nbsp;Bygdeposten",
+      "sources": [
+        {
+          "name": "Bygdeposten",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbDdKMWJMTjRnTzJ1UDNkLXcwemstTElQbG5Kb0c5ODl5X0htcmNMcVRiNUFZMjRjVWpYYlFRSXJyOEFuc0pXM25Tb0x4V3JCZUMzdzB2T1BSVVZYUGZNdE92VUlYak5veDJBTktUN1VtUnpJN3JOTFcwaGo0VHN4QUQ0elVKcWpfMF9V?oc=5"
+        }
+      ],
+      "matched_keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kreft"
+        }
+      ]
+    },
+    {
+      "id": "13e25743c318",
+      "title": "Slår alarm om mangel på legemidler: – Krise - TV 2",
+      "published": "2026-12-25T18:23:51+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "TV 2",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUWdvam8tWlBsYmdVTW43MHp4d0hoenVja3Q2MmFXVzFlREk1R29ia041c1dMUGVLQ1lZVjZPZllBNUY2a2M3c0RDMHhMekY2NGJIZGJhdFh3SXhmVjdFU3h0STRZM0NGcFlJSVJ1a1g1ZmNmeVFISmozUXFkbGdGRE9Lcw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "381d72d0b594",
+      "title": "Helse, Drangedal | Tone (55) om kreftdiagnosen: – Jeg tenkte først og fremst praktisk",
+      "published": "2026-12-24T06:00:00+00:00",
+      "summary": "Helse, Drangedal | Tone (55) om kreftdiagnosen: – Jeg tenkte først og fremst praktisk&nbsp;&nbsp;Drangedalsposten",
+      "sources": [
+        {
+          "name": "Drangedalsposten",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNS05LZDljTUhhRnE2TExNeFYtcFlRWW1vN3p2Y2tMQ25QYUl1bGx4VmVWYS12VTFxUjZkY0RfTlV5cDJMc2ZhTktPTGtjTkpTTlBJQ3dwaHBLN1VTcnBSbVlQdi1GSEdUb2JWMHgyaE0wZlkyclJHMEhXMVRSSDJQZXNMNUhiS1RwaG1mMkNvMnllSi1KWGVvVGlCWkZEVnlFeDh3U29zRllKUUEw?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "daf456ab298e",
+      "title": "Øke behandlingsmulighetene for personer med sjeldne sykdommer.",
+      "published": "2026-12-24T03:14:07+00:00",
+      "summary": "Øke behandlingsmulighetene for personer med sjeldne sykdommer.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE50aUIxZHZHR3UxY1NiVkpOY3dWNU5GcWszclk3SUlnOTRyZTRwNVROYUQzS2ZGU1otU2o0blRETi1fUFRRYm5WaFlhQUh2NkZjVER4d2ZacUVxZUlZWEgzM2xMY2RYRi1BcUZCSlE3TGVBOGJTQ0hwUlhn?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "e0397e298de4",
+      "title": "Så mye bedre gikk det med menn som fikk statiner",
+      "published": "2026-12-23T23:06:47+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Forskning.no",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNDFqaUZlSVVTUTRhX1loLWhoZXRmTUpkVHl3cEZJU1hDLUJaYXZ1em5kMk9laWNfM2w1eW1WSmZBUXhrQ0tMMlNGdHRDLVRfWVItb1NCZnlkbW5fdDNXY0xTZ010OWRYUmN2RElicXNJVEFoanN2WWNXdU9hR3p5V19vcHBZRnFvRm9JekozNjhRQ3h2MWFHZHdESk5RN2xYYm8yYk92QUktTlBoN1p5eVlYSk1CYmR0QnlwYQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "74088abcff3d",
+      "title": "Helt tomme for viktig medisin: – Måttet sende kunder videre - Fredriksstad Blad",
+      "published": "2026-12-22T18:37:44+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Fredriksstad Blad",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNV1BpZHpZZ3VfbEVkeG0zSW1NVUYwRnNTTVo4Wk03d0hfSk1iSWp5bEVaZV9kWjlRY0k3VGRpam9hRFh4Q3NVY01lNHpxdDk0UWJkLVRBRU1aOHYxTFl2bnhQeEg3ajd6NGMzOTFXWHI5bDFSb0E3amp1akdVdE5qMEljS1VhN0NYT0RiNnJxNk5jRkR0?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "045a69caf1f7",
+      "title": "- Vi er bekymret",
+      "published": "2026-12-22T13:06:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "kk.no",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LNnZoVHNWZ1Ytelc5dDRpUkhHckNhZmtuM3dRejh0WFEzVjg0bTdGNkZHWm5QVmUyZFJfbWxfN3g0bzBLckNRNmlVR00tbExlZU5tZ3B2T0c0RGs?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "6c134132c3ae",
+      "title": "Sju kreftformer inne på yrkessykdomslista fra nyttår",
+      "published": "2026-12-22T12:51:52+00:00",
+      "summary": "Sju kreftformer inne på yrkessykdomslista fra nyttår&nbsp;&nbsp;Fagbladet",
+      "sources": [
+        {
+          "name": "Fagbladet",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNV2VjQ3pXelV2bW1MQTltcjhBMXB6VjVuT1lVRk5hRktOUGt1YzhqNnBuSFdZSlMzUlZJN1ZMOVo1M2hMUDJFbnVCaTdYS2RYTHJNZG02TXA2Uk9CcV8xLV9qUUsyWVpFUVdHWjNpZjBORmhSMUNWZE9sUEdraXpJWDBfVWVYY2NObVlBWmxsMUlHMUoxLXJz?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "d29fa4fc67ff",
+      "title": "Regelverket for legemiddelreklame er strengt. Men Novos kampanje er ikke nødvendigvis ulovlig.",
+      "published": "2026-12-11T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Aftenposten",
+          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONHJaYmlFd0hYQ0FfNFZ0RnlPbmV5U2FzMmVxTWxvQ2tXVW9WMGFJWVMtbnV5eXFzVlZXc3hBS3h6RDh0dWwzUUtsYkR1MFNaMjRwRkZCOExxQ2NOTkNIRTVISl9pQWlLOGNyX3hjVjdLckFpYjV2TjE0UWdFX0djWU1vSWVCLUF1YUZnbGNjSTJIUGhqRlVOMkpEUEE4S2JXa1h3WnFPaXNCX2d5OVFYOEFjZEhQQ29BZTNSTk1HTXVidjBjc0p6TmdadUFfNTZDUFRfUmFqVG5KVW9TWmc?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "3f0ea11e15fb",
+      "title": "(+) – Et detektivarbeid å finne ut hvilke legemidler en pasient faktisk bruker - Dagens Medisin",
+      "published": "2026-12-11T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "Dagens Medisin",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPYjVIVzU1WXMxWlBiMkhQQzFhU3MxZnRweFd6VXBLSmNZNEFraDNiaGZYZUZiN25XNmgxNVA1X2lUYy1JR25pTnNKdklublpUNFBYdHBkYWFuLVQ4enh1bnNOUmlxbmV2Z1pKajJLcTAtWlJpTkJBbDJGVlZXRzJKeUs4eUIyVnI3NWF6NnlDZVA1Nnh2Sm1yelNzQmNaSFM2dmZxWFFwRkVaN1k4YUotc3F5M0l6clJEYjMwbzNDMjZoa3NkZ1VSMHVGVG9nalJYN2JzTER4XzQ0UQ?oc=5"
+        }
+      ],
+      "matched_keywords": []
+    },
+    {
+      "id": "a0cb45659221",
+      "title": "Kronikk : Norge bør satse på legemidler fra havet",
+      "published": "2026-12-07T08:00:00+00:00",
+      "summary": "",
+      "sources": [
+        {
+          "name": "MEDWATCH.no",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE10SlJBbFhMOEt1SS1IUHEwUHB6dHVtZENEU0dNY3J1Ym5aal8zRHdBNGVlMW9xSk5ldUh4U3l3RENlZkZqSFlGbHU4ZV9zdlpBZlJoci1ZMTBZS1B6aWxoTWpQUS0?oc=5"
         }
       ],
       "matched_keywords": []
@@ -34,84 +228,6 @@
           "keyword": "føflekkreft"
         }
       ]
-    },
-    {
-      "id": "3746be03251e",
-      "title": "Over 7000 døde som følge av ebolautbruddet i Kongo - Dagens Medisin",
-      "published": "2026-12-28T09:23:26+00:00",
-      "summary": "Over 7000 døde som følge av ebolautbruddet i Kongo&nbsp;&nbsp;Dagens Medisin",
-      "sources": [
-        {
-          "name": "Dagens Medisin",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTWZ0VlA4MU1KTEhQU05MZDdlMTFMQXVwR3dKYTN0TFZ4a1MwQnV5SUkyLVN4a2IxdTJQbU1IejJCNFVSOTh2QWhmcW9RNkFTdkUxc1RFYTBGTHdhbjd5b09GTy1zX0ZnN3Y5YXpCWi1maXBwc0x0am5ZMGt4S1NvUllwWDJvNEdVbzcwTTFucTlDT3g5TUxJ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "f33a0346baff",
-      "title": "Folkesykdom rammer stadig flere – nye medisiner kan gi revolusjon: – Vanvittige resultater",
-      "published": "2026-12-28T04:56:15+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Nettavisen",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQXzlTVFE4R1l5ZEJoeXFRX05YYXVLdDVWSE1Sc2xZVU8tbmM5bXhoWDJrVUFvWm9jSjhFMWQ5S29jNkFZRDRFTUpmS1RBS0lLekt4cHR5TXJaTWdaODRNTENPU0FSaloybmJRaWx0VjNUamtyUjlEdFJwYmJYTU93ZXpEdUZCT0gxOXppcFV4amJiU1NrakItSTVpYmJrbnZRS0hYLXFJRFlkQ2JnZFVTUnFIMWdDMEk5MWdQRXFwTFhPNVBoMlFaSS1YQVhiRWxtMWZiRkRMU1A4alEzelI3Mg?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "4e41bea05b42",
-      "title": "Ny norsk behandling: –⁠ Jeg har blitt helt kreftfri",
-      "published": "2026-12-28T04:41:22+00:00",
-      "summary": "Ny norsk behandling: –⁠ Jeg har blitt helt kreftfri&nbsp;&nbsp;VG",
-      "sources": [
-        {
-          "name": "VG",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNTRwNXpEUXhBdVJBNkxYdXZaWWNxbDBVLTNtRFJEaWEyZ1JlamgxU1Q3S2ZTZmc3MDBTOUFwbUs0NG94OGNYV09nQWZZbWVwd3h4N0hxMnoyRUtoQjFGSnhoMm1XdmhOWU5lV1Y5Q1ZCUGZYQlpMSGtxbFBzb3owSXJSQzFJcEg2NVZBWWlrQTZVR1dSMWJyZmR3?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "04ca12adc87e",
-      "title": "Tomorrowland Thailand er over, men en ny livsånd blir gitt videre av Generasjon Z.",
-      "published": "2026-12-27T16:31:53+00:00",
-      "summary": "Tomorrowland Thailand er over, men en ny livsånd blir gitt videre av Generasjon Z.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSzUzdW5EVnBMcmt2bFhHNy1mTC15VGlHRkhVRnNxS2RXRVdIVzZxdGE3aXhqS0s5SHMwZElkaG5Eb2Rmd0MtX2xJTjVEbTZkWDdmM2tndEVTXzFiam5YZkdDOXhzdlJxWXdhbXl4aEF3a0ZCTVZDWTQzS056TnpVVFBiSHQwR3k1Vy11bTVtaDZnaXhnR0RzZ3R3Y1VCN251Yjc1d21sdkJDZw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "2b02f8279ebb",
-      "title": "OSAD og en gruppe vietnamesiske KOL-er sjekker inn på helse- og velværeområdet på Tomorrowland.",
-      "published": "2026-12-27T14:51:49+00:00",
-      "summary": "OSAD og en gruppe vietnamesiske KOL-er sjekker inn på helse- og velværeområdet på Tomorrowland.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMkVaNURGc0lYTVRzN2hZRDcyRS00OUZVcWNxbVcyQmI4Q3c0R1RsMnFIWTlMeG9Cd2Y4QWE0WWlOSmZCTEpqU213TmhGRUstQnppTHF3MWliSWd6cU9YTmo5N2ZHY282aEE1SnFWcTJtTnpSUXJYLXNBeWVteHZKa3BjUzBIN2RTblVXUUxWNUxwb1pFbGFqYWJB?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "0e39ded59b24",
-      "title": "Sju råd for riktig bruk av medisiner kan redde liv",
-      "published": "2026-12-27T08:38:55+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Sol",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9qNHdZc0RjZzRGZVA2bWhUdnozYnJaNW1VVVhydUZUODNHaG1LdDhEeHp6eGNjeU1RU3JYU1J1VXJGQ1Y2LTNDS29yaFQ3TFRZN3phRXdldzA?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "4de91daf113e",
@@ -150,175 +266,6 @@
           "keyword": "kreft"
         }
       ]
-    },
-    {
-      "id": "ce82d0b38f49",
-      "title": "Thomas (53) trodde aldri han skulle komme tilbake: – De visste ikke om jeg kom til å bli frisk eller ikke",
-      "published": "2026-12-26T18:24:14+00:00",
-      "summary": "Thomas (53) trodde aldri han skulle komme tilbake: – De visste ikke om jeg kom til å bli frisk eller ikke&nbsp;&nbsp;Gjesdalbuen",
-      "sources": [
-        {
-          "name": "Gjesdalbuen",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVElmbDRLZTE0ODBCalk3S3pfOXhfTWlUcW40eE5RMWVDdkNNX2hwdE5NYW10ZkVSQmxWaEJ0NEp0anQ5dTBuU1hxdjNCMjE4SldmMExmb0dxUjRNUEs3WjRuSnV1RVJ1S3hSaFhBODNyLW03X1kyd3dXQkMyTG5CazhLTVJEVV9PYmVvVEtEek1KejRZUVc3MlRrQ1hLS2dvT0c5cnJKejg3aU1ONjBaTjZDQUpiME9DYnZxX0pGQzA5dHZzOUVmdXZpV1ZpcE5YcndR?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "13e25743c318",
-      "title": "Slår alarm om mangel på legemidler: – Krise - TV 2",
-      "published": "2026-12-25T18:23:51+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "TV 2",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUWdvam8tWlBsYmdVTW43MHp4d0hoenVja3Q2MmFXVzFlREk1R29ia041c1dMUGVLQ1lZVjZPZllBNUY2a2M3c0RDMHhMekY2NGJIZGJhdFh3SXhmVjdFU3h0STRZM0NGcFlJSVJ1a1g1ZmNmeVFISmozUXFkbGdGRE9Lcw?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "5418ca57bb9a",
-      "title": "HPV-risiko hos kvinner under 40: Ikke la misforståelser føre til at du sier «hvis bare».",
-      "published": "2026-12-25T11:55:25+00:00",
-      "summary": "HPV-risiko hos kvinner under 40: Ikke la misforståelser føre til at du sier «hvis bare».&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVVZzYk5fYnpYTlAzUHBVUGFPZlc4N3dRY2FlYXdNZGJvOGdKdzIyb0ZxdnFZZTVibkZtVmh2ZVRNS0Q3VzFfdkhnTmMwUkZzX2Q0SVduZUlhUHRwSE5NVVZSc0hJNXp0V1o0OTFKM0FlcTVxNG84LWh4dzNDU3RrQjN6UlMxcEFIckxSQWM5bzI2ckMxeERYdjh5Yms?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "1906eb833e92",
-      "title": "Helse, Personlig historie | Flekken var stor som ei krone – nå har Brita vært gjennom tolv operasjoner - Avisa Nordland",
-      "published": "2026-12-25T09:59:48+00:00",
-      "summary": "Helse, Personlig historie | Flekken var stor som ei krone – nå har Brita vært gjennom tolv operasjoner&nbsp;&nbsp;Avisa Nordland",
-      "sources": [
-        {
-          "name": "Avisa Nordland",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUzVtNVFZMTBhMC13azlGbXVnQURPcFV2WUpKaEdMcF9wOXhPZmlRZjl4SG0tUFdlRDZfMzhWTnZqaC0xQmtUY3dSMGFudm53eTBrRFExLTFveUdlUkFkeG14TWxxcGRjQVJJbURHU1ZsMmFna3RiWnp5YUsyeDVjOF9fN2Vkd1VnOGhURkhlWDRmdFZYUEFtaTVzTks2dWsxaFJMQktB?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "c2a0174f2b3e",
-      "title": "Lege advarer mot medisin «alle» bruker: – Veldig uheldig - Sandefjords Blad",
-      "published": "2026-12-25T07:20:39+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Sandefjords Blad",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaFJqdjlGaU1scTZDWFhZQy1YTG5OY1dXS3JvX3lBMzRjd0FUcFNaTC0ybDNtclhyS01PTFNqbE1PdHNjUXY1S05peGQ3NzRkZGdZbG1YVFhaUVl2ck5QWHVmS2gwMnpkd2xVaE1RU3hTMnBsZUpSNVdFMEthVEotWHhBRERYeDhYUHRV?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "e0397e298de4",
-      "title": "Så mye bedre gikk det med menn som fikk statiner",
-      "published": "2026-12-23T23:06:47+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Forskning.no",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNDFqaUZlSVVTUTRhX1loLWhoZXRmTUpkVHl3cEZJU1hDLUJaYXZ1em5kMk9laWNfM2w1eW1WSmZBUXhrQ0tMMlNGdHRDLVRfWVItb1NCZnlkbW5fdDNXY0xTZ010OWRYUmN2RElicXNJVEFoanN2WWNXdU9hR3p5V19vcHBZRnFvRm9JekozNjhRQ3h2MWFHZHdESk5RN2xYYm8yYk92QUktTlBoN1p5eVlYSk1CYmR0QnlwYQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "fbc617d86d5b",
-      "title": "Ny kreftstudie vekker oppsikt – Forbergskog er blant de største eierne",
-      "published": "2026-12-23T06:28:53+00:00",
-      "summary": "Ny kreftstudie vekker oppsikt – Forbergskog er blant de største eierne&nbsp;&nbsp;banett.no",
-      "sources": [
-        {
-          "name": "banett.no",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUERvWHg2NmxFR2I1bXVPajJBNjZoWWRjeUdxYmthbzBRTlNBVWd2SWZYVEhTU2wzOFgySmZwZHlEODZOSm1XRXVRVUdxY2M2UFBHSmwtV05yYVB2TUxBaWgzZmJicEhnVURvVUxFVmo5aUQyN0wxa0lPWnNMYzdLN3haWTg5anVfMzVIQjQyRmVHY21aTERqUHgwdUNzeEo2T1FpSFB4VVMtRzhZeFdHM1NLYmZGblN5?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "7799b1e931e9",
-      "title": "Nye funn om matallergi hos barn",
-      "published": "2026-12-22T23:01:36+00:00",
-      "summary": "Nye funn om matallergi hos barn&nbsp;&nbsp;Forskning.no",
-      "sources": [
-        {
-          "name": "Forskning.no",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQejA0QlpJSkxQdENoclVoRFhfR0xNeWsyMWlmN0xEamt5cThLRmE4OGpMTmQza2pNekV4OFNpVWY0RmpnUUUxdGpzQzhTUTdkUmEwTERMaXZPNjQ4QXJvdC1wNnlUVGt1ekZnREtKNXJZVGw3Z0VIckhPekVRYmkwTDhiSFJhVHdYbmhFNVRpaWFmQ0lB?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "74088abcff3d",
-      "title": "Helt tomme for viktig medisin: – Måttet sende kunder videre - Fredriksstad Blad",
-      "published": "2026-12-22T18:37:44+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Fredriksstad Blad",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNV1BpZHpZZ3VfbEVkeG0zSW1NVUYwRnNTTVo4Wk03d0hfSk1iSWp5bEVaZV9kWjlRY0k3VGRpam9hRFh4Q3NVY01lNHpxdDk0UWJkLVRBRU1aOHYxTFl2bnhQeEg3ajd6NGMzOTFXWHI5bDFSb0E3amp1akdVdE5qMEljS1VhN0NYT0RiNnJxNk5jRkR0?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "045a69caf1f7",
-      "title": "- Vi er bekymret",
-      "published": "2026-12-22T13:06:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "kk.no",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LNnZoVHNWZ1Ytelc5dDRpUkhHckNhZmtuM3dRejh0WFEzVjg0bTdGNkZHWm5QVmUyZFJfbWxfN3g0bzBLckNRNmlVR00tbExlZU5tZ3B2T0c0RGs?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "bb61a394d84e",
-      "title": "Norway",
-      "published": "2026-12-22T08:57:38+00:00",
-      "summary": "Norway&nbsp;&nbsp;www.sobi.com",
-      "sources": [
-        {
-          "name": "www.sobi.com",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeklmR1B6VGdPMHJtSGJnS3lCX3J4TEEtdjV4OHowSHFCNTNoekZteGRLV0FoQ0dfdkJNTGcyd3VtZHlIQlJCLWN6YWU5ZmREOTRJOWl1RVpsWlJ0Z2M4cm43RGgxamtHbDZlSnFBYy1pNl9URHlMN1psbVZ4NEtJVVJ1anp0WVVy?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "3f0ea11e15fb",
-      "title": "(+) – Et detektivarbeid å finne ut hvilke legemidler en pasient faktisk bruker - Dagens Medisin",
-      "published": "2026-12-11T08:00:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "Dagens Medisin",
-          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPYjVIVzU1WXMxWlBiMkhQQzFhU3MxZnRweFd6VXBLSmNZNEFraDNiaGZYZUZiN25XNmgxNVA1X2lUYy1JR25pTnNKdklublpUNFBYdHBkYWFuLVQ4enh1bnNOUmlxbmV2Z1pKajJLcTAtWlJpTkJBbDJGVlZXRzJKeUs4eUIyVnI3NWF6NnlDZVA1Nnh2Sm1yelNzQmNaSFM2dmZxWFFwRkVaN1k4YUotc3F5M0l6clJEYjMwbzNDMjZoa3NkZ1VSMHVGVG9nalJYN2JzTER4XzQ0UQ?oc=5"
-        }
-      ],
-      "matched_keywords": []
-    },
-    {
-      "id": "a0cb45659221",
-      "title": "Kronikk : Norge bør satse på legemidler fra havet",
-      "published": "2026-12-07T08:00:00+00:00",
-      "summary": "",
-      "sources": [
-        {
-          "name": "MEDWATCH.no",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE10SlJBbFhMOEt1SS1IUHEwUHB6dHVtZENEU0dNY3J1Ym5aal8zRHdBNGVlMW9xSk5ldUh4U3l3RENlZkZqSFlGbHU4ZV9zdlpBZlJoci1ZMTBZS1B6aWxoTWpQUS0?oc=5"
-        }
-      ],
-      "matched_keywords": []
     },
     {
       "id": "c57833fef129",

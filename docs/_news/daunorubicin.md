@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Daunorubicin. 10 predikerte indikasjoner."
 permalink: /news/daunorubicin/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Nyheter om Daunorubicin
@@ -81,6 +81,16 @@ Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxQX2hTWFd
 <span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Hodgkins lymfom (Hodgkins lymphoma)» (L3)</span>
 
 Kilde: [ht.no](https://news.google.com/rss/articles/CBMipAFBVV95cUxOT2JDM0Fjc1dVNGsyUGZEVzQtSl95Y3QwNUEzREpKRHZxMFZGS1pZY2hKVkh2OWRYaWVsSmFUSVVXV1hlQXhWWE92V0xhTWt6ektqa0FabmFVV3c5WjQ2RUpPLXNCTFZmdzdmaFpBaTF2cUc5R2tFaEQ2ejY0b3llSmkwd2c3aEhGVWNJV0JPS0U3QWphZHBYVzhTZ2FlRGR1ZEVQWQ?oc=5)
+
+---
+
+### [Modum, Kreft | Stine (48) og mamma Laila vant kampen sammen](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbDdKMWJMTjRnTzJ1UDNkLXcwemstTElQbG5Kb0c5ODl5X0htcmNMcVRiNUFZMjRjVWpYYlFRSXJyOEFuc0pXM25Tb0x4V3JCZUMzdzB2T1BSVVZYUGZNdE92VUlYak5veDJBTktUN1VtUnpJN3JOTFcwaGo0VHN4QUQ0elVKcWpfMF9V?oc=5)
+
+2026-12-26 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Hodgkins lymfom (Hodgkins lymphoma)» (L3)</span>
+
+Kilde: [Bygdeposten](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbDdKMWJMTjRnTzJ1UDNkLXcwemstTElQbG5Kb0c5ODl5X0htcmNMcVRiNUFZMjRjVWpYYlFRSXJyOEFuc0pXM25Tb0x4V3JCZUMzdzB2T1BSVVZYUGZNdE92VUlYak5veDJBTktUN1VtUnpJN3JOTFcwaGo0VHN4QUQ0elVKcWpfMF9V?oc=5)
 
 ---
 
@@ -531,16 +541,6 @@ Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxNYkYyeGx
 <span class="news-basis">Sammenheng: “svulst” → predikert indikasjon «Hodgkins lymfom (Hodgkins lymphoma)» (L3)</span>
 
 Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZmlBelhWQlEzVUpIR0hGUGxaMU94XzVIejR5M3dSWlFJbURQVEpINUNwOGtpNllnZjNzaGxhTHJaMGRPd2MzQ3RyYkwzNzZQY1haSV9wLTlid2tEMmNyMDVZSmZrU0l5bFpsQ0ozeUEwTk9LMWNNdVdxRTBxUU1YRS1LX3J4enp3RzRIMTdad3Bha2l6blhNTU40Ny1TRGdCR2xGRUc4Vk0?oc=5)
-
----
-
-### [En 66 år gammel mann oppdaget at han hadde metastatisk kreft i bukspyttkjertelen basert på to symptomer mange vietnamesere overser.](https://news.google.com/rss/articles/CBMirAFBVV95cUxNSU9QUE0zMFFvam1pbnVpNWZiR1JLMmVsSG5jRUY4M09fMFZneGhuaVduXzhlQXBsWnBmdVVGU0VRRnNCbjZGYlNlQlBkWHNqRktlblhPQlB3TkZUbTd4bVd6d0NoVWpGUVNQeGphdDhYMXhhMXUtUDdRWGMweG5Bb2xEUU43NEsxaDZmcExMdHBaZXduUXY0Zm1pRXdTNnV5SUFSS2RrQWxJQzhF?oc=5)
-
-2026-12-02 <span class="news-indication-tag">kreft</span> <span class="news-indication-tag">metastatisk kreft</span>
-
-<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Hodgkins lymfom (Hodgkins lymphoma)» (L3)</span>
-
-Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxNSU9QUE0zMFFvam1pbnVpNWZiR1JLMmVsSG5jRUY4M09fMFZneGhuaVduXzhlQXBsWnBmdVVGU0VRRnNCbjZGYlNlQlBkWHNqRktlblhPQlB3TkZUbTd4bVd6d0NoVWpGUVNQeGphdDhYMXhhMXUtUDdRWGMweG5Bb2xEUU43NEsxaDZmcExMdHBaZXduUXY0Zm1pRXdTNnV5SUFSS2RrQWxJQzhF?oc=5)
 
 ---
 

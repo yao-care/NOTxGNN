@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Ofatumumab. 4 predikerte indikasjoner."
 permalink: /news/ofatumumab/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Nyheter om Ofatumumab
@@ -105,6 +105,16 @@ Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxQX2hTWFd
 <span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
 
 Kilde: [ht.no](https://news.google.com/rss/articles/CBMipAFBVV95cUxOT2JDM0Fjc1dVNGsyUGZEVzQtSl95Y3QwNUEzREpKRHZxMFZGS1pZY2hKVkh2OWRYaWVsSmFUSVVXV1hlQXhWWE92V0xhTWt6ektqa0FabmFVV3c5WjQ2RUpPLXNCTFZmdzdmaFpBaTF2cUc5R2tFaEQ2ejY0b3llSmkwd2c3aEhGVWNJV0JPS0U3QWphZHBYVzhTZ2FlRGR1ZEVQWQ?oc=5)
+
+---
+
+### [Modum, Kreft | Stine (48) og mamma Laila vant kampen sammen](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbDdKMWJMTjRnTzJ1UDNkLXcwemstTElQbG5Kb0c5ODl5X0htcmNMcVRiNUFZMjRjVWpYYlFRSXJyOEFuc0pXM25Tb0x4V3JCZUMzdzB2T1BSVVZYUGZNdE92VUlYak5veDJBTktUN1VtUnpJN3JOTFcwaGo0VHN4QUQ0elVKcWpfMF9V?oc=5)
+
+2026-12-26 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
+
+Kilde: [Bygdeposten](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbDdKMWJMTjRnTzJ1UDNkLXcwemstTElQbG5Kb0c5ODl5X0htcmNMcVRiNUFZMjRjVWpYYlFRSXJyOEFuc0pXM25Tb0x4V3JCZUMzdzB2T1BSVVZYUGZNdE92VUlYak5veDJBTktUN1VtUnpJN3JOTFcwaGo0VHN4QUQ0elVKcWpfMF9V?oc=5)
 
 ---
 
@@ -525,16 +535,6 @@ Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd2JITXB
 <span class="news-basis">Sammenheng: “spredning” → predikert indikasjon «metastatic neoplasm» (L5)</span>
 
 Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxOWEFNQkVFc25jWjFCdllUZDJxLUx5V2w3Nm5wa0t6Mms3WnZFaHJORV8xalRsUHlXNWtoRzFtQzBHdHpGODRzMFJ6ZXI0SkNWRFgtOEpJUXdUTklKdTc1V1dUWkVxaE5kb3FDbmNTNFRLY2xYWUJBckd1Znp1bEgtVTlvMWRjZw?oc=5)
-
----
-
-### [En 18 år gammel jente hadde en svulst i nærheten av øyet; leger fra to sykehus samarbeidet om operasjonen.](https://news.google.com/rss/articles/CBMingFBVV95cUxPcjRyZGZRdXZwOXNjLWRtazNfSlBfVFYycWxwX2x1Qy1TeEdvZGpZbDlvN1FlLVVJZmVoUlIyU3RtS3JmRW9yQ1dtZ2dqdUp4Rk5ndXRXdWx0anVMYk42RTBjUnlJdG1Gd0U2RU56Mm5CdUpPdUl6bUpvYmY1dEprMTZvMHQzNnd5NWJyalFmbFFFZVliampNZ0U3LVVhQQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">svulst</span>
-
-<span class="news-basis">Sammenheng: “svulst” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
-
-Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPcjRyZGZRdXZwOXNjLWRtazNfSlBfVFYycWxwX2x1Qy1TeEdvZGpZbDlvN1FlLVVJZmVoUlIyU3RtS3JmRW9yQ1dtZ2dqdUp4Rk5ndXRXdWx0anVMYk42RTBjUnlJdG1Gd0U2RU56Mm5CdUpPdUl6bUpvYmY1dEprMTZvMHQzNnd5NWJyalFmbFFFZVliampNZ0U3LVVhQQ?oc=5)
 
 ---
 

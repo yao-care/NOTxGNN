@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om kreft (cancer). 50 saker, 20 relaterte legemidler."
 permalink: /news/cancer/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-29
 ---
 
 # Nyheter om kreft (cancer)
@@ -79,6 +79,14 @@ Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxQX2hTWFd
 2026-12-26
 
 Kilde: [ht.no](https://news.google.com/rss/articles/CBMipAFBVV95cUxOT2JDM0Fjc1dVNGsyUGZEVzQtSl95Y3QwNUEzREpKRHZxMFZGS1pZY2hKVkh2OWRYaWVsSmFUSVVXV1hlQXhWWE92V0xhTWt6ektqa0FabmFVV3c5WjQ2RUpPLXNCTFZmdzdmaFpBaTF2cUc5R2tFaEQ2ejY0b3llSmkwd2c3aEhGVWNJV0JPS0U3QWphZHBYVzhTZ2FlRGR1ZEVQWQ?oc=5)
+
+---
+
+### [Modum, Kreft | Stine (48) og mamma Laila vant kampen sammen](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbDdKMWJMTjRnTzJ1UDNkLXcwemstTElQbG5Kb0c5ODl5X0htcmNMcVRiNUFZMjRjVWpYYlFRSXJyOEFuc0pXM25Tb0x4V3JCZUMzdzB2T1BSVVZYUGZNdE92VUlYak5veDJBTktUN1VtUnpJN3JOTFcwaGo0VHN4QUQ0elVKcWpfMF9V?oc=5)
+
+2026-12-26
+
+Kilde: [Bygdeposten](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbDdKMWJMTjRnTzJ1UDNkLXcwemstTElQbG5Kb0c5ODl5X0htcmNMcVRiNUFZMjRjVWpYYlFRSXJyOEFuc0pXM25Tb0x4V3JCZUMzdzB2T1BSVVZYUGZNdE92VUlYak5veDJBTktUN1VtUnpJN3JOTFcwaGo0VHN4QUQ0elVKcWpfMF9V?oc=5)
 
 ---
 
@@ -439,14 +447,6 @@ Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZmlBelh
 2026-12-02
 
 Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxNSU9QUE0zMFFvam1pbnVpNWZiR1JLMmVsSG5jRUY4M09fMFZneGhuaVduXzhlQXBsWnBmdVVGU0VRRnNCbjZGYlNlQlBkWHNqRktlblhPQlB3TkZUbTd4bVd6d0NoVWpGUVNQeGphdDhYMXhhMXUtUDdRWGMweG5Bb2xEUU43NEsxaDZmcExMdHBaZXduUXY0Zm1pRXdTNnV5SUFSS2RrQWxJQzhF?oc=5)
-
----
-
-### [En 56 år gammel kvinne oppdaget at hun hadde tre typer kreft samtidig, basert på symptomer mange overser.](https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ0N4YmxHYXRXeENqVkFqTXlaWXlFMXhKT1RLTDhEWXpEcmYwT1FPSVMybHBhUjI0cFpQbDlMRGhwZWVfWlItMW00SG4xUUxyRzZoVVNvakZmOFlQNDFvT0xhUC12aHV2UWRpekNhY2lSNnVoM3ktenJDZ2R6UzZrQWRFYk9PU2xUcHFMRnNJczZZNlR2RC1ObnFqeS00dkNFYUZBdmdwa2dfbU9vSm05bXFvOWZvdTg?oc=5)
-
-2026-12-01
-
-Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ0N4YmxHYXRXeENqVkFqTXlaWXlFMXhKT1RLTDhEWXpEcmYwT1FPSVMybHBhUjI0cFpQbDlMRGhwZWVfWlItMW00SG4xUUxyRzZoVVNvakZmOFlQNDFvT0xhUC12aHV2UWRpekNhY2lSNnVoM3ktenJDZ2R6UzZrQWRFYk9PU2xUcHFMRnNJczZZNlR2RC1ObnFqeS00dkNFYUZBdmdwa2dfbU9vSm05bXFvOWZvdTg?oc=5)
 
 ---
 

@@ -1075,6 +1075,18 @@
       "count": 24
     }
   ],
+  "/drugs/micafungin/": [
+    {
+      "url": "/news/micafungin/",
+      "title": "Nyheter om Micafungin",
+      "count": 1
+    },
+    {
+      "url": "/news/urinary-tract-infection/",
+      "title": "Nyheter om Urinveisinfeksjon (urinary tract infection)",
+      "count": 1
+    }
+  ],
   "/drugs/mometasone/": [
     {
       "url": "/news/mometasone/",
