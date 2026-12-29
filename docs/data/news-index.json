@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T16:22:11.151995+00:00",
+  "generated": "2026-12-29T01:01:43.842943+00:00",
   "count": 279,
   "news": [
     {
@@ -28,32 +28,48 @@
       ]
     },
     {
-      "id": "c57833fef129",
-      "title": "Sykdom, Multippel sklerose (MS) | Sykdommen stanser ikke Stig: – Har gått på noen smeller - Indre Akershus Blad",
-      "published": "2026-12-27T19:00:00+00:00",
+      "id": "4de91daf113e",
+      "title": "Alopecia, Hårtap | Leah (15) mistet alt håret i løpet av to måneder",
+      "published": "2026-12-27T07:02:07+00:00",
       "sources": [
         {
-          "name": "Indre Akershus Blad",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPLXNEYmlWRmNMY0xsUnpMaUFtdTBVR1oyRk1waUYxVWw4VUFJbVZTbDk4cHNlbTZqNWVKSWdEajEyWFFaX2lpSE1uTDFwbXhqd3pIMnM3YmJNSFpYR3R4NkpacnFNVlNlNVpmdzFmbkhoSkF1ZWs0d1AtV2JzeW1fQ09XbW1FSExERWQ1S0xEUm4?oc=5"
+          "name": "Nordlys",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ01LQU1HQzM5Q3UxTmFFTElNYlUyYWhTNW5sSEJXZWFWMUFKZ2FWdElSMHRHa2JFWllvODBNdlVmYzY0dFNZcWZDTVhJOFVGUDdUZnRrem1oOFhvbWV5aXR4NXJNMUEwQ2RPb3NqS0ltQXBRcFI5Sm85ZGN1SkV0anVFOEVLUXVtMldj?oc=5"
         }
       ],
       "keywords": [
         {
           "type": "indication",
-          "name": "multiple sclerosis",
-          "keyword": "multippel sklerose",
-          "related_drugs": []
+          "name": "alopecia",
+          "keyword": "alopecia",
+          "related_drugs": [
+            {
+              "slug": "atosiban",
+              "name": "Atosiban",
+              "url": "/drugs/atosiban/"
+            },
+            {
+              "slug": "bimatoprost",
+              "name": "Bimatoprost",
+              "url": "/drugs/bimatoprost/"
+            },
+            {
+              "slug": "varenicline",
+              "name": "Varenicline",
+              "url": "/drugs/varenicline/"
+            }
+          ]
         }
       ]
     },
     {
-      "id": "0275cca75f53",
-      "title": "Mann oppdager kreft fra en svart flekk på tåen sin",
-      "published": "2026-12-27T01:08:10+00:00",
+      "id": "2359e5d3c055",
+      "title": "(+) Bjørnar (74) mistet kona til kreft – 15 år senere fikk han selv kreft",
+      "published": "2026-12-26T20:00:00+00:00",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQX2hTWFdCZkhjZTY5MnA0SHVUcXAyR3lOcU9pNVpIUnFBLXYzS21jRmo1VktzWWRJM2FIb25CdmFYS2ZiM1JtTklQbDFGX0hHdTcyWF9FZDM1NjBGOVlWTDdLLURUY0lMMHI0OTNtWTZCUml4c29kNEstcGRza0l3NzREWEVWN00?oc=5"
+          "name": "ht.no",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOT2JDM0Fjc1dVNGsyUGZEVzQtSl95Y3QwNUEzREpKRHZxMFZGS1pZY2hKVkh2OWRYaWVsSmFUSVVXV1hlQXhWWE92V0xhTWt6ektqa0FabmFVV3c5WjQ2RUpPLXNCTFZmdzdmaFpBaTF2cUc5R2tFaEQ2ejY0b3llSmkwd2c3aEhGVWNJV0JPS0U3QWphZHBYVzhTZ2FlRGR1ZEVQWQ?oc=5"
         }
       ],
       "keywords": [
@@ -162,13 +178,32 @@
       ]
     },
     {
-      "id": "2359e5d3c055",
-      "title": "(+) Bjørnar (74) mistet kona til kreft – 15 år senere fikk han selv kreft",
-      "published": "2026-12-26T20:00:00+00:00",
+      "id": "c57833fef129",
+      "title": "Sykdom, Multippel sklerose (MS) | Sykdommen stanser ikke Stig: – Har gått på noen smeller - Indre Akershus Blad",
+      "published": "2026-12-27T19:00:00+00:00",
       "sources": [
         {
-          "name": "ht.no",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOT2JDM0Fjc1dVNGsyUGZEVzQtSl95Y3QwNUEzREpKRHZxMFZGS1pZY2hKVkh2OWRYaWVsSmFUSVVXV1hlQXhWWE92V0xhTWt6ektqa0FabmFVV3c5WjQ2RUpPLXNCTFZmdzdmaFpBaTF2cUc5R2tFaEQ2ejY0b3llSmkwd2c3aEhGVWNJV0JPS0U3QWphZHBYVzhTZ2FlRGR1ZEVQWQ?oc=5"
+          "name": "Indre Akershus Blad",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPLXNEYmlWRmNMY0xsUnpMaUFtdTBVR1oyRk1waUYxVWw4VUFJbVZTbDk4cHNlbTZqNWVKSWdEajEyWFFaX2lpSE1uTDFwbXhqd3pIMnM3YmJNSFpYR3R4NkpacnFNVlNlNVpmdzFmbkhoSkF1ZWs0d1AtV2JzeW1fQ09XbW1FSExERWQ1S0xEUm4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "multiple sclerosis",
+          "keyword": "multippel sklerose",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "0275cca75f53",
+      "title": "Mann oppdager kreft fra en svart flekk på tåen sin",
+      "published": "2026-12-27T01:08:10+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQX2hTWFdCZkhjZTY5MnA0SHVUcXAyR3lOcU9pNVpIUnFBLXYzS21jRmo1VktzWWRJM2FIb25CdmFYS2ZiM1JtTklQbDFGX0hHdTcyWF9FZDM1NjBGOVlWTDdLLURUY0lMMHI0OTNtWTZCUml4c29kNEstcGRza0l3NzREWEVWN00?oc=5"
         }
       ],
       "keywords": [
@@ -1290,41 +1325,6 @@
               "slug": "solriamfetol",
               "name": "Solriamfetol",
               "url": "/drugs/solriamfetol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4de91daf113e",
-      "title": "Alopecia, Hårtap | Leah (15) mistet alt håret i løpet av to måneder",
-      "published": "2026-12-27T07:02:07+00:00",
-      "sources": [
-        {
-          "name": "Nordlys",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ01LQU1HQzM5Q3UxTmFFTElNYlUyYWhTNW5sSEJXZWFWMUFKZ2FWdElSMHRHa2JFWllvODBNdlVmYzY0dFNZcWZDTVhJOFVGUDdUZnRrem1oOFhvbWV5aXR4NXJNMUEwQ2RPb3NqS0ltQXBRcFI5Sm85ZGN1SkV0anVFOEVLUXVtMldj?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "alopecia",
-          "keyword": "alopecia",
-          "related_drugs": [
-            {
-              "slug": "atosiban",
-              "name": "Atosiban",
-              "url": "/drugs/atosiban/"
-            },
-            {
-              "slug": "bimatoprost",
-              "name": "Bimatoprost",
-              "url": "/drugs/bimatoprost/"
-            },
-            {
-              "slug": "varenicline",
-              "name": "Varenicline",
-              "url": "/drugs/varenicline/"
             }
           ]
         }

@@ -1,71 +1,136 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-28T16:21:03.387900+00:00",
-  "count": 22,
+  "fetched_at": "2026-12-29T01:00:32.966765+00:00",
+  "count": 14,
   "queries": [
-    "malign nefrosklerose",
-    "malignt glaukom",
-    "malignt melanom",
-    "mangel på vitamin D",
-    "manisk bipolar lidelse",
-    "manisk episode",
-    "medial halscyste",
-    "median arcuate ligament-syndrom",
-    "megaloblastanemi",
-    "melanom",
-    "meningokokker",
-    "meningokokkinfeksjon",
-    "meningokokksepsis",
-    "mesoteliom i lungehinnen",
-    "metakromatisk leukodystrofi",
-    "metastaser",
-    "metastatisk kreft",
-    "methemoglobinemi",
-    "migrene",
-    "moderat multiminicore-sykdom med håndaffeksjon",
-    "monocyttleukemi",
-    "monoklonal gammopati",
-    "mononukleose",
-    "multippel sklerose",
-    "multippel systematrofi",
-    "munnsopp",
-    "mycosis fungoides",
-    "myelitt",
-    "mykoplasma",
-    "mykoplasmalungebetennelse",
-    "myofascielt smertesyndrom",
-    "myokardiskemi",
-    "myositt",
-    "månebarn",
-    "nefrogen diabetes insipidus",
-    "nefrotisk syndrom",
-    "neonatal hemokromatose",
-    "neovaskulært glaukom",
-    "nesehulesykdom",
-    "netthinnebetennelse",
-    "nevralgi",
-    "nevroblastom",
-    "nevrose",
-    "nevrotrofisk keratopati",
-    "normal brystlignende subtype av brystkarsinom",
-    "nyrebekkenbetennelse",
-    "nyrebekkenkreft",
-    "nyrecellekarsinom",
-    "nyrecellekreft",
-    "nyrekreft",
-    "okulær rosacea",
-    "onkologi",
-    "optikusnevritt",
-    "orbitacellulitt",
-    "osteitis deformans",
-    "overaktiv skjoldbruskkjertel",
-    "pankreatitt",
-    "parameningeal embryonal rabdomyosarkom",
-    "paranoid personlighetsforstyrrelse",
-    "paratyfoidfeber"
+    "duodenalsår",
+    "dystymi",
+    "eggledersvangerskap",
+    "ekinokokkose",
+    "eksem",
+    "eksokrin pankreasinsuffisiens",
+    "eksposisjonskeratitt",
+    "ekstrauterin graviditet",
+    "endogen depresjon",
+    "endometriepolypp",
+    "eosinofili-myalgi-syndrom",
+    "epidemisk keratokonjunktivitt",
+    "epiglottitt",
+    "erythroblastosis fetalis",
+    "faktor V-mangel",
+    "faktor XI-mangel",
+    "faktor XIII-mangel",
+    "falciparummalaria",
+    "falsk krupp",
+    "familiær horisontal blikkparese med progressiv skoliose",
+    "familiær middelhavsfeber",
+    "felint ervervet immunsviktsyndrom",
+    "fibroepitelial polypp",
+    "fibromyalgi",
+    "flassende hodebunn",
+    "flekkskallethet",
+    "flekkvis hårtap",
+    "flåttbåren borreliose",
+    "fokal stiv-lem-syndrom",
+    "forhøyet sinkkonsentrasjon i plasma",
+    "forsnevring i kransårene",
+    "forstadier til kreft",
+    "fototoksisk dermatitt",
+    "fototoksisk reaksjon",
+    "føflekkreft",
+    "galaktosemi",
+    "galleblæreadenoskvamøst karsinom",
+    "gallerefluks",
+    "glasslegemeavløsning",
+    "glasslegemeløsning",
+    "glossodyni",
+    "glykogenlagringssykdom",
+    "glykogenose",
+    "glykogenose type 1",
+    "godartet svulst i tungen",
+    "gonokokk-uretritt",
+    "gonoré",
+    "graviditetsassosiert osteoporose",
+    "grønn stær",
+    "gule stafylokokker",
+    "haleben smerter",
+    "helvetesild i øyet",
+    "hemangioendoteliom",
+    "hemofili",
+    "hemofili C",
+    "hemoglobin SC-sykdom",
+    "hemokromatose",
+    "hemolytisk uremisk syndrom",
+    "hemosiderose",
+    "hepatitt A"
   ],
   "failed": 5,
   "news": [
+    {
+      "id": "7799b1e931e9",
+      "title": "Nye funn om matallergi hos barn - Forskning.no",
+      "published": "2026-12-22T23:01:36+00:00",
+      "summary": "Nye funn om matallergi hos barn&nbsp;&nbsp;Forskning.no",
+      "sources": [
+        {
+          "name": "Forskning.no",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQejA0QlpJSkxQdENoclVoRFhfR0xNeWsyMWlmN0xEamt5cThLRmE4OGpMTmQza2pNekV4OFNpVWY0RmpnUUUxdGpzQzhTUTdkUmEwTERMaXZPNjQ4QXJvdC1wNnlUVGt1ekZnREtKNXJZVGw3Z0VIckhPekVRYmkwTDhiSFJhVHdYbmhFNVRpaWFmQ0lB?oc=5"
+        }
+      ],
+      "query": "eksem"
+    },
+    {
+      "id": "4de91daf113e",
+      "title": "Alopecia, Hårtap | Leah (15) mistet alt håret i løpet av to måneder - Nordlys",
+      "published": "2026-12-27T07:02:07+00:00",
+      "summary": "Alopecia, Hårtap | Leah (15) mistet alt håret i løpet av to måneder&nbsp;&nbsp;Nordlys",
+      "sources": [
+        {
+          "name": "Nordlys",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ01LQU1HQzM5Q3UxTmFFTElNYlUyYWhTNW5sSEJXZWFWMUFKZ2FWdElSMHRHa2JFWllvODBNdlVmYzY0dFNZcWZDTVhJOFVGUDdUZnRrem1oOFhvbWV5aXR4NXJNMUEwQ2RPb3NqS0ltQXBRcFI5Sm85ZGN1SkV0anVFOEVLUXVtMldj?oc=5"
+        }
+      ],
+      "query": "flekkvis hårtap"
+    },
+    {
+      "id": "04ca12adc87e",
+      "title": "Tomorrowland Thailand er over, men en ny livsånd blir gitt videre av Generasjon Z. - Vietnam.vn",
+      "published": "2026-12-27T16:31:53+00:00",
+      "summary": "Tomorrowland Thailand er over, men en ny livsånd blir gitt videre av Generasjon Z.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSzUzdW5EVnBMcmt2bFhHNy1mTC15VGlHRkhVRnNxS2RXRVdIVzZxdGE3aXhqS0s5SHMwZElkaG5Eb2Rmd0MtX2xJTjVEbTZkWDdmM2tndEVTXzFiam5YZkdDOXhzdlJxWXdhbXl4aEF3a0ZCTVZDWTQzS056TnpVVFBiSHQwR3k1Vy11bTVtaDZnaXhnR0RzZ3R3Y1VCN251Yjc1d21sdkJDZw?oc=5"
+        }
+      ],
+      "query": "forstadier til kreft"
+    },
+    {
+      "id": "2b02f8279ebb",
+      "title": "OSAD og en gruppe vietnamesiske KOL-er sjekker inn på helse- og velværeområdet på Tomorrowland. - Vietnam.vn",
+      "published": "2026-12-27T14:51:49+00:00",
+      "summary": "OSAD og en gruppe vietnamesiske KOL-er sjekker inn på helse- og velværeområdet på Tomorrowland.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMkVaNURGc0lYTVRzN2hZRDcyRS00OUZVcWNxbVcyQmI4Q3c0R1RsMnFIWTlMeG9Cd2Y4QWE0WWlOSmZCTEpqU213TmhGRUstQnppTHF3MWliSWd6cU9YTmo5N2ZHY282aEE1SnFWcTJtTnpSUXJYLXNBeWVteHZKa3BjUzBIN2RTblVXUUxWNUxwb1pFbGFqYWJB?oc=5"
+        }
+      ],
+      "query": "forstadier til kreft"
+    },
+    {
+      "id": "5418ca57bb9a",
+      "title": "HPV-risiko hos kvinner under 40: Ikke la misforståelser føre til at du sier «hvis bare». - Vietnam.vn",
+      "published": "2026-12-25T11:55:25+00:00",
+      "summary": "HPV-risiko hos kvinner under 40: Ikke la misforståelser føre til at du sier «hvis bare».&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVVZzYk5fYnpYTlAzUHBVUGFPZlc4N3dRY2FlYXdNZGJvOGdKdzIyb0ZxdnFZZTVibkZtVmh2ZVRNS0Q3VzFfdkhnTmMwUkZzX2Q0SVduZUlhUHRwSE5NVVZSc0hJNXp0V1o0OTFKM0FlcTVxNG84LWh4dzNDU3RrQjN6UlMxcEFIckxSQWM5bzI2ckMxeERYdjh5Yms?oc=5"
+        }
+      ],
+      "query": "forstadier til kreft"
+    },
     {
       "id": "af1a47c582e7",
       "title": "– Jeg går nesten alltid fire fjelltopper før jobb - bygdanytt.no",
@@ -77,7 +142,7 @@
           "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQb3hJcm5DQU8wTlpkcWs2V1dYRWFtbnZ5SktwNll5MEw3bzIyWXVlVGNZak9Kei1yTGJVRVdnMWlHMXFSd3RyNFppYk9acVlYMzFhWEJoU0prMjAxYkhkYi16S1VxSF9OSWVtelplNnZEYVlnTUhEaDBFeTB6OXJlb1pfSWVIbTljcUQ3cC1OS00wVnpPNkp5dkNuSEcyajd0Skdn?oc=5"
         }
       ],
-      "query": "malignt melanom"
+      "query": "føflekkreft"
     },
     {
       "id": "72efbb6677f6",
@@ -90,33 +155,33 @@
           "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNN3cyUFMtNVZ5aXpaNEdFSVRoeWR3SGluYmg4dUhQekVYSmFiR3NIaDV3MFU2TXAzdFo2dUw2NGZWSjRVYzZlXzdKU3Z3ZmluRTBnTGRWSnlwa1owbGxsbkZNdmlCYVhRV3ZrcW1DX3c2a09GV3VVaG9fa0xXMV9qT3RaUG9xR3ZOQjNCeURGeVJHTURYSjY0RUYtMzZRc3VKbkFNTGRmUVhQZjFaMW9FT2d6UzRLUENnOGI1NnQ4X1EyUW9EaVZud1F5ci0?oc=5"
         }
       ],
-      "query": "melanom"
+      "query": "føflekkreft"
     },
     {
-      "id": "ee155a6796a4",
-      "title": "Forskere fant en uventet kobling mellom grått hår og hudkreft - Sosialnytt.com",
-      "published": "2026-12-27T18:11:13+00:00",
-      "summary": "Forskere fant en uventet kobling mellom grått hår og hudkreft&nbsp;&nbsp;Sosialnytt.com",
+      "id": "3746be03251e",
+      "title": "Over 7000 døde som følge av ebolautbruddet i Kongo - Dagens Medisin",
+      "published": "2026-12-28T09:23:26+00:00",
+      "summary": "Over 7000 døde som følge av ebolautbruddet i Kongo&nbsp;&nbsp;Dagens Medisin",
       "sources": [
         {
-          "name": "Sosialnytt.com",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4wSXhkaURDTjFUMEFuaXlFU01GT0ZIOGIzc2tna0I5VGZCRGsyRHhGdHRMSEJPdnplbXFvbTJacEV5VnNFSWFkb0luOHVzYVFMR0c1SVlicG8?oc=5"
+          "name": "Dagens Medisin",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTWZ0VlA4MU1KTEhQU05MZDdlMTFMQXVwR3dKYTN0TFZ4a1MwQnV5SUkyLVN4a2IxdTJQbU1IejJCNFVSOTh2QWhmcW9RNkFTdkUxc1RFYTBGTHdhbjd5b09GTy1zX0ZnN3Y5YXpCWi1maXBwc0x0am5ZMGt4S1NvUllwWDJvNEdVbzcwTTFucTlDT3g5TUxJ?oc=5"
         }
       ],
-      "query": "melanom"
+      "query": "føflekkreft"
     },
     {
-      "id": "0275cca75f53",
-      "title": "Mann oppdager kreft fra en svart flekk på tåen sin - Vietnam.vn",
-      "published": "2026-12-27T01:08:10+00:00",
-      "summary": "Mann oppdager kreft fra en svart flekk på tåen sin&nbsp;&nbsp;Vietnam.vn",
+      "id": "4e41bea05b42",
+      "title": "Ny norsk behandling: –⁠ Jeg har blitt helt kreftfri - VG",
+      "published": "2026-12-28T04:41:22+00:00",
+      "summary": "Ny norsk behandling: –⁠ Jeg har blitt helt kreftfri&nbsp;&nbsp;VG",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQX2hTWFdCZkhjZTY5MnA0SHVUcXAyR3lOcU9pNVpIUnFBLXYzS21jRmo1VktzWWRJM2FIb25CdmFYS2ZiM1JtTklQbDFGX0hHdTcyWF9FZDM1NjBGOVlWTDdLLURUY0lMMHI0OTNtWTZCUml4c29kNEstcGRza0l3NzREWEVWN00?oc=5"
+          "name": "VG",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNTRwNXpEUXhBdVJBNkxYdXZaWWNxbDBVLTNtRFJEaWEyZ1JlamgxU1Q3S2ZTZmc3MDBTOUFwbUs0NG94OGNYV09nQWZZbWVwd3h4N0hxMnoyRUtoQjFGSnhoMm1XdmhOWU5lV1Y5Q1ZCUGZYQlpMSGtxbFBzb3owSXJSQzFJcEg2NVZBWWlrQTZVR1dSMWJyZmR3?oc=5"
         }
       ],
-      "query": "melanom"
+      "query": "føflekkreft"
     },
     {
       "id": "2359e5d3c055",
@@ -129,228 +194,59 @@
           "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOT2JDM0Fjc1dVNGsyUGZEVzQtSl95Y3QwNUEzREpKRHZxMFZGS1pZY2hKVkh2OWRYaWVsSmFUSVVXV1hlQXhWWE92V0xhTWt6ektqa0FabmFVV3c5WjQ2RUpPLXNCTFZmdzdmaFpBaTF2cUc5R2tFaEQ2ejY0b3llSmkwd2c3aEhGVWNJV0JPS0U3QWphZHBYVzhTZ2FlRGR1ZEVQWQ?oc=5"
         }
       ],
-      "query": "melanom"
+      "query": "føflekkreft"
     },
     {
-      "id": "6c134132c3ae",
-      "title": "Sju kreftformer inne på yrkessykdomslista fra nyttår - Fagbladet",
-      "published": "2026-12-22T12:51:52+00:00",
-      "summary": "Sju kreftformer inne på yrkessykdomslista fra nyttår&nbsp;&nbsp;Fagbladet",
+      "id": "fbc617d86d5b",
+      "title": "Ny kreftstudie vekker oppsikt – Forbergskog er blant de største eierne - banett.no",
+      "published": "2026-12-23T06:28:53+00:00",
+      "summary": "Ny kreftstudie vekker oppsikt – Forbergskog er blant de største eierne&nbsp;&nbsp;banett.no",
       "sources": [
         {
-          "name": "Fagbladet",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNV2VjQ3pXelV2bW1MQTltcjhBMXB6VjVuT1lVRk5hRktOUGt1YzhqNnBuSFdZSlMzUlZJN1ZMOVo1M2hMUDJFbnVCaTdYS2RYTHJNZG02TXA2Uk9CcV8xLV9qUUsyWVpFUVdHWjNpZjBORmhSMUNWZE9sUEdraXpJWDBfVWVYY2NObVlBWmxsMUlHMUoxLXJz?oc=5"
+          "name": "banett.no",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUERvWHg2NmxFR2I1bXVPajJBNjZoWWRjeUdxYmthbzBRTlNBVWd2SWZYVEhTU2wzOFgySmZwZHlEODZOSm1XRXVRVUdxY2M2UFBHSmwtV05yYVB2TUxBaWgzZmJicEhnVURvVUxFVmo5aUQyN0wxa0lPWnNMYzdLN3haWTg5anVfMzVIQjQyRmVHY21aTERqUHgwdUNzeEo2T1FpSFB4VVMtRzhZeFdHM1NLYmZGblN5?oc=5"
         }
       ],
-      "query": "melanom"
+      "query": "føflekkreft"
     },
     {
-      "id": "755821561068",
-      "title": "Arbeidsliv, LO | Sju nye krefttyper oppføres på yrkessykdomslista - Ringerikes Blad",
-      "published": "2026-12-21T16:51:08+00:00",
-      "summary": "Arbeidsliv, LO | Sju nye krefttyper oppføres på yrkessykdomslista&nbsp;&nbsp;Ringerikes Blad",
+      "id": "ce82d0b38f49",
+      "title": "Thomas (53) trodde aldri han skulle komme tilbake: – De visste ikke om jeg kom til å bli frisk eller ikke - Gjesdalbuen",
+      "published": "2026-12-26T18:24:14+00:00",
+      "summary": "Thomas (53) trodde aldri han skulle komme tilbake: – De visste ikke om jeg kom til å bli frisk eller ikke&nbsp;&nbsp;Gjesdalbuen",
       "sources": [
         {
-          "name": "Ringerikes Blad",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQ3U5ZXl3VC1ObVdlMktEWXBId3dkQ1RQeGhOS3U3RlRJc25ONDF6QWdFZ3AzY2VjNXVfb010TUVjUUxfeHdFMjkydmJ4MHV4Z1ZVV25fOG9BSFV2VlhjVTVpQXBYZ1pkSGNtZGpVTU9VZXRvckRoQjBGUlNLR2NtdktrMnZYMFNydDRDS2Jaaw?oc=5"
+          "name": "Gjesdalbuen",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVElmbDRLZTE0ODBCalk3S3pfOXhfTWlUcW40eE5RMWVDdkNNX2hwdE5NYW10ZkVSQmxWaEJ0NEp0anQ5dTBuU1hxdjNCMjE4SldmMExmb0dxUjRNUEs3WjRuSnV1RVJ1S3hSaFhBODNyLW03X1kyd3dXQkMyTG5CazhLTVJEVV9PYmVvVEtEek1KejRZUVc3MlRrQ1hLS2dvT0c5cnJKejg3aU1ONjBaTjZDQUpiME9DYnZxX0pGQzA5dHZzOUVmdXZpV1ZpcE5YcndR?oc=5"
         }
       ],
-      "query": "melanom"
+      "query": "gule stafylokokker"
     },
     {
-      "id": "69ea25f53372",
-      "title": "Bruk av arrfrie kirurgiske teknikker for skjoldbruskkreft i Nghe An. - Vietnam.vn",
-      "published": "2026-12-27T13:30:45+00:00",
-      "summary": "Bruk av arrfrie kirurgiske teknikker for skjoldbruskkreft i Nghe An.&nbsp;&nbsp;Vietnam.vn",
+      "id": "1906eb833e92",
+      "title": "Helse, Personlig historie | Flekken var stor som ei krone – nå har Brita vært gjennom tolv operasjoner - Avisa Nordland",
+      "published": "2026-12-25T09:59:48+00:00",
+      "summary": "Helse, Personlig historie | Flekken var stor som ei krone – nå har Brita vært gjennom tolv operasjoner&nbsp;&nbsp;Avisa Nordland",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWURCXzN0d3pKXzNwV05oYkxmM0YtbFB1bU5iZ09nUllkUEMyZTZWQVM4d284LWRYUDg5M2lnOThtSW9BR0VBNENxLVBCNEpuTDAtWFVqNVlXNU50cHdRWmQ5ak5pTVI4Y0p4Rkl4MExjZWYyaWhVNE9CZ1FJSFJ0eE9lczBxQ2VmajBMT2s1SnJVbHFmZzkwVFkzVDNidw?oc=5"
+          "name": "Avisa Nordland",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUzVtNVFZMTBhMC13azlGbXVnQURPcFV2WUpKaEdMcF9wOXhPZmlRZjl4SG0tUFdlRDZfMzhWTnZqaC0xQmtUY3dSMGFudm53eTBrRFExLTFveUdlUkFkeG14TWxxcGRjQVJJbURHU1ZsMmFna3RiWnp5YUsyeDVjOF9fN2Vkd1VnOGhURkhlWDRmdFZYUEFtaTVzTks2dWsxaFJMQktB?oc=5"
         }
       ],
-      "query": "metastaser"
+      "query": "gule stafylokokker"
     },
     {
-      "id": "ef3ca4cd06ee",
-      "title": "10 banebrytende medisinske oppfinnelser i 2026 - Vietnam.vn",
-      "published": "2026-12-28T09:30:48+00:00",
-      "summary": "10 banebrytende medisinske oppfinnelser i 2026&nbsp;&nbsp;Vietnam.vn",
+      "id": "bb61a394d84e",
+      "title": "Norway - www.sobi.com",
+      "published": "2026-12-22T08:57:38+00:00",
+      "summary": "Norway&nbsp;&nbsp;www.sobi.com",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1SX2ZhUmxMdC1pYzhLb0tZNEw0VE4yTXp0dDJtaGxWRVRXV0F6dWZkellQNVRFbG5iV18wMF9TeHRqR2JCZXRjeWwtNEFqX0swVUVwSmtwb0dYS19hNV9kZnJVSV9Vc3c0enpjb2x3?oc=5"
+          "name": "www.sobi.com",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeklmR1B6VGdPMHJtSGJnS3lCX3J4TEEtdjV4OHowSHFCNTNoekZteGRLV0FoQ0dfdkJNTGcyd3VtZHlIQlJCLWN6YWU5ZmREOTRJOWl1RVpsWlJ0Z2M4cm43RGgxamtHbDZlSnFBYy1pNl9URHlMN1psbVZ4NEtJVVJ1anp0WVVy?oc=5"
         }
       ],
-      "query": "metastatisk kreft"
-    },
-    {
-      "id": "747c8d57d3fa",
-      "title": "Fikk diagnosen tykktarmskreft i en alder av 17 år. - Vietnam.vn",
-      "published": "2026-12-25T01:52:41+00:00",
-      "summary": "Fikk diagnosen tykktarmskreft i en alder av 17 år.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82V0N3VHk2ZEh0VUxhMEw2c1A4NlFjVmg3LTNKVnNSQXRmcW93ZHlQR2ZYamJvdjFQZmt1Q0hfbC1GcVdDWkZsa1MtZGJuXzlCYVNhb3FyaHpmdjFKbm9nMXhfLXhXUms3RzJNeA?oc=5"
-        }
-      ],
-      "query": "metastatisk kreft"
-    },
-    {
-      "id": "50a26dbeadb1",
-      "title": "Abi Morgan, dramatikeren som samboeren ikke kjente igjen etter koma - Martin Cid Magazine",
-      "published": "2026-12-28T14:41:52+00:00",
-      "summary": "Abi Morgan, dramatikeren som samboeren ikke kjente igjen etter koma&nbsp;&nbsp;Martin Cid Magazine",
-      "sources": [
-        {
-          "name": "Martin Cid Magazine",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOR1FJQ1V1UFVjVWwzT05xTHhzeDgxbjNoTU84UldkNkZvUTdCd1plNlBpOW45TXkyRy1zZHRnSFhpcW02VktoTnJvYzNieVp1ZDZZcVVvZ2dfdmJ6NGgzVUppT1JkU3NHRDZKZjlZc0l4a2R0UG1YNmJHNjE5SjdrMWdSNUdBZTEyY3VwaUVjaVF0c2Z5MFFZM3VuTnUzdVRRa0VZ?oc=5"
-        }
-      ],
-      "query": "multippel sklerose"
-    },
-    {
-      "id": "c57833fef129",
-      "title": "Sykdom, Multippel sklerose (MS) | Sykdommen stanser ikke Stig: – Har gått på noen smeller - Indre Akershus Blad",
-      "published": "2026-12-27T19:00:00+00:00",
-      "summary": "Sykdom, Multippel sklerose (MS) | Sykdommen stanser ikke Stig: – Har gått på noen smeller&nbsp;&nbsp;Indre Akershus Blad",
-      "sources": [
-        {
-          "name": "Indre Akershus Blad",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPLXNEYmlWRmNMY0xsUnpMaUFtdTBVR1oyRk1waUYxVWw4VUFJbVZTbDk4cHNlbTZqNWVKSWdEajEyWFFaX2lpSE1uTDFwbXhqd3pIMnM3YmJNSFpYR3R4NkpacnFNVlNlNVpmdzFmbkhoSkF1ZWs0d1AtV2JzeW1fQ09XbW1FSExERWQ1S0xEUm4?oc=5"
-        }
-      ],
-      "query": "multippel sklerose"
-    },
-    {
-      "id": "8bb6493ac93d",
-      "title": "Nyheter, Sel | Som 21-åring fikk Aud Eva sykdommen - nå vil hun nå ut til andre unge - Norddalen",
-      "published": "2026-12-27T00:09:00+00:00",
-      "summary": "Nyheter, Sel | Som 21-åring fikk Aud Eva sykdommen - nå vil hun nå ut til andre unge&nbsp;&nbsp;Norddalen",
-      "sources": [
-        {
-          "name": "Norddalen",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNM3g3Z2JyRTNhbFowTzdOZzJIZkxIcDNhTTh2a0JZa2RfTzBEcVY2allOeUJ1WS1ZVjNZZmhkN2h2ZjExdm14SlNGQnktYlhOWXhvdHBqR01hLVR6aHE0b0xyc0hrQ09OR0tLZEJmQWZCNF9fa2ZxVG91YWx5cmRMcnNZRGRxM2p4Y3pnelJWNmhGT0h6UFVqS0tSakVMcktibmM5SmlMdUk?oc=5"
-        }
-      ],
-      "query": "multippel sklerose"
-    },
-    {
-      "id": "eb85b80b5a0d",
-      "title": "Erik Solér er død - Document.no",
-      "published": "2026-12-25T02:12:53+00:00",
-      "summary": "Erik Solér er død&nbsp;&nbsp;Document.no",
-      "sources": [
-        {
-          "name": "Document.no",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE83Y0E3MS1sQW9YalRocy1uN2Q2NXhmRlZ2YTdXVnlCNnVKRWpnVG5oTzFSdWNIZ3I2NTFMM2tzTUNMVjdxNEY3SndETW9MTlIxRk9xeU91aGJyY2dwVDFrMlNR?oc=5"
-        }
-      ],
-      "query": "multippel sklerose"
-    },
-    {
-      "id": "dbc22aeade3b",
-      "title": "Hvor lenge avfallsstoffer forblir i tarmene påvirker helsen i stor grad. - Vietnam.vn",
-      "published": "2026-12-25T01:30:58+00:00",
-      "summary": "Hvor lenge avfallsstoffer forblir i tarmene påvirker helsen i stor grad.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbUpSWm5KNDZvYmUyUGhrbXdzcHhKaWdHb3ZNRkU4dTRxVEZQOF9rT3hMYTJKbi1rZFQ0U3NXUVVxTGlURlMzMU5PQ2FhbzhIb3ZGa2luVDZPcVN2Wm9GTmZxcjR6QTVmT0hzdkJVbVdDc0FQNmM0aGFwQzR0UG9IcVMxVmlqWlhFdjBrN210eTlsMlRkNUE?oc=5"
-        }
-      ],
-      "query": "multippel sklerose"
-    },
-    {
-      "id": "3f69f7c3b163",
-      "title": "(+) Nøkkelen til god søvn begynner allerede tidlig på dagen - Psykologisk.no",
-      "published": "2026-12-24T05:00:00+00:00",
-      "summary": "(+) Nøkkelen til god søvn begynner allerede tidlig på dagen&nbsp;&nbsp;Psykologisk.no",
-      "sources": [
-        {
-          "name": "Psykologisk.no",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdGJiVEc2OURPcmhTakxGSVNVbEVsRTQ3dHl4NlpYMnJSNFo1ajJYbnFuSldSZmpERzRWNzhSUGlaWTJrbUptWUlGYnhSLVlocjM0aHAzUmtGdjJUYjJDMnRWTVNRSFhQZFhpMUFNU3VSa25uMkxubzIwejVEREExZzNRcEd4OUs3UHhYYmdCN3hSS1F0QXlpc0xTS2FmUQ?oc=5"
-        }
-      ],
-      "query": "multippel sklerose"
-    },
-    {
-      "id": "67f330a539bd",
-      "title": "En reise der man deler smerten til Agent Orange-ofrene. - Vietnam.vn",
-      "published": "2026-12-27T13:40:09+00:00",
-      "summary": "En reise der man deler smerten til Agent Orange-ofrene.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRTTBWdHZnSTVpeW55d3NiR0F0SkpnR0dheWhlaUlyLXNSTzR1Y0FFVHpPakV3R19aVHViZHB1VVRLcUt3d0dfN0xKdjhXSkxaaTRRWG1TRkFTRGZlUlNKWlRJNzlHeTVjOUMw?oc=5"
-        }
-      ],
-      "query": "nefrotisk syndrom"
-    },
-    {
-      "id": "0d85d779f387",
-      "title": "På barneavdelingen er julen annerledes: – Vi vil litt ekstra for dem - Drammens Tidende",
-      "published": "2026-12-27T03:00:00+00:00",
-      "summary": "På barneavdelingen er julen annerledes: – Vi vil litt ekstra for dem&nbsp;&nbsp;Drammens Tidende",
-      "sources": [
-        {
-          "name": "Drammens Tidende",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbk1mLUVTdWRDYmhIV085V0FEQzZsMzRmNnhJd0lHMWc1TlI2aWI2WDlZMW15bERRa05fejZHWmpHMGlGYVFuQTJpdDUwT3AxTVdBQS1NT1VIVHBLU3hNVjhFWXBvMUpxamo4RHBpa0VOaUI3cWFTTWlHeXFkV3RMRzRhcGt6ZTFqOWxCYnZaT29rU0lQYnprSGhBeG1CQQ?oc=5"
-        }
-      ],
-      "query": "nefrotisk syndrom"
-    },
-    {
-      "id": "b48ff24459ee",
-      "title": "Vær oppmerksom på helvetesild i hode-, ansikt- og nakkeområdet hos personer med underliggende sykdommer. - Vietnam.vn",
-      "published": "2026-12-25T00:46:05+00:00",
-      "summary": "Vær oppmerksom på helvetesild i hode-, ansikt- og nakkeområdet hos personer med underliggende sykdommer.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMnY5MlREZFZJVXY1dXdtZGVIbkhvM3pNSmZTNHRSVjlidDhIV180bXU5VDlGeGlOQXdwVHVYMTZqRFhOZXhKMWN1UHM5d3FQdnFSM3NadFdIV0NzR185ZDBaWVpRZHQyX2ZtZWtzZFRSYlMtLThreUJweVpjM052VHlYc2FuM1Q0b2VKd2dNU3RuTDNJ?oc=5"
-        }
-      ],
-      "query": "nevralgi"
-    },
-    {
-      "id": "c97fee3de501",
-      "title": "14. årlige kirurgiske vitenskapelige konferanse - 2026 - Vietnam.vn",
-      "published": "2026-12-25T12:50:59+00:00",
-      "summary": "14. årlige kirurgiske vitenskapelige konferanse - 2026&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVGh0eGxPSzNvMThGTVVMWC02eFh0Wl9YU1Y5dFpHazdzaWVtS3R5ZnktUDRqcDdGREVkdzZvcWszQVZNQk1xNm8taDFSWF95V19GZGdWMkhtVzA4VnNSb2hUeFN3aGU4TDQzT2J1ei1RcDFCdGhDTE9WMk94T21DUGRYSWFYUU5qMW1OS2gxZWU?oc=5"
-        }
-      ],
-      "query": "onkologi"
-    },
-    {
-      "id": "fa652b81ecc9",
-      "title": "Astra Zeneca avbryter utviklingsprogram - MEDWATCH.no",
-      "published": "2026-12-23T07:19:27+00:00",
-      "summary": "Astra Zeneca avbryter utviklingsprogram&nbsp;&nbsp;MEDWATCH.no",
-      "sources": [
-        {
-          "name": "MEDWATCH.no",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBMUTRiRzB2eU1kNnU1Y0UyeDlpT0dnanRiZVZLVTRXRHhKOXdLM21qWGFTV2tMYWxobl9EZ2VzSGFQNGpUcHgtQi1ySUs3NWF4R1lyMWtYTzdUTXRWNWF5VjAwUnJBOEhXUlN4a3ZCN2pqbHM?oc=5"
-        }
-      ],
-      "query": "onkologi"
-    },
-    {
-      "id": "b3fd037ade92",
-      "title": "En 25 år gammel mann har «melkehvitt blod», og legene advarer om en overraskende utvikling. - Vietnam.vn",
-      "published": "2026-12-25T22:26:45+00:00",
-      "summary": "En 25 år gammel mann har «melkehvitt blod», og legene advarer om en overraskende utvikling.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaXdxNXB0QnZURk9hVUxDaWx6Vjk3N2s1NlR2SE56OWtvRmp3YUxaNE96b0tBTHpMdmtSX3V0WjU1SXpnbEpEVlpXcDlHRmVlQlpoN2FsVXQ2Y2JIamsxc2FBV3JDM3FqclVWZ0VzeFNkSFI5ODA2NktBbHEwMFhjOFRUV1Q4SERkSXdpRXZvVjZYSExDZDlHMTIwcDFrQlI2T1Y4RA?oc=5"
-        }
-      ],
-      "query": "pankreatitt"
+      "query": "hemofili"
     }
   ]
 }
