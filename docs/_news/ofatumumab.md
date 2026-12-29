@@ -38,6 +38,36 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Ofatumumab med de sist
 
 ## Relaterte nyheter (50)
 
+### [Det første landet som lisensierer alfastrålingsteknologi for behandling av kreft i bukspyttkjertelen.](https://news.google.com/rss/articles/CBMinAFBVV95cUxOZS1hV0ZycG1SQlZwSHh1M0FrWTRYQzE1QUlFTVE0T0RnX3VKaUhERmJBWGVoR3p6cEV1WFFzTlphNDFSYUZhWFdKQ0d5a2gxdFFhWUpsRWE3clU1Zl9IbmNaRVEyN0FyZk9FX2hXN2k2bnAtdW8zMjhmQ2p4RlNvSC1ZWFJNNmFSWWFIMThrbi0ydEd0WVRUUTVtQ08?oc=5)
+
+2026-12-29 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxOZS1hV0ZycG1SQlZwSHh1M0FrWTRYQzE1QUlFTVE0T0RnX3VKaUhERmJBWGVoR3p6cEV1WFFzTlphNDFSYUZhWFdKQ0d5a2gxdFFhWUpsRWE3clU1Zl9IbmNaRVEyN0FyZk9FX2hXN2k2bnAtdW8zMjhmQ2p4RlNvSC1ZWFJNNmFSWWFIMThrbi0ydEd0WVRUUTVtQ08?oc=5)
+
+---
+
+### [Pharmacity samarbeider med den vitenskapelige konferansen om metastase til leveren ved kolorektal kreft.](https://news.google.com/rss/articles/CBMiowFBVV95cUxQNWtzVkdYSnNlNEczMkpGUm4yNUtOQ3NXYUFXdzJadmF2Q2FsTE9KanlsREdDdmdNZm9JaUFSYUx2eTNfbFBZMkhGUGg2MUt1RVZmQS1pQ3hvQzl4Z0xKVnZsYjNRN3FtdDZ6ZWt0Q3luM1RhQ2VIQ25PSk85b0h4SUs2T2k0b3FLQ182Ukx3QWlFblRGcUZEcXBwQXNiYVVZUEk0?oc=5)
+
+2026-12-29 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxQNWtzVkdYSnNlNEczMkpGUm4yNUtOQ3NXYUFXdzJadmF2Q2FsTE9KanlsREdDdmdNZm9JaUFSYUx2eTNfbFBZMkhGUGg2MUt1RVZmQS1pQ3hvQzl4Z0xKVnZsYjNRN3FtdDZ6ZWt0Q3luM1RhQ2VIQ25PSk85b0h4SUs2T2k0b3FLQ182Ukx3QWlFblRGcUZEcXBwQXNiYVVZUEk0?oc=5)
+
+---
+
+### [Etter å ha lidd av en blomkållignende utvekst i fire år, ble mannen sjokkert da han oppdaget at han hadde kreft i kjønnsområdet.](https://news.google.com/rss/articles/CBMisAFBVV95cUxPVE1BRk9MeVNIUm5Ybko3QW5EblZCMkdadHF6MzJHS3lhOHMxdzhHd0FwN2pxREN4QnNVR1pxbll5TGRmZHBYZkdwc0Y3aEdWZExFWTh2VjgwdU8yX3NhYzFlU0N1dk9MQVNhWld1NTdmMElKNGNpUmt2U2I1dTlEQXhJazhGVDNyc2dWdUJUbU5BUUJBZTN5Y2FVZU5DXzdWVGE2TUZDTnc5NmY5b1VvWg?oc=5)
+
+2026-12-28 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMisAFBVV95cUxPVE1BRk9MeVNIUm5Ybko3QW5EblZCMkdadHF6MzJHS3lhOHMxdzhHd0FwN2pxREN4QnNVR1pxbll5TGRmZHBYZkdwc0Y3aEdWZExFWTh2VjgwdU8yX3NhYzFlU0N1dk9MQVNhWld1NTdmMElKNGNpUmt2U2I1dTlEQXhJazhGVDNyc2dWdUJUbU5BUUJBZTN5Y2FVZU5DXzdWVGE2TUZDTnc5NmY5b1VvWg?oc=5)
+
+---
+
 ### [Hai Phong forebygger proaktivt denguefeber: Vær forsiktig med risikoen for spredning innen familier.](https://news.google.com/rss/articles/CBMiswFBVV95cUxNSTVwNE5pUEMweVhlUVp3cEpoOHpjOUViR0ZXUUNnOVNDUDJwU2JmR2JSYzR4aEw0U2hVbDRIRTA4RHh5cjFWR2dKRldHUjRwdEhQM0h1QVVtSHdvMS1FdUc4bjRYdThld2Z2S1NJS1ZtdzFzNlJrdTExWTA1NGxNSi1QLUYyeEl6RjJtbTlNN1BrREJRSVNOOTZQUzhwZkl4OS16b1A1VkMyY1Uxd0syUGE4UQ?oc=5)
 
 2026-12-28 <span class="news-indication-tag">spredning</span>
@@ -505,36 +535,6 @@ Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxNSFFsTTQ
 <span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
 
 Kilde: [Dagbladet](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ILXZHU1pyWU55aTlLYU95Z0QxNlNYNTJtalgwd0ZOd3lZUWFmVVo4RXdrT0xKZVNtRlRPaVZoRzQ3NURTX1NsNmY0VTBTUHNDb0w1MjNDNVVkTlBJc0owTFFJSm5LR25x?oc=5)
-
----
-
-### [Forhindre spredning av sykdom i samfunnet.](https://news.google.com/rss/articles/CBMid0FVX3lxTE1PcjAxc09jT2V6a0x2bkZzOXBrNVZESjlzTkJIbDNzVkJpemN4emFicWFoWGxNOXoxNzhpZFkxXzRiaThmSy1LMjVQNE01M0pWR3RYNG5wTEpFbTQ4bjdTS1VFcDlIRjNHaE1jV0JMQlZyMG1WdVlr?oc=5)
-
-2026-12-13 <span class="news-indication-tag">spredning</span>
-
-<span class="news-basis">Sammenheng: “spredning” → predikert indikasjon «metastatic neoplasm» (L5)</span>
-
-Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTE1PcjAxc09jT2V6a0x2bkZzOXBrNVZESjlzTkJIbDNzVkJpemN4emFicWFoWGxNOXoxNzhpZFkxXzRiaThmSy1LMjVQNE01M0pWR3RYNG5wTEpFbTQ4bjdTS1VFcDlIRjNHaE1jV0JMQlZyMG1WdVlr?oc=5)
-
----
-
-### [Å spise store mengder av denne typen kjøtt øker risikoen for å dø av kreft.](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd2JITXBCNUVidFprU2ZwcUppVUU0TUxCSzF3WExJakgyMHdKclQ3WUpDdkd4dThna29ZcGhLVFctbk9fWm5GN3BtVk50M0xnS1RkSWdDWm1GZ3JWQjcyak5HaEt3WlpKU3pQMGNyV3B2SHhGUC1lNmJqVlNnNzlfdHlNYWplQ3VUOHZr?oc=5)
-
-2026-12-10 <span class="news-indication-tag">kreft</span>
-
-<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
-
-Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd2JITXBCNUVidFprU2ZwcUppVUU0TUxCSzF3WExJakgyMHdKclQ3WUpDdkd4dThna29ZcGhLVFctbk9fWm5GN3BtVk50M0xnS1RkSWdDWm1GZ3JWQjcyak5HaEt3WlpKU3pQMGNyV3B2SHhGUC1lNmJqVlNnNzlfdHlNYWplQ3VUOHZr?oc=5)
-
----
-
-### [Proaktivt forhindre spredning av meningokokksykdom.](https://news.google.com/rss/articles/CBMihgFBVV95cUxOWEFNQkVFc25jWjFCdllUZDJxLUx5V2w3Nm5wa0t6Mms3WnZFaHJORV8xalRsUHlXNWtoRzFtQzBHdHpGODRzMFJ6ZXI0SkNWRFgtOEpJUXdUTklKdTc1V1dUWkVxaE5kb3FDbmNTNFRLY2xYWUJBckd1Znp1bEgtVTlvMWRjZw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">spredning</span>
-
-<span class="news-basis">Sammenheng: “spredning” → predikert indikasjon «metastatic neoplasm» (L5)</span>
-
-Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMihgFBVV95cUxOWEFNQkVFc25jWjFCdllUZDJxLUx5V2w3Nm5wa0t6Mms3WnZFaHJORV8xalRsUHlXNWtoRzFtQzBHdHpGODRzMFJ6ZXI0SkNWRFgtOEpJUXdUTklKdTc1V1dUWkVxaE5kb3FDbmNTNFRLY2xYWUJBckd1Znp1bEgtVTlvMWRjZw?oc=5)
 
 ---
 

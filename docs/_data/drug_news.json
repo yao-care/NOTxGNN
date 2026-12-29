@@ -997,17 +997,12 @@
     {
       "url": "/news/memantine/",
       "title": "Nyheter om Memantine",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Nyheter om migrene (migraine disorder)",
       "count": 5
-    },
-    {
-      "url": "/news/alzheimer-disease/",
-      "title": "Nyheter om demens (alzheimer disease)",
-      "count": 1
     }
   ],
   "/drugs/mepolizumab/": [
@@ -1415,18 +1410,6 @@
       "count": 1
     }
   ],
-  "/drugs/prucalopride/": [
-    {
-      "url": "/news/prucalopride/",
-      "title": "Nyheter om Prucalopride",
-      "count": 1
-    },
-    {
-      "url": "/news/duodenal-ulcer/",
-      "title": "Nyheter om duodenalsår (duodenal ulcer)",
-      "count": 1
-    }
-  ],
   "/drugs/pseudoephedrine/": [
     {
       "url": "/news/pseudoephedrine/",
@@ -1437,18 +1420,6 @@
       "url": "/news/rhinitis/",
       "title": "Nyheter om tett nese (rhinitis)",
       "count": 2
-    }
-  ],
-  "/drugs/raloxifene/": [
-    {
-      "url": "/news/raloxifene/",
-      "title": "Nyheter om Raloxifene",
-      "count": 1
-    },
-    {
-      "url": "/news/duodenal-ulcer/",
-      "title": "Nyheter om duodenalsår (duodenal ulcer)",
-      "count": 1
     }
   ],
   "/drugs/rasagiline/": [
@@ -1533,18 +1504,6 @@
       "url": "/news/schizophrenia/",
       "title": "Nyheter om schizofreni (schizophrenia)",
       "count": 2
-    }
-  ],
-  "/drugs/rivastigmine/": [
-    {
-      "url": "/news/rivastigmine/",
-      "title": "Nyheter om Rivastigmine",
-      "count": 1
-    },
-    {
-      "url": "/news/alzheimer-disease/",
-      "title": "Nyheter om demens (alzheimer disease)",
-      "count": 1
     }
   ],
   "/drugs/rotigotine/": [
@@ -1696,18 +1655,6 @@
     {
       "url": "/news/varicose-disease/",
       "title": "Nyheter om åreknuter (varicose disease)",
-      "count": 1
-    }
-  ],
-  "/drugs/teriparatide/": [
-    {
-      "url": "/news/teriparatide/",
-      "title": "Nyheter om Teriparatide",
-      "count": 1
-    },
-    {
-      "url": "/news/duodenal-ulcer/",
-      "title": "Nyheter om duodenalsår (duodenal ulcer)",
       "count": 1
     }
   ],

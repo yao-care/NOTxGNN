@@ -1,8 +1,18 @@
 {
-  "fetched_at": "2026-12-29T08:10:09.340961+00:00",
+  "fetched_at": "2026-12-29T16:29:44.346544+00:00",
   "source": "Google News Health RSS",
   "count": 100,
   "articles": [
+    {
+      "id": "6d13d89adfc6",
+      "title": "Lokale nyheter, Helse og omsorg | Gledelig utvikling i medisinbruk: - Kursing og alternativ til piller - Porsgrunns Dagblad",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdnB6YWc5Ykl6amlyejc4Y2owMElOdEREWkN5NTlpbEdxWEwxYktwc0E1UHpIN281SVpsUktxYU0wX2ktUHU5Z0ljRTNUQ2hpQTE3cURPY1F6YnIzR0pMSFdBWE1zYjFiLXdzTEw0OWhfRXVHOG9IcVFrUHNsd0E3YzNOXzY1VDZjbFJxUktnVGdTVGR0X01DeHA4T1pOZw?oc=5",
+      "published": "2026-12-29T11:53:17+00:00",
+      "source": {
+        "name": "Porsgrunns Dagblad",
+        "url": "https://www.pd.no"
+      }
+    },
     {
       "id": "d98f74066350",
       "title": "Nettavisen, Helse | Lege advarer mot medisin «alle» bruker: – Veldig uheldig - Rana No",
@@ -44,16 +54,6 @@
       }
     },
     {
-      "id": "74088abcff3d",
-      "title": "Helt tomme for viktig medisin: – Måttet sende kunder videre - Fredriksstad Blad",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNV1BpZHpZZ3VfbEVkeG0zSW1NVUYwRnNTTVo4Wk03d0hfSk1iSWp5bEVaZV9kWjlRY0k3VGRpam9hRFh4Q3NVY01lNHpxdDk0UWJkLVRBRU1aOHYxTFl2bnhQeEg3ajd6NGMzOTFXWHI5bDFSb0E3amp1akdVdE5qMEljS1VhN0NYT0RiNnJxNk5jRkR0?oc=5",
-      "published": "2026-12-22T18:37:44+00:00",
-      "source": {
-        "name": "Fredriksstad Blad",
-        "url": "https://www.f-b.no"
-      }
-    },
-    {
       "id": "4f989bd3393b",
       "title": "Nedgang i bruk av vanedannande legemiddel hos eldre - Helsedirektoratet",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUTVvZ21Kd3VQOUhyWFhjX1BMcU1fSUtQcGdocGk5X3B6bFNsLU81SzBtRkZMaDVhT0U4aXhIai1sOUpMU2tKQTJCSDB5UUdJbjVaa2hRMXg0RGxXUTdrWGVPcDJveVdiOVlRT3duV2t0NkdZejB0TlBYTjlLT1VZaERqQXBac09tRU5PMnZVVUpRTXdxdWJR?oc=5",
@@ -61,6 +61,16 @@
       "source": {
         "name": "Helsedirektoratet",
         "url": "https://www.helsedirektoratet.no"
+      }
+    },
+    {
+      "id": "74088abcff3d",
+      "title": "Helt tomme for viktig medisin: – Måttet sende kunder videre - Fredriksstad Blad",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNV1BpZHpZZ3VfbEVkeG0zSW1NVUYwRnNTTVo4Wk03d0hfSk1iSWp5bEVaZV9kWjlRY0k3VGRpam9hRFh4Q3NVY01lNHpxdDk0UWJkLVRBRU1aOHYxTFl2bnhQeEg3ajd6NGMzOTFXWHI5bDFSb0E3amp1akdVdE5qMEljS1VhN0NYT0RiNnJxNk5jRkR0?oc=5",
+      "published": "2026-12-22T18:37:44+00:00",
+      "source": {
+        "name": "Fredriksstad Blad",
+        "url": "https://www.f-b.no"
       }
     },
     {
@@ -94,16 +104,6 @@
       }
     },
     {
-      "id": "f33a0346baff",
-      "title": "Folkesykdom rammer stadig flere – nye medisiner kan gi revolusjon: – Vanvittige resultater - Nettavisen",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQXzlTVFE4R1l5ZEJoeXFRX05YYXVLdDVWSE1Sc2xZVU8tbmM5bXhoWDJrVUFvWm9jSjhFMWQ5S29jNkFZRDRFTUpmS1RBS0lLekt4cHR5TXJaTWdaODRNTENPU0FSaloybmJRaWx0VjNUamtyUjlEdFJwYmJYTU93ZXpEdUZCT0gxOXppcFV4amJiU1NrakItSTVpYmJrbnZRS0hYLXFJRFlkQ2JnZFVTUnFIMWdDMEk5MWdQRXFwTFhPNVBoMlFaSS1YQVhiRWxtMWZiRkRMU1A4alEzelI3Mg?oc=5",
-      "published": "2026-12-28T04:56:15+00:00",
-      "source": {
-        "name": "Nettavisen",
-        "url": "https://www.nettavisen.no"
-      }
-    },
-    {
       "id": "d29fa4fc67ff",
       "title": "Regelverket for legemiddelreklame er strengt. Men Novos kampanje er ikke nødvendigvis ulovlig. - Aftenposten",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONHJaYmlFd0hYQ0FfNFZ0RnlPbmV5U2FzMmVxTWxvQ2tXVW9WMGFJWVMtbnV5eXFzVlZXc3hBS3h6RDh0dWwzUUtsYkR1MFNaMjRwRkZCOExxQ2NOTkNIRTVISl9pQWlLOGNyX3hjVjdLckFpYjV2TjE0UWdFX0djWU1vSWVCLUF1YUZnbGNjSTJIUGhqRlVOMkpEUEE4S2JXa1h3WnFPaXNCX2d5OVFYOEFjZEhQQ29BZTNSTk1HTXVidjBjc0p6TmdadUFfNTZDUFRfUmFqVG5KVW9TWmc?oc=5",
@@ -121,6 +121,16 @@
       "source": {
         "name": "Rådet for psykisk helse",
         "url": "https://psykiskhelse.no"
+      }
+    },
+    {
+      "id": "f33a0346baff",
+      "title": "Folkesykdom rammer stadig flere – nye medisiner kan gi revolusjon: – Vanvittige resultater - Nettavisen",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQXzlTVFE4R1l5ZEJoeXFRX05YYXVLdDVWSE1Sc2xZVU8tbmM5bXhoWDJrVUFvWm9jSjhFMWQ5S29jNkFZRDRFTUpmS1RBS0lLekt4cHR5TXJaTWdaODRNTENPU0FSaloybmJRaWx0VjNUamtyUjlEdFJwYmJYTU93ZXpEdUZCT0gxOXppcFV4amJiU1NrakItSTVpYmJrbnZRS0hYLXFJRFlkQ2JnZFVTUnFIMWdDMEk5MWdQRXFwTFhPNVBoMlFaSS1YQVhiRWxtMWZiRkRMU1A4alEzelI3Mg?oc=5",
+      "published": "2026-12-28T04:56:15+00:00",
+      "source": {
+        "name": "Nettavisen",
+        "url": "https://www.nettavisen.no"
       }
     },
     {
@@ -154,16 +164,6 @@
       }
     },
     {
-      "id": "507d9b17ff55",
-      "title": "Ny praksis for legemiddelhåndtering gir resultater - Bergen kommune",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORWlIRlRMN21TREdXQUJEV2podDdJUElEblpOSGY2QUE4ajhpWUFnX1RuWWRra3dSMEdfWk1acUdRcE1ERzVPaEJXM2UxbEJsQkpCOGlNZGhoWmdfelZKWHNnblktYWs0S1FselRWbVk4LWw5QkFyQU5xeUNxLTdmaDdXdFhjRVFWdklUYkNvVFhrcXBMV2RPSkdnQmdUTDV2RE5jTUtUTU5iLVdIbDBtUlZVZ1ZJM3Zy?oc=5",
-      "published": "2026-09-16T07:00:00+00:00",
-      "source": {
-        "name": "Bergen kommune",
-        "url": "https://www.bergen.kommune.no"
-      }
-    },
-    {
       "id": "434c45e25973",
       "title": "Trening som medisin: Fra kunnskap til praksis - Rådet for psykisk helse",
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Wa0NDYk5mX1c4R2dCSnl4U183ZE5CX0EyUFFpQzFHdTBvTlFpT2RtV2pqLWhuNHRLUm1ZaWRLaG1lbjNwck8zck9QT25ub3ZNVFBzT3JRcmVYZEZaZUhJWm1vbUNuR0I3UDRKZy14UXdRblVEYXN5ZQ?oc=5",
@@ -191,6 +191,16 @@
       "source": {
         "name": "Rådet for psykisk helse",
         "url": "https://psykiskhelse.no"
+      }
+    },
+    {
+      "id": "507d9b17ff55",
+      "title": "Ny praksis for legemiddelhåndtering gir resultater - Bergen kommune",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORWlIRlRMN21TREdXQUJEV2podDdJUElEblpOSGY2QUE4ajhpWUFnX1RuWWRra3dSMEdfWk1acUdRcE1ERzVPaEJXM2UxbEJsQkpCOGlNZGhoWmdfelZKWHNnblktYWs0S1FselRWbVk4LWw5QkFyQU5xeUNxLTdmaDdXdFhjRVFWdklUYkNvVFhrcXBMV2RPSkdnQmdUTDV2RE5jTUtUTU5iLVdIbDBtUlZVZ1ZJM3Zy?oc=5",
+      "published": "2026-09-16T07:00:00+00:00",
+      "source": {
+        "name": "Bergen kommune",
+        "url": "https://www.bergen.kommune.no"
       }
     },
     {
@@ -614,16 +624,6 @@
       }
     },
     {
-      "id": "045a69caf1f7",
-      "title": "- Vi er bekymret - kk.no",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LNnZoVHNWZ1Ytelc5dDRpUkhHckNhZmtuM3dRejh0WFEzVjg0bTdGNkZHWm5QVmUyZFJfbWxfN3g0bzBLckNRNmlVR00tbExlZU5tZ3B2T0c0RGs?oc=5",
-      "published": "2026-12-22T13:06:00+00:00",
-      "source": {
-        "name": "kk.no",
-        "url": "https://www.kk.no"
-      }
-    },
-    {
       "id": "73451a5edd86",
       "title": "Helse, Ramstad | Medisin til kreftsyke Simon (36) finnes, men staten betaler ikke: Nå må helseministeren svare - Budstikka",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaTJoTDluOS1TclUxRkhQSUN5TEYxWE1lQjhyckVhbHluZXBKU1hJdlR3SVNzd0Y4RUI3UDdTOUhnLWw5SVh4anpZbmh0WktUOUo2LUhfYjNUTndqSGZUTG0yRUQ3UVd3bVZWcTI3RXNPd2ZBVUM2ajlMQm1vWEkyaWZFd25qdmp5dllYcHpSSnczTTVFOW14QXNPemlwQXJjZ3Z4ZmhNM0JPODdqcTBvaVJXOUp3dTN2cnhQUzJhM2kzc0hHUV9seg?oc=5",
@@ -664,6 +664,16 @@
       }
     },
     {
+      "id": "045a69caf1f7",
+      "title": "- Vi er bekymret - kk.no",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1LNnZoVHNWZ1Ytelc5dDRpUkhHckNhZmtuM3dRejh0WFEzVjg0bTdGNkZHWm5QVmUyZFJfbWxfN3g0bzBLckNRNmlVR00tbExlZU5tZ3B2T0c0RGs?oc=5",
+      "published": "2026-12-22T13:06:00+00:00",
+      "source": {
+        "name": "kk.no",
+        "url": "https://www.kk.no"
+      }
+    },
+    {
       "id": "67f0e2d81e0e",
       "title": "Kan Norge ha verdens beste helsetjeneste uten innovative legemidler? - Dagens Medisin",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOX3B1SWFBcnhTR3BBN1VZQWZDd3RwWk1QdjV0cVJWUWlDSmZnUjl3THRPTnAtenpLVmFkNHFDU1p1TDJneTNlQ2tRdS1fTFBqMnlZby1nTXh6NThKMmhFXzRzbEdzcWVXclpqdmRUZV9VVlRkc2ZRV0xpZlBhbU1DNVFxNGhKU3YwYW9ZTjFJZmJQNkV1QUNjenYzQXplcmpmWUlCakYzMlF2dktkYWlmRHRaeWtzR2FVMFZWX19mQXBlTUppZGZ1ckEzNA?oc=5",
@@ -671,16 +681,6 @@
       "source": {
         "name": "Dagens Medisin",
         "url": "https://www.dagensmedisin.no"
-      }
-    },
-    {
-      "id": "791b9022a233",
-      "title": "Tusenvis må bytte diabetesmedisin – flere insulinprodukter forsvinner - NHI.no",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdEtkQWJfT0lsOTlOcVlhZ080RldqaEhXcDA3Sm9Scm95YVVCbERMY0JkWEU3V1Z4bGJ2MV93MmVvRnhwNF9zd3c5bzdGbHQxZkxaa1hpOTB0WDJTaDl5V1VzM3FVNS1tVk5tODNFbWNIeDNaaXV6YXQ3Q0l1ZFkxT1FoWkQzNlZMOGVncEgwczJpd2JwNG1DTVAyTjBIYnQzdk1zM0ZHUUxNMHRLTTNweEYtMFF6RU9sTXdIYkRqZW5xRi1m?oc=5",
-      "published": "2026-05-12T07:00:00+00:00",
-      "source": {
-        "name": "NHI.no",
-        "url": "https://nhi.no"
       }
     },
     {
@@ -754,16 +754,6 @@
       }
     },
     {
-      "id": "eb783f97c3c2",
-      "title": "Svensk studie går viralt: - Bør være varsom - Sol",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBxWnVrakVHalBQd3RxQmxfVm8yaVhfcHRNQ1ljMU41ME9kSHRlMGVSdU5PanFnWnZ6dXR2SHhoN29SbVVPNzFabUs4VWpGWXdmY2pMRDY2VWlkWTZ6M1ZhazJZc3lXUmpMNUdIUHNlMVdTTThZM1pReDA5Tm5JUQ?oc=5",
-      "published": "2026-03-29T07:00:00+00:00",
-      "source": {
-        "name": "Sol",
-        "url": "https://sol.no"
-      }
-    },
-    {
       "id": "9a816f56a278",
       "title": "– En pille med samme helsegevinst som trening, ville vært verdens mest solgte legemiddel - Rådet for psykisk helse",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZjkwcGZUTVRwWk15Yms3VHNEOWNjaHAzank5d0xhc3VSSkViN2RBNDZGZDBXMTdIQ1ZIWGE1WC0ycjgwREpnNHFVNlRyRV9ia2VPX0lFdGhkaFQ1RDZqY2V5TzlQMXNxbXRpZGdKUGRneXFCQUVyaXRpNkFKaFFrWTJ5ZDBjeU9JSzJ0aXBQVGZyY3BxNFRONmtCdS1PVnZtRlFv?oc=5",
@@ -771,6 +761,16 @@
       "source": {
         "name": "Rådet for psykisk helse",
         "url": "https://psykiskhelse.no"
+      }
+    },
+    {
+      "id": "eb783f97c3c2",
+      "title": "Svensk studie går viralt: - Bør være varsom - Sol",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBxWnVrakVHalBQd3RxQmxfVm8yaVhfcHRNQ1ljMU41ME9kSHRlMGVSdU5PanFnWnZ6dXR2SHhoN29SbVVPNzFabUs4VWpGWXdmY2pMRDY2VWlkWTZ6M1ZhazJZc3lXUmpMNUdIUHNlMVdTTThZM1pReDA5Tm5JUQ?oc=5",
+      "published": "2026-03-29T07:00:00+00:00",
+      "source": {
+        "name": "Sol",
+        "url": "https://sol.no"
       }
     },
     {
@@ -864,16 +864,6 @@
       }
     },
     {
-      "id": "563e4602cd43",
-      "title": "Medisin, Helse | Betaler i dyre dommer fra egen lomme – slankemedisin på topp ti - Sarpsborg Arbeiderblad",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPemlrREhLY0tBT2h1UFpyLXhybTNPUjBrVG5GYUUtbkE5dUQ1VlpDUi1uY2tVTE9tVXhhSFdSekFLbG5vMXhGc2MwdHpSSlZROTBjekt5aXhBZkprUF9ZdVRjeE9KQlMzcjJNSDBJUU5KVUR3azBiLWF6NkxUZENZVUczbXIzNlZVdDVpZ1B6ek5IajVSVGp6TWdR?oc=5",
-      "published": "2026-02-08T08:00:00+00:00",
-      "source": {
-        "name": "Sarpsborg Arbeiderblad",
-        "url": "https://www.sa.no"
-      }
-    },
-    {
       "id": "1f8ee124566a",
       "title": "Ja til nytt legemiddel mot atopisk eksem - NTB Kommunikasjon",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWEdfMmRHSWhnUnRBOU5GeURCbUowQnNYZUpKZkJRRi1aSnp1X1VrX2R2NWJ2dHMzalFXcEhGU1k5aG9DMmEwUWxfY2VMc0FUS09VUGliaHhoYWZuNmNKWGxEeUcxSkdaYXRRaXpzZFlLczlNZFFTaEhManJac2dsS1JRLXNKMXFzLWFKeGtCX21PMzFvRXZwdnNBZXZ3UGk4b05YakU1c3FDd2Z6dDl6bVEycw?oc=5",
@@ -881,6 +871,16 @@
       "source": {
         "name": "NTB Kommunikasjon",
         "url": "https://kommunikasjon.ntb.no"
+      }
+    },
+    {
+      "id": "563e4602cd43",
+      "title": "Medisin, Helse | Betaler i dyre dommer fra egen lomme – slankemedisin på topp ti - Sarpsborg Arbeiderblad",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPemlrREhLY0tBT2h1UFpyLXhybTNPUjBrVG5GYUUtbkE5dUQ1VlpDUi1uY2tVTE9tVXhhSFdSekFLbG5vMXhGc2MwdHpSSlZROTBjekt5aXhBZkprUF9ZdVRjeE9KQlMzcjJNSDBJUU5KVUR3azBiLWF6NkxUZENZVUczbXIzNlZVdDVpZ1B6ek5IajVSVGp6TWdR?oc=5",
+      "published": "2026-02-08T08:00:00+00:00",
+      "source": {
+        "name": "Sarpsborg Arbeiderblad",
+        "url": "https://www.sa.no"
       }
     },
     {
@@ -911,16 +911,6 @@
       "source": {
         "name": "Det matematisk-naturvitenskapelige fakultet",
         "url": "https://www.mn.uio.no"
-      }
-    },
-    {
-      "id": "612112db7cef",
-      "title": "Ja til legemiddel for brystkreft - NTB Kommunikasjon",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObFZLVGQ1c1I3dmxnNC1rZGZ1d1JUa2g4eFFpNWZ1UG9UNFdMR1hiZVFwcE9XdU1GTlNCRHpZYlNyU251NlVpcUVRZmZJOXozMzZ6bVFEZU9xUlVnVEd4MXVlTGllS0o4MHRMa0JjcVJqdFc3c0FJVThtZ1RubEk3WEh5dHRYOGJKVnRHbjYzVGtCTWZjQVBmSVJ6dHJaSnFnS2EwOVFVWHo?oc=5",
-      "published": "2019-06-24T07:00:00+00:00",
-      "source": {
-        "name": "NTB Kommunikasjon",
-        "url": "https://kommunikasjon.ntb.no"
       }
     },
     {
@@ -991,6 +981,16 @@
       "source": {
         "name": "Dagens Medisin",
         "url": "https://www.dagensmedisin.no"
+      }
+    },
+    {
+      "id": "f3356486e70f",
+      "title": "Tiltak på regionalt/lokalt nivå - Helsedirektoratet",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZDRkWkpYbWFlMWJBQ2dPODhJQ2VUeHgyazJleGdMd2d5ZFR5aUFTNjBSZXlqM0hwMDZYVlZRR3YwS2ZEX1BJNkFfUkRZYTBxeHBsODM2U3hzTDRxRDRpOFhZWVlUeEhGN1FsbU1RR24yMENfQjNZRnVQVGdPWlg1dW1pa0NPVGhaRWZORW45U1FfMkQ1MklPd1NEbXFjRXFCQkJzdUViTXpWMjdVRXhTanFZQXh3TkV1OU1NVQ?oc=5",
+      "published": "2019-08-15T21:36:33+00:00",
+      "source": {
+        "name": "Helsedirektoratet",
+        "url": "https://www.helsedirektoratet.no"
       }
     },
     {

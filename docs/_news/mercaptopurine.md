@@ -42,6 +42,36 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Mercaptopurine med de 
 
 ## Relaterte nyheter (50)
 
+### [Det første landet som lisensierer alfastrålingsteknologi for behandling av kreft i bukspyttkjertelen.](https://news.google.com/rss/articles/CBMinAFBVV95cUxOZS1hV0ZycG1SQlZwSHh1M0FrWTRYQzE1QUlFTVE0T0RnX3VKaUhERmJBWGVoR3p6cEV1WFFzTlphNDFSYUZhWFdKQ0d5a2gxdFFhWUpsRWE3clU1Zl9IbmNaRVEyN0FyZk9FX2hXN2k2bnAtdW8zMjhmQ2p4RlNvSC1ZWFJNNmFSWWFIMThrbi0ydEd0WVRUUTVtQ08?oc=5)
+
+2026-12-29 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Myeloid leukemi (myeloid leukemia)» (L3)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxOZS1hV0ZycG1SQlZwSHh1M0FrWTRYQzE1QUlFTVE0T0RnX3VKaUhERmJBWGVoR3p6cEV1WFFzTlphNDFSYUZhWFdKQ0d5a2gxdFFhWUpsRWE3clU1Zl9IbmNaRVEyN0FyZk9FX2hXN2k2bnAtdW8zMjhmQ2p4RlNvSC1ZWFJNNmFSWWFIMThrbi0ydEd0WVRUUTVtQ08?oc=5)
+
+---
+
+### [Pharmacity samarbeider med den vitenskapelige konferansen om metastase til leveren ved kolorektal kreft.](https://news.google.com/rss/articles/CBMiowFBVV95cUxQNWtzVkdYSnNlNEczMkpGUm4yNUtOQ3NXYUFXdzJadmF2Q2FsTE9KanlsREdDdmdNZm9JaUFSYUx2eTNfbFBZMkhGUGg2MUt1RVZmQS1pQ3hvQzl4Z0xKVnZsYjNRN3FtdDZ6ZWt0Q3luM1RhQ2VIQ25PSk85b0h4SUs2T2k0b3FLQ182Ukx3QWlFblRGcUZEcXBwQXNiYVVZUEk0?oc=5)
+
+2026-12-29 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Myeloid leukemi (myeloid leukemia)» (L3)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxQNWtzVkdYSnNlNEczMkpGUm4yNUtOQ3NXYUFXdzJadmF2Q2FsTE9KanlsREdDdmdNZm9JaUFSYUx2eTNfbFBZMkhGUGg2MUt1RVZmQS1pQ3hvQzl4Z0xKVnZsYjNRN3FtdDZ6ZWt0Q3luM1RhQ2VIQ25PSk85b0h4SUs2T2k0b3FLQ182Ukx3QWlFblRGcUZEcXBwQXNiYVVZUEk0?oc=5)
+
+---
+
+### [Etter å ha lidd av en blomkållignende utvekst i fire år, ble mannen sjokkert da han oppdaget at han hadde kreft i kjønnsområdet.](https://news.google.com/rss/articles/CBMisAFBVV95cUxPVE1BRk9MeVNIUm5Ybko3QW5EblZCMkdadHF6MzJHS3lhOHMxdzhHd0FwN2pxREN4QnNVR1pxbll5TGRmZHBYZkdwc0Y3aEdWZExFWTh2VjgwdU8yX3NhYzFlU0N1dk9MQVNhWld1NTdmMElKNGNpUmt2U2I1dTlEQXhJazhGVDNyc2dWdUJUbU5BUUJBZTN5Y2FVZU5DXzdWVGE2TUZDTnc5NmY5b1VvWg?oc=5)
+
+2026-12-28 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Myeloid leukemi (myeloid leukemia)» (L3)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMisAFBVV95cUxPVE1BRk9MeVNIUm5Ybko3QW5EblZCMkdadHF6MzJHS3lhOHMxdzhHd0FwN2pxREN4QnNVR1pxbll5TGRmZHBYZkdwc0Y3aEdWZExFWTh2VjgwdU8yX3NhYzFlU0N1dk9MQVNhWld1NTdmMElKNGNpUmt2U2I1dTlEQXhJazhGVDNyc2dWdUJUbU5BUUJBZTN5Y2FVZU5DXzdWVGE2TUZDTnc5NmY5b1VvWg?oc=5)
+
+---
+
 ### [Uvanlige symptomer vedvarte i tre måneder, noe som førte til at mannen oppdaget at han hadde kreft.](https://news.google.com/rss/articles/CBMimgFBVV95cUxQX3NFREtHQWZxN0RMeXpkOVFwX2ZhV3hrNHppRWdIcFB2ZkVBVmRmaHRTWHdNVS1QTFgyR3BxSU50aTVfd19LTzJjUW1lWklVaFRCT2xCZmxfWEM5N0Fza2IyY2szbkJDZzlqd0N6MFZrUlM5M3dkQVFSRk9lRmJBQzFWV19ScFZwVldSYmp5TDFWaHd1VUlkSzRB?oc=5)
 
 2026-12-28 <span class="news-indication-tag">kreft</span>
@@ -509,36 +539,6 @@ Kilde: [Drammens Tidende](https://news.google.com/rss/articles/CBMiogFBVV95cUxQT
 <span class="news-basis">Sammenheng: “svulst” → predikert indikasjon «Myeloid leukemi (myeloid leukemia)» (L3)</span>
 
 Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPelFBY3JMVzVJT3ZQQWkwWXhMTXpyUFFYbUV0TFM3RVo5c2k0SUFmaUpCakVObndxeXhHd1ZramVDdmExbldQRlJTUDlQRTJwMkpFV2hvVWZvS0lORGlhM3E5cUdZTG1KSk44clltLXg0bFF5OWRXdllEeDNEcmpBOWZ2VWVuYktIdUVkUExmU3JFeHo5aDVNOU51SXh2WkJWd0VPMDc0R3RSaHdjRDJodm1hRU02ZEZK?oc=5)
-
----
-
-### [Etter å ha avføring bare én gang hver tredje dag, avdekket en medisinsk undersøkelse kreft i en alder av 32 år.](https://news.google.com/rss/articles/CBMijgFBVV95cUxONjNTc0trM0FDNHVVbkxiMTJDdnZpOHpJUWRfOGxyWEZ5U1htR2tJeGVDdkFHTmF4ekRVT19QTTJPb3FKOXI4X0Q1UlhZNXQ2SzRzcUU3MjQ3ckRWMFZ2dFpwdEhjQXZhZVFFVzhxeEcxRWloX3pFdVVPLWhjLWhPNVBGQmVPVTY5dWhsdEJB?oc=5)
-
-2026-12-04 <span class="news-indication-tag">kreft</span>
-
-<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Myeloid leukemi (myeloid leukemia)» (L3)</span>
-
-Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxONjNTc0trM0FDNHVVbkxiMTJDdnZpOHpJUWRfOGxyWEZ5U1htR2tJeGVDdkFHTmF4ekRVT19QTTJPb3FKOXI4X0Q1UlhZNXQ2SzRzcUU3MjQ3ckRWMFZ2dFpwdEhjQXZhZVFFVzhxeEcxRWloX3pFdVVPLWhjLWhPNVBGQmVPVTY5dWhsdEJB?oc=5)
-
----
-
-### [Mens en ung mann var innlagt på sykehus for ryggsmerter, ble det uventet oppdaget at han hadde en sjelden svulst i tynntarmen.](https://news.google.com/rss/articles/CBMirgFBVV95cUxNYkYyeGxqNTRSenBpdHA5NndlcWZNRGVrM1EyWFBvM2JkLXQtQ0pDeEU4Q3RrT2xpX0hwbGV0ZExBbDBRR3c5Y2Y3YUpCckpPSDhhQW4zT3FId1U5NU9NR3VkeHRiMmJwLVRYVlRQQmxsNEJQblZVS1lHR1YzWGYzRmVpV1R1ZHVETkdMbjhfN1ZDdVhQNjN3R2xvam5NRzRIVGtSWVBtTW04Q0psN3c?oc=5)
-
-2026-12-02 <span class="news-indication-tag">svulst</span>
-
-<span class="news-basis">Sammenheng: “svulst” → predikert indikasjon «Myeloid leukemi (myeloid leukemia)» (L3)</span>
-
-Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxNYkYyeGxqNTRSenBpdHA5NndlcWZNRGVrM1EyWFBvM2JkLXQtQ0pDeEU4Q3RrT2xpX0hwbGV0ZExBbDBRR3c5Y2Y3YUpCckpPSDhhQW4zT3FId1U5NU9NR3VkeHRiMmJwLVRYVlRQQmxsNEJQblZVS1lHR1YzWGYzRmVpV1R1ZHVETkdMbjhfN1ZDdVhQNjN3R2xvam5NRzRIVGtSWVBtTW04Q0psN3c?oc=5)
-
----
-
-### [Etter å ha levd med en svulst i ni år på grunn av frykt for operasjon, oppdaget kvinnen uventet at hun hadde et svangerskap utenfor livmoren.](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZmlBelhWQlEzVUpIR0hGUGxaMU94XzVIejR5M3dSWlFJbURQVEpINUNwOGtpNllnZjNzaGxhTHJaMGRPd2MzQ3RyYkwzNzZQY1haSV9wLTlid2tEMmNyMDVZSmZrU0l5bFpsQ0ozeUEwTk9LMWNNdVdxRTBxUU1YRS1LX3J4enp3RzRIMTdad3Bha2l6blhNTU40Ny1TRGdCR2xGRUc4Vk0?oc=5)
-
-2026-12-02 <span class="news-indication-tag">svulst</span> <span class="news-indication-tag">svangerskap utenfor livmoren</span>
-
-<span class="news-basis">Sammenheng: “svulst” → predikert indikasjon «Myeloid leukemi (myeloid leukemia)» (L3)</span>
-
-Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZmlBelhWQlEzVUpIR0hGUGxaMU94XzVIejR5M3dSWlFJbURQVEpINUNwOGtpNllnZjNzaGxhTHJaMGRPd2MzQ3RyYkwzNzZQY1haSV9wLTlid2tEMmNyMDVZSmZrU0l5bFpsQ0ozeUEwTk9LMWNNdVdxRTBxUU1YRS1LX3J4enp3RzRIMTdad3Bha2l6blhNTU40Ny1TRGdCR2xGRUc4Vk0?oc=5)
 
 ---
 

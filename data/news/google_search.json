@@ -1,135 +1,421 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-29T08:10:11.876147+00:00",
-  "count": 5,
+  "fetched_at": "2026-12-29T16:29:48.594100+00:00",
+  "count": 27,
   "queries": [
-    "Blau syndrom",
-    "Blaus syndrom",
-    "Brakydaktyli-syndaktyli-syndrom",
-    "Brenner-tumor",
-    "Bronkitt",
-    "Brystkreft hos kvinner",
-    "Bulbær polio",
-    "Bulbær poliomyelitt",
-    "C1-hemmermangel",
-    "CETP-mangel",
-    "CMV-infeksjon",
-    "CSWS",
-    "Cauda equina-syndrom",
-    "Cecum villøst adenom",
-    "Chagas kardiomyopati",
-    "Choroideremi",
-    "D-vitaminmangel",
-    "Dermatitt",
-    "Diabetisk katarakt",
-    "Diabetisk nefropati",
-    "Diabetisk retinopati",
-    "Diffus kutan leishmaniasis",
-    "Diffus sklerodermi",
-    "Duodenalt sår",
-    "E coli-infeksjon",
-    "E coli-smitte",
-    "ESES",
-    "Eksposjonskeratitt",
-    "Ekstrakutant mastocytom",
-    "Endocervikalt karsinom",
-    "Epiglottisneoplasme",
-    "Esotropi",
-    "Ewing-sarkom",
-    "Ewings sarkom",
-    "FNAIT",
-    "Faciodigitogenitalt syndrom",
-    "Familiær generalisert lentiginose",
-    "Familiær visceral myopati",
-    "Fokalt stivt lem-syndrom",
-    "Follikulært lymfom",
-    "Gastroduodenitt",
-    "Gastroparese",
-    "Gaucher sykdom",
-    "Gauchers sykdom",
-    "Gingival fibromatose",
-    "Glanzmanns trombasteni",
-    "Glaukom",
-    "Godartede skjelveanfall",
-    "Griscellis syndrom",
-    "HER2-positiv brystkreft",
-    "HIV-infeksjon",
-    "Hemoglobinopati",
-    "Heparinkofaktor 2-mangel",
-    "Hirayamas sykdom",
-    "Hjernestamme-infarkt",
-    "Hjernestamme­infarkt",
-    "Hjertefibrosarkom",
-    "Hodgkin lymfom",
-    "Hodgkins lymfom",
-    "Homozygot familiær hyperkolesterolemi"
+    "monocyttleukemi",
+    "monoklonal gammopati",
+    "mononukleose",
+    "multippel sklerose",
+    "multippel systematrofi",
+    "munnsopp",
+    "mycosis fungoides",
+    "myelitt",
+    "mykoplasma",
+    "mykoplasmalungebetennelse",
+    "myofascielt smertesyndrom",
+    "myokardiskemi",
+    "myositt",
+    "månebarn",
+    "nefrogen diabetes insipidus",
+    "nefrotisk syndrom",
+    "neonatal hemokromatose",
+    "neovaskulært glaukom",
+    "nesehulesykdom",
+    "netthinnebetennelse",
+    "nevralgi",
+    "nevroblastom",
+    "nevrose",
+    "nevrotrofisk keratopati",
+    "normal brystlignende subtype av brystkarsinom",
+    "nyrebekkenbetennelse",
+    "nyrebekkenkreft",
+    "nyrecellekarsinom",
+    "nyrecellekreft",
+    "nyrekreft",
+    "okulær rosacea",
+    "onkologi",
+    "optikusnevritt",
+    "orbitacellulitt",
+    "osteitis deformans",
+    "overaktiv skjoldbruskkjertel",
+    "pankreatitt",
+    "parameningeal embryonal rabdomyosarkom",
+    "paranoid personlighetsforstyrrelse",
+    "paratyfoidfeber",
+    "paratyfus",
+    "paroksysmal nattlig hemoglobinuri",
+    "paroksysmal nokturn hemoglobinuri",
+    "periodisk paralyse",
+    "peritonealt mesoteliom",
+    "peritonitt",
+    "persisterende føtal sirkulasjon",
+    "pityriasis lichenoides et varioliformis acuta",
+    "plateepitelkarsinom",
+    "plateepitelkreft",
+    "pleuralt mesoteliom",
+    "pneumocystis-pneumoni",
+    "pneumocystose",
+    "podagra",
+    "polypp på stemmebåndet",
+    "postinfeksiøs utmattelse",
+    "postinfeksiøs vaskulitt",
+    "postinfeksiøst syndrom",
+    "postural ortostatisk takykardisyndrom",
+    "preeklampsi"
   ],
-  "failed": 0,
+  "failed": 1,
   "news": [
     {
-      "id": "7099c3f415c1",
-      "title": "Vi behandler urinveisinfeksjon hver dag. Vi kan ikke forebygge at den blir alvorlig - Dagens Medisin",
-      "published": "2026-12-28T05:32:00+00:00",
-      "summary": "Vi behandler urinveisinfeksjon hver dag. Vi kan ikke forebygge at den blir alvorlig&nbsp;&nbsp;Dagens Medisin",
+      "id": "a034ba9ebabe",
+      "title": "Julie Backer og kartleggingen av det norske folks liv og død - Tidsskrift for Den norske legeforening",
+      "published": "2026-12-29T10:11:59+00:00",
+      "summary": "Julie Backer og kartleggingen av det norske folks liv og død&nbsp;&nbsp;Tidsskrift for Den norske legeforening",
       "sources": [
         {
-          "name": "Dagens Medisin",
-          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOQ1VtcklUanU3MHlNLXdYNWQ2N2RvTy12RVNJWHlDMm1oek5rZmYtOGZEUS1KbDFwSU9hQmw1eFhfRmVjZlVJZVg2VFROT0ZXcTVGN2xBazNfWDYtRE5YWkRyODZkUC03NEtwUGs3MnRsdV9FQzhIZkpQXzZWREItcUNaVjJ5cVhBalR2T1JaR080Ny1aNkRHc09ZRXl4QnFoRC1NOGozaTNLdFFvZHhZdkVweGlvQzI4bG1DbU9Ma25HZDFhUmhJRXhqY1Mxb254WFhJbHZJNjJsUVQ0WTRHR0o4NVdPNjlWeDE2bjBkcGoySXV3?oc=5"
+          "name": "Tidsskrift for Den norske legeforening",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQjk0ZzljTVlnVnNIbmxGNm5EdzFaSGlvYjJiRkxUZVB5UWdnMVE0UFoyNFZJRmQta3phR01mMC1jRU5Vbjl6Z2NVcDlMQTZBTGlqWlJMQjNBRndlZ1lVZkhtU1FCMjhaa21GYUVtUG1tYVY3SExLLV9OTV91OEF2ZlAzQ0lkYW5YOWw1NDhCVzh0RmVwVUFJNDJ3WW5IOF82VUpWWW9PUlkxWkVFVE9R?oc=5"
         }
       ],
-      "query": "E coli-infeksjon"
+      "query": "multippel sklerose"
     },
     {
-      "id": "daf456ab298e",
-      "title": "Øke behandlingsmulighetene for personer med sjeldne sykdommer. - Vietnam.vn",
-      "published": "2026-12-24T03:14:07+00:00",
-      "summary": "Øke behandlingsmulighetene for personer med sjeldne sykdommer.&nbsp;&nbsp;Vietnam.vn",
+      "id": "50a26dbeadb1",
+      "title": "Abi Morgan, dramatikeren som samboeren ikke kjente igjen etter koma - Martin Cid Magazine",
+      "published": "2026-12-28T14:41:52+00:00",
+      "summary": "Abi Morgan, dramatikeren som samboeren ikke kjente igjen etter koma&nbsp;&nbsp;Martin Cid Magazine",
+      "sources": [
+        {
+          "name": "Martin Cid Magazine",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOR1FJQ1V1UFVjVWwzT05xTHhzeDgxbjNoTU84UldkNkZvUTdCd1plNlBpOW45TXkyRy1zZHRnSFhpcW02VktoTnJvYzNieVp1ZDZZcVVvZ2dfdmJ6NGgzVUppT1JkU3NHRDZKZjlZc0l4a2R0UG1YNmJHNjE5SjdrMWdSNUdBZTEyY3VwaUVjaVF0c2Z5MFFZM3VuTnUzdVRRa0VZ?oc=5"
+        }
+      ],
+      "query": "multippel sklerose"
+    },
+    {
+      "id": "c57833fef129",
+      "title": "Sykdom, Multippel sklerose (MS) | Sykdommen stanser ikke Stig: – Har gått på noen smeller - Indre Akershus Blad",
+      "published": "2026-12-27T19:00:00+00:00",
+      "summary": "Sykdom, Multippel sklerose (MS) | Sykdommen stanser ikke Stig: – Har gått på noen smeller&nbsp;&nbsp;Indre Akershus Blad",
+      "sources": [
+        {
+          "name": "Indre Akershus Blad",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPLXNEYmlWRmNMY0xsUnpMaUFtdTBVR1oyRk1waUYxVWw4VUFJbVZTbDk4cHNlbTZqNWVKSWdEajEyWFFaX2lpSE1uTDFwbXhqd3pIMnM3YmJNSFpYR3R4NkpacnFNVlNlNVpmdzFmbkhoSkF1ZWs0d1AtV2JzeW1fQ09XbW1FSExERWQ1S0xEUm4?oc=5"
+        }
+      ],
+      "query": "multippel sklerose"
+    },
+    {
+      "id": "8bb6493ac93d",
+      "title": "Nyheter, Sel | Som 21-åring fikk Aud Eva sykdommen - nå vil hun nå ut til andre unge - Norddalen",
+      "published": "2026-12-27T00:09:00+00:00",
+      "summary": "Nyheter, Sel | Som 21-åring fikk Aud Eva sykdommen - nå vil hun nå ut til andre unge&nbsp;&nbsp;Norddalen",
+      "sources": [
+        {
+          "name": "Norddalen",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNM3g3Z2JyRTNhbFowTzdOZzJIZkxIcDNhTTh2a0JZa2RfTzBEcVY2allOeUJ1WS1ZVjNZZmhkN2h2ZjExdm14SlNGQnktYlhOWXhvdHBqR01hLVR6aHE0b0xyc0hrQ09OR0tLZEJmQWZCNF9fa2ZxVG91YWx5cmRMcnNZRGRxM2p4Y3pnelJWNmhGT0h6UFVqS0tSakVMcktibmM5SmlMdUk?oc=5"
+        }
+      ],
+      "query": "multippel sklerose"
+    },
+    {
+      "id": "eb85b80b5a0d",
+      "title": "Erik Solér er død - Document.no",
+      "published": "2026-12-25T02:12:53+00:00",
+      "summary": "Erik Solér er død&nbsp;&nbsp;Document.no",
+      "sources": [
+        {
+          "name": "Document.no",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE83Y0E3MS1sQW9YalRocy1uN2Q2NXhmRlZ2YTdXVnlCNnVKRWpnVG5oTzFSdWNIZ3I2NTFMM2tzTUNMVjdxNEY3SndETW9MTlIxRk9xeU91aGJyY2dwVDFrMlNR?oc=5"
+        }
+      ],
+      "query": "multippel sklerose"
+    },
+    {
+      "id": "dbc22aeade3b",
+      "title": "Hvor lenge avfallsstoffer forblir i tarmene påvirker helsen i stor grad. - Vietnam.vn",
+      "published": "2026-12-25T01:30:58+00:00",
+      "summary": "Hvor lenge avfallsstoffer forblir i tarmene påvirker helsen i stor grad.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE50aUIxZHZHR3UxY1NiVkpOY3dWNU5GcWszclk3SUlnOTRyZTRwNVROYUQzS2ZGU1otU2o0blRETi1fUFRRYm5WaFlhQUh2NkZjVER4d2ZacUVxZUlZWEgzM2xMY2RYRi1BcUZCSlE3TGVBOGJTQ0hwUlhn?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbUpSWm5KNDZvYmUyUGhrbXdzcHhKaWdHb3ZNRkU4dTRxVEZQOF9rT3hMYTJKbi1rZFQ0U3NXUVVxTGlURlMzMU5PQ2FhbzhIb3ZGa2luVDZPcVN2Wm9GTmZxcjR6QTVmT0hzdkJVbVdDc0FQNmM0aGFwQzR0UG9IcVMxVmlqWlhFdjBrN210eTlsMlRkNUE?oc=5"
         }
       ],
-      "query": "Gauchers sykdom"
+      "query": "multippel sklerose"
     },
     {
-      "id": "49a3e8e2e505",
-      "title": "Modum, Kreft | Stine (48) og mamma Laila vant kampen sammen - Bygdeposten",
-      "published": "2026-12-26T17:00:00+00:00",
-      "summary": "Modum, Kreft | Stine (48) og mamma Laila vant kampen sammen&nbsp;&nbsp;Bygdeposten",
+      "id": "3f69f7c3b163",
+      "title": "(+) Nøkkelen til god søvn begynner allerede tidlig på dagen - Psykologisk.no",
+      "published": "2026-12-24T05:00:00+00:00",
+      "summary": "(+) Nøkkelen til god søvn begynner allerede tidlig på dagen&nbsp;&nbsp;Psykologisk.no",
       "sources": [
         {
-          "name": "Bygdeposten",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbDdKMWJMTjRnTzJ1UDNkLXcwemstTElQbG5Kb0c5ODl5X0htcmNMcVRiNUFZMjRjVWpYYlFRSXJyOEFuc0pXM25Tb0x4V3JCZUMzdzB2T1BSVVZYUGZNdE92VUlYak5veDJBTktUN1VtUnpJN3JOTFcwaGo0VHN4QUQ0elVKcWpfMF9V?oc=5"
+          "name": "Psykologisk.no",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdGJiVEc2OURPcmhTakxGSVNVbEVsRTQ3dHl4NlpYMnJSNFo1ajJYbnFuSldSZmpERzRWNzhSUGlaWTJrbUptWUlGYnhSLVlocjM0aHAzUmtGdjJUYjJDMnRWTVNRSFhQZFhpMUFNU3VSa25uMkxubzIwejVEREExZzNRcEd4OUs3UHhYYmdCN3hSS1F0QXlpc0xTS2FmUQ?oc=5"
         }
       ],
-      "query": "HER2-positiv brystkreft"
+      "query": "multippel sklerose"
     },
     {
-      "id": "381d72d0b594",
-      "title": "Helse, Drangedal | Tone (55) om kreftdiagnosen: – Jeg tenkte først og fremst praktisk - Drangedalsposten",
-      "published": "2026-12-24T06:00:00+00:00",
-      "summary": "Helse, Drangedal | Tone (55) om kreftdiagnosen: – Jeg tenkte først og fremst praktisk&nbsp;&nbsp;Drangedalsposten",
+      "id": "67f330a539bd",
+      "title": "En reise der man deler smerten til Agent Orange-ofrene. - Vietnam.vn",
+      "published": "2026-12-27T13:40:09+00:00",
+      "summary": "En reise der man deler smerten til Agent Orange-ofrene.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Drangedalsposten",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNS05LZDljTUhhRnE2TExNeFYtcFlRWW1vN3p2Y2tMQ25QYUl1bGx4VmVWYS12VTFxUjZkY0RfTlV5cDJMc2ZhTktPTGtjTkpTTlBJQ3dwaHBLN1VTcnBSbVlQdi1GSEdUb2JWMHgyaE0wZlkyclJHMEhXMVRSSDJQZXNMNUhiS1RwaG1mMkNvMnllSi1KWGVvVGlCWkZEVnlFeDh3U29zRllKUUEw?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRTTBWdHZnSTVpeW55d3NiR0F0SkpnR0dheWhlaUlyLXNSTzR1Y0FFVHpPakV3R19aVHViZHB1VVRLcUt3d0dfN0xKdjhXSkxaaTRRWG1TRkFTRGZlUlNKWlRJNzlHeTVjOUMw?oc=5"
         }
       ],
-      "query": "Hodgkin lymfom"
+      "query": "nefrotisk syndrom"
     },
     {
-      "id": "6c134132c3ae",
-      "title": "Sju kreftformer inne på yrkessykdomslista fra nyttår - Fagbladet",
-      "published": "2026-12-22T12:51:52+00:00",
-      "summary": "Sju kreftformer inne på yrkessykdomslista fra nyttår&nbsp;&nbsp;Fagbladet",
+      "id": "0d85d779f387",
+      "title": "På barneavdelingen er julen annerledes: – Vi vil litt ekstra for dem - Drammens Tidende",
+      "published": "2026-12-27T03:00:00+00:00",
+      "summary": "På barneavdelingen er julen annerledes: – Vi vil litt ekstra for dem&nbsp;&nbsp;Drammens Tidende",
       "sources": [
         {
-          "name": "Fagbladet",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNV2VjQ3pXelV2bW1MQTltcjhBMXB6VjVuT1lVRk5hRktOUGt1YzhqNnBuSFdZSlMzUlZJN1ZMOVo1M2hMUDJFbnVCaTdYS2RYTHJNZG02TXA2Uk9CcV8xLV9qUUsyWVpFUVdHWjNpZjBORmhSMUNWZE9sUEdraXpJWDBfVWVYY2NObVlBWmxsMUlHMUoxLXJz?oc=5"
+          "name": "Drammens Tidende",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbk1mLUVTdWRDYmhIV085V0FEQzZsMzRmNnhJd0lHMWc1TlI2aWI2WDlZMW15bERRa05fejZHWmpHMGlGYVFuQTJpdDUwT3AxTVdBQS1NT1VIVHBLU3hNVjhFWXBvMUpxamo4RHBpa0VOaUI3cWFTTWlHeXFkV3RMRzRhcGt6ZTFqOWxCYnZaT29rU0lQYnprSGhBeG1CQQ?oc=5"
         }
       ],
-      "query": "Hodgkin lymfom"
+      "query": "nefrotisk syndrom"
+    },
+    {
+      "id": "b48ff24459ee",
+      "title": "Vær oppmerksom på helvetesild i hode-, ansikt- og nakkeområdet hos personer med underliggende sykdommer. - Vietnam.vn",
+      "published": "2026-12-25T00:46:05+00:00",
+      "summary": "Vær oppmerksom på helvetesild i hode-, ansikt- og nakkeområdet hos personer med underliggende sykdommer.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMnY5MlREZFZJVXY1dXdtZGVIbkhvM3pNSmZTNHRSVjlidDhIV180bXU5VDlGeGlOQXdwVHVYMTZqRFhOZXhKMWN1UHM5d3FQdnFSM3NadFdIV0NzR185ZDBaWVpRZHQyX2ZtZWtzZFRSYlMtLThreUJweVpjM052VHlYc2FuM1Q0b2VKd2dNU3RuTDNJ?oc=5"
+        }
+      ],
+      "query": "nevralgi"
+    },
+    {
+      "id": "d4f82419ebbf",
+      "title": "Pharmacity samarbeider med den vitenskapelige konferansen om metastase til leveren ved kolorektal kreft. - Vietnam.vn",
+      "published": "2026-12-29T06:13:44+00:00",
+      "summary": "Pharmacity samarbeider med den vitenskapelige konferansen om metastase til leveren ved kolorektal kreft.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNWtzVkdYSnNlNEczMkpGUm4yNUtOQ3NXYUFXdzJadmF2Q2FsTE9KanlsREdDdmdNZm9JaUFSYUx2eTNfbFBZMkhGUGg2MUt1RVZmQS1pQ3hvQzl4Z0xKVnZsYjNRN3FtdDZ6ZWt0Q3luM1RhQ2VIQ25PSk85b0h4SUs2T2k0b3FLQ182Ukx3QWlFblRGcUZEcXBwQXNiYVVZUEk0?oc=5"
+        }
+      ],
+      "query": "onkologi"
+    },
+    {
+      "id": "c97fee3de501",
+      "title": "14. årlige kirurgiske vitenskapelige konferanse - 2026 - Vietnam.vn",
+      "published": "2026-12-25T12:50:59+00:00",
+      "summary": "14. årlige kirurgiske vitenskapelige konferanse - 2026&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVGh0eGxPSzNvMThGTVVMWC02eFh0Wl9YU1Y5dFpHazdzaWVtS3R5ZnktUDRqcDdGREVkdzZvcWszQVZNQk1xNm8taDFSWF95V19GZGdWMkhtVzA4VnNSb2hUeFN3aGU4TDQzT2J1ei1RcDFCdGhDTE9WMk94T21DUGRYSWFYUU5qMW1OS2gxZWU?oc=5"
+        }
+      ],
+      "query": "onkologi"
+    },
+    {
+      "id": "fa652b81ecc9",
+      "title": "Astra Zeneca avbryter utviklingsprogram - MEDWATCH.no",
+      "published": "2026-12-23T07:19:27+00:00",
+      "summary": "Astra Zeneca avbryter utviklingsprogram&nbsp;&nbsp;MEDWATCH.no",
+      "sources": [
+        {
+          "name": "MEDWATCH.no",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBMUTRiRzB2eU1kNnU1Y0UyeDlpT0dnanRiZVZLVTRXRHhKOXdLM21qWGFTV2tMYWxobl9EZ2VzSGFQNGpUcHgtQi1ySUs3NWF4R1lyMWtYTzdUTXRWNWF5VjAwUnJBOEhXUlN4a3ZCN2pqbHM?oc=5"
+        }
+      ],
+      "query": "onkologi"
+    },
+    {
+      "id": "b3fd037ade92",
+      "title": "En 25 år gammel mann har «melkehvitt blod», og legene advarer om en overraskende utvikling. - Vietnam.vn",
+      "published": "2026-12-25T22:26:45+00:00",
+      "summary": "En 25 år gammel mann har «melkehvitt blod», og legene advarer om en overraskende utvikling.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaXdxNXB0QnZURk9hVUxDaWx6Vjk3N2s1NlR2SE56OWtvRmp3YUxaNE96b0tBTHpMdmtSX3V0WjU1SXpnbEpEVlpXcDlHRmVlQlpoN2FsVXQ2Y2JIamsxc2FBV3JDM3FqclVWZ0VzeFNkSFI5ODA2NktBbHEwMFhjOFRUV1Q4SERkSXdpRXZvVjZYSExDZDlHMTIwcDFrQlI2T1Y4RA?oc=5"
+        }
+      ],
+      "query": "pankreatitt"
+    },
+    {
+      "id": "38a2d8af4697",
+      "title": "Etter fallet ble den 39 år gamle kvinnen skadet av en skarp gjenstand som trengte gjennom tre av hennes indre organer. - Vietnam.vn",
+      "published": "2026-12-29T06:53:43+00:00",
+      "summary": "Etter fallet ble den 39 år gamle kvinnen skadet av en skarp gjenstand som trengte gjennom tre av hennes indre organer.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbDk1blNhZll1RVdPV3hsTEZlVFo4M25LeXMycjliQjJjUkpkblJTdkxEbURtX0NTOUV4OUp0T2Jnb2hoZ2xLaWYxWVhGb3QzUVptRTJGd1ZvVGhSYUcxSXRUakxwZWJRaVlNVUV5YTc4SUVoTlZSNGdYLUR4bWFaOUR0OHhDcmdnZ3E5VmVEWWFhZw?oc=5"
+        }
+      ],
+      "query": "peritonitt"
+    },
+    {
+      "id": "ad69383c5648",
+      "title": "En mannlig student, stresset over eksamenene, ble innlagt på sykehus med hull i magen. - Vietnam.vn",
+      "published": "2026-12-29T03:22:40+00:00",
+      "summary": "En mannlig student, stresset over eksamenene, ble innlagt på sykehus med hull i magen.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOd1h5N3NVU1RtUGN6SFoycHQxRHR5emVMR3FwQ1VXaTJqaDl0Q3plYmJxR1lYclc3bjcyRHFqMFNZS2ZmM2FZS0xyM183WXltc2phc253ZEVFTml3RzFMd1VNLXROTzYwRWlrVHdCZzA3M0JmRGp3WVQyN2d1bFZrdXFVWjFIZWFWaEhuN0ln?oc=5"
+        }
+      ],
+      "query": "peritonitt"
+    },
+    {
+      "id": "effbf12f50e4",
+      "title": "Det første landet som lisensierer alfastrålingsteknologi for behandling av kreft i bukspyttkjertelen. - Vietnam.vn",
+      "published": "2026-12-29T06:47:41+00:00",
+      "summary": "Det første landet som lisensierer alfastrålingsteknologi for behandling av kreft i bukspyttkjertelen.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZS1hV0ZycG1SQlZwSHh1M0FrWTRYQzE1QUlFTVE0T0RnX3VKaUhERmJBWGVoR3p6cEV1WFFzTlphNDFSYUZhWFdKQ0d5a2gxdFFhWUpsRWE3clU1Zl9IbmNaRVEyN0FyZk9FX2hXN2k2bnAtdW8zMjhmQ2p4RlNvSC1ZWFJNNmFSWWFIMThrbi0ydEd0WVRUUTVtQ08?oc=5"
+        }
+      ],
+      "query": "plateepitelkarsinom"
+    },
+    {
+      "id": "27724db34420",
+      "title": "Lege: Varseltegn på spiserørskreft mens man spiser, lett oversett. - Vietnam.vn",
+      "published": "2026-12-28T18:56:09+00:00",
+      "summary": "Lege: Varseltegn på spiserørskreft mens man spiser, lett oversett.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNajREandEM2NkUmNqRDJjTWZsZ2JTQjJZUkJtZFh3NkpFeERfeEJGMGkzY1VYSkh0OVI0N0w3SEVKZ0tIWVdrQkZYMTdzNTlhV1ZmRzlMVVhiSmw0S0Z0WXZhcHNEWXRJVmVnUUJFNVVqNGRXMHdTbVVwUUtTSTBrVlBIbHRQc3pOdnRwcWYzaHpmUQ?oc=5"
+        }
+      ],
+      "query": "plateepitelkarsinom"
+    },
+    {
+      "id": "2b51deac32bc",
+      "title": "Etter å ha lidd av en blomkållignende utvekst i fire år, ble mannen sjokkert da han oppdaget at han hadde kreft i kjønnsområdet. - Vietnam.vn",
+      "published": "2026-12-28T06:11:08+00:00",
+      "summary": "Etter å ha lidd av en blomkållignende utvekst i fire år, ble mannen sjokkert da han oppdaget at han hadde kreft i kjønnsområdet.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVE1BRk9MeVNIUm5Ybko3QW5EblZCMkdadHF6MzJHS3lhOHMxdzhHd0FwN2pxREN4QnNVR1pxbll5TGRmZHBYZkdwc0Y3aEdWZExFWTh2VjgwdU8yX3NhYzFlU0N1dk9MQVNhWld1NTdmMElKNGNpUmt2U2I1dTlEQXhJazhGVDNyc2dWdUJUbU5BUUJBZTN5Y2FVZU5DXzdWVGE2TUZDTnc5NmY5b1VvWg?oc=5"
+        }
+      ],
+      "query": "plateepitelkarsinom"
+    },
+    {
+      "id": "c9fa89bc72d2",
+      "title": "«Sorgangrep»: Når sorgen slår deg ned uten forvarsel - Psykologisk.no",
+      "published": "2026-12-29T05:00:00+00:00",
+      "summary": "«Sorgangrep»: Når sorgen slår deg ned uten forvarsel&nbsp;&nbsp;Psykologisk.no",
+      "sources": [
+        {
+          "name": "Psykologisk.no",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbzlRamYwQjFyZkZHN1duNWZEOFhPWUs2THc0enNWSXdadGlkMER2VXVFM2hsSDlBYmE2WFZuaGJ4emRsNlUzNDhhYUFGWUtiX1BPUVdZa1dWMi1mTDE5ajQ4Z1c2UTNEOXpjcFI4RHlWRnRWQi1aaTVMVkctRWpZQTFRdjctU3BXdE9LaEZ3OG13Zl9MLVE?oc=5"
+        }
+      ],
+      "query": "postinfeksiøs utmattelse"
+    },
+    {
+      "id": "8bfe3c580e0f",
+      "title": "Den nye retningslinjen for ME er en stor skuffelse - Aftenposten",
+      "published": "2026-12-28T06:19:02+00:00",
+      "summary": "Den nye retningslinjen for ME er en stor skuffelse&nbsp;&nbsp;Aftenposten",
+      "sources": [
+        {
+          "name": "Aftenposten",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNW1iY1Z4XzZOM0sxQzV3UmdrMnRwT2QxczllZWdLeDNrX0tUejdhQ2JoWFVjcENTX1c1ajJFZnlvdDNLd1R5UTVseTJPRkM0MEFWSGViNnJwdFJLU0FaOGEwcDd0Y0txLTNFY1NUV292c3VXU05zWVJlQ1FhOC1EWXhwMldRSjNvbEVJNzhUa1pmbVRKNEhZbmIxRG93cE5QQU1UbF9DcWtNVC1WbHpRbXZKWmZNa2s?oc=5"
+        }
+      ],
+      "query": "postinfeksiøs utmattelse"
+    },
+    {
+      "id": "e9fab63602f7",
+      "title": "Dette var de 10 mest leste ytringene i 2026 - Psykologisk.no",
+      "published": "2026-12-27T10:32:00+00:00",
+      "summary": "Dette var de 10 mest leste ytringene i 2026&nbsp;&nbsp;Psykologisk.no",
+      "sources": [
+        {
+          "name": "Psykologisk.no",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMlNCZ2o3ZEpTWXVQRlNGaVFUbkh1ajlIMHRJRWxVVzJleVBSbjFHRV8xVkxFTHdxMjZocGN4VE1LS05RSEF1WDZRUzN2dnVrOGF1WEotd2NudWR1SEtxbnpiTFdjN010alJ1bTZqTmlpTmVTS0FWbWs0Qll1TE9zT2VHZHlDX0w0MmhyR2RwU0FSc3hKdWpwSmlDRXdLeWc?oc=5"
+        }
+      ],
+      "query": "postinfeksiøs utmattelse"
+    },
+    {
+      "id": "ca33c886847d",
+      "title": "(+) Kaotisk oppvekst kobles til mer forakt som voksen - Psykologisk.no",
+      "published": "2026-12-27T05:00:00+00:00",
+      "summary": "(+) Kaotisk oppvekst kobles til mer forakt som voksen&nbsp;&nbsp;Psykologisk.no",
+      "sources": [
+        {
+          "name": "Psykologisk.no",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNEN6WkNPNXdNSUZ1RVNCTVdBN1Q0a0c1b2dPeUF5cThORzhVZF9yWG9YbnQ0Z0xMeVVLcFBVdTFEbUE0N2hfZXh5RUk5SG1UTDRqdThDRW9FRDM3YmE3MGlGdzFVV0NzanhIMW5ETTJIUWlWSUJQMmtaMG1EaHczNDF6ZUcyQXV1SjE1akl5WU5Md21o?oc=5"
+        }
+      ],
+      "query": "postinfeksiøs utmattelse"
+    },
+    {
+      "id": "acaf97dcf2b3",
+      "title": "Slik kan du lede deg selv bedre - Psykologisk.no",
+      "published": "2026-12-26T05:00:00+00:00",
+      "summary": "Slik kan du lede deg selv bedre&nbsp;&nbsp;Psykologisk.no",
+      "sources": [
+        {
+          "name": "Psykologisk.no",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5xME02dFVNcG5CVy1TSTVraDlpMUMyME5IRDhCMl9KSHk3TlhzUUpiTUlIajF4QV9sdTE1VlJfVUVGQlVrZ1NCLXdVRkJneVJBS2xuLWFLc2xKLVFRSnoyWmwtaDg4b2R0NWlrOVhLZ0ltTDNaVHFMa1VsUUZtUQ?oc=5"
+        }
+      ],
+      "query": "postinfeksiøs utmattelse"
+    },
+    {
+      "id": "4c4eca0bfbd2",
+      "title": "Når vold blir kalt «foreldrekonflikt» - Psykologisk.no",
+      "published": "2026-12-25T05:00:00+00:00",
+      "summary": "Når vold blir kalt «foreldrekonflikt»&nbsp;&nbsp;Psykologisk.no",
+      "sources": [
+        {
+          "name": "Psykologisk.no",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSzBBMGV4LUpKbTgtYjA4azhOcnlnU0o2ZGR6amp3TVM2RERKMEducEFSR1U3MGNIZk80b3BDZU5iLTd6S09OZUZPWEEtbmRPU3VqcHI0ZTRFQ2d4Si13MVBqSjcyYXZkMEZucnZoaXNIQnNsUHNyZzV6eVpaLXlMaHhWWQ?oc=5"
+        }
+      ],
+      "query": "postinfeksiøs utmattelse"
+    },
+    {
+      "id": "4ec140312eba",
+      "title": "(+) – Barn med PTSD trenger å vite at det ikke er noe galt med dem - Psykologisk.no",
+      "published": "2026-12-23T05:00:00+00:00",
+      "summary": "(+) – Barn med PTSD trenger å vite at det ikke er noe galt med dem&nbsp;&nbsp;Psykologisk.no",
+      "sources": [
+        {
+          "name": "Psykologisk.no",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSnloY1lKaEYzb3VESDZieTY2Y0xUUXNKR1JCWjdQMGxRZWUzLVF0dVN0RDlzMFhIMDRkTDYzb241SHFRcF92emVaZVFib05RT3VWZTNIelBKVDZxSkpVSjJQVEVnUmhDcW9DNlo5eXJ3UTNpOTRWUE5wbjVBUmNibWd4U2lHOHhId3NyX2NySGVWS2NWMG5wUmhiMm9KQ1NmNEhrTw?oc=5"
+        }
+      ],
+      "query": "postinfeksiøs utmattelse"
+    },
+    {
+      "id": "d2336ed97fe8",
+      "title": "PhenikaaMec håndterer høyrisikosvangerskap etter laserintervensjon, noe som resulterer i fødsel av friske tvillinger. - Vietnam.vn",
+      "published": "2026-12-29T16:06:57+00:00",
+      "summary": "PhenikaaMec håndterer høyrisikosvangerskap etter laserintervensjon, noe som resulterer i fødsel av friske tvillinger.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSGY0Ty1GUTRxNy1YNG00bjlYRzBvMVdIOW1XWGZYYU5GMXNLNGh2NXlLcnFzTjB0T3R4VU56eFlQYm1pRDlJVkxRV2x3SGlySXB6b1lnVGJjTm1nNVZTeFFTcjdpbkhjRFN3WDhDdHRYb05GNVVIcEI1T2o3dDlmaVI1RTRyYlBlb255Tk9KQ1M4MkItR1pqV2kxbXZCMVFlNktXd0M4U3dMSjRsbktwU2FPOGZ0ZVVsdVE?oc=5"
+        }
+      ],
+      "query": "preeklampsi"
     }
   ]
 }
