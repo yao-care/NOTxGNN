@@ -1,7 +1,332 @@
 {
-  "generated": "2026-12-30T11:47:03.456488+00:00",
-  "count": 284,
+  "generated": "2026-12-30T19:26:46.604408+00:00",
+  "count": 288,
   "news": [
+    {
+      "id": "e79ff7b8c15f",
+      "title": "ADHD er ikke lenger en barnetilstand - Dagens Medisin",
+      "published": "2026-12-30T05:04:00+00:00",
+      "sources": [
+        {
+          "name": "Dagens Medisin",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZnBzaWpkMTZRZlFoVzBSSmJmMHBNYjYtZ29HTmNlZ3RGR0MwOHdoVFA0Rmc1cy1GYjZOZ3IwTjd3eDNxd1NsOGNVZlRoUmNrbzRrdjgxMFM1T1B3NVZpeGJXcVFfbzRYUTlLZWkwNEtvb2Q5TVZPSl94TlBzZnc1eUhNVTJ0TGNFcEZIdWZaaERpQ0FjS0E?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3106a4cb77e2",
+      "title": "Smia ved Rødbrygga, Dugnad | Ungdom med ADHD går i smedlære - Bodø Nu",
+      "published": "2026-12-28T19:00:00+00:00",
+      "sources": [
+        {
+          "name": "Bodø Nu",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xR0xGbE5IcmFidHlaLVk3VkhLYzlBZ0g2VmI2SWd0cFRlT3ZBeGs2amtOZ3lqdWtTQmZnWFcxLXZSWU9zSmhmUVZPdGNIZXFUb1dhOGJ1eWFKUWFoTW1BZE1UM1RLWml4SEVMZ0NEQm1yMFNfQ3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "7099c3f415c1",
+      "title": "Vi behandler urinveisinfeksjon hver dag. Vi kan ikke forebygge at den blir alvorlig - Dagens Medisin",
+      "published": "2026-12-28T05:32:00+00:00",
+      "sources": [
+        {
+          "name": "Dagens Medisin",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOQ1VtcklUanU3MHlNLXdYNWQ2N2RvTy12RVNJWHlDMm1oek5rZmYtOGZEUS1KbDFwSU9hQmw1eFhfRmVjZlVJZVg2VFROT0ZXcTVGN2xBazNfWDYtRE5YWkRyODZkUC03NEtwUGs3MnRsdV9FQzhIZkpQXzZWREItcUNaVjJ5cVhBalR2T1JaR080Ny1aNkRHc09ZRXl4QnFoRC1NOGozaTNLdFFvZHhZdkVweGlvQzI4bG1DbU9Ma25HZDFhUmhJRXhqY1Mxb254WFhJbHZJNjJsUVQ0WTRHR0o4NVdPNjlWeDE2bjBkcGoySXV3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "urinary tract infection",
+          "keyword": "Urinveisinfeksjon",
+          "related_drugs": [
+            {
+              "slug": "micafungin",
+              "name": "Micafungin",
+              "url": "/drugs/micafungin/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "de189c6ca76f",
+      "title": "Bussen fraktet mannen som hadde fått hjerneslag til akuttmottaket.",
+      "published": "2026-12-28T05:12:23+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZDQ1enE5N0dabEdsQThaTlNoRHRwS0R3aFFlTGF0RlhNSEMzM3FMVEs1d2ZWVjFFNGM1UHZXR01KZXd3M1N0enN4d2dKdC1JemtxS0oyck42S29UbE50ZjRBZ1lFZ3M5X21SYm9ZNjRzSDFoNy1Ga0JvVHdZMW04SHR4a2NYUnV4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "hjerneslag",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "867dabf5e52f",
+      "title": "Uvanlige symptomer vedvarte i tre måneder, noe som førte til at mannen oppdaget at han hadde kreft.",
+      "published": "2026-12-28T01:31:03+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQX3NFREtHQWZxN0RMeXpkOVFwX2ZhV3hrNHppRWdIcFB2ZkVBVmRmaHRTWHdNVS1QTFgyR3BxSU50aTVfd19LTzJjUW1lWklVaFRCT2xCZmxfWEM5N0Fza2IyY2szbkJDZzlqd0N6MFZrUlM5M3dkQVFSRk9lRmJBQzFWV19ScFZwVldSYmp5TDFWaHd1VUlkSzRB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kreft",
+          "related_drugs": [
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "imatinib",
+              "name": "Imatinib",
+              "url": "/drugs/imatinib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "pegaspargase",
+              "name": "Pegaspargase",
+              "url": "/drugs/pegaspargase/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "61dc4f4dd381",
+      "title": "ADHD-bølge forklares med for få diagnoser tidligere",
+      "published": "2026-12-27T15:10:11+00:00",
+      "sources": [
+        {
+          "name": "VG",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWFB2bG1ibDAzSjlnaDlxelhPcVNmc2RUXzF2RVZ3cWdDdFNGS3JQZmo0NmlyQzZ2V0dQTllsWDhVd0NtVWp4b3RnYmhWOE9TU29sQ1JmUFFXWkJ2Qm8tUjh5MDdCUDFYa0tFQmlmYnpGRHI2NmF0WF9jRHh2WUM4aENyZGJkVnNoS1ZZdGUtb1BlNmtybVM5TEpRRWE?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4801cf59399e",
+      "title": "Ny stor studie om ADHD-medisiner: – Jeg skulle ønske at jeg visste",
+      "published": "2026-12-08T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Aftenposten",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS3pUeXR0MXpMVWhyMW1BRTdhRzFQaWgydWN3UDFWX2pWLW80OWdPN01WeGhNYkJ4OXlvOHFUMWJTU3Naa19Walh5MWlKTUN4bExpU2pxaFBVWTdGY1Q5ZlBPaVJmRlF3cGEwVm8zUUZsblZSS2lFc2JIVXNNOFZNX2lZa25DVDhxa0tNMkV6R1NUOFljT3c?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "attention deficit-hyperactivity disorder",
+          "keyword": "ADHD",
+          "related_drugs": [
+            {
+              "slug": "bupropion",
+              "name": "Bupropion",
+              "url": "/drugs/bupropion/"
+            },
+            {
+              "slug": "pitolisant",
+              "name": "Pitolisant",
+              "url": "/drugs/pitolisant/"
+            },
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            },
+            {
+              "slug": "solriamfetol",
+              "name": "Solriamfetol",
+              "url": "/drugs/solriamfetol/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "940d692b1f8e",
       "title": "Orbital abscess på grunn av komplikasjoner av bihulebetennelse.",
@@ -782,31 +1107,6 @@
       ]
     },
     {
-      "id": "7099c3f415c1",
-      "title": "Vi behandler urinveisinfeksjon hver dag. Vi kan ikke forebygge at den blir alvorlig - Dagens Medisin",
-      "published": "2026-12-28T05:32:00+00:00",
-      "sources": [
-        {
-          "name": "Dagens Medisin",
-          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOQ1VtcklUanU3MHlNLXdYNWQ2N2RvTy12RVNJWHlDMm1oek5rZmYtOGZEUS1KbDFwSU9hQmw1eFhfRmVjZlVJZVg2VFROT0ZXcTVGN2xBazNfWDYtRE5YWkRyODZkUC03NEtwUGs3MnRsdV9FQzhIZkpQXzZWREItcUNaVjJ5cVhBalR2T1JaR080Ny1aNkRHc09ZRXl4QnFoRC1NOGozaTNLdFFvZHhZdkVweGlvQzI4bG1DbU9Ma25HZDFhUmhJRXhqY1Mxb254WFhJbHZJNjJsUVQ0WTRHR0o4NVdPNjlWeDE2bjBkcGoySXV3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "urinary tract infection",
-          "keyword": "Urinveisinfeksjon",
-          "related_drugs": [
-            {
-              "slug": "micafungin",
-              "name": "Micafungin",
-              "url": "/drugs/micafungin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "49a3e8e2e505",
       "title": "Modum, Kreft | Stine (48) og mamma Laila vant kampen sammen",
       "published": "2026-12-26T17:00:00+00:00",
@@ -1151,121 +1451,6 @@
               "slug": "venetoclax",
               "name": "Venetoclax",
               "url": "/drugs/venetoclax/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "867dabf5e52f",
-      "title": "Uvanlige symptomer vedvarte i tre måneder, noe som førte til at mannen oppdaget at han hadde kreft.",
-      "published": "2026-12-28T01:31:03+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQX3NFREtHQWZxN0RMeXpkOVFwX2ZhV3hrNHppRWdIcFB2ZkVBVmRmaHRTWHdNVS1QTFgyR3BxSU50aTVfd19LTzJjUW1lWklVaFRCT2xCZmxfWEM5N0Fza2IyY2szbkJDZzlqd0N6MFZrUlM5M3dkQVFSRk9lRmJBQzFWV19ScFZwVldSYmp5TDFWaHd1VUlkSzRB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "kreft",
-          "related_drugs": [
-            {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "daunorubicin",
-              "name": "Daunorubicin",
-              "url": "/drugs/daunorubicin/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "idelalisib",
-              "name": "Idelalisib",
-              "url": "/drugs/idelalisib/"
-            },
-            {
-              "slug": "imatinib",
-              "name": "Imatinib",
-              "url": "/drugs/imatinib/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "ofatumumab",
-              "name": "Ofatumumab",
-              "url": "/drugs/ofatumumab/"
-            },
-            {
-              "slug": "panobinostat",
-              "name": "Panobinostat",
-              "url": "/drugs/panobinostat/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "pegaspargase",
-              "name": "Pegaspargase",
-              "url": "/drugs/pegaspargase/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vandetanib",
-              "name": "Vandetanib",
-              "url": "/drugs/vandetanib/"
             }
           ]
         }
@@ -2047,46 +2232,6 @@
           "name": "depression",
           "keyword": "depresjon",
           "related_drugs": []
-        }
-      ]
-    },
-    {
-      "id": "4801cf59399e",
-      "title": "Ny stor studie om ADHD-medisiner: – Jeg skulle ønske at jeg visste",
-      "published": "2026-12-08T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Aftenposten",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS3pUeXR0MXpMVWhyMW1BRTdhRzFQaWgydWN3UDFWX2pWLW80OWdPN01WeGhNYkJ4OXlvOHFUMWJTU3Naa19Walh5MWlKTUN4bExpU2pxaFBVWTdGY1Q5ZlBPaVJmRlF3cGEwVm8zUUZsblZSS2lFc2JIVXNNOFZNX2lZa25DVDhxa0tNMkV6R1NUOFljT3c?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "pitolisant",
-              "name": "Pitolisant",
-              "url": "/drugs/pitolisant/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "solriamfetol",
-              "name": "Solriamfetol",
-              "url": "/drugs/solriamfetol/"
-            }
-          ]
         }
       ]
     },

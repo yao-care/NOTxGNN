@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nyheter om slag (stroke)"
+title: "Nyheter om hjerneslag (stroke)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om slag (stroke). 47 saker, 1 relaterte legemidler."
+description: "Helsenyheter om hjerneslag (stroke). 48 saker, 1 relaterte legemidler."
 permalink: /news/stroke/
 last_modified_at: 2026-12-30
 ---
 
-# Nyheter om slag (stroke)
+# Nyheter om hjerneslag (stroke)
 
 [← Tilbake til nyhetsoversikten]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Hvilke nyheter finnes om slag (stroke)?">
-<strong>slag (stroke)</strong> har for tiden <strong>47 nyhetssaker</strong> og 1 relaterte legemidler.
+<p class="key-answer" data-question="Hvilke nyheter finnes om hjerneslag (stroke)?">
+<strong>hjerneslag (stroke)</strong> har for tiden <strong>48 nyhetssaker</strong> og 1 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">
-Denne siden samler de siste helsenyhetene om «slag» og viser separat legemidlene i NOTxGNN-databasen der de predikerte indikasjonene omfatter denne sykdommen, og dem der den opprinnelige indikasjonen nevner den.
+Denne siden samler de siste helsenyhetene om «hjerneslag» og viser separat legemidlene i NOTxGNN-databasen der de predikerte indikasjonene omfatter denne sykdommen, og dem der den opprinnelige indikasjonen nevner den.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,15 @@ Denne siden samler de siste helsenyhetene om «slag» og viser separat legemidle
 </ul>
 </div>
 
-## Relaterte nyheter (47)
+## Relaterte nyheter (48)
+
+### [Bussen fraktet mannen som hadde fått hjerneslag til akuttmottaket.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZDQ1enE5N0dabEdsQThaTlNoRHRwS0R3aFFlTGF0RlhNSEMzM3FMVEs1d2ZWVjFFNGM1UHZXR01KZXd3M1N0enN4d2dKdC1JemtxS0oyck42S29UbE50ZjRBZ1lFZ3M5X21SYm9ZNjRzSDFoNy1Ga0JvVHdZMW04SHR4a2NYUnV4?oc=5)
+
+2026-12-28
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZDQ1enE5N0dabEdsQThaTlNoRHRwS0R3aFFlTGF0RlhNSEMzM3FMVEs1d2ZWVjFFNGM1UHZXR01KZXd3M1N0enN4d2dKdC1JemtxS0oyck42S29UbE50ZjRBZ1lFZ3M5X21SYm9ZNjRzSDFoNy1Ga0JvVHdZMW04SHR4a2NYUnV4?oc=5)
+
+---
 
 ### [Slag med balltre og hendelser med våpen registrert som «lav» og «middels» alvorlighetsgrad - Bodø Nu](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPX3Q3UTJkMHZNQzdmS1BVRmxlX0E0TlNicEJCYnpVZ3NUaGhzT3l6NXRwRExxbFNBWEhVd3ZoUkZKb215b3ByWlN3YjFkS3M3Wm5vaURlSG5SamFPYTNsTHRLakdRd1QxeU5yRUpNYmdiMjZoQ3ZpU0dZLXdhTXA0eDc5Q1JtOERrWXd5VHd3RjRGQ3N1YU5vajVWZkVyamg3RmtlNEgxemNIaW5KX0NkS3hVQTVDWVg5SDFHNmhZVDA?oc=5)
 

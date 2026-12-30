@@ -1,252 +1,304 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-30T11:45:58.585936+00:00",
-  "count": 14,
+  "fetched_at": "2026-12-30T19:25:38.470376+00:00",
+  "count": 18,
   "queries": [
-    "abstinensdelirium",
-    "acne keloidalis",
-    "adenosarkom",
-    "adenosindeaminasemangel",
-    "aggressiv systemisk mastocytose",
-    "aksial spondylometafysær dysplasi",
-    "akutt cor pulmonale",
-    "akutt glaukom",
-    "akutt hepatisk porfyri",
-    "akutt kvinnelig bekkenperitonitt",
-    "akutt monocyttleukemi",
-    "aldersbetinget grå stær",
-    "alderspletter",
-    "aldersrelatert katarakt",
-    "aldersvorter",
-    "allergisk astma",
-    "allergisk elveblest",
-    "allergisk urticaria",
-    "alopesi",
-    "alvorlig medfødt nøytropeni",
-    "anafylaktisk reaksjon",
-    "anafylaktisk sjokk",
-    "aneurisme i hjernen",
-    "angiodysplasi",
-    "angiolipom",
-    "angioødem",
-    "anstrengelsesutløst anafylaksi",
-    "antisyntetasesyndrom",
-    "appendisitt",
-    "arbeidsrelatert eksem",
-    "argininemi",
-    "arvelig angioødem",
-    "arvelig blodproppfare",
-    "arvelig hemokromatose",
-    "arvelig håravfall",
-    "arvelig trombocytopeni med normale blodplater",
-    "attakkvis MS",
-    "autosomal recessiv familiær Middelhavsfeber",
-    "autosomalt ikthyosesyndrom med dødelig sykdomsforløp",
-    "badeører",
-    "bakteriell hjernehinnebetennelse",
-    "barnelupus",
-    "basilarismigrene",
-    "bekkenperitonitt",
-    "bekkenvaricer",
-    "beta-ketotiolase-mangel",
-    "betennelse i blindtarmen",
-    "betennelse i bukhinnen",
-    "bihulebetennelse",
-    "bilateral parasagittal parieto-oksipital polymikrogyri",
-    "binyreadenom",
-    "blindtarmbetennelse",
-    "blodplatemangel",
-    "blodpropp i hjernen",
-    "blodpropp i venene",
-    "blodproppsykdom",
-    "blodtypeimmunisering",
-    "blodtypeuforlikelighet",
-    "blåtåsyndrom",
-    "blærebetennelse"
+    "16p11.2-mikrodelesjonssyndrom",
+    "22q13-deletjonssyndrom",
+    "ADA-mangel",
+    "ADHD",
+    "AL-amyloidose",
+    "ALCAPA",
+    "Aarskog-Scott-syndrom",
+    "Aarskog-syndrom",
+    "Aarskogs syndrom",
+    "Abnormal gastrinsekresjon",
+    "Adenomatoid tumor i pleura",
+    "Agorafobi",
+    "Akne",
+    "Akrodermatitis chronica atrophicans",
+    "Akutt intermittent porfyri",
+    "Akutt intermitterende porfyri",
+    "Alvorlig ikke-proliferativ diabetisk retinopati",
+    "Amenoré",
+    "Amyotrofisk lateral sklerose",
+    "Anafylaksi",
+    "Ankyloserende spondylitt",
+    "Atrofoderma vermiculata",
+    "Autoimmun oofoitt",
+    "Autosomal trombocytopeni med normale blodplater",
+    "Bacteroidaceae-infeksjon",
+    "Bakteriell artritt",
+    "Bekhterev",
+    "Bekhterevs sykdom",
+    "Benign paroksysmal torticollis hos spedbarn",
+    "Bilateral parasagittal parieto-occipital polymikrogyri",
+    "Blau syndrom",
+    "Blaus syndrom",
+    "Brakydaktyli-syndaktyli-syndrom",
+    "Brenner-tumor",
+    "Bronkitt",
+    "Brystkreft hos kvinner",
+    "Bulbær polio",
+    "Bulbær poliomyelitt",
+    "C1-hemmermangel",
+    "CETP-mangel",
+    "CMV-infeksjon",
+    "CSWS",
+    "Cauda equina-syndrom",
+    "Cecum villøst adenom",
+    "Chagas kardiomyopati",
+    "Choroideremi",
+    "D-vitaminmangel",
+    "Dermatitt",
+    "Diabetisk katarakt",
+    "Diabetisk nefropati",
+    "Diabetisk retinopati",
+    "Diffus kutan leishmaniasis",
+    "Diffus sklerodermi",
+    "Duodenalt sår",
+    "E coli-infeksjon",
+    "E coli-smitte",
+    "ESES",
+    "Eksposjonskeratitt",
+    "Ekstrakutant mastocytom",
+    "Endocervikalt karsinom"
   ],
-  "failed": 7,
+  "failed": 0,
   "news": [
     {
-      "id": "8bc79571c7f8",
-      "title": "Nord-Vietnam opplever kraftig kulde: Leger ved Bach Mai-sykehuset advarer om at hjerneslag lett kan forveksles med forkjølelse. - Vietnam.vn",
-      "published": "2026-12-25T04:30:11+00:00",
-      "summary": "Nord-Vietnam opplever kraftig kulde: Leger ved Bach Mai-sykehuset advarer om at hjerneslag lett kan forveksles med forkjølelse.&nbsp;&nbsp;Vietnam.vn",
+      "id": "546302cdc347",
+      "title": "Investerer 7,5 millioner i nytt produkt: – Mine egne diagnoser startet det hele - adressa.no",
+      "published": "2026-12-30T15:41:12+00:00",
+      "summary": "Investerer 7,5 millioner i nytt produkt: – Mine egne diagnoser startet det hele&nbsp;&nbsp;adressa.no",
+      "sources": [
+        {
+          "name": "adressa.no",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeVJiWG83Q0pEeEI4MGpNcE80dDF0ck5qcTNTbFBwNnE3cXZVekFld2xNX0s0SS1DcWRKMGtsOEpTdFRiMk1MREVnVmYxX01CWlBzQVBlRmZIVm5BRkNDZFhVN2V3RW9YZFZHaUdwaE5zT1AtaUNpcmNwcVppaGFTZ1Bkdw?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "3f88c4660b0e",
+      "title": "Dette er de mest leste artiklene om ledelse og arbeidsliv i 2026 - Dagens Perspektiv",
+      "published": "2026-12-30T11:51:28+00:00",
+      "summary": "Dette er de mest leste artiklene om ledelse og arbeidsliv i 2026&nbsp;&nbsp;Dagens Perspektiv",
+      "sources": [
+        {
+          "name": "Dagens Perspektiv",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdy1DQXNMbVlKeFd5dVBlWURTaElnUnZrd3VjOVp1ZWVLUUpzMGFNd1ZpQVZCbkp3VWNUdVRLTWFyeDVoaWpYa0RldnYzd3l4TDYzUW5HaHVjMmJhUGZFSmdEcUx6dlMzQXFRMWdIaU9DY3hZWFVxb1YyaGF6WmZsbDZnWGR2TXoxcFlSVEVGRFluRGlWZzI3RWxWTXdRYURZdk45RDZ1V1FkcEVldWhXNlBB?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "e79ff7b8c15f",
+      "title": "ADHD er ikke lenger en barnetilstand - Dagens Medisin",
+      "published": "2026-12-30T05:04:00+00:00",
+      "summary": "ADHD er ikke lenger en barnetilstand&nbsp;&nbsp;Dagens Medisin",
+      "sources": [
+        {
+          "name": "Dagens Medisin",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZnBzaWpkMTZRZlFoVzBSSmJmMHBNYjYtZ29HTmNlZ3RGR0MwOHdoVFA0Rmc1cy1GYjZOZ3IwTjd3eDNxd1NsOGNVZlRoUmNrbzRrdjgxMFM1T1B3NVZpeGJXcVFfbzRYUTlLZWkwNEtvb2Q5TVZPSl94TlBzZnc1eUhNVTJ0TGNFcEZIdWZaaERpQ0FjS0E?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "2a773d62a8ee",
+      "title": "Presset om å være perfekt tynger unge koreanere tungt. - Vietnam.vn",
+      "published": "2026-12-29T00:38:07+00:00",
+      "summary": "Presset om å være perfekt tynger unge koreanere tungt.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNUZ0alFyeTFGNjJYVS1raXhzUzNKRHRxaUkwelNRemIxRDFLaVpXSjljMVNqazVzTUdTaUlRdV9Id2lYTFRTdlBNRGJnWm10S2tTV20wX0c1a3BISkhzRXVHODlIWklCWE1jcDBMcUNQTXZlMC1yV3hfM2ZBTmZRTkRaOWl1bnoyOG9PQXFsQVI2cEtGcDZsMTladTFDQQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTTB1bnpIbTBYZS1td3JWNzBnY2U0cVVDQzFjX0g2WEMwb1BfZnBERkZNS1dJWmdhajZzckVHV1czTWtSYThDMm11SUdNRm1iV2N3TGVORTFvWHY3RDhOcnVDSlloNkpWN1lSZmtmdmhkTG96NWNGWnZfRUVTSDROQ1RZcWpuUQ?oc=5"
         }
       ],
-      "query": "anafylaktisk reaksjon"
+      "query": "ADHD"
     },
     {
-      "id": "72845b0597c0",
-      "title": "Bygge et anerkjent reisemål for medisinsk turisme. - Vietnam.vn",
-      "published": "2026-12-25T04:19:35+00:00",
-      "summary": "Bygge et anerkjent reisemål for medisinsk turisme.&nbsp;&nbsp;Vietnam.vn",
+      "id": "3106a4cb77e2",
+      "title": "Smia ved Rødbrygga, Dugnad | Ungdom med ADHD går i smedlære - Bodø Nu",
+      "published": "2026-12-28T19:00:00+00:00",
+      "summary": "Smia ved Rødbrygga, Dugnad | Ungdom med ADHD går i smedlære&nbsp;&nbsp;Bodø Nu",
+      "sources": [
+        {
+          "name": "Bodø Nu",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xR0xGbE5IcmFidHlaLVk3VkhLYzlBZ0g2VmI2SWd0cFRlT3ZBeGs2amtOZ3lqdWtTQmZnWFcxLXZSWU9zSmhmUVZPdGNIZXFUb1dhOGJ1eWFKUWFoTW1BZE1UM1RLWml4SEVMZ0NEQm1yMFNfQ3c?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "61dc4f4dd381",
+      "title": "ADHD-bølge forklares med for få diagnoser tidligere - VG",
+      "published": "2026-12-27T15:10:11+00:00",
+      "summary": "ADHD-bølge forklares med for få diagnoser tidligere&nbsp;&nbsp;VG",
+      "sources": [
+        {
+          "name": "VG",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWFB2bG1ibDAzSjlnaDlxelhPcVNmc2RUXzF2RVZ3cWdDdFNGS3JQZmo0NmlyQzZ2V0dQTllsWDhVd0NtVWp4b3RnYmhWOE9TU29sQ1JmUFFXWkJ2Qm8tUjh5MDdCUDFYa0tFQmlmYnpGRHI2NmF0WF9jRHh2WUM4aENyZGJkVnNoS1ZZdGUtb1BlNmtybVM5TEpRRWE?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "e9fab63602f7",
+      "title": "Dette var de 10 mest leste ytringene i 2026 - Psykologisk.no",
+      "published": "2026-12-27T10:32:00+00:00",
+      "summary": "Dette var de 10 mest leste ytringene i 2026&nbsp;&nbsp;Psykologisk.no",
+      "sources": [
+        {
+          "name": "Psykologisk.no",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMlNCZ2o3ZEpTWXVQRlNGaVFUbkh1ajlIMHRJRWxVVzJleVBSbjFHRV8xVkxFTHdxMjZocGN4VE1LS05RSEF1WDZRUzN2dnVrOGF1WEotd2NudWR1SEtxbnpiTFdjN010alJ1bTZqTmlpTmVTS0FWbWs0Qll1TE9zT2VHZHlDX0w0MmhyR2RwU0FSc3hKdWpwSmlDRXdLeWc?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "80c533f6c279",
+      "title": "Fortsatt uten mål og meningSkolens tilbud til unge med nevrodiagnoser og ufrivillig skolefravær - Utdanningsnytt",
+      "published": "2026-12-26T10:25:12+00:00",
+      "summary": "Fortsatt uten mål og meningSkolens tilbud til unge med nevrodiagnoser og ufrivillig skolefravær&nbsp;&nbsp;Utdanningsnytt",
+      "sources": [
+        {
+          "name": "Utdanningsnytt",
+          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQUVN2RkoyTzAwaVRGMmM0V0VPdGlMRk9iRDl4Q0pMVTFadHdSUkhHdkpxZVkxa3o3cVpRSTJVb2Vfanh6UDNEWC1MMm9mMlgwNUNwUUpSSFZsZFREUTBIN3dBSzNlaktxcEplN0txMlI5RHBhYUNVQTV0YVFtQnEtU3c3RHRMMmFPOTZLN0V3TnhQbEFrZ3hIWUROWWVuTFhjMnJFZlBYblh6aXpIdmlLMjZUam56MW4zOXhuQ2dTUnFhNDFaVDFNUXFnejNMN2NRc21PSnlhX3dRZnhyTXBlTXU2ZTBGUVRKVFBxNnpaeDQ2NDQtSlhtem92TG1HTDBQNUU4?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "2a50807cee28",
+      "title": "– For meg har diagnosen alltid vært en styrke - vaganavisa.no",
+      "published": "2026-12-25T20:00:00+00:00",
+      "summary": "– For meg har diagnosen alltid vært en styrke&nbsp;&nbsp;vaganavisa.no",
+      "sources": [
+        {
+          "name": "vaganavisa.no",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaFU0cWVKdV8tc2tCWTc5eHctd0plc1hEbzcxVWp2UGc4d210WXlpY3kzSW5IeHVrSFhla2FpMHJyRzQtNEJfWDZmSjYyMVp4Z1VoYlM3Mld3S2FwZDhXZ042aTAzM3NILS15VVQ5MUU3WVFqOVRwZGtjZDdDSlRQQkFleVc0LXVzRVd2Zmo1TlRiQUJHNVVjUGtlZUE4RndIaTk3Zmx6ZHdTM2pEX1ZzNVZIaVVSOVVYNUNNZE9wWF9MUTZkdUZ3VkJSRUc?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "ebfa3a5d3a34",
+      "title": "Slik påvirket covid-perioden barn og unges mentale helse - Forskning.no",
+      "published": "2026-12-24T23:02:39+00:00",
+      "summary": "Slik påvirket covid-perioden barn og unges mentale helse&nbsp;&nbsp;Forskning.no",
+      "sources": [
+        {
+          "name": "Forskning.no",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcFhYNUlUT3dXeGpZM252S253LVVRUGJzRVR6Z2JvQU42V3ctMXhrMWIxQ1JtWmkyaUgyNkRVS1NKRURvUEhESVo3di1LTXRiOWRqYThob1JkbkJPSFlUbUNPdmlObnN1ck9sWjNiRkFKUE0xeFplamtGdHNaTTNROXBrUWh3bzVUSkpjOHQ2aHRNSkluT0M4cUstYmV5OEZ0S0RiQ3JSSkhOaXZRWk9jR3dGcVp1RnlF?oc=5"
+        }
+      ],
+      "query": "ADHD"
+    },
+    {
+      "id": "5abde5665f1a",
+      "title": "Fire sykehus vant førstepremien i konkurransen «Røykfritt helsesenter». - Vietnam.vn",
+      "published": "2026-12-28T05:30:26+00:00",
+      "summary": "Fire sykehus vant førstepremien i konkurransen «Røykfritt helsesenter».&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2MUFxMDUtM2FtTWZfc0RSUF9ScUUtcTlHZXJPM1hZeGdoSjFaYzlxZktvS1NIMGVTbXhQdWh6Wll3UjFyQUR2eVliS0dtM2pSb1JBWHJ0VHJDaWdsTEhlczdzZENXUk8wVVBwWmhSREJ3RHBm?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTl9Gbnd1cU1XeXBZZjhWREFKbmdPY1BvWVRXaDBieFF5Z0VCT1B0LUY0V0VaTklZR1ZXMHhHY0dERjM0WW9rdldrbFZuTzgydUJYQ21DT1RMTGU3SnU5T0ctT3Z0blFua0RFWFFYaUdTTWxwWDUyZXc3cjZoQUJ5WjVLUzZ4R1E4U2I3MVJ0N3ZKUjFkQXc?oc=5"
         }
       ],
-      "query": "anafylaktisk reaksjon"
+      "query": "Akne"
     },
     {
-      "id": "fa2b3e282710",
-      "title": "Fettsuging er ikke en måte å gå ned i vekt på; mange komplikasjoner kan være livstruende ved abdominal fettsuging. - Vietnam.vn",
-      "published": "2026-12-26T08:00:00+00:00",
-      "summary": "Fettsuging er ikke en måte å gå ned i vekt på; mange komplikasjoner kan være livstruende ved abdominal fettsuging.&nbsp;&nbsp;Vietnam.vn",
+      "id": "de189c6ca76f",
+      "title": "Bussen fraktet mannen som hadde fått hjerneslag til akuttmottaket. - Vietnam.vn",
+      "published": "2026-12-28T05:12:23+00:00",
+      "summary": "Bussen fraktet mannen som hadde fått hjerneslag til akuttmottaket.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZmt3NjYwcU14UGlpQm1FMXZDOEpoZFpfejl3TmlpRlZoOE54MEdaMExBdFlVTkFLZVRuUXVIUExUQnZJRXFESGtkb1RDV2RNbU1UR25KRWlFZGphcDJqMUpwNEpZN1lIYmVndm5aY2NmQUd2b3VrYVhOWlRELVA5N2E3RnV2T2xPUkFxQlZGeVhMS3RQd3ZOeGhjeTRjNjFNTWUzTXdkNVZ2OHM?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZDQ1enE5N0dabEdsQThaTlNoRHRwS0R3aFFlTGF0RlhNSEMzM3FMVEs1d2ZWVjFFNGM1UHZXR01KZXd3M1N0enN4d2dKdC1JemtxS0oyck42S29UbE50ZjRBZ1lFZ3M5X21SYm9ZNjRzSDFoNy1Ga0JvVHdZMW04SHR4a2NYUnV4?oc=5"
         }
       ],
-      "query": "anafylaktisk sjokk"
+      "query": "Akne"
     },
     {
-      "id": "df4e8c5578cf",
-      "title": "Vision Buss' reise ble hedret på Community Action Awards i 2026. - Vietnam.vn",
-      "published": "2026-12-29T21:29:13+00:00",
-      "summary": "Vision Buss' reise ble hedret på Community Action Awards i 2026.&nbsp;&nbsp;Vietnam.vn",
+      "id": "867dabf5e52f",
+      "title": "Uvanlige symptomer vedvarte i tre måneder, noe som førte til at mannen oppdaget at han hadde kreft. - Vietnam.vn",
+      "published": "2026-12-28T01:31:03+00:00",
+      "summary": "Uvanlige symptomer vedvarte i tre måneder, noe som førte til at mannen oppdaget at han hadde kreft.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQN3YwQlk4YlpOTUNrbXVBNU9NM0VlMlpTNUExLXlzZHFzMkZBQ1pIMlNDWnk0Rm1BdmNhcXNTSHpzZTRoTEsyQm9CZWNHRnBuZVZMTjlEbHNvcjV1cC1Gc1JYTHpfWGtKNlNDbTEyNlltVUNRUmh0T0haVENZLW5Jd0FsMUV6VWZQNTgtU3NnQ0ZJN0FTTWVGUWxsMjZTblJfODVLS1o5ZHRLUEt2Ykc4?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQX3NFREtHQWZxN0RMeXpkOVFwX2ZhV3hrNHppRWdIcFB2ZkVBVmRmaHRTWHdNVS1QTFgyR3BxSU50aTVfd19LTzJjUW1lWklVaFRCT2xCZmxfWEM5N0Fza2IyY2szbkJDZzlqd0N6MFZrUlM5M3dkQVFSRk9lRmJBQzFWV19ScFZwVldSYmp5TDFWaHd1VUlkSzRB?oc=5"
         }
       ],
-      "query": "bihulebetennelse"
+      "query": "Akne"
     },
     {
-      "id": "6b26cbd46b5e",
-      "title": "Advarsel: Barn som svelger magneter risikerer å perforere spiserøret og tarmene. - Vietnam.vn",
-      "published": "2026-12-29T20:20:52+00:00",
-      "summary": "Advarsel: Barn som svelger magneter risikerer å perforere spiserøret og tarmene.&nbsp;&nbsp;Vietnam.vn",
+      "id": "9ff0dcdc651c",
+      "title": "(+) – Jeg ble sett på som tjukk, lat og usunn - fvn.no",
+      "published": "2026-12-27T15:10:39+00:00",
+      "summary": "(+) – Jeg ble sett på som tjukk, lat og usunn&nbsp;&nbsp;fvn.no",
+      "sources": [
+        {
+          "name": "fvn.no",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRlVZVmpIQzI0Y1pyRGtDWVFVM1pHT3BzV2JJQTNKV0gwSEdadl9HTWwxZHRKLURSUzN0NW5pWmQ2bUZMN0RJVVRLdmpkRzlSWTdadS1OSlR0VXdrRFVQLVJQN29zSnJpN3Z1aVFEMklmS0RZcUZ6bUZUTDdGVExoQjYyNWRMeXRfSHJlR1NzcURlMEk?oc=5"
+        }
+      ],
+      "query": "Akne"
+    },
+    {
+      "id": "e264747d8e31",
+      "title": "Jenny Skavlan avslører sykdomsmareritt i julen - Nettavisen",
+      "published": "2026-12-30T08:53:06+00:00",
+      "summary": "Jenny Skavlan avslører sykdomsmareritt i julen&nbsp;&nbsp;Nettavisen",
+      "sources": [
+        {
+          "name": "Nettavisen",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNVc4aFVOWW12TDZpR3NPdVo3dXhJdW5WN19uVVg4eHhHYXpxQmpoS0tDMmhpMkl0Zld5OGtVVzdvMFVEdVN5YW05Z1VjVVNGUFpod1JtUFpaM1UyaHJfdUs0RDVfbUptOUxiblI3U0hWbzRxM1loelJqempjUFhjT0V4cFcwUXdIZ19udVdLc1dtTVNmSklxWXNMYw?oc=5"
+        }
+      ],
+      "query": "Bronkitt"
+    },
+    {
+      "id": "2fd81943580d",
+      "title": "Ting å huske på når du drikker alkohol i løpet av årsskiftet og Tet-høytiden for å unngå å skade helsen din. - Vietnam.vn",
+      "published": "2026-12-29T16:56:03+00:00",
+      "summary": "Ting å huske på når du drikker alkohol i løpet av årsskiftet og Tet-høytiden for å unngå å skade helsen din.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNUlxa3h2OU4xMlFFR3dwb2cxVjFxcXR1VDdsck53ZTNkd3F2TVJ6a09LRXJXMHU0Mk1vQ05JcUdQeFdsNjkzZUl4Q1JMNHhsR0JvVWw3LVZvRjNMcUFKTnNOMzdPdUFVemtxLXlNNW9vejBzcEliUURHVGJfRVl1STg3Vkljc3BDNlh2WEFuTHg5ZEhpY1E?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSWRPb3RPU1hHYkpkWFpEWjZtcEl3YVpUVkxweS1mdmRsdFU4RHN6WkpYaVpkZG1GTDFMNk80SXRCcDF1WEU2WnBianlSVDl0YnVFWGd3N3lrb1FaLTVNZ0hLZDZFLV9RRWFOTHpPTEJPYVVFejN2YTg2bHhkVGRoQmQ0dkNoSlhGUWdmclBhLVdoZDRHNXc?oc=5"
         }
       ],
-      "query": "bihulebetennelse"
+      "query": "Brystkreft hos kvinner"
     },
     {
-      "id": "940d692b1f8e",
-      "title": "Orbital abscess på grunn av komplikasjoner av bihulebetennelse. - Vietnam.vn",
-      "published": "2026-12-29T19:56:53+00:00",
-      "summary": "Orbital abscess på grunn av komplikasjoner av bihulebetennelse.&nbsp;&nbsp;Vietnam.vn",
+      "id": "2ed53afc527d",
+      "title": "Medisinsk nyhetsoppdatering, 30. desember: Forlengelse av reisen for å gjenopprette synet til barn med funksjonsnedsettelser. - Vietnam.vn",
+      "published": "2026-12-30T04:46:00+00:00",
+      "summary": "Medisinsk nyhetsoppdatering, 30. desember: Forlengelse av reisen for å gjenopprette synet til barn med funksjonsnedsettelser.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UeDh0UVRzSG9ZeHo4MzFVRHc4M3NXaDlWQnNubXRJalFJOW1WOEtzbjFXa01zMUhkMUdKU2FYdlpWY0xaLWcyVGw3ZWwzUmhTNVpoZFphQkhhbWVfNFRzNUNYeGhON2pMNGsyOWd2WQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNV3ZwSGoxSFh1NWpkNVRZWkpvbG1nUXFsaFZGMDFudnFxYmljQVBTcXJiS1R6cWFkaWRUWnRiNGtWVE9UOUI0SEtDcEZaVVpkbjV3TS1HbUpLdXJTczkxOXB2TlZnVlludkhYMm41ekNzMXFpb3pXRU1uenctZEtkZmQ0RGFhUW1uemJMVFY3TjQ5NTVRQmxtRXRaM2lKYUlVWnNOblppcw?oc=5"
         }
       ],
-      "query": "bihulebetennelse"
+      "query": "Cauda equina-syndrom"
     },
     {
-      "id": "7acfb169098f",
-      "title": "Akutt bihulebetennelse forårsaker utstående øyne; 14 år gammel gutt trenger akuttoperasjon. - Vietnam.vn",
-      "published": "2026-12-29T09:10:25+00:00",
-      "summary": "Akutt bihulebetennelse forårsaker utstående øyne; 14 år gammel gutt trenger akuttoperasjon.&nbsp;&nbsp;Vietnam.vn",
+      "id": "7099c3f415c1",
+      "title": "Vi behandler urinveisinfeksjon hver dag. Vi kan ikke forebygge at den blir alvorlig - Dagens Medisin",
+      "published": "2026-12-28T05:32:00+00:00",
+      "summary": "Vi behandler urinveisinfeksjon hver dag. Vi kan ikke forebygge at den blir alvorlig&nbsp;&nbsp;Dagens Medisin",
       "sources": [
         {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYmQ5WXR2Z2h5N0dPNFduRFJnYTZZUlptMXB0MUlGZkg2cU83RGVoaFR3R3c3WjEtdUpQTnotMGRWUXp4XzZrQmZFS3kyS2VLWXBpbmlFY2U3MDY1QXkwUXhQbWYwSGFHNjJtNUhRSVNDU1g3VXhYYlF5Qm02aEgyLTR5WjVBSk9ZQnNEajVNaU1JaTlSUVQ0?oc=5"
+          "name": "Dagens Medisin",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOQ1VtcklUanU3MHlNLXdYNWQ2N2RvTy12RVNJWHlDMm1oek5rZmYtOGZEUS1KbDFwSU9hQmw1eFhfRmVjZlVJZVg2VFROT0ZXcTVGN2xBazNfWDYtRE5YWkRyODZkUC03NEtwUGs3MnRsdV9FQzhIZkpQXzZWREItcUNaVjJ5cVhBalR2T1JaR080Ny1aNkRHc09ZRXl4QnFoRC1NOGozaTNLdFFvZHhZdkVweGlvQzI4bG1DbU9Ma25HZDFhUmhJRXhqY1Mxb254WFhJbHZJNjJsUVQ0WTRHR0o4NVdPNjlWeDE2bjBkcGoySXV3?oc=5"
         }
       ],
-      "query": "bihulebetennelse"
-    },
-    {
-      "id": "34effc67b80e",
-      "title": "En 14 år gammel gutt utviklet orbital abscess og proptose som en komplikasjon av akutt sinusitt. - Vietnam.vn",
-      "published": "2026-12-29T07:27:32+00:00",
-      "summary": "En 14 år gammel gutt utviklet orbital abscess og proptose som en komplikasjon av akutt sinusitt.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRWotWkQ2cjcydGU2UUJhcDBuVzV1blNidDg5S3ViVkZJSDZoZmJoSUNhMVk1cUp3UXdhV0NENnVxNFBmd2dOS3kyOFBnSFpCNG1tcGhBM1NnRlNxbjlQaDhPTlBnZDAzamRqZlhKcUN5V0stTDFkaHViUl9sLVc4MkVLVHlwalFkMjJQT3FmX3lKa0RO?oc=5"
-        }
-      ],
-      "query": "bihulebetennelse"
-    },
-    {
-      "id": "02f6c817b024",
-      "title": "Hvordan leser du matetiketter riktig? - Vietnam.vn",
-      "published": "2026-12-29T07:13:01+00:00",
-      "summary": "Hvordan leser du matetiketter riktig?&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB5RXVSSmNwVU95WlphV2VjazFXakFHUGdLZEZWS1ljMzVqQlJERnFnbkZjTTBRRmd5U21mUDZqWTBMTE1zM0pxWkU3LXZQXzlwYkdUZDVyNFBLOGFYendWdnRITGxCbTNWc2JCb1hB?oc=5"
-        }
-      ],
-      "query": "bihulebetennelse"
-    },
-    {
-      "id": "fa807ef06687",
-      "title": "99,9 % av innbyggerne i Ha Tinh har fått gratis helsesjekker og screeninger. - Vietnam.vn",
-      "published": "2026-12-29T05:45:16+00:00",
-      "summary": "99,9 % av innbyggerne i Ha Tinh har fått gratis helsesjekker og screeninger.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNUnJXc2lCUEo2bmlvX21scnpvMlA3b1dtcVZKYlRPWHE4MG01UWQxY3RzTldIcGp2aEVESFdGNDZSOExWTHBVWGh1MTRRN0FtVkpoalA4YlptZDZjekVRRHVWVE9mQ0ZndFpqanN2UG5Ubm1CNlVHZjRNY3kxWXU2amdCN2ZVUUZHdEpVVGhpRXc4X3BMTGxJSg?oc=5"
-        }
-      ],
-      "query": "bihulebetennelse"
-    },
-    {
-      "id": "d0bcddf5983f",
-      "title": "Når er det nødvendig med en blodprøve for et barn med feber? - Vietnam.vn",
-      "published": "2026-12-28T07:20:41+00:00",
-      "summary": "Når er det nødvendig med en blodprøve for et barn med feber?&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1uZl8zNE1ZREFvVUljX3dPVkkzVmZRemtRdjd5bWN4aVVzU29McUpCT3hoSTZWcDd4SG93LVZsQUFvRHZoN2V2VkZPNmczYUhSWnRkVGFLNS1JV0dsa0dndmRnTmxxQ2kyNVdmb0M3RHA?oc=5"
-        }
-      ],
-      "query": "bihulebetennelse"
-    },
-    {
-      "id": "373a8152abd6",
-      "title": "Av hensyn til folkehelsen, si nei til tobakk. - Vietnam.vn",
-      "published": "2026-12-25T07:33:53+00:00",
-      "summary": "Av hensyn til folkehelsen, si nei til tobakk.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBxeU9BYVdKSjNDZGFiTnpxRVlweHJiR0dLOWEzNnN2NHp6dDRKQ012SFEzNFBGaXR6T3dsb0FodC1FenJ5ZGVaRmZtdWNJdlQ4SmNnc2UtQzF1VXVmZVRmeVRYSFlEYnJKUGpXOGd3WU1vNF9kVjhnTjZ3?oc=5"
-        }
-      ],
-      "query": "bihulebetennelse"
-    },
-    {
-      "id": "d15ba3a45033",
-      "title": "Ved midnatt opplevde en mannlig student plutselig smerter i underlivet og måtte haste til akuttmottaket. - Vietnam.vn",
-      "published": "2026-12-24T05:24:14+00:00",
-      "summary": "Ved midnatt opplevde en mannlig student plutselig smerter i underlivet og måtte haste til akuttmottaket.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbFdyY1dzWXkzVjBtQzBNSlZVcmpMRnFCR3hVSHFsMnVPZ1Z2MUc1eVRyZThxRXdLV1lqN1VOYVJjeTlUQ2lkTXJHWmYtYzNhemFzUml4RlV2clJyalU2cnZPcXVqTzF3dnpDaDN0cEhHUjhKeEI3cHBjSV9KMW80LUdZYmExOG8?oc=5"
-        }
-      ],
-      "query": "bihulebetennelse"
-    },
-    {
-      "id": "2d0dbb9eba40",
-      "title": "Julenissen tok bestemors stokk - lp.no",
-      "published": "2026-12-25T06:15:00+00:00",
-      "summary": "Julenissen tok bestemors stokk&nbsp;&nbsp;lp.no",
-      "sources": [
-        {
-          "name": "lp.no",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9mMWU0a3g1MHNSdHdUc3Z2UnZSMWJZYnQ0MEhKbHVZTUtDQjFTSGZlTUtQQ0NUSHhncVVNT0NFQmg2ZUdQVm41YjdCRmF3b1BYeDNDX1pUNGVKYVFZT0VzMTBjcDA2ZmEyVjJUNU96ZW5idw?oc=5"
-        }
-      ],
-      "query": "blindtarmbetennelse"
+      "query": "E coli-infeksjon"
     }
   ]
 }
