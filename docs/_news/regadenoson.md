@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Regadenoson. 4 predikerte indikasjoner."
 permalink: /news/regadenoson/
-last_modified_at: 2026-12-26
+last_modified_at: 2026-12-30
 ---
 
 # Nyheter om Regadenoson
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-26
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Regadenoson?">
-<strong>Regadenoson</strong> har for tiden <strong>5 nyhetssaker</strong> og 4 predikerte indikasjoner.
+<strong>Regadenoson</strong> har for tiden <strong>4 nyhetssaker</strong> og 4 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Regadenoson med de sis
 <p><a href="{{ '/drugs/regadenoson/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (5)
+## Relaterte nyheter (4)
 
 ### [Å ta en kald dusj kan utløse en anafylaktisk reaksjon hos personer med kald urtikaria.](https://news.google.com/rss/articles/CBMilwFBVV95cUxOdFU5dkRHbGlabVlKRk1fVmFJUk9iNlgzdmlDMHQ4MGpxUGN6Sm1ubUJvOHhhNnpYZXkxVHpzbS0xQUZraC10bUpLNnpHTlBVbGpPR3htdmhJOEVVZ19BX3ZlR0hzMDRiaF9sVC1oWTJtSUNWUnFzUHViYXF5aC16MmJZbnltMTdDbnhuTFdxLXhMTFhBNnlV?oc=5)
 
@@ -75,16 +75,6 @@ Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMif0FVX3lxTFBDUlMwRHF
 <span class="news-basis">Sammenheng: “anafylaktisk sjokk” → predikert indikasjon «Anafylaksi (anaphylaxis)» (L5)</span>
 
 Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMid0FVX3lxTFBKc1A1RDgtaVd3bWVUeVVwbkJsbFV2c05KNlFKd3lrODlibHdUeXVPLXE2VGxhZ0NqU3N5cER6MkxaZU1vQXBsU0FEZXQtT2RKek1aM3FrUXBrUjMxNWIyUTJKR2Uzd3p2XzhtVGFhdUNvNVJzMngw?oc=5)
-
----
-
-### [Ny plakat: Når skal man sette adrenalin ved anafylaksi?](https://news.google.com/rss/articles/CBMigAFBVV95cUxPNHhCajVGSTdBWHhZdzZQdDhrNDk5NzgxMVUtZjdudHVqMnhlRW0tWlJReTIzejhIbXlPOVMtNlNfd1d5RTQxQUI4UEFUWTBfNl9uWEpCYm5PT0liZ1ozaHVVMlJ4RWNsZE9UM1A1OTV6X2U1dWZqU21HNkZGbjRtdA?oc=5)
-
-2026-11-30 <span class="news-indication-tag">Anafylaksi</span>
-
-<span class="news-basis">Sammenheng: “Anafylaksi” → predikert indikasjon «Anafylaksi (anaphylaxis)» (L5)</span>
-
-Kilde: [Sykepleien](https://news.google.com/rss/articles/CBMigAFBVV95cUxPNHhCajVGSTdBWHhZdzZQdDhrNDk5NzgxMVUtZjdudHVqMnhlRW0tWlJReTIzejhIbXlPOVMtNlNfd1d5RTQxQUI4UEFUWTBfNl9uWEpCYm5PT0liZ1ozaHVVMlJ4RWNsZE9UM1A1OTV6X2U1dWZqU21HNkZGbjRtdA?oc=5)
 
 ---
 

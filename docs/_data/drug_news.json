@@ -273,12 +273,17 @@
     {
       "url": "/news/cilastatin/",
       "title": "Nyheter om Cilastatin",
-      "count": 10
+      "count": 13
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Nyheter om salmonella (salmonellosis)",
       "count": 8
+    },
+    {
+      "url": "/news/sinusitis/",
+      "title": "Nyheter om bihulebetennelse (sinusitis)",
+      "count": 3
     },
     {
       "url": "/news/staphylococcus-aureus-infection/",
@@ -461,12 +466,12 @@
     {
       "url": "/news/dronedarone/",
       "title": "Nyheter om Dronedarone",
-      "count": 48
+      "count": 47
     },
     {
       "url": "/news/stroke/",
       "title": "Nyheter om slag (stroke)",
-      "count": 48
+      "count": 47
     }
   ],
   "/drugs/dupilumab/": [
@@ -533,17 +538,17 @@
     {
       "url": "/news/epinephrine/",
       "title": "Nyheter om Epinephrine",
-      "count": 9
+      "count": 7
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "Nyheter om anafylaktisk reaksjon (anaphylaxis)",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/obstructive-lung-disease/",
       "title": "Nyheter om Obstruktiv lungesykdom (obstructive lung disease)",
-      "count": 4
+      "count": 3
     }
   ],
   "/drugs/esketamine/": [
@@ -766,12 +771,17 @@
     {
       "url": "/news/imipenem/",
       "title": "Nyheter om Imipenem",
-      "count": 8
+      "count": 11
     },
     {
       "url": "/news/salmonellosis/",
       "title": "Nyheter om salmonella (salmonellosis)",
       "count": 8
+    },
+    {
+      "url": "/news/sinusitis/",
+      "title": "Nyheter om bihulebetennelse (sinusitis)",
+      "count": 3
     }
   ],
   "/drugs/inclisiran/": [
@@ -790,17 +800,17 @@
     {
       "url": "/news/indacaterol/",
       "title": "Nyheter om Indacaterol",
-      "count": 9
+      "count": 7
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "Nyheter om anafylaktisk reaksjon (anaphylaxis)",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/obstructive-lung-disease/",
       "title": "Nyheter om Obstruktiv lungesykdom (obstructive lung disease)",
-      "count": 4
+      "count": 3
     }
   ],
   "/drugs/ipilimumab/": [
@@ -1438,12 +1448,12 @@
     {
       "url": "/news/regadenoson/",
       "title": "Nyheter om Regadenoson",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/anaphylaxis/",
       "title": "Nyheter om anafylaktisk reaksjon (anaphylaxis)",
-      "count": 5
+      "count": 4
     }
   ],
   "/drugs/regorafenib/": [

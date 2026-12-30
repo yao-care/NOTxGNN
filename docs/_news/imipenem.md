@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Imipenem. 9 predikerte indikasjoner."
 permalink: /news/imipenem/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # Nyheter om Imipenem
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Imipenem?">
-<strong>Imipenem</strong> har for tiden <strong>8 nyhetssaker</strong> og 9 predikerte indikasjoner.
+<strong>Imipenem</strong> har for tiden <strong>11 nyhetssaker</strong> og 9 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Imipenem med de siste 
 <li>diffus sklerodermi (diffuse scleroderma)</li>
 <li>paratyfoidfeber (paratyphoid fever)</li>
 <li class="indication-matched">salmonellosis<span class="indication-tag">📰 salmonella</span></li>
-<li>sinusitis</li>
+<li class="indication-matched">sinusitis<span class="indication-tag">📰 sinusitt</span></li>
 <li>chronic rhinosinusitis</li>
 <li>typhoid fever</li>
 <li>chronic ethmoidal sinusitis</li>
@@ -41,7 +41,37 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Imipenem med de siste 
 <p><a href="{{ '/drugs/imipenem/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (8)
+## Relaterte nyheter (11)
+
+### [Orbital abscess på grunn av komplikasjoner av bihulebetennelse.](https://news.google.com/rss/articles/CBMib0FVX3lxTE9UeDh0UVRzSG9ZeHo4MzFVRHc4M3NXaDlWQnNubXRJalFJOW1WOEtzbjFXa01zMUhkMUdKU2FYdlpWY0xaLWcyVGw3ZWwzUmhTNVpoZFphQkhhbWVfNFRzNUNYeGhON2pMNGsyOWd2WQ?oc=5)
+
+2026-12-29 <span class="news-indication-tag">bihulebetennelse</span>
+
+<span class="news-basis">Sammenheng: “bihulebetennelse” → predikert indikasjon «sinusitis» (L5)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMib0FVX3lxTE9UeDh0UVRzSG9ZeHo4MzFVRHc4M3NXaDlWQnNubXRJalFJOW1WOEtzbjFXa01zMUhkMUdKU2FYdlpWY0xaLWcyVGw3ZWwzUmhTNVpoZFphQkhhbWVfNFRzNUNYeGhON2pMNGsyOWd2WQ?oc=5)
+
+---
+
+### [Akutt bihulebetennelse forårsaker utstående øyne; 14 år gammel gutt trenger akuttoperasjon.](https://news.google.com/rss/articles/CBMilwFBVV95cUxQYmQ5WXR2Z2h5N0dPNFduRFJnYTZZUlptMXB0MUlGZkg2cU83RGVoaFR3R3c3WjEtdUpQTnotMGRWUXp4XzZrQmZFS3kyS2VLWXBpbmlFY2U3MDY1QXkwUXhQbWYwSGFHNjJtNUhRSVNDU1g3VXhYYlF5Qm02aEgyLTR5WjVBSk9ZQnNEajVNaU1JaTlSUVQ0?oc=5)
+
+2026-12-29 <span class="news-indication-tag">bihulebetennelse</span>
+
+<span class="news-basis">Sammenheng: “bihulebetennelse” → predikert indikasjon «sinusitis» (L5)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMilwFBVV95cUxQYmQ5WXR2Z2h5N0dPNFduRFJnYTZZUlptMXB0MUlGZkg2cU83RGVoaFR3R3c3WjEtdUpQTnotMGRWUXp4XzZrQmZFS3kyS2VLWXBpbmlFY2U3MDY1QXkwUXhQbWYwSGFHNjJtNUhRSVNDU1g3VXhYYlF5Qm02aEgyLTR5WjVBSk9ZQnNEajVNaU1JaTlSUVQ0?oc=5)
+
+---
+
+### [En 14 år gammel gutt utviklet orbital abscess og proptose som en komplikasjon av akutt sinusitt.](https://news.google.com/rss/articles/CBMilAFBVV95cUxPRWotWkQ2cjcydGU2UUJhcDBuVzV1blNidDg5S3ViVkZJSDZoZmJoSUNhMVk1cUp3UXdhV0NENnVxNFBmd2dOS3kyOFBnSFpCNG1tcGhBM1NnRlNxbjlQaDhPTlBnZDAzamRqZlhKcUN5V0stTDFkaHViUl9sLVc4MkVLVHlwalFkMjJQT3FmX3lKa0RO?oc=5)
+
+2026-12-29 <span class="news-indication-tag">sinusitt</span>
+
+<span class="news-basis">Sammenheng: “sinusitt” → predikert indikasjon «sinusitis» (L5)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxPRWotWkQ2cjcydGU2UUJhcDBuVzV1blNidDg5S3ViVkZJSDZoZmJoSUNhMVk1cUp3UXdhV0NENnVxNFBmd2dOS3kyOFBnSFpCNG1tcGhBM1NnRlNxbjlQaDhPTlBnZDAzamRqZlhKcUN5V0stTDFkaHViUl9sLVc4MkVLVHlwalFkMjJQT3FmX3lKa0RO?oc=5)
+
+---
 
 ### [Nyheter, Salmonella | Kastet flere tonn med kebabkjøtt etter salmonellafunn - Moss Avis](https://news.google.com/rss/articles/CBMilwFBVV95cUxQMGVvMnNLR0ltYVU2SmdIQ0diTVc5U2tWaWd6cTFpVHh6SHc1X0Vod2FRc0o4eXcweVk5WUNnT3lsbmtzVm16ci1LRGtISGRTeDY1Tk5zblVHSk1MRXhOcF9nWURKbVd0SjBqRTZBTDVjbXlyUTRRZ0N2bEZzMm5Rc3QtVE5PTm1HekdadlRMWUM1MU1LRkM0?oc=5)
 

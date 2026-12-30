@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Dronedarone. 9 predikerte indikasjoner."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-28
+last_modified_at: 2026-12-30
 ---
 
 # Nyheter om Dronedarone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-28
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Dronedarone?">
-<strong>Dronedarone</strong> har for tiden <strong>48 nyhetssaker</strong> og 9 predikerte indikasjoner.
+<strong>Dronedarone</strong> har for tiden <strong>47 nyhetssaker</strong> og 9 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Dronedarone med de sis
 <p><a href="{{ '/drugs/dronedarone/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (48)
+## Relaterte nyheter (47)
 
 ### [Slag med balltre og hendelser med våpen registrert som «lav» og «middels» alvorlighetsgrad - Bodø Nu](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPX3Q3UTJkMHZNQzdmS1BVRmxlX0E0TlNicEJCYnpVZ3NUaGhzT3l6NXRwRExxbFNBWEhVd3ZoUkZKb215b3ByWlN3YjFkS3M3Wm5vaURlSG5SamFPYTNsTHRLakdRd1QxeU5yRUpNYmdiMjZoQ3ZpU0dZLXdhTXA0eDc5Q1JtOERrWXd5VHd3RjRGQ3N1YU5vajVWZkVyamg3RmtlNEgxemNIaW5KX0NkS3hVQTVDWVg5SDFHNmhZVDA?oc=5)
 
@@ -510,16 +510,6 @@ Kilde: [Statsforvalteren.no](https://news.google.com/rss/articles/CBMijAFBVV95cU
 <span class="news-basis">Sammenheng: “slag” → predikert indikasjon «hjerneslag (stroke disorder)» (L4)</span>
 
 Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOUowZkIzYlJWMmV2dWV0RWVaMC14UmxJcDdTQXlvaHlIZzdrQ0hWSHgyQkRSbFhFTmxfQklob0VsNHg2OXNudVVCaUhaOVlEN21WdzA0TkFia2FRQzNwek9Ic2VBcXZFTW01OTZuZnpYdXJiUV9TU0tGV0pMcHBkNl9adTlKN1ZuWUZpMFlnVDE5ZmYzeW4ySUsyN3ZHQ19sRl9XQlVaV2hlUQ?oc=5)
-
----
-
-### [Motstandskraft etter hjerneslag](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9QUTBVRlNwdEZ2STVoa00tWE9NdGhJM0tJQ2ZMeUxsX1hsSEJVandZODFrNzNEa2VCcGtUcllFcDNDeG1XYWlxeWFaTWE3d1E2eFRUSGZLaXR1Vk5BUWw0T2dUNA?oc=5)
-
-2026-11-30 <span class="news-indication-tag">hjerneslag</span>
-
-<span class="news-basis">Sammenheng: “hjerneslag” → predikert indikasjon «hjerneslag (stroke disorder)» (L4)</span>
-
-Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiY0FVX3lxTE9QUTBVRlNwdEZ2STVoa00tWE9NdGhJM0tJQ2ZMeUxsX1hsSEJVandZODFrNzNEa2VCcGtUcllFcDNDeG1XYWlxeWFaTWE3d1E2eFRUSGZLaXR1Vk5BUWw0T2dUNA?oc=5)
 
 ---
 
