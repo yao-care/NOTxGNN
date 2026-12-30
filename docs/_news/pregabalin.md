@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Pregabalin. 6 predikerte indikasjoner."
 permalink: /news/pregabalin/
-last_modified_at: 2026-12-18
+last_modified_at: 2026-12-30
 ---
 
 # Nyheter om Pregabalin
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Pregabalin?">
-<strong>Pregabalin</strong> har for tiden <strong>5 nyhetssaker</strong> og 6 predikerte indikasjoner.
+<strong>Pregabalin</strong> har for tiden <strong>7 nyhetssaker</strong> og 6 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,27 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Pregabalin med de sist
 <p><a href="{{ '/drugs/pregabalin/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (5)
+## Relaterte nyheter (7)
+
+### [Annonsørinnhold: Barndom med migrene ble starten på veksteventyr](https://news.google.com/rss/articles/CBMigwFBVV95cUxOWVFWTUpEMEcycjB1NlM5SmJNSm9CRUFZMWNNM2UzNndXYlh1U0N2eDRueXVWMzdaTU9yV3ZwaXRfMEJYQlB2OHFDclo2Q2lNbmhaR2JpMVk4UkVYZ2tOVmtncE1iQm43VG1MZDNIdTBGX1FfOUI0XzBzRmxXNXpTeXhjNA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">migrene</span>
+
+<span class="news-basis">Sammenheng: “migrene” → predikert indikasjon «migrene (migraine disorder)» (L5)</span>
+
+Kilde: [Aftenposten](https://news.google.com/rss/articles/CBMigwFBVV95cUxOWVFWTUpEMEcycjB1NlM5SmJNSm9CRUFZMWNNM2UzNndXYlh1U0N2eDRueXVWMzdaTU9yV3ZwaXRfMEJYQlB2OHFDclo2Q2lNbmhaR2JpMVk4UkVYZ2tOVmtncE1iQm43VG1MZDNIdTBGX1FfOUI0XzBzRmxXNXpTeXhjNA?oc=5)
+
+---
+
+### [Migrene: Færre dårlige dager og mindre smerter med ny app](https://news.google.com/rss/articles/CBMitwFBVV95cUxQWm5DQ2h1VS1tS2kxWGRYeHRxb2RfZDFBdUV2MUNHbkQ0U0h0VEVsOF9jV29RRkZWTkRNbGc2VmVxVFFWQU1faEVHUnF2SEFCYTN5NlRoMjhIS1p3MFJXYTl3Tm5aVU13bFZUbmVoOW1MTGhOREtEVEUtSHlLamtZWGtUTGQ2NjhKVm51TEQyVjRpeGdTT0owVzBGVEJ2bTl3V3V6WFdfS0pjYm5sdlNzM1RDWEpXZm8?oc=5)
+
+2026-12-26 <span class="news-indication-tag">migrene</span>
+
+<span class="news-basis">Sammenheng: “migrene” → predikert indikasjon «migrene (migraine disorder)» (L5)</span>
+
+Kilde: [Forskning.no](https://news.google.com/rss/articles/CBMitwFBVV95cUxQWm5DQ2h1VS1tS2kxWGRYeHRxb2RfZDFBdUV2MUNHbkQ0U0h0VEVsOF9jV29RRkZWTkRNbGc2VmVxVFFWQU1faEVHUnF2SEFCYTN5NlRoMjhIS1p3MFJXYTl3Tm5aVU13bFZUbmVoOW1MTGhOREtEVEUtSHlLamtZWGtUTGQ2NjhKVm51TEQyVjRpeGdTT0owVzBGVEJ2bTl3V3V6WFdfS0pjYm5sdlNzM1RDWEpXZm8?oc=5)
+
+---
 
 ### [Spørsmål om migrene: Svar fra Martin Mykland](https://news.google.com/rss/articles/CBMimgFBVV95cUxNR1h1dl9PbXNuZmljNGJRVnRqVWR0NUJSUzg2RzF4TnlHWWhWYzMxVW1OVS00d0lZRkdXdVI1ZEVHZTU3bUVMTHhtdE5XOTY4ZmVOUzlIanczcndCVy01VVBDU2VlSUVsakFuaF93TG9aZWp3ZVdmd3FhZmFnOWctNVNpRWF4aFVYUkdzWHhhSmx5U2doMGJicENR?oc=5)
 

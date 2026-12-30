@@ -80,12 +80,12 @@
     {
       "url": "/news/apixaban/",
       "title": "Nyheter om Apixaban",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Nyheter om migrene (migraine disorder)",
-      "count": 5
+      "count": 7
     }
   ],
   "/drugs/aprepitant/": [
@@ -314,7 +314,7 @@
     {
       "url": "/news/clopidogrel/",
       "title": "Nyheter om Clopidogrel",
-      "count": 14
+      "count": 16
     },
     {
       "url": "/news/vascular-disease/",
@@ -324,7 +324,7 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "Nyheter om migrene (migraine disorder)",
-      "count": 5
+      "count": 7
     }
   ],
   "/drugs/cobimetinib/": [
@@ -610,12 +610,12 @@
     {
       "url": "/news/galcanezumab/",
       "title": "Nyheter om Galcanezumab",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Nyheter om migrene (migraine disorder)",
-      "count": 5
+      "count": 7
     }
   ],
   "/drugs/gefitinib/": [
@@ -778,12 +778,12 @@
     {
       "url": "/news/inclisiran/",
       "title": "Nyheter om Inclisiran",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Nyheter om migrene (migraine disorder)",
-      "count": 5
+      "count": 7
     }
   ],
   "/drugs/indacaterol/": [
@@ -843,12 +843,12 @@
     {
       "url": "/news/lacosamide/",
       "title": "Nyheter om Lacosamide",
-      "count": 6
+      "count": 8
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Nyheter om migrene (migraine disorder)",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/manic-bipolar-affective-disorder/",
@@ -997,12 +997,12 @@
     {
       "url": "/news/memantine/",
       "title": "Nyheter om Memantine",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Nyheter om migrene (migraine disorder)",
-      "count": 5
+      "count": 7
     }
   ],
   "/drugs/mepolizumab/": [
@@ -1226,12 +1226,12 @@
     {
       "url": "/news/palonosetron/",
       "title": "Nyheter om Palonosetron",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Nyheter om migrene (migraine disorder)",
-      "count": 5
+      "count": 7
     }
   ],
   "/drugs/panobinostat/": [
@@ -1346,12 +1346,12 @@
     {
       "url": "/news/prasugrel/",
       "title": "Nyheter om Prasugrel",
-      "count": 6
+      "count": 8
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Nyheter om migrene (migraine disorder)",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/leprosy/",
@@ -1363,12 +1363,12 @@
     {
       "url": "/news/pregabalin/",
       "title": "Nyheter om Pregabalin",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Nyheter om migrene (migraine disorder)",
-      "count": 5
+      "count": 7
     }
   ],
   "/drugs/pretomanid/": [
@@ -1392,12 +1392,12 @@
     {
       "url": "/news/prilocaine/",
       "title": "Nyheter om Prilocaine",
-      "count": 8
+      "count": 10
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Nyheter om migrene (migraine disorder)",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/rhinitis/",
@@ -1539,12 +1539,12 @@
     {
       "url": "/news/selpercatinib/",
       "title": "Nyheter om Selpercatinib",
-      "count": 6
+      "count": 8
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Nyheter om migrene (migraine disorder)",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
@@ -1833,17 +1833,17 @@
     {
       "url": "/news/varenicline/",
       "title": "Nyheter om Varenicline",
-      "count": 12
+      "count": 14
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nyheter om migrene (migraine disorder)",
+      "count": 7
     },
     {
       "url": "/news/alopecia/",
       "title": "Nyheter om hårtap (alopecia)",
       "count": 7
-    },
-    {
-      "url": "/news/migraine-disorder/",
-      "title": "Nyheter om migrene (migraine disorder)",
-      "count": 5
     }
   ],
   "/drugs/velpatasvir/": [
@@ -1920,12 +1920,12 @@
     {
       "url": "/news/ziconotide/",
       "title": "Nyheter om Ziconotide",
-      "count": 6
+      "count": 8
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Nyheter om migrene (migraine disorder)",
-      "count": 5
+      "count": 7
     },
     {
       "url": "/news/preeclampsia/",

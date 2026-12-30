@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om migrene (migraine disorder)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om migrene (migraine disorder). 5 saker, 20 relaterte legemidler."
+description: "Helsenyheter om migrene (migraine disorder). 7 saker, 20 relaterte legemidler."
 permalink: /news/migraine-disorder/
-last_modified_at: 2026-12-23
+last_modified_at: 2026-12-30
 ---
 
 # Nyheter om migrene (migraine disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om migrene (migraine disorder)?">
-<strong>migrene (migraine disorder)</strong> har for tiden <strong>5 nyhetssaker</strong> og 20 relaterte legemidler.
+<strong>migrene (migraine disorder)</strong> har for tiden <strong>7 nyhetssaker</strong> og 20 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">
@@ -49,7 +49,23 @@ Denne siden samler de siste helsenyhetene om «migrene» og viser separat legemi
 </ul>
 </div>
 
-## Relaterte nyheter (5)
+## Relaterte nyheter (7)
+
+### [Annonsørinnhold: Barndom med migrene ble starten på veksteventyr](https://news.google.com/rss/articles/CBMigwFBVV95cUxOWVFWTUpEMEcycjB1NlM5SmJNSm9CRUFZMWNNM2UzNndXYlh1U0N2eDRueXVWMzdaTU9yV3ZwaXRfMEJYQlB2OHFDclo2Q2lNbmhaR2JpMVk4UkVYZ2tOVmtncE1iQm43VG1MZDNIdTBGX1FfOUI0XzBzRmxXNXpTeXhjNA?oc=5)
+
+2026-12-29
+
+Kilde: [Aftenposten](https://news.google.com/rss/articles/CBMigwFBVV95cUxOWVFWTUpEMEcycjB1NlM5SmJNSm9CRUFZMWNNM2UzNndXYlh1U0N2eDRueXVWMzdaTU9yV3ZwaXRfMEJYQlB2OHFDclo2Q2lNbmhaR2JpMVk4UkVYZ2tOVmtncE1iQm43VG1MZDNIdTBGX1FfOUI0XzBzRmxXNXpTeXhjNA?oc=5)
+
+---
+
+### [Migrene: Færre dårlige dager og mindre smerter med ny app](https://news.google.com/rss/articles/CBMitwFBVV95cUxQWm5DQ2h1VS1tS2kxWGRYeHRxb2RfZDFBdUV2MUNHbkQ0U0h0VEVsOF9jV29RRkZWTkRNbGc2VmVxVFFWQU1faEVHUnF2SEFCYTN5NlRoMjhIS1p3MFJXYTl3Tm5aVU13bFZUbmVoOW1MTGhOREtEVEUtSHlLamtZWGtUTGQ2NjhKVm51TEQyVjRpeGdTT0owVzBGVEJ2bTl3V3V6WFdfS0pjYm5sdlNzM1RDWEpXZm8?oc=5)
+
+2026-12-26
+
+Kilde: [Forskning.no](https://news.google.com/rss/articles/CBMitwFBVV95cUxQWm5DQ2h1VS1tS2kxWGRYeHRxb2RfZDFBdUV2MUNHbkQ0U0h0VEVsOF9jV29RRkZWTkRNbGc2VmVxVFFWQU1faEVHUnF2SEFCYTN5NlRoMjhIS1p3MFJXYTl3Tm5aVU13bFZUbmVoOW1MTGhOREtEVEUtSHlLamtZWGtUTGQ2NjhKVm51TEQyVjRpeGdTT0owVzBGVEJ2bTl3V3V6WFdfS0pjYm5sdlNzM1RDWEpXZm8?oc=5)
+
+---
 
 ### [Spørsmål om migrene: Svar fra Martin Mykland](https://news.google.com/rss/articles/CBMimgFBVV95cUxNR1h1dl9PbXNuZmljNGJRVnRqVWR0NUJSUzg2RzF4TnlHWWhWYzMxVW1OVS00d0lZRkdXdVI1ZEVHZTU3bUVMTHhtdE5XOTY4ZmVOUzlIanczcndCVy01VVBDU2VlSUVsakFuaF93TG9aZWp3ZVdmd3FhZmFnOWctNVNpRWF4aFVYUkdzWHhhSmx5U2doMGJicENR?oc=5)
 

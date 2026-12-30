@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Prilocaine. 10 predikerte indikasjoner."
 permalink: /news/prilocaine/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-30
 ---
 
 # Nyheter om Prilocaine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Prilocaine?">
-<strong>Prilocaine</strong> har for tiden <strong>8 nyhetssaker</strong> og 10 predikerte indikasjoner.
+<strong>Prilocaine</strong> har for tiden <strong>10 nyhetssaker</strong> og 10 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,27 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Prilocaine med de sist
 <p><a href="{{ '/drugs/prilocaine/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (8)
+## Relaterte nyheter (10)
+
+### [Annonsørinnhold: Barndom med migrene ble starten på veksteventyr](https://news.google.com/rss/articles/CBMigwFBVV95cUxOWVFWTUpEMEcycjB1NlM5SmJNSm9CRUFZMWNNM2UzNndXYlh1U0N2eDRueXVWMzdaTU9yV3ZwaXRfMEJYQlB2OHFDclo2Q2lNbmhaR2JpMVk4UkVYZ2tOVmtncE1iQm43VG1MZDNIdTBGX1FfOUI0XzBzRmxXNXpTeXhjNA?oc=5)
+
+2026-12-29 <span class="news-indication-tag">migrene</span>
+
+<span class="news-basis">Sammenheng: “migrene” → predikert indikasjon «migrene (migraine disorder)» (L5)</span>
+
+Kilde: [Aftenposten](https://news.google.com/rss/articles/CBMigwFBVV95cUxOWVFWTUpEMEcycjB1NlM5SmJNSm9CRUFZMWNNM2UzNndXYlh1U0N2eDRueXVWMzdaTU9yV3ZwaXRfMEJYQlB2OHFDclo2Q2lNbmhaR2JpMVk4UkVYZ2tOVmtncE1iQm43VG1MZDNIdTBGX1FfOUI0XzBzRmxXNXpTeXhjNA?oc=5)
+
+---
+
+### [Migrene: Færre dårlige dager og mindre smerter med ny app](https://news.google.com/rss/articles/CBMitwFBVV95cUxQWm5DQ2h1VS1tS2kxWGRYeHRxb2RfZDFBdUV2MUNHbkQ0U0h0VEVsOF9jV29RRkZWTkRNbGc2VmVxVFFWQU1faEVHUnF2SEFCYTN5NlRoMjhIS1p3MFJXYTl3Tm5aVU13bFZUbmVoOW1MTGhOREtEVEUtSHlLamtZWGtUTGQ2NjhKVm51TEQyVjRpeGdTT0owVzBGVEJ2bTl3V3V6WFdfS0pjYm5sdlNzM1RDWEpXZm8?oc=5)
+
+2026-12-26 <span class="news-indication-tag">migrene</span>
+
+<span class="news-basis">Sammenheng: “migrene” → predikert indikasjon «migrene (migraine disorder)» (L5)</span>
+
+Kilde: [Forskning.no](https://news.google.com/rss/articles/CBMitwFBVV95cUxQWm5DQ2h1VS1tS2kxWGRYeHRxb2RfZDFBdUV2MUNHbkQ0U0h0VEVsOF9jV29RRkZWTkRNbGc2VmVxVFFWQU1faEVHUnF2SEFCYTN5NlRoMjhIS1p3MFJXYTl3Tm5aVU13bFZUbmVoOW1MTGhOREtEVEUtSHlLamtZWGtUTGQ2NjhKVm51TEQyVjRpeGdTT0owVzBGVEJ2bTl3V3V6WFdfS0pjYm5sdlNzM1RDWEpXZm8?oc=5)
+
+---
 
 ### [Mannen prøvde å snyte seg på grunn av tett nese, og fikk farlige komplikasjoner.](https://news.google.com/rss/articles/CBMikAFBVV95cUxPWjBNNkc5a1BJd1lSazcwNDY0X01SQlc1cm1pWGVoNEZrUTFWV1ByS2MzUThUeFVzZDh4VTA1NENyVlljS0Q4MWFmMDBIcWZpVXdsajktSmdXZVcwNkEtUk5zQjBvRDIzZlpIZ0gyT3gwbXAyejZscWZZVHVXU0ZHWnNaTlpzbGlFMzhOMFhMWXA?oc=5)
 
