@@ -15,17 +15,12 @@
     {
       "url": "/news/agomelatine/",
       "title": "Nyheter om Agomelatine",
-      "count": 4
+      "count": 3
     },
     {
       "url": "/news/depression/",
       "title": "Nyheter om depresjon (depression)",
       "count": 3
-    },
-    {
-      "url": "/news/neurotic-disorder/",
-      "title": "Nyheter om nevrose (neurotic disorder)",
-      "count": 1
     }
   ],
   "/drugs/aliskiren/": [
@@ -1154,7 +1149,7 @@
     {
       "url": "/news/metastatic-neoplasm/",
       "title": "Nyheter om spredning (metastatic neoplasm)",
-      "count": 20
+      "count": 19
     },
     {
       "url": "/news/multiple-sclerosis/",
@@ -1872,12 +1867,12 @@
     {
       "url": "/news/venetoclax/",
       "title": "Nyheter om Venetoclax",
-      "count": 20
+      "count": 19
     },
     {
       "url": "/news/metastatic-neoplasm/",
       "title": "Nyheter om spredning (metastatic neoplasm)",
-      "count": 20
+      "count": 19
     }
   ],
   "/drugs/vildagliptin/": [
@@ -1896,17 +1891,12 @@
     {
       "url": "/news/vortioxetine/",
       "title": "Nyheter om Vortioxetine",
-      "count": 4
+      "count": 3
     },
     {
       "url": "/news/depression/",
       "title": "Nyheter om depresjon (depression)",
       "count": 3
-    },
-    {
-      "url": "/news/neurotic-disorder/",
-      "title": "Nyheter om nevrose (neurotic disorder)",
-      "count": 1
     }
   ],
   "/drugs/voxilaprevir/": [

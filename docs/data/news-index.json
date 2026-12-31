@@ -1,7 +1,147 @@
 {
-  "generated": "2026-12-31T01:00:46.730982+00:00",
-  "count": 287,
+  "generated": "2026-12-31T07:54:38.614626+00:00",
+  "count": 283,
   "news": [
+    {
+      "id": "de189c6ca76f",
+      "title": "Bussen fraktet mannen som hadde fått hjerneslag til akuttmottaket.",
+      "published": "2026-12-28T05:12:23+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZDQ1enE5N0dabEdsQThaTlNoRHRwS0R3aFFlTGF0RlhNSEMzM3FMVEs1d2ZWVjFFNGM1UHZXR01KZXd3M1N0enN4d2dKdC1JemtxS0oyck42S29UbE50ZjRBZ1lFZ3M5X21SYm9ZNjRzSDFoNy1Ga0JvVHdZMW04SHR4a2NYUnV4?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "hjerneslag",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "867dabf5e52f",
+      "title": "Uvanlige symptomer vedvarte i tre måneder, noe som førte til at mannen oppdaget at han hadde kreft.",
+      "published": "2026-12-28T01:31:03+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQX3NFREtHQWZxN0RMeXpkOVFwX2ZhV3hrNHppRWdIcFB2ZkVBVmRmaHRTWHdNVS1QTFgyR3BxSU50aTVfd19LTzJjUW1lWklVaFRCT2xCZmxfWEM5N0Fza2IyY2szbkJDZzlqd0N6MFZrUlM5M3dkQVFSRk9lRmJBQzFWV19ScFZwVldSYmp5TDFWaHd1VUlkSzRB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kreft",
+          "related_drugs": [
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "imatinib",
+              "name": "Imatinib",
+              "url": "/drugs/imatinib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "pegaspargase",
+              "name": "Pegaspargase",
+              "url": "/drugs/pegaspargase/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "b4f6083a0e28",
       "title": "Ikke gå glipp av det gylne vinduet for nevrologiske nødsituasjoner og hjerneslag-nødsituasjoner når været blir kaldt.",
@@ -292,146 +432,6 @@
               "slug": "micafungin",
               "name": "Micafungin",
               "url": "/drugs/micafungin/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "de189c6ca76f",
-      "title": "Bussen fraktet mannen som hadde fått hjerneslag til akuttmottaket.",
-      "published": "2026-12-28T05:12:23+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZDQ1enE5N0dabEdsQThaTlNoRHRwS0R3aFFlTGF0RlhNSEMzM3FMVEs1d2ZWVjFFNGM1UHZXR01KZXd3M1N0enN4d2dKdC1JemtxS0oyck42S29UbE50ZjRBZ1lFZ3M5X21SYm9ZNjRzSDFoNy1Ga0JvVHdZMW04SHR4a2NYUnV4?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "stroke",
-          "keyword": "hjerneslag",
-          "related_drugs": [
-            {
-              "slug": "dronedarone",
-              "name": "Dronedarone",
-              "url": "/drugs/dronedarone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "867dabf5e52f",
-      "title": "Uvanlige symptomer vedvarte i tre måneder, noe som førte til at mannen oppdaget at han hadde kreft.",
-      "published": "2026-12-28T01:31:03+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQX3NFREtHQWZxN0RMeXpkOVFwX2ZhV3hrNHppRWdIcFB2ZkVBVmRmaHRTWHdNVS1QTFgyR3BxSU50aTVfd19LTzJjUW1lWklVaFRCT2xCZmxfWEM5N0Fza2IyY2szbkJDZzlqd0N6MFZrUlM5M3dkQVFSRk9lRmJBQzFWV19ScFZwVldSYmp5TDFWaHd1VUlkSzRB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "kreft",
-          "related_drugs": [
-            {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "daunorubicin",
-              "name": "Daunorubicin",
-              "url": "/drugs/daunorubicin/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "idelalisib",
-              "name": "Idelalisib",
-              "url": "/drugs/idelalisib/"
-            },
-            {
-              "slug": "imatinib",
-              "name": "Imatinib",
-              "url": "/drugs/imatinib/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "ofatumumab",
-              "name": "Ofatumumab",
-              "url": "/drugs/ofatumumab/"
-            },
-            {
-              "slug": "panobinostat",
-              "name": "Panobinostat",
-              "url": "/drugs/panobinostat/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "pegaspargase",
-              "name": "Pegaspargase",
-              "url": "/drugs/pegaspargase/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vandetanib",
-              "name": "Vandetanib",
-              "url": "/drugs/vandetanib/"
             }
           ]
         }
@@ -11471,121 +11471,6 @@
       ]
     },
     {
-      "id": "1846fecd9a8b",
-      "title": "Uten uvanlige symptomer fikk den 55 år gamle kvinnen uventet diagnosen kreft.",
-      "published": "2026-12-01T04:00:42+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMndWc0NrQXM5SnFXa25wcWllOGJYSlhrV0lfSUR6SnQwQndNcktmMlRzYmRSWEZNMTFGaUlsWDJpeEJOc3pzR2RLVHBBMjQ0SU5ncVNEMlYyLXF4U0ZQaU9ybW1FUmVDNE9JWnVYN002eUV5S1hmeFZONmloeWtvNWFxbGpaRlA5MmdCMEN5ZHhFSFF3eHRBOGkyWVhxNFFPOTlRRFU3Wl8?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "kreft",
-          "related_drugs": [
-            {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "daunorubicin",
-              "name": "Daunorubicin",
-              "url": "/drugs/daunorubicin/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "idelalisib",
-              "name": "Idelalisib",
-              "url": "/drugs/idelalisib/"
-            },
-            {
-              "slug": "imatinib",
-              "name": "Imatinib",
-              "url": "/drugs/imatinib/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "ofatumumab",
-              "name": "Ofatumumab",
-              "url": "/drugs/ofatumumab/"
-            },
-            {
-              "slug": "panobinostat",
-              "name": "Panobinostat",
-              "url": "/drugs/panobinostat/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "pegaspargase",
-              "name": "Pegaspargase",
-              "url": "/drugs/pegaspargase/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vandetanib",
-              "name": "Vandetanib",
-              "url": "/drugs/vandetanib/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "3385053716f5",
       "title": "Etter å ha levd med en svulst i ni år på grunn av frykt for operasjon, oppdaget kvinnen uventet at hun hadde et svangerskap utenfor livmoren.",
       "published": "2026-12-02T11:15:12+00:00",
@@ -12012,151 +11897,6 @@
               "slug": "ziconotide",
               "name": "Ziconotide",
               "url": "/drugs/ziconotide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "1a9ed315eea0",
-      "title": "En 56 år gammel kvinne oppdaget at hun hadde tre typer kreft samtidig, basert på symptomer mange overser.",
-      "published": "2026-12-01T04:34:44+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQ0N4YmxHYXRXeENqVkFqTXlaWXlFMXhKT1RLTDhEWXpEcmYwT1FPSVMybHBhUjI0cFpQbDlMRGhwZWVfWlItMW00SG4xUUxyRzZoVVNvakZmOFlQNDFvT0xhUC12aHV2UWRpekNhY2lSNnVoM3ktenJDZ2R6UzZrQWRFYk9PU2xUcHFMRnNJczZZNlR2RC1ObnFqeS00dkNFYUZBdmdwa2dfbU9vSm05bXFvOWZvdTg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "kreft",
-          "related_drugs": [
-            {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "daunorubicin",
-              "name": "Daunorubicin",
-              "url": "/drugs/daunorubicin/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "idelalisib",
-              "name": "Idelalisib",
-              "url": "/drugs/idelalisib/"
-            },
-            {
-              "slug": "imatinib",
-              "name": "Imatinib",
-              "url": "/drugs/imatinib/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "ofatumumab",
-              "name": "Ofatumumab",
-              "url": "/drugs/ofatumumab/"
-            },
-            {
-              "slug": "panobinostat",
-              "name": "Panobinostat",
-              "url": "/drugs/panobinostat/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "pegaspargase",
-              "name": "Pegaspargase",
-              "url": "/drugs/pegaspargase/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vandetanib",
-              "name": "Vandetanib",
-              "url": "/drugs/vandetanib/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "b6e5815d8242",
-      "title": "(+) Debatten om Therese Bohmans influenser­roman avslører vår tids store nevrose",
-      "published": "2026-12-01T03:15:00+00:00",
-      "sources": [
-        {
-          "name": "Morgenbladet",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOemlvUUVoQy03djdMdlY0UC1PQXprcjljN0h2bEVDSnlJSzZlbFppRThhWS1UckhJdmNOUXhERTRPSDl1MFM1ZTJUcklfM1ZZSXAzZDZJa01peWhUVGc2VndDazdoR1h5S0tpUWxFbXo1X2x6cXJPV3NQcDU3VG1wbXJpYm5JUnFUemFHeGJzNlNFTEdPcDBJdmpmMVI5ZFFjQjlFMXZsVExReXNpT0xEWG4tVld4U1VTMUE?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "neurotic disorder",
-          "keyword": "nevrose",
-          "related_drugs": [
-            {
-              "slug": "agomelatine",
-              "name": "Agomelatine",
-              "url": "/drugs/agomelatine/"
-            },
-            {
-              "slug": "vortioxetine",
-              "name": "Vortioxetine",
-              "url": "/drugs/vortioxetine/"
             }
           ]
         }
@@ -13584,36 +13324,6 @@
               "slug": "zonisamide",
               "name": "Zonisamide",
               "url": "/drugs/zonisamide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "ceda2fbe3ce3",
-      "title": "FHI bekymret for rask spredning av multiresistente bakterier",
-      "published": "2026-12-01T06:28:57+00:00",
-      "sources": [
-        {
-          "name": "Sykepleien",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1DU0RNaXk5cFZ4UVBNX05kVmpCQjluWkhPVVpMYjR5QVBUWkdoTDNSak4yZjlfTndLclB4a3B4cVJtZ1Qzb3BKNnNLdWMxTWxKTzROMTdlSDU5cWZSR1RkUkpuSUl5TklaZmVTUld4VGxTdDVheENaOWk4RWFiYVU?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "metastatic neoplasm",
-          "keyword": "spredning",
-          "related_drugs": [
-            {
-              "slug": "ofatumumab",
-              "name": "Ofatumumab",
-              "url": "/drugs/ofatumumab/"
-            },
-            {
-              "slug": "venetoclax",
-              "name": "Venetoclax",
-              "url": "/drugs/venetoclax/"
             }
           ]
         }
