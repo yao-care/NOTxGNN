@@ -1,7 +1,184 @@
 {
-  "generated": "2026-12-31T07:54:38.614626+00:00",
-  "count": 283,
+  "generated": "2026-12-31T16:19:47.699979+00:00",
+  "count": 282,
   "news": [
+    {
+      "id": "a086fa38e629",
+      "title": "Mange med schizofreni dør av hjertesykdom ingen vet de har",
+      "published": "2026-12-29T23:01:29+00:00",
+      "sources": [
+        {
+          "name": "Forskning.no",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWEtqQnRycnZ6NmxxUlN6MXpQQkRabXlKTVFoWmFqMk1LWGxfZnJiZUJ3eEFBcERCeFRJNUJOVks2bHAtQkJjc1owbHdqZlh0YkRTQzZFa1ZwZmI3R0xCUEo3U3l3S1p3NW9qQmU1cjNMQnR3TVJ4bmx5RG5wVmdtYXFnaG54U2M1THpkTG1mWGdYbEpEblZGcThad1R3VU5Td29oSkMwNGNZUGxTYndiMTln?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "hjertesykdom",
+          "related_drugs": [
+            {
+              "slug": "valsartan",
+              "name": "Valsartan",
+              "url": "/drugs/valsartan/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizofreni",
+          "related_drugs": [
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8f589994c89b",
+      "title": "Forskning: Kostholdet som reduserer risikoen for hjertesykdom",
+      "published": "2026-12-29T11:16:59+00:00",
+      "sources": [
+        {
+          "name": "VG",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBqS256NEVURE9GLWwxNi1SOFYtU2RQVlFKQVhsajRwRlM5UjdTTk4yeUJGYk1pWTdNbEdKWHd2TVJiUl92OWxscWNHMzRrWTFvTVlMbmlmSlB0QUhCc1VaZkNFZlM5ZmN6TnBoWGVER0FiQjBqa1RHVnpB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "hjertesykdom",
+          "related_drugs": [
+            {
+              "slug": "valsartan",
+              "name": "Valsartan",
+              "url": "/drugs/valsartan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2b51deac32bc",
+      "title": "Etter å ha lidd av en blomkållignende utvekst i fire år, ble mannen sjokkert da han oppdaget at han hadde kreft i kjønnsområdet.",
+      "published": "2026-12-28T06:11:08+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVE1BRk9MeVNIUm5Ybko3QW5EblZCMkdadHF6MzJHS3lhOHMxdzhHd0FwN2pxREN4QnNVR1pxbll5TGRmZHBYZkdwc0Y3aEdWZExFWTh2VjgwdU8yX3NhYzFlU0N1dk9MQVNhWld1NTdmMElKNGNpUmt2U2I1dTlEQXhJazhGVDNyc2dWdUJUbU5BUUJBZTN5Y2FVZU5DXzdWVGE2TUZDTnc5NmY5b1VvWg?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "kreft",
+          "related_drugs": [
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "imatinib",
+              "name": "Imatinib",
+              "url": "/drugs/imatinib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "pegaspargase",
+              "name": "Pegaspargase",
+              "url": "/drugs/pegaspargase/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "de189c6ca76f",
       "title": "Bussen fraktet mannen som hadde fått hjerneslag til akuttmottaket.",
@@ -1024,121 +1201,6 @@
         {
           "name": "Vietnam.vn",
           "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNWtzVkdYSnNlNEczMkpGUm4yNUtOQ3NXYUFXdzJadmF2Q2FsTE9KanlsREdDdmdNZm9JaUFSYUx2eTNfbFBZMkhGUGg2MUt1RVZmQS1pQ3hvQzl4Z0xKVnZsYjNRN3FtdDZ6ZWt0Q3luM1RhQ2VIQ25PSk85b0h4SUs2T2k0b3FLQ182Ukx3QWlFblRGcUZEcXBwQXNiYVVZUEk0?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "cancer",
-          "keyword": "kreft",
-          "related_drugs": [
-            {
-              "slug": "clofarabine",
-              "name": "Clofarabine",
-              "url": "/drugs/clofarabine/"
-            },
-            {
-              "slug": "cytarabine",
-              "name": "Cytarabine",
-              "url": "/drugs/cytarabine/"
-            },
-            {
-              "slug": "dasatinib",
-              "name": "Dasatinib",
-              "url": "/drugs/dasatinib/"
-            },
-            {
-              "slug": "daunorubicin",
-              "name": "Daunorubicin",
-              "url": "/drugs/daunorubicin/"
-            },
-            {
-              "slug": "docetaxel",
-              "name": "Docetaxel",
-              "url": "/drugs/docetaxel/"
-            },
-            {
-              "slug": "doxorubicin",
-              "name": "Doxorubicin",
-              "url": "/drugs/doxorubicin/"
-            },
-            {
-              "slug": "everolimus",
-              "name": "Everolimus",
-              "url": "/drugs/everolimus/"
-            },
-            {
-              "slug": "idelalisib",
-              "name": "Idelalisib",
-              "url": "/drugs/idelalisib/"
-            },
-            {
-              "slug": "imatinib",
-              "name": "Imatinib",
-              "url": "/drugs/imatinib/"
-            },
-            {
-              "slug": "lenalidomide",
-              "name": "Lenalidomide",
-              "url": "/drugs/lenalidomide/"
-            },
-            {
-              "slug": "lenvatinib",
-              "name": "Lenvatinib",
-              "url": "/drugs/lenvatinib/"
-            },
-            {
-              "slug": "mercaptopurine",
-              "name": "Mercaptopurine",
-              "url": "/drugs/mercaptopurine/"
-            },
-            {
-              "slug": "ofatumumab",
-              "name": "Ofatumumab",
-              "url": "/drugs/ofatumumab/"
-            },
-            {
-              "slug": "panobinostat",
-              "name": "Panobinostat",
-              "url": "/drugs/panobinostat/"
-            },
-            {
-              "slug": "pazopanib",
-              "name": "Pazopanib",
-              "url": "/drugs/pazopanib/"
-            },
-            {
-              "slug": "pegaspargase",
-              "name": "Pegaspargase",
-              "url": "/drugs/pegaspargase/"
-            },
-            {
-              "slug": "regorafenib",
-              "name": "Regorafenib",
-              "url": "/drugs/regorafenib/"
-            },
-            {
-              "slug": "sunitinib",
-              "name": "Sunitinib",
-              "url": "/drugs/sunitinib/"
-            },
-            {
-              "slug": "vandetanib",
-              "name": "Vandetanib",
-              "url": "/drugs/vandetanib/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2b51deac32bc",
-      "title": "Etter å ha lidd av en blomkållignende utvekst i fire år, ble mannen sjokkert da han oppdaget at han hadde kreft i kjønnsområdet.",
-      "published": "2026-12-28T06:11:08+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVE1BRk9MeVNIUm5Ybko3QW5EblZCMkdadHF6MzJHS3lhOHMxdzhHd0FwN2pxREN4QnNVR1pxbll5TGRmZHBYZkdwc0Y3aEdWZExFWTh2VjgwdU8yX3NhYzFlU0N1dk9MQVNhWld1NTdmMElKNGNpUmt2U2I1dTlEQXhJazhGVDNyc2dWdUJUbU5BUUJBZTN5Y2FVZU5DXzdWVGE2TUZDTnc5NmY5b1VvWg?oc=5"
         }
       ],
       "keywords": [
@@ -11823,86 +11885,6 @@
       ]
     },
     {
-      "id": "b746ca985988",
-      "title": "Har du spørsmål om migrene? Hodepineforsker og lege Martin Syvertsen Mykland svarer.",
-      "published": "2026-12-01T16:19:10+00:00",
-      "sources": [
-        {
-          "name": "NHI.no",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdHZsTG9BTDkyNk9WYVdINkJvLTl2Tm5hZVJKSDdDOHhhY3dVbm43MDZxaGtzeHFSQmFLRmhLakdxTWRUcUtvLWs4Ty1rQW9henc5WnNFQWxCUERMSVpEVUJuZmFJdmpOUzZNa2tJSmVBZ0QyZ1BneWdRQWNOZlFMRG9kdVdkLV80czZwYk1xQk9DOHB5X3ZMdFhjY3liRDVoZ3JtLV96eFFBN2MzT2tIX0NJVVlYYlJSSmlNSFUtZG9ZTlctVnF0bEFEZHZSdw?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "migraine disorder",
-          "keyword": "migrene",
-          "related_drugs": [
-            {
-              "slug": "apixaban",
-              "name": "Apixaban",
-              "url": "/drugs/apixaban/"
-            },
-            {
-              "slug": "clopidogrel",
-              "name": "Clopidogrel",
-              "url": "/drugs/clopidogrel/"
-            },
-            {
-              "slug": "inclisiran",
-              "name": "Inclisiran",
-              "url": "/drugs/inclisiran/"
-            },
-            {
-              "slug": "lacosamide",
-              "name": "Lacosamide",
-              "url": "/drugs/lacosamide/"
-            },
-            {
-              "slug": "memantine",
-              "name": "Memantine",
-              "url": "/drugs/memantine/"
-            },
-            {
-              "slug": "palonosetron",
-              "name": "Palonosetron",
-              "url": "/drugs/palonosetron/"
-            },
-            {
-              "slug": "prasugrel",
-              "name": "Prasugrel",
-              "url": "/drugs/prasugrel/"
-            },
-            {
-              "slug": "pregabalin",
-              "name": "Pregabalin",
-              "url": "/drugs/pregabalin/"
-            },
-            {
-              "slug": "prilocaine",
-              "name": "Prilocaine",
-              "url": "/drugs/prilocaine/"
-            },
-            {
-              "slug": "selpercatinib",
-              "name": "Selpercatinib",
-              "url": "/drugs/selpercatinib/"
-            },
-            {
-              "slug": "varenicline",
-              "name": "Varenicline",
-              "url": "/drugs/varenicline/"
-            },
-            {
-              "slug": "ziconotide",
-              "name": "Ziconotide",
-              "url": "/drugs/ziconotide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "439b05d4f87b",
       "title": "En ung mann i Hanoi oppdager at han har kreft fra en rødlilla flekk på fingeren.",
       "published": "2026-12-07T05:18:25+00:00",
@@ -12417,36 +12399,6 @@
               "slug": "travoprost",
               "name": "Travoprost",
               "url": "/drugs/travoprost/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "17f0b245a705",
-      "title": "Dyplæring for risikostratifisering og identifikasjon av prognostiske kjennetegn hos pasienter med spredning av tykk- og endetarmskreft - Oslo Universitetssykehus",
-      "published": "2026-12-01T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Oslo Universitetssykehus",
-          "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNay0tbV9kZDUxSS1hS1VLVm15akhMLUgwRUtLa0tIMVY1S0JSb2dscE05eXZpb3lTdTctTzRBbzVaZDlETFZYZXdPR2tkZlNnaEhQZHQ2SEhmdVBJZlczUkZKMGNSdlZ2cnE2c0t4eVJqWHdDYnFnR3FMbml1dzkzMjVja2JaSzJlaTJ4M0RnWHFidzVfOV9fR05rWktxSEMxS1pzZVBPaE9vWEsxUndPVVIxSTgtMHhJUEJUTWphOGhtX25MTFpYRHdTYXpRT2VVcUZuQkctUUVkaWhhZnRmaHhZM01kbTZneHFHTWFUbnZXVEFLZmZ0TFZPRHBsQUs1LWpsQ2c1VGxTd2dRd0N6ZDc0WTlnMlI2WnpuUjVQVFA?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "metastatic neoplasm",
-          "keyword": "spredning",
-          "related_drugs": [
-            {
-              "slug": "ofatumumab",
-              "name": "Ofatumumab",
-              "url": "/drugs/ofatumumab/"
-            },
-            {
-              "slug": "venetoclax",
-              "name": "Venetoclax",
-              "url": "/drugs/venetoclax/"
             }
           ]
         }
@@ -13992,31 +13944,6 @@
               "slug": "tolcapone",
               "name": "Tolcapone",
               "url": "/drugs/tolcapone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "4e51c464326d",
-      "title": "Farlige komplikasjoner for personer med kronisk obstruktiv lungesykdom.",
-      "published": "2026-12-01T10:06:40+00:00",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbnhBU3NnUEJPX1pSRGprZDY2cDBfOE1YSXYxUm9zTm10dzJ1QkstNEVlNkJtMkxRLUNvbEZpWi01ZnY5dmtxU0ZrVXJuRGxhdTdCQXMzNzBRM29XYmFXLWR0NzI3SFpTWmlEWTg5LU4xcVFYd2xUYUgzeWw5YmVCa3JYUkpzMHBIdzJuZzctNDExUkI0UnM2Yg?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "obstructive lung disease",
-          "keyword": "Obstruktiv lungesykdom",
-          "related_drugs": [
-            {
-              "slug": "epinephrine",
-              "name": "Epinephrine",
-              "url": "/drugs/epinephrine/"
             }
           ]
         }

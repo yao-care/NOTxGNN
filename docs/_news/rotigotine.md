@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Rotigotine. 10 predikerte indikasjoner."
 permalink: /news/rotigotine/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Nyheter om Rotigotine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Rotigotine?">
-<strong>Rotigotine</strong> har for tiden <strong>29 nyhetssaker</strong> og 10 predikerte indikasjoner.
+<strong>Rotigotine</strong> har for tiden <strong>30 nyhetssaker</strong> og 10 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Rotigotine med de sist
 <p><a href="{{ '/drugs/rotigotine/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (29)
+## Relaterte nyheter (30)
 
 ### [ADHD er ikke lenger en barnetilstand - Dagens Medisin](https://news.google.com/rss/articles/CBMilgFBVV95cUxPZnBzaWpkMTZRZlFoVzBSSmJmMHBNYjYtZ29HTmNlZ3RGR0MwOHdoVFA0Rmc1cy1GYjZOZ3IwTjd3eDNxd1NsOGNVZlRoUmNrbzRrdjgxMFM1T1B3NVZpeGJXcVFfbzRYUTlLZWkwNEtvb2Q5TVZPSl94TlBzZnc1eUhNVTJ0TGNFcEZIdWZaaERpQ0FjS0E?oc=5)
 
@@ -51,6 +51,16 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Rotigotine med de sist
 <span class="news-basis">Sammenheng: “ADHD” → predikert indikasjon «ADHD (attention deficit-hyperactivity disorder)» (L5)</span>
 
 Kilde: [Dagens Medisin](https://news.google.com/rss/articles/CBMilgFBVV95cUxPZnBzaWpkMTZRZlFoVzBSSmJmMHBNYjYtZ29HTmNlZ3RGR0MwOHdoVFA0Rmc1cy1GYjZOZ3IwTjd3eDNxd1NsOGNVZlRoUmNrbzRrdjgxMFM1T1B3NVZpeGJXcVFfbzRYUTlLZWkwNEtvb2Q5TVZPSl94TlBzZnc1eUhNVTJ0TGNFcEZIdWZaaERpQ0FjS0E?oc=5)
+
+---
+
+### [Mange med schizofreni dør av hjertesykdom ingen vet de har](https://news.google.com/rss/articles/CBMisgFBVV95cUxNWEtqQnRycnZ6NmxxUlN6MXpQQkRabXlKTVFoWmFqMk1LWGxfZnJiZUJ3eEFBcERCeFRJNUJOVks2bHAtQkJjc1owbHdqZlh0YkRTQzZFa1ZwZmI3R0xCUEo3U3l3S1p3NW9qQmU1cjNMQnR3TVJ4bmx5RG5wVmdtYXFnaG54U2M1THpkTG1mWGdYbEpEblZGcThad1R3VU5Td29oSkMwNGNZUGxTYndiMTln?oc=5)
+
+2026-12-29 <span class="news-indication-tag">hjertesykdom</span> <span class="news-indication-tag">schizofreni</span>
+
+<span class="news-basis">Sammenheng: “schizofreni” → predikert indikasjon «schizophrenia» (L5)</span>
+
+Kilde: [Forskning.no](https://news.google.com/rss/articles/CBMisgFBVV95cUxNWEtqQnRycnZ6NmxxUlN6MXpQQkRabXlKTVFoWmFqMk1LWGxfZnJiZUJ3eEFBcERCeFRJNUJOVks2bHAtQkJjc1owbHdqZlh0YkRTQzZFa1ZwZmI3R0xCUEo3U3l3S1p3NW9qQmU1cjNMQnR3TVJ4bmx5RG5wVmdtYXFnaG54U2M1THpkTG1mWGdYbEpEblZGcThad1R3VU5Td29oSkMwNGNZUGxTYndiMTln?oc=5)
 
 ---
 

@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Prasugrel. 9 predikerte indikasjoner."
 permalink: /news/prasugrel/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Nyheter om Prasugrel
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Prasugrel?">
-<strong>Prasugrel</strong> har for tiden <strong>8 nyhetssaker</strong> og 9 predikerte indikasjoner.
+<strong>Prasugrel</strong> har for tiden <strong>7 nyhetssaker</strong> og 9 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Prasugrel med de siste
 <p><a href="{{ '/drugs/prasugrel/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (8)
+## Relaterte nyheter (7)
 
 ### [Annonsørinnhold: Barndom med migrene ble starten på veksteventyr](https://news.google.com/rss/articles/CBMigwFBVV95cUxOWVFWTUpEMEcycjB1NlM5SmJNSm9CRUFZMWNNM2UzNndXYlh1U0N2eDRueXVWMzdaTU9yV3ZwaXRfMEJYQlB2OHFDclo2Q2lNbmhaR2JpMVk4UkVYZ2tOVmtncE1iQm43VG1MZDNIdTBGX1FfOUI0XzBzRmxXNXpTeXhjNA?oc=5)
 
@@ -110,16 +110,6 @@ Kilde: [Gemini.no](https://news.google.com/rss/articles/CBMijgFBVV95cUxNUkVEakNk
 <span class="news-basis">Sammenheng: “spedalskhet” → predikert indikasjon «Lepra (leprosy)» (L5)</span>
 
 Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxOLUNsVGZlYlRFM1otSnJTSy1UdTRjMDJwblp2WTR2NVpqd3VIQnNMaGxtV2JadUZCcFNuTVNITHFTeDlvbTBpVFJaMm9uM2hLTWtwSFlvSXVZUkkyM01jVFVNT0tuZ2VaYWV0UVJyaDl3TEkzMVNXdDdubWVQMWF5SjJ4R2p0aDg?oc=5)
-
----
-
-### [Har du spørsmål om migrene? Hodepineforsker og lege Martin Syvertsen Mykland svarer.](https://news.google.com/rss/articles/CBMizgFBVV95cUxOdHZsTG9BTDkyNk9WYVdINkJvLTl2Tm5hZVJKSDdDOHhhY3dVbm43MDZxaGtzeHFSQmFLRmhLakdxTWRUcUtvLWs4Ty1rQW9henc5WnNFQWxCUERMSVpEVUJuZmFJdmpOUzZNa2tJSmVBZ0QyZ1BneWdRQWNOZlFMRG9kdVdkLV80czZwYk1xQk9DOHB5X3ZMdFhjY3liRDVoZ3JtLV96eFFBN2MzT2tIX0NJVVlYYlJSSmlNSFUtZG9ZTlctVnF0bEFEZHZSdw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">migrene</span>
-
-<span class="news-basis">Sammenheng: “migrene” → predikert indikasjon «migrene (migraine disorder)» (L5)</span>
-
-Kilde: [NHI.no](https://news.google.com/rss/articles/CBMizgFBVV95cUxOdHZsTG9BTDkyNk9WYVdINkJvLTl2Tm5hZVJKSDdDOHhhY3dVbm43MDZxaGtzeHFSQmFLRmhLakdxTWRUcUtvLWs4Ty1rQW9henc5WnNFQWxCUERMSVpEVUJuZmFJdmpOUzZNa2tJSmVBZ0QyZ1BneWdRQWNOZlFMRG9kdVdkLV80czZwYk1xQk9DOHB5X3ZMdFhjY3liRDVoZ3JtLV96eFFBN2MzT2tIX0NJVVlYYlJSSmlNSFUtZG9ZTlctVnF0bEFEZHZSdw?oc=5)
 
 ---
 

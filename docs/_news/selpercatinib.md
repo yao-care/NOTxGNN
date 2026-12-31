@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Selpercatinib. 3 predikerte indikasjoner."
 permalink: /news/selpercatinib/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Nyheter om Selpercatinib
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Selpercatinib?">
-<strong>Selpercatinib</strong> har for tiden <strong>8 nyhetssaker</strong> og 3 predikerte indikasjoner.
+<strong>Selpercatinib</strong> har for tiden <strong>7 nyhetssaker</strong> og 3 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Selpercatinib med de s
 <p><a href="{{ '/drugs/selpercatinib/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (8)
+## Relaterte nyheter (7)
 
 ### [Annonsørinnhold: Barndom med migrene ble starten på veksteventyr](https://news.google.com/rss/articles/CBMigwFBVV95cUxOWVFWTUpEMEcycjB1NlM5SmJNSm9CRUFZMWNNM2UzNndXYlh1U0N2eDRueXVWMzdaTU9yV3ZwaXRfMEJYQlB2OHFDclo2Q2lNbmhaR2JpMVk4UkVYZ2tOVmtncE1iQm43VG1MZDNIdTBGX1FfOUI0XzBzRmxXNXpTeXhjNA?oc=5)
 
@@ -104,16 +104,6 @@ Kilde: [Kreftforeningen](https://news.google.com/rss/articles/CBMibkFVX3lxTE9vVW
 <span class="news-basis">Sammenheng: “migrene” → predikert indikasjon «migrene (migraine disorder)» (L5)</span>
 
 Kilde: [Gemini.no](https://news.google.com/rss/articles/CBMijgFBVV95cUxNUkVEakNkbVhkZFpYMF9FTHpHemJlNFBYTFlCMWoxeDVvOE1sSXVZU2RjZGFFV0RMdlc0S1hmRktmQ0dCOFJISExkWk9oajJmLTktZGxnUWxrbUFCeV9qM3pFNXFvVlp2b0Mxdlp2aDQ4ZUR5SG9ZOHNPOHUzcTYwTElpaEdhYkhVdzZUc01n?oc=5)
-
----
-
-### [Har du spørsmål om migrene? Hodepineforsker og lege Martin Syvertsen Mykland svarer.](https://news.google.com/rss/articles/CBMizgFBVV95cUxOdHZsTG9BTDkyNk9WYVdINkJvLTl2Tm5hZVJKSDdDOHhhY3dVbm43MDZxaGtzeHFSQmFLRmhLakdxTWRUcUtvLWs4Ty1rQW9henc5WnNFQWxCUERMSVpEVUJuZmFJdmpOUzZNa2tJSmVBZ0QyZ1BneWdRQWNOZlFMRG9kdVdkLV80czZwYk1xQk9DOHB5X3ZMdFhjY3liRDVoZ3JtLV96eFFBN2MzT2tIX0NJVVlYYlJSSmlNSFUtZG9ZTlctVnF0bEFEZHZSdw?oc=5)
-
-2026-12-01 <span class="news-indication-tag">migrene</span>
-
-<span class="news-basis">Sammenheng: “migrene” → predikert indikasjon «migrene (migraine disorder)» (L5)</span>
-
-Kilde: [NHI.no](https://news.google.com/rss/articles/CBMizgFBVV95cUxOdHZsTG9BTDkyNk9WYVdINkJvLTl2Tm5hZVJKSDdDOHhhY3dVbm43MDZxaGtzeHFSQmFLRmhLakdxTWRUcUtvLWs4Ty1rQW9henc5WnNFQWxCUERMSVpEVUJuZmFJdmpOUzZNa2tJSmVBZ0QyZ1BneWdRQWNOZlFMRG9kdVdkLV80czZwYk1xQk9DOHB5X3ZMdFhjY3liRDVoZ3JtLV96eFFBN2MzT2tIX0NJVVlYYlJSSmlNSFUtZG9ZTlctVnF0bEFEZHZSdw?oc=5)
 
 ---
 

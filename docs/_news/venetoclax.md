@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Venetoclax?">
-<strong>Venetoclax</strong> har for tiden <strong>19 nyhetssaker</strong> og 6 predikerte indikasjoner.
+<strong>Venetoclax</strong> har for tiden <strong>18 nyhetssaker</strong> og 6 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -31,14 +31,14 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Venetoclax med de sist
 <li>chronic myelogenous leukemia, BCR-ABL1 positive</li>
 <li>Ewing-sarkom (Ewing sarcoma)</li>
 <li>Follikulært lymfom (follicular lymphoma)</li>
-<li class="indication-matched">metastatic neoplasm<span class="indication-tag">📰 spredning</span></li>
+<li class="indication-matched">metastatic neoplasm<span class="indication-tag">📰 metastatisk kreft</span></li>
 <li>malignant spiradenoma</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/venetoclax/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (19)
+## Relaterte nyheter (18)
 
 ### [Hai Phong forebygger proaktivt denguefeber: Vær forsiktig med risikoen for spredning innen familier.](https://news.google.com/rss/articles/CBMiswFBVV95cUxNSTVwNE5pUEMweVhlUVp3cEpoOHpjOUViR0ZXUUNnOVNDUDJwU2JmR2JSYzR4aEw0U2hVbDRIRTA4RHh5cjFWR2dKRldHUjRwdEhQM0h1QVVtSHdvMS1FdUc4bjRYdThld2Z2S1NJS1ZtdzFzNlJrdTExWTA1NGxNSi1QLUYyeEl6RjJtbTlNN1BrREJRSVNOOTZQUzhwZkl4OS16b1A1VkMyY1Uxd0syUGE4UQ?oc=5)
 
@@ -217,16 +217,6 @@ Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxPSzdKNVY
 <span class="news-basis">Sammenheng: “metastatisk kreft” → predikert indikasjon «metastatic neoplasm» (L5)</span>
 
 Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxNSU9QUE0zMFFvam1pbnVpNWZiR1JLMmVsSG5jRUY4M09fMFZneGhuaVduXzhlQXBsWnBmdVVGU0VRRnNCbjZGYlNlQlBkWHNqRktlblhPQlB3TkZUbTd4bVd6d0NoVWpGUVNQeGphdDhYMXhhMXUtUDdRWGMweG5Bb2xEUU43NEsxaDZmcExMdHBaZXduUXY0Zm1pRXdTNnV5SUFSS2RrQWxJQzhF?oc=5)
-
----
-
-### [Dyplæring for risikostratifisering og identifikasjon av prognostiske kjennetegn hos pasienter med spredning av tykk- og endetarmskreft - Oslo Universitetssykehus](https://news.google.com/rss/articles/CBMioAJBVV95cUxNay0tbV9kZDUxSS1hS1VLVm15akhMLUgwRUtLa0tIMVY1S0JSb2dscE05eXZpb3lTdTctTzRBbzVaZDlETFZYZXdPR2tkZlNnaEhQZHQ2SEhmdVBJZlczUkZKMGNSdlZ2cnE2c0t4eVJqWHdDYnFnR3FMbml1dzkzMjVja2JaSzJlaTJ4M0RnWHFidzVfOV9fR05rWktxSEMxS1pzZVBPaE9vWEsxUndPVVIxSTgtMHhJUEJUTWphOGhtX25MTFpYRHdTYXpRT2VVcUZuQkctUUVkaWhhZnRmaHhZM01kbTZneHFHTWFUbnZXVEFLZmZ0TFZPRHBsQUs1LWpsQ2c1VGxTd2dRd0N6ZDc0WTlnMlI2WnpuUjVQVFA?oc=5)
-
-2026-12-01 <span class="news-indication-tag">spredning</span>
-
-<span class="news-basis">Sammenheng: “spredning” → predikert indikasjon «metastatic neoplasm» (L5)</span>
-
-Kilde: [Oslo Universitetssykehus](https://news.google.com/rss/articles/CBMioAJBVV95cUxNay0tbV9kZDUxSS1hS1VLVm15akhMLUgwRUtLa0tIMVY1S0JSb2dscE05eXZpb3lTdTctTzRBbzVaZDlETFZYZXdPR2tkZlNnaEhQZHQ2SEhmdVBJZlczUkZKMGNSdlZ2cnE2c0t4eVJqWHdDYnFnR3FMbml1dzkzMjVja2JaSzJlaTJ4M0RnWHFidzVfOV9fR05rWktxSEMxS1pzZVBPaE9vWEsxUndPVVIxSTgtMHhJUEJUTWphOGhtX25MTFpYRHdTYXpRT2VVcUZuQkctUUVkaWhhZnRmaHhZM01kbTZneHFHTWFUbnZXVEFLZmZ0TFZPRHBsQUs1LWpsQ2c1VGxTd2dRd0N6ZDc0WTlnMlI2WnpuUjVQVFA?oc=5)
 
 ---
 

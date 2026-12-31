@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Epinephrine. 3 predikerte indikasjoner."
 permalink: /news/epinephrine/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Nyheter om Epinephrine
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Epinephrine?">
-<strong>Epinephrine</strong> har for tiden <strong>7 nyhetssaker</strong> og 3 predikerte indikasjoner.
+<strong>Epinephrine</strong> har for tiden <strong>6 nyhetssaker</strong> og 3 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Epinephrine med de sis
 <p><a href="{{ '/drugs/epinephrine/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (7)
+## Relaterte nyheter (6)
 
 ### [Å ta en kald dusj kan utløse en anafylaktisk reaksjon hos personer med kald urtikaria.](https://news.google.com/rss/articles/CBMilwFBVV95cUxOdFU5dkRHbGlabVlKRk1fVmFJUk9iNlgzdmlDMHQ4MGpxUGN6Sm1ubUJvOHhhNnpYZXkxVHpzbS0xQUZraC10bUpLNnpHTlBVbGpPR3htdmhJOEVVZ19BX3ZlR0hzMDRiaF9sVC1oWTJtSUNWUnFzUHViYXF5aC16MmJZbnltMTdDbnhuTFdxLXhMTFhBNnlV?oc=5)
 
@@ -94,16 +94,6 @@ Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxOLUdHT09
 <span class="news-basis">Sammenheng: “Obstruktiv lungesykdom” → predikert indikasjon «Obstruktiv lungesykdom (obstructive lung disease)» (L5)</span>
 
 Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMisAFBVV95cUxNMGlzMWV4cDlFc2hOd0NPYUhURGk0V3BHZTB3RWpsdVVUcXhNWjhyTVhwc001QW9PT0Zlelh5czRFZHBnRThpNXNvMy1SSjdnR1Jkb3JQLUxkN1V5UklneXVvNFV6MlVMN3UtY1ludEVrWVk0Q0FyajY0OTktdndxUFdMWWh1UDUwOTA4cm05QnBCMS1taXBaLWlkV2xTWmFiaVRKNkRYRXc1UER3S1pDOA?oc=5)
-
----
-
-### [Farlige komplikasjoner for personer med kronisk obstruktiv lungesykdom.](https://news.google.com/rss/articles/CBMimAFBVV95cUxPbnhBU3NnUEJPX1pSRGprZDY2cDBfOE1YSXYxUm9zTm10dzJ1QkstNEVlNkJtMkxRLUNvbEZpWi01ZnY5dmtxU0ZrVXJuRGxhdTdCQXMzNzBRM29XYmFXLWR0NzI3SFpTWmlEWTg5LU4xcVFYd2xUYUgzeWw5YmVCa3JYUkpzMHBIdzJuZzctNDExUkI0UnM2Yg?oc=5)
-
-2026-12-01 <span class="news-indication-tag">Obstruktiv lungesykdom</span>
-
-<span class="news-basis">Sammenheng: “Obstruktiv lungesykdom” → predikert indikasjon «Obstruktiv lungesykdom (obstructive lung disease)» (L5)</span>
-
-Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxPbnhBU3NnUEJPX1pSRGprZDY2cDBfOE1YSXYxUm9zTm10dzJ1QkstNEVlNkJtMkxRLUNvbEZpWi01ZnY5dmtxU0ZrVXJuRGxhdTdCQXMzNzBRM29XYmFXLWR0NzI3SFpTWmlEWTg5LU4xcVFYd2xUYUgzeWw5YmVCa3JYUkpzMHBIdzJuZzctNDExUkI0UnM2Yg?oc=5)
 
 ---
 

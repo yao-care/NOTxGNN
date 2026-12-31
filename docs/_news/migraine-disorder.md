@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om migrene (migraine disorder)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om migrene (migraine disorder). 7 saker, 20 relaterte legemidler."
+description: "Helsenyheter om migrene (migraine disorder). 6 saker, 20 relaterte legemidler."
 permalink: /news/migraine-disorder/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Nyheter om migrene (migraine disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om migrene (migraine disorder)?">
-<strong>migrene (migraine disorder)</strong> har for tiden <strong>7 nyhetssaker</strong> og 20 relaterte legemidler.
+<strong>migrene (migraine disorder)</strong> har for tiden <strong>6 nyhetssaker</strong> og 20 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">
@@ -49,7 +49,7 @@ Denne siden samler de siste helsenyhetene om «migrene» og viser separat legemi
 </ul>
 </div>
 
-## Relaterte nyheter (7)
+## Relaterte nyheter (6)
 
 ### [Annonsørinnhold: Barndom med migrene ble starten på veksteventyr](https://news.google.com/rss/articles/CBMigwFBVV95cUxOWVFWTUpEMEcycjB1NlM5SmJNSm9CRUFZMWNNM2UzNndXYlh1U0N2eDRueXVWMzdaTU9yV3ZwaXRfMEJYQlB2OHFDclo2Q2lNbmhaR2JpMVk4UkVYZ2tOVmtncE1iQm43VG1MZDNIdTBGX1FfOUI0XzBzRmxXNXpTeXhjNA?oc=5)
 
@@ -96,14 +96,6 @@ Kilde: [HealthTalk](https://news.google.com/rss/articles/CBMixAFBVV95cUxQV2VtV3I
 2026-12-03
 
 Kilde: [Gemini.no](https://news.google.com/rss/articles/CBMijgFBVV95cUxNUkVEakNkbVhkZFpYMF9FTHpHemJlNFBYTFlCMWoxeDVvOE1sSXVZU2RjZGFFV0RMdlc0S1hmRktmQ0dCOFJISExkWk9oajJmLTktZGxnUWxrbUFCeV9qM3pFNXFvVlp2b0Mxdlp2aDQ4ZUR5SG9ZOHNPOHUzcTYwTElpaEdhYkhVdzZUc01n?oc=5)
-
----
-
-### [Har du spørsmål om migrene? Hodepineforsker og lege Martin Syvertsen Mykland svarer.](https://news.google.com/rss/articles/CBMizgFBVV95cUxOdHZsTG9BTDkyNk9WYVdINkJvLTl2Tm5hZVJKSDdDOHhhY3dVbm43MDZxaGtzeHFSQmFLRmhLakdxTWRUcUtvLWs4Ty1rQW9henc5WnNFQWxCUERMSVpEVUJuZmFJdmpOUzZNa2tJSmVBZ0QyZ1BneWdRQWNOZlFMRG9kdVdkLV80czZwYk1xQk9DOHB5X3ZMdFhjY3liRDVoZ3JtLV96eFFBN2MzT2tIX0NJVVlYYlJSSmlNSFUtZG9ZTlctVnF0bEFEZHZSdw?oc=5)
-
-2026-12-01
-
-Kilde: [NHI.no](https://news.google.com/rss/articles/CBMizgFBVV95cUxOdHZsTG9BTDkyNk9WYVdINkJvLTl2Tm5hZVJKSDdDOHhhY3dVbm43MDZxaGtzeHFSQmFLRmhLakdxTWRUcUtvLWs4Ty1rQW9henc5WnNFQWxCUERMSVpEVUJuZmFJdmpOUzZNa2tJSmVBZ0QyZ1BneWdRQWNOZlFMRG9kdVdkLV80czZwYk1xQk9DOHB5X3ZMdFhjY3liRDVoZ3JtLV96eFFBN2MzT2tIX0NJVVlYYlJSSmlNSFUtZG9ZTlctVnF0bEFEZHZSdw?oc=5)
 
 ---
 

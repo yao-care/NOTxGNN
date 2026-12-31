@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nyheter om hjertesvikt (heart disease)"
+title: "Nyheter om hjertesykdom (heart disease)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om hjertesvikt (heart disease). 7 saker, 1 relaterte legemidler."
+description: "Helsenyheter om hjertesykdom (heart disease). 9 saker, 1 relaterte legemidler."
 permalink: /news/heart-disease/
 last_modified_at: 2026-12-31
 ---
 
-# Nyheter om hjertesvikt (heart disease)
+# Nyheter om hjertesykdom (heart disease)
 
 [← Tilbake til nyhetsoversikten]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Hvilke nyheter finnes om hjertesvikt (heart disease)?">
-<strong>hjertesvikt (heart disease)</strong> har for tiden <strong>7 nyhetssaker</strong> og 1 relaterte legemidler.
+<p class="key-answer" data-question="Hvilke nyheter finnes om hjertesykdom (heart disease)?">
+<strong>hjertesykdom (heart disease)</strong> har for tiden <strong>9 nyhetssaker</strong> og 1 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">
-Denne siden samler de siste helsenyhetene om «hjertesvikt» og viser separat legemidlene i NOTxGNN-databasen der de predikerte indikasjonene omfatter denne sykdommen, og dem der den opprinnelige indikasjonen nevner den.
+Denne siden samler de siste helsenyhetene om «hjertesykdom» og viser separat legemidlene i NOTxGNN-databasen der de predikerte indikasjonene omfatter denne sykdommen, og dem der den opprinnelige indikasjonen nevner den.
 </div>
 
 <div class="related-drugs-card">
@@ -30,7 +30,23 @@ Denne siden samler de siste helsenyhetene om «hjertesvikt» og viser separat le
 </ul>
 </div>
 
-## Relaterte nyheter (7)
+## Relaterte nyheter (9)
+
+### [Mange med schizofreni dør av hjertesykdom ingen vet de har](https://news.google.com/rss/articles/CBMisgFBVV95cUxNWEtqQnRycnZ6NmxxUlN6MXpQQkRabXlKTVFoWmFqMk1LWGxfZnJiZUJ3eEFBcERCeFRJNUJOVks2bHAtQkJjc1owbHdqZlh0YkRTQzZFa1ZwZmI3R0xCUEo3U3l3S1p3NW9qQmU1cjNMQnR3TVJ4bmx5RG5wVmdtYXFnaG54U2M1THpkTG1mWGdYbEpEblZGcThad1R3VU5Td29oSkMwNGNZUGxTYndiMTln?oc=5)
+
+2026-12-29
+
+Kilde: [Forskning.no](https://news.google.com/rss/articles/CBMisgFBVV95cUxNWEtqQnRycnZ6NmxxUlN6MXpQQkRabXlKTVFoWmFqMk1LWGxfZnJiZUJ3eEFBcERCeFRJNUJOVks2bHAtQkJjc1owbHdqZlh0YkRTQzZFa1ZwZmI3R0xCUEo3U3l3S1p3NW9qQmU1cjNMQnR3TVJ4bmx5RG5wVmdtYXFnaG54U2M1THpkTG1mWGdYbEpEblZGcThad1R3VU5Td29oSkMwNGNZUGxTYndiMTln?oc=5)
+
+---
+
+### [Forskning: Kostholdet som reduserer risikoen for hjertesykdom](https://news.google.com/rss/articles/CBMiekFVX3lxTFBqS256NEVURE9GLWwxNi1SOFYtU2RQVlFKQVhsajRwRlM5UjdTTk4yeUJGYk1pWTdNbEdKWHd2TVJiUl92OWxscWNHMzRrWTFvTVlMbmlmSlB0QUhCc1VaZkNFZlM5ZmN6TnBoWGVER0FiQjBqa1RHVnpB?oc=5)
+
+2026-12-29
+
+Kilde: [VG](https://news.google.com/rss/articles/CBMiekFVX3lxTFBqS256NEVURE9GLWwxNi1SOFYtU2RQVlFKQVhsajRwRlM5UjdTTk4yeUJGYk1pWTdNbEdKWHd2TVJiUl92OWxscWNHMzRrWTFvTVlMbmlmSlB0QUhCc1VaZkNFZlM5ZmN6TnBoWGVER0FiQjBqa1RHVnpB?oc=5)
+
+---
 
 ### [Ultrabearbeidet mat dobler risikoen for uhelbredelig hjertesvikt.](https://news.google.com/rss/articles/CBMikAFBVV95cUxOSjNOSXRqRnlKLXpVNUtaazIxQ0hyYWNRYUtDZkF4VDZjVk5jVnNEaTBaME9XYnRRYUJvdkMwTzRnZFFkQXBtb0w2RG9UMmNvaTR6Y0M3MEFtRGM5MEdGalVFWjVTeEd0N2dva1c0eFBXWVF1N0I0SmVxbmp6bU5hQk82azIwRVM5bmtRQjRURzk?oc=5)
 

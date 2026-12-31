@@ -75,12 +75,12 @@
     {
       "url": "/news/apixaban/",
       "title": "Nyheter om Apixaban",
-      "count": 7
+      "count": 6
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Nyheter om migrene (migraine disorder)",
-      "count": 7
+      "count": 6
     }
   ],
   "/drugs/aprepitant/": [
@@ -99,12 +99,12 @@
     {
       "url": "/news/aripiprazole/",
       "title": "Nyheter om Aripiprazole",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Nyheter om schizofreni (schizophrenia)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/atosiban/": [
@@ -314,7 +314,7 @@
     {
       "url": "/news/clopidogrel/",
       "title": "Nyheter om Clopidogrel",
-      "count": 16
+      "count": 15
     },
     {
       "url": "/news/vascular-disease/",
@@ -324,7 +324,7 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "Nyheter om migrene (migraine disorder)",
-      "count": 7
+      "count": 6
     }
   ],
   "/drugs/cobimetinib/": [
@@ -533,7 +533,7 @@
     {
       "url": "/news/epinephrine/",
       "title": "Nyheter om Epinephrine",
-      "count": 7
+      "count": 6
     },
     {
       "url": "/news/anaphylaxis/",
@@ -543,7 +543,7 @@
     {
       "url": "/news/obstructive-lung-disease/",
       "title": "Nyheter om Obstruktiv lungesykdom (obstructive lung disease)",
-      "count": 3
+      "count": 2
     }
   ],
   "/drugs/esketamine/": [
@@ -610,12 +610,12 @@
     {
       "url": "/news/galcanezumab/",
       "title": "Nyheter om Galcanezumab",
-      "count": 7
+      "count": 6
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Nyheter om migrene (migraine disorder)",
-      "count": 7
+      "count": 6
     }
   ],
   "/drugs/gefitinib/": [
@@ -783,19 +783,19 @@
     {
       "url": "/news/inclisiran/",
       "title": "Nyheter om Inclisiran",
-      "count": 7
+      "count": 6
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Nyheter om migrene (migraine disorder)",
-      "count": 7
+      "count": 6
     }
   ],
   "/drugs/indacaterol/": [
     {
       "url": "/news/indacaterol/",
       "title": "Nyheter om Indacaterol",
-      "count": 7
+      "count": 6
     },
     {
       "url": "/news/anaphylaxis/",
@@ -805,7 +805,7 @@
     {
       "url": "/news/obstructive-lung-disease/",
       "title": "Nyheter om Obstruktiv lungesykdom (obstructive lung disease)",
-      "count": 3
+      "count": 2
     }
   ],
   "/drugs/ipilimumab/": [
@@ -848,12 +848,12 @@
     {
       "url": "/news/lacosamide/",
       "title": "Nyheter om Lacosamide",
-      "count": 8
+      "count": 7
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Nyheter om migrene (migraine disorder)",
-      "count": 7
+      "count": 6
     },
     {
       "url": "/news/manic-bipolar-affective-disorder/",
@@ -954,12 +954,12 @@
     {
       "url": "/news/loxapine/",
       "title": "Nyheter om Loxapine",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Nyheter om schizofreni (schizophrenia)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/lumacaftor/": [
@@ -978,12 +978,12 @@
     {
       "url": "/news/lurasidone/",
       "title": "Nyheter om Lurasidone",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Nyheter om schizofreni (schizophrenia)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/maraviroc/": [
@@ -1002,12 +1002,12 @@
     {
       "url": "/news/memantine/",
       "title": "Nyheter om Memantine",
-      "count": 7
+      "count": 6
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Nyheter om migrene (migraine disorder)",
-      "count": 7
+      "count": 6
     }
   ],
   "/drugs/mepolizumab/": [
@@ -1149,7 +1149,7 @@
     {
       "url": "/news/metastatic-neoplasm/",
       "title": "Nyheter om spredning (metastatic neoplasm)",
-      "count": 19
+      "count": 18
     },
     {
       "url": "/news/multiple-sclerosis/",
@@ -1161,12 +1161,12 @@
     {
       "url": "/news/olanzapine/",
       "title": "Nyheter om Olanzapine",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Nyheter om schizofreni (schizophrenia)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/omalizumab/": [
@@ -1219,24 +1219,24 @@
     {
       "url": "/news/paliperidone/",
       "title": "Nyheter om Paliperidone",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Nyheter om schizofreni (schizophrenia)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/palonosetron/": [
     {
       "url": "/news/palonosetron/",
       "title": "Nyheter om Palonosetron",
-      "count": 7
+      "count": 6
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Nyheter om migrene (migraine disorder)",
-      "count": 7
+      "count": 6
     }
   ],
   "/drugs/panobinostat/": [
@@ -1351,12 +1351,12 @@
     {
       "url": "/news/prasugrel/",
       "title": "Nyheter om Prasugrel",
-      "count": 8
+      "count": 7
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Nyheter om migrene (migraine disorder)",
-      "count": 7
+      "count": 6
     },
     {
       "url": "/news/leprosy/",
@@ -1368,12 +1368,12 @@
     {
       "url": "/news/pregabalin/",
       "title": "Nyheter om Pregabalin",
-      "count": 7
+      "count": 6
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Nyheter om migrene (migraine disorder)",
-      "count": 7
+      "count": 6
     }
   ],
   "/drugs/pretomanid/": [
@@ -1397,12 +1397,12 @@
     {
       "url": "/news/prilocaine/",
       "title": "Nyheter om Prilocaine",
-      "count": 10
+      "count": 9
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Nyheter om migrene (migraine disorder)",
-      "count": 7
+      "count": 6
     },
     {
       "url": "/news/rhinitis/",
@@ -1503,19 +1503,19 @@
     {
       "url": "/news/risperidone/",
       "title": "Nyheter om Risperidone",
-      "count": 2
+      "count": 3
     },
     {
       "url": "/news/schizophrenia/",
       "title": "Nyheter om schizofreni (schizophrenia)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/rotigotine/": [
     {
       "url": "/news/rotigotine/",
       "title": "Nyheter om Rotigotine",
-      "count": 29
+      "count": 30
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
@@ -1525,7 +1525,7 @@
     {
       "url": "/news/schizophrenia/",
       "title": "Nyheter om schizofreni (schizophrenia)",
-      "count": 2
+      "count": 3
     }
   ],
   "/drugs/safinamide/": [
@@ -1544,12 +1544,12 @@
     {
       "url": "/news/selpercatinib/",
       "title": "Nyheter om Selpercatinib",
-      "count": 8
+      "count": 7
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Nyheter om migrene (migraine disorder)",
-      "count": 7
+      "count": 6
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
@@ -1804,12 +1804,12 @@
     {
       "url": "/news/valsartan/",
       "title": "Nyheter om Valsartan",
-      "count": 9
+      "count": 11
     },
     {
       "url": "/news/heart-disease/",
-      "title": "Nyheter om hjertesvikt (heart disease)",
-      "count": 7
+      "title": "Nyheter om hjertesykdom (heart disease)",
+      "count": 9
     },
     {
       "url": "/news/hypertension/",
@@ -1838,17 +1838,17 @@
     {
       "url": "/news/varenicline/",
       "title": "Nyheter om Varenicline",
-      "count": 14
-    },
-    {
-      "url": "/news/migraine-disorder/",
-      "title": "Nyheter om migrene (migraine disorder)",
-      "count": 7
+      "count": 13
     },
     {
       "url": "/news/alopecia/",
       "title": "Nyheter om hårtap (alopecia)",
       "count": 7
+    },
+    {
+      "url": "/news/migraine-disorder/",
+      "title": "Nyheter om migrene (migraine disorder)",
+      "count": 6
     }
   ],
   "/drugs/velpatasvir/": [
@@ -1867,12 +1867,12 @@
     {
       "url": "/news/venetoclax/",
       "title": "Nyheter om Venetoclax",
-      "count": 19
+      "count": 18
     },
     {
       "url": "/news/metastatic-neoplasm/",
       "title": "Nyheter om spredning (metastatic neoplasm)",
-      "count": 19
+      "count": 18
     }
   ],
   "/drugs/vildagliptin/": [
@@ -1920,12 +1920,12 @@
     {
       "url": "/news/ziconotide/",
       "title": "Nyheter om Ziconotide",
-      "count": 8
+      "count": 7
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Nyheter om migrene (migraine disorder)",
-      "count": 7
+      "count": 6
     },
     {
       "url": "/news/preeclampsia/",
