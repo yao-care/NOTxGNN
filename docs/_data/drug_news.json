@@ -466,12 +466,12 @@
     {
       "url": "/news/dronedarone/",
       "title": "Nyheter om Dronedarone",
-      "count": 48
+      "count": 49
     },
     {
       "url": "/news/stroke/",
       "title": "Nyheter om hjerneslag (stroke)",
-      "count": 48
+      "count": 49
     }
   ],
   "/drugs/dupilumab/": [
@@ -1809,12 +1809,12 @@
     {
       "url": "/news/valsartan/",
       "title": "Nyheter om Valsartan",
-      "count": 10
+      "count": 9
     },
     {
       "url": "/news/heart-disease/",
       "title": "Nyheter om hjertesvikt (heart disease)",
-      "count": 8
+      "count": 7
     },
     {
       "url": "/news/hypertension/",
@@ -1947,16 +1947,16 @@
     {
       "url": "/news/zonisamide/",
       "title": "Nyheter om Zonisamide",
-      "count": 3
-    },
-    {
-      "url": "/news/fibromyalgia/",
-      "title": "Nyheter om fibromyalgi (fibromyalgia)",
       "count": 2
     },
     {
       "url": "/news/manic-bipolar-affective-disorder/",
       "title": "Nyheter om manisk episode (manic bipolar affective disorder)",
+      "count": 1
+    },
+    {
+      "url": "/news/fibromyalgia/",
+      "title": "Nyheter om fibromyalgi (fibromyalgia)",
       "count": 1
     }
   ]

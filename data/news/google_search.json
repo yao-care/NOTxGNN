@@ -1,304 +1,226 @@
 {
   "source": "google_search",
-  "fetched_at": "2026-12-30T19:25:38.470376+00:00",
-  "count": 18,
+  "fetched_at": "2026-12-31T00:59:21.988729+00:00",
+  "count": 12,
   "queries": [
-    "16p11.2-mikrodelesjonssyndrom",
-    "22q13-deletjonssyndrom",
-    "ADA-mangel",
-    "ADHD",
-    "AL-amyloidose",
-    "ALCAPA",
-    "Aarskog-Scott-syndrom",
-    "Aarskog-syndrom",
-    "Aarskogs syndrom",
-    "Abnormal gastrinsekresjon",
-    "Adenomatoid tumor i pleura",
-    "Agorafobi",
-    "Akne",
-    "Akrodermatitis chronica atrophicans",
-    "Akutt intermittent porfyri",
-    "Akutt intermitterende porfyri",
-    "Alvorlig ikke-proliferativ diabetisk retinopati",
-    "Amenoré",
-    "Amyotrofisk lateral sklerose",
-    "Anafylaksi",
-    "Ankyloserende spondylitt",
-    "Atrofoderma vermiculata",
-    "Autoimmun oofoitt",
-    "Autosomal trombocytopeni med normale blodplater",
-    "Bacteroidaceae-infeksjon",
-    "Bakteriell artritt",
-    "Bekhterev",
-    "Bekhterevs sykdom",
-    "Benign paroksysmal torticollis hos spedbarn",
-    "Bilateral parasagittal parieto-occipital polymikrogyri",
-    "Blau syndrom",
-    "Blaus syndrom",
-    "Brakydaktyli-syndaktyli-syndrom",
-    "Brenner-tumor",
-    "Bronkitt",
-    "Brystkreft hos kvinner",
-    "Bulbær polio",
-    "Bulbær poliomyelitt",
-    "C1-hemmermangel",
-    "CETP-mangel",
-    "CMV-infeksjon",
-    "CSWS",
-    "Cauda equina-syndrom",
-    "Cecum villøst adenom",
-    "Chagas kardiomyopati",
-    "Choroideremi",
-    "D-vitaminmangel",
-    "Dermatitt",
-    "Diabetisk katarakt",
-    "Diabetisk nefropati",
-    "Diabetisk retinopati",
-    "Diffus kutan leishmaniasis",
-    "Diffus sklerodermi",
-    "Duodenalt sår",
-    "E coli-infeksjon",
-    "E coli-smitte",
-    "ESES",
-    "Eksposjonskeratitt",
-    "Ekstrakutant mastocytom",
-    "Endocervikalt karsinom"
+    "bukhinnekreft",
+    "bukhulesvangerskap",
+    "bukspyttkjertelbetennelse",
+    "bukspyttkjertelsvikt",
+    "bulløs impetigo",
+    "candidainfeksjon",
+    "central core-myopati",
+    "cerebrovaskulær sykdom",
+    "cor pulmonale",
+    "cystinose",
+    "cystitt",
+    "cytomegalovirus",
+    "cøkal villøst adenom",
+    "delirium tremens",
+    "demens med lewylegemer",
+    "dermatofibrosarkom",
+    "diabetesretinopati",
+    "diabetisk nyresykdom",
+    "diffus systemisk sklerose",
+    "duodenalobstruksjon",
+    "duodenalsår",
+    "dystymi",
+    "eggledersvangerskap",
+    "ekinokokkose",
+    "eksem",
+    "eksokrin pankreasinsuffisiens",
+    "eksposisjonskeratitt",
+    "ekstrauterin graviditet",
+    "endogen depresjon",
+    "endometriepolypp",
+    "eosinofili-myalgi-syndrom",
+    "epidemisk keratokonjunktivitt",
+    "epiglottitt",
+    "erythroblastosis fetalis",
+    "faktor V-mangel",
+    "faktor XI-mangel",
+    "faktor XIII-mangel",
+    "falciparummalaria",
+    "falsk krupp",
+    "familiær horisontal blikkparese med progressiv skoliose",
+    "familiær middelhavsfeber",
+    "felint ervervet immunsviktsyndrom",
+    "fibroepitelial polypp",
+    "fibromyalgi",
+    "flassende hodebunn",
+    "flekkskallethet",
+    "flekkvis hårtap",
+    "flåttbåren borreliose",
+    "fokal stiv-lem-syndrom",
+    "forhøyet sinkkonsentrasjon i plasma",
+    "forsnevring i kransårene",
+    "forstadier til kreft",
+    "fototoksisk dermatitt",
+    "fototoksisk reaksjon",
+    "føflekkreft",
+    "galaktosemi",
+    "galleblæreadenoskvamøst karsinom",
+    "gallerefluks",
+    "glasslegemeavløsning",
+    "glasslegemeløsning"
   ],
   "failed": 0,
   "news": [
     {
-      "id": "546302cdc347",
-      "title": "Investerer 7,5 millioner i nytt produkt: – Mine egne diagnoser startet det hele - adressa.no",
-      "published": "2026-12-30T15:41:12+00:00",
-      "summary": "Investerer 7,5 millioner i nytt produkt: – Mine egne diagnoser startet det hele&nbsp;&nbsp;adressa.no",
-      "sources": [
-        {
-          "name": "adressa.no",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQeVJiWG83Q0pEeEI4MGpNcE80dDF0ck5qcTNTbFBwNnE3cXZVekFld2xNX0s0SS1DcWRKMGtsOEpTdFRiMk1MREVnVmYxX01CWlBzQVBlRmZIVm5BRkNDZFhVN2V3RW9YZFZHaUdwaE5zT1AtaUNpcmNwcVppaGFTZ1Bkdw?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "3f88c4660b0e",
-      "title": "Dette er de mest leste artiklene om ledelse og arbeidsliv i 2026 - Dagens Perspektiv",
-      "published": "2026-12-30T11:51:28+00:00",
-      "summary": "Dette er de mest leste artiklene om ledelse og arbeidsliv i 2026&nbsp;&nbsp;Dagens Perspektiv",
-      "sources": [
-        {
-          "name": "Dagens Perspektiv",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdy1DQXNMbVlKeFd5dVBlWURTaElnUnZrd3VjOVp1ZWVLUUpzMGFNd1ZpQVZCbkp3VWNUdVRLTWFyeDVoaWpYa0RldnYzd3l4TDYzUW5HaHVjMmJhUGZFSmdEcUx6dlMzQXFRMWdIaU9DY3hZWFVxb1YyaGF6WmZsbDZnWGR2TXoxcFlSVEVGRFluRGlWZzI3RWxWTXdRYURZdk45RDZ1V1FkcEVldWhXNlBB?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "e79ff7b8c15f",
-      "title": "ADHD er ikke lenger en barnetilstand - Dagens Medisin",
-      "published": "2026-12-30T05:04:00+00:00",
-      "summary": "ADHD er ikke lenger en barnetilstand&nbsp;&nbsp;Dagens Medisin",
-      "sources": [
-        {
-          "name": "Dagens Medisin",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZnBzaWpkMTZRZlFoVzBSSmJmMHBNYjYtZ29HTmNlZ3RGR0MwOHdoVFA0Rmc1cy1GYjZOZ3IwTjd3eDNxd1NsOGNVZlRoUmNrbzRrdjgxMFM1T1B3NVZpeGJXcVFfbzRYUTlLZWkwNEtvb2Q5TVZPSl94TlBzZnc1eUhNVTJ0TGNFcEZIdWZaaERpQ0FjS0E?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "2a773d62a8ee",
-      "title": "Presset om å være perfekt tynger unge koreanere tungt. - Vietnam.vn",
-      "published": "2026-12-29T00:38:07+00:00",
-      "summary": "Presset om å være perfekt tynger unge koreanere tungt.&nbsp;&nbsp;Vietnam.vn",
+      "id": "dee2f2d2ea12",
+      "title": "Stress hos unge mennesker: Farene ved tidsfristpress. - Vietnam.vn",
+      "published": "2026-12-29T07:39:52+00:00",
+      "summary": "Stress hos unge mennesker: Farene ved tidsfristpress.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTTB1bnpIbTBYZS1td3JWNzBnY2U0cVVDQzFjX0g2WEMwb1BfZnBERkZNS1dJWmdhajZzckVHV1czTWtSYThDMm11SUdNRm1iV2N3TGVORTFvWHY3RDhOcnVDSlloNkpWN1lSZmtmdmhkTG96NWNGWnZfRUVTSDROQ1RZcWpuUQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB1VTktaEY2VlpjR1ZmUlRfZ3lzYTU1M3pYTGpmNFVHSFh4MUpKSnBmdXVzTjZpZzMwTlhfTktERVFmSTJSVVlGVC00MW9EX0J2OElDWkpSZmU1N2NkdmFRdE5tbW9FWThqTWlCRkkxUmV0QmZYYklWWkxwNnU?oc=5"
         }
       ],
-      "query": "ADHD"
+      "query": "cerebrovaskulær sykdom"
     },
     {
-      "id": "3106a4cb77e2",
-      "title": "Smia ved Rødbrygga, Dugnad | Ungdom med ADHD går i smedlære - Bodø Nu",
-      "published": "2026-12-28T19:00:00+00:00",
-      "summary": "Smia ved Rødbrygga, Dugnad | Ungdom med ADHD går i smedlære&nbsp;&nbsp;Bodø Nu",
+      "id": "b4f6083a0e28",
+      "title": "Ikke gå glipp av det gylne vinduet for nevrologiske nødsituasjoner og hjerneslag-nødsituasjoner når været blir kaldt. - Vietnam.vn",
+      "published": "2026-12-29T06:14:58+00:00",
+      "summary": "Ikke gå glipp av det gylne vinduet for nevrologiske nødsituasjoner og hjerneslag-nødsituasjoner når været blir kaldt.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Bodø Nu",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xR0xGbE5IcmFidHlaLVk3VkhLYzlBZ0g2VmI2SWd0cFRlT3ZBeGs2amtOZ3lqdWtTQmZnWFcxLXZSWU9zSmhmUVZPdGNIZXFUb1dhOGJ1eWFKUWFoTW1BZE1UM1RLWml4SEVMZ0NEQm1yMFNfQ3c?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaGFRNjZnT0tVRkpNa1JPSmpPcmp3dWtSOEJkSUc4eXF5TVNXcFRCbjJCUmhvaEZ4ejIwa1lJRjRVWmhyeHR4YTdMTlBGbEFSWC1tS25NQkVkcHBEaHgxSmI3QnI4SVFMVGROWEY4ZE41WVpUZjlaWHRodmlWTDlSMDJGYTFQcDN6UjZVczA2Nm5obFNtLXR4M1RhNnFvUnpRQkhaZE1QVTNBN0JpdC13YUlIc3A?oc=5"
         }
       ],
-      "query": "ADHD"
+      "query": "cerebrovaskulær sykdom"
     },
     {
-      "id": "61dc4f4dd381",
-      "title": "ADHD-bølge forklares med for få diagnoser tidligere - VG",
-      "published": "2026-12-27T15:10:11+00:00",
-      "summary": "ADHD-bølge forklares med for få diagnoser tidligere&nbsp;&nbsp;VG",
+      "id": "8bc79571c7f8",
+      "title": "Nord-Vietnam opplever kraftig kulde: Leger ved Bach Mai-sykehuset advarer om at hjerneslag lett kan forveksles med forkjølelse. - Vietnam.vn",
+      "published": "2026-12-25T04:30:11+00:00",
+      "summary": "Nord-Vietnam opplever kraftig kulde: Leger ved Bach Mai-sykehuset advarer om at hjerneslag lett kan forveksles med forkjølelse.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNUZ0alFyeTFGNjJYVS1raXhzUzNKRHRxaUkwelNRemIxRDFLaVpXSjljMVNqazVzTUdTaUlRdV9Id2lYTFRTdlBNRGJnWm10S2tTV20wX0c1a3BISkhzRXVHODlIWklCWE1jcDBMcUNQTXZlMC1yV3hfM2ZBTmZRTkRaOWl1bnoyOG9PQXFsQVI2cEtGcDZsMTladTFDQQ?oc=5"
+        }
+      ],
+      "query": "cerebrovaskulær sykdom"
+    },
+    {
+      "id": "5cef1f3ed00f",
+      "title": "Førsteamanuensis ved Bach Mai sykehus advarer mot 5 farlige sykdommer i den kalde årstiden. - Vietnam.vn",
+      "published": "2026-12-24T23:24:16+00:00",
+      "summary": "Førsteamanuensis ved Bach Mai sykehus advarer mot 5 farlige sykdommer i den kalde årstiden.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcHpuWDA4bzdJMmprQnYyWGJrLTY4dlVlc2xFLUpTWkpBNWFvVmprRDJjLXZOQl9EWmZmS21mTVI0ZTlGZ21MTkxqOVlNWkRDVG5Ga3A3Rmlhb3g1X0JmeWI3Mk9sN2UxNEpoeV9XV1VMQW1oUThEV0p3LWg2ZXhiUVBXcjNNMTM1MVlUYnk5ckI1ZDVvb1VqSkliX1k?oc=5"
+        }
+      ],
+      "query": "cerebrovaskulær sykdom"
+    },
+    {
+      "id": "ee240a9de70e",
+      "title": "Vær oppmerksom på nevrologiske hendelser i kaldt vær. - Vietnam.vn",
+      "published": "2026-12-24T11:16:28+00:00",
+      "summary": "Vær oppmerksom på nevrologiske hendelser i kaldt vær.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNV2I1WDBaUGR0bVlJQUxHR2ZvajR1SGwzdFdEbnhHREZoV0FoTWRlSnRLUXhCbW5WM1N4NWlBdW9JRHVDQ1F1Y25XaFVITndOamc4T29HMXd3YXlXVUFiVkFHY0R0c0xvOUszRWxuWW9TZTEtSG9GMjFzbHlLLUJDY05WcHF5Wk9JMVE?oc=5"
+        }
+      ],
+      "query": "cerebrovaskulær sykdom"
+    },
+    {
+      "id": "6e0482d98c74",
+      "title": "Indre Østfold, Knapstad | – Noen tenker det ikke er så farlig, men sønnen min kan faktisk dø - Smaalenenes Avis",
+      "published": "2026-12-29T20:47:32+00:00",
+      "summary": "Indre Østfold, Knapstad | – Noen tenker det ikke er så farlig, men sønnen min kan faktisk dø&nbsp;&nbsp;Smaalenenes Avis",
+      "sources": [
+        {
+          "name": "Smaalenenes Avis",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWVF2MnZVRVJYR1FRa1VWTnZ0OUdSVXJvdUtQanQ0OTNPN01ZOFhJUUtNVXpGUFdac2ZPRVVuWmdLVmFTbTcybHlqVnlzRzliMGd2SjNUbFo2cl9udUlwMHdyMzZNbFNGYUJhOFdtVW9NbkxyVFk5QkRuaEtqZ2xnOUZBSEx6Qk1VZUE1LTBqbkxWb1FHV0lOcWpISVVSV2szejRZbmp3?oc=5"
+        }
+      ],
+      "query": "eksem"
+    },
+    {
+      "id": "04ca12adc87e",
+      "title": "Tomorrowland Thailand er over, men en ny livsånd blir gitt videre av Generasjon Z. - Vietnam.vn",
+      "published": "2026-12-26T08:00:00+00:00",
+      "summary": "Tomorrowland Thailand er over, men en ny livsånd blir gitt videre av Generasjon Z.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSzUzdW5EVnBMcmt2bFhHNy1mTC15VGlHRkhVRnNxS2RXRVdIVzZxdGE3aXhqS0s5SHMwZElkaG5Eb2Rmd0MtX2xJTjVEbTZkWDdmM2tndEVTXzFiam5YZkdDOXhzdlJxWXdhbXl4aEF3a0ZCTVZDWTQzS056TnpVVFBiSHQwR3k1Vy11bTVtaDZnaXhnR0RzZ3R3Y1VCN251Yjc1d21sdkJDZw?oc=5"
+        }
+      ],
+      "query": "forstadier til kreft"
+    },
+    {
+      "id": "af1a47c582e7",
+      "title": "– Jeg går nesten alltid fire fjelltopper før jobb - bygdanytt.no",
+      "published": "2026-12-28T14:16:22+00:00",
+      "summary": "– Jeg går nesten alltid fire fjelltopper før jobb&nbsp;&nbsp;bygdanytt.no",
+      "sources": [
+        {
+          "name": "bygdanytt.no",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQb3hJcm5DQU8wTlpkcWs2V1dYRWFtbnZ5SktwNll5MEw3bzIyWXVlVGNZak9Kei1yTGJVRVdnMWlHMXFSd3RyNFppYk9acVlYMzFhWEJoU0prMjAxYkhkYi16S1VxSF9OSWVtelplNnZEYVlnTUhEaDBFeTB6OXJlb1pfSWVIbTljcUQ3cC1OS00wVnpPNkp5dkNuSEcyajd0Skdn?oc=5"
+        }
+      ],
+      "query": "føflekkreft"
+    },
+    {
+      "id": "3746be03251e",
+      "title": "Over 7000 døde som følge av ebolautbruddet i Kongo - Dagens Medisin",
+      "published": "2026-12-28T09:23:26+00:00",
+      "summary": "Over 7000 døde som følge av ebolautbruddet i Kongo&nbsp;&nbsp;Dagens Medisin",
+      "sources": [
+        {
+          "name": "Dagens Medisin",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTWZ0VlA4MU1KTEhQU05MZDdlMTFMQXVwR3dKYTN0TFZ4a1MwQnV5SUkyLVN4a2IxdTJQbU1IejJCNFVSOTh2QWhmcW9RNkFTdkUxc1RFYTBGTHdhbjd5b09GTy1zX0ZnN3Y5YXpCWi1maXBwc0x0am5ZMGt4S1NvUllwWDJvNEdVbzcwTTFucTlDT3g5TUxJ?oc=5"
+        }
+      ],
+      "query": "føflekkreft"
+    },
+    {
+      "id": "72efbb6677f6",
+      "title": "(+) Norsk studie med lovende behandlingsresultater for føflekkreft - Dagens Medisin",
+      "published": "2026-12-28T09:14:46+00:00",
+      "summary": "(+) Norsk studie med lovende behandlingsresultater for føflekkreft&nbsp;&nbsp;Dagens Medisin",
+      "sources": [
+        {
+          "name": "Dagens Medisin",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNN3cyUFMtNVZ5aXpaNEdFSVRoeWR3SGluYmg4dUhQekVYSmFiR3NIaDV3MFU2TXAzdFo2dUw2NGZWSjRVYzZlXzdKU3Z3ZmluRTBnTGRWSnlwa1owbGxsbkZNdmlCYVhRV3ZrcW1DX3c2a09GV3VVaG9fa0xXMV9qT3RaUG9xR3ZOQjNCeURGeVJHTURYSjY0RUYtMzZRc3VKbkFNTGRmUVhQZjFaMW9FT2d6UzRLUENnOGI1NnQ4X1EyUW9EaVZud1F5ci0?oc=5"
+        }
+      ],
+      "query": "føflekkreft"
+    },
+    {
+      "id": "4e41bea05b42",
+      "title": "Ny norsk behandling: –⁠ Jeg har blitt helt kreftfri - VG",
+      "published": "2026-12-28T04:41:22+00:00",
+      "summary": "Ny norsk behandling: –⁠ Jeg har blitt helt kreftfri&nbsp;&nbsp;VG",
       "sources": [
         {
           "name": "VG",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWFB2bG1ibDAzSjlnaDlxelhPcVNmc2RUXzF2RVZ3cWdDdFNGS3JQZmo0NmlyQzZ2V0dQTllsWDhVd0NtVWp4b3RnYmhWOE9TU29sQ1JmUFFXWkJ2Qm8tUjh5MDdCUDFYa0tFQmlmYnpGRHI2NmF0WF9jRHh2WUM4aENyZGJkVnNoS1ZZdGUtb1BlNmtybVM5TEpRRWE?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNTRwNXpEUXhBdVJBNkxYdXZaWWNxbDBVLTNtRFJEaWEyZ1JlamgxU1Q3S2ZTZmc3MDBTOUFwbUs0NG94OGNYV09nQWZZbWVwd3h4N0hxMnoyRUtoQjFGSnhoMm1XdmhOWU5lV1Y5Q1ZCUGZYQlpMSGtxbFBzb3owSXJSQzFJcEg2NVZBWWlrQTZVR1dSMWJyZmR3?oc=5"
         }
       ],
-      "query": "ADHD"
+      "query": "føflekkreft"
     },
     {
-      "id": "e9fab63602f7",
-      "title": "Dette var de 10 mest leste ytringene i 2026 - Psykologisk.no",
-      "published": "2026-12-27T10:32:00+00:00",
-      "summary": "Dette var de 10 mest leste ytringene i 2026&nbsp;&nbsp;Psykologisk.no",
+      "id": "4f9fc2b4de3e",
+      "title": "(+) Bjørnar (74) mistet kona til kreft – 15 år senere fikk han selv kreft - folkebladet.no",
+      "published": "2026-12-26T10:31:26+00:00",
+      "summary": "(+) Bjørnar (74) mistet kona til kreft – 15 år senere fikk han selv kreft&nbsp;&nbsp;folkebladet.no",
       "sources": [
         {
-          "name": "Psykologisk.no",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMlNCZ2o3ZEpTWXVQRlNGaVFUbkh1ajlIMHRJRWxVVzJleVBSbjFHRV8xVkxFTHdxMjZocGN4VE1LS05RSEF1WDZRUzN2dnVrOGF1WEotd2NudWR1SEtxbnpiTFdjN010alJ1bTZqTmlpTmVTS0FWbWs0Qll1TE9zT2VHZHlDX0w0MmhyR2RwU0FSc3hKdWpwSmlDRXdLeWc?oc=5"
+          "name": "folkebladet.no",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMlpHOTM4emRTelVDeHhKbXBlR19GRkRkZkpLeDhhSHVHVFVrdjJzQlg5Y1lNQ2JYVnRNUGVLUWZXdDAyNWN0dnF2dTA0R3NSUEh4U1RYZUFGTzdJaG1KQTRvLWVfYy1vb0lCYzYyVjYwMk9oNl9sd00yQlhzSFZCYWRFY2F0NXZSRlNYdVhYcWlBZkJNTGV5cTVkbnJmRjR3WkxDWUdDRlhNd0ZWRG1ZQg?oc=5"
         }
       ],
-      "query": "ADHD"
-    },
-    {
-      "id": "80c533f6c279",
-      "title": "Fortsatt uten mål og meningSkolens tilbud til unge med nevrodiagnoser og ufrivillig skolefravær - Utdanningsnytt",
-      "published": "2026-12-26T10:25:12+00:00",
-      "summary": "Fortsatt uten mål og meningSkolens tilbud til unge med nevrodiagnoser og ufrivillig skolefravær&nbsp;&nbsp;Utdanningsnytt",
-      "sources": [
-        {
-          "name": "Utdanningsnytt",
-          "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQUVN2RkoyTzAwaVRGMmM0V0VPdGlMRk9iRDl4Q0pMVTFadHdSUkhHdkpxZVkxa3o3cVpRSTJVb2Vfanh6UDNEWC1MMm9mMlgwNUNwUUpSSFZsZFREUTBIN3dBSzNlaktxcEplN0txMlI5RHBhYUNVQTV0YVFtQnEtU3c3RHRMMmFPOTZLN0V3TnhQbEFrZ3hIWUROWWVuTFhjMnJFZlBYblh6aXpIdmlLMjZUam56MW4zOXhuQ2dTUnFhNDFaVDFNUXFnejNMN2NRc21PSnlhX3dRZnhyTXBlTXU2ZTBGUVRKVFBxNnpaeDQ2NDQtSlhtem92TG1HTDBQNUU4?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "2a50807cee28",
-      "title": "– For meg har diagnosen alltid vært en styrke - vaganavisa.no",
-      "published": "2026-12-25T20:00:00+00:00",
-      "summary": "– For meg har diagnosen alltid vært en styrke&nbsp;&nbsp;vaganavisa.no",
-      "sources": [
-        {
-          "name": "vaganavisa.no",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaFU0cWVKdV8tc2tCWTc5eHctd0plc1hEbzcxVWp2UGc4d210WXlpY3kzSW5IeHVrSFhla2FpMHJyRzQtNEJfWDZmSjYyMVp4Z1VoYlM3Mld3S2FwZDhXZ042aTAzM3NILS15VVQ5MUU3WVFqOVRwZGtjZDdDSlRQQkFleVc0LXVzRVd2Zmo1TlRiQUJHNVVjUGtlZUE4RndIaTk3Zmx6ZHdTM2pEX1ZzNVZIaVVSOVVYNUNNZE9wWF9MUTZkdUZ3VkJSRUc?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "ebfa3a5d3a34",
-      "title": "Slik påvirket covid-perioden barn og unges mentale helse - Forskning.no",
-      "published": "2026-12-24T23:02:39+00:00",
-      "summary": "Slik påvirket covid-perioden barn og unges mentale helse&nbsp;&nbsp;Forskning.no",
-      "sources": [
-        {
-          "name": "Forskning.no",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcFhYNUlUT3dXeGpZM252S253LVVRUGJzRVR6Z2JvQU42V3ctMXhrMWIxQ1JtWmkyaUgyNkRVS1NKRURvUEhESVo3di1LTXRiOWRqYThob1JkbkJPSFlUbUNPdmlObnN1ck9sWjNiRkFKUE0xeFplamtGdHNaTTNROXBrUWh3bzVUSkpjOHQ2aHRNSkluT0M4cUstYmV5OEZ0S0RiQ3JSSkhOaXZRWk9jR3dGcVp1RnlF?oc=5"
-        }
-      ],
-      "query": "ADHD"
-    },
-    {
-      "id": "5abde5665f1a",
-      "title": "Fire sykehus vant førstepremien i konkurransen «Røykfritt helsesenter». - Vietnam.vn",
-      "published": "2026-12-28T05:30:26+00:00",
-      "summary": "Fire sykehus vant førstepremien i konkurransen «Røykfritt helsesenter».&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTl9Gbnd1cU1XeXBZZjhWREFKbmdPY1BvWVRXaDBieFF5Z0VCT1B0LUY0V0VaTklZR1ZXMHhHY0dERjM0WW9rdldrbFZuTzgydUJYQ21DT1RMTGU3SnU5T0ctT3Z0blFua0RFWFFYaUdTTWxwWDUyZXc3cjZoQUJ5WjVLUzZ4R1E4U2I3MVJ0N3ZKUjFkQXc?oc=5"
-        }
-      ],
-      "query": "Akne"
-    },
-    {
-      "id": "de189c6ca76f",
-      "title": "Bussen fraktet mannen som hadde fått hjerneslag til akuttmottaket. - Vietnam.vn",
-      "published": "2026-12-28T05:12:23+00:00",
-      "summary": "Bussen fraktet mannen som hadde fått hjerneslag til akuttmottaket.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZDQ1enE5N0dabEdsQThaTlNoRHRwS0R3aFFlTGF0RlhNSEMzM3FMVEs1d2ZWVjFFNGM1UHZXR01KZXd3M1N0enN4d2dKdC1JemtxS0oyck42S29UbE50ZjRBZ1lFZ3M5X21SYm9ZNjRzSDFoNy1Ga0JvVHdZMW04SHR4a2NYUnV4?oc=5"
-        }
-      ],
-      "query": "Akne"
-    },
-    {
-      "id": "867dabf5e52f",
-      "title": "Uvanlige symptomer vedvarte i tre måneder, noe som førte til at mannen oppdaget at han hadde kreft. - Vietnam.vn",
-      "published": "2026-12-28T01:31:03+00:00",
-      "summary": "Uvanlige symptomer vedvarte i tre måneder, noe som førte til at mannen oppdaget at han hadde kreft.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQX3NFREtHQWZxN0RMeXpkOVFwX2ZhV3hrNHppRWdIcFB2ZkVBVmRmaHRTWHdNVS1QTFgyR3BxSU50aTVfd19LTzJjUW1lWklVaFRCT2xCZmxfWEM5N0Fza2IyY2szbkJDZzlqd0N6MFZrUlM5M3dkQVFSRk9lRmJBQzFWV19ScFZwVldSYmp5TDFWaHd1VUlkSzRB?oc=5"
-        }
-      ],
-      "query": "Akne"
-    },
-    {
-      "id": "9ff0dcdc651c",
-      "title": "(+) – Jeg ble sett på som tjukk, lat og usunn - fvn.no",
-      "published": "2026-12-27T15:10:39+00:00",
-      "summary": "(+) – Jeg ble sett på som tjukk, lat og usunn&nbsp;&nbsp;fvn.no",
-      "sources": [
-        {
-          "name": "fvn.no",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRlVZVmpIQzI0Y1pyRGtDWVFVM1pHT3BzV2JJQTNKV0gwSEdadl9HTWwxZHRKLURSUzN0NW5pWmQ2bUZMN0RJVVRLdmpkRzlSWTdadS1OSlR0VXdrRFVQLVJQN29zSnJpN3Z1aVFEMklmS0RZcUZ6bUZUTDdGVExoQjYyNWRMeXRfSHJlR1NzcURlMEk?oc=5"
-        }
-      ],
-      "query": "Akne"
-    },
-    {
-      "id": "e264747d8e31",
-      "title": "Jenny Skavlan avslører sykdomsmareritt i julen - Nettavisen",
-      "published": "2026-12-30T08:53:06+00:00",
-      "summary": "Jenny Skavlan avslører sykdomsmareritt i julen&nbsp;&nbsp;Nettavisen",
-      "sources": [
-        {
-          "name": "Nettavisen",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNVc4aFVOWW12TDZpR3NPdVo3dXhJdW5WN19uVVg4eHhHYXpxQmpoS0tDMmhpMkl0Zld5OGtVVzdvMFVEdVN5YW05Z1VjVVNGUFpod1JtUFpaM1UyaHJfdUs0RDVfbUptOUxiblI3U0hWbzRxM1loelJqempjUFhjT0V4cFcwUXdIZ19udVdLc1dtTVNmSklxWXNMYw?oc=5"
-        }
-      ],
-      "query": "Bronkitt"
-    },
-    {
-      "id": "2fd81943580d",
-      "title": "Ting å huske på når du drikker alkohol i løpet av årsskiftet og Tet-høytiden for å unngå å skade helsen din. - Vietnam.vn",
-      "published": "2026-12-29T16:56:03+00:00",
-      "summary": "Ting å huske på når du drikker alkohol i løpet av årsskiftet og Tet-høytiden for å unngå å skade helsen din.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSWRPb3RPU1hHYkpkWFpEWjZtcEl3YVpUVkxweS1mdmRsdFU4RHN6WkpYaVpkZG1GTDFMNk80SXRCcDF1WEU2WnBianlSVDl0YnVFWGd3N3lrb1FaLTVNZ0hLZDZFLV9RRWFOTHpPTEJPYVVFejN2YTg2bHhkVGRoQmQ0dkNoSlhGUWdmclBhLVdoZDRHNXc?oc=5"
-        }
-      ],
-      "query": "Brystkreft hos kvinner"
-    },
-    {
-      "id": "2ed53afc527d",
-      "title": "Medisinsk nyhetsoppdatering, 30. desember: Forlengelse av reisen for å gjenopprette synet til barn med funksjonsnedsettelser. - Vietnam.vn",
-      "published": "2026-12-30T04:46:00+00:00",
-      "summary": "Medisinsk nyhetsoppdatering, 30. desember: Forlengelse av reisen for å gjenopprette synet til barn med funksjonsnedsettelser.&nbsp;&nbsp;Vietnam.vn",
-      "sources": [
-        {
-          "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNV3ZwSGoxSFh1NWpkNVRZWkpvbG1nUXFsaFZGMDFudnFxYmljQVBTcXJiS1R6cWFkaWRUWnRiNGtWVE9UOUI0SEtDcEZaVVpkbjV3TS1HbUpLdXJTczkxOXB2TlZnVlludkhYMm41ekNzMXFpb3pXRU1uenctZEtkZmQ0RGFhUW1uemJMVFY3TjQ5NTVRQmxtRXRaM2lKYUlVWnNOblppcw?oc=5"
-        }
-      ],
-      "query": "Cauda equina-syndrom"
-    },
-    {
-      "id": "7099c3f415c1",
-      "title": "Vi behandler urinveisinfeksjon hver dag. Vi kan ikke forebygge at den blir alvorlig - Dagens Medisin",
-      "published": "2026-12-28T05:32:00+00:00",
-      "summary": "Vi behandler urinveisinfeksjon hver dag. Vi kan ikke forebygge at den blir alvorlig&nbsp;&nbsp;Dagens Medisin",
-      "sources": [
-        {
-          "name": "Dagens Medisin",
-          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOQ1VtcklUanU3MHlNLXdYNWQ2N2RvTy12RVNJWHlDMm1oek5rZmYtOGZEUS1KbDFwSU9hQmw1eFhfRmVjZlVJZVg2VFROT0ZXcTVGN2xBazNfWDYtRE5YWkRyODZkUC03NEtwUGs3MnRsdV9FQzhIZkpQXzZWREItcUNaVjJ5cVhBalR2T1JaR080Ny1aNkRHc09ZRXl4QnFoRC1NOGozaTNLdFFvZHhZdkVweGlvQzI4bG1DbU9Ma25HZDFhUmhJRXhqY1Mxb254WFhJbHZJNjJsUVQ0WTRHR0o4NVdPNjlWeDE2bjBkcGoySXV3?oc=5"
-        }
-      ],
-      "query": "E coli-infeksjon"
+      "query": "føflekkreft"
     }
   ]
 }

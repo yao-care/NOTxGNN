@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om hjertesvikt (heart disease)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om hjertesvikt (heart disease). 8 saker, 1 relaterte legemidler."
+description: "Helsenyheter om hjertesvikt (heart disease). 7 saker, 1 relaterte legemidler."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-31
 ---
 
 # Nyheter om hjertesvikt (heart disease)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om hjertesvikt (heart disease)?">
-<strong>hjertesvikt (heart disease)</strong> har for tiden <strong>8 nyhetssaker</strong> og 1 relaterte legemidler.
+<strong>hjertesvikt (heart disease)</strong> har for tiden <strong>7 nyhetssaker</strong> og 1 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,7 @@ Denne siden samler de siste helsenyhetene om «hjertesvikt» og viser separat le
 </ul>
 </div>
 
-## Relaterte nyheter (8)
+## Relaterte nyheter (7)
 
 ### [Ultrabearbeidet mat dobler risikoen for uhelbredelig hjertesvikt.](https://news.google.com/rss/articles/CBMikAFBVV95cUxOSjNOSXRqRnlKLXpVNUtaazIxQ0hyYWNRYUtDZkF4VDZjVk5jVnNEaTBaME9XYnRRYUJvdkMwTzRnZFFkQXBtb0w2RG9UMmNvaTR6Y0M3MEFtRGM5MEdGalVFWjVTeEd0N2dva1c0eFBXWVF1N0I0SmVxbmp6bU5hQk82azIwRVM5bmtRQjRURzk?oc=5)
 
@@ -85,14 +85,6 @@ Kilde: [Illustrert Vitenskap](https://news.google.com/rss/articles/CBMirgFBVV95c
 2026-12-02
 
 Kilde: [Sykepleien](https://news.google.com/rss/articles/CBMifkFVX3lxTFBpanJFb0M3WFBMREdiZVlLWnk0VFZJOVlZRVhjM1Rpc19ZeXQ5Sm52REJqbUx2cFlLRmRGb05vamRCRXVBd2tFWkdqbEprdzVmOUdLd29EeW91NF9nQ1YzbVZMMDlOeTVPTjRPbVVIVDM3aWxfSmI1TFZxVlh4dw?oc=5)
-
----
-
-### [Ny studie: Ett tidlig faresignal kan varsle om alvorlig hjertesykdom opptil 30 år før du rammes - Illustrert Vitenskap](https://news.google.com/rss/articles/CBMiugFBVV95cUxPQ21GVzFaY2tVTHlKVUVGRWEtZDdFX3F5Z1prXy0xSzR6cVZVb2JkSkhoV3ZkUXYtR2lIRE5udDF3UXB0TndabTh3N1Y4cWEyMXNsNHBSUXg4RTViWkM1OG14a1FfaXdPRy00dVFZaGUteFVjTUdGYkdJTjdfSWc1ZzdyaTN6S3RCbl9kVjB6SnV0LXNRRkxKTG82NldtdXRuQW1rZ1dRYVRpNDZQR09mUmxKVXlrZVhQVVE?oc=5)
-
-2026-11-30
-
-Kilde: [Illustrert Vitenskap](https://news.google.com/rss/articles/CBMiugFBVV95cUxPQ21GVzFaY2tVTHlKVUVGRWEtZDdFX3F5Z1prXy0xSzR6cVZVb2JkSkhoV3ZkUXYtR2lIRE5udDF3UXB0TndabTh3N1Y4cWEyMXNsNHBSUXg4RTViWkM1OG14a1FfaXdPRy00dVFZaGUteFVjTUdGYkdJTjdfSWc1ZzdyaTN6S3RCbl9kVjB6SnV0LXNRRkxKTG82NldtdXRuQW1rZ1dRYVRpNDZQR09mUmxKVXlrZVhQVVE?oc=5)
 
 ---
 

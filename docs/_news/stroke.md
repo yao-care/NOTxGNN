@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om hjerneslag (stroke)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om hjerneslag (stroke). 48 saker, 1 relaterte legemidler."
+description: "Helsenyheter om hjerneslag (stroke). 49 saker, 1 relaterte legemidler."
 permalink: /news/stroke/
-last_modified_at: 2026-12-30
+last_modified_at: 2026-12-31
 ---
 
 # Nyheter om hjerneslag (stroke)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om hjerneslag (stroke)?">
-<strong>hjerneslag (stroke)</strong> har for tiden <strong>48 nyhetssaker</strong> og 1 relaterte legemidler.
+<strong>hjerneslag (stroke)</strong> har for tiden <strong>49 nyhetssaker</strong> og 1 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,15 @@ Denne siden samler de siste helsenyhetene om «hjerneslag» og viser separat leg
 </ul>
 </div>
 
-## Relaterte nyheter (48)
+## Relaterte nyheter (49)
+
+### [Ikke gå glipp av det gylne vinduet for nevrologiske nødsituasjoner og hjerneslag-nødsituasjoner når været blir kaldt.](https://news.google.com/rss/articles/CBMitAFBVV95cUxQaGFRNjZnT0tVRkpNa1JPSmpPcmp3dWtSOEJkSUc4eXF5TVNXcFRCbjJCUmhvaEZ4ejIwa1lJRjRVWmhyeHR4YTdMTlBGbEFSWC1tS25NQkVkcHBEaHgxSmI3QnI4SVFMVGROWEY4ZE41WVpUZjlaWHRodmlWTDlSMDJGYTFQcDN6UjZVczA2Nm5obFNtLXR4M1RhNnFvUnpRQkhaZE1QVTNBN0JpdC13YUlIc3A?oc=5)
+
+2026-12-29
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMitAFBVV95cUxQaGFRNjZnT0tVRkpNa1JPSmpPcmp3dWtSOEJkSUc4eXF5TVNXcFRCbjJCUmhvaEZ4ejIwa1lJRjRVWmhyeHR4YTdMTlBGbEFSWC1tS25NQkVkcHBEaHgxSmI3QnI4SVFMVGROWEY4ZE41WVpUZjlaWHRodmlWTDlSMDJGYTFQcDN6UjZVczA2Nm5obFNtLXR4M1RhNnFvUnpRQkhaZE1QVTNBN0JpdC13YUlIc3A?oc=5)
+
+---
 
 ### [Bussen fraktet mannen som hadde fått hjerneslag til akuttmottaket.](https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZDQ1enE5N0dabEdsQThaTlNoRHRwS0R3aFFlTGF0RlhNSEMzM3FMVEs1d2ZWVjFFNGM1UHZXR01KZXd3M1N0enN4d2dKdC1JemtxS0oyck42S29UbE50ZjRBZ1lFZ3M5X21SYm9ZNjRzSDFoNy1Ga0JvVHdZMW04SHR4a2NYUnV4?oc=5)
 

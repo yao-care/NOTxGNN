@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Valsartan. 6 predikerte indikasjoner."
 permalink: /news/valsartan/
-last_modified_at: 2026-12-27
+last_modified_at: 2026-12-31
 ---
 
 # Nyheter om Valsartan
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Valsartan?">
-<strong>Valsartan</strong> har for tiden <strong>10 nyhetssaker</strong> og 6 predikerte indikasjoner.
+<strong>Valsartan</strong> har for tiden <strong>9 nyhetssaker</strong> og 6 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Valsartan med de siste
 <p><a href="{{ '/drugs/valsartan/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (10)
+## Relaterte nyheter (9)
 
 ### [Helse, Høyt blodtrykk | Hjertelegen advarer: – Oppdages ikke før du får hjerneslag](https://news.google.com/rss/articles/CBMinAFBVV95cUxPUmdObHNXMjByTzJDLUh1alRaX0ZoeHR6d0xzU0pVS0tnbjJQemRWSUZaQ00xN0hqSmwyWFUzT1FDeUhJNmNTZHRPVldFZms2WDF5LWp5WWhVTWk2ZG8tYkNUYW1pb3llcENkNzJLUFQ2NU9wTTF3Q3l3NEg0bnVrNk5ER0dlQzJEV2NIRmlrb21TQzZlZmJFSUJPdTU?oc=5)
 
@@ -127,16 +127,6 @@ Kilde: [Illustrert Vitenskap](https://news.google.com/rss/articles/CBMirgFBVV95c
 <span class="news-basis">Sammenheng: “hjertesykdom” → predikert indikasjon «chronic pulmonary heart disease» (L4)</span>
 
 Kilde: [Sykepleien](https://news.google.com/rss/articles/CBMifkFVX3lxTFBpanJFb0M3WFBMREdiZVlLWnk0VFZJOVlZRVhjM1Rpc19ZeXQ5Sm52REJqbUx2cFlLRmRGb05vamRCRXVBd2tFWkdqbEprdzVmOUdLd29EeW91NF9nQ1YzbVZMMDlOeTVPTjRPbVVIVDM3aWxfSmI1TFZxVlh4dw?oc=5)
-
----
-
-### [Ny studie: Ett tidlig faresignal kan varsle om alvorlig hjertesykdom opptil 30 år før du rammes - Illustrert Vitenskap](https://news.google.com/rss/articles/CBMiugFBVV95cUxPQ21GVzFaY2tVTHlKVUVGRWEtZDdFX3F5Z1prXy0xSzR6cVZVb2JkSkhoV3ZkUXYtR2lIRE5udDF3UXB0TndabTh3N1Y4cWEyMXNsNHBSUXg4RTViWkM1OG14a1FfaXdPRy00dVFZaGUteFVjTUdGYkdJTjdfSWc1ZzdyaTN6S3RCbl9kVjB6SnV0LXNRRkxKTG82NldtdXRuQW1rZ1dRYVRpNDZQR09mUmxKVXlrZVhQVVE?oc=5)
-
-2026-11-30 <span class="news-indication-tag">hjertesykdom</span>
-
-<span class="news-basis">Sammenheng: “hjertesykdom” → predikert indikasjon «chronic pulmonary heart disease» (L4)</span>
-
-Kilde: [Illustrert Vitenskap](https://news.google.com/rss/articles/CBMiugFBVV95cUxPQ21GVzFaY2tVTHlKVUVGRWEtZDdFX3F5Z1prXy0xSzR6cVZVb2JkSkhoV3ZkUXYtR2lIRE5udDF3UXB0TndabTh3N1Y4cWEyMXNsNHBSUXg4RTViWkM1OG14a1FfaXdPRy00dVFZaGUteFVjTUdGYkdJTjdfSWc1ZzdyaTN6S3RCbl9kVjB6SnV0LXNRRkxKTG82NldtdXRuQW1rZ1dRYVRpNDZQR09mUmxKVXlrZVhQVVE?oc=5)
 
 ---
 
