@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Ofatumumab. 4 predikerte indikasjoner."
 permalink: /news/ofatumumab/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # Nyheter om Ofatumumab
@@ -37,6 +37,16 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Ofatumumab med de sist
 </div>
 
 ## Relaterte nyheter (50)
+
+### [Proaktive helsekontroller kan bidra til å oppdage kreft tidlig.](https://news.google.com/rss/articles/CBMifkFVX3lxTE9hRVdzZUR6bjdqdnVUTVI5NFBlbHFKYk1VeHN0TFdUMGdEaXJ3M2V0UGtpNGdwMmVCTlRDUVdBOXJXazhEYXFmaFNkWklzVzlBMldWLXlabGl5R1M4dU1xN21KZFJWbE90YTBjUzNxZmRGRlYyc3RkXzk0M0hiQQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTE9hRVdzZUR6bjdqdnVUTVI5NFBlbHFKYk1VeHN0TFdUMGdEaXJ3M2V0UGtpNGdwMmVCTlRDUVdBOXJXazhEYXFmaFNkWklzVzlBMldWLXlabGl5R1M4dU1xN21KZFJWbE90YTBjUzNxZmRGRlYyc3RkXzk0M0hiQQ?oc=5)
+
+---
 
 ### [Det første landet som lisensierer alfastrålingsteknologi for behandling av kreft i bukspyttkjertelen.](https://news.google.com/rss/articles/CBMinAFBVV95cUxOZS1hV0ZycG1SQlZwSHh1M0FrWTRYQzE1QUlFTVE0T0RnX3VKaUhERmJBWGVoR3p6cEV1WFFzTlphNDFSYUZhWFdKQ0d5a2gxdFFhWUpsRWE3clU1Zl9IbmNaRVEyN0FyZk9FX2hXN2k2bnAtdW8zMjhmQ2p4RlNvSC1ZWFJNNmFSWWFIMThrbi0ydEd0WVRUUTVtQ08?oc=5)
 
@@ -525,16 +535,6 @@ Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxQTVlIQTh
 <span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
 
 Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxNSFFsTTQ3RExLN29zN0JMeTRZdDA1enZ0a2Y4WXhrZGVaQVJ3QVBSYTNfblh3bjAzWVdfTjRleUpUWnpURGNvdDVWekFKNDltN2szMHIyUDRESjdhSHV2LWV4aC01ZFI1Y2s5TE11clhHTjRaN1RQSkhmdzhiRGNQMERHX0VRRkNwc3BkVHotUQ?oc=5)
-
----
-
-### [Operert for kreft](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ILXZHU1pyWU55aTlLYU95Z0QxNlNYNTJtalgwd0ZOd3lZUWFmVVo4RXdrT0xKZVNtRlRPaVZoRzQ3NURTX1NsNmY0VTBTUHNDb0w1MjNDNVVkTlBJc0owTFFJSm5LR25x?oc=5)
-
-2026-12-13 <span class="news-indication-tag">kreft</span>
-
-<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
-
-Kilde: [Dagbladet](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ILXZHU1pyWU55aTlLYU95Z0QxNlNYNTJtalgwd0ZOd3lZUWFmVVo4RXdrT0xKZVNtRlRPaVZoRzQ3NURTX1NsNmY0VTBTUHNDb0w1MjNDNVVkTlBJc0owTFFJSm5LR25x?oc=5)
 
 ---
 

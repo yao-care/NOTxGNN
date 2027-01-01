@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Cytarabine. 9 predikerte indikasjoner."
 permalink: /news/cytarabine/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # Nyheter om Cytarabine
@@ -42,6 +42,16 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Cytarabine med de sist
 </div>
 
 ## Relaterte nyheter (50)
+
+### [Proaktive helsekontroller kan bidra til å oppdage kreft tidlig.](https://news.google.com/rss/articles/CBMifkFVX3lxTE9hRVdzZUR6bjdqdnVUTVI5NFBlbHFKYk1VeHN0TFdUMGdEaXJ3M2V0UGtpNGdwMmVCTlRDUVdBOXJXazhEYXFmaFNkWklzVzlBMldWLXlabGl5R1M4dU1xN21KZFJWbE90YTBjUzNxZmRGRlYyc3RkXzk0M0hiQQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «småcellet lungekarsinom (small cell lung carcinoma)» (L3)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTE9hRVdzZUR6bjdqdnVUTVI5NFBlbHFKYk1VeHN0TFdUMGdEaXJ3M2V0UGtpNGdwMmVCTlRDUVdBOXJXazhEYXFmaFNkWklzVzlBMldWLXlabGl5R1M4dU1xN21KZFJWbE90YTBjUzNxZmRGRlYyc3RkXzk0M0hiQQ?oc=5)
+
+---
 
 ### [Det første landet som lisensierer alfastrålingsteknologi for behandling av kreft i bukspyttkjertelen.](https://news.google.com/rss/articles/CBMinAFBVV95cUxOZS1hV0ZycG1SQlZwSHh1M0FrWTRYQzE1QUlFTVE0T0RnX3VKaUhERmJBWGVoR3p6cEV1WFFzTlphNDFSYUZhWFdKQ0d5a2gxdFFhWUpsRWE3clU1Zl9IbmNaRVEyN0FyZk9FX2hXN2k2bnAtdW8zMjhmQ2p4RlNvSC1ZWFJNNmFSWWFIMThrbi0ydEd0WVRUUTVtQ08?oc=5)
 
@@ -530,16 +540,6 @@ Kilde: [iHarstad](https://news.google.com/rss/articles/CBMinAFBVV95cUxQVEtmTmhpM
 <span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «småcellet lungekarsinom (small cell lung carcinoma)» (L3)</span>
 
 Kilde: [Drammens Tidende](https://news.google.com/rss/articles/CBMiogFBVV95cUxQT1FoZERrNnVMdjR6d1ZEVzZVRGQ2d2NDRFRHdFNES181Qi1fY1kxRUh0UG04NEtfdm5jd3VxMFl3dkwydURYNlhIdEQzQ2JXV0xLZ1JZTlYwaVVMRVVfWl92ZnpwSDhpdWlyX3NYdlp4YVBWMjRudE94cVpvUjZINFpSR0hMSFNDX0FCWWdueDRXY0xhbTI4VXMtUEVoVnk1d0E?oc=5)
-
----
-
-### [Mens en 21 år gammel mann var innlagt på sykehus for ryggsmerter, ble det uventet oppdaget at han hadde en sjelden svulst i tynntarmen.](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPelFBY3JMVzVJT3ZQQWkwWXhMTXpyUFFYbUV0TFM3RVo5c2k0SUFmaUpCakVObndxeXhHd1ZramVDdmExbldQRlJTUDlQRTJwMkpFV2hvVWZvS0lORGlhM3E5cUdZTG1KSk44clltLXg0bFF5OWRXdllEeDNEcmpBOWZ2VWVuYktIdUVkUExmU3JFeHo5aDVNOU51SXh2WkJWd0VPMDc0R3RSaHdjRDJodm1hRU02ZEZK?oc=5)
-
-2026-12-04 <span class="news-indication-tag">svulst</span>
-
-<span class="news-basis">Sammenheng: “svulst” → predikert indikasjon «småcellet lungekarsinom (small cell lung carcinoma)» (L3)</span>
-
-Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPelFBY3JMVzVJT3ZQQWkwWXhMTXpyUFFYbUV0TFM3RVo5c2k0SUFmaUpCakVObndxeXhHd1ZramVDdmExbldQRlJTUDlQRTJwMkpFV2hvVWZvS0lORGlhM3E5cUdZTG1KSk44clltLXg0bFF5OWRXdllEeDNEcmpBOWZ2VWVuYktIdUVkUExmU3JFeHo5aDVNOU51SXh2WkJWd0VPMDc0R3RSaHdjRDJodm1hRU02ZEZK?oc=5)
 
 ---
 

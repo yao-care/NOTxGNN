@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Valsartan?">
-<strong>Valsartan</strong> har for tiden <strong>11 nyhetssaker</strong> og 6 predikerte indikasjoner.
+<strong>Valsartan</strong> har for tiden <strong>10 nyhetssaker</strong> og 6 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Valsartan med de siste
 <p><a href="{{ '/drugs/valsartan/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (11)
+## Relaterte nyheter (10)
 
 ### [Brystsmerter og kortpustethet bør observeres hos pasienter med hjertesvikt eller myokardiskemi, da dette gir mistanke om kardiogent sjokk.](https://news.google.com/rss/articles/CBMimAFBVV95cUxQZjZwWEg4WGdSY2d0b1R3eHFXejZSV1ViM0UzbzZTMEVMdUtoblFvTjhXNU1IN2pRVmdIejhvS1QxVmhFMG92SG5HaXZvaXJ4RFlhc0lEUzRwQ0ZPRzdiODcwRmpianhPdFpXWHd1d00yMFNLVGF5SFM2N0dWbkFZRUxZZjJ1TWR6QmJUMDJUM0ZZVlJXb1A5Rg?oc=5)
 
@@ -137,16 +137,6 @@ Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxNdlRGRUw
 <span class="news-basis">Sammenheng: “hjertesykdom” → predikert indikasjon «chronic pulmonary heart disease» (L4)</span>
 
 Kilde: [Gemini.no](https://news.google.com/rss/articles/CBMijgFBVV95cUxNRm0tYllBOUxNeEg3MmtfYWs1VTNxNlRDNkxielpFemxCeURDSy1RRGxlLXExNzVLdHNLVzA0clcyYlI0dGFOWUlxeTBITGJmZ3RkeUxzeF8xdGZUSWtwYjd6SWJlZjlyVFF3WE8wQl9NMkZDeWJkTVFXWEsyaXppV1BLOHV0NWFFdl9DdlVn?oc=5)
-
----
-
-### [Kroppsformen kan avsløre om du er utsatt for hjertesykdom og diabetes, viser ny studie - Illustrert Vitenskap](https://news.google.com/rss/articles/CBMirgFBVV95cUxNdEt5VmxwZ1JhM21XN04tT2FHekVGM0Rmc1FSNFhFc3EtWXRHRW5mMldhMkNIaThZQVVHSUc4c0JlZGZKdXM1RG5BMlUzYXpuT2Z5b2tUQjhiWkZNQTRrTzhTQmdiQmt0LUtnSU1QYk5jZXNVNkV5aGY2WUlJeDRQN053a1R3M21NNTN3c2JadFZHUEI1R3J4ZUFWMF81STdrRVJXN2ZndkpqSDRFS2c?oc=5)
-
-2026-12-02 <span class="news-indication-tag">diabetes</span> <span class="news-indication-tag">hjertesykdom</span>
-
-<span class="news-basis">Sammenheng: “hjertesykdom” → predikert indikasjon «chronic pulmonary heart disease» (L4)</span>
-
-Kilde: [Illustrert Vitenskap](https://news.google.com/rss/articles/CBMirgFBVV95cUxNdEt5VmxwZ1JhM21XN04tT2FHekVGM0Rmc1FSNFhFc3EtWXRHRW5mMldhMkNIaThZQVVHSUc4c0JlZGZKdXM1RG5BMlUzYXpuT2Z5b2tUQjhiWkZNQTRrTzhTQmdiQmt0LUtnSU1QYk5jZXNVNkV5aGY2WUlJeDRQN053a1R3M21NNTN3c2JadFZHUEI1R3J4ZUFWMF81STdrRVJXN2ZndkpqSDRFS2c?oc=5)
 
 ---
 

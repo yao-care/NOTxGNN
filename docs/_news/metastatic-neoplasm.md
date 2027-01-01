@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om spredning (metastatic neoplasm)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om spredning (metastatic neoplasm). 18 saker, 2 relaterte legemidler."
+description: "Helsenyheter om spredning (metastatic neoplasm). 16 saker, 2 relaterte legemidler."
 permalink: /news/metastatic-neoplasm/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Nyheter om spredning (metastatic neoplasm)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om spredning (metastatic neoplasm)?">
-<strong>spredning (metastatic neoplasm)</strong> har for tiden <strong>18 nyhetssaker</strong> og 2 relaterte legemidler.
+<strong>spredning (metastatic neoplasm)</strong> har for tiden <strong>16 nyhetssaker</strong> og 2 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">
@@ -31,7 +31,7 @@ Denne siden samler de siste helsenyhetene om «spredning» og viser separat lege
 </ul>
 </div>
 
-## Relaterte nyheter (18)
+## Relaterte nyheter (16)
 
 ### [Hai Phong forebygger proaktivt denguefeber: Vær forsiktig med risikoen for spredning innen familier.](https://news.google.com/rss/articles/CBMiswFBVV95cUxNSTVwNE5pUEMweVhlUVp3cEpoOHpjOUViR0ZXUUNnOVNDUDJwU2JmR2JSYzR4aEw0U2hVbDRIRTA4RHh5cjFWR2dKRldHUjRwdEhQM0h1QVVtSHdvMS1FdUc4bjRYdThld2Z2S1NJS1ZtdzFzNlJrdTExWTA1NGxNSi1QLUYyeEl6RjJtbTlNN1BrREJRSVNOOTZQUzhwZkl4OS16b1A1VkMyY1Uxd0syUGE4UQ?oc=5)
 
@@ -158,22 +158,6 @@ Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxNN0xFZlJ
 2026-12-06
 
 Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxOWU9tMzV4QVFYMzV2ZnYxU1poQjRJUFlTekUtWUFJU0dEZ25keTR1M3hrZThldlVNM2FIeXlYUHlhVVVlNTlOckI4WUFkTWhtQ0U5bUYwS3FVMHM1M0JmS3RPVEhINjFHb210ZzhqTmhpWjNhX0RCYnJwY0hvUkpfMVJSR0xqb1Q5OERTOTRuLUlZVzlMTHlQVDFzVkhuUFJCTHg5dGhn?oc=5)
-
----
-
-### [Tidlig identifisering av apekopper kan forhindre spredning i samfunnet.](https://news.google.com/rss/articles/CBMikgFBVV95cUxPSzdKNVY3YndWMmJhVG85Z19zSlVMMk93RWI4NEYydmNSRVdPZzk5RkFtd1ZJbXFjX3FLMm9PUTBBN1BYbDllT2VLdkFDbVl1S2dzcVZXelJDQTk0V2xrbWVRY0dOWUY1QmI5VEpLbTlGV2VZWTlkTzdPTmlncFVvTHU2OTFSNmlxUzZwRHZhSUtTQQ?oc=5)
-
-2026-12-02
-
-Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxPSzdKNVY3YndWMmJhVG85Z19zSlVMMk93RWI4NEYydmNSRVdPZzk5RkFtd1ZJbXFjX3FLMm9PUTBBN1BYbDllT2VLdkFDbVl1S2dzcVZXelJDQTk0V2xrbWVRY0dOWUY1QmI5VEpLbTlGV2VZWTlkTzdPTmlncFVvTHU2OTFSNmlxUzZwRHZhSUtTQQ?oc=5)
-
----
-
-### [En 66 år gammel mann oppdaget at han hadde metastatisk kreft i bukspyttkjertelen basert på to symptomer mange vietnamesere overser.](https://news.google.com/rss/articles/CBMirAFBVV95cUxNSU9QUE0zMFFvam1pbnVpNWZiR1JLMmVsSG5jRUY4M09fMFZneGhuaVduXzhlQXBsWnBmdVVGU0VRRnNCbjZGYlNlQlBkWHNqRktlblhPQlB3TkZUbTd4bVd6d0NoVWpGUVNQeGphdDhYMXhhMXUtUDdRWGMweG5Bb2xEUU43NEsxaDZmcExMdHBaZXduUXY0Zm1pRXdTNnV5SUFSS2RrQWxJQzhF?oc=5)
-
-2026-12-02
-
-Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMirAFBVV95cUxNSU9QUE0zMFFvam1pbnVpNWZiR1JLMmVsSG5jRUY4M09fMFZneGhuaVduXzhlQXBsWnBmdVVGU0VRRnNCbjZGYlNlQlBkWHNqRktlblhPQlB3TkZUbTd4bVd6d0NoVWpGUVNQeGphdDhYMXhhMXUtUDdRWGMweG5Bb2xEUU43NEsxaDZmcExMdHBaZXduUXY0Zm1pRXdTNnV5SUFSS2RrQWxJQzhF?oc=5)
 
 ---
 

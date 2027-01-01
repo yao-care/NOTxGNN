@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Vandetanib. 10 predikerte indikasjoner."
 permalink: /news/vandetanib/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # Nyheter om Vandetanib
@@ -43,6 +43,16 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Vandetanib med de sist
 </div>
 
 ## Relaterte nyheter (50)
+
+### [Proaktive helsekontroller kan bidra til å oppdage kreft tidlig.](https://news.google.com/rss/articles/CBMifkFVX3lxTE9hRVdzZUR6bjdqdnVUTVI5NFBlbHFKYk1VeHN0TFdUMGdEaXJ3M2V0UGtpNGdwMmVCTlRDUVdBOXJXazhEYXFmaFNkWklzVzlBMldWLXlabGl5R1M4dU1xN21KZFJWbE90YTBjUzNxZmRGRlYyc3RkXzk0M0hiQQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «nyrecellekarsinom (renal cell carcinoma (disease))» (L3)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTE9hRVdzZUR6bjdqdnVUTVI5NFBlbHFKYk1VeHN0TFdUMGdEaXJ3M2V0UGtpNGdwMmVCTlRDUVdBOXJXazhEYXFmaFNkWklzVzlBMldWLXlabGl5R1M4dU1xN21KZFJWbE90YTBjUzNxZmRGRlYyc3RkXzk0M0hiQQ?oc=5)
+
+---
 
 ### [Det første landet som lisensierer alfastrålingsteknologi for behandling av kreft i bukspyttkjertelen.](https://news.google.com/rss/articles/CBMinAFBVV95cUxOZS1hV0ZycG1SQlZwSHh1M0FrWTRYQzE1QUlFTVE0T0RnX3VKaUhERmJBWGVoR3p6cEV1WFFzTlphNDFSYUZhWFdKQ0d5a2gxdFFhWUpsRWE3clU1Zl9IbmNaRVEyN0FyZk9FX2hXN2k2bnAtdW8zMjhmQ2p4RlNvSC1ZWFJNNmFSWWFIMThrbi0ydEd0WVRUUTVtQ08?oc=5)
 
@@ -531,16 +541,6 @@ Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxPeWNoMl9
 <span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «nyrecellekarsinom (renal cell carcinoma (disease))» (L3)</span>
 
 Kilde: [iHarstad](https://news.google.com/rss/articles/CBMinAFBVV95cUxQVEtmTmhpMmpyaVNwS3kzLW1pbkk0NGUwd0R6WFNKMkQwWjhNZ3pzZ1hpYUFMZ3dOV0RhZ3hUMFlRZkFONThyQmx6OS0xS2x1UzFrSTZHdHp0UV9PRFdjZ3JrbGs0VlNLRkN6b0JqSjg4VFRwTGhrNHpWS2RNOXl0YkhEQm8xVTJwRmlNaWJ5TEZxVTQ5SExuM1RLYkg?oc=5)
-
----
-
-### [Brystkreft, Strømsø | Andrea (40) og Anette (53) fikk kreft i ung alder: – Tiden etterpå er verst - Drammens Tidende](https://news.google.com/rss/articles/CBMiogFBVV95cUxQT1FoZERrNnVMdjR6d1ZEVzZVRGQ2d2NDRFRHdFNES181Qi1fY1kxRUh0UG04NEtfdm5jd3VxMFl3dkwydURYNlhIdEQzQ2JXV0xLZ1JZTlYwaVVMRVVfWl92ZnpwSDhpdWlyX3NYdlp4YVBWMjRudE94cVpvUjZINFpSR0hMSFNDX0FCWWdueDRXY0xhbTI4VXMtUEVoVnk1d0E?oc=5)
-
-2026-12-06 <span class="news-indication-tag">kreft</span>
-
-<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «nyrecellekarsinom (renal cell carcinoma (disease))» (L3)</span>
-
-Kilde: [Drammens Tidende](https://news.google.com/rss/articles/CBMiogFBVV95cUxQT1FoZERrNnVMdjR6d1ZEVzZVRGQ2d2NDRFRHdFNES181Qi1fY1kxRUh0UG04NEtfdm5jd3VxMFl3dkwydURYNlhIdEQzQ2JXV0xLZ1JZTlYwaVVMRVVfWl92ZnpwSDhpdWlyX3NYdlp4YVBWMjRudE94cVpvUjZINFpSR0hMSFNDX0FCWWdueDRXY0xhbTI4VXMtUEVoVnk1d0E?oc=5)
 
 ---
 

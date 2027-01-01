@@ -1,330 +1,486 @@
 {
   "source": "google_search",
-  "fetched_at": "2027-01-01T03:44:12.559380+00:00",
-  "count": 20,
+  "fetched_at": "2027-01-01T12:38:38.741767+00:00",
+  "count": 32,
   "queries": [
-    "meningokokker",
-    "meningokokkinfeksjon",
-    "meningokokksepsis",
-    "mesoteliom i lungehinnen",
-    "metakromatisk leukodystrofi",
-    "metastaser",
-    "metastatisk kreft",
-    "methemoglobinemi",
-    "migrene",
-    "moderat multiminicore-sykdom med håndaffeksjon",
-    "monocyttleukemi",
-    "monoklonal gammopati",
-    "mononukleose",
-    "multippel sklerose",
-    "multippel systematrofi",
-    "munnsopp",
-    "mycosis fungoides",
-    "myelitt",
-    "mykoplasma",
-    "mykoplasmalungebetennelse",
-    "myofascielt smertesyndrom",
-    "myokardiskemi",
-    "myositt",
-    "månebarn",
-    "nefrogen diabetes insipidus",
-    "nefrotisk syndrom",
-    "neonatal hemokromatose",
-    "neovaskulært glaukom",
-    "nesehulesykdom",
-    "netthinnebetennelse",
-    "nevralgi",
-    "nevroblastom",
-    "nevrose",
-    "nevrotrofisk keratopati",
-    "normal brystlignende subtype av brystkarsinom",
-    "nyrebekkenbetennelse",
-    "nyrebekkenkreft",
-    "nyrecellekarsinom",
-    "nyrecellekreft",
-    "nyrekreft",
-    "okulær rosacea",
-    "onkologi",
-    "optikusnevritt",
-    "orbitacellulitt",
-    "osteitis deformans",
-    "overaktiv skjoldbruskkjertel",
-    "pankreatitt",
-    "parameningeal embryonal rabdomyosarkom",
-    "paranoid personlighetsforstyrrelse",
-    "paratyfoidfeber",
-    "paratyfus",
-    "paroksysmal nattlig hemoglobinuri",
-    "paroksysmal nokturn hemoglobinuri",
-    "periodisk paralyse",
-    "peritonealt mesoteliom",
-    "peritonitt",
-    "persisterende føtal sirkulasjon",
-    "pityriasis lichenoides et varioliformis acuta",
-    "plateepitelkarsinom",
-    "plateepitelkreft"
+    "eosinofili-myalgi-syndrom",
+    "epidemisk keratokonjunktivitt",
+    "epiglottitt",
+    "erythroblastosis fetalis",
+    "faktor V-mangel",
+    "faktor XI-mangel",
+    "faktor XIII-mangel",
+    "falciparummalaria",
+    "falsk krupp",
+    "familiær horisontal blikkparese med progressiv skoliose",
+    "familiær middelhavsfeber",
+    "felint ervervet immunsviktsyndrom",
+    "fibroepitelial polypp",
+    "fibromyalgi",
+    "flassende hodebunn",
+    "flekkskallethet",
+    "flekkvis hårtap",
+    "flåttbåren borreliose",
+    "fokal stiv-lem-syndrom",
+    "forhøyet sinkkonsentrasjon i plasma",
+    "forsnevring i kransårene",
+    "forstadier til kreft",
+    "fototoksisk dermatitt",
+    "fototoksisk reaksjon",
+    "føflekkreft",
+    "galaktosemi",
+    "galleblæreadenoskvamøst karsinom",
+    "gallerefluks",
+    "glasslegemeavløsning",
+    "glasslegemeløsning",
+    "glossodyni",
+    "glykogenlagringssykdom",
+    "glykogenose",
+    "glykogenose type 1",
+    "godartet svulst i tungen",
+    "gonokokk-uretritt",
+    "gonoré",
+    "graviditetsassosiert osteoporose",
+    "grønn stær",
+    "gule stafylokokker",
+    "haleben smerter",
+    "helvetesild i øyet",
+    "hemangioendoteliom",
+    "hemofili",
+    "hemofili C",
+    "hemoglobin SC-sykdom",
+    "hemokromatose",
+    "hemolytisk uremisk syndrom",
+    "hemosiderose",
+    "hepatitt A",
+    "hepatitt B",
+    "hepatitt B-virusinfeksjon",
+    "hepatitt C",
+    "hepatitt E",
+    "hepatoportal sklerose",
+    "hepatopulmonalt syndrom",
+    "hjerneabscess",
+    "hjerneaneurisme",
+    "hjerneblødning",
+    "hjerneinfarkt"
   ],
-  "failed": 0,
+  "failed": 1,
   "news": [
     {
-      "id": "a4c703659315",
-      "title": "– Det er et mareritt - driva.no",
-      "published": "2026-12-30T21:00:00+00:00",
-      "summary": "– Det er et mareritt&nbsp;&nbsp;driva.no",
+      "id": "4de91daf113e",
+      "title": "Alopecia, Hårtap | Leah (15) mistet alt håret i løpet av to måneder - Nordlys",
+      "published": "2026-12-27T07:02:07+00:00",
+      "summary": "Alopecia, Hårtap | Leah (15) mistet alt håret i løpet av to måneder&nbsp;&nbsp;Nordlys",
       "sources": [
         {
-          "name": "driva.no",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5STkQxa0kzQXNDdWdidkZzaFA4dmU3Smp2U015aVB1eXlQazkyUUJLdUw2Vk44VkE5Tnk1X3RVMjhGOVc2QmFZS0NwSHUtd2VIejU2NjkwaEpXNHQzZGhuTFRMa1NubFU?oc=5"
+          "name": "Nordlys",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ01LQU1HQzM5Q3UxTmFFTElNYlUyYWhTNW5sSEJXZWFWMUFKZ2FWdElSMHRHa2JFWllvODBNdlVmYzY0dFNZcWZDTVhJOFVGUDdUZnRrem1oOFhvbWV5aXR4NXJNMUEwQ2RPb3NqS0ltQXBRcFI5Sm85ZGN1SkV0anVFOEVLUXVtMldj?oc=5"
         }
       ],
-      "query": "migrene"
+      "query": "flekkvis hårtap"
     },
     {
-      "id": "ec3379b30c1e",
-      "title": "Annonsørinnhold: Barndom med migrene ble starten på veksteventyr - Aftenposten",
-      "published": "2026-12-29T19:58:13+00:00",
-      "summary": "Annonsørinnhold: Barndom med migrene ble starten på veksteventyr&nbsp;&nbsp;Aftenposten",
-      "sources": [
-        {
-          "name": "Aftenposten",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWVFWTUpEMEcycjB1NlM5SmJNSm9CRUFZMWNNM2UzNndXYlh1U0N2eDRueXVWMzdaTU9yV3ZwaXRfMEJYQlB2OHFDclo2Q2lNbmhaR2JpMVk4UkVYZ2tOVmtncE1iQm43VG1MZDNIdTBGX1FfOUI0XzBzRmxXNXpTeXhjNA?oc=5"
-        }
-      ],
-      "query": "migrene"
-    },
-    {
-      "id": "80fe159e6974",
-      "title": "Annette (47) gransket tallene fra 1.207 sykepleiere i Bodø – fant skjult mønster i hverdagen deres - Avisa Nordland",
-      "published": "2026-12-29T17:51:37+00:00",
-      "summary": "Annette (47) gransket tallene fra 1.207 sykepleiere i Bodø – fant skjult mønster i hverdagen deres&nbsp;&nbsp;Avisa Nordland",
-      "sources": [
-        {
-          "name": "Avisa Nordland",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaWVuTHZMZlpITlBiZmpBSnpWOEZMZnhtcnMta0NxRkhsOFkxLVFqeEk1WnFQUm5MTkpUVVhRNnFmcGdHZEItbU9QOWJGRE1kTDVma0h6NUZrcHlPWGhNU0tUVTJmUXZacHlCNU9nXzNITWVVX21OYVpKV2MtcjZKRGswS3hGRVQxMjU3STF5bExQSFQzbWRvaEl1SzR2V1hIQzN1aUpjQTdTUjlFYVc5aWE0QXlEdzlFcG14NGxlS1Nxbms?oc=5"
-        }
-      ],
-      "query": "migrene"
-    },
-    {
-      "id": "3e89a1911f4a",
-      "title": "Annonsørinnhold: – Trygt, enkelt og livsviktig for mange - Aftenposten",
-      "published": "2026-12-29T16:33:39+00:00",
-      "summary": "Annonsørinnhold: – Trygt, enkelt og livsviktig for mange&nbsp;&nbsp;Aftenposten",
-      "sources": [
-        {
-          "name": "Aftenposten",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbHcwZHVXYzh6M09zRVFOM0REOWJkMHVMbVc2MzhzMFVpejc4R1RPWFMyLXBUZ3BMZHA3bHdvb3ptejlVTEwyVFV1U3lSdHdVQUg0ZkQzd0dHcUZxSzRMN1hvUUJEOUYtcTY5SEFvUGNwM1ZGUHdyWmdpb2paZktGVU9kZ24?oc=5"
-        }
-      ],
-      "query": "migrene"
-    },
-    {
-      "id": "3cc422aca4a4",
-      "title": "Migrene: Færre dårlige dager og mindre smerter med ny app - Forskning.no",
-      "published": "2026-12-26T23:01:29+00:00",
-      "summary": "Migrene: Færre dårlige dager og mindre smerter med ny app&nbsp;&nbsp;Forskning.no",
-      "sources": [
-        {
-          "name": "Forskning.no",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWm5DQ2h1VS1tS2kxWGRYeHRxb2RfZDFBdUV2MUNHbkQ0U0h0VEVsOF9jV29RRkZWTkRNbGc2VmVxVFFWQU1faEVHUnF2SEFCYTN5NlRoMjhIS1p3MFJXYTl3Tm5aVU13bFZUbmVoOW1MTGhOREtEVEUtSHlLamtZWGtUTGQ2NjhKVm51TEQyVjRpeGdTT0owVzBGVEJ2bTl3V3V6WFdfS0pjYm5sdlNzM1RDWEpXZm8?oc=5"
-        }
-      ],
-      "query": "migrene"
-    },
-    {
-      "id": "504f48028c67",
-      "title": "Marie (25) angrer spesielt på én ting fra 2026 - adressa.no",
-      "published": "2026-12-26T17:18:33+00:00",
-      "summary": "Marie (25) angrer spesielt på én ting fra 2026&nbsp;&nbsp;adressa.no",
-      "sources": [
-        {
-          "name": "adressa.no",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSUJWN3NjRnN5X1l3UUE2aEVnMUtVSlN0b3ZQcFBHSkpoNmhEakFIbkd3ZkctYXViZkg4TVV4RUNlSERQMzV6YllQdEZjSFRxNnFlcUFFSXdvNG9Ja0JVX0MyREgtZzc1ZE42UThHRHpyejVzdTNfN3EyZVdzcWNKdVREbWpEWjBoWWdPU3JFMS1UbW83Mml1UA?oc=5"
-        }
-      ],
-      "query": "migrene"
-    },
-    {
-      "id": "a034ba9ebabe",
-      "title": "Julie Backer og kartleggingen av det norske folks liv og død - Tidsskrift for Den norske legeforening",
-      "published": "2026-12-29T10:11:59+00:00",
-      "summary": "Julie Backer og kartleggingen av det norske folks liv og død&nbsp;&nbsp;Tidsskrift for Den norske legeforening",
-      "sources": [
-        {
-          "name": "Tidsskrift for Den norske legeforening",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQjk0ZzljTVlnVnNIbmxGNm5EdzFaSGlvYjJiRkxUZVB5UWdnMVE0UFoyNFZJRmQta3phR01mMC1jRU5Vbjl6Z2NVcDlMQTZBTGlqWlJMQjNBRndlZ1lVZkhtU1FCMjhaa21GYUVtUG1tYVY3SExLLV9OTV91OEF2ZlAzQ0lkYW5YOWw1NDhCVzh0RmVwVUFJNDJ3WW5IOF82VUpWWW9PUlkxWkVFVE9R?oc=5"
-        }
-      ],
-      "query": "multippel sklerose"
-    },
-    {
-      "id": "c57833fef129",
-      "title": "Sykdom, Multippel sklerose (MS) | Sykdommen stanser ikke Stig: – Har gått på noen smeller - Indre Akershus Blad",
-      "published": "2026-12-27T19:00:00+00:00",
-      "summary": "Sykdom, Multippel sklerose (MS) | Sykdommen stanser ikke Stig: – Har gått på noen smeller&nbsp;&nbsp;Indre Akershus Blad",
-      "sources": [
-        {
-          "name": "Indre Akershus Blad",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPLXNEYmlWRmNMY0xsUnpMaUFtdTBVR1oyRk1waUYxVWw4VUFJbVZTbDk4cHNlbTZqNWVKSWdEajEyWFFaX2lpSE1uTDFwbXhqd3pIMnM3YmJNSFpYR3R4NkpacnFNVlNlNVpmdzFmbkhoSkF1ZWs0d1AtV2JzeW1fQ09XbW1FSExERWQ1S0xEUm4?oc=5"
-        }
-      ],
-      "query": "multippel sklerose"
-    },
-    {
-      "id": "8bb6493ac93d",
-      "title": "Nyheter, Sel | Som 21-åring fikk Aud Eva sykdommen - nå vil hun nå ut til andre unge - Norddalen",
-      "published": "2026-12-27T00:09:00+00:00",
-      "summary": "Nyheter, Sel | Som 21-åring fikk Aud Eva sykdommen - nå vil hun nå ut til andre unge&nbsp;&nbsp;Norddalen",
-      "sources": [
-        {
-          "name": "Norddalen",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNM3g3Z2JyRTNhbFowTzdOZzJIZkxIcDNhTTh2a0JZa2RfTzBEcVY2allOeUJ1WS1ZVjNZZmhkN2h2ZjExdm14SlNGQnktYlhOWXhvdHBqR01hLVR6aHE0b0xyc0hrQ09OR0tLZEJmQWZCNF9fa2ZxVG91YWx5cmRMcnNZRGRxM2p4Y3pnelJWNmhGT0h6UFVqS0tSakVMcktibmM5SmlMdUk?oc=5"
-        }
-      ],
-      "query": "multippel sklerose"
-    },
-    {
-      "id": "1f3e8f13d5ed",
-      "title": "Skolemat på barneskoler må være næringsrik og trygg. - Vietnam.vn",
-      "published": "2026-12-30T10:22:38+00:00",
-      "summary": "Skolemat på barneskoler må være næringsrik og trygg.&nbsp;&nbsp;Vietnam.vn",
+      "id": "04ca12adc87e",
+      "title": "Tomorrowland Thailand er over, men en ny livsånd blir gitt videre av Generasjon Z. - Vietnam.vn",
+      "published": "2026-12-26T08:00:00+00:00",
+      "summary": "Tomorrowland Thailand er over, men en ny livsånd blir gitt videre av Generasjon Z.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZldUNmYyOUQxQ2JIRlBreUZRdTRnZHZGMk0yWHJySE0wMXRUZWlUc2s3anhUZEhaMko2VDJUZWJ4T3Z2Vk9xanFCbFk2b0NVZGtUQ3BQcnRqd2YzeFdZRkJtajRQcWIzN2tFZm1OYjBrcHY0bTVHNVpnNV80ZVJnWHlkR0ZCNmJqdFpoQQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSzUzdW5EVnBMcmt2bFhHNy1mTC15VGlHRkhVRnNxS2RXRVdIVzZxdGE3aXhqS0s5SHMwZElkaG5Eb2Rmd0MtX2xJTjVEbTZkWDdmM2tndEVTXzFiam5YZkdDOXhzdlJxWXdhbXl4aEF3a0ZCTVZDWTQzS056TnpVVFBiSHQwR3k1Vy11bTVtaDZnaXhnR0RzZ3R3Y1VCN251Yjc1d21sdkJDZw?oc=5"
         }
       ],
-      "query": "myokardiskemi"
+      "query": "forstadier til kreft"
     },
     {
-      "id": "c98e483ac213",
-      "title": "Brystsmerter og kortpustethet bør observeres hos pasienter med hjertesvikt eller myokardiskemi, da dette gir mistanke om kardiogent sjokk. - Vietnam.vn",
-      "published": "2026-12-30T07:54:22+00:00",
-      "summary": "Brystsmerter og kortpustethet bør observeres hos pasienter med hjertesvikt eller myokardiskemi, da dette gir mistanke om kardiogent sjokk.&nbsp;&nbsp;Vietnam.vn",
+      "id": "4e41bea05b42",
+      "title": "Ny norsk behandling: –⁠ Jeg har blitt helt kreftfri - VG",
+      "published": "2026-12-29T07:06:39+00:00",
+      "summary": "Ny norsk behandling: –⁠ Jeg har blitt helt kreftfri&nbsp;&nbsp;VG",
+      "sources": [
+        {
+          "name": "VG",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNTRwNXpEUXhBdVJBNkxYdXZaWWNxbDBVLTNtRFJEaWEyZ1JlamgxU1Q3S2ZTZmc3MDBTOUFwbUs0NG94OGNYV09nQWZZbWVwd3h4N0hxMnoyRUtoQjFGSnhoMm1XdmhOWU5lV1Y5Q1ZCUGZYQlpMSGtxbFBzb3owSXJSQzFJcEg2NVZBWWlrQTZVR1dSMWJyZmR3?oc=5"
+        }
+      ],
+      "query": "føflekkreft"
+    },
+    {
+      "id": "af1a47c582e7",
+      "title": "– Jeg går nesten alltid fire fjelltopper før jobb - bygdanytt.no",
+      "published": "2026-12-28T14:16:22+00:00",
+      "summary": "– Jeg går nesten alltid fire fjelltopper før jobb&nbsp;&nbsp;bygdanytt.no",
+      "sources": [
+        {
+          "name": "bygdanytt.no",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQb3hJcm5DQU8wTlpkcWs2V1dYRWFtbnZ5SktwNll5MEw3bzIyWXVlVGNZak9Kei1yTGJVRVdnMWlHMXFSd3RyNFppYk9acVlYMzFhWEJoU0prMjAxYkhkYi16S1VxSF9OSWVtelplNnZEYVlnTUhEaDBFeTB6OXJlb1pfSWVIbTljcUQ3cC1OS00wVnpPNkp5dkNuSEcyajd0Skdn?oc=5"
+        }
+      ],
+      "query": "føflekkreft"
+    },
+    {
+      "id": "3746be03251e",
+      "title": "Over 7000 døde som følge av ebolautbruddet i Kongo - Dagens Medisin",
+      "published": "2026-12-28T09:23:26+00:00",
+      "summary": "Over 7000 døde som følge av ebolautbruddet i Kongo&nbsp;&nbsp;Dagens Medisin",
+      "sources": [
+        {
+          "name": "Dagens Medisin",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQTWZ0VlA4MU1KTEhQU05MZDdlMTFMQXVwR3dKYTN0TFZ4a1MwQnV5SUkyLVN4a2IxdTJQbU1IejJCNFVSOTh2QWhmcW9RNkFTdkUxc1RFYTBGTHdhbjd5b09GTy1zX0ZnN3Y5YXpCWi1maXBwc0x0am5ZMGt4S1NvUllwWDJvNEdVbzcwTTFucTlDT3g5TUxJ?oc=5"
+        }
+      ],
+      "query": "føflekkreft"
+    },
+    {
+      "id": "72efbb6677f6",
+      "title": "(+) Norsk studie med lovende behandlingsresultater for føflekkreft - Dagens Medisin",
+      "published": "2026-12-28T09:14:46+00:00",
+      "summary": "(+) Norsk studie med lovende behandlingsresultater for føflekkreft&nbsp;&nbsp;Dagens Medisin",
+      "sources": [
+        {
+          "name": "Dagens Medisin",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNN3cyUFMtNVZ5aXpaNEdFSVRoeWR3SGluYmg4dUhQekVYSmFiR3NIaDV3MFU2TXAzdFo2dUw2NGZWSjRVYzZlXzdKU3Z3ZmluRTBnTGRWSnlwa1owbGxsbkZNdmlCYVhRV3ZrcW1DX3c2a09GV3VVaG9fa0xXMV9qT3RaUG9xR3ZOQjNCeURGeVJHTURYSjY0RUYtMzZRc3VKbkFNTGRmUVhQZjFaMW9FT2d6UzRLUENnOGI1NnQ4X1EyUW9EaVZud1F5ci0?oc=5"
+        }
+      ],
+      "query": "føflekkreft"
+    },
+    {
+      "id": "4f9fc2b4de3e",
+      "title": "(+) Bjørnar (74) mistet kona til kreft – 15 år senere fikk han selv kreft - folkebladet.no",
+      "published": "2026-12-26T10:31:26+00:00",
+      "summary": "(+) Bjørnar (74) mistet kona til kreft – 15 år senere fikk han selv kreft&nbsp;&nbsp;folkebladet.no",
+      "sources": [
+        {
+          "name": "folkebladet.no",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMlpHOTM4emRTelVDeHhKbXBlR19GRkRkZkpLeDhhSHVHVFVrdjJzQlg5Y1lNQ2JYVnRNUGVLUWZXdDAyNWN0dnF2dTA0R3NSUEh4U1RYZUFGTzdJaG1KQTRvLWVfYy1vb0lCYzYyVjYwMk9oNl9sd00yQlhzSFZCYWRFY2F0NXZSRlNYdVhYcWlBZkJNTGV5cTVkbnJmRjR3WkxDWUdDRlhNd0ZWRG1ZQg?oc=5"
+        }
+      ],
+      "query": "føflekkreft"
+    },
+    {
+      "id": "c309a174f5f6",
+      "title": "Fikk rar følelse nedentil: - Plutselig spratt den ut - Dagbladet",
+      "published": "2026-12-29T09:49:50+00:00",
+      "summary": "Fikk rar følelse nedentil: - Plutselig spratt den ut&nbsp;&nbsp;Dagbladet",
+      "sources": [
+        {
+          "name": "Dagbladet",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTkNqX01OWDU1LVpsUjJodERQQnFLaVN5RlY0VHh3bzJBWm9yNW1mUVd1d3JER09ycUJka2RJSmdOU0dDckp0OGN5TmZPSnI5dVl1Vk9tc1ppODllRE11NDJCWGtjeHBGcVFJLWVnSlUtbVlxVXNtNFlqODdKaHMySlM0Vm55TEhYM3RnX2trbmNfbHNxU0E?oc=5"
+        }
+      ],
+      "query": "gule stafylokokker"
+    },
+    {
+      "id": "33f2367a6ffa",
+      "title": "Nord-Norge, Helse | Flekken var stor som ei krone – nå har Brita vært gjennom tolv operasjoner - Hammerfestingen",
+      "published": "2026-12-29T03:00:00+00:00",
+      "summary": "Nord-Norge, Helse | Flekken var stor som ei krone – nå har Brita vært gjennom tolv operasjoner&nbsp;&nbsp;Hammerfestingen",
+      "sources": [
+        {
+          "name": "Hammerfestingen",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQU2JKUmtTRjJzcmdzN3BvMVZnNXhmMlh6N1VIbjN0cGVRaE9LWXoycnBtcVhEdlNBby1EQUx4VXRkVUFJQ2xPZWY1SHpCWmFLdWRJS0J5UG81VkR0NnBydVFHYUZnZXBVVEdqdzJqQUZyVFFzMTBZaGlKajZweGFBVEhRTVlZbEw0OUZ4VXRnLVlUOUZ0WGZJZDBVS3FjT3pYLTJJX0wzTWlFX0F0V1JZZldJVV8xOTV1cWc?oc=5"
+        }
+      ],
+      "query": "gule stafylokokker"
+    },
+    {
+      "id": "ce82d0b38f49",
+      "title": "Thomas (53) trodde aldri han skulle komme tilbake: – De visste ikke om jeg kom til å bli frisk eller ikke - Gjesdalbuen",
+      "published": "2026-12-26T18:24:14+00:00",
+      "summary": "Thomas (53) trodde aldri han skulle komme tilbake: – De visste ikke om jeg kom til å bli frisk eller ikke&nbsp;&nbsp;Gjesdalbuen",
+      "sources": [
+        {
+          "name": "Gjesdalbuen",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVElmbDRLZTE0ODBCalk3S3pfOXhfTWlUcW40eE5RMWVDdkNNX2hwdE5NYW10ZkVSQmxWaEJ0NEp0anQ5dTBuU1hxdjNCMjE4SldmMExmb0dxUjRNUEs3WjRuSnV1RVJ1S3hSaFhBODNyLW03X1kyd3dXQkMyTG5CazhLTVJEVV9PYmVvVEtEek1KejRZUVc3MlRrQ1hLS2dvT0c5cnJKejg3aU1ONjBaTjZDQUpiME9DYnZxX0pGQzA5dHZzOUVmdXZpV1ZpcE5YcndR?oc=5"
+        }
+      ],
+      "query": "gule stafylokokker"
+    },
+    {
+      "id": "f2f1469337fe",
+      "title": "Forebygg proaktivt farene ved skrumplever og leverkreft fra hepatitt B. - Vietnam.vn",
+      "published": "2027-01-01T04:23:04+00:00",
+      "summary": "Forebygg proaktivt farene ved skrumplever og leverkreft fra hepatitt B.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZjZwWEg4WGdSY2d0b1R3eHFXejZSV1ViM0UzbzZTMEVMdUtoblFvTjhXNU1IN2pRVmdIejhvS1QxVmhFMG92SG5HaXZvaXJ4RFlhc0lEUzRwQ0ZPRzdiODcwRmpianhPdFpXWHd1d00yMFNLVGF5SFM2N0dWbkFZRUxZZjJ1TWR6QmJUMDJUM0ZZVlJXb1A5Rg?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZDNNbG9QNHozN1hIWEhkZkppR3VCc1llVnNneHJWN1IwNjJmR0hYUHA3VFZVVWE3RDl3N2wtOHVlZ3h1V2dUeTIxTnlFYTFsWmZKTmt5UEV4N2M4ZTZvSkVVUXJqOTRBMmJpOHNpWXRZRnFTNjdsTVVnMTdpLUVvZzJTbXoxdTBQbUZKN0V3Yw?oc=5"
         }
       ],
-      "query": "myokardiskemi"
+      "query": "hepatitt B"
     },
     {
-      "id": "8bda21042d75",
-      "title": "Kostnaden for medisiner utgjør mindre enn 30 % av de totale kostnadene for medisinske undersøkelser og behandling. - Vietnam.vn",
-      "published": "2026-12-28T09:20:12+00:00",
-      "summary": "Kostnaden for medisiner utgjør mindre enn 30 % av de totale kostnadene for medisinske undersøkelser og behandling.&nbsp;&nbsp;Vietnam.vn",
+      "id": "742fedae59e8",
+      "title": "Hva gjør opplevelsen av å få en generell helsesjekk hos MEDLATEC annerledes? - Vietnam.vn",
+      "published": "2027-01-01T02:49:11+00:00",
+      "summary": "Hva gjør opplevelsen av å få en generell helsesjekk hos MEDLATEC annerledes?&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPajNMbnR6VUtpNjFaYWRjdURNQ2NEcjE5ckNwRk9MUTVGQlRPY0J6NXV0bHZQQmJpeFFSa1BRQmpJVFpCSFlldDJ3MDc2c2xfdVBLQ1RBczNWYlp0X1RMaEI5NHhmNDR1TVlETmtFN0JiLVEySjF1cF9mRloxcmNnX1FjdWJ6b00?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdXh4TDJqRUh0ekZFbEVOUUpoV1ptb3gyWWpRZGZ3NTgtS2NXbEw4c3FHWnZwN1llNU9rSG44NEwzWWFmQ3EybldEM05oSERZRWs1NGFwT3UtblBCRHJKNkhWSlA2ZFoxSGIzY20wS1I2UUFoWjlLd3Vsa3QtaThwLTlISGc3aEZHYjQ2QTVIbEV0dDBZc3dpbXNHVzM4TUFZaS1sUG1IWQ?oc=5"
         }
       ],
-      "query": "myokardiskemi"
+      "query": "hepatitt B"
     },
     {
-      "id": "0fc24a618232",
-      "title": "Fremme digital transformasjon, gå mot et smart helsevesen. - Vietnam.vn",
-      "published": "2026-12-28T08:00:43+00:00",
-      "summary": "Fremme digital transformasjon, gå mot et smart helsevesen.&nbsp;&nbsp;Vietnam.vn",
+      "id": "10bbaa4a724e",
+      "title": "Store endringer i helseforsikringsytelser fra 2027. - Vietnam.vn",
+      "published": "2026-12-31T15:05:35+00:00",
+      "summary": "Store endringer i helseforsikringsytelser fra 2027.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONkhoZ254VDItT0dBeklzaTUwUkJONFFtREhsWUZFckhmdy1QdVk0MjRSOHEzaTIwRml6dmVkZTAxNEhaMlBUY2NjNm0zc0tqdVBkaW1BcEdSTTBqWmtXWmsxVGtsc3M2aDR5N0lnZE1vZW9mNkNUbk11YV96d1p3RzdkWFRiSHMtSHZr?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96SUYyd19GdGpXZmJEY2xfcGJGYTI5cXRvVWhjczJzSEx3V1dQb205TmV3aDJNWVVkT0plbUN5NzQ5N1VIel9abWc4UWs1cEhYTks0OTQ1SDBPZW9qSy1kbDNrdmhseng2R2RVNDlwMjFXOWxtcDdXMVZuRG1LM2c?oc=5"
         }
       ],
-      "query": "myokardiskemi"
+      "query": "hepatitt B"
     },
     {
-      "id": "871de07cdf42",
-      "title": "Nesten 94 millioner mennesker gjennomgikk rutinemessige helsekontroller. - Vietnam.vn",
-      "published": "2026-12-28T05:29:40+00:00",
-      "summary": "Nesten 94 millioner mennesker gjennomgikk rutinemessige helsekontroller.&nbsp;&nbsp;Vietnam.vn",
+      "id": "7ef908323671",
+      "title": "Proaktive helsekontroller kan bidra til å oppdage kreft tidlig. - Vietnam.vn",
+      "published": "2026-12-31T06:32:41+00:00",
+      "summary": "Proaktive helsekontroller kan bidra til å oppdage kreft tidlig.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONGs4N0Z6NmZRTGRiejhaS2pBcThhMXVrcmhpc0IzRWxsblA2ek80YWZGcno4Sk1kMTh6bjVqNzU4VXhXVnV6dFQyd2U4RHdFMlNZTXdlcUpsVVh0Y1dhd2RLMjc5dVRvdTc0YUdfbUJZQ0JySUxmb1J0bWhhRmo0Wg?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9hRVdzZUR6bjdqdnVUTVI5NFBlbHFKYk1VeHN0TFdUMGdEaXJ3M2V0UGtpNGdwMmVCTlRDUVdBOXJXazhEYXFmaFNkWklzVzlBMldWLXlabGl5R1M4dU1xN21KZFJWbE90YTBjUzNxZmRGRlYyc3RkXzk0M0hiQQ?oc=5"
         }
       ],
-      "query": "myokardiskemi"
+      "query": "hepatitt B"
     },
     {
-      "id": "0d85d779f387",
-      "title": "På barneavdelingen er julen annerledes: – Vi vil litt ekstra for dem - Drammens Tidende",
-      "published": "2026-12-27T03:00:00+00:00",
-      "summary": "På barneavdelingen er julen annerledes: – Vi vil litt ekstra for dem&nbsp;&nbsp;Drammens Tidende",
-      "sources": [
-        {
-          "name": "Drammens Tidende",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbk1mLUVTdWRDYmhIV085V0FEQzZsMzRmNnhJd0lHMWc1TlI2aWI2WDlZMW15bERRa05fejZHWmpHMGlGYVFuQTJpdDUwT3AxTVdBQS1NT1VIVHBLU3hNVjhFWXBvMUpxamo4RHBpa0VOaUI3cWFTTWlHeXFkV3RMRzRhcGt6ZTFqOWxCYnZaT29rU0lQYnprSGhBeG1CQQ?oc=5"
-        }
-      ],
-      "query": "nefrotisk syndrom"
-    },
-    {
-      "id": "b53366339046",
-      "title": "En vanlig krefttype dukker stille opp oftere hos unge mennesker. - Vietnam.vn",
-      "published": "2026-12-31T00:48:09+00:00",
-      "summary": "En vanlig krefttype dukker stille opp oftere hos unge mennesker.&nbsp;&nbsp;Vietnam.vn",
+      "id": "3de3f5232583",
+      "title": "Lai Chau-provinsen rekrutterer 144 sesongarbeidere til å jobbe i Sør-Korea. - Vietnam.vn",
+      "published": "2026-12-30T14:11:44+00:00",
+      "summary": "Lai Chau-provinsen rekrutterer 144 sesongarbeidere til å jobbe i Sør-Korea.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxON2NGMUYwTXBYWGNheVdndTlrYlpybzdCVmpPZkQ3a1B5ZENma3pKVDRqWWhiM0xQbDA3dWhuT2I2MUIwUjgzU1ZCUUFMMWFQcFpidENNT19mSWVRTmJPekczVkxnbThjaUxBdFNtRllVcUZNb2lvSzc4MkJ2UHNxT0NYRzRrQmVjRjV4aWU5LVY0VFY4MXpB?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOUE4ZDgtak9rRUxiWXBOcVhlTHRpamlZT08wYjZ5WkdadjRiWDRjZHMzbGp6MHJ6M19HMXlLYUt2dnl3eVdFcWZHUS1DMzJ3WFpBNlJab3pKWi1YZEFVcFFzSGhhWS1Vb1RsYjRpSXNyRFVaV2Y0ZGxSbXBsTEQ2QXBFQnNza3BoMFVnSFNsdFpzZw?oc=5"
         }
       ],
-      "query": "onkologi"
+      "query": "hepatitt B"
     },
     {
-      "id": "38a2d8af4697",
-      "title": "Etter fallet ble den 39 år gamle kvinnen skadet av en skarp gjenstand som trengte gjennom tre av hennes indre organer. - Vietnam.vn",
-      "published": "2026-12-29T06:53:43+00:00",
-      "summary": "Etter fallet ble den 39 år gamle kvinnen skadet av en skarp gjenstand som trengte gjennom tre av hennes indre organer.&nbsp;&nbsp;Vietnam.vn",
+      "id": "02ffc42ccf00",
+      "title": "(+) Halvparten av sprøytebrukerne i Oslo var smittet. Så snudde alt - VårtOslo",
+      "published": "2026-12-29T17:17:30+00:00",
+      "summary": "(+) Halvparten av sprøytebrukerne i Oslo var smittet. Så snudde alt&nbsp;&nbsp;VårtOslo",
+      "sources": [
+        {
+          "name": "VårtOslo",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTFBkLWtMdjlQSmZYNmthSUdxMHhSY3dXWjNyLUJzcWFmZXQtQk1uekZEUXpDMWxEQkY1Z2ZtR1lfcDJNeFl5eW1POFhScWQxOTJPTlg4U25Cb0dvM2wwLWhaSlFkT01IRTNXNWlnVF9FeEJBcmVPWEFRT1dGTkt2YWF6b1EtYjRsZGNDSVFhelYxRmd0aXY4X2M5OWRQZE9obHdnZWVtclhtUGtVeXMwdDY5Uk5jOUNqbkhTSnFhNHQ3TjRTaHBjbg?oc=5"
+        }
+      ],
+      "query": "hepatitt B"
+    },
+    {
+      "id": "208f974efcdd",
+      "title": "5 helseforsikringer forventes i 2027 for å hjelpe folk med å redusere egenandeler. - Vietnam.vn",
+      "published": "2026-12-28T06:16:27+00:00",
+      "summary": "5 helseforsikringer forventes i 2027 for å hjelpe folk med å redusere egenandeler.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbDk1blNhZll1RVdPV3hsTEZlVFo4M25LeXMycjliQjJjUkpkblJTdkxEbURtX0NTOUV4OUp0T2Jnb2hoZ2xLaWYxWVhGb3QzUVptRTJGd1ZvVGhSYUcxSXRUakxwZWJRaVlNVUV5YTc4SUVoTlZSNGdYLUR4bWFaOUR0OHhDcmdnZ3E5VmVEWWFhZw?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVFhJcVdEcmdmellWZmhlQUZEMlJHRW10MkpORjJycmZUTUNDZUZTRnc5UmhZcTRic0tIVHgzbGJYVXljbi1nazNRdkxBNkM0WWROODdYVUtsS1BrS3ZEZWlNUzAyLXBCRXprU1RTVmctQW5QbWx0ek5jMzlaS1JiT0NBWXgxdVhXYWpOOTNfWUhQTFRoa29hTnJzSEx3T3VlNVdEWVNYVml2QQ?oc=5"
         }
       ],
-      "query": "peritonitt"
+      "query": "hepatitt B"
     },
     {
-      "id": "ad69383c5648",
-      "title": "En mannlig student, stresset over eksamenene, ble innlagt på sykehus med hull i magen. - Vietnam.vn",
-      "published": "2026-12-29T03:22:40+00:00",
-      "summary": "En mannlig student, stresset over eksamenene, ble innlagt på sykehus med hull i magen.&nbsp;&nbsp;Vietnam.vn",
+      "id": "49cfdd2d1cbb",
+      "title": "4000 år gammel menneskeknokkel skjulte en ukjent slektning av koppeviruset - Martin Cid Magazine",
+      "published": "2026-12-26T09:45:01+00:00",
+      "summary": "4000 år gammel menneskeknokkel skjulte en ukjent slektning av koppeviruset&nbsp;&nbsp;Martin Cid Magazine",
+      "sources": [
+        {
+          "name": "Martin Cid Magazine",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQN3NicGtXS1gwZjVzQ0xhREVRVGF2NWtFbVpUbHBoNnV3WFRoOWJPLUgzMnltSmQydHBTRFB2NlBkSXdXZndab3JqQ1NqODFLMG5leGxjY0FicnJFc3RweElYekozcHlERDRZWEZDZE9HTzBoc01ra250VFdwZHgyYzN5bmFpdEFZNEdPdk5WZ2k1VmFIOUJZbWo5VUVqTENNMER4V0o5aFdIVzc1ZUFrMQ?oc=5"
+        }
+      ],
+      "query": "hepatitt B"
+    },
+    {
+      "id": "52b98e666e96",
+      "title": "Selv etter å ha blitt frisk fra hepatitt C, er det fortsatt risiko for leverkreft? - Vietnam.vn",
+      "published": "2026-12-31T02:32:26+00:00",
+      "summary": "Selv etter å ha blitt frisk fra hepatitt C, er det fortsatt risiko for leverkreft?&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOd1h5N3NVU1RtUGN6SFoycHQxRHR5emVMR3FwQ1VXaTJqaDl0Q3plYmJxR1lYclc3bjcyRHFqMFNZS2ZmM2FZS0xyM183WXltc2phc253ZEVFTml3RzFMd1VNLXROTzYwRWlrVHdCZzA3M0JmRGp3WVQyN2d1bFZrdXFVWjFIZWFWaEhuN0ln?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPN2lUcXI3eFRFRV81MTVpWE1TSGFNc3JwYXUwRm9ndWVQSmFUUVlUOVRaSDV3aVRGQmFjWjlTakJpQUVHYzJiWjFRLUdMMFRUcVBQRmhPVEh1TTlGMW13QjdHRkdkQ1ZoQkJsTmFQbnNrbXJ6Z2pQdml5QjhwaThMa0FXZk5wdw?oc=5"
         }
       ],
-      "query": "peritonitt"
+      "query": "hepatitt C"
     },
     {
-      "id": "27724db34420",
-      "title": "Lege: Varseltegn på spiserørskreft mens man spiser, lett oversett. - Vietnam.vn",
-      "published": "2026-12-28T18:56:09+00:00",
-      "summary": "Lege: Varseltegn på spiserørskreft mens man spiser, lett oversett.&nbsp;&nbsp;Vietnam.vn",
+      "id": "125fe4d40795",
+      "title": "Før var éin av to smitta av sjukdommen – no har utviklinga snudd - NRK",
+      "published": "2026-12-28T16:38:38+00:00",
+      "summary": "Før var éin av to smitta av sjukdommen – no har utviklinga snudd&nbsp;&nbsp;NRK",
+      "sources": [
+        {
+          "name": "NRK",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLTNJX2ZQWHpwaTctMXNzckFuTWQ0UVJ0UGUwWVhOejNBc1lnVmVKRW9aNXJwcGhFOUhWSjNjbFk3SUE2RGJmYWlHUHJuREktVEoyWGpKTjAzMElycGt3bkVBdlJTR2syQW82RUdHT1BDT2hhdUlMV3pNY1V1NzM4VWRhb2prbnFBLTd0NnlZMzZZQ0hsOG9wdXhscjJ2TEk?oc=5"
+        }
+      ],
+      "query": "hepatitt C"
+    },
+    {
+      "id": "bb932e4eca17",
+      "title": "SISTE: Sørstatsrock legenden Gregg Allman er død - Rockman.no",
+      "published": "2026-12-27T08:00:00+00:00",
+      "summary": "SISTE: Sørstatsrock legenden Gregg Allman er død&nbsp;&nbsp;Rockman.no",
+      "sources": [
+        {
+          "name": "Rockman.no",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Zb2ktUGtwSGtydEpVcC1HOVItMDhkb1RyWjdOMVc2RHRuUkJ1Qmc2amJTS3JNRmU4WnowYXYtbEI5alVwSFNLOXNEOGxHWEkwU0tmakE2TW0yeGxxRVNPVlZudzhlR0ZPV3RfdS1LY1ZPRnpzbEHSAXtBVV95cUxNTDlBa29STUNja2ZIblBfenkxbmZ4V1VtR2FNVElHV1ptdERSa0ZmVl9OQzRwem5YYkVsSU9aOVlCdm1BV21EX05udjJLenlCbTdvSjhpMWMzSlRjMmdmaUJZQV9JRG1PSDJFLWkxWnRCVmZ1Ul9pWS04dHc?oc=5"
+        }
+      ],
+      "query": "hepatitt C"
+    },
+    {
+      "id": "95023d9f29b2",
+      "title": "En 29 år gammel mann ble knust av en fallende kran mens han kjørte motorsykkelen sin, og pådro seg et beinbrudd og en sprukket lever. - Vietnam.vn",
+      "published": "2027-01-01T09:25:27+00:00",
+      "summary": "En 29 år gammel mann ble knust av en fallende kran mens han kjørte motorsykkelen sin, og pådro seg et beinbrudd og en sprukket lever.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNajREandEM2NkUmNqRDJjTWZsZ2JTQjJZUkJtZFh3NkpFeERfeEJGMGkzY1VYSkh0OVI0N0w3SEVKZ0tIWVdrQkZYMTdzNTlhV1ZmRzlMVVhiSmw0S0Z0WXZhcHNEWXRJVmVnUUJFNVVqNGRXMHdTbVVwUUtTSTBrVlBIbHRQc3pOdnRwcWYzaHpmUQ?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNb1FKWFNTNU1la0tUaTNmT2dmZDdSOWxvakRxTE13TEl2c3hDMmFWZnFULS1hRXh1S0FaM09hZllvdjFQejBVQmN6bTQ0UVVscDNYSHVKbjg5bmxqOHNBcDVGR2czWFNFa01UMGgzTkRYUmlLYnY0WG1BZW9qeXNOQmtRMnlkeFZOQkp5QnpyaHg2a0ZkdVdLZl9n?oc=5"
         }
       ],
-      "query": "plateepitelkarsinom"
+      "query": "hjerneblødning"
     },
     {
-      "id": "2b51deac32bc",
-      "title": "Etter å ha lidd av en blomkållignende utvekst i fire år, ble mannen sjokkert da han oppdaget at han hadde kreft i kjønnsområdet. - Vietnam.vn",
-      "published": "2026-12-28T06:11:08+00:00",
-      "summary": "Etter å ha lidd av en blomkållignende utvekst i fire år, ble mannen sjokkert da han oppdaget at han hadde kreft i kjønnsområdet.&nbsp;&nbsp;Vietnam.vn",
+      "id": "b1347671fcd2",
+      "title": "Ho Chi Minh-byen slår sammen et 32 ​​år gammelt medisinske senter med Gia Dinh People's Hospital. - Vietnam.vn",
+      "published": "2027-01-01T09:20:54+00:00",
+      "summary": "Ho Chi Minh-byen slår sammen et 32 ​​år gammelt medisinske senter med Gia Dinh People's Hospital.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVE1BRk9MeVNIUm5Ybko3QW5EblZCMkdadHF6MzJHS3lhOHMxdzhHd0FwN2pxREN4QnNVR1pxbll5TGRmZHBYZkdwc0Y3aEdWZExFWTh2VjgwdU8yX3NhYzFlU0N1dk9MQVNhWld1NTdmMElKNGNpUmt2U2I1dTlEQXhJazhGVDNyc2dWdUJUbU5BUUJBZTN5Y2FVZU5DXzdWVGE2TUZDTnc5NmY5b1VvWg?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOV3dIWFpjakxaTkI2UDY0ZFc4bF90MVR4U25ndGg4SEEwbVNPU0pCWVFvamZ2aF82QmxtVnNNaXdGTXQwX3BiSDF4cGVjbmJyb1g1YjhydTA4a3BQSDlDMnZBYUs4UThKaTZqSHowSW9hTW9MckpwbkJCM3pLZjhWSTJ6WXJoY0J4SkRPdWd0dU81QWFIVkRWRlJKTk44NEV0?oc=5"
         }
       ],
-      "query": "plateepitelkarsinom"
+      "query": "hjerneblødning"
+    },
+    {
+      "id": "11a73f5b0701",
+      "title": "Vær oppmerksom på viral encefalitt hos små barn. - Vietnam.vn",
+      "published": "2027-01-01T09:05:35+00:00",
+      "summary": "Vær oppmerksom på viral encefalitt hos små barn.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBsZlhTZkduZ0hpRzlLT3pORW1JYi12ay1UTXNFVjd4dFhtc1FJU2d4WFIyS2hJRy1SNC14Z0Y3UjhJa1RhTldVSUFKZ0Ztd25aYzBHZXlqV1dzc182VXdvN1c2UXFMN1BreEpTQg?oc=5"
+        }
+      ],
+      "query": "hjerneblødning"
+    },
+    {
+      "id": "3c9ad1480588",
+      "title": "Forskning: De fantastiske fordelene med rask gange i bare 5 minutter om dagen for eldre voksne. - Vietnam.vn",
+      "published": "2027-01-01T08:42:58+00:00",
+      "summary": "Forskning: De fantastiske fordelene med rask gange i bare 5 minutter om dagen for eldre voksne.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNXdsQ2ZMS2k1cC02V3g4NWZLZ2FCeXYtS041WDdyQVhWZXFidWRxcnlMRk1WVUZNUXJ1WHgtWExKdmM4b1ZPbTB2RDRMLVZLemMta3dyRVIzSGZxc0pvd3lmLXQ1TXFvZVFadmlOdGFnVkV1R2hPaVZSZnBTc0RlM0xJZFRLcm92M2ZVZFU4aVRBNjlacEdWdGxGNy1pcS12ZWc?oc=5"
+        }
+      ],
+      "query": "hjerneblødning"
+    },
+    {
+      "id": "b9703d1fb860",
+      "title": "Pneumothorax kan forekomme hos unge, friske individer. - Vietnam.vn",
+      "published": "2027-01-01T08:42:53+00:00",
+      "summary": "Pneumothorax kan forekomme hos unge, friske individer.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQXh1alVleHNCaTZGT3BUelBhTmR1UVYzU1ZZT0s5dmIzUVR3MnBtcFZQemM4Q2g0b1RtSWdBMmNHNk0zV08wMEUyVV9TYm14YTJPY01nVUQ2eUl6aFlCeTdmUldicUFHc01rVElZYkVkRWZoZDVTZlRYeDYtVnR5NWNRb3NPWHM?oc=5"
+        }
+      ],
+      "query": "hjerneblødning"
+    },
+    {
+      "id": "db77a9a2dd33",
+      "title": "Redder livet til en kritisk syk for tidlig født baby under transport til sykehuset. - Vietnam.vn",
+      "published": "2027-01-01T08:42:51+00:00",
+      "summary": "Redder livet til en kritisk syk for tidlig født baby under transport til sykehuset.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOc0tXM1NpRE1zMXN2VGktMjA1Zm9DOWpMRXczWExNeXdYUG5MX0lUOG9saXlvV053a203MXVwazZubkRIVlpWd2RINWVYRFpHSHYxYm1PcDE2SlV2c3ZfX3Y4azNnNWo1eGVCWTVyUk44SlFyRWQ5YU9yMU4tVHhfTmR6WmRYT0tvRGRoT3RR?oc=5"
+        }
+      ],
+      "query": "hjerneblødning"
+    },
+    {
+      "id": "231207e4815e",
+      "title": "Hvor farlig er HSV-indusert encefalitt og meningitt? - Vietnam.vn",
+      "published": "2027-01-01T07:48:48+00:00",
+      "summary": "Hvor farlig er HSV-indusert encefalitt og meningitt?&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CQW1jd2F0TXhqQVUwWkp6VzJUUkxyOTd4anRQUnNxQmhiZjBqZ2xQVGFTNGJya3hJLTVpako2VUl6OXpBdWZhenhQR3JBZWZjX3lVUnBMUVZkRXc0LWJPRndVR0hLbGVheVV4SnBvX0t6VVFRazRHM2YwQzJkVms?oc=5"
+        }
+      ],
+      "query": "hjerneblødning"
+    },
+    {
+      "id": "2b4098effedf",
+      "title": "En 27 år gammel mann fikk en hjerneblødning på grunn av en årsak som unge mennesker ofte overser. - Vietnam.vn",
+      "published": "2027-01-01T04:14:35+00:00",
+      "summary": "En 27 år gammel mann fikk en hjerneblødning på grunn av en årsak som unge mennesker ofte overser.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVzhXdnpGLTZaQU5VNU5iXzJYM0dSWHBORl9mZXFjcjNTajByMDYxbzRMTGlsZGoyYklKYlcyVXc3aTByYWhMaVZ1amtlSm4wdUpVWFg2M0xfdUhaVnVaaFRSMm1PdlNqRnZQbm9uV0F5aWg2ZnBfbTl5Q1B4NTVlbFJ4OUcwSGVScGlVTURRTEhRV2hWd01hTG9oRmF3dw?oc=5"
+        }
+      ],
+      "query": "hjerneblødning"
+    },
+    {
+      "id": "934289fe3e23",
+      "title": "Barn blir gjentatte ganger innlagt på sykehus på grunn av hjerneslag. - Vietnam.vn",
+      "published": "2026-12-31T11:04:58+00:00",
+      "summary": "Barn blir gjentatte ganger innlagt på sykehus på grunn av hjerneslag.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE13LVRZb1dUT0lGZW5xV0ppSXpLMHNYblZWNEw4UVJ2ZlN2NGFpWUswdXlxZUlDRnE1b3BNWjZnMnFqOWJPemVpelpWRFp3OFdOQWVDZGQwSHZNVkpCZUNyc29yeTg5Y0ltZXB3ODFGcHJRdw?oc=5"
+        }
+      ],
+      "query": "hjerneblødning"
+    },
+    {
+      "id": "eff6c24bf7a4",
+      "title": "Krim, Vold | Voldsmann fortsatt løs: – Vi har identifisert mulig gjerningsperson - Østlands-Posten",
+      "published": "2026-12-29T08:29:41+00:00",
+      "summary": "Krim, Vold | Voldsmann fortsatt løs: – Vi har identifisert mulig gjerningsperson&nbsp;&nbsp;Østlands-Posten",
+      "sources": [
+        {
+          "name": "Østlands-Posten",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUUdiOHpCR2xmZU95X2d5VFRyREVaZWZpWktTUTFNbEZuSUhKZXJGNW5ZdUphc1lRWC01b2lDaGtXam5fdGRpV3FzM2JEajU5RjBaelNFSXhjajgxbXVyWHhKcVZGbUdpY3hpV2F3cXdyUHFqTHFIbmstNnB5SEFOZVpSMXJyMXUtazlTWFVsNzFpVkhnNUdldENaYnI?oc=5"
+        }
+      ],
+      "query": "hjerneblødning"
+    },
+    {
+      "id": "f25201686223",
+      "title": "To 11-åringer får hjerneslag i rask rekkefølge; leger advarer om tegn som lett blir oversett. - Vietnam.vn",
+      "published": "2026-12-31T07:53:21+00:00",
+      "summary": "To 11-åringer får hjerneslag i rask rekkefølge; leger advarer om tegn som lett blir oversett.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRk5VWkNaUm5DbE80VUdiNU5oeWZrUFNRNDBVVEdTRXJhWWlmdHJtRmdkSHpOaUxxcGJSOWhLMk9LY19GeUk0ZktXNTB4QkpQWFhQTktCZFhrS283SHpzcDgycFJhQXN4cGlFUi1vXzl0bEJnalFHTVRrUkR0U1IxVUxkMEM0RTlVdDd6MGc0cW9mMGZRaUE?oc=5"
+        }
+      ],
+      "query": "hjerneinfarkt"
     }
   ]
 }

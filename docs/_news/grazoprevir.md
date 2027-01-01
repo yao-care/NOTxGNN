@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Grazoprevir. 10 predikerte indikasjoner."
 permalink: /news/grazoprevir/
-last_modified_at: 2026-12-24
+last_modified_at: 2027-01-01
 ---
 
 # Nyheter om Grazoprevir
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-24
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Grazoprevir?">
-<strong>Grazoprevir</strong> har for tiden <strong>7 nyhetssaker</strong> og 10 predikerte indikasjoner.
+<strong>Grazoprevir</strong> har for tiden <strong>8 nyhetssaker</strong> og 10 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Grazoprevir med de sis
 <p><a href="{{ '/drugs/grazoprevir/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (7)
+## Relaterte nyheter (8)
+
+### [Forebygg proaktivt farene ved skrumplever og leverkreft fra hepatitt B.](https://news.google.com/rss/articles/CBMijwFBVV95cUxPZDNNbG9QNHozN1hIWEhkZkppR3VCc1llVnNneHJWN1IwNjJmR0hYUHA3VFZVVWE3RDl3N2wtOHVlZ3h1V2dUeTIxTnlFYTFsWmZKTmt5UEV4N2M4ZTZvSkVVUXJqOTRBMmJpOHNpWXRZRnFTNjdsTVVnMTdpLUVvZzJTbXoxdTBQbUZKN0V3Yw?oc=5)
+
+2027-01-01 <span class="news-indication-tag">hepatitt B</span>
+
+<span class="news-basis">Sammenheng: “hepatitt B” → predikert indikasjon «hepatitt B-virusinfeksjon (hepatitis B virus infection)» (L5)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxPZDNNbG9QNHozN1hIWEhkZkppR3VCc1llVnNneHJWN1IwNjJmR0hYUHA3VFZVVWE3RDl3N2wtOHVlZ3h1V2dUeTIxTnlFYTFsWmZKTmt5UEV4N2M4ZTZvSkVVUXJqOTRBMmJpOHNpWXRZRnFTNjdsTVVnMTdpLUVvZzJTbXoxdTBQbUZKN0V3Yw?oc=5)
+
+---
 
 ### [Få kontroll på hepatitt B før det er for sent.](https://news.google.com/rss/articles/CBMic0FVX3lxTE14aG9xcHpTM0J2bXZJODZDZ2tBWTNLZzJWWnZNN0JPNXZnVk1ISTJQSVJGVnBjRzNYSnhfSkZNc3l0SVVXN0lNZjZVUzJpcWR1a0pTYVpHY3Q2REZjbm9BcnhBdWFhZnNsUjhFRGI1M1FnTEE?oc=5)
 

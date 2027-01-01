@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Pegaspargase. 7 predikerte indikasjoner."
 permalink: /news/pegaspargase/
-last_modified_at: 2026-12-29
+last_modified_at: 2027-01-01
 ---
 
 # Nyheter om Pegaspargase
@@ -40,6 +40,16 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Pegaspargase med de si
 </div>
 
 ## Relaterte nyheter (50)
+
+### [Proaktive helsekontroller kan bidra til å oppdage kreft tidlig.](https://news.google.com/rss/articles/CBMifkFVX3lxTE9hRVdzZUR6bjdqdnVUTVI5NFBlbHFKYk1VeHN0TFdUMGdEaXJ3M2V0UGtpNGdwMmVCTlRDUVdBOXJXazhEYXFmaFNkWklzVzlBMldWLXlabGl5R1M4dU1xN21KZFJWbE90YTBjUzNxZmRGRlYyc3RkXzk0M0hiQQ?oc=5)
+
+2026-12-31 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «lymphoid neoplasm» (L1), predikert indikasjon «Hodgkins lymfom (Hodgkins lymphoma)» (L1)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTE9hRVdzZUR6bjdqdnVUTVI5NFBlbHFKYk1VeHN0TFdUMGdEaXJ3M2V0UGtpNGdwMmVCTlRDUVdBOXJXazhEYXFmaFNkWklzVzlBMldWLXlabGl5R1M4dU1xN21KZFJWbE90YTBjUzNxZmRGRlYyc3RkXzk0M0hiQQ?oc=5)
+
+---
 
 ### [Det første landet som lisensierer alfastrålingsteknologi for behandling av kreft i bukspyttkjertelen.](https://news.google.com/rss/articles/CBMinAFBVV95cUxOZS1hV0ZycG1SQlZwSHh1M0FrWTRYQzE1QUlFTVE0T0RnX3VKaUhERmJBWGVoR3p6cEV1WFFzTlphNDFSYUZhWFdKQ0d5a2gxdFFhWUpsRWE3clU1Zl9IbmNaRVEyN0FyZk9FX2hXN2k2bnAtdW8zMjhmQ2p4RlNvSC1ZWFJNNmFSWWFIMThrbi0ydEd0WVRUUTVtQ08?oc=5)
 
@@ -528,16 +538,6 @@ Kilde: [Drammens Tidende](https://news.google.com/rss/articles/CBMiogFBVV95cUxQT
 <span class="news-basis">Sammenheng: “svulst” → predikert indikasjon «lymphoid neoplasm» (L1), predikert indikasjon «Hodgkins lymfom (Hodgkins lymphoma)» (L1)</span>
 
 Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPelFBY3JMVzVJT3ZQQWkwWXhMTXpyUFFYbUV0TFM3RVo5c2k0SUFmaUpCakVObndxeXhHd1ZramVDdmExbldQRlJTUDlQRTJwMkpFV2hvVWZvS0lORGlhM3E5cUdZTG1KSk44clltLXg0bFF5OWRXdllEeDNEcmpBOWZ2VWVuYktIdUVkUExmU3JFeHo5aDVNOU51SXh2WkJWd0VPMDc0R3RSaHdjRDJodm1hRU02ZEZK?oc=5)
-
----
-
-### [Etter å ha avføring bare én gang hver tredje dag, avdekket en medisinsk undersøkelse kreft i en alder av 32 år.](https://news.google.com/rss/articles/CBMijgFBVV95cUxONjNTc0trM0FDNHVVbkxiMTJDdnZpOHpJUWRfOGxyWEZ5U1htR2tJeGVDdkFHTmF4ekRVT19QTTJPb3FKOXI4X0Q1UlhZNXQ2SzRzcUU3MjQ3ckRWMFZ2dFpwdEhjQXZhZVFFVzhxeEcxRWloX3pFdVVPLWhjLWhPNVBGQmVPVTY5dWhsdEJB?oc=5)
-
-2026-12-04 <span class="news-indication-tag">kreft</span>
-
-<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «lymphoid neoplasm» (L1), predikert indikasjon «Hodgkins lymfom (Hodgkins lymphoma)» (L1)</span>
-
-Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMijgFBVV95cUxONjNTc0trM0FDNHVVbkxiMTJDdnZpOHpJUWRfOGxyWEZ5U1htR2tJeGVDdkFHTmF4ekRVT19QTTJPb3FKOXI4X0Q1UlhZNXQ2SzRzcUU3MjQ3ckRWMFZ2dFpwdEhjQXZhZVFFVzhxeEcxRWloX3pFdVVPLWhjLWhPNVBGQmVPVTY5dWhsdEJB?oc=5)
 
 ---
 

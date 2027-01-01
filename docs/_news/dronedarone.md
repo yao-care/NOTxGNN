@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Dronedarone. 9 predikerte indikasjoner."
 permalink: /news/dronedarone/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Nyheter om Dronedarone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Dronedarone?">
-<strong>Dronedarone</strong> har for tiden <strong>49 nyhetssaker</strong> og 9 predikerte indikasjoner.
+<strong>Dronedarone</strong> har for tiden <strong>50 nyhetssaker</strong> og 9 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Dronedarone med de sis
 <p><a href="{{ '/drugs/dronedarone/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (49)
+## Relaterte nyheter (50)
+
+### [Barn blir gjentatte ganger innlagt på sykehus på grunn av hjerneslag.](https://news.google.com/rss/articles/CBMickFVX3lxTE13LVRZb1dUT0lGZW5xV0ppSXpLMHNYblZWNEw4UVJ2ZlN2NGFpWUswdXlxZUlDRnE1b3BNWjZnMnFqOWJPemVpelpWRFp3OFdOQWVDZGQwSHZNVkpCZUNyc29yeTg5Y0ltZXB3ODFGcHJRdw?oc=5)
+
+2026-12-31 <span class="news-indication-tag">hjerneslag</span>
+
+<span class="news-basis">Sammenheng: “hjerneslag” → predikert indikasjon «hjerneslag (stroke disorder)» (L4)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMickFVX3lxTE13LVRZb1dUT0lGZW5xV0ppSXpLMHNYblZWNEw4UVJ2ZlN2NGFpWUswdXlxZUlDRnE1b3BNWjZnMnFqOWJPemVpelpWRFp3OFdOQWVDZGQwSHZNVkpCZUNyc29yeTg5Y0ltZXB3ODFGcHJRdw?oc=5)
+
+---
+
+### [To 11-åringer får hjerneslag i rask rekkefølge; leger advarer om tegn som lett blir oversett.](https://news.google.com/rss/articles/CBMilgFBVV95cUxQRk5VWkNaUm5DbE80VUdiNU5oeWZrUFNRNDBVVEdTRXJhWWlmdHJtRmdkSHpOaUxxcGJSOWhLMk9LY19GeUk0ZktXNTB4QkpQWFhQTktCZFhrS283SHpzcDgycFJhQXN4cGlFUi1vXzl0bEJnalFHTVRrUkR0U1IxVUxkMEM0RTlVdDd6MGc0cW9mMGZRaUE?oc=5)
+
+2026-12-31 <span class="news-indication-tag">hjerneslag</span>
+
+<span class="news-basis">Sammenheng: “hjerneslag” → predikert indikasjon «hjerneslag (stroke disorder)» (L4)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxQRk5VWkNaUm5DbE80VUdiNU5oeWZrUFNRNDBVVEdTRXJhWWlmdHJtRmdkSHpOaUxxcGJSOWhLMk9LY19GeUk0ZktXNTB4QkpQWFhQTktCZFhrS283SHpzcDgycFJhQXN4cGlFUi1vXzl0bEJnalFHTVRrUkR0U1IxVUxkMEM0RTlVdDd6MGc0cW9mMGZRaUE?oc=5)
+
+---
 
 ### [Ikke gå glipp av det gylne vinduet for nevrologiske nødsituasjoner og hjerneslag-nødsituasjoner når været blir kaldt.](https://news.google.com/rss/articles/CBMitAFBVV95cUxQaGFRNjZnT0tVRkpNa1JPSmpPcmp3dWtSOEJkSUc4eXF5TVNXcFRCbjJCUmhvaEZ4ejIwa1lJRjRVWmhyeHR4YTdMTlBGbEFSWC1tS25NQkVkcHBEaHgxSmI3QnI4SVFMVGROWEY4ZE41WVpUZjlaWHRodmlWTDlSMDJGYTFQcDN6UjZVczA2Nm5obFNtLXR4M1RhNnFvUnpRQkhaZE1QVTNBN0JpdC13YUlIc3A?oc=5)
 
@@ -520,16 +540,6 @@ Kilde: [Porsgrunns Dagblad](https://news.google.com/rss/articles/CBMingFBVV95cUx
 <span class="news-basis">Sammenheng: “slag” → predikert indikasjon «hjerneslag (stroke disorder)» (L4)</span>
 
 Kilde: [Statsforvalteren.no](https://news.google.com/rss/articles/CBMijAFBVV95cUxQWWdHOERmaTlKbzh2eElwbHl2ZVlnLUNCLXVJdVRQZGtCOGJiZ2U3cktHZk9ybVYtelBWVG4tWXFyOGwwYmpYMTNVN3pIUVhibjFzWEwyQ2hGWEt6U1ZzelFQYV9ndzZHbVVTVEhlNmlVaGhMOHJNRElJUlowV3RlamhkYzAzV09DYk5lRQ?oc=5)
-
----
-
-### [Biljard: Vietnamesisk spiller overrasker med en rekke imponerende slag på åpningsdagen av VM i Egypt.](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOUowZkIzYlJWMmV2dWV0RWVaMC14UmxJcDdTQXlvaHlIZzdrQ0hWSHgyQkRSbFhFTmxfQklob0VsNHg2OXNudVVCaUhaOVlEN21WdzA0TkFia2FRQzNwek9Ic2VBcXZFTW01OTZuZnpYdXJiUV9TU0tGV0pMcHBkNl9adTlKN1ZuWUZpMFlnVDE5ZmYzeW4ySUsyN3ZHQ19sRl9XQlVaV2hlUQ?oc=5)
-
-2026-12-08 <span class="news-indication-tag">slag</span>
-
-<span class="news-basis">Sammenheng: “slag” → predikert indikasjon «hjerneslag (stroke disorder)» (L4)</span>
-
-Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOUowZkIzYlJWMmV2dWV0RWVaMC14UmxJcDdTQXlvaHlIZzdrQ0hWSHgyQkRSbFhFTmxfQklob0VsNHg2OXNudVVCaUhaOVlEN21WdzA0TkFia2FRQzNwek9Ic2VBcXZFTW01OTZuZnpYdXJiUV9TU0tGV0pMcHBkNl9adTlKN1ZuWUZpMFlnVDE5ZmYzeW4ySUsyN3ZHQ19sRl9XQlVaV2hlUQ?oc=5)
 
 ---
 

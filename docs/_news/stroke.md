@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om hjerneslag (stroke)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om hjerneslag (stroke). 49 saker, 1 relaterte legemidler."
+description: "Helsenyheter om hjerneslag (stroke). 50 saker, 1 relaterte legemidler."
 permalink: /news/stroke/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
 # Nyheter om hjerneslag (stroke)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om hjerneslag (stroke)?">
-<strong>hjerneslag (stroke)</strong> har for tiden <strong>49 nyhetssaker</strong> og 1 relaterte legemidler.
+<strong>hjerneslag (stroke)</strong> har for tiden <strong>50 nyhetssaker</strong> og 1 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">
@@ -30,7 +30,23 @@ Denne siden samler de siste helsenyhetene om «hjerneslag» og viser separat leg
 </ul>
 </div>
 
-## Relaterte nyheter (49)
+## Relaterte nyheter (50)
+
+### [Barn blir gjentatte ganger innlagt på sykehus på grunn av hjerneslag.](https://news.google.com/rss/articles/CBMickFVX3lxTE13LVRZb1dUT0lGZW5xV0ppSXpLMHNYblZWNEw4UVJ2ZlN2NGFpWUswdXlxZUlDRnE1b3BNWjZnMnFqOWJPemVpelpWRFp3OFdOQWVDZGQwSHZNVkpCZUNyc29yeTg5Y0ltZXB3ODFGcHJRdw?oc=5)
+
+2026-12-31
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMickFVX3lxTE13LVRZb1dUT0lGZW5xV0ppSXpLMHNYblZWNEw4UVJ2ZlN2NGFpWUswdXlxZUlDRnE1b3BNWjZnMnFqOWJPemVpelpWRFp3OFdOQWVDZGQwSHZNVkpCZUNyc29yeTg5Y0ltZXB3ODFGcHJRdw?oc=5)
+
+---
+
+### [To 11-åringer får hjerneslag i rask rekkefølge; leger advarer om tegn som lett blir oversett.](https://news.google.com/rss/articles/CBMilgFBVV95cUxQRk5VWkNaUm5DbE80VUdiNU5oeWZrUFNRNDBVVEdTRXJhWWlmdHJtRmdkSHpOaUxxcGJSOWhLMk9LY19GeUk0ZktXNTB4QkpQWFhQTktCZFhrS283SHpzcDgycFJhQXN4cGlFUi1vXzl0bEJnalFHTVRrUkR0U1IxVUxkMEM0RTlVdDd6MGc0cW9mMGZRaUE?oc=5)
+
+2026-12-31
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMilgFBVV95cUxQRk5VWkNaUm5DbE80VUdiNU5oeWZrUFNRNDBVVEdTRXJhWWlmdHJtRmdkSHpOaUxxcGJSOWhLMk9LY19GeUk0ZktXNTB4QkpQWFhQTktCZFhrS283SHpzcDgycFJhQXN4cGlFUi1vXzl0bEJnalFHTVRrUkR0U1IxVUxkMEM0RTlVdDd6MGc0cW9mMGZRaUE?oc=5)
+
+---
 
 ### [Ikke gå glipp av det gylne vinduet for nevrologiske nødsituasjoner og hjerneslag-nødsituasjoner når været blir kaldt.](https://news.google.com/rss/articles/CBMitAFBVV95cUxQaGFRNjZnT0tVRkpNa1JPSmpPcmp3dWtSOEJkSUc4eXF5TVNXcFRCbjJCUmhvaEZ4ejIwa1lJRjRVWmhyeHR4YTdMTlBGbEFSWC1tS25NQkVkcHBEaHgxSmI3QnI4SVFMVGROWEY4ZE41WVpUZjlaWHRodmlWTDlSMDJGYTFQcDN6UjZVczA2Nm5obFNtLXR4M1RhNnFvUnpRQkhaZE1QVTNBN0JpdC13YUlIc3A?oc=5)
 
@@ -413,14 +429,6 @@ Kilde: [Porsgrunns Dagblad](https://news.google.com/rss/articles/CBMingFBVV95cUx
 2026-12-08
 
 Kilde: [Statsforvalteren.no](https://news.google.com/rss/articles/CBMijAFBVV95cUxQWWdHOERmaTlKbzh2eElwbHl2ZVlnLUNCLXVJdVRQZGtCOGJiZ2U3cktHZk9ybVYtelBWVG4tWXFyOGwwYmpYMTNVN3pIUVhibjFzWEwyQ2hGWEt6U1ZzelFQYV9ndzZHbVVTVEhlNmlVaGhMOHJNRElJUlowV3RlamhkYzAzV09DYk5lRQ?oc=5)
-
----
-
-### [Biljard: Vietnamesisk spiller overrasker med en rekke imponerende slag på åpningsdagen av VM i Egypt.](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOUowZkIzYlJWMmV2dWV0RWVaMC14UmxJcDdTQXlvaHlIZzdrQ0hWSHgyQkRSbFhFTmxfQklob0VsNHg2OXNudVVCaUhaOVlEN21WdzA0TkFia2FRQzNwek9Ic2VBcXZFTW01OTZuZnpYdXJiUV9TU0tGV0pMcHBkNl9adTlKN1ZuWUZpMFlnVDE5ZmYzeW4ySUsyN3ZHQ19sRl9XQlVaV2hlUQ?oc=5)
-
-2026-12-08
-
-Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOUowZkIzYlJWMmV2dWV0RWVaMC14UmxJcDdTQXlvaHlIZzdrQ0hWSHgyQkRSbFhFTmxfQklob0VsNHg2OXNudVVCaUhaOVlEN21WdzA0TkFia2FRQzNwek9Ic2VBcXZFTW01OTZuZnpYdXJiUV9TU0tGV0pMcHBkNl9adTlKN1ZuWUZpMFlnVDE5ZmYzeW4ySUsyN3ZHQ19sRl9XQlVaV2hlUQ?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om diabetes (diabetes mellitus)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om diabetes (diabetes mellitus). 9 saker, 14 relaterte legemidler."
+description: "Helsenyheter om diabetes (diabetes mellitus). 8 saker, 14 relaterte legemidler."
 permalink: /news/diabetes-mellitus/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-01
 ---
 
 # Nyheter om diabetes (diabetes mellitus)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om diabetes (diabetes mellitus)?">
-<strong>diabetes (diabetes mellitus)</strong> har for tiden <strong>9 nyhetssaker</strong> og 14 relaterte legemidler.
+<strong>diabetes (diabetes mellitus)</strong> har for tiden <strong>8 nyhetssaker</strong> og 14 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ Denne siden samler de siste helsenyhetene om «diabetes» og viser separat legem
 </ul>
 </div>
 
-## Relaterte nyheter (9)
+## Relaterte nyheter (8)
 
 ### [Deilige retter til Tet (månårsnyttår) som personer med hjerte- og karsykdommer og diabetes bør spise med måte.](https://news.google.com/rss/articles/CBMijAFBVV95cUxOOFphcmtBZTZwWnN0U0pLdTBFcE5vTHUtbUhqU1E4UmM3MU9EQ0k5YmZFRUFrYlhQSGFueVhOSDZuellJQUxzWUZwU1hNUG1vZ2VrXzQxYTJkSzJFZHpienZWTzJPd1FVVmNTNXZBVXdBLUlBRE16WXkxY3J3dHNrMlJXU0ExemtSQXd3Tg?oc=5)
 
@@ -99,14 +99,6 @@ Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxNSmp0NFd
 2026-12-09
 
 Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMijAFBVV95cUxPZjB6dV9kNjQ2d3RyWWNPMG5keVlYWEhWTlkwWUZoUkxnSG1KU2RycEpzbDUzUzVaRE1FM0JhVUE3U3FZR093dUpITlJNQnBNNG55d0RoNDc2QXM5Y3JLOGJZNk01UmVHVDBRbHpMdnhEUk0xTjV5aksxRHVtYnpPS3hCVExLR3lhV2Y2Yg?oc=5)
-
----
-
-### [Kroppsformen kan avsløre om du er utsatt for hjertesykdom og diabetes, viser ny studie - Illustrert Vitenskap](https://news.google.com/rss/articles/CBMirgFBVV95cUxNdEt5VmxwZ1JhM21XN04tT2FHekVGM0Rmc1FSNFhFc3EtWXRHRW5mMldhMkNIaThZQVVHSUc4c0JlZGZKdXM1RG5BMlUzYXpuT2Z5b2tUQjhiWkZNQTRrTzhTQmdiQmt0LUtnSU1QYk5jZXNVNkV5aGY2WUlJeDRQN053a1R3M21NNTN3c2JadFZHUEI1R3J4ZUFWMF81STdrRVJXN2ZndkpqSDRFS2c?oc=5)
-
-2026-12-02
-
-Kilde: [Illustrert Vitenskap](https://news.google.com/rss/articles/CBMirgFBVV95cUxNdEt5VmxwZ1JhM21XN04tT2FHekVGM0Rmc1FSNFhFc3EtWXRHRW5mMldhMkNIaThZQVVHSUc4c0JlZGZKdXM1RG5BMlUzYXpuT2Z5b2tUQjhiWkZNQTRrTzhTQmdiQmt0LUtnSU1QYk5jZXNVNkV5aGY2WUlJeDRQN053a1R3M21NNTN3c2JadFZHUEI1R3J4ZUFWMF81STdrRVJXN2ZndkpqSDRFS2c?oc=5)
 
 ---
 
