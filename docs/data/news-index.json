@@ -1,6 +1,6 @@
 {
-  "generated": "2027-01-01T12:39:47.824368+00:00",
-  "count": 281,
+  "generated": "2027-01-01T20:57:54.114675+00:00",
+  "count": 279,
   "news": [
     {
       "id": "f2f1469337fe",
@@ -13445,46 +13445,6 @@
       ]
     },
     {
-      "id": "740431e12c4a",
-      "title": "Geografiske forskjeller i ADHD-tilbudet - Tidsskrift for Den norske legeforening",
-      "published": "2026-12-02T14:15:35+00:00",
-      "sources": [
-        {
-          "name": "Tidsskrift for Den norske legeforening",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONm80cFpjSVFETlkzS285dnJTUndVeTF5bEtyWVhsOXpTbHh6NmhRclFTMnJuY0cycm5ZbGhxOVBLcUo4R2h1aldGYmZnN0NRQTViVlRBTTVnUWstbVp6YjExb0dwY2J2ZUwtc2JOdFdzNTMwNWJONzRCR3lkTUhvU1pRUDU?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "attention deficit-hyperactivity disorder",
-          "keyword": "ADHD",
-          "related_drugs": [
-            {
-              "slug": "bupropion",
-              "name": "Bupropion",
-              "url": "/drugs/bupropion/"
-            },
-            {
-              "slug": "pitolisant",
-              "name": "Pitolisant",
-              "url": "/drugs/pitolisant/"
-            },
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            },
-            {
-              "slug": "solriamfetol",
-              "name": "Solriamfetol",
-              "url": "/drugs/solriamfetol/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "c79aef0707b0",
       "title": "Lam Dong-provinsen utvikler en plan for å fremme og markedsføre turisme i utenlandske markeder.",
       "published": "2026-12-03T12:02:16+00:00",
@@ -13652,46 +13612,6 @@
         {
           "name": "Ságat",
           "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOc1pSQm85VE5yTVFMSzBLWkVUM0Z1a1lOU2IxWDdXYnJfTHg0c0ZPMVVXeS00QTloblk0R2R6Y29nOGZnc05HU0hEWXBXTExnS0hfZ3U3UEFVOGVaRkhzdXA1eGlCa19QQm5KOHluc0RBV0lxc1c4aG1mOUdHNlJ4LTdvWVQ1V0U?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pla2g6-associated neurodegeneration",
-          "keyword": "PLAN",
-          "related_drugs": [
-            {
-              "slug": "entacapone",
-              "name": "Entacapone",
-              "url": "/drugs/entacapone/"
-            },
-            {
-              "slug": "rasagiline",
-              "name": "Rasagiline",
-              "url": "/drugs/rasagiline/"
-            },
-            {
-              "slug": "safinamide",
-              "name": "Safinamide",
-              "url": "/drugs/safinamide/"
-            },
-            {
-              "slug": "tolcapone",
-              "name": "Tolcapone",
-              "url": "/drugs/tolcapone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "447cf9187157",
-      "title": "Lekket USA-plan for Arktis – tre allierte får klar beskjed - ABC Nyheter",
-      "published": "2026-12-02T19:57:13+00:00",
-      "sources": [
-        {
-          "name": "ABC Nyheter",
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeGMyR2piQnBFX2pkcEdUcFB2SVFJREEyb05FZENtcnZleWplMWgwOW1CVnNKQ2hSUlFoWnRVQlFVU3RGNXh0Z3hONVJNR1dKOWJacHVQbUJVRjREdDRXM21kWlctWFh6bXl1N2FZQVkwZ0l2X2tBeklrT1Y4bVpjYkljbTdlb1V4VVVFcFNHTDFGRmFZZFI1SnJCOGJRYVU?oc=5"
         }
       ],
       "keywords": [

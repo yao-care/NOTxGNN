@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Tolcapone. 10 predikerte indikasjoner."
 permalink: /news/tolcapone/
-last_modified_at: 2026-12-18
+last_modified_at: 2027-01-01
 ---
 
 # Nyheter om Tolcapone
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-18
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Tolcapone?">
-<strong>Tolcapone</strong> har for tiden <strong>39 nyhetssaker</strong> og 10 predikerte indikasjoner.
+<strong>Tolcapone</strong> har for tiden <strong>38 nyhetssaker</strong> og 10 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Tolcapone med de siste
 <p><a href="{{ '/drugs/tolcapone/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (39)
+## Relaterte nyheter (38)
 
 ### [Jul, Juletresalg | Har solgt juletrær på Møhlenpris i 14 år: – Morfar hadde en plan](https://news.google.com/rss/articles/CBMimAFBVV95cUxPZERfWmJuYkM0MzFRbk14N1hxa3lBYTRxS1RCeHl1T1hTNVBSc2NIa0JFdGF2Qm5zWGVKUldRTHJ5YXBWdV9SU1dSODhoTlBBdTh2andUeWxrQlZlLV9LZ1RlUWwzZGZpSldDR2JGZVZzVTBRTWZiV3E4QmxRTGVBWGl0TUR1b09VMlNwcDdhT2ZnbzRiSFc4Mg?oc=5)
 
@@ -421,16 +421,6 @@ Kilde: [Firda](https://news.google.com/rss/articles/CBMifkFVX3lxTE5xdXlIbVdWWTFR
 <span class="news-basis">Sammenheng: “PLAN” → predikert indikasjon «PLA2G6-assosiert nevrodegenerasjon (PLA2G6-associated neurodegeneration)» (L5)</span>
 
 Kilde: [Ságat](https://news.google.com/rss/articles/CBMihwFBVV95cUxOc1pSQm85VE5yTVFMSzBLWkVUM0Z1a1lOU2IxWDdXYnJfTHg0c0ZPMVVXeS00QTloblk0R2R6Y29nOGZnc05HU0hEWXBXTExnS0hfZ3U3UEFVOGVaRkhzdXA1eGlCa19QQm5KOHluc0RBV0lxc1c4aG1mOUdHNlJ4LTdvWVQ1V0U?oc=5)
-
----
-
-### [Lekket USA-plan for Arktis – tre allierte får klar beskjed - ABC Nyheter](https://news.google.com/rss/articles/CBMinwFBVV95cUxQeGMyR2piQnBFX2pkcEdUcFB2SVFJREEyb05FZENtcnZleWplMWgwOW1CVnNKQ2hSUlFoWnRVQlFVU3RGNXh0Z3hONVJNR1dKOWJacHVQbUJVRjREdDRXM21kWlctWFh6bXl1N2FZQVkwZ0l2X2tBeklrT1Y4bVpjYkljbTdlb1V4VVVFcFNHTDFGRmFZZFI1SnJCOGJRYVU?oc=5)
-
-2026-12-02 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Sammenheng: “PLAN” → predikert indikasjon «PLA2G6-assosiert nevrodegenerasjon (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Kilde: [ABC Nyheter](https://news.google.com/rss/articles/CBMinwFBVV95cUxQeGMyR2piQnBFX2pkcEdUcFB2SVFJREEyb05FZENtcnZleWplMWgwOW1CVnNKQ2hSUlFoWnRVQlFVU3RGNXh0Z3hONVJNR1dKOWJacHVQbUJVRjREdDRXM21kWlctWFh6bXl1N2FZQVkwZ0l2X2tBeklrT1Y4bVpjYkljbTdlb1V4VVVFcFNHTDFGRmFZZFI1SnJCOGJRYVU?oc=5)
 
 ---
 

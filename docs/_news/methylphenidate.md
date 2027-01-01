@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Methylphenidate. 4 predikerte indikasjoner."
 permalink: /news/methylphenidate/
-last_modified_at: 2026-12-30
+last_modified_at: 2027-01-01
 ---
 
 # Nyheter om Methylphenidate
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-30
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Methylphenidate?">
-<strong>Methylphenidate</strong> har for tiden <strong>27 nyhetssaker</strong> og 4 predikerte indikasjoner.
+<strong>Methylphenidate</strong> har for tiden <strong>26 nyhetssaker</strong> og 4 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -36,7 +36,7 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Methylphenidate med de
 <p><a href="{{ '/drugs/methylphenidate/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (27)
+## Relaterte nyheter (26)
 
 ### [ADHD er ikke lenger en barnetilstand - Dagens Medisin](https://news.google.com/rss/articles/CBMilgFBVV95cUxPZnBzaWpkMTZRZlFoVzBSSmJmMHBNYjYtZ29HTmNlZ3RGR0MwOHdoVFA0Rmc1cy1GYjZOZ3IwTjd3eDNxd1NsOGNVZlRoUmNrbzRrdjgxMFM1T1B3NVZpeGJXcVFfbzRYUTlLZWkwNEtvb2Q5TVZPSl94TlBzZnc1eUhNVTJ0TGNFcEZIdWZaaERpQ0FjS0E?oc=5)
 
@@ -295,16 +295,6 @@ Kilde: [Utrop](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5PV0NWRGVOWHhL
 <span class="news-basis">Sammenheng: “ADHD” → opprinnelig indikasjon</span>
 
 Kilde: [Dagens Perspektiv](https://news.google.com/rss/articles/CBMijwFBVV95cUxNOHJoakl6bk1ianphWTZNLV9PRDIzdmRsaFFaRElieUt5RjhoejNNMURlZkk2eXdxckJJOFZ2eE53N2x1SG5pbUlYWEVpY0ZkQ2VHc3FSQ3RTNzRHT0pFSWpPVmhZc1RwMVY3UVNRbUJ1amlFMVRkSUpPRzRuOEhlRE1tdHZNNDhZSXNnRmNhcw?oc=5)
-
----
-
-### [Geografiske forskjeller i ADHD-tilbudet - Tidsskrift for Den norske legeforening](https://news.google.com/rss/articles/CBMihAFBVV95cUxONm80cFpjSVFETlkzS285dnJTUndVeTF5bEtyWVhsOXpTbHh6NmhRclFTMnJuY0cycm5ZbGhxOVBLcUo4R2h1aldGYmZnN0NRQTViVlRBTTVnUWstbVp6YjExb0dwY2J2ZUwtc2JOdFdzNTMwNWJONzRCR3lkTUhvU1pRUDU?oc=5)
-
-2026-12-02 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Sammenheng: “ADHD” → opprinnelig indikasjon</span>
-
-Kilde: [Tidsskrift for Den norske legeforening](https://news.google.com/rss/articles/CBMihAFBVV95cUxONm80cFpjSVFETlkzS285dnJTUndVeTF5bEtyWVhsOXpTbHh6NmhRclFTMnJuY0cycm5ZbGhxOVBLcUo4R2h1aldGYmZnN0NRQTViVlRBTTVnUWstbVp6YjExb0dwY2J2ZUwtc2JOdFdzNTMwNWJONzRCR3lkTUhvU1pRUDU?oc=5)
 
 ---
 

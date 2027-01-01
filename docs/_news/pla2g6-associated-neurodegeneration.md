@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om PLAN (pla2g6-associated neurodegeneration)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om PLAN (pla2g6-associated neurodegeneration). 39 saker, 4 relaterte legemidler."
+description: "Helsenyheter om PLAN (pla2g6-associated neurodegeneration). 38 saker, 4 relaterte legemidler."
 permalink: /news/pla2g6-associated-neurodegeneration/
-last_modified_at: 2026-12-23
+last_modified_at: 2027-01-01
 ---
 
 # Nyheter om PLAN (pla2g6-associated neurodegeneration)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-23
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om PLAN (pla2g6-associated neurodegeneration)?">
-<strong>PLAN (pla2g6-associated neurodegeneration)</strong> har for tiden <strong>39 nyhetssaker</strong> og 4 relaterte legemidler.
+<strong>PLAN (pla2g6-associated neurodegeneration)</strong> har for tiden <strong>38 nyhetssaker</strong> og 4 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">
@@ -33,7 +33,7 @@ Denne siden samler de siste helsenyhetene om «PLAN» og viser separat legemidle
 </ul>
 </div>
 
-## Relaterte nyheter (39)
+## Relaterte nyheter (38)
 
 ### [Jul, Juletresalg | Har solgt juletrær på Møhlenpris i 14 år: – Morfar hadde en plan](https://news.google.com/rss/articles/CBMimAFBVV95cUxPZERfWmJuYkM0MzFRbk14N1hxa3lBYTRxS1RCeHl1T1hTNVBSc2NIa0JFdGF2Qm5zWGVKUldRTHJ5YXBWdV9SU1dSODhoTlBBdTh2andUeWxrQlZlLV9LZ1RlUWwzZGZpSldDR2JGZVZzVTBRTWZiV3E4QmxRTGVBWGl0TUR1b09VMlNwcDdhT2ZnbzRiSFc4Mg?oc=5)
 
@@ -336,14 +336,6 @@ Kilde: [Firda](https://news.google.com/rss/articles/CBMifkFVX3lxTE5xdXlIbVdWWTFR
 2026-12-03
 
 Kilde: [Ságat](https://news.google.com/rss/articles/CBMihwFBVV95cUxOc1pSQm85VE5yTVFMSzBLWkVUM0Z1a1lOU2IxWDdXYnJfTHg0c0ZPMVVXeS00QTloblk0R2R6Y29nOGZnc05HU0hEWXBXTExnS0hfZ3U3UEFVOGVaRkhzdXA1eGlCa19QQm5KOHluc0RBV0lxc1c4aG1mOUdHNlJ4LTdvWVQ1V0U?oc=5)
-
----
-
-### [Lekket USA-plan for Arktis – tre allierte får klar beskjed - ABC Nyheter](https://news.google.com/rss/articles/CBMinwFBVV95cUxQeGMyR2piQnBFX2pkcEdUcFB2SVFJREEyb05FZENtcnZleWplMWgwOW1CVnNKQ2hSUlFoWnRVQlFVU3RGNXh0Z3hONVJNR1dKOWJacHVQbUJVRjREdDRXM21kWlctWFh6bXl1N2FZQVkwZ0l2X2tBeklrT1Y4bVpjYkljbTdlb1V4VVVFcFNHTDFGRmFZZFI1SnJCOGJRYVU?oc=5)
-
-2026-12-02
-
-Kilde: [ABC Nyheter](https://news.google.com/rss/articles/CBMinwFBVV95cUxQeGMyR2piQnBFX2pkcEdUcFB2SVFJREEyb05FZENtcnZleWplMWgwOW1CVnNKQ2hSUlFoWnRVQlFVU3RGNXh0Z3hONVJNR1dKOWJacHVQbUJVRjREdDRXM21kWlctWFh6bXl1N2FZQVkwZ0l2X2tBeklrT1Y4bVpjYkljbTdlb1V4VVVFcFNHTDFGRmFZZFI1SnJCOGJRYVU?oc=5)
 
 ---
 
