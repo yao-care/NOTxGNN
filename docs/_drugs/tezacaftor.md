@@ -63,7 +63,13 @@ To andre prediksjoner er også generert av modellen, begge med evidensnivå L5 o
 | Rangering | Predikert indikasjon | TxGNN-score | Kommentar |
 |------|------|------|------|
 | 2 | Lepra | 0,9914 | Eventuell kobling via vert-patogen-interaksjon eller membranproteintransport er spekulativ og utestet |
-| 3 | Multippel endokrin neoplasi | 0,9906 | MEN-syndromer skyldes kimbaneмutasjoner (f.eks. MEN1, RET) som er urelatert til CFTR-korreksjon |
+| 3 | Multippel endokrin neoplasi | 0,9906 | MEN-syndromer skyldes kimbanemutasjoner (f.eks. MEN1, RET) som er urelatert til CFTR-korreksjon |
+
+<!-- review:begin no-lang-20270101-tezacaftor-1 -->
+
+> **Kontrollrettelse (2027-01-01)**: Opprinnelig sto det: «3 / Multippel endokrin neoplasi / 0,9906 / MEN-syndromer skyldes kimbaneмutasjoner (f.eks. MEN1, RET) som er urelatert til CFTR-korreksjon» Retting: Teksten inneholdt ord på et annet språk som kom med da rapporten ble generert. Bare ordlyden er endret; fakta, modellens prediksjon, evidensnivået og beslutningen er uendret. Kilde: [本站語言設定 NOTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/NOTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn).
+
+<!-- review:end no-lang-20270101-tezacaftor-1 -->
 
 ## Kliniske studier
 
@@ -130,6 +136,7 @@ Nedenfor er kontrolloggen for denne siden: opplysninger kontrollert mot EMAs dat
 | 2026-11-19 | Setningen «data om virkningsmekanismen er ikke tilgjengelige» erstattet med utdrag fra amerikansk preparatomtale | Setning om manglende data om virkningsmekanismen erstattet med et utdrag med kilde | [DailyMed: Alyftrek (vanzacaftor, tezacaftor, and deutivacaftor) prescribing information, Vertex Pharmaceuticals Incorporated](https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7e635909-c6fd-4f0d-ae77-cdff03653a20) |
 | 2026-11-24 | Fjernet: «I tillegg er alle norske/europeiske godkjenninger i datagrunnlaget registrert som kansellert.» | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx); [European Medicines Agency](https://www.ema.europa.eu/) |
 | 2026-12-01 | «markedsført, N av N gyldig» → fjernet (tabellen står rett over) | Rettet | [EMA – Medicines output: medicines report](https://www.ema.europa.eu/en/documents/report/medicines-output-medicines-report_en.xlsx) |
+| 2027-01-01 | 3 / Multippel endokrin neoplasi / 0,9906 / MEN-syndromer skyldes kimbaneмutasjoner (f.eks. MEN1, RET) som er urelatert til CFTR-korreksjon | Rettet | [本站語言設定 NOTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）](https://github.com/yao-care/NOTxGNN/blob/main/docs/_config.yml); [正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）](https://github.com/yao-care/txgnn) |
 
 <!-- review:end log -->
 

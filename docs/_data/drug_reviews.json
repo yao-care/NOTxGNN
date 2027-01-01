@@ -48106,6 +48106,29 @@
    ],
    "checked": "2026-12-25",
    "method": "scripts/build_local_smpc_reviews.py（2026-12-25 建；共用程式 tools/txgnn/.claude/local_smpc_lib.py、local_smpc_ema.py）"
+  },
+  {
+   "id": "no-lang-20270101-tezacaftor-1",
+   "drug": "tezacaftor",
+   "file": "tezacaftor.md",
+   "action": "correct",
+   "claim": "| 3 | Multippel endokrin neoplasi | 0,9906 | MEN-syndromer skyldes kimbaneмutasjoner (f.eks. MEN1, RET) som er urelatert til CFTR-korreksjon |",
+   "replacement": "| 3 | Multippel endokrin neoplasi | 0,9906 | MEN-syndromer skyldes kimbanemutasjoner (f.eks. MEN1, RET) som er urelatert til CFTR-korreksjon |",
+   "note": "Retting: Teksten inneholdt ord på et annet språk som kom med da rapporten ble generert. Bare ordlyden er endret; fakta, modellens prediksjon, evidensnivået og beslutningen er uendret.",
+   "finding": "2027-01-01 以兩條獨立規則全量掃 44 站公開藥物頁：A 整頁語言投票、B 書寫系統純度（本站不該出現的漢字／假名／諺文／西里爾字母）；命中 58 頁 104 處，逐處對照上下文後更正。",
+   "checked": "2027-01-01",
+   "sources": [
+    {
+     "title": "本站語言設定 NOTxGNN/docs/_config.yml 的 lang（頁面正文一律用這個語言）",
+     "url": "https://github.com/yao-care/NOTxGNN/blob/main/docs/_config.yml",
+     "accessed": "2027-01-01"
+    },
+    {
+     "title": "正文語言判定程式（母 repo yao-care/txgnn 的 .claude/report_lang.py，2027-01-01 起由各站 gate 執行）",
+     "url": "https://github.com/yao-care/txgnn",
+     "accessed": "2027-01-01"
+    }
+   ]
   }
  ]
 }
