@@ -1,25 +1,25 @@
 ---
 layout: default
-title: "Nyheter om hjertesykdom (heart disease)"
+title: "Nyheter om hjertesvikt (heart disease)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om hjertesykdom (heart disease). 9 saker, 1 relaterte legemidler."
+description: "Helsenyheter om hjertesvikt (heart disease). 9 saker, 1 relaterte legemidler."
 permalink: /news/heart-disease/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-01
 ---
 
-# Nyheter om hjertesykdom (heart disease)
+# Nyheter om hjertesvikt (heart disease)
 
 [← Tilbake til nyhetsoversikten]({{ '/news/' | relative_url }})
 
 ---
 
-<p class="key-answer" data-question="Hvilke nyheter finnes om hjertesykdom (heart disease)?">
-<strong>hjertesykdom (heart disease)</strong> har for tiden <strong>9 nyhetssaker</strong> og 1 relaterte legemidler.
+<p class="key-answer" data-question="Hvilke nyheter finnes om hjertesvikt (heart disease)?">
+<strong>hjertesvikt (heart disease)</strong> har for tiden <strong>9 nyhetssaker</strong> og 1 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">
-Denne siden samler de siste helsenyhetene om «hjertesykdom» og viser separat legemidlene i NOTxGNN-databasen der de predikerte indikasjonene omfatter denne sykdommen, og dem der den opprinnelige indikasjonen nevner den.
+Denne siden samler de siste helsenyhetene om «hjertesvikt» og viser separat legemidlene i NOTxGNN-databasen der de predikerte indikasjonene omfatter denne sykdommen, og dem der den opprinnelige indikasjonen nevner den.
 </div>
 
 <div class="related-drugs-card">
@@ -31,6 +31,14 @@ Denne siden samler de siste helsenyhetene om «hjertesykdom» og viser separat l
 </div>
 
 ## Relaterte nyheter (9)
+
+### [Brystsmerter og kortpustethet bør observeres hos pasienter med hjertesvikt eller myokardiskemi, da dette gir mistanke om kardiogent sjokk.](https://news.google.com/rss/articles/CBMimAFBVV95cUxQZjZwWEg4WGdSY2d0b1R3eHFXejZSV1ViM0UzbzZTMEVMdUtoblFvTjhXNU1IN2pRVmdIejhvS1QxVmhFMG92SG5HaXZvaXJ4RFlhc0lEUzRwQ0ZPRzdiODcwRmpianhPdFpXWHd1d00yMFNLVGF5SFM2N0dWbkFZRUxZZjJ1TWR6QmJUMDJUM0ZZVlJXb1A5Rg?oc=5)
+
+2026-12-30
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxQZjZwWEg4WGdSY2d0b1R3eHFXejZSV1ViM0UzbzZTMEVMdUtoblFvTjhXNU1IN2pRVmdIejhvS1QxVmhFMG92SG5HaXZvaXJ4RFlhc0lEUzRwQ0ZPRzdiODcwRmpianhPdFpXWHd1d00yMFNLVGF5SFM2N0dWbkFZRUxZZjJ1TWR6QmJUMDJUM0ZZVlJXb1A5Rg?oc=5)
+
+---
 
 ### [Mange med schizofreni dør av hjertesykdom ingen vet de har](https://news.google.com/rss/articles/CBMisgFBVV95cUxNWEtqQnRycnZ6NmxxUlN6MXpQQkRabXlKTVFoWmFqMk1LWGxfZnJiZUJ3eEFBcERCeFRJNUJOVks2bHAtQkJjc1owbHdqZlh0YkRTQzZFa1ZwZmI3R0xCUEo3U3l3S1p3NW9qQmU1cjNMQnR3TVJ4bmx5RG5wVmdtYXFnaG54U2M1THpkTG1mWGdYbEpEblZGcThad1R3VU5Td29oSkMwNGNZUGxTYndiMTln?oc=5)
 
@@ -93,14 +101,6 @@ Kilde: [Gemini.no](https://news.google.com/rss/articles/CBMijgFBVV95cUxNRm0tYllB
 2026-12-02
 
 Kilde: [Illustrert Vitenskap](https://news.google.com/rss/articles/CBMirgFBVV95cUxNdEt5VmxwZ1JhM21XN04tT2FHekVGM0Rmc1FSNFhFc3EtWXRHRW5mMldhMkNIaThZQVVHSUc4c0JlZGZKdXM1RG5BMlUzYXpuT2Z5b2tUQjhiWkZNQTRrTzhTQmdiQmt0LUtnSU1QYk5jZXNVNkV5aGY2WUlJeDRQN053a1R3M21NNTN3c2JadFZHUEI1R3J4ZUFWMF81STdrRVJXN2ZndkpqSDRFS2c?oc=5)
-
----
-
-### [Mange med schizofreni kan ha uoppdaget hjertesykdom](https://news.google.com/rss/articles/CBMifkFVX3lxTFBpanJFb0M3WFBMREdiZVlLWnk0VFZJOVlZRVhjM1Rpc19ZeXQ5Sm52REJqbUx2cFlLRmRGb05vamRCRXVBd2tFWkdqbEprdzVmOUdLd29EeW91NF9nQ1YzbVZMMDlOeTVPTjRPbVVIVDM3aWxfSmI1TFZxVlh4dw?oc=5)
-
-2026-12-02
-
-Kilde: [Sykepleien](https://news.google.com/rss/articles/CBMifkFVX3lxTFBpanJFb0M3WFBMREdiZVlLWnk0VFZJOVlZRVhjM1Rpc19ZeXQ5Sm52REJqbUx2cFlLRmRGb05vamRCRXVBd2tFWkdqbEprdzVmOUdLd29EeW91NF9nQ1YzbVZMMDlOeTVPTjRPbVVIVDM3aWxfSmI1TFZxVlh4dw?oc=5)
 
 ---
 

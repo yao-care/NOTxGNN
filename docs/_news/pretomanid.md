@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Pretomanid. 5 predikerte indikasjoner."
 permalink: /news/pretomanid/
-last_modified_at: 2026-12-14
+last_modified_at: 2027-01-01
 ---
 
 # Nyheter om Pretomanid
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-14
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Pretomanid?">
-<strong>Pretomanid</strong> har for tiden <strong>2 nyhetssaker</strong> og 5 predikerte indikasjoner.
+<strong>Pretomanid</strong> har for tiden <strong>3 nyhetssaker</strong> og 5 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -30,14 +30,24 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Pretomanid med de sist
 <li>candidiasis</li>
 <li>Lepra (leprosy)</li>
 <li class="indication-matched">coronary artery disease<span class="indication-tag">📰 koronarsykdom</span></li>
-<li>myocardial ischemia</li>
+<li class="indication-matched">myocardial ischemia<span class="indication-tag">📰 myokardiskemi</span></li>
 <li>anomalous left coronary artery from the pulmonary artery</li>
 </ul></li>
 </ul>
 <p><a href="{{ '/drugs/pretomanid/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (2)
+## Relaterte nyheter (3)
+
+### [Brystsmerter og kortpustethet bør observeres hos pasienter med hjertesvikt eller myokardiskemi, da dette gir mistanke om kardiogent sjokk.](https://news.google.com/rss/articles/CBMimAFBVV95cUxQZjZwWEg4WGdSY2d0b1R3eHFXejZSV1ViM0UzbzZTMEVMdUtoblFvTjhXNU1IN2pRVmdIejhvS1QxVmhFMG92SG5HaXZvaXJ4RFlhc0lEUzRwQ0ZPRzdiODcwRmpianhPdFpXWHd1d00yMFNLVGF5SFM2N0dWbkFZRUxZZjJ1TWR6QmJUMDJUM0ZZVlJXb1A5Rg?oc=5)
+
+2026-12-30 <span class="news-indication-tag">hjertesvikt</span> <span class="news-indication-tag">myokardiskemi</span>
+
+<span class="news-basis">Sammenheng: “myokardiskemi” → predikert indikasjon «myocardial ischemia» (L5)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxQZjZwWEg4WGdSY2d0b1R3eHFXejZSV1ViM0UzbzZTMEVMdUtoblFvTjhXNU1IN2pRVmdIejhvS1QxVmhFMG92SG5HaXZvaXJ4RFlhc0lEUzRwQ0ZPRzdiODcwRmpianhPdFpXWHd1d00yMFNLVGF5SFM2N0dWbkFZRUxZZjJ1TWR6QmJUMDJUM0ZZVlJXb1A5Rg?oc=5)
+
+---
 
 ### [Periodontitt og koronarsykdom](https://news.google.com/rss/articles/CBMihgFBVV95cUxQNnd2ck1SYUQ5dE5DNW95OFUwZDJ5NXdnUnh6cTAzTEJONlFXM01XUUZPMnlIRVNVVDlYSTRkd3pXN1dwbzFnOXp1ZjFBWElDQzFLUnBPRUxYV0pxU3FQazl4bWVlYzdIR2lDeDRrd0psMUd0NUJ1OGl3UVpNVm5DaWJjbmhEZw?oc=5)
 
