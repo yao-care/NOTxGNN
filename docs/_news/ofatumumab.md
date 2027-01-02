@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Ofatumumab. 4 predikerte indikasjoner."
 permalink: /news/ofatumumab/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Nyheter om Ofatumumab
@@ -38,6 +38,26 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Ofatumumab med de sist
 
 ## Relaterte nyheter (50)
 
+### [Oppturer, nedturer, konkurser og kreft: Denne mannen satser alt på å gjenreise Roalds Kro - Åsane Tidende](https://news.google.com/rss/articles/CBMiygFBVV95cUxPOTRoam9BeHNaZ0JSelJmYnF5Ml9Ib01IdkdKSmxVV1oyZl9JaGxFSzA1S2VJRWhPZlVIY1luQnJvUmk2ZnlGZUp0TGw4SllrOWJiZEtTd05OX29DV0RyUi1kMFN4Z00zNHpsYUUtV19ZTm80VHdmOE1UUXROb0M1YzdoS3R0T0wyakZ6Z0R5OFZaUUVYTTJTMnhCUWFfWlkzX1V5c0lhWlJUcDVqcUxQcVFhOGZwdHhJVDFvZ2xabnNlc3ZiT3Bqckln?oc=5)
+
+2027-01-01 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
+
+Kilde: [Åsane Tidende](https://news.google.com/rss/articles/CBMiygFBVV95cUxPOTRoam9BeHNaZ0JSelJmYnF5Ml9Ib01IdkdKSmxVV1oyZl9JaGxFSzA1S2VJRWhPZlVIY1luQnJvUmk2ZnlGZUp0TGw4SllrOWJiZEtTd05OX29DV0RyUi1kMFN4Z00zNHpsYUUtV19ZTm80VHdmOE1UUXROb0M1YzdoS3R0T0wyakZ6Z0R5OFZaUUVYTTJTMnhCUWFfWlkzX1V5c0lhWlJUcDVqcUxQcVFhOGZwdHhJVDFvZ2xabnNlc3ZiT3Bqckln?oc=5)
+
+---
+
+### [En 51 år gammel kvinne fikk et uventet utfall etter å ha spist rå hvitløk i seks måneder for å bekjempe kreft.](https://news.google.com/rss/articles/CBMirgFBVV95cUxQTGQ1emUwS0RSaG5MOUxTUmxqTUk5dlRwdkRpejlyM08xUnExeUlzQXh1WldDNnBiWDVpRFhmTklxN1RqLThxMGVReXcwdTVsdjlxcVk4X2dzSXJ1OUZ3anRyRzl2ek5BYnlFTkFCQU9WVXczenNEcmRjS0RaNHhzVDVpVTVHcjZGN1FzYTlQa05KSDJ3Y01QamRYYURiRXlkWnZfcUlsTVJMTEdRV1E?oc=5)
+
+2026-12-31 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxQTGQ1emUwS0RSaG5MOUxTUmxqTUk5dlRwdkRpejlyM08xUnExeUlzQXh1WldDNnBiWDVpRFhmTklxN1RqLThxMGVReXcwdTVsdjlxcVk4X2dzSXJ1OUZ3anRyRzl2ek5BYnlFTkFCQU9WVXczenNEcmRjS0RaNHhzVDVpVTVHcjZGN1FzYTlQa05KSDJ3Y01QamRYYURiRXlkWnZfcUlsTVJMTEdRV1E?oc=5)
+
+---
+
 ### [Proaktive helsekontroller kan bidra til å oppdage kreft tidlig.](https://news.google.com/rss/articles/CBMifkFVX3lxTE9hRVdzZUR6bjdqdnVUTVI5NFBlbHFKYk1VeHN0TFdUMGdEaXJ3M2V0UGtpNGdwMmVCTlRDUVdBOXJXazhEYXFmaFNkWklzVzlBMldWLXlabGl5R1M4dU1xN21KZFJWbE90YTBjUzNxZmRGRlYyc3RkXzk0M0hiQQ?oc=5)
 
 2026-12-31 <span class="news-indication-tag">kreft</span>
@@ -45,6 +65,16 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Ofatumumab med de sist
 <span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
 
 Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTE9hRVdzZUR6bjdqdnVUTVI5NFBlbHFKYk1VeHN0TFdUMGdEaXJ3M2V0UGtpNGdwMmVCTlRDUVdBOXJXazhEYXFmaFNkWklzVzlBMldWLXlabGl5R1M4dU1xN21KZFJWbE90YTBjUzNxZmRGRlYyc3RkXzk0M0hiQQ?oc=5)
+
+---
+
+### [Ledelsen ved Bach Mai sykehus er bekymret for «synderne» som forårsaker kreft og hjerte- og karsykdommer.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQWFcwd2w0d0ZKZkZyQ0dFa3N0ZnhJTkVYLUpUeVNrZjBGM3BJV21xcXc3T0pBZDkwQ01LLUVCcXRyZ1phNWFBelFnX3I2OTVDLUQ2TUhOZ3VLc25XNE5NendVU0NvWTZXZmNoQ1pFUWx3Zl9lWkF2dk96WFZxc1pFanZSOVAxN1N2V1J2T0xrYjF4SVhzYlZ6Z3A0Yw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">kreft</span> <span class="news-indication-tag">karsykdommer</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQWFcwd2w0d0ZKZkZyQ0dFa3N0ZnhJTkVYLUpUeVNrZjBGM3BJV21xcXc3T0pBZDkwQ01LLUVCcXRyZ1phNWFBelFnX3I2OTVDLUQ2TUhOZ3VLc25XNE5NendVU0NvWTZXZmNoQ1pFUWx3Zl9lWkF2dk96WFZxc1pFanZSOVAxN1N2V1J2T0xrYjF4SVhzYlZ6Z3A0Yw?oc=5)
 
 ---
 
@@ -125,6 +155,16 @@ Kilde: [Forskning.no](https://news.google.com/rss/articles/CBMivAFBVV95cUxQY2Vwe
 <span class="news-basis">Sammenheng: “multippel sklerose” → opprinnelig indikasjon</span>
 
 Kilde: [Indre Akershus Blad](https://news.google.com/rss/articles/CBMikAFBVV95cUxPLXNEYmlWRmNMY0xsUnpMaUFtdTBVR1oyRk1waUYxVWw4VUFJbVZTbDk4cHNlbTZqNWVKSWdEajEyWFFaX2lpSE1uTDFwbXhqd3pIMnM3YmJNSFpYR3R4NkpacnFNVlNlNVpmdzFmbkhoSkF1ZWs0d1AtV2JzeW1fQ09XbW1FSExERWQ1S0xEUm4?oc=5)
+
+---
+
+### [Helse, Kreft | Kreftformen øker blant unge: Dette sier forskerne - Bladet Vesterålen](https://news.google.com/rss/articles/CBMihwFBVV95cUxPYlF5T2lzNFl1S2tmUmU1OW5HcWR0cElzMmNqb3ZDZ1ZVXzVMOW9NQWx0cDY0X2Q0bDBtU0taNkQ1LV9lM0J0LXRVRmtiS0hIMnBSQWtpaloyYlZKVDNxSHZULTRpc3lPMHdkX1ByT2pTbWJ3dFgzcmN2X3pWQlRBRGNFdjIwRjA?oc=5)
+
+2026-12-27 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
+
+Kilde: [Bladet Vesterålen](https://news.google.com/rss/articles/CBMihwFBVV95cUxPYlF5T2lzNFl1S2tmUmU1OW5HcWR0cElzMmNqb3ZDZ1ZVXzVMOW9NQWx0cDY0X2Q0bDBtU0taNkQ1LV9lM0J0LXRVRmtiS0hIMnBSQWtpaloyYlZKVDNxSHZULTRpc3lPMHdkX1ByT2pTbWJ3dFgzcmN2X3pWQlRBRGNFdjIwRjA?oc=5)
 
 ---
 
@@ -495,46 +535,6 @@ Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYmt5N1k
 <span class="news-basis">Sammenheng: “onkologi” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
 
 Kilde: [Unite.AI](https://news.google.com/rss/articles/CBMihwFBVV95cUxOaC1wd2RGSzJhUkctY0g3TVFneHk1dzNHOC1vYUJCR18xc3cySzlWYUVfcnVCVHlqTlFRVHJOaWdXZnpSQ3dPcW1QLTdlYzZYQU9MUmswYnQ2bEdvaUZuWURQLU1XZmlPZm40TC04QTZEbkkyaXJybUxMRTBVYjdRUDhYNkZDbU0?oc=5)
-
----
-
-### [En 20 år gammel mann oppdager en sjelden ondartet svulst etter flere dager med brystsmerter.](https://news.google.com/rss/articles/CBMingFBVV95cUxOQTBVNGZvOHA2WUR5TDhVV2JHUmllcTcwSUgzeklEQXdkTGhCckdOY25nRnlpelN0ZkxORUxmNzY1TW51UUdTLTZXdGhHNmJFXzY5WlNIcmZzMjdzVGJuTHBVeDNWY1pJVWMzMGdwc19zQ3FqT29hSXZVcUlZNVRHRUtfalpnU0VLZWVxaGphYVJ0WWVwR2t6SjAxSkx0QQ?oc=5)
-
-2026-12-17 <span class="news-indication-tag">svulst</span>
-
-<span class="news-basis">Sammenheng: “svulst” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
-
-Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxOQTBVNGZvOHA2WUR5TDhVV2JHUmllcTcwSUgzeklEQXdkTGhCckdOY25nRnlpelN0ZkxORUxmNzY1TW51UUdTLTZXdGhHNmJFXzY5WlNIcmZzMjdzVGJuTHBVeDNWY1pJVWMzMGdwc19zQ3FqT29hSXZVcUlZNVRHRUtfalpnU0VLZWVxaGphYVJ0WWVwR2t6SjAxSkx0QQ?oc=5)
-
----
-
-### [Når bildene er klare, men tumor-DNA fortsatt er til stede](https://news.google.com/rss/articles/CBMieEFVX3lxTE9RZWdHSnc0NmtNSXJkNWZzdWNDRmFjSVNMTkRMMTVhdEM5b2JtVWRmWWFzalBDMDJKbDJfdDRaS2QybFQyQmtGUlkwN1A4ZEdGdk5SU3gyOGRiTWpWci05MTZrd055Y3dWc0VuY19fbVZmeGloOVNBUA?oc=5)
-
-2026-12-16 <span class="news-indication-tag">tumor</span>
-
-<span class="news-basis">Sammenheng: “tumor” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
-
-Kilde: [Securities.io](https://news.google.com/rss/articles/CBMieEFVX3lxTE9RZWdHSnc0NmtNSXJkNWZzdWNDRmFjSVNMTkRMMTVhdEM5b2JtVWRmWWFzalBDMDJKbDJfdDRaS2QybFQyQmtGUlkwN1A4ZEdGdk5SU3gyOGRiTWpWci05MTZrd055Y3dWc0VuY19fbVZmeGloOVNBUA?oc=5)
-
----
-
-### [En nesten 10 cm stor svulst sprakk i magen til en 6 måneder gammel gutt.](https://news.google.com/rss/articles/CBMigwFBVV95cUxQTVlIQThKU3JMX3ZQa1ZJZ2gzeGZRVVMzaGtielM5eVg2TUc0ZllQbW0zSlpNTUktMExreTlpY2FzMWVySXU2TTBkV1VYdDIxV2lNNWhkcWlZLUlxTWxHRnBudEFIX0kyUi0tN0VkenZMM3VNa2dHaTRRYnppZ284bjRoWQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">svulst</span>
-
-<span class="news-basis">Sammenheng: “svulst” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
-
-Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxQTVlIQThKU3JMX3ZQa1ZJZ2gzeGZRVVMzaGtielM5eVg2TUc0ZllQbW0zSlpNTUktMExreTlpY2FzMWVySXU2TTBkV1VYdDIxV2lNNWhkcWlZLUlxTWxHRnBudEFIX0kyUi0tN0VkenZMM3VNa2dHaTRRYnppZ284bjRoWQ?oc=5)
-
----
-
-### [Daglige vaner kan bidra til å redusere risikoen for kreft.](https://news.google.com/rss/articles/CBMijwFBVV95cUxNSFFsTTQ3RExLN29zN0JMeTRZdDA1enZ0a2Y4WXhrZGVaQVJ3QVBSYTNfblh3bjAzWVdfTjRleUpUWnpURGNvdDVWekFKNDltN2szMHIyUDRESjdhSHV2LWV4aC01ZFI1Y2s5TE11clhHTjRaN1RQSkhmdzhiRGNQMERHX0VRRkNwc3BkVHotUQ?oc=5)
-
-2026-12-16 <span class="news-indication-tag">kreft</span>
-
-<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
-
-Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxNSFFsTTQ3RExLN29zN0JMeTRZdDA1enZ0a2Y4WXhrZGVaQVJ3QVBSYTNfblh3bjAzWVdfTjRleUpUWnpURGNvdDVWekFKNDltN2szMHIyUDRESjdhSHV2LWV4aC01ZFI1Y2s5TE11clhHTjRaN1RQSkhmdzhiRGNQMERHX0VRRkNwc3BkVHotUQ?oc=5)
 
 ---
 

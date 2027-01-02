@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Clopidogrel. 7 predikerte indikasjoner."
 permalink: /news/clopidogrel/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Nyheter om Clopidogrel
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Clopidogrel?">
-<strong>Clopidogrel</strong> har for tiden <strong>15 nyhetssaker</strong> og 7 predikerte indikasjoner.
+<strong>Clopidogrel</strong> har for tiden <strong>17 nyhetssaker</strong> og 7 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,17 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Clopidogrel med de sis
 <p><a href="{{ '/drugs/clopidogrel/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (15)
+## Relaterte nyheter (17)
+
+### [Ledelsen ved Bach Mai sykehus er bekymret for «synderne» som forårsaker kreft og hjerte- og karsykdommer.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQWFcwd2w0d0ZKZkZyQ0dFa3N0ZnhJTkVYLUpUeVNrZjBGM3BJV21xcXc3T0pBZDkwQ01LLUVCcXRyZ1phNWFBelFnX3I2OTVDLUQ2TUhOZ3VLc25XNE5NendVU0NvWTZXZmNoQ1pFUWx3Zl9lWkF2dk96WFZxc1pFanZSOVAxN1N2V1J2T0xrYjF4SVhzYlZ6Z3A0Yw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">kreft</span> <span class="news-indication-tag">karsykdommer</span>
+
+<span class="news-basis">Sammenheng: “karsykdommer” → opprinnelig indikasjon</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQWFcwd2w0d0ZKZkZyQ0dFa3N0ZnhJTkVYLUpUeVNrZjBGM3BJV21xcXc3T0pBZDkwQ01LLUVCcXRyZ1phNWFBelFnX3I2OTVDLUQ2TUhOZ3VLc25XNE5NendVU0NvWTZXZmNoQ1pFUWx3Zl9lWkF2dk96WFZxc1pFanZSOVAxN1N2V1J2T0xrYjF4SVhzYlZ6Z3A0Yw?oc=5)
+
+---
 
 ### [Annonsørinnhold: Barndom med migrene ble starten på veksteventyr](https://news.google.com/rss/articles/CBMigwFBVV95cUxOWVFWTUpEMEcycjB1NlM5SmJNSm9CRUFZMWNNM2UzNndXYlh1U0N2eDRueXVWMzdaTU9yV3ZwaXRfMEJYQlB2OHFDclo2Q2lNbmhaR2JpMVk4UkVYZ2tOVmtncE1iQm43VG1MZDNIdTBGX1FfOUI0XzBzRmxXNXpTeXhjNA?oc=5)
 
@@ -48,6 +58,16 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Clopidogrel med de sis
 <span class="news-basis">Sammenheng: “migrene” → predikert indikasjon «migrene (migraine disorder)» (L5)</span>
 
 Kilde: [Aftenposten](https://news.google.com/rss/articles/CBMigwFBVV95cUxOWVFWTUpEMEcycjB1NlM5SmJNSm9CRUFZMWNNM2UzNndXYlh1U0N2eDRueXVWMzdaTU9yV3ZwaXRfMEJYQlB2OHFDclo2Q2lNbmhaR2JpMVk4UkVYZ2tOVmtncE1iQm43VG1MZDNIdTBGX1FfOUI0XzBzRmxXNXpTeXhjNA?oc=5)
+
+---
+
+### [Langtidseffekter av statiner for primærforebygging av hjerte- og karsykdom hos menn](https://news.google.com/rss/articles/CBMizAFBVV95cUxNOW1pdm1iN2lJQkdHUy1Rbllpem1FV3VKTVlYNm1yRHVtOEhSNVAwbE14aHc1SE1qbFJKUkFRNjAzX1FuV1k2andsOVFMYV9pQlhHekc5dEswaFpMNjJjYWcteVhiM3Y0YlVoekVmTjBKVFkzLUlHMmNOdVFibERWdlNtTTJQcEMzWXRCUFo2WjhrZE9CelRaWmVHbllVNV85c1hUQXpmazNDcHlGeEw2S2gxWmdsV0JsRXQ5STc0dlhjMGdRNFlib2ZwRVE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">hjerte- og karsykdom</span> <span class="news-indication-tag">karsykdom</span>
+
+<span class="news-basis">Sammenheng: “karsykdom” → opprinnelig indikasjon</span>
+
+Kilde: [NHI.no](https://news.google.com/rss/articles/CBMizAFBVV95cUxNOW1pdm1iN2lJQkdHUy1Rbllpem1FV3VKTVlYNm1yRHVtOEhSNVAwbE14aHc1SE1qbFJKUkFRNjAzX1FuV1k2andsOVFMYV9pQlhHekc5dEswaFpMNjJjYWcteVhiM3Y0YlVoekVmTjBKVFkzLUlHMmNOdVFibERWdlNtTTJQcEMzWXRCUFo2WjhrZE9CelRaWmVHbllVNV85c1hUQXpmazNDcHlGeEw2S2gxWmdsV0JsRXQ5STc0dlhjMGdRNFlib2ZwRVE?oc=5)
 
 ---
 

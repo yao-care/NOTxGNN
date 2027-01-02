@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om hårtap (alopecia)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om hårtap (alopecia). 7 saker, 3 relaterte legemidler."
+description: "Helsenyheter om hårtap (alopecia). 8 saker, 3 relaterte legemidler."
 permalink: /news/alopecia/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-02
 ---
 
 # Nyheter om hårtap (alopecia)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om hårtap (alopecia)?">
-<strong>hårtap (alopecia)</strong> har for tiden <strong>7 nyhetssaker</strong> og 3 relaterte legemidler.
+<strong>hårtap (alopecia)</strong> har for tiden <strong>8 nyhetssaker</strong> og 3 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">
@@ -32,7 +32,15 @@ Denne siden samler de siste helsenyhetene om «hårtap» og viser separat legemi
 </ul>
 </div>
 
-## Relaterte nyheter (7)
+## Relaterte nyheter (8)
+
+### [Når håret forandrer seg: Du er ikke alene om hårtap](https://news.google.com/rss/articles/CBMihwFBVV95cUxQMFNwZkFEWkdKbnA0NTMtZnY5SE1MUE1YdXhfNFY4NHpybFdONEh6aVI0b0FNYVBzRlRYZGQ3T0RQcEFmc0ZLeEZQSmp4Zk93YnFwOVoxS2ZBNVk3ZnNkaWVISnNBRkNQX0xMTVVqT0EzTnhYOElmbi00NmtpemlvT05FRlptV2M?oc=5)
+
+2027-01-01
+
+Kilde: [Tara.no](https://news.google.com/rss/articles/CBMihwFBVV95cUxQMFNwZkFEWkdKbnA0NTMtZnY5SE1MUE1YdXhfNFY4NHpybFdONEh6aVI0b0FNYVBzRlRYZGQ3T0RQcEFmc0ZLeEZQSmp4Zk93YnFwOVoxS2ZBNVk3ZnNkaWVISnNBRkNQX0xMTVVqT0EzTnhYOElmbi00NmtpemlvT05FRlptV2M?oc=5)
+
+---
 
 ### [Alopecia, Hårtap | Leah (15) mistet alt håret i løpet av to måneder](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ01LQU1HQzM5Q3UxTmFFTElNYlUyYWhTNW5sSEJXZWFWMUFKZ2FWdElSMHRHa2JFWllvODBNdlVmYzY0dFNZcWZDTVhJOFVGUDdUZnRrem1oOFhvbWV5aXR4NXJNMUEwQ2RPb3NqS0ltQXBRcFI5Sm85ZGN1SkV0anVFOEVLUXVtMldj?oc=5)
 

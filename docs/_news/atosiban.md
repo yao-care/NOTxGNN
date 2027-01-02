@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Atosiban. 10 predikerte indikasjoner."
 permalink: /news/atosiban/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-02
 ---
 
 # Nyheter om Atosiban
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Atosiban?">
-<strong>Atosiban</strong> har for tiden <strong>16 nyhetssaker</strong> og 10 predikerte indikasjoner.
+<strong>Atosiban</strong> har for tiden <strong>19 nyhetssaker</strong> og 10 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Atosiban med de siste 
 <p><a href="{{ '/drugs/atosiban/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (16)
+## Relaterte nyheter (19)
+
+### [Når håret forandrer seg: Du er ikke alene om hårtap](https://news.google.com/rss/articles/CBMihwFBVV95cUxQMFNwZkFEWkdKbnA0NTMtZnY5SE1MUE1YdXhfNFY4NHpybFdONEh6aVI0b0FNYVBzRlRYZGQ3T0RQcEFmc0ZLeEZQSmp4Zk93YnFwOVoxS2ZBNVk3ZnNkaWVISnNBRkNQX0xMTVVqT0EzTnhYOElmbi00NmtpemlvT05FRlptV2M?oc=5)
+
+2027-01-01 <span class="news-indication-tag">hårtap</span>
+
+<span class="news-basis">Sammenheng: “hårtap” → predikert indikasjon «alopecia» (L5)</span>
+
+Kilde: [Tara.no](https://news.google.com/rss/articles/CBMihwFBVV95cUxQMFNwZkFEWkdKbnA0NTMtZnY5SE1MUE1YdXhfNFY4NHpybFdONEh6aVI0b0FNYVBzRlRYZGQ3T0RQcEFmc0ZLeEZQSmp4Zk93YnFwOVoxS2ZBNVk3ZnNkaWVISnNBRkNQX0xMTVVqT0EzTnhYOElmbi00NmtpemlvT05FRlptV2M?oc=5)
+
+---
+
+### [Ledelsen ved Bach Mai sykehus er bekymret for «synderne» som forårsaker kreft og hjerte- og karsykdommer.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQWFcwd2w0d0ZKZkZyQ0dFa3N0ZnhJTkVYLUpUeVNrZjBGM3BJV21xcXc3T0pBZDkwQ01LLUVCcXRyZ1phNWFBelFnX3I2OTVDLUQ2TUhOZ3VLc25XNE5NendVU0NvWTZXZmNoQ1pFUWx3Zl9lWkF2dk96WFZxc1pFanZSOVAxN1N2V1J2T0xrYjF4SVhzYlZ6Z3A0Yw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">kreft</span> <span class="news-indication-tag">karsykdommer</span>
+
+<span class="news-basis">Sammenheng: “karsykdommer” → predikert indikasjon «vascular disease» (L5)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQWFcwd2w0d0ZKZkZyQ0dFa3N0ZnhJTkVYLUpUeVNrZjBGM3BJV21xcXc3T0pBZDkwQ01LLUVCcXRyZ1phNWFBelFnX3I2OTVDLUQ2TUhOZ3VLc25XNE5NendVU0NvWTZXZmNoQ1pFUWx3Zl9lWkF2dk96WFZxc1pFanZSOVAxN1N2V1J2T0xrYjF4SVhzYlZ6Z3A0Yw?oc=5)
+
+---
+
+### [Langtidseffekter av statiner for primærforebygging av hjerte- og karsykdom hos menn](https://news.google.com/rss/articles/CBMizAFBVV95cUxNOW1pdm1iN2lJQkdHUy1Rbllpem1FV3VKTVlYNm1yRHVtOEhSNVAwbE14aHc1SE1qbFJKUkFRNjAzX1FuV1k2andsOVFMYV9pQlhHekc5dEswaFpMNjJjYWcteVhiM3Y0YlVoekVmTjBKVFkzLUlHMmNOdVFibERWdlNtTTJQcEMzWXRCUFo2WjhrZE9CelRaWmVHbllVNV85c1hUQXpmazNDcHlGeEw2S2gxWmdsV0JsRXQ5STc0dlhjMGdRNFlib2ZwRVE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">hjerte- og karsykdom</span> <span class="news-indication-tag">karsykdom</span>
+
+<span class="news-basis">Sammenheng: “karsykdom” → predikert indikasjon «vascular disease» (L5)</span>
+
+Kilde: [NHI.no](https://news.google.com/rss/articles/CBMizAFBVV95cUxNOW1pdm1iN2lJQkdHUy1Rbllpem1FV3VKTVlYNm1yRHVtOEhSNVAwbE14aHc1SE1qbFJKUkFRNjAzX1FuV1k2andsOVFMYV9pQlhHekc5dEswaFpMNjJjYWcteVhiM3Y0YlVoekVmTjBKVFkzLUlHMmNOdVFibERWdlNtTTJQcEMzWXRCUFo2WjhrZE9CelRaWmVHbllVNV85c1hUQXpmazNDcHlGeEw2S2gxWmdsV0JsRXQ5STc0dlhjMGdRNFlib2ZwRVE?oc=5)
+
+---
 
 ### [Lam Dong-provinsen tilbyr gratis screening for hjerte- og karsykdommer for innbyggere.](https://news.google.com/rss/articles/CBMikgFBVV95cUxQdm9VUEhYRUxIRlpNakktb2ctelcyVk05NS1iQVI1UkRQcjlmS2ZVS3V3b3o5T1pKcV9PNGR0dF9YbTFlWEo1cm9VYWx2MlotcUtYcGpYay1uZk15Ym13a0otZWVUNzlaU2hkUU5iUlBXRDZvYUx2aXNVYTBIWElpb0piZHdWSXhneHhEZmdiLXY0UQ?oc=5)
 

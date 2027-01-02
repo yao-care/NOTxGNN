@@ -27,24 +27,24 @@
     {
       "url": "/news/aliskiren/",
       "title": "Nyheter om Aliskiren",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/hypertension/",
       "title": "Nyheter om høyt blodtrykk (hypertension)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/ambrisentan/": [
     {
       "url": "/news/ambrisentan/",
       "title": "Nyheter om Ambrisentan",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/hypertension/",
       "title": "Nyheter om høyt blodtrykk (hypertension)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/amikacin/": [
@@ -63,17 +63,17 @@
     {
       "url": "/news/amlodipine/",
       "title": "Nyheter om Amlodipine",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/hypertension/",
       "title": "Nyheter om høyt blodtrykk (hypertension)",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "Nyheter om hjerneblødning (intracerebral hemorrhage)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/apixaban/": [
@@ -116,17 +116,17 @@
     {
       "url": "/news/atosiban/",
       "title": "Nyheter om Atosiban",
-      "count": 16
+      "count": 19
     },
     {
       "url": "/news/vascular-disease/",
       "title": "Nyheter om karsykdommer (vascular disease)",
-      "count": 9
+      "count": 11
     },
     {
       "url": "/news/alopecia/",
       "title": "Nyheter om hårtap (alopecia)",
-      "count": 7
+      "count": 8
     }
   ],
   "/drugs/benralizumab/": [
@@ -150,29 +150,29 @@
     {
       "url": "/news/bimatoprost/",
       "title": "Nyheter om Bimatoprost",
-      "count": 10
+      "count": 12
     },
     {
       "url": "/news/alopecia/",
       "title": "Nyheter om hårtap (alopecia)",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/hypertension/",
       "title": "Nyheter om høyt blodtrykk (hypertension)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/bosentan/": [
     {
       "url": "/news/bosentan/",
       "title": "Nyheter om Bosentan",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/hypertension/",
       "title": "Nyheter om høyt blodtrykk (hypertension)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/brigatinib/": [
@@ -307,12 +307,12 @@
     {
       "url": "/news/clopidogrel/",
       "title": "Nyheter om Clopidogrel",
-      "count": 15
+      "count": 17
     },
     {
       "url": "/news/vascular-disease/",
       "title": "Nyheter om karsykdommer (vascular disease)",
-      "count": 9
+      "count": 11
     },
     {
       "url": "/news/migraine-disorder/",
@@ -747,12 +747,12 @@
     {
       "url": "/news/iloprost/",
       "title": "Nyheter om Iloprost",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/hypertension/",
       "title": "Nyheter om høyt blodtrykk (hypertension)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/imatinib/": [
@@ -829,12 +829,12 @@
     {
       "url": "/news/irbesartan/",
       "title": "Nyheter om Irbesartan",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/hypertension/",
       "title": "Nyheter om høyt blodtrykk (hypertension)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/ketoconazole/": [
@@ -1610,12 +1610,12 @@
     {
       "url": "/news/sotatercept/",
       "title": "Nyheter om Sotatercept",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/hypertension/",
       "title": "Nyheter om høyt blodtrykk (hypertension)",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/diabetic-retinopathy/",
@@ -1651,29 +1651,29 @@
     {
       "url": "/news/tadalafil/",
       "title": "Nyheter om Tadalafil",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/hypertension/",
       "title": "Nyheter om høyt blodtrykk (hypertension)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/telmisartan/": [
     {
       "url": "/news/telmisartan/",
       "title": "Nyheter om Telmisartan",
-      "count": 4
+      "count": 6
     },
     {
       "url": "/news/hypertension/",
       "title": "Nyheter om høyt blodtrykk (hypertension)",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
       "title": "Nyheter om hjerneblødning (intracerebral hemorrhage)",
-      "count": 1
+      "count": 2
     }
   ],
   "/drugs/teprotumumab/": [
@@ -1704,12 +1704,12 @@
     {
       "url": "/news/ticagrelor/",
       "title": "Nyheter om Ticagrelor",
-      "count": 9
+      "count": 11
     },
     {
       "url": "/news/vascular-disease/",
       "title": "Nyheter om karsykdommer (vascular disease)",
-      "count": 9
+      "count": 11
     }
   ],
   "/drugs/tildrakizumab/": [
@@ -1788,29 +1788,29 @@
     {
       "url": "/news/travoprost/",
       "title": "Nyheter om Travoprost",
-      "count": 12
+      "count": 15
     },
     {
       "url": "/news/vascular-disease/",
       "title": "Nyheter om karsykdommer (vascular disease)",
-      "count": 9
+      "count": 11
     },
     {
       "url": "/news/hypertension/",
       "title": "Nyheter om høyt blodtrykk (hypertension)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/treprostinil/": [
     {
       "url": "/news/treprostinil/",
       "title": "Nyheter om Treprostinil",
-      "count": 3
+      "count": 4
     },
     {
       "url": "/news/hypertension/",
       "title": "Nyheter om høyt blodtrykk (hypertension)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/ustekinumab/": [
@@ -1829,17 +1829,17 @@
     {
       "url": "/news/valsartan/",
       "title": "Nyheter om Valsartan",
-      "count": 10
+      "count": 14
     },
     {
       "url": "/news/heart-disease/",
       "title": "Nyheter om hjertesvikt (heart disease)",
-      "count": 8
+      "count": 11
     },
     {
       "url": "/news/hypertension/",
       "title": "Nyheter om høyt blodtrykk (hypertension)",
-      "count": 3
+      "count": 4
     }
   ],
   "/drugs/vandetanib/": [
@@ -1863,12 +1863,12 @@
     {
       "url": "/news/varenicline/",
       "title": "Nyheter om Varenicline",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/alopecia/",
       "title": "Nyheter om hårtap (alopecia)",
-      "count": 7
+      "count": 8
     },
     {
       "url": "/news/migraine-disorder/",

@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Varenicline. 10 predikerte indikasjoner."
 permalink: /news/varenicline/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Nyheter om Varenicline
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Varenicline?">
-<strong>Varenicline</strong> har for tiden <strong>13 nyhetssaker</strong> og 10 predikerte indikasjoner.
+<strong>Varenicline</strong> har for tiden <strong>14 nyhetssaker</strong> og 10 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,17 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Varenicline med de sis
 <p><a href="{{ '/drugs/varenicline/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (13)
+## Relaterte nyheter (14)
+
+### [Når håret forandrer seg: Du er ikke alene om hårtap](https://news.google.com/rss/articles/CBMihwFBVV95cUxQMFNwZkFEWkdKbnA0NTMtZnY5SE1MUE1YdXhfNFY4NHpybFdONEh6aVI0b0FNYVBzRlRYZGQ3T0RQcEFmc0ZLeEZQSmp4Zk93YnFwOVoxS2ZBNVk3ZnNkaWVISnNBRkNQX0xMTVVqT0EzTnhYOElmbi00NmtpemlvT05FRlptV2M?oc=5)
+
+2027-01-01 <span class="news-indication-tag">hårtap</span>
+
+<span class="news-basis">Sammenheng: “hårtap” → predikert indikasjon «alopecia» (L5)</span>
+
+Kilde: [Tara.no](https://news.google.com/rss/articles/CBMihwFBVV95cUxQMFNwZkFEWkdKbnA0NTMtZnY5SE1MUE1YdXhfNFY4NHpybFdONEh6aVI0b0FNYVBzRlRYZGQ3T0RQcEFmc0ZLeEZQSmp4Zk93YnFwOVoxS2ZBNVk3ZnNkaWVISnNBRkNQX0xMTVVqT0EzTnhYOElmbi00NmtpemlvT05FRlptV2M?oc=5)
+
+---
 
 ### [Annonsørinnhold: Barndom med migrene ble starten på veksteventyr](https://news.google.com/rss/articles/CBMigwFBVV95cUxOWVFWTUpEMEcycjB1NlM5SmJNSm9CRUFZMWNNM2UzNndXYlh1U0N2eDRueXVWMzdaTU9yV3ZwaXRfMEJYQlB2OHFDclo2Q2lNbmhaR2JpMVk4UkVYZ2tOVmtncE1iQm43VG1MZDNIdTBGX1FfOUI0XzBzRmxXNXpTeXhjNA?oc=5)
 

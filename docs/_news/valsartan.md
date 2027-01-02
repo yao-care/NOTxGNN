@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Valsartan. 6 predikerte indikasjoner."
 permalink: /news/valsartan/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Nyheter om Valsartan
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Valsartan?">
-<strong>Valsartan</strong> har for tiden <strong>10 nyhetssaker</strong> og 6 predikerte indikasjoner.
+<strong>Valsartan</strong> har for tiden <strong>14 nyhetssaker</strong> og 6 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,17 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Valsartan med de siste
 <p><a href="{{ '/drugs/valsartan/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (10)
+## Relaterte nyheter (14)
+
+### [Høyt blodtrykk: Legen ba meg spesifikt om å gjøre dette hver dag.](https://news.google.com/rss/articles/CBMijwFBVV95cUxOY3R5QjdCYk5TU2pVWVN4V1ZPb2hmalV2TC1mSk1rYmEteElfZlBMQXhDWVNzNzNxaXJLTGh4OVB1dHg5ZmVlZnFYVDBTdTJDb3JKUzNuVkdTVGFkc2ZNczdnbUd6bXBES2lReWRnSi0zMFR0SDFTTk1UYzlKZzQ1X3o2d3o2UXR3bm0zQjZqYw?oc=5)
+
+2027-01-01 <span class="news-indication-tag">høyt blodtrykk</span>
+
+<span class="news-basis">Sammenheng: “høyt blodtrykk” → opprinnelig indikasjon</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxOY3R5QjdCYk5TU2pVWVN4V1ZPb2hmalV2TC1mSk1rYmEteElfZlBMQXhDWVNzNzNxaXJLTGh4OVB1dHg5ZmVlZnFYVDBTdTJDb3JKUzNuVkdTVGFkc2ZNczdnbUd6bXBES2lReWRnSi0zMFR0SDFTTk1UYzlKZzQ1X3o2d3o2UXR3bm0zQjZqYw?oc=5)
+
+---
 
 ### [Brystsmerter og kortpustethet bør observeres hos pasienter med hjertesvikt eller myokardiskemi, da dette gir mistanke om kardiogent sjokk.](https://news.google.com/rss/articles/CBMimAFBVV95cUxQZjZwWEg4WGdSY2d0b1R3eHFXejZSV1ViM0UzbzZTMEVMdUtoblFvTjhXNU1IN2pRVmdIejhvS1QxVmhFMG92SG5HaXZvaXJ4RFlhc0lEUzRwQ0ZPRzdiODcwRmpianhPdFpXWHd1d00yMFNLVGF5SFM2N0dWbkFZRUxZZjJ1TWR6QmJUMDJUM0ZZVlJXb1A5Rg?oc=5)
 
@@ -67,6 +77,36 @@ Kilde: [Forskning.no](https://news.google.com/rss/articles/CBMisgFBVV95cUxNWEtqQ
 <span class="news-basis">Sammenheng: “hjertesykdom” → predikert indikasjon «chronic pulmonary heart disease» (L4)</span>
 
 Kilde: [VG](https://news.google.com/rss/articles/CBMiekFVX3lxTFBqS256NEVURE9GLWwxNi1SOFYtU2RQVlFKQVhsajRwRlM5UjdTTk4yeUJGYk1pWTdNbEdKWHd2TVJiUl92OWxscWNHMzRrWTFvTVlMbmlmSlB0QUhCc1VaZkNFZlM5ZmN6TnBoWGVER0FiQjBqa1RHVnpB?oc=5)
+
+---
+
+### [Langtidseffekter av statiner for primærforebygging av hjerte- og karsykdom hos menn](https://news.google.com/rss/articles/CBMizAFBVV95cUxNOW1pdm1iN2lJQkdHUy1Rbllpem1FV3VKTVlYNm1yRHVtOEhSNVAwbE14aHc1SE1qbFJKUkFRNjAzX1FuV1k2andsOVFMYV9pQlhHekc5dEswaFpMNjJjYWcteVhiM3Y0YlVoekVmTjBKVFkzLUlHMmNOdVFibERWdlNtTTJQcEMzWXRCUFo2WjhrZE9CelRaWmVHbllVNV85c1hUQXpmazNDcHlGeEw2S2gxWmdsV0JsRXQ5STc0dlhjMGdRNFlib2ZwRVE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">hjerte- og karsykdom</span> <span class="news-indication-tag">karsykdom</span>
+
+<span class="news-basis">Sammenheng: “hjerte- og karsykdom” → predikert indikasjon «chronic pulmonary heart disease» (L4)</span>
+
+Kilde: [NHI.no](https://news.google.com/rss/articles/CBMizAFBVV95cUxNOW1pdm1iN2lJQkdHUy1Rbllpem1FV3VKTVlYNm1yRHVtOEhSNVAwbE14aHc1SE1qbFJKUkFRNjAzX1FuV1k2andsOVFMYV9pQlhHekc5dEswaFpMNjJjYWcteVhiM3Y0YlVoekVmTjBKVFkzLUlHMmNOdVFibERWdlNtTTJQcEMzWXRCUFo2WjhrZE9CelRaWmVHbllVNV85c1hUQXpmazNDcHlGeEw2S2gxWmdsV0JsRXQ5STc0dlhjMGdRNFlib2ZwRVE?oc=5)
+
+---
+
+### [Kjærlighetssorg er en hjertesykdom - Dagens Medisin](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaHE3dktmQ1U5cUhBd0ZMNjExRDJwQVRPVmRGS3VzdVNGeUVubTNCQUI2TW03a0J4WDlXYjlnZjVYc29XNVRGd0QtMjZxTFE4SVBLU0VTZ05hQjhiNUpGeEY5SVo2UHdKUVlWdDhtLVFfejFVRkxKN3pVU3Vvb0lpeldfTVNsQ1RIZmpQcGhKbzI0MVRtQXdFQWVjYS1BT3hVMTFfNVpzU3l6Y3hqNm5BSHEzZkRWbWxq?oc=5)
+
+2026-12-28 <span class="news-indication-tag">hjertesykdom</span>
+
+<span class="news-basis">Sammenheng: “hjertesykdom” → predikert indikasjon «chronic pulmonary heart disease» (L4)</span>
+
+Kilde: [Dagens Medisin](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaHE3dktmQ1U5cUhBd0ZMNjExRDJwQVRPVmRGS3VzdVNGeUVubTNCQUI2TW03a0J4WDlXYjlnZjVYc29XNVRGd0QtMjZxTFE4SVBLU0VTZ05hQjhiNUpGeEY5SVo2UHdKUVlWdDhtLVFfejFVRkxKN3pVU3Vvb0lpeldfTVNsQ1RIZmpQcGhKbzI0MVRtQXdFQWVjYS1BT3hVMTFfNVpzU3l6Y3hqNm5BSHEzZkRWbWxq?oc=5)
+
+---
+
+### [Helse, Mat | Fjerner du dette fra middagsbordet, kan du forebygge slag og hjertesykdom](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcFVmMGtOTGRzZFNncDdOd0N5RWkybmRfUnBqWU55Q1RpYWladjRLQjFMdjZ6R2VDTTNGbUxFbzdta2h0akVMUXV5emNtSTFIYU1hRHp0M212X3hBQ2tXOUk1YnNhc2dRb285QVJacDBhTS1lS0RCUjU0bkt0MFRWRkNHZlE2c3pUT2p3eHZaY0tUV0h3Q1ZiUjJZMm1QdmgxWG5JY0RNN2s?oc=5)
+
+2026-12-28 <span class="news-indication-tag">hjertesykdom</span> <span class="news-indication-tag">slag</span>
+
+<span class="news-basis">Sammenheng: “hjertesykdom” → predikert indikasjon «chronic pulmonary heart disease» (L4)</span>
+
+Kilde: [Telemarksavisa](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcFVmMGtOTGRzZFNncDdOd0N5RWkybmRfUnBqWU55Q1RpYWladjRLQjFMdjZ6R2VDTTNGbUxFbzdta2h0akVMUXV5emNtSTFIYU1hRHp0M212X3hBQ2tXOUk1YnNhc2dRb285QVJacDBhTS1lS0RCUjU0bkt0MFRWRkNHZlE2c3pUT2p3eHZaY0tUV0h3Q1ZiUjJZMm1QdmgxWG5JY0RNN2s?oc=5)
 
 ---
 

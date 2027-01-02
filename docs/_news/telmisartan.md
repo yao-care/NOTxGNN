@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Telmisartan. 9 predikerte indikasjoner."
 permalink: /news/telmisartan/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Nyheter om Telmisartan
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Telmisartan?">
-<strong>Telmisartan</strong> har for tiden <strong>4 nyhetssaker</strong> og 9 predikerte indikasjoner.
+<strong>Telmisartan</strong> har for tiden <strong>6 nyhetssaker</strong> og 9 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,27 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Telmisartan med de sis
 <p><a href="{{ '/drugs/telmisartan/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (4)
+## Relaterte nyheter (6)
+
+### [Høyt blodtrykk: Legen ba meg spesifikt om å gjøre dette hver dag.](https://news.google.com/rss/articles/CBMijwFBVV95cUxOY3R5QjdCYk5TU2pVWVN4V1ZPb2hmalV2TC1mSk1rYmEteElfZlBMQXhDWVNzNzNxaXJLTGh4OVB1dHg5ZmVlZnFYVDBTdTJDb3JKUzNuVkdTVGFkc2ZNczdnbUd6bXBES2lReWRnSi0zMFR0SDFTTk1UYzlKZzQ1X3o2d3o2UXR3bm0zQjZqYw?oc=5)
+
+2027-01-01 <span class="news-indication-tag">høyt blodtrykk</span>
+
+<span class="news-basis">Sammenheng: “høyt blodtrykk” → opprinnelig indikasjon</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxOY3R5QjdCYk5TU2pVWVN4V1ZPb2hmalV2TC1mSk1rYmEteElfZlBMQXhDWVNzNzNxaXJLTGh4OVB1dHg5ZmVlZnFYVDBTdTJDb3JKUzNuVkdTVGFkc2ZNczdnbUd6bXBES2lReWRnSi0zMFR0SDFTTk1UYzlKZzQ1X3o2d3o2UXR3bm0zQjZqYw?oc=5)
+
+---
+
+### [En 27 år gammel mann fikk en hjerneblødning, og blodtrykket hans nådde 200/120 mmHg.](https://news.google.com/rss/articles/CBMimAFBVV95cUxPNGlHUUJyaFBrVXJFVERQcHhOekJudkx4OVZHOU1LcGJseUNjWVM5NTNKMjVVWTlFQkZLMmFDamJMQTdwMmdpUVMyYUhkY2F2TVRaSVU1WjJMay1kQTkwRVlEQ0RxVEE4dW15UDR2Rzg1YkVGTVF3NjhnRnpzMnFqbG1HVHFWVndCcDg1REt4dEVyUTFYMTYwOA?oc=5)
+
+2027-01-01 <span class="news-indication-tag">hjerneblødning</span>
+
+<span class="news-basis">Sammenheng: “hjerneblødning” → predikert indikasjon «intrakraniell blødning (intracerebral hemorrhage)» (L5)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxPNGlHUUJyaFBrVXJFVERQcHhOekJudkx4OVZHOU1LcGJseUNjWVM5NTNKMjVVWTlFQkZLMmFDamJMQTdwMmdpUVMyYUhkY2F2TVRaSVU1WjJMay1kQTkwRVlEQ0RxVEE4dW15UDR2Rzg1YkVGTVF3NjhnRnpzMnFqbG1HVHFWVndCcDg1REt4dEVyUTFYMTYwOA?oc=5)
+
+---
 
 ### [En 27 år gammel mann fikk en hjerneblødning på grunn av en årsak som unge mennesker ofte overser.](https://news.google.com/rss/articles/CBMingFBVV95cUxQVzhXdnpGLTZaQU5VNU5iXzJYM0dSWHBORl9mZXFjcjNTajByMDYxbzRMTGlsZGoyYklKYlcyVXc3aTByYWhMaVZ1amtlSm4wdUpVWFg2M0xfdUhaVnVaaFRSMm1PdlNqRnZQbm9uV0F5aWg2ZnBfbTl5Q1B4NTVlbFJ4OUcwSGVScGlVTURRTEhRV2hWd01hTG9oRmF3dw?oc=5)
 

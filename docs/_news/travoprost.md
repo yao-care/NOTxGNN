@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Travoprost. 10 predikerte indikasjoner."
 permalink: /news/travoprost/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-02
 ---
 
 # Nyheter om Travoprost
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Travoprost?">
-<strong>Travoprost</strong> har for tiden <strong>12 nyhetssaker</strong> og 10 predikerte indikasjoner.
+<strong>Travoprost</strong> har for tiden <strong>15 nyhetssaker</strong> og 10 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,37 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Travoprost med de sist
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (12)
+## Relaterte nyheter (15)
+
+### [Høyt blodtrykk: Legen ba meg spesifikt om å gjøre dette hver dag.](https://news.google.com/rss/articles/CBMijwFBVV95cUxOY3R5QjdCYk5TU2pVWVN4V1ZPb2hmalV2TC1mSk1rYmEteElfZlBMQXhDWVNzNzNxaXJLTGh4OVB1dHg5ZmVlZnFYVDBTdTJDb3JKUzNuVkdTVGFkc2ZNczdnbUd6bXBES2lReWRnSi0zMFR0SDFTTk1UYzlKZzQ1X3o2d3o2UXR3bm0zQjZqYw?oc=5)
+
+2027-01-01 <span class="news-indication-tag">høyt blodtrykk</span>
+
+<span class="news-basis">Sammenheng: “høyt blodtrykk” → opprinnelig indikasjon</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxOY3R5QjdCYk5TU2pVWVN4V1ZPb2hmalV2TC1mSk1rYmEteElfZlBMQXhDWVNzNzNxaXJLTGh4OVB1dHg5ZmVlZnFYVDBTdTJDb3JKUzNuVkdTVGFkc2ZNczdnbUd6bXBES2lReWRnSi0zMFR0SDFTTk1UYzlKZzQ1X3o2d3o2UXR3bm0zQjZqYw?oc=5)
+
+---
+
+### [Ledelsen ved Bach Mai sykehus er bekymret for «synderne» som forårsaker kreft og hjerte- og karsykdommer.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQWFcwd2w0d0ZKZkZyQ0dFa3N0ZnhJTkVYLUpUeVNrZjBGM3BJV21xcXc3T0pBZDkwQ01LLUVCcXRyZ1phNWFBelFnX3I2OTVDLUQ2TUhOZ3VLc25XNE5NendVU0NvWTZXZmNoQ1pFUWx3Zl9lWkF2dk96WFZxc1pFanZSOVAxN1N2V1J2T0xrYjF4SVhzYlZ6Z3A0Yw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">kreft</span> <span class="news-indication-tag">karsykdommer</span>
+
+<span class="news-basis">Sammenheng: “karsykdommer” → predikert indikasjon «vascular disease» (L5)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQWFcwd2w0d0ZKZkZyQ0dFa3N0ZnhJTkVYLUpUeVNrZjBGM3BJV21xcXc3T0pBZDkwQ01LLUVCcXRyZ1phNWFBelFnX3I2OTVDLUQ2TUhOZ3VLc25XNE5NendVU0NvWTZXZmNoQ1pFUWx3Zl9lWkF2dk96WFZxc1pFanZSOVAxN1N2V1J2T0xrYjF4SVhzYlZ6Z3A0Yw?oc=5)
+
+---
+
+### [Langtidseffekter av statiner for primærforebygging av hjerte- og karsykdom hos menn](https://news.google.com/rss/articles/CBMizAFBVV95cUxNOW1pdm1iN2lJQkdHUy1Rbllpem1FV3VKTVlYNm1yRHVtOEhSNVAwbE14aHc1SE1qbFJKUkFRNjAzX1FuV1k2andsOVFMYV9pQlhHekc5dEswaFpMNjJjYWcteVhiM3Y0YlVoekVmTjBKVFkzLUlHMmNOdVFibERWdlNtTTJQcEMzWXRCUFo2WjhrZE9CelRaWmVHbllVNV85c1hUQXpmazNDcHlGeEw2S2gxWmdsV0JsRXQ5STc0dlhjMGdRNFlib2ZwRVE?oc=5)
+
+2026-12-29 <span class="news-indication-tag">hjerte- og karsykdom</span> <span class="news-indication-tag">karsykdom</span>
+
+<span class="news-basis">Sammenheng: “karsykdom” → predikert indikasjon «vascular disease» (L5)</span>
+
+Kilde: [NHI.no](https://news.google.com/rss/articles/CBMizAFBVV95cUxNOW1pdm1iN2lJQkdHUy1Rbllpem1FV3VKTVlYNm1yRHVtOEhSNVAwbE14aHc1SE1qbFJKUkFRNjAzX1FuV1k2andsOVFMYV9pQlhHekc5dEswaFpMNjJjYWcteVhiM3Y0YlVoekVmTjBKVFkzLUlHMmNOdVFibERWdlNtTTJQcEMzWXRCUFo2WjhrZE9CelRaWmVHbllVNV85c1hUQXpmazNDcHlGeEw2S2gxWmdsV0JsRXQ5STc0dlhjMGdRNFlib2ZwRVE?oc=5)
+
+---
 
 ### [Lam Dong-provinsen tilbyr gratis screening for hjerte- og karsykdommer for innbyggere.](https://news.google.com/rss/articles/CBMikgFBVV95cUxQdm9VUEhYRUxIRlpNakktb2ctelcyVk05NS1iQVI1UkRQcjlmS2ZVS3V3b3o5T1pKcV9PNGR0dF9YbTFlWEo1cm9VYWx2MlotcUtYcGpYay1uZk15Ym13a0otZWVUNzlaU2hkUU5iUlBXRDZvYUx2aXNVYTBIWElpb0piZHdWSXhneHhEZmdiLXY0UQ?oc=5)
 
