@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Valsartan?">
-<strong>Valsartan</strong> har for tiden <strong>14 nyhetssaker</strong> og 6 predikerte indikasjoner.
+<strong>Valsartan</strong> har for tiden <strong>15 nyhetssaker</strong> og 6 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -38,7 +38,7 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Valsartan med de siste
 <p><a href="{{ '/drugs/valsartan/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (14)
+## Relaterte nyheter (15)
 
 ### [Høyt blodtrykk: Legen ba meg spesifikt om å gjøre dette hver dag.](https://news.google.com/rss/articles/CBMijwFBVV95cUxOY3R5QjdCYk5TU2pVWVN4V1ZPb2hmalV2TC1mSk1rYmEteElfZlBMQXhDWVNzNzNxaXJLTGh4OVB1dHg5ZmVlZnFYVDBTdTJDb3JKUzNuVkdTVGFkc2ZNczdnbUd6bXBES2lReWRnSi0zMFR0SDFTTk1UYzlKZzQ1X3o2d3o2UXR3bm0zQjZqYw?oc=5)
 
@@ -47,6 +47,16 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Valsartan med de siste
 <span class="news-basis">Sammenheng: “høyt blodtrykk” → opprinnelig indikasjon</span>
 
 Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxOY3R5QjdCYk5TU2pVWVN4V1ZPb2hmalV2TC1mSk1rYmEteElfZlBMQXhDWVNzNzNxaXJLTGh4OVB1dHg5ZmVlZnFYVDBTdTJDb3JKUzNuVkdTVGFkc2ZNczdnbUd6bXBES2lReWRnSi0zMFR0SDFTTk1UYzlKZzQ1X3o2d3o2UXR3bm0zQjZqYw?oc=5)
+
+---
+
+### [Høyt blodtrykk hos unge mennesker: Vær oppmerksom på endokrine lidelser som en mulig årsak.](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdkVQSE13Q0xSN19XemhuVVVyNEwtMjlkci0yZHlmdTg4bnVMQm5NR0JMbWpDUzN4cmZjb1lnZ2VlMEtQQ1hXWG1pZU9tUWtlZnVnbDRlUXBHSnNUUWZscndOZDJDNVJ6UFh6MEFhaHQ1LUM1dGtobU85UmlPR1pJNno3Q3pqVHFldERBakcycHpIT1lKNnFvTA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">høyt blodtrykk</span>
+
+<span class="news-basis">Sammenheng: “høyt blodtrykk” → opprinnelig indikasjon</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdkVQSE13Q0xSN19XemhuVVVyNEwtMjlkci0yZHlmdTg4bnVMQm5NR0JMbWpDUzN4cmZjb1lnZ2VlMEtQQ1hXWG1pZU9tUWtlZnVnbDRlUXBHSnNUUWZscndOZDJDNVJ6UFh6MEFhaHQ1LUM1dGtobU85UmlPR1pJNno3Q3pqVHFldERBakcycHpIT1lKNnFvTA?oc=5)
 
 ---
 

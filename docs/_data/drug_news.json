@@ -27,24 +27,24 @@
     {
       "url": "/news/aliskiren/",
       "title": "Nyheter om Aliskiren",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/hypertension/",
       "title": "Nyheter om høyt blodtrykk (hypertension)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/ambrisentan/": [
     {
       "url": "/news/ambrisentan/",
       "title": "Nyheter om Ambrisentan",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/hypertension/",
       "title": "Nyheter om høyt blodtrykk (hypertension)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/amikacin/": [
@@ -63,12 +63,12 @@
     {
       "url": "/news/amlodipine/",
       "title": "Nyheter om Amlodipine",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/hypertension/",
       "title": "Nyheter om høyt blodtrykk (hypertension)",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
@@ -138,7 +138,7 @@
     {
       "url": "/news/bimatoprost/",
       "title": "Nyheter om Bimatoprost",
-      "count": 12
+      "count": 13
     },
     {
       "url": "/news/alopecia/",
@@ -148,19 +148,19 @@
     {
       "url": "/news/hypertension/",
       "title": "Nyheter om høyt blodtrykk (hypertension)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/bosentan/": [
     {
       "url": "/news/bosentan/",
       "title": "Nyheter om Bosentan",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/hypertension/",
       "title": "Nyheter om høyt blodtrykk (hypertension)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/brigatinib/": [
@@ -446,7 +446,7 @@
     },
     {
       "url": "/news/stroke/",
-      "title": "Nyheter om hjerneslag (stroke)",
+      "title": "Nyheter om slag (stroke)",
       "count": 50
     }
   ],
@@ -723,12 +723,12 @@
     {
       "url": "/news/iloprost/",
       "title": "Nyheter om Iloprost",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/hypertension/",
       "title": "Nyheter om høyt blodtrykk (hypertension)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/imatinib/": [
@@ -805,12 +805,12 @@
     {
       "url": "/news/irbesartan/",
       "title": "Nyheter om Irbesartan",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/hypertension/",
       "title": "Nyheter om høyt blodtrykk (hypertension)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/ketoconazole/": [
@@ -1569,12 +1569,12 @@
     {
       "url": "/news/sotatercept/",
       "title": "Nyheter om Sotatercept",
-      "count": 5
+      "count": 6
     },
     {
       "url": "/news/hypertension/",
       "title": "Nyheter om høyt blodtrykk (hypertension)",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/diabetic-retinopathy/",
@@ -1610,24 +1610,24 @@
     {
       "url": "/news/tadalafil/",
       "title": "Nyheter om Tadalafil",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/hypertension/",
       "title": "Nyheter om høyt blodtrykk (hypertension)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/telmisartan/": [
     {
       "url": "/news/telmisartan/",
       "title": "Nyheter om Telmisartan",
-      "count": 6
+      "count": 7
     },
     {
       "url": "/news/hypertension/",
       "title": "Nyheter om høyt blodtrykk (hypertension)",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/intracerebral-hemorrhage/",
@@ -1735,7 +1735,7 @@
     {
       "url": "/news/travoprost/",
       "title": "Nyheter om Travoprost",
-      "count": 13
+      "count": 14
     },
     {
       "url": "/news/vascular-disease/",
@@ -1745,19 +1745,19 @@
     {
       "url": "/news/hypertension/",
       "title": "Nyheter om høyt blodtrykk (hypertension)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/treprostinil/": [
     {
       "url": "/news/treprostinil/",
       "title": "Nyheter om Treprostinil",
-      "count": 4
+      "count": 5
     },
     {
       "url": "/news/hypertension/",
       "title": "Nyheter om høyt blodtrykk (hypertension)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/ustekinumab/": [
@@ -1776,7 +1776,7 @@
     {
       "url": "/news/valsartan/",
       "title": "Nyheter om Valsartan",
-      "count": 14
+      "count": 15
     },
     {
       "url": "/news/heart-disease/",
@@ -1786,7 +1786,7 @@
     {
       "url": "/news/hypertension/",
       "title": "Nyheter om høyt blodtrykk (hypertension)",
-      "count": 4
+      "count": 5
     }
   ],
   "/drugs/vandetanib/": [

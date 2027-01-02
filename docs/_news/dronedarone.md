@@ -43,6 +43,36 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Dronedarone med de sis
 
 ## Relaterte nyheter (50)
 
+### [Kjersti slår gjerne et slag for dugnaden - Totens Blad](https://news.google.com/rss/articles/CBMihwFBVV95cUxNZ21hMlduM1AzNXZHTVhjV0x6bnVqTjBKMHUtVF90Yld6aGJDUTdBYmRPWjNWd0YyZWxORTFMME1aTGNzUUxvUGpLcDlab0ExaW9Fd29OdkQ0RlVqOEl2ZkotZ3gyLUpSTUg5TEZQUlNlRTFTMW5VQ3g2TXFnNmN4cmpNR3hURm8?oc=5)
+
+2027-01-01 <span class="news-indication-tag">slag</span>
+
+<span class="news-basis">Sammenheng: “slag” → predikert indikasjon «hjerneslag (stroke disorder)» (L4)</span>
+
+Kilde: [Totens Blad](https://news.google.com/rss/articles/CBMihwFBVV95cUxNZ21hMlduM1AzNXZHTVhjV0x6bnVqTjBKMHUtVF90Yld6aGJDUTdBYmRPWjNWd0YyZWxORTFMME1aTGNzUUxvUGpLcDlab0ExaW9Fd29OdkQ0RlVqOEl2ZkotZ3gyLUpSTUg5TEZQUlNlRTFTMW5VQ3g2TXFnNmN4cmpNR3hURm8?oc=5)
+
+---
+
+### [Drømmebeskjed på tampen av året: Nå er anlegget i Kristiansand det eneste av sitt slag - KRS - Avisen Kristiansand](https://news.google.com/rss/articles/CBMikgFBVV95cUxQYl84VmxJQ2tDUi1feGt4NGpMVGpGdV9pa2pKdjlqTE5QeHM4ZnVCbU5QdFd0eGlTeTRBVlZhNEo0ZGxDQnZiYmhuNUVtcVpXUWpCR2Nqd216Y2xYYWN3MWNNdWVENWNFbDVVWU9FMDBqUmFXXzZnYlhrM0RGYnljZ2xKQlhMQkEyUnZKdHJ2eTdlZw?oc=5)
+
+2027-01-01 <span class="news-indication-tag">slag</span>
+
+<span class="news-basis">Sammenheng: “slag” → predikert indikasjon «hjerneslag (stroke disorder)» (L4)</span>
+
+Kilde: [KRS - Avisen Kristiansand](https://news.google.com/rss/articles/CBMikgFBVV95cUxQYl84VmxJQ2tDUi1feGt4NGpMVGpGdV9pa2pKdjlqTE5QeHM4ZnVCbU5QdFd0eGlTeTRBVlZhNEo0ZGxDQnZiYmhuNUVtcVpXUWpCR2Nqd216Y2xYYWN3MWNNdWVENWNFbDVVWU9FMDBqUmFXXzZnYlhrM0RGYnljZ2xKQlhMQkEyUnZKdHJ2eTdlZw?oc=5)
+
+---
+
+### [Edward (27) hardt ut mot bruken: – Et slag i ansiktet](https://news.google.com/rss/articles/CBMikAFBVV95cUxPZ1F2ZmRUZHVfTnZ0MUZ4dVNRLTlSOVk5V0o1TE5NZWdINEZJMHlsOTFpdjBxaXB4MlhwMURwZmt4S1hDb1gtb3hVNlFBZWo0SGJZcmdfZ0JnUU9tcVdSM21PLTYzSlh6TzNHWVh5RWhGN3J4R3gySlVtVklpRHBWZDhvaUJSMTlfdXlSM1lLc2U?oc=5)
+
+2027-01-01 <span class="news-indication-tag">slag</span>
+
+<span class="news-basis">Sammenheng: “slag” → predikert indikasjon «hjerneslag (stroke disorder)» (L4)</span>
+
+Kilde: [varden.no](https://news.google.com/rss/articles/CBMikAFBVV95cUxPZ1F2ZmRUZHVfTnZ0MUZ4dVNRLTlSOVk5V0o1TE5NZWdINEZJMHlsOTFpdjBxaXB4MlhwMURwZmt4S1hDb1gtb3hVNlFBZWo0SGJZcmdfZ0JnUU9tcVdSM21PLTYzSlh6TzNHWVh5RWhGN3J4R3gySlVtVklpRHBWZDhvaUJSMTlfdXlSM1lLc2U?oc=5)
+
+---
+
 ### [Hvorfor får unge mennesker fortsatt hjerneslag?](https://news.google.com/rss/articles/CBMiaEFVX3lxTFBJM2xQbGhiX01iai1aNUdaZU53czl5SHRUaWhSR041akxjb29iSnZBNThYZGNhSXBRajRidGxhS3BQOWljeHZyeDcwRVBfU0Q2Q25oVS1ncGhJbWhuOEstZ093TWthZU1w?oc=5)
 
 2027-01-01 <span class="news-indication-tag">hjerneslag</span>
@@ -510,36 +540,6 @@ Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMinAFBVV95cUxNNlNPREJ
 <span class="news-basis">Sammenheng: “slag” → predikert indikasjon «hjerneslag (stroke disorder)» (L4)</span>
 
 Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxPSVcwVXRwTC1zdXVBazFRdzRBUV8zWWNDQXJRQXNEeHEtM1JjMWgtZUZ2cjF6cmdsbUpVaXE4TTNpVTVIRUtrN05PUkI0WGdOcGhsLVYwbVRzVHE2SjF5V0VMRWVIMWZocmc4eFNFVUJ6NWVWMFlwMElPYkRYMHJjdjhxWS1EM1huMTRKQ3ZiLU4?oc=5)
-
----
-
-### [Når været blir kaldere, vær oppmerksom på risikoen for hjerneslag hos eldre.](https://news.google.com/rss/articles/CBMiigFBVV95cUxQamJtMWdtZE1Gek9lMXRfTXVzRHFtUGRXV2x4MkJpTFNBRFlIZmJ0M2dtUkIxc08zaDJibDFuazAtNFdiMnZ1bW90blhqTEoyRVZWSkpQZFdSSzl5SFI0Z0xzNG0yX3VyWmc4cy1YeFEyWXBlY3UzU2FvcDhxZmxnS1RoWkROMno2MFE?oc=5)
-
-2026-12-16 <span class="news-indication-tag">hjerneslag</span>
-
-<span class="news-basis">Sammenheng: “hjerneslag” → predikert indikasjon «hjerneslag (stroke disorder)» (L4)</span>
-
-Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiigFBVV95cUxQamJtMWdtZE1Gek9lMXRfTXVzRHFtUGRXV2x4MkJpTFNBRFlIZmJ0M2dtUkIxc08zaDJibDFuazAtNFdiMnZ1bW90blhqTEoyRVZWSkpQZFdSSzl5SFI0Z0xzNG0yX3VyWmc4cy1YeFEyWXBlY3UzU2FvcDhxZmxnS1RoWkROMno2MFE?oc=5)
-
----
-
-### [ChatGPT oppdaget tegn på hjerneslag hos en mann gjennom noen få tekstmeldinger.](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQlplel9oMFVLV2dwNlF5ak90RnYyVlF2VEppc3hUckxaV1EzWWxQYmNENXEwblhNeGZwM0hiRVhMZFlTUGZJVGxMYmpCV09TLXZwSjRKREJuTkJ2RkhFWW5YczVJMlA2WHNmRDVNa0pDQU5odW1jc0xYc0I5YmQyZFVqbzJhV21FLUFjemdUc0I5cGpobWlVaHJua09MWXhZdEE?oc=5)
-
-2026-12-15 <span class="news-indication-tag">hjerneslag</span>
-
-<span class="news-basis">Sammenheng: “hjerneslag” → predikert indikasjon «hjerneslag (stroke disorder)» (L4)</span>
-
-Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiogFBVV95cUxQQlplel9oMFVLV2dwNlF5ak90RnYyVlF2VEppc3hUckxaV1EzWWxQYmNENXEwblhNeGZwM0hiRVhMZFlTUGZJVGxMYmpCV09TLXZwSjRKREJuTkJ2RkhFWW5YczVJMlA2WHNmRDVNa0pDQU5odW1jc0xYc0I5YmQyZFVqbzJhV21FLUFjemdUc0I5cGpobWlVaHJua09MWXhZdEE?oc=5)
-
----
-
-### [Medisinsk nyhetsoppdatering 13. desember: Begrense gapet i behandling av slag, styrke tidlig forebygging.](https://news.google.com/rss/articles/CBMiswFBVV95cUxQQUZMTGhBeXRVeGdZVzBwOVlRN2tKYklsY2hDQU0zYWhaRlROb0xHTEpBR0VMZGdHdW0xY3pYU3ZneGwwUnBMQ011SXlLRmFMbGhGeTJLNDhWSGhNQ3JPajdSWEk4U21DZ3U0azZQOERVZ1V2UTNFQm5OWDZNcDJwN29jdFJPS0RnYkI0c0FDRDNobk9fdDRXcnQtX2Jub1NSYUhoaGNyVHlIMFJDLW8tVWktNA?oc=5)
-
-2026-12-13 <span class="news-indication-tag">slag</span>
-
-<span class="news-basis">Sammenheng: “slag” → predikert indikasjon «hjerneslag (stroke disorder)» (L4)</span>
-
-Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiswFBVV95cUxQQUZMTGhBeXRVeGdZVzBwOVlRN2tKYklsY2hDQU0zYWhaRlROb0xHTEpBR0VMZGdHdW0xY3pYU3ZneGwwUnBMQ011SXlLRmFMbGhGeTJLNDhWSGhNQ3JPajdSWEk4U21DZ3U0azZQOERVZ1V2UTNFQm5OWDZNcDJwN29jdFJPS0RnYkI0c0FDRDNobk9fdDRXcnQtX2Jub1NSYUhoaGNyVHlIMFJDLW8tVWktNA?oc=5)
 
 ---
 

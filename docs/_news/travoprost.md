@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Travoprost?">
-<strong>Travoprost</strong> har for tiden <strong>13 nyhetssaker</strong> og 10 predikerte indikasjoner.
+<strong>Travoprost</strong> har for tiden <strong>14 nyhetssaker</strong> og 10 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Travoprost med de sist
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (13)
+## Relaterte nyheter (14)
 
 ### [Høyt blodtrykk: Legen ba meg spesifikt om å gjøre dette hver dag.](https://news.google.com/rss/articles/CBMijwFBVV95cUxOY3R5QjdCYk5TU2pVWVN4V1ZPb2hmalV2TC1mSk1rYmEteElfZlBMQXhDWVNzNzNxaXJLTGh4OVB1dHg5ZmVlZnFYVDBTdTJDb3JKUzNuVkdTVGFkc2ZNczdnbUd6bXBES2lReWRnSi0zMFR0SDFTTk1UYzlKZzQ1X3o2d3o2UXR3bm0zQjZqYw?oc=5)
 
@@ -61,6 +61,16 @@ Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMijwFBVV95cUxOY3R5Qjd
 <span class="news-basis">Sammenheng: “karsykdommer” → predikert indikasjon «vascular disease» (L5)</span>
 
 Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQWFcwd2w0d0ZKZkZyQ0dFa3N0ZnhJTkVYLUpUeVNrZjBGM3BJV21xcXc3T0pBZDkwQ01LLUVCcXRyZ1phNWFBelFnX3I2OTVDLUQ2TUhOZ3VLc25XNE5NendVU0NvWTZXZmNoQ1pFUWx3Zl9lWkF2dk96WFZxc1pFanZSOVAxN1N2V1J2T0xrYjF4SVhzYlZ6Z3A0Yw?oc=5)
+
+---
+
+### [Høyt blodtrykk hos unge mennesker: Vær oppmerksom på endokrine lidelser som en mulig årsak.](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdkVQSE13Q0xSN19XemhuVVVyNEwtMjlkci0yZHlmdTg4bnVMQm5NR0JMbWpDUzN4cmZjb1lnZ2VlMEtQQ1hXWG1pZU9tUWtlZnVnbDRlUXBHSnNUUWZscndOZDJDNVJ6UFh6MEFhaHQ1LUM1dGtobU85UmlPR1pJNno3Q3pqVHFldERBakcycHpIT1lKNnFvTA?oc=5)
+
+2026-12-30 <span class="news-indication-tag">høyt blodtrykk</span>
+
+<span class="news-basis">Sammenheng: “høyt blodtrykk” → opprinnelig indikasjon</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxQdkVQSE13Q0xSN19XemhuVVVyNEwtMjlkci0yZHlmdTg4bnVMQm5NR0JMbWpDUzN4cmZjb1lnZ2VlMEtQQ1hXWG1pZU9tUWtlZnVnbDRlUXBHSnNUUWZscndOZDJDNVJ6UFh6MEFhaHQ1LUM1dGtobU85UmlPR1pJNno3Q3pqVHFldERBakcycHpIT1lKNnFvTA?oc=5)
 
 ---
 

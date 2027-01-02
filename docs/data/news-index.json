@@ -1,7 +1,623 @@
 {
-  "generated": "2027-01-02T15:52:22.963750+00:00",
-  "count": 281,
+  "generated": "2027-01-02T16:11:51.807864+00:00",
+  "count": 289,
   "news": [
+    {
+      "id": "769b202d1941",
+      "title": "Kjersti slår gjerne et slag for dugnaden - Totens Blad",
+      "published": "2027-01-01T18:12:59+00:00",
+      "sources": [
+        {
+          "name": "Totens Blad",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZ21hMlduM1AzNXZHTVhjV0x6bnVqTjBKMHUtVF90Yld6aGJDUTdBYmRPWjNWd0YyZWxORTFMME1aTGNzUUxvUGpLcDlab0ExaW9Fd29OdkQ0RlVqOEl2ZkotZ3gyLUpSTUg5TEZQUlNlRTFTMW5VQ3g2TXFnNmN4cmpNR3hURm8?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "slag",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "426ed13da0e3",
+      "title": "Drømmebeskjed på tampen av året: Nå er anlegget i Kristiansand det eneste av sitt slag - KRS - Avisen Kristiansand",
+      "published": "2027-01-01T18:00:00+00:00",
+      "sources": [
+        {
+          "name": "KRS - Avisen Kristiansand",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYl84VmxJQ2tDUi1feGt4NGpMVGpGdV9pa2pKdjlqTE5QeHM4ZnVCbU5QdFd0eGlTeTRBVlZhNEo0ZGxDQnZiYmhuNUVtcVpXUWpCR2Nqd216Y2xYYWN3MWNNdWVENWNFbDVVWU9FMDBqUmFXXzZnYlhrM0RGYnljZ2xKQlhMQkEyUnZKdHJ2eTdlZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "slag",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "10247aae393f",
+      "title": "Edward (27) hardt ut mot bruken: – Et slag i ansiktet",
+      "published": "2027-01-01T17:25:44+00:00",
+      "sources": [
+        {
+          "name": "varden.no",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZ1F2ZmRUZHVfTnZ0MUZ4dVNRLTlSOVk5V0o1TE5NZWdINEZJMHlsOTFpdjBxaXB4MlhwMURwZmt4S1hDb1gtb3hVNlFBZWo0SGJZcmdfZ0JnUU9tcVdSM21PLTYzSlh6TzNHWVh5RWhGN3J4R3gySlVtVklpRHBWZDhvaUJSMTlfdXlSM1lLc2U?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "stroke",
+          "keyword": "slag",
+          "related_drugs": [
+            {
+              "slug": "dronedarone",
+              "name": "Dronedarone",
+              "url": "/drugs/dronedarone/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1c62d65af89c",
+      "title": "En mirakuløs operasjon fjernet en svulst som veide halvparten av den nyfødte kroppens vekt.",
+      "published": "2026-12-31T11:14:25+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTDVQdDZ3NXdVTlR5bG5QM0phd3dVZXlTUm4tUTg0b0F5R3VlRGgyZlJIeUdBaWdHdWFvcHg1ZEhYQUlTaS1DdVppUkQxUWxPa0VYUmVMWmJvQ0FETFFJQ2d1WEVRdEJQb0NjaElCUVlEaTFlbzFOd29ZX09OZnpsNnkwaEJielRfM1kxVGl0UERhTFV2N2o1XzYzakt1UlpLeTNqejVvUTFoaWctbTRUag?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "svulst",
+          "related_drugs": [
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "imatinib",
+              "name": "Imatinib",
+              "url": "/drugs/imatinib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "pegaspargase",
+              "name": "Pegaspargase",
+              "url": "/drugs/pegaspargase/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ae7783f9ae91",
+      "title": "En 26 år gammel gravid kvinne bærer en svulst i magen på 2,5 kg.",
+      "published": "2026-12-30T21:13:00+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNFBrcFhkSFRJQm1ieW55bThxblRUeGU5WDJXOHhzc1VucU5IWEprLUtPMmoxcExhQTlsSHY2U0pKOEphb01SU3NsbW9wV0V0QUtBU3NSdk5CTk9GajhDSkxZYjYxd09KSndEc19rSjgzeVFuY3FuNHVhejJxU1VCbVp3bw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "svulst",
+          "related_drugs": [
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "imatinib",
+              "name": "Imatinib",
+              "url": "/drugs/imatinib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "pegaspargase",
+              "name": "Pegaspargase",
+              "url": "/drugs/pegaspargase/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a615f1607391",
+      "title": "En fire dager gammel guttebaby gjennomgikk en operasjon for å fjerne en svulst på 2,1 kg fra kjeven og ansiktet.",
+      "published": "2026-12-30T11:33:58+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSkRuR3g0WFJFaVJrLU9YajRxWk1tMEd5TUZtWkxOdDRpWHotcmd0VHdOVkRud245NFQyaEo1aTdWLTFpWHBxRXdPNDduMU9uVV9HcjZseEV3a0dzYzJPd1U0MVFxWFJlc3hGb19RNXRzVk5iT0c5eHZXVVo5N29JZktFNWMtOHFTQmZUb2FhZ1NUNW5nZUloQk9kNjlQZw?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "svulst",
+          "related_drugs": [
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "imatinib",
+              "name": "Imatinib",
+              "url": "/drugs/imatinib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "pegaspargase",
+              "name": "Pegaspargase",
+              "url": "/drugs/pegaspargase/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3a0bd2022084",
+      "title": "En bemerkelsesverdig operasjon ble utført på en fire dager gammel baby med en massiv svulst som veide mer enn halvparten av kroppsvekten.",
+      "published": "2026-12-30T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdnJvQmZsVmRkQmtEWllvRnRNZTZLMlNYbmVuY3dDQ1dzVk5HS2QzT3FZeEgzWVEwcmZNZjFYMWQtU19fNnBRWlc0UkR5Zk1UMmFJbG5EWWtvUTBSQ0Rpbk9VemszSC12OUM1cVlVbjBNdnB6MkFCbHdnbzgybVJjTEdqeWQ0QmhJdEtBWUJiTGhHTDdndmFmU1diR1FycVdya3hHTzQzc1NpcmVNa0hKcnA3RFZDNk5lZTQ2c01tSi1PRDJ6?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "cancer",
+          "keyword": "svulst",
+          "related_drugs": [
+            {
+              "slug": "clofarabine",
+              "name": "Clofarabine",
+              "url": "/drugs/clofarabine/"
+            },
+            {
+              "slug": "cytarabine",
+              "name": "Cytarabine",
+              "url": "/drugs/cytarabine/"
+            },
+            {
+              "slug": "dasatinib",
+              "name": "Dasatinib",
+              "url": "/drugs/dasatinib/"
+            },
+            {
+              "slug": "daunorubicin",
+              "name": "Daunorubicin",
+              "url": "/drugs/daunorubicin/"
+            },
+            {
+              "slug": "docetaxel",
+              "name": "Docetaxel",
+              "url": "/drugs/docetaxel/"
+            },
+            {
+              "slug": "doxorubicin",
+              "name": "Doxorubicin",
+              "url": "/drugs/doxorubicin/"
+            },
+            {
+              "slug": "everolimus",
+              "name": "Everolimus",
+              "url": "/drugs/everolimus/"
+            },
+            {
+              "slug": "idelalisib",
+              "name": "Idelalisib",
+              "url": "/drugs/idelalisib/"
+            },
+            {
+              "slug": "imatinib",
+              "name": "Imatinib",
+              "url": "/drugs/imatinib/"
+            },
+            {
+              "slug": "lenalidomide",
+              "name": "Lenalidomide",
+              "url": "/drugs/lenalidomide/"
+            },
+            {
+              "slug": "lenvatinib",
+              "name": "Lenvatinib",
+              "url": "/drugs/lenvatinib/"
+            },
+            {
+              "slug": "mercaptopurine",
+              "name": "Mercaptopurine",
+              "url": "/drugs/mercaptopurine/"
+            },
+            {
+              "slug": "ofatumumab",
+              "name": "Ofatumumab",
+              "url": "/drugs/ofatumumab/"
+            },
+            {
+              "slug": "panobinostat",
+              "name": "Panobinostat",
+              "url": "/drugs/panobinostat/"
+            },
+            {
+              "slug": "pazopanib",
+              "name": "Pazopanib",
+              "url": "/drugs/pazopanib/"
+            },
+            {
+              "slug": "pegaspargase",
+              "name": "Pegaspargase",
+              "url": "/drugs/pegaspargase/"
+            },
+            {
+              "slug": "regorafenib",
+              "name": "Regorafenib",
+              "url": "/drugs/regorafenib/"
+            },
+            {
+              "slug": "sunitinib",
+              "name": "Sunitinib",
+              "url": "/drugs/sunitinib/"
+            },
+            {
+              "slug": "vandetanib",
+              "name": "Vandetanib",
+              "url": "/drugs/vandetanib/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dfdaa8f22072",
+      "title": "Høyt blodtrykk hos unge mennesker: Vær oppmerksom på endokrine lidelser som en mulig årsak.",
+      "published": "2026-12-30T08:00:00+00:00",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdkVQSE13Q0xSN19XemhuVVVyNEwtMjlkci0yZHlmdTg4bnVMQm5NR0JMbWpDUzN4cmZjb1lnZ2VlMEtQQ1hXWG1pZU9tUWtlZnVnbDRlUXBHSnNUUWZscndOZDJDNVJ6UFh6MEFhaHQ1LUM1dGtobU85UmlPR1pJNno3Q3pqVHFldERBakcycHpIT1lKNnFvTA?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "hypertension",
+          "keyword": "høyt blodtrykk",
+          "related_drugs": []
+        }
+      ]
+    },
+    {
+      "id": "a086fa38e629",
+      "title": "Mange med schizofreni dør av hjertesykdom ingen vet de har",
+      "published": "2026-12-29T23:01:29+00:00",
+      "sources": [
+        {
+          "name": "Forskning.no",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWEtqQnRycnZ6NmxxUlN6MXpQQkRabXlKTVFoWmFqMk1LWGxfZnJiZUJ3eEFBcERCeFRJNUJOVks2bHAtQkJjc1owbHdqZlh0YkRTQzZFa1ZwZmI3R0xCUEo3U3l3S1p3NW9qQmU1cjNMQnR3TVJ4bmx5RG5wVmdtYXFnaG54U2M1THpkTG1mWGdYbEpEblZGcThad1R3VU5Td29oSkMwNGNZUGxTYndiMTln?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "hjertesykdom",
+          "related_drugs": [
+            {
+              "slug": "valsartan",
+              "name": "Valsartan",
+              "url": "/drugs/valsartan/"
+            }
+          ]
+        },
+        {
+          "type": "indication",
+          "name": "schizophrenia",
+          "keyword": "schizofreni",
+          "related_drugs": [
+            {
+              "slug": "rotigotine",
+              "name": "Rotigotine",
+              "url": "/drugs/rotigotine/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8f589994c89b",
+      "title": "Forskning: Kostholdet som reduserer risikoen for hjertesykdom",
+      "published": "2026-12-29T11:16:59+00:00",
+      "sources": [
+        {
+          "name": "VG",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBqS256NEVURE9GLWwxNi1SOFYtU2RQVlFKQVhsajRwRlM5UjdTTk4yeUJGYk1pWTdNbEdKWHd2TVJiUl92OWxscWNHMzRrWTFvTVlMbmlmSlB0QUhCc1VaZkNFZlM5ZmN6TnBoWGVER0FiQjBqa1RHVnpB?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "heart disease",
+          "keyword": "hjertesykdom",
+          "related_drugs": [
+            {
+              "slug": "valsartan",
+              "name": "Valsartan",
+              "url": "/drugs/valsartan/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "2582b1d07dc4",
       "title": "Tre utbredte søvn­uvaner øker risikoen for demens",
@@ -687,68 +1303,6 @@
               "slug": "travoprost",
               "name": "Travoprost",
               "url": "/drugs/travoprost/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "a086fa38e629",
-      "title": "Mange med schizofreni dør av hjertesykdom ingen vet de har",
-      "published": "2026-12-29T23:01:29+00:00",
-      "sources": [
-        {
-          "name": "Forskning.no",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWEtqQnRycnZ6NmxxUlN6MXpQQkRabXlKTVFoWmFqMk1LWGxfZnJiZUJ3eEFBcERCeFRJNUJOVks2bHAtQkJjc1owbHdqZlh0YkRTQzZFa1ZwZmI3R0xCUEo3U3l3S1p3NW9qQmU1cjNMQnR3TVJ4bmx5RG5wVmdtYXFnaG54U2M1THpkTG1mWGdYbEpEblZGcThad1R3VU5Td29oSkMwNGNZUGxTYndiMTln?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "heart disease",
-          "keyword": "hjertesykdom",
-          "related_drugs": [
-            {
-              "slug": "valsartan",
-              "name": "Valsartan",
-              "url": "/drugs/valsartan/"
-            }
-          ]
-        },
-        {
-          "type": "indication",
-          "name": "schizophrenia",
-          "keyword": "schizofreni",
-          "related_drugs": [
-            {
-              "slug": "rotigotine",
-              "name": "Rotigotine",
-              "url": "/drugs/rotigotine/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "8f589994c89b",
-      "title": "Forskning: Kostholdet som reduserer risikoen for hjertesykdom",
-      "published": "2026-12-29T11:16:59+00:00",
-      "sources": [
-        {
-          "name": "VG",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBqS256NEVURE9GLWwxNi1SOFYtU2RQVlFKQVhsajRwRlM5UjdTTk4yeUJGYk1pWTdNbEdKWHd2TVJiUl92OWxscWNHMzRrWTFvTVlMbmlmSlB0QUhCc1VaZkNFZlM5ZmN6TnBoWGVER0FiQjBqa1RHVnpB?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "heart disease",
-          "keyword": "hjertesykdom",
-          "related_drugs": [
-            {
-              "slug": "valsartan",
-              "name": "Valsartan",
-              "url": "/drugs/valsartan/"
             }
           ]
         }

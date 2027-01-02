@@ -58,6 +58,16 @@ Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxQTGQ1emU
 
 ---
 
+### [En mirakuløs operasjon fjernet en svulst som veide halvparten av den nyfødte kroppens vekt.](https://news.google.com/rss/articles/CBMisAFBVV95cUxPTDVQdDZ3NXdVTlR5bG5QM0phd3dVZXlTUm4tUTg0b0F5R3VlRGgyZlJIeUdBaWdHdWFvcHg1ZEhYQUlTaS1DdVppUkQxUWxPa0VYUmVMWmJvQ0FETFFJQ2d1WEVRdEJQb0NjaElCUVlEaTFlbzFOd29ZX09OZnpsNnkwaEJielRfM1kxVGl0UERhTFV2N2o1XzYzakt1UlpLeTNqejVvUTFoaWctbTRUag?oc=5)
+
+2026-12-31 <span class="news-indication-tag">svulst</span>
+
+<span class="news-basis">Sammenheng: “svulst” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMisAFBVV95cUxPTDVQdDZ3NXdVTlR5bG5QM0phd3dVZXlTUm4tUTg0b0F5R3VlRGgyZlJIeUdBaWdHdWFvcHg1ZEhYQUlTaS1DdVppUkQxUWxPa0VYUmVMWmJvQ0FETFFJQ2d1WEVRdEJQb0NjaElCUVlEaTFlbzFOd29ZX09OZnpsNnkwaEJielRfM1kxVGl0UERhTFV2N2o1XzYzakt1UlpLeTNqejVvUTFoaWctbTRUag?oc=5)
+
+---
+
 ### [Proaktive helsekontroller kan bidra til å oppdage kreft tidlig.](https://news.google.com/rss/articles/CBMifkFVX3lxTE9hRVdzZUR6bjdqdnVUTVI5NFBlbHFKYk1VeHN0TFdUMGdEaXJ3M2V0UGtpNGdwMmVCTlRDUVdBOXJXazhEYXFmaFNkWklzVzlBMldWLXlabGl5R1M4dU1xN21KZFJWbE90YTBjUzNxZmRGRlYyc3RkXzk0M0hiQQ?oc=5)
 
 2026-12-31 <span class="news-indication-tag">kreft</span>
@@ -68,6 +78,26 @@ Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTE9hRVdzZUR
 
 ---
 
+### [En 26 år gammel gravid kvinne bærer en svulst i magen på 2,5 kg.](https://news.google.com/rss/articles/CBMigwFBVV95cUxPNFBrcFhkSFRJQm1ieW55bThxblRUeGU5WDJXOHhzc1VucU5IWEprLUtPMmoxcExhQTlsSHY2U0pKOEphb01SU3NsbW9wV0V0QUtBU3NSdk5CTk9GajhDSkxZYjYxd09KSndEc19rSjgzeVFuY3FuNHVhejJxU1VCbVp3bw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">svulst</span>
+
+<span class="news-basis">Sammenheng: “svulst” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxPNFBrcFhkSFRJQm1ieW55bThxblRUeGU5WDJXOHhzc1VucU5IWEprLUtPMmoxcExhQTlsSHY2U0pKOEphb01SU3NsbW9wV0V0QUtBU3NSdk5CTk9GajhDSkxZYjYxd09KSndEc19rSjgzeVFuY3FuNHVhejJxU1VCbVp3bw?oc=5)
+
+---
+
+### [En fire dager gammel guttebaby gjennomgikk en operasjon for å fjerne en svulst på 2,1 kg fra kjeven og ansiktet.](https://news.google.com/rss/articles/CBMingFBVV95cUxQSkRuR3g0WFJFaVJrLU9YajRxWk1tMEd5TUZtWkxOdDRpWHotcmd0VHdOVkRud245NFQyaEo1aTdWLTFpWHBxRXdPNDduMU9uVV9HcjZseEV3a0dzYzJPd1U0MVFxWFJlc3hGb19RNXRzVk5iT0c5eHZXVVo5N29JZktFNWMtOHFTQmZUb2FhZ1NUNW5nZUloQk9kNjlQZw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">svulst</span>
+
+<span class="news-basis">Sammenheng: “svulst” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQSkRuR3g0WFJFaVJrLU9YajRxWk1tMEd5TUZtWkxOdDRpWHotcmd0VHdOVkRud245NFQyaEo1aTdWLTFpWHBxRXdPNDduMU9uVV9HcjZseEV3a0dzYzJPd1U0MVFxWFJlc3hGb19RNXRzVk5iT0c5eHZXVVo5N29JZktFNWMtOHFTQmZUb2FhZ1NUNW5nZUloQk9kNjlQZw?oc=5)
+
+---
+
 ### [Ledelsen ved Bach Mai sykehus er bekymret for «synderne» som forårsaker kreft og hjerte- og karsykdommer.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQWFcwd2w0d0ZKZkZyQ0dFa3N0ZnhJTkVYLUpUeVNrZjBGM3BJV21xcXc3T0pBZDkwQ01LLUVCcXRyZ1phNWFBelFnX3I2OTVDLUQ2TUhOZ3VLc25XNE5NendVU0NvWTZXZmNoQ1pFUWx3Zl9lWkF2dk96WFZxc1pFanZSOVAxN1N2V1J2T0xrYjF4SVhzYlZ6Z3A0Yw?oc=5)
 
 2026-12-30 <span class="news-indication-tag">kreft</span> <span class="news-indication-tag">karsykdommer</span>
@@ -75,6 +105,16 @@ Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTE9hRVdzZUR
 <span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
 
 Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQWFcwd2w0d0ZKZkZyQ0dFa3N0ZnhJTkVYLUpUeVNrZjBGM3BJV21xcXc3T0pBZDkwQ01LLUVCcXRyZ1phNWFBelFnX3I2OTVDLUQ2TUhOZ3VLc25XNE5NendVU0NvWTZXZmNoQ1pFUWx3Zl9lWkF2dk96WFZxc1pFanZSOVAxN1N2V1J2T0xrYjF4SVhzYlZ6Z3A0Yw?oc=5)
+
+---
+
+### [En bemerkelsesverdig operasjon ble utført på en fire dager gammel baby med en massiv svulst som veide mer enn halvparten av kroppsvekten.](https://news.google.com/rss/articles/CBMixAFBVV95cUxPdnJvQmZsVmRkQmtEWllvRnRNZTZLMlNYbmVuY3dDQ1dzVk5HS2QzT3FZeEgzWVEwcmZNZjFYMWQtU19fNnBRWlc0UkR5Zk1UMmFJbG5EWWtvUTBSQ0Rpbk9VemszSC12OUM1cVlVbjBNdnB6MkFCbHdnbzgybVJjTEdqeWQ0QmhJdEtBWUJiTGhHTDdndmFmU1diR1FycVdya3hHTzQzc1NpcmVNa0hKcnA3RFZDNk5lZTQ2c01tSi1PRDJ6?oc=5)
+
+2026-12-30 <span class="news-indication-tag">svulst</span>
+
+<span class="news-basis">Sammenheng: “svulst” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMixAFBVV95cUxPdnJvQmZsVmRkQmtEWllvRnRNZTZLMlNYbmVuY3dDQ1dzVk5HS2QzT3FZeEgzWVEwcmZNZjFYMWQtU19fNnBRWlc0UkR5Zk1UMmFJbG5EWWtvUTBSQ0Rpbk9VemszSC12OUM1cVlVbjBNdnB6MkFCbHdnbzgybVJjTEdqeWQ0QmhJdEtBWUJiTGhHTDdndmFmU1diR1FycVdya3hHTzQzc1NpcmVNa0hKcnA3RFZDNk5lZTQ2c01tSi1PRDJ6?oc=5)
 
 ---
 
@@ -495,46 +535,6 @@ Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMimAFBVV95cUxNR3RtMEJ
 <span class="news-basis">Sammenheng: “spredning” → predikert indikasjon «metastatic neoplasm» (L5)</span>
 
 Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ3BKRFhGRzZ2aDJydUVQOEdGenpOMFdyeklCeEp6SWdNZkVpNlVfMUZfMU9BTnl1a3J6ZnM3bFdRZ3ZqLXdOX3Itb3p5cFdDODhwQzVLSzVFVWt4MDJUcENJaXhnYVR6bm1lUDM5RjZuSldoUnVtcjBtV1c5U09mQVZ4OUlhVzNVb3FrY2tKcjVvZDltcTV6OEJqZWREbkphbHQySzNB?oc=5)
-
----
-
-### [Kirurgi for å fjerne en 11 cm stor svulst som var godt festet til bekkenbenet, «hard som betong».](https://news.google.com/rss/articles/CBMimwFBVV95cUxPc01QeGd5aTJKNno0OVRoc0lZN3o0MXZOeE9Jd0gwOGtTcGstTWR4Zm1NZDREdFBLdy1OTGE4dlljZ1MxMGNma0NwMnd5d3FjOVpzYWFXTFNBRVEtYVFCa2o0Nnh6a01CakZ5RkFJSXJSMkJfbVI1RmRrWDB0ckNiQ0V0cjBEV1UzUFdpTkhjWEdoalFtZ3BkY3B0TQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">svulst</span>
-
-<span class="news-basis">Sammenheng: “svulst” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
-
-Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxPc01QeGd5aTJKNno0OVRoc0lZN3o0MXZOeE9Jd0gwOGtTcGstTWR4Zm1NZDREdFBLdy1OTGE4dlljZ1MxMGNma0NwMnd5d3FjOVpzYWFXTFNBRVEtYVFCa2o0Nnh6a01CakZ5RkFJSXJSMkJfbVI1RmRrWDB0ckNiQ0V0cjBEV1UzUFdpTkhjWEdoalFtZ3BkY3B0TQ?oc=5)
-
----
-
-### [Proaktiv forebygging og kontroll av risikoen for spredning av meningokokksykdom.](https://news.google.com/rss/articles/CBMikAFBVV95cUxOODV5WXEwMTVnRjByc2I2ZFNxV0V2Z2k0U1VEUlFBbXpUck1mUGdEcDA3enJfeF9MTTM5aVFsSWFOZmp3VW5hekpSWUYtcW1tWlg3ZHU3REVsQXJLTFJNbmFHSmJXWVJCRnFUV05lUUpUaE9FUnVJYy1saUhEOVZmZWQzZEJ0UFdPWC12bnBXSl8?oc=5)
-
-2026-12-18 <span class="news-indication-tag">spredning</span>
-
-<span class="news-basis">Sammenheng: “spredning” → predikert indikasjon «metastatic neoplasm» (L5)</span>
-
-Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMikAFBVV95cUxOODV5WXEwMTVnRjByc2I2ZFNxV0V2Z2k0U1VEUlFBbXpUck1mUGdEcDA3enJfeF9MTTM5aVFsSWFOZmp3VW5hekpSWUYtcW1tWlg3ZHU3REVsQXJLTFJNbmFHSmJXWVJCRnFUV05lUUpUaE9FUnVJYy1saUhEOVZmZWQzZEJ0UFdPWC12bnBXSl8?oc=5)
-
----
-
-### [Med en mage like stor som om hun var ni måneder gravid, oppdaget kvinnen en svulst på 6 kg.](https://news.google.com/rss/articles/CBMikwFBVV95cUxOUEhoalhnQXNGaGdIYWNVZFF4bjloLUd1TjRSNW1YQ2xqUC1DbS13dEFGemlwSzhSS2RJSDJGWF9May14RDFLRVJtM2NLZXBrbXRCQTZkSngxcTdLWmFHb0pVTnYzTXowTE1JNERCUlVjUTlVUDZzYzRFVkEwU1FKdGFxcUItbDRXWGtqbTdZWUU4QlU?oc=5)
-
-2026-12-18 <span class="news-indication-tag">svulst</span>
-
-<span class="news-basis">Sammenheng: “svulst” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
-
-Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOUEhoalhnQXNGaGdIYWNVZFF4bjloLUd1TjRSNW1YQ2xqUC1DbS13dEFGemlwSzhSS2RJSDJGWF9May14RDFLRVJtM2NLZXBrbXRCQTZkSngxcTdLWmFHb0pVTnYzTXowTE1JNERCUlVjUTlVUDZzYzRFVkEwU1FKdGFxcUItbDRXWGtqbTdZWUU4QlU?oc=5)
-
----
-
-### [Sjefen for onkologi ved Bach Mai sykehus skisserer gruppene av mennesker som trenger screening for leverkreft.](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYmt5N1k5ak4wakpnbTFfejk2XzVtX29GeVJGQTlVUzZDbU1qRVhYSUVqTHRwYjBLcG9KNkhGa3I4MmZoYkozYjR1ZmJpMUJLTGUwS0VqTlYzNzMxbGdibjFqVzQwM2NlRkdHYzZhc1duWW9aeGtYa1FVdkE3OWlkX0N3dlE4RjJNOFFoZllKWVdtNGJqbkVOc1ZxaWZSSnZJNGZkT3BMUG1UNTQ?oc=5)
-
-2026-12-18 <span class="news-indication-tag">onkologi</span>
-
-<span class="news-basis">Sammenheng: “onkologi” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
-
-Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYmt5N1k5ak4wakpnbTFfejk2XzVtX29GeVJGQTlVUzZDbU1qRVhYSUVqTHRwYjBLcG9KNkhGa3I4MmZoYkozYjR1ZmJpMUJLTGUwS0VqTlYzNzMxbGdibjFqVzQwM2NlRkdHYzZhc1duWW9aeGtYa1FVdkE3OWlkX0N3dlE4RjJNOFFoZllKWVdtNGJqbkVOc1ZxaWZSSnZJNGZkT3BMUG1UNTQ?oc=5)
 
 ---
 

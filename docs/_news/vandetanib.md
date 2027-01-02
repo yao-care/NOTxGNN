@@ -64,6 +64,16 @@ Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMirgFBVV95cUxQTGQ1emU
 
 ---
 
+### [En mirakuløs operasjon fjernet en svulst som veide halvparten av den nyfødte kroppens vekt.](https://news.google.com/rss/articles/CBMisAFBVV95cUxPTDVQdDZ3NXdVTlR5bG5QM0phd3dVZXlTUm4tUTg0b0F5R3VlRGgyZlJIeUdBaWdHdWFvcHg1ZEhYQUlTaS1DdVppUkQxUWxPa0VYUmVMWmJvQ0FETFFJQ2d1WEVRdEJQb0NjaElCUVlEaTFlbzFOd29ZX09OZnpsNnkwaEJielRfM1kxVGl0UERhTFV2N2o1XzYzakt1UlpLeTNqejVvUTFoaWctbTRUag?oc=5)
+
+2026-12-31 <span class="news-indication-tag">svulst</span>
+
+<span class="news-basis">Sammenheng: “svulst” → predikert indikasjon «nyrecellekarsinom (renal cell carcinoma (disease))» (L3)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMisAFBVV95cUxPTDVQdDZ3NXdVTlR5bG5QM0phd3dVZXlTUm4tUTg0b0F5R3VlRGgyZlJIeUdBaWdHdWFvcHg1ZEhYQUlTaS1DdVppUkQxUWxPa0VYUmVMWmJvQ0FETFFJQ2d1WEVRdEJQb0NjaElCUVlEaTFlbzFOd29ZX09OZnpsNnkwaEJielRfM1kxVGl0UERhTFV2N2o1XzYzakt1UlpLeTNqejVvUTFoaWctbTRUag?oc=5)
+
+---
+
 ### [Proaktive helsekontroller kan bidra til å oppdage kreft tidlig.](https://news.google.com/rss/articles/CBMifkFVX3lxTE9hRVdzZUR6bjdqdnVUTVI5NFBlbHFKYk1VeHN0TFdUMGdEaXJ3M2V0UGtpNGdwMmVCTlRDUVdBOXJXazhEYXFmaFNkWklzVzlBMldWLXlabGl5R1M4dU1xN21KZFJWbE90YTBjUzNxZmRGRlYyc3RkXzk0M0hiQQ?oc=5)
 
 2026-12-31 <span class="news-indication-tag">kreft</span>
@@ -74,6 +84,26 @@ Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTE9hRVdzZUR
 
 ---
 
+### [En 26 år gammel gravid kvinne bærer en svulst i magen på 2,5 kg.](https://news.google.com/rss/articles/CBMigwFBVV95cUxPNFBrcFhkSFRJQm1ieW55bThxblRUeGU5WDJXOHhzc1VucU5IWEprLUtPMmoxcExhQTlsSHY2U0pKOEphb01SU3NsbW9wV0V0QUtBU3NSdk5CTk9GajhDSkxZYjYxd09KSndEc19rSjgzeVFuY3FuNHVhejJxU1VCbVp3bw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">svulst</span>
+
+<span class="news-basis">Sammenheng: “svulst” → predikert indikasjon «nyrecellekarsinom (renal cell carcinoma (disease))» (L3)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMigwFBVV95cUxPNFBrcFhkSFRJQm1ieW55bThxblRUeGU5WDJXOHhzc1VucU5IWEprLUtPMmoxcExhQTlsSHY2U0pKOEphb01SU3NsbW9wV0V0QUtBU3NSdk5CTk9GajhDSkxZYjYxd09KSndEc19rSjgzeVFuY3FuNHVhejJxU1VCbVp3bw?oc=5)
+
+---
+
+### [En fire dager gammel guttebaby gjennomgikk en operasjon for å fjerne en svulst på 2,1 kg fra kjeven og ansiktet.](https://news.google.com/rss/articles/CBMingFBVV95cUxQSkRuR3g0WFJFaVJrLU9YajRxWk1tMEd5TUZtWkxOdDRpWHotcmd0VHdOVkRud245NFQyaEo1aTdWLTFpWHBxRXdPNDduMU9uVV9HcjZseEV3a0dzYzJPd1U0MVFxWFJlc3hGb19RNXRzVk5iT0c5eHZXVVo5N29JZktFNWMtOHFTQmZUb2FhZ1NUNW5nZUloQk9kNjlQZw?oc=5)
+
+2026-12-30 <span class="news-indication-tag">svulst</span>
+
+<span class="news-basis">Sammenheng: “svulst” → predikert indikasjon «nyrecellekarsinom (renal cell carcinoma (disease))» (L3)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxQSkRuR3g0WFJFaVJrLU9YajRxWk1tMEd5TUZtWkxOdDRpWHotcmd0VHdOVkRud245NFQyaEo1aTdWLTFpWHBxRXdPNDduMU9uVV9HcjZseEV3a0dzYzJPd1U0MVFxWFJlc3hGb19RNXRzVk5iT0c5eHZXVVo5N29JZktFNWMtOHFTQmZUb2FhZ1NUNW5nZUloQk9kNjlQZw?oc=5)
+
+---
+
 ### [Ledelsen ved Bach Mai sykehus er bekymret for «synderne» som forårsaker kreft og hjerte- og karsykdommer.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQWFcwd2w0d0ZKZkZyQ0dFa3N0ZnhJTkVYLUpUeVNrZjBGM3BJV21xcXc3T0pBZDkwQ01LLUVCcXRyZ1phNWFBelFnX3I2OTVDLUQ2TUhOZ3VLc25XNE5NendVU0NvWTZXZmNoQ1pFUWx3Zl9lWkF2dk96WFZxc1pFanZSOVAxN1N2V1J2T0xrYjF4SVhzYlZ6Z3A0Yw?oc=5)
 
 2026-12-30 <span class="news-indication-tag">kreft</span> <span class="news-indication-tag">karsykdommer</span>
@@ -81,6 +111,16 @@ Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMifkFVX3lxTE9hRVdzZUR
 <span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «nyrecellekarsinom (renal cell carcinoma (disease))» (L3)</span>
 
 Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQWFcwd2w0d0ZKZkZyQ0dFa3N0ZnhJTkVYLUpUeVNrZjBGM3BJV21xcXc3T0pBZDkwQ01LLUVCcXRyZ1phNWFBelFnX3I2OTVDLUQ2TUhOZ3VLc25XNE5NendVU0NvWTZXZmNoQ1pFUWx3Zl9lWkF2dk96WFZxc1pFanZSOVAxN1N2V1J2T0xrYjF4SVhzYlZ6Z3A0Yw?oc=5)
+
+---
+
+### [En bemerkelsesverdig operasjon ble utført på en fire dager gammel baby med en massiv svulst som veide mer enn halvparten av kroppsvekten.](https://news.google.com/rss/articles/CBMixAFBVV95cUxPdnJvQmZsVmRkQmtEWllvRnRNZTZLMlNYbmVuY3dDQ1dzVk5HS2QzT3FZeEgzWVEwcmZNZjFYMWQtU19fNnBRWlc0UkR5Zk1UMmFJbG5EWWtvUTBSQ0Rpbk9VemszSC12OUM1cVlVbjBNdnB6MkFCbHdnbzgybVJjTEdqeWQ0QmhJdEtBWUJiTGhHTDdndmFmU1diR1FycVdya3hHTzQzc1NpcmVNa0hKcnA3RFZDNk5lZTQ2c01tSi1PRDJ6?oc=5)
+
+2026-12-30 <span class="news-indication-tag">svulst</span>
+
+<span class="news-basis">Sammenheng: “svulst” → predikert indikasjon «nyrecellekarsinom (renal cell carcinoma (disease))» (L3)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMixAFBVV95cUxPdnJvQmZsVmRkQmtEWllvRnRNZTZLMlNYbmVuY3dDQ1dzVk5HS2QzT3FZeEgzWVEwcmZNZjFYMWQtU19fNnBRWlc0UkR5Zk1UMmFJbG5EWWtvUTBSQ0Rpbk9VemszSC12OUM1cVlVbjBNdnB6MkFCbHdnbzgybVJjTEdqeWQ0QmhJdEtBWUJiTGhHTDdndmFmU1diR1FycVdya3hHTzQzc1NpcmVNa0hKcnA3RFZDNk5lZTQ2c01tSi1PRDJ6?oc=5)
 
 ---
 
@@ -501,46 +541,6 @@ Kilde: [Dagbladet](https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ILXZHU1py
 <span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «nyrecellekarsinom (renal cell carcinoma (disease))» (L3)</span>
 
 Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQd2JITXBCNUVidFprU2ZwcUppVUU0TUxCSzF3WExJakgyMHdKclQ3WUpDdkd4dThna29ZcGhLVFctbk9fWm5GN3BtVk50M0xnS1RkSWdDWm1GZ3JWQjcyak5HaEt3WlpKU3pQMGNyV3B2SHhGUC1lNmJqVlNnNzlfdHlNYWplQ3VUOHZr?oc=5)
-
----
-
-### [En 18 år gammel jente hadde en svulst i nærheten av øyet; leger fra to sykehus samarbeidet om operasjonen.](https://news.google.com/rss/articles/CBMingFBVV95cUxPcjRyZGZRdXZwOXNjLWRtazNfSlBfVFYycWxwX2x1Qy1TeEdvZGpZbDlvN1FlLVVJZmVoUlIyU3RtS3JmRW9yQ1dtZ2dqdUp4Rk5ndXRXdWx0anVMYk42RTBjUnlJdG1Gd0U2RU56Mm5CdUpPdUl6bUpvYmY1dEprMTZvMHQzNnd5NWJyalFmbFFFZVliampNZ0U3LVVhQQ?oc=5)
-
-2026-12-09 <span class="news-indication-tag">svulst</span>
-
-<span class="news-basis">Sammenheng: “svulst” → predikert indikasjon «nyrecellekarsinom (renal cell carcinoma (disease))» (L3)</span>
-
-Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMingFBVV95cUxPcjRyZGZRdXZwOXNjLWRtazNfSlBfVFYycWxwX2x1Qy1TeEdvZGpZbDlvN1FlLVVJZmVoUlIyU3RtS3JmRW9yQ1dtZ2dqdUp4Rk5ndXRXdWx0anVMYk42RTBjUnlJdG1Gd0U2RU56Mm5CdUpPdUl6bUpvYmY1dEprMTZvMHQzNnd5NWJyalFmbFFFZVliampNZ0U3LVVhQQ?oc=5)
-
----
-
-### [To sykehus samarbeidet om å fjerne en svulst nær øyelokket til en 18 år gammel jente.](https://news.google.com/rss/articles/CBMikgFBVV95cUxQN21UVUVIRkI5czVBMlNmNm9BR09EYXZ1ejg1dHItS1AwZldSVDRIMEJSd3ozRkFRX25KRXNlakV3Z3YzQkdMbHc5ME5VOHhra1lEd21SSURqOVJ4Umg5NmxiQnp3cGdRM3ZJU2E2WU1wa2taaUhGTy03dEZVWV8zY05MYTRTcVhRRkhRN3paOVh3Zw?oc=5)
-
-2026-12-09 <span class="news-indication-tag">svulst</span>
-
-<span class="news-basis">Sammenheng: “svulst” → predikert indikasjon «nyrecellekarsinom (renal cell carcinoma (disease))» (L3)</span>
-
-Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxQN21UVUVIRkI5czVBMlNmNm9BR09EYXZ1ejg1dHItS1AwZldSVDRIMEJSd3ozRkFRX25KRXNlakV3Z3YzQkdMbHc5ME5VOHhra1lEd21SSURqOVJ4Umg5NmxiQnp3cGdRM3ZJU2E2WU1wa2taaUhGTy03dEZVWV8zY05MYTRTcVhRRkhRN3paOVh3Zw?oc=5)
-
----
-
-### [Intersykehussamarbeid for behandling av en svulst nær øyelokket hos en pasient med skrumplever.](https://news.google.com/rss/articles/CBMimgFBVV95cUxNU2MxQmhHZlM4RUQ4LWJfUl9WZmlGNTRudHFoMVdrbGlxdTEwR25fUlhnNjBWZ2VQbW1Ob05JY3piRnloUW5sNjM1OU9Eb3ozUVp0WjlXYTQ0TUFUNjN0LTRyclR3YTcwVVR3Mm9aczlMdDlIOThoLVVqRXIwRDE4a2JPNGV4WFQxdUo4QXUxNklYM3ZwZXdEMzVR?oc=5)
-
-2026-12-08 <span class="news-indication-tag">svulst</span>
-
-<span class="news-basis">Sammenheng: “svulst” → predikert indikasjon «nyrecellekarsinom (renal cell carcinoma (disease))» (L3)</span>
-
-Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMimgFBVV95cUxNU2MxQmhHZlM4RUQ4LWJfUl9WZmlGNTRudHFoMVdrbGlxdTEwR25fUlhnNjBWZ2VQbW1Ob05JY3piRnloUW5sNjM1OU9Eb3ozUVp0WjlXYTQ0TUFUNjN0LTRyclR3YTcwVVR3Mm9aczlMdDlIOThoLVVqRXIwRDE4a2JPNGV4WFQxdUo4QXUxNklYM3ZwZXdEMzVR?oc=5)
-
----
-
-### [En merkelig svulst plaget den unge jenta i mange år.](https://news.google.com/rss/articles/CBMidkFVX3lxTFBLUHlKTEJFNHZpWldoZFBCV18wVFhhZUZfSjk2OXM5V1JGVTNUNEprSjJwVnFRZnhSVVBBZWJST1VNSk4teXlhUVhjT0hTODV4WmF6YnVLVmctSy1HR0Q1b1FmbmJtLW04RWFnandVTEh6czlrUUE?oc=5)
-
-2026-12-08 <span class="news-indication-tag">svulst</span>
-
-<span class="news-basis">Sammenheng: “svulst” → predikert indikasjon «nyrecellekarsinom (renal cell carcinoma (disease))» (L3)</span>
-
-Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMidkFVX3lxTFBLUHlKTEJFNHZpWldoZFBCV18wVFhhZUZfSjk2OXM5V1JGVTNUNEprSjJwVnFRZnhSVVBBZWJST1VNSk4teXlhUVhjT0hTODV4WmF6YnVLVmctSy1HR0Q1b1FmbmJtLW04RWFnandVTEh6czlrUUE?oc=5)
 
 ---
 
