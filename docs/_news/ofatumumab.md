@@ -78,6 +78,16 @@ Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQWFcwd2w
 
 ---
 
+### [Avdelingslederen for onkologisk avdeling ved Bach Mai sykehus advarer om at kreft i skjoldbruskkjertelen i økende grad rammer yngre mennesker.](https://news.google.com/rss/articles/CBMiowFBVV95cUxOdzJ5TW1MNkRad0g2bXc2YnFNellZemw0UVBsQTRjTXlSMmhOY1ZSWEFsMlRHblN0OFBJRWVmekRWNHRUeWZyNWlTN1lHVHhJRW9IS1gxTUNQZDE5anE1ajZFM2VsN3VrWkJFNjk1UmdPR3U0ZTd2REdMaWVCcldsMWJMWEFRUXZieE5jNzA3Q2FRZ2pma0o1TEFHT0FMb253ZHpv?oc=5)
+
+2026-12-30 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxOdzJ5TW1MNkRad0g2bXc2YnFNellZemw0UVBsQTRjTXlSMmhOY1ZSWEFsMlRHblN0OFBJRWVmekRWNHRUeWZyNWlTN1lHVHhJRW9IS1gxTUNQZDE5anE1ajZFM2VsN3VrWkJFNjk1UmdPR3U0ZTd2REdMaWVCcldsMWJMWEFRUXZieE5jNzA3Q2FRZ2pma0o1TEFHT0FMb253ZHpv?oc=5)
+
+---
+
 ### [Det første landet som lisensierer alfastrålingsteknologi for behandling av kreft i bukspyttkjertelen.](https://news.google.com/rss/articles/CBMinAFBVV95cUxOZS1hV0ZycG1SQlZwSHh1M0FrWTRYQzE1QUlFTVE0T0RnX3VKaUhERmJBWGVoR3p6cEV1WFFzTlphNDFSYUZhWFdKQ0d5a2gxdFFhWUpsRWE3clU1Zl9IbmNaRVEyN0FyZk9FX2hXN2k2bnAtdW8zMjhmQ2p4RlNvSC1ZWFJNNmFSWWFIMThrbi0ydEd0WVRUUTVtQ08?oc=5)
 
 2026-12-29 <span class="news-indication-tag">kreft</span>
@@ -525,16 +535,6 @@ Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMikwFBVV95cUxOUEhoalh
 <span class="news-basis">Sammenheng: “onkologi” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
 
 Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYmt5N1k5ak4wakpnbTFfejk2XzVtX29GeVJGQTlVUzZDbU1qRVhYSUVqTHRwYjBLcG9KNkhGa3I4MmZoYkozYjR1ZmJpMUJLTGUwS0VqTlYzNzMxbGdibjFqVzQwM2NlRkdHYzZhc1duWW9aeGtYa1FVdkE3OWlkX0N3dlE4RjJNOFFoZllKWVdtNGJqbkVOc1ZxaWZSSnZJNGZkT3BMUG1UNTQ?oc=5)
-
----
-
-### [Case45 henter inn 7,4 millioner dollar i såkornfinansiering for å utvide nullskuddsbasert KI innen onkologi](https://news.google.com/rss/articles/CBMihwFBVV95cUxOaC1wd2RGSzJhUkctY0g3TVFneHk1dzNHOC1vYUJCR18xc3cySzlWYUVfcnVCVHlqTlFRVHJOaWdXZnpSQ3dPcW1QLTdlYzZYQU9MUmswYnQ2bEdvaUZuWURQLU1XZmlPZm40TC04QTZEbkkyaXJybUxMRTBVYjdRUDhYNkZDbU0?oc=5)
-
-2026-12-17 <span class="news-indication-tag">onkologi</span>
-
-<span class="news-basis">Sammenheng: “onkologi” → predikert indikasjon «Follikulært lymfom (follicular lymphoma)» (L2)</span>
-
-Kilde: [Unite.AI](https://news.google.com/rss/articles/CBMihwFBVV95cUxOaC1wd2RGSzJhUkctY0g3TVFneHk1dzNHOC1vYUJCR18xc3cySzlWYUVfcnVCVHlqTlFRVHJOaWdXZnpSQ3dPcW1QLTdlYzZYQU9MUmswYnQ2bEdvaUZuWURQLU1XZmlPZm40TC04QTZEbkkyaXJybUxMRTBVYjdRUDhYNkZDbU0?oc=5)
 
 ---
 

@@ -1,135 +1,278 @@
 {
   "source": "google_search",
-  "fetched_at": "2027-01-02T09:00:02.778335+00:00",
-  "count": 5,
+  "fetched_at": "2027-01-02T15:50:57.195393+00:00",
+  "count": 16,
   "queries": [
-    "Premalign neoplasi",
-    "Primær arvelig glaukom",
-    "Primært kutant B-cellelymfom",
-    "Primært kutant T-cellelymfom",
-    "Prinzmetals angina",
-    "Proksimalt 16p11.2-mikrodelesjonssyndrom",
-    "Prostatisk uretral urotelkarsinom",
-    "Pseudo-von Willebrand sykdom",
-    "Punktformet epitelial keratokonjunktivitt",
-    "Pyelonefritt",
-    "Quinckes ødem",
-    "RRMS",
-    "Rasmussens encefalitt",
-    "Rasmussens subakutte encefalitt",
-    "Raynauds fenomen",
-    "Raynauds sykdom",
-    "Reaktiv trombocytose",
-    "Refraktær cytopeni hos barn",
-    "Relapsing-remitting multippel sklerose",
-    "Renal hypourikemi",
-    "Renal tubulær acidose",
-    "Restless legs-syndrom",
-    "Richter-transformasjon",
-    "Richters syndrom",
-    "Rosacea-konjunktivitt",
-    "SCAD",
-    "SSSS",
-    "Sanfilippo syndrom",
-    "Sanfilippos syndrom",
-    "Scheie syndrom",
-    "Scheies syndrom",
-    "Seboreisk dermatitt",
-    "Simiant immunsviktvirus-infeksjon",
-    "Skleroserende kolangitt",
-    "Småcellet lungekarsinom",
-    "Staphylococcus aureus-infeksjon",
-    "Syklisk hematopoese",
-    "Symptomatisk hemofili hos kvinnelige bærere",
-    "TRAPS",
-    "Tannkjøttfibromatose",
-    "Tay-Sachs",
-    "Tay-Sachs sykdom",
-    "Tett granula-sykdom",
-    "Tourette",
-    "Tourettes syndrom",
-    "Turner syndrom",
-    "Turners syndrom",
-    "Tørrøyesyndrom",
-    "Uklassifisert myelodysplastisk syndrom",
-    "Ureter-tuberkulose",
-    "Urinveisinfeksjon",
-    "Visceral kalsifylaksi",
-    "Voksen polyglukosanlegemesykdom",
-    "Vulvær inversert follikulær keratose",
-    "WHIM-syndrom",
-    "Wernicke-Korsakoffs syndrom",
-    "Wernickes encefalopati",
-    "Willis-Ekboms sykdom",
-    "X-bundet iktyose",
-    "abdominalt svangerskap"
+    "nevralgi",
+    "nevroblastom",
+    "nevrose",
+    "nevrotrofisk keratopati",
+    "normal brystlignende subtype av brystkarsinom",
+    "nyrebekkenbetennelse",
+    "nyrebekkenkreft",
+    "nyrecellekarsinom",
+    "nyrecellekreft",
+    "nyrekreft",
+    "okulær rosacea",
+    "onkologi",
+    "optikusnevritt",
+    "orbitacellulitt",
+    "osteitis deformans",
+    "overaktiv skjoldbruskkjertel",
+    "pankreatitt",
+    "parameningeal embryonal rabdomyosarkom",
+    "paranoid personlighetsforstyrrelse",
+    "paratyfoidfeber",
+    "paratyfus",
+    "paroksysmal nattlig hemoglobinuri",
+    "paroksysmal nokturn hemoglobinuri",
+    "periodisk paralyse",
+    "peritonealt mesoteliom",
+    "peritonitt",
+    "persisterende føtal sirkulasjon",
+    "pityriasis lichenoides et varioliformis acuta",
+    "plateepitelkarsinom",
+    "plateepitelkreft",
+    "pleuralt mesoteliom",
+    "pneumocystis-pneumoni",
+    "pneumocystose",
+    "podagra",
+    "polypp på stemmebåndet",
+    "postinfeksiøs utmattelse",
+    "postinfeksiøs vaskulitt",
+    "postinfeksiøst syndrom",
+    "postural ortostatisk takykardisyndrom",
+    "preeklampsi",
+    "priapisme",
+    "primær amyloidose",
+    "primær frigjøringsforstyrrelse i blodplater",
+    "primær hyperoksaluri",
+    "primær skleroserende kolangitt",
+    "progesteronreseptornegativ brystkreft",
+    "progesteronreseptorpositiv brystkreft",
+    "prostataleiomyom",
+    "protrombinmangel",
+    "pseudoakondroplasi",
+    "pseudoallergi",
+    "pulmonal arteriovenøs malformasjon",
+    "pulmonal hypertensjon",
+    "pulmonalklaffesykdom",
+    "pulsåreutvidelse i hjernen",
+    "pyruvatkinasemangel",
+    "rastløse bein",
+    "relapsing-remitting MS",
+    "renal osteodystrofi",
+    "rennende øyne"
   ],
-  "failed": 0,
+  "failed": 2,
   "news": [
     {
-      "id": "c91d63edacd5",
-      "title": "[Foto] Fiskere i Ha Tinh ønsker «havets overflod» velkommen ved inngangen til det nye året. - Vietnam.vn",
-      "published": "2027-01-02T06:36:20+00:00",
-      "summary": "[Foto] Fiskere i Ha Tinh ønsker «havets overflod» velkommen ved inngangen til det nye året.&nbsp;&nbsp;Vietnam.vn",
+      "id": "838bd54540a6",
+      "title": "Avdelingslederen for onkologisk avdeling ved Bach Mai sykehus advarer om at kreft i skjoldbruskkjertelen i økende grad rammer yngre mennesker. - Vietnam.vn",
+      "published": "2026-12-30T00:45:08+00:00",
+      "summary": "Avdelingslederen for onkologisk avdeling ved Bach Mai sykehus advarer om at kreft i skjoldbruskkjertelen i økende grad rammer yngre mennesker.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA2Q2V1OWZTajZvQTRvb3U1THpiNF9TaVFscURyV2hiTjd0dUw4OGtzRUg5a1BFM0Y2NHVsclU3YllUdGQtTHhaMjZLbHdKWmpUcjdvRnVDS010c295bnhqbnNkN3F5NTZQeG5sdnhaWW10Z0o3RzZkZWd3?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdzJ5TW1MNkRad0g2bXc2YnFNellZemw0UVBsQTRjTXlSMmhOY1ZSWEFsMlRHblN0OFBJRWVmekRWNHRUeWZyNWlTN1lHVHhJRW9IS1gxTUNQZDE5anE1ajZFM2VsN3VrWkJFNjk1UmdPR3U0ZTd2REdMaWVCcldsMWJMWEFRUXZieE5jNzA3Q2FRZ2pma0o1TEFHT0FMb253ZHpv?oc=5"
         }
       ],
-      "query": "SCAD"
+      "query": "onkologi"
     },
     {
-      "id": "343634157a04",
-      "title": "Adrian er Årets navn: – Det er ikke så farlig å risikere å dumme seg ut - Bladet Vesterålen",
-      "published": "2026-12-31T02:59:00+00:00",
-      "summary": "Adrian er Årets navn: – Det er ikke så farlig å risikere å dumme seg ut&nbsp;&nbsp;Bladet Vesterålen",
-      "sources": [
-        {
-          "name": "Bladet Vesterålen",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNU2FOaEtIekhXU0ZybjB1bDJ6cG9GSTVoQzNiVm50cGNLMEdqYWp4VmlrOVZCSGZ5cllOQldEM0JmRWpQd0llQXJnNWhrMzExblNIbjc4WDBCVnBEMHJHbWJjbmJXV0JBcjdRdXRnVjhIWXoyTDJhTENOU3ZxY2Z1RTd4eXNkU3Z0T2xjNVN5RnBrMFM2VWN0Zm9PVC1WMHBGT1E?oc=5"
-        }
-      ],
-      "query": "Tourettes syndrom"
-    },
-    {
-      "id": "78c5f3011c49",
-      "title": "Kirurgi for å fjerne 7 blæresteiner fra en 76 år gammel mann. - Vietnam.vn",
-      "published": "2026-12-31T10:57:40+00:00",
-      "summary": "Kirurgi for å fjerne 7 blæresteiner fra en 76 år gammel mann.&nbsp;&nbsp;Vietnam.vn",
+      "id": "37df90359950",
+      "title": "Nesten et halvt år med kamp for å redde livet til en pasient på randen av døden. - Vietnam.vn",
+      "published": "2026-12-31T23:24:23+00:00",
+      "summary": "Nesten et halvt år med kamp for å redde livet til en pasient på randen av døden.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPakh3c2dVNjYwSHZBdk80dDAyUXNyTXdNV0pDTzlKZksxMEpBdXcyMnY1aHpTc2JWNDRXb0dldzhUT0ZJeGdFX2NqcW1FbHRtTktKT09jQTdZMzV6Rm9GS0sxUjQzMm9PMzNHZDZpektfNzRkc1prY2wwYVR2NldGLVQ1NExYUU5I?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUngtSTVZUW9iNV9qcDdNRjhmWG1mRVZUU2FudGVzenljajRLZFp4aGJ5bl9lNnhxTkJ4SHJPRzZZb2ljVUtpVFhOLVhtNmNnZzRlMG1TN0ZzU2JQeGJ0SnJVa0ZHQ0RBLXRXakk3Ynd3ZHI0VmN6azZLcnBQVm1wU2FoMVB5bnJ4YVZHR2JNNUZQN01K?oc=5"
         }
       ],
-      "query": "Urinveisinfeksjon"
+      "query": "pankreatitt"
     },
     {
-      "id": "cbe7befd0520",
-      "title": "Overraskende nok ble sju store steiner fjernet fra en pasients blære. - Vietnam.vn",
-      "published": "2026-12-31T06:32:41+00:00",
-      "summary": "Overraskende nok ble sju store steiner fjernet fra en pasients blære.&nbsp;&nbsp;Vietnam.vn",
+      "id": "38a2d8af4697",
+      "title": "Etter fallet ble den 39 år gamle kvinnen skadet av en skarp gjenstand som trengte gjennom tre av hennes indre organer. - Vietnam.vn",
+      "published": "2026-12-29T06:53:43+00:00",
+      "summary": "Etter fallet ble den 39 år gamle kvinnen skadet av en skarp gjenstand som trengte gjennom tre av hennes indre organer.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
           "name": "Vietnam.vn",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQc0c2WlhfQUFqWm53Tm1kN0JzWU1yX0poZHRWdTUxR1FQV2FtWVFOclFkU1BZZ1NjbmoyUVM3eExzTkU3UWZGUHpGR3JOcjBaNUY0OHBuYVY1aVc1MGV0c2gzc05SZmctMjJUU3l0TVk5a2FLbVBqMHZXNEFjVkN2M2s1MFRfcXB4OE5SY2REdVFfeXM?oc=5"
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbDk1blNhZll1RVdPV3hsTEZlVFo4M25LeXMycjliQjJjUkpkblJTdkxEbURtX0NTOUV4OUp0T2Jnb2hoZ2xLaWYxWVhGb3QzUVptRTJGd1ZvVGhSYUcxSXRUakxwZWJRaVlNVUV5YTc4SUVoTlZSNGdYLUR4bWFaOUR0OHhDcmdnZ3E5VmVEWWFhZw?oc=5"
         }
       ],
-      "query": "Urinveisinfeksjon"
+      "query": "peritonitt"
     },
     {
-      "id": "7099c3f415c1",
-      "title": "Vi behandler urinveisinfeksjon hver dag. Vi kan ikke forebygge at den blir alvorlig - Dagens Medisin",
-      "published": "2026-12-28T05:32:00+00:00",
-      "summary": "Vi behandler urinveisinfeksjon hver dag. Vi kan ikke forebygge at den blir alvorlig&nbsp;&nbsp;Dagens Medisin",
+      "id": "27724db34420",
+      "title": "Lege: Varseltegn på spiserørskreft mens man spiser, lett oversett. - Vietnam.vn",
+      "published": "2026-12-28T18:56:09+00:00",
+      "summary": "Lege: Varseltegn på spiserørskreft mens man spiser, lett oversett.&nbsp;&nbsp;Vietnam.vn",
       "sources": [
         {
-          "name": "Dagens Medisin",
-          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOQ1VtcklUanU3MHlNLXdYNWQ2N2RvTy12RVNJWHlDMm1oek5rZmYtOGZEUS1KbDFwSU9hQmw1eFhfRmVjZlVJZVg2VFROT0ZXcTVGN2xBazNfWDYtRE5YWkRyODZkUC03NEtwUGs3MnRsdV9FQzhIZkpQXzZWREItcUNaVjJ5cVhBalR2T1JaR080Ny1aNkRHc09ZRXl4QnFoRC1NOGozaTNLdFFvZHhZdkVweGlvQzI4bG1DbU9Ma25HZDFhUmhJRXhqY1Mxb254WFhJbHZJNjJsUVQ0WTRHR0o4NVdPNjlWeDE2bjBkcGoySXV3?oc=5"
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNajREandEM2NkUmNqRDJjTWZsZ2JTQjJZUkJtZFh3NkpFeERfeEJGMGkzY1VYSkh0OVI0N0w3SEVKZ0tIWVdrQkZYMTdzNTlhV1ZmRzlMVVhiSmw0S0Z0WXZhcHNEWXRJVmVnUUJFNVVqNGRXMHdTbVVwUUtTSTBrVlBIbHRQc3pOdnRwcWYzaHpmUQ?oc=5"
         }
       ],
-      "query": "Urinveisinfeksjon"
+      "query": "plateepitelkarsinom"
+    },
+    {
+      "id": "2582b1d07dc4",
+      "title": "Tre utbredte søvn­uvaner øker risikoen for demens - Psykologisk.no",
+      "published": "2027-01-02T05:00:00+00:00",
+      "summary": "Tre utbredte søvn­uvaner øker risikoen for demens&nbsp;&nbsp;Psykologisk.no",
+      "sources": [
+        {
+          "name": "Psykologisk.no",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR3FkZC1tOEdWUFhvQ1VHdXMtVHR4ZFZmVGJObkJWdzRiWTQ5anRPbDhCeFY0Z2tNLW1mbGhRb28yaFVDRE1zUWdTMVYxcnU5cW1MY0NOd3lkZVFBUTZSTkVEaFppTExES204SmZUa2VmdkVxdC1IeDd4M2F2TE5uOExneHU5SUlqSzI0dVpRc1BtaW01?oc=5"
+        }
+      ],
+      "query": "postinfeksiøs utmattelse"
+    },
+    {
+      "id": "a4efee99989a",
+      "title": "(+) Når volden fortsetter gjennom barna - Psykologisk.no",
+      "published": "2027-01-01T05:00:00+00:00",
+      "summary": "(+) Når volden fortsetter gjennom barna&nbsp;&nbsp;Psykologisk.no",
+      "sources": [
+        {
+          "name": "Psykologisk.no",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5VMjZhc28zOVVWUk1aMlBLUnZ4Nl9CY3NzeElsRmFxd3B6eXNyZWJZbjZWX1hWMU9IemJLY0xtZ2tfek95V3pqZHp0T0laSFVsQV9CRHdOcFNOZ1NmVU4xMzN1OE9GNnUxN1RKTl9zRkFSTlRyRWlybHZKMkc?oc=5"
+        }
+      ],
+      "query": "postinfeksiøs utmattelse"
+    },
+    {
+      "id": "3bc1820ec24e",
+      "title": "En «bryter» i hjernen gjør at du får mer ut av trening - Psykologisk.no",
+      "published": "2026-12-31T05:00:00+00:00",
+      "summary": "En «bryter» i hjernen gjør at du får mer ut av trening&nbsp;&nbsp;Psykologisk.no",
+      "sources": [
+        {
+          "name": "Psykologisk.no",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVngyWXVuNnRRREplQ2tWR2VUMTVxOHRvR2p2aGl0ellrclRwYkpCN0ZJX1dVWTNjNmk1RGtjTnFTNTh2eTNPRkRHMkV6eFh2aXBDUHR3aVhtZllpVUxybTlNR0xSdmxEbUVneXdrbm8yVjJYeXJxTTlkWDJXbmp2Snhhc3k1OGFadXh1MWxPZ3VJcU10WHVBZGtn?oc=5"
+        }
+      ],
+      "query": "postinfeksiøs utmattelse"
+    },
+    {
+      "id": "4ca61f5cbca1",
+      "title": "(+) Romantisk likegyldighet: Er partneren din fortsatt interessert i deg? - Psykologisk.no",
+      "published": "2026-12-30T05:00:00+00:00",
+      "summary": "(+) Romantisk likegyldighet: Er partneren din fortsatt interessert i deg?&nbsp;&nbsp;Psykologisk.no",
+      "sources": [
+        {
+          "name": "Psykologisk.no",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZUF4N0ZjazZRWFdSbUREbkRlMV9jMHV2UEtMajRLOENOOFFiUVczanJKNzlubE1wLXcwUWY3SWdQWUdKS21CT2s0WnN6UU9relhmWkM3NFoyMkxWSk82SXZKdmFjZE44LTdrMWVDOUpsQ3NaRk9LVUZPUktSazdfMW12SmxURThiVWZwOEVPcXdfeEpjV0ZVOWxoQjJqWmd0N2w5WjFiaXplV1BCclE?oc=5"
+        }
+      ],
+      "query": "postinfeksiøs utmattelse"
+    },
+    {
+      "id": "c9fa89bc72d2",
+      "title": "«Sorgangrep»: Når sorgen slår deg ned uten forvarsel - Psykologisk.no",
+      "published": "2026-12-29T05:00:00+00:00",
+      "summary": "«Sorgangrep»: Når sorgen slår deg ned uten forvarsel&nbsp;&nbsp;Psykologisk.no",
+      "sources": [
+        {
+          "name": "Psykologisk.no",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbzlRamYwQjFyZkZHN1duNWZEOFhPWUs2THc0enNWSXdadGlkMER2VXVFM2hsSDlBYmE2WFZuaGJ4emRsNlUzNDhhYUFGWUtiX1BPUVdZa1dWMi1mTDE5ajQ4Z1c2UTNEOXpjcFI4RHlWRnRWQi1aaTVMVkctRWpZQTFRdjctU3BXdE9LaEZ3OG13Zl9MLVE?oc=5"
+        }
+      ],
+      "query": "postinfeksiøs utmattelse"
+    },
+    {
+      "id": "8bfe3c580e0f",
+      "title": "Den nye retningslinjen for ME er en stor skuffelse - Aftenposten",
+      "published": "2026-12-28T06:19:02+00:00",
+      "summary": "Den nye retningslinjen for ME er en stor skuffelse&nbsp;&nbsp;Aftenposten",
+      "sources": [
+        {
+          "name": "Aftenposten",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNW1iY1Z4XzZOM0sxQzV3UmdrMnRwT2QxczllZWdLeDNrX0tUejdhQ2JoWFVjcENTX1c1ajJFZnlvdDNLd1R5UTVseTJPRkM0MEFWSGViNnJwdFJLU0FaOGEwcDd0Y0txLTNFY1NUV292c3VXU05zWVJlQ1FhOC1EWXhwMldRSjNvbEVJNzhUa1pmbVRKNEhZbmIxRG93cE5QQU1UbF9DcWtNVC1WbHpRbXZKWmZNa2s?oc=5"
+        }
+      ],
+      "query": "postinfeksiøs utmattelse"
+    },
+    {
+      "id": "c87a60af6aab",
+      "title": "(+) Gutter og jenter utvikler autisme på ulike måter, ifølge studie - Psykologisk.no",
+      "published": "2026-12-28T05:00:00+00:00",
+      "summary": "(+) Gutter og jenter utvikler autisme på ulike måter, ifølge studie&nbsp;&nbsp;Psykologisk.no",
+      "sources": [
+        {
+          "name": "Psykologisk.no",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUzl0MkZzWFZzSVg2MzF6UXZWMVZxNXJwVkliVlg0Mll4Z1VEM3gyd0NuYkFCTkNMajZaSUtZVUlhc3ZrelZEQWg5MENNMTFPOUZxa0g1eWFDN1hXOXNyam1LMDlBXzlDLXdKRVdhemNUNkNudjhBaTRvTEpHeEdocVhCRHRmSXBWQlFGei1EdW0xejQ2aXBVOWtXNmZBWWxxS1FUOEtWcw?oc=5"
+        }
+      ],
+      "query": "postinfeksiøs utmattelse"
+    },
+    {
+      "id": "e9fab63602f7",
+      "title": "Dette var de 10 mest leste ytringene i 2026 - Psykologisk.no",
+      "published": "2026-12-27T10:32:00+00:00",
+      "summary": "Dette var de 10 mest leste ytringene i 2026&nbsp;&nbsp;Psykologisk.no",
+      "sources": [
+        {
+          "name": "Psykologisk.no",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMlNCZ2o3ZEpTWXVQRlNGaVFUbkh1ajlIMHRJRWxVVzJleVBSbjFHRV8xVkxFTHdxMjZocGN4VE1LS05RSEF1WDZRUzN2dnVrOGF1WEotd2NudWR1SEtxbnpiTFdjN010alJ1bTZqTmlpTmVTS0FWbWs0Qll1TE9zT2VHZHlDX0w0MmhyR2RwU0FSc3hKdWpwSmlDRXdLeWc?oc=5"
+        }
+      ],
+      "query": "postinfeksiøs utmattelse"
+    },
+    {
+      "id": "ca33c886847d",
+      "title": "(+) Kaotisk oppvekst kobles til mer forakt som voksen - Psykologisk.no",
+      "published": "2026-12-27T05:00:00+00:00",
+      "summary": "(+) Kaotisk oppvekst kobles til mer forakt som voksen&nbsp;&nbsp;Psykologisk.no",
+      "sources": [
+        {
+          "name": "Psykologisk.no",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNEN6WkNPNXdNSUZ1RVNCTVdBN1Q0a0c1b2dPeUF5cThORzhVZF9yWG9YbnQ0Z0xMeVVLcFBVdTFEbUE0N2hfZXh5RUk5SG1UTDRqdThDRW9FRDM3YmE3MGlGdzFVV0NzanhIMW5ETTJIUWlWSUJQMmtaMG1EaHczNDF6ZUcyQXV1SjE1akl5WU5Md21o?oc=5"
+        }
+      ],
+      "query": "postinfeksiøs utmattelse"
+    },
+    {
+      "id": "d2336ed97fe8",
+      "title": "PhenikaaMec håndterer høyrisikosvangerskap etter laserintervensjon, noe som resulterer i fødsel av friske tvillinger. - Vietnam.vn",
+      "published": "2026-12-29T16:06:57+00:00",
+      "summary": "PhenikaaMec håndterer høyrisikosvangerskap etter laserintervensjon, noe som resulterer i fødsel av friske tvillinger.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSGY0Ty1GUTRxNy1YNG00bjlYRzBvMVdIOW1XWGZYYU5GMXNLNGh2NXlLcnFzTjB0T3R4VU56eFlQYm1pRDlJVkxRV2x3SGlySXB6b1lnVGJjTm1nNVZTeFFTcjdpbkhjRFN3WDhDdHRYb05GNVVIcEI1T2o3dDlmaVI1RTRyYlBlb255Tk9KQ1M4MkItR1pqV2kxbXZCMVFlNktXd0M4U3dMSjRsbktwU2FPOGZ0ZVVsdVE?oc=5"
+        }
+      ],
+      "query": "preeklampsi"
+    },
+    {
+      "id": "e406b9a1d88e",
+      "title": "Brystsmerter og kortpustethet i en alder av 65 år førte uventet til oppdagelsen av en medfødt ductus arteriosus. - Vietnam.vn",
+      "published": "2026-12-31T05:10:56+00:00",
+      "summary": "Brystsmerter og kortpustethet i en alder av 65 år førte uventet til oppdagelsen av en medfødt ductus arteriosus.&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNak1IVWtad2IzNnhPYTRmSTlHaG4zNHlHQ21ESFpZVERRa0UyNzhDVWNfOGxXdnlic0VaanNrZmdZaXFiOXVoOThLYnlfZlg3djJSS3Frc0daSGE2Z2pPX0M0VlprVTVaVkhvUFozOWFsQ2pBV3EtUXRQS29ZTzFqXzd4cVpsU2lXV3pDRVY1c3ZOWlhWS2Q5aVlqM2J5bjdybmkw?oc=5"
+        }
+      ],
+      "query": "pulmonal hypertensjon"
+    },
+    {
+      "id": "6508590b02a2",
+      "title": "22 dager for å redde livet til en nyfødt med alvorlig lungeblødning - Vietnam.vn",
+      "published": "2026-12-29T01:33:58+00:00",
+      "summary": "22 dager for å redde livet til en nyfødt med alvorlig lungeblødning&nbsp;&nbsp;Vietnam.vn",
+      "sources": [
+        {
+          "name": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMzBnSjNiaHVJdXRzWXdZTEwyQm5mRlJreGtMVDFwWVFIYUtpdVZzOTFsOGhhOUhobnFNN04xeU1NLWRlM09ybU5YYndqODVNZVE4ZkE5YmhkVUd2WGxIYWZwb1Y0VnZ5Z21SRUU0R2gxNTVZRmx3MnM5ci1yUHhuUEZWVmZMR0N5ZFZjZlp0UGh6QQ?oc=5"
+        }
+      ],
+      "query": "pulmonal hypertensjon"
     }
   ]
 }

@@ -83,6 +83,16 @@ Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQWFcwd2w
 
 ---
 
+### [Avdelingslederen for onkologisk avdeling ved Bach Mai sykehus advarer om at kreft i skjoldbruskkjertelen i økende grad rammer yngre mennesker.](https://news.google.com/rss/articles/CBMiowFBVV95cUxOdzJ5TW1MNkRad0g2bXc2YnFNellZemw0UVBsQTRjTXlSMmhOY1ZSWEFsMlRHblN0OFBJRWVmekRWNHRUeWZyNWlTN1lHVHhJRW9IS1gxTUNQZDE5anE1ajZFM2VsN3VrWkJFNjk1UmdPR3U0ZTd2REdMaWVCcldsMWJMWEFRUXZieE5jNzA3Q2FRZ2pma0o1TEFHT0FMb253ZHpv?oc=5)
+
+2026-12-30 <span class="news-indication-tag">kreft</span>
+
+<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «småcellet lungekarsinom (small cell lung carcinoma)» (L3)</span>
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxOdzJ5TW1MNkRad0g2bXc2YnFNellZemw0UVBsQTRjTXlSMmhOY1ZSWEFsMlRHblN0OFBJRWVmekRWNHRUeWZyNWlTN1lHVHhJRW9IS1gxTUNQZDE5anE1ajZFM2VsN3VrWkJFNjk1UmdPR3U0ZTd2REdMaWVCcldsMWJMWEFRUXZieE5jNzA3Q2FRZ2pma0o1TEFHT0FMb253ZHpv?oc=5)
+
+---
+
 ### [Det første landet som lisensierer alfastrålingsteknologi for behandling av kreft i bukspyttkjertelen.](https://news.google.com/rss/articles/CBMinAFBVV95cUxOZS1hV0ZycG1SQlZwSHh1M0FrWTRYQzE1QUlFTVE0T0RnX3VKaUhERmJBWGVoR3p6cEV1WFFzTlphNDFSYUZhWFdKQ0d5a2gxdFFhWUpsRWE3clU1Zl9IbmNaRVEyN0FyZk9FX2hXN2k2bnAtdW8zMjhmQ2p4RlNvSC1ZWFJNNmFSWWFIMThrbi0ydEd0WVRUUTVtQ08?oc=5)
 
 2026-12-29 <span class="news-indication-tag">kreft</span>
@@ -530,16 +540,6 @@ Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMidkFVX3lxTFBLUHlKTEJ
 <span class="news-basis">Sammenheng: “svulst” → predikert indikasjon «småcellet lungekarsinom (small cell lung carcinoma)» (L3)</span>
 
 Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxQUTZnZ1BWS3ptZ1gzeUM0eFg2enoyQ2JoVmJFd1kxSGpfZ3RGLVJfaU1vNEdCc0VWNHRMbnRHOVdsM01TdlFIdVRxdXJXLUF1bU0xYW9HbmxSSkRIMnQ0YWRoUFF0Z2NaSTNtTUtncHFtNy1nNTlrakxPV1Y4NVMxNDlubEZWUndsVWxhVFh3SWxZTlJJc3V3MDVqWW53aVRrNXFV?oc=5)
-
----
-
-### [En ung mann i Hanoi oppdager at han har kreft fra en rødlilla flekk på fingeren.](https://news.google.com/rss/articles/CBMilAFBVV95cUxPZFA2STJ6eF9fOGRsMkJBWkUyclBjVHlzWFdKVVJLbTljaVg3MVk2bnJjSGRqbEFMMVdCZkJoU1lJcDNJczMxdEtSbXV4WktBMmFaZVN6aUlyVm85bFdpUWlSdUxsWHg3ZzF3VjhEWHZvdmkxTjJQV0U2eXZHTVdOQm5HMldZQk5PcEQ0NnBhM3RyM3cy?oc=5)
-
-2026-12-07 <span class="news-indication-tag">kreft</span>
-
-<span class="news-basis">Sammenheng: “kreft” → predikert indikasjon «småcellet lungekarsinom (small cell lung carcinoma)» (L3)</span>
-
-Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxPZFA2STJ6eF9fOGRsMkJBWkUyclBjVHlzWFdKVVJLbTljaVg3MVk2bnJjSGRqbEFMMVdCZkJoU1lJcDNJczMxdEtSbXV4WktBMmFaZVN6aUlyVm85bFdpUWlSdUxsWHg3ZzF3VjhEWHZvdmkxTjJQV0U2eXZHTVdOQm5HMldZQk5PcEQ0NnBhM3RyM3cy?oc=5)
 
 ---
 

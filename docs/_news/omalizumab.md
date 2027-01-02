@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Omalizumab. 9 predikerte indikasjoner."
 permalink: /news/omalizumab/
-last_modified_at: 2026-12-27
+last_modified_at: 2027-01-02
 ---
 
 # Nyheter om Omalizumab
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-27
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Omalizumab?">
-<strong>Omalizumab</strong> har for tiden <strong>5 nyhetssaker</strong> og 9 predikerte indikasjoner.
+<strong>Omalizumab</strong> har for tiden <strong>4 nyhetssaker</strong> og 9 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -41,7 +41,7 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Omalizumab med de sist
 <p><a href="{{ '/drugs/omalizumab/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (5)
+## Relaterte nyheter (4)
 
 ### [Mannen prøvde å snyte seg på grunn av tett nese, og fikk farlige komplikasjoner.](https://news.google.com/rss/articles/CBMikAFBVV95cUxPWjBNNkc5a1BJd1lSazcwNDY0X01SQlc1cm1pWGVoNEZrUTFWV1ByS2MzUThUeFVzZDh4VTA1NENyVlljS0Q4MWFmMDBIcWZpVXdsajktSmdXZVcwNkEtUk5zQjBvRDIzZlpIZ0gyT3gwbXAyejZscWZZVHVXU0ZHWnNaTlpzbGlFMzhOMFhMWXA?oc=5)
 
@@ -80,16 +80,6 @@ Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMFg1d3R
 <span class="news-basis">Sammenheng: “tett nese” → opprinnelig indikasjon</span>
 
 Kilde: [Meråkerposten](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdWE3aE1OZ2tXWVlOZ3RzczNHT3VFeGRIajBTZlZDNUVrNWFtdG03SmNmSWRCZXJJbnp0amNOUzY3Z0xjdWdoTjEtVXR0R1lQRWNCcy1PWjJ3allIOEF3OXhTZnF1aVpjLWd5OEVoTjRneDAzenhJMVVnYmp2OEJIYjZmNVhPc1BOckFlQ2pJMFhPLVp3WkFaS3FsYnFNYWt5ODJEMHc5SV9XVDlxUVQwMmdIZVByZDJJREtv?oc=5)
-
----
-
-### [Spedalskhet har ikke «forsvunnet» helt og forveksles lett med dermatitt.](https://news.google.com/rss/articles/CBMihwFBVV95cUxOLUNsVGZlYlRFM1otSnJTSy1UdTRjMDJwblp2WTR2NVpqd3VIQnNMaGxtV2JadUZCcFNuTVNITHFTeDlvbTBpVFJaMm9uM2hLTWtwSFlvSXVZUkkyM01jVFVNT0tuZ2VaYWV0UVJyaDl3TEkzMVNXdDdubWVQMWF5SjJ4R2p0aDg?oc=5)
-
-2026-12-03 <span class="news-indication-tag">spedalskhet</span> <span class="news-indication-tag">Dermatitt</span>
-
-<span class="news-basis">Sammenheng: “Dermatitt” → predikert indikasjon «Dermatitt (dermatitis)» (L5)</span>
-
-Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMihwFBVV95cUxOLUNsVGZlYlRFM1otSnJTSy1UdTRjMDJwblp2WTR2NVpqd3VIQnNMaGxtV2JadUZCcFNuTVNITHFTeDlvbTBpVFJaMm9uM2hLTWtwSFlvSXVZUkkyM01jVFVNT0tuZ2VaYWV0UVJyaDl3TEkzMVNXdDdubWVQMWF5SjJ4R2p0aDg?oc=5)
 
 ---
 

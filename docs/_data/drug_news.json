@@ -80,24 +80,12 @@
     {
       "url": "/news/apixaban/",
       "title": "Nyheter om Apixaban",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Nyheter om migrene (migraine disorder)",
-      "count": 6
-    }
-  ],
-  "/drugs/aprepitant/": [
-    {
-      "url": "/news/aprepitant/",
-      "title": "Nyheter om Aprepitant",
-      "count": 1
-    },
-    {
-      "url": "/news/leprosy/",
-      "title": "Nyheter om spedalskhet (leprosy)",
-      "count": 1
+      "count": 5
     }
   ],
   "/drugs/aripiprazole/": [
@@ -116,12 +104,12 @@
     {
       "url": "/news/atosiban/",
       "title": "Nyheter om Atosiban",
-      "count": 19
+      "count": 17
     },
     {
       "url": "/news/vascular-disease/",
       "title": "Nyheter om karsykdommer (vascular disease)",
-      "count": 11
+      "count": 9
     },
     {
       "url": "/news/alopecia/",
@@ -133,12 +121,12 @@
     {
       "url": "/news/benralizumab/",
       "title": "Nyheter om Benralizumab",
-      "count": 3
+      "count": 2
     },
     {
       "url": "/news/dermatitis/",
       "title": "Nyheter om Dermatitt (dermatitis)",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/asthma/",
@@ -208,12 +196,12 @@
     {
       "url": "/news/bupropion/",
       "title": "Nyheter om Bupropion",
-      "count": 27
+      "count": 25
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
-      "count": 26
+      "count": 24
     },
     {
       "url": "/news/obesity/",
@@ -307,17 +295,17 @@
     {
       "url": "/news/clopidogrel/",
       "title": "Nyheter om Clopidogrel",
-      "count": 17
+      "count": 14
     },
     {
       "url": "/news/vascular-disease/",
       "title": "Nyheter om karsykdommer (vascular disease)",
-      "count": 11
+      "count": 9
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Nyheter om migrene (migraine disorder)",
-      "count": 6
+      "count": 5
     }
   ],
   "/drugs/cobimetinib/": [
@@ -466,12 +454,12 @@
     {
       "url": "/news/dupilumab/",
       "title": "Nyheter om Dupilumab",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/dermatitis/",
       "title": "Nyheter om Dermatitt (dermatitis)",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/durvalumab/": [
@@ -514,12 +502,12 @@
     {
       "url": "/news/entacapone/",
       "title": "Nyheter om Entacapone",
-      "count": 37
+      "count": 33
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Nyheter om PLAN (pla2g6-associated neurodegeneration)",
-      "count": 37
+      "count": 33
     }
   ],
   "/drugs/entecavir/": [
@@ -587,18 +575,6 @@
       "count": 50
     }
   ],
-  "/drugs/fosaprepitant/": [
-    {
-      "url": "/news/fosaprepitant/",
-      "title": "Nyheter om Fosaprepitant",
-      "count": 1
-    },
-    {
-      "url": "/news/leprosy/",
-      "title": "Nyheter om spedalskhet (leprosy)",
-      "count": 1
-    }
-  ],
   "/drugs/fulvestrant/": [
     {
       "url": "/news/fulvestrant/",
@@ -615,12 +591,12 @@
     {
       "url": "/news/galcanezumab/",
       "title": "Nyheter om Galcanezumab",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Nyheter om migrene (migraine disorder)",
-      "count": 6
+      "count": 5
     }
   ],
   "/drugs/gefitinib/": [
@@ -788,12 +764,12 @@
     {
       "url": "/news/inclisiran/",
       "title": "Nyheter om Inclisiran",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Nyheter om migrene (migraine disorder)",
-      "count": 6
+      "count": 5
     }
   ],
   "/drugs/indacaterol/": [
@@ -853,12 +829,12 @@
     {
       "url": "/news/lacosamide/",
       "title": "Nyheter om Lacosamide",
-      "count": 7
+      "count": 6
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Nyheter om migrene (migraine disorder)",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/manic-bipolar-affective-disorder/",
@@ -936,18 +912,6 @@
       "count": 1
     }
   ],
-  "/drugs/lonafarnib/": [
-    {
-      "url": "/news/lonafarnib/",
-      "title": "Nyheter om Lonafarnib",
-      "count": 1
-    },
-    {
-      "url": "/news/leprosy/",
-      "title": "Nyheter om spedalskhet (leprosy)",
-      "count": 1
-    }
-  ],
   "/drugs/lorlatinib/": [
     {
       "url": "/news/lorlatinib/",
@@ -970,18 +934,6 @@
       "url": "/news/schizophrenia/",
       "title": "Nyheter om schizofreni (schizophrenia)",
       "count": 2
-    }
-  ],
-  "/drugs/lumacaftor/": [
-    {
-      "url": "/news/lumacaftor/",
-      "title": "Nyheter om Lumacaftor",
-      "count": 1
-    },
-    {
-      "url": "/news/leprosy/",
-      "title": "Nyheter om spedalskhet (leprosy)",
-      "count": 1
     }
   ],
   "/drugs/lurasidone/": [
@@ -1017,7 +969,12 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "Nyheter om migrene (migraine disorder)",
-      "count": 6
+      "count": 5
+    },
+    {
+      "url": "/news/alzheimer-disease/",
+      "title": "Nyheter om demens (alzheimer disease)",
+      "count": 1
     }
   ],
   "/drugs/mepolizumab/": [
@@ -1077,12 +1034,12 @@
     {
       "url": "/news/methylphenidate/",
       "title": "Nyheter om Methylphenidate",
-      "count": 26
+      "count": 24
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
-      "count": 26
+      "count": 24
     }
   ],
   "/drugs/micafungin/": [
@@ -1183,7 +1140,7 @@
     {
       "url": "/news/omalizumab/",
       "title": "Nyheter om Omalizumab",
-      "count": 5
+      "count": 4
     },
     {
       "url": "/news/rhinitis/",
@@ -1193,7 +1150,7 @@
     {
       "url": "/news/dermatitis/",
       "title": "Nyheter om Dermatitt (dermatitis)",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/asthma/",
@@ -1241,12 +1198,12 @@
     {
       "url": "/news/palonosetron/",
       "title": "Nyheter om Palonosetron",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Nyheter om migrene (migraine disorder)",
-      "count": 6
+      "count": 5
     }
   ],
   "/drugs/panobinostat/": [
@@ -1354,48 +1311,43 @@
     {
       "url": "/news/pitolisant/",
       "title": "Nyheter om Pitolisant",
-      "count": 26
+      "count": 24
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
-      "count": 26
+      "count": 24
     }
   ],
   "/drugs/prasugrel/": [
     {
       "url": "/news/prasugrel/",
       "title": "Nyheter om Prasugrel",
-      "count": 7
+      "count": 5
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Nyheter om migrene (migraine disorder)",
-      "count": 6
-    },
-    {
-      "url": "/news/leprosy/",
-      "title": "Nyheter om spedalskhet (leprosy)",
-      "count": 1
+      "count": 5
     }
   ],
   "/drugs/pregabalin/": [
     {
       "url": "/news/pregabalin/",
       "title": "Nyheter om Pregabalin",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Nyheter om migrene (migraine disorder)",
-      "count": 6
+      "count": 5
     }
   ],
   "/drugs/pretomanid/": [
     {
       "url": "/news/pretomanid/",
       "title": "Nyheter om Pretomanid",
-      "count": 3
+      "count": 2
     },
     {
       "url": "/news/myocardial-ischemia/",
@@ -1406,23 +1358,18 @@
       "url": "/news/coronary-artery-disease/",
       "title": "Nyheter om koronarsykdom (coronary artery disease)",
       "count": 1
-    },
-    {
-      "url": "/news/leprosy/",
-      "title": "Nyheter om spedalskhet (leprosy)",
-      "count": 1
     }
   ],
   "/drugs/prilocaine/": [
     {
       "url": "/news/prilocaine/",
       "title": "Nyheter om Prilocaine",
-      "count": 9
+      "count": 8
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Nyheter om migrene (migraine disorder)",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/rhinitis/",
@@ -1451,12 +1398,12 @@
     {
       "url": "/news/rasagiline/",
       "title": "Nyheter om Rasagiline",
-      "count": 37
+      "count": 33
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Nyheter om PLAN (pla2g6-associated neurodegeneration)",
-      "count": 37
+      "count": 33
     }
   ],
   "/drugs/regadenoson/": [
@@ -1499,12 +1446,12 @@
     {
       "url": "/news/risankizumab/",
       "title": "Nyheter om Risankizumab",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/dermatitis/",
       "title": "Nyheter om Dermatitt (dermatitis)",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/risdiplam/": [
@@ -1531,16 +1478,28 @@
       "count": 2
     }
   ],
+  "/drugs/rivastigmine/": [
+    {
+      "url": "/news/rivastigmine/",
+      "title": "Nyheter om Rivastigmine",
+      "count": 1
+    },
+    {
+      "url": "/news/alzheimer-disease/",
+      "title": "Nyheter om demens (alzheimer disease)",
+      "count": 1
+    }
+  ],
   "/drugs/rotigotine/": [
     {
       "url": "/news/rotigotine/",
       "title": "Nyheter om Rotigotine",
-      "count": 28
+      "count": 26
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
-      "count": 26
+      "count": 24
     },
     {
       "url": "/news/schizophrenia/",
@@ -1552,24 +1511,24 @@
     {
       "url": "/news/safinamide/",
       "title": "Nyheter om Safinamide",
-      "count": 37
+      "count": 33
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Nyheter om PLAN (pla2g6-associated neurodegeneration)",
-      "count": 37
+      "count": 33
     }
   ],
   "/drugs/selpercatinib/": [
     {
       "url": "/news/selpercatinib/",
       "title": "Nyheter om Selpercatinib",
-      "count": 7
+      "count": 6
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Nyheter om migrene (migraine disorder)",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/small-cell-lung-carcinoma/",
@@ -1598,12 +1557,12 @@
     {
       "url": "/news/solriamfetol/",
       "title": "Nyheter om Solriamfetol",
-      "count": 26
+      "count": 24
     },
     {
       "url": "/news/attention-deficit-hyperactivity-disorder/",
       "title": "Nyheter om ADHD (attention deficit-hyperactivity disorder)",
-      "count": 26
+      "count": 24
     }
   ],
   "/drugs/sotatercept/": [
@@ -1639,12 +1598,12 @@
     {
       "url": "/news/tacrolimus/",
       "title": "Nyheter om Tacrolimus",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/dermatitis/",
       "title": "Nyheter om Dermatitt (dermatitis)",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/tadalafil/": [
@@ -1688,28 +1647,16 @@
       "count": 1
     }
   ],
-  "/drugs/tezacaftor/": [
-    {
-      "url": "/news/tezacaftor/",
-      "title": "Nyheter om Tezacaftor",
-      "count": 1
-    },
-    {
-      "url": "/news/leprosy/",
-      "title": "Nyheter om spedalskhet (leprosy)",
-      "count": 1
-    }
-  ],
   "/drugs/ticagrelor/": [
     {
       "url": "/news/ticagrelor/",
       "title": "Nyheter om Ticagrelor",
-      "count": 11
+      "count": 9
     },
     {
       "url": "/news/vascular-disease/",
       "title": "Nyheter om karsykdommer (vascular disease)",
-      "count": 11
+      "count": 9
     }
   ],
   "/drugs/tildrakizumab/": [
@@ -1752,12 +1699,12 @@
     {
       "url": "/news/tolcapone/",
       "title": "Nyheter om Tolcapone",
-      "count": 37
+      "count": 33
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Nyheter om PLAN (pla2g6-associated neurodegeneration)",
-      "count": 37
+      "count": 33
     }
   ],
   "/drugs/topotecan/": [
@@ -1788,12 +1735,12 @@
     {
       "url": "/news/travoprost/",
       "title": "Nyheter om Travoprost",
-      "count": 15
+      "count": 13
     },
     {
       "url": "/news/vascular-disease/",
       "title": "Nyheter om karsykdommer (vascular disease)",
-      "count": 11
+      "count": 9
     },
     {
       "url": "/news/hypertension/",
@@ -1817,12 +1764,12 @@
     {
       "url": "/news/ustekinumab/",
       "title": "Nyheter om Ustekinumab",
-      "count": 2
+      "count": 1
     },
     {
       "url": "/news/dermatitis/",
       "title": "Nyheter om Dermatitt (dermatitis)",
-      "count": 2
+      "count": 1
     }
   ],
   "/drugs/valsartan/": [
@@ -1863,7 +1810,7 @@
     {
       "url": "/news/varenicline/",
       "title": "Nyheter om Varenicline",
-      "count": 14
+      "count": 13
     },
     {
       "url": "/news/alopecia/",
@@ -1873,7 +1820,7 @@
     {
       "url": "/news/migraine-disorder/",
       "title": "Nyheter om migrene (migraine disorder)",
-      "count": 6
+      "count": 5
     }
   ],
   "/drugs/velpatasvir/": [
@@ -1950,12 +1897,12 @@
     {
       "url": "/news/ziconotide/",
       "title": "Nyheter om Ziconotide",
-      "count": 6
+      "count": 5
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Nyheter om migrene (migraine disorder)",
-      "count": 6
+      "count": 5
     }
   ],
   "/drugs/zonisamide/": [

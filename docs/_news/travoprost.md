@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Travoprost?">
-<strong>Travoprost</strong> har for tiden <strong>15 nyhetssaker</strong> og 10 predikerte indikasjoner.
+<strong>Travoprost</strong> har for tiden <strong>13 nyhetssaker</strong> og 10 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Travoprost med de sist
 <p><a href="{{ '/drugs/travoprost/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (15)
+## Relaterte nyheter (13)
 
 ### [Høyt blodtrykk: Legen ba meg spesifikt om å gjøre dette hver dag.](https://news.google.com/rss/articles/CBMijwFBVV95cUxOY3R5QjdCYk5TU2pVWVN4V1ZPb2hmalV2TC1mSk1rYmEteElfZlBMQXhDWVNzNzNxaXJLTGh4OVB1dHg5ZmVlZnFYVDBTdTJDb3JKUzNuVkdTVGFkc2ZNczdnbUd6bXBES2lReWRnSi0zMFR0SDFTTk1UYzlKZzQ1X3o2d3o2UXR3bm0zQjZqYw?oc=5)
 
@@ -171,26 +171,6 @@ Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMisgFBVV95cUxQNzZxRjB
 <span class="news-basis">Sammenheng: “høyt blodtrykk” → opprinnelig indikasjon</span>
 
 Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxNdlRGRUw0aE1tZjFvVWpHNVVEdkVfT1BaZzlmSzl1eWEzejBZdFBFQkR0QlItS3EzdHZDd1ZkTEgyNU9pbHBXMHJqSGFpZ3ZldkYzd1JiRDZra212ekNFM1d2YzhSbDdJUFZlTUlqbkFHUWc1QVJVMEdLeVFUczM4UjZhV2dRakNkdi1pN1VMYllxLW13bGtXcjBnOHRyRTROcWE0?oc=5)
-
----
-
-### [Vanskeligheter med å gå, urinveisdysfunksjon: Farlig karsykdom i ryggmargen påvist.](https://news.google.com/rss/articles/CBMipgFBVV95cUxPb2E4TGRxZGNlOUlDMW1tTVNyZ1RiVFNXTElRVjRoUzViZktpamlPVUhrUkRLTTluMUE2d0pjbnJuVG1DNENOQjBPbmlJbmdpTVpwTThTbU9VREVCbWtEWm12amZzcmFtN3o0LTc4WDJ3dUFCREU4Yi1TcW9DRFFfOUhnWGxXaWdBYktJRmFTSHptR3lDSGo0RmZhc1BLT2I5YUl6ZTlR?oc=5)
-
-2026-12-03 <span class="news-indication-tag">karsykdom</span>
-
-<span class="news-basis">Sammenheng: “karsykdom” → predikert indikasjon «vascular disease» (L5)</span>
-
-Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxPb2E4TGRxZGNlOUlDMW1tTVNyZ1RiVFNXTElRVjRoUzViZktpamlPVUhrUkRLTTluMUE2d0pjbnJuVG1DNENOQjBPbmlJbmdpTVpwTThTbU9VREVCbWtEWm12amZzcmFtN3o0LTc4WDJ3dUFCREU4Yi1TcW9DRFFfOUhnWGxXaWdBYktJRmFTSHptR3lDSGo0RmZhc1BLT2I5YUl6ZTlR?oc=5)
-
----
-
-### [An Giang-provinsen gjennomfører opplæring i forebygging av hjerte- og karsykdommer hos eldre.](https://news.google.com/rss/articles/CBMikgFBVV95cUxOcHEtRWxjNjhWc2RhcHFRS3plTV9ta0ZhQXl0V1BLNHdkMkdhb2lMYkt4WFo2TkdQdW9aX25DOEdPU2xidzl1OElHR1ZYN0dBYlZqUTloUW5UY21Tc1NPMWoxSkRTSmdQZk9aN190OE1DQk55aVFISjVMOG53Ymg3N2dDc1Z6N055My1ueE05WFdjQQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">karsykdommer</span>
-
-<span class="news-basis">Sammenheng: “karsykdommer” → predikert indikasjon «vascular disease» (L5)</span>
-
-Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxOcHEtRWxjNjhWc2RhcHFRS3plTV9ta0ZhQXl0V1BLNHdkMkdhb2lMYkt4WFo2TkdQdW9aX25DOEdPU2xidzl1OElHR1ZYN0dBYlZqUTloUW5UY21Tc1NPMWoxSkRTSmdQZk9aN190OE1DQk55aVFISjVMOG53Ymg3N2dDc1Z6N055My1ueE05WFdjQQ?oc=5)
 
 ---
 

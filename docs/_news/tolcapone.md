@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Tolcapone?">
-<strong>Tolcapone</strong> har for tiden <strong>37 nyhetssaker</strong> og 10 predikerte indikasjoner.
+<strong>Tolcapone</strong> har for tiden <strong>33 nyhetssaker</strong> og 10 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Tolcapone med de siste
 <p><a href="{{ '/drugs/tolcapone/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (37)
+## Relaterte nyheter (33)
 
 ### [Jul, Juletresalg | Har solgt juletrær på Møhlenpris i 14 år: – Morfar hadde en plan](https://news.google.com/rss/articles/CBMimAFBVV95cUxPZERfWmJuYkM0MzFRbk14N1hxa3lBYTRxS1RCeHl1T1hTNVBSc2NIa0JFdGF2Qm5zWGVKUldRTHJ5YXBWdV9SU1dSODhoTlBBdTh2andUeWxrQlZlLV9LZ1RlUWwzZGZpSldDR2JGZVZzVTBRTWZiV3E4QmxRTGVBWGl0TUR1b09VMlNwcDdhT2ZnbzRiSFc4Mg?oc=5)
 
@@ -371,46 +371,6 @@ Kilde: [Midtsiden](https://news.google.com/rss/articles/CBMiekFVX3lxTE1DRDJzZlZN
 <span class="news-basis">Sammenheng: “PLAN” → predikert indikasjon «PLA2G6-assosiert nevrodegenerasjon (PLA2G6-associated neurodegeneration)» (L5)</span>
 
 Kilde: [Oppland Arbeiderblad](https://news.google.com/rss/articles/CBMirAFBVV95cUxPRDI3YXJ5di1ycnpvOW1FaUNqTE9PdXpxZk50QS0tdnJhOHd0djFPT3k0eWJUM0FqOTEwNVFvSkRGSUxxMXdwZkFJWG5mY19qZ0QweENfWnFFVE41dWFycE5XV2tJZU5VaG9hVHNzQlctb01aTWtsVnQ0Q0R3bnZkcnJ0M2N5cU41ejdITm0xc0NZZWNNSHJ3ZURoYncyRFkwd3dUN282cTEtT3c4?oc=5)
-
----
-
-### [Lam Dong-provinsen utvikler en plan for å fremme og markedsføre turisme i utenlandske markeder.](https://news.google.com/rss/articles/CBMipwFBVV95cUxOeTFCRUl4VURCMW9hZDZHZDUxS3JkSTk1SGlORXNOYTBURWxuY0I4WXkwNW91X2RUeXo0YVBOTkVGdm42OFg4Rmc3VTBYSVF0Xy02R2U0TWpfdG5pM19IRGU3NDdLMEwwTWFyWGJwVV9DbkViWEZrUFVPRXVUcnVXaGJiSWx6QTI1dElCNzMydkpHcDdzTTA4ZlZEaHBnV1oyR3EzeEtsOA?oc=5)
-
-2026-12-03 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Sammenheng: “PLAN” → predikert indikasjon «PLA2G6-assosiert nevrodegenerasjon (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMipwFBVV95cUxOeTFCRUl4VURCMW9hZDZHZDUxS3JkSTk1SGlORXNOYTBURWxuY0I4WXkwNW91X2RUeXo0YVBOTkVGdm42OFg4Rmc3VTBYSVF0Xy02R2U0TWpfdG5pM19IRGU3NDdLMEwwTWFyWGJwVV9DbkViWEZrUFVPRXVUcnVXaGJiSWx6QTI1dElCNzMydkpHcDdzTTA4ZlZEaHBnV1oyR3EzeEtsOA?oc=5)
-
----
-
-### [Verdens beste manager har en plan, men først skal Champions League vinnes igjen](https://news.google.com/rss/articles/CBMioAFBVV95cUxOeUFYMDQwTzhHQ0RnU00tN3NiTkVxSktZMFBaSDRsQVRSSVNwR0tKQnB2bUVxaGdWLXBkZmEtaDNBYjEzdE1wcjhMUHlkQjhxb3FxSXZ1VDlZbmRQR3E3MGZMRXQyLVh1TUFhTHZxaF80S204dnJ5ZlFKbnp0QmExV3NkVzFKeWM3cjZWSVlwdExWbTNvejBVUVdXMGVySno0?oc=5)
-
-2026-12-03 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Sammenheng: “PLAN” → predikert indikasjon «PLA2G6-assosiert nevrodegenerasjon (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Kilde: [Sporten.com](https://news.google.com/rss/articles/CBMioAFBVV95cUxOeUFYMDQwTzhHQ0RnU00tN3NiTkVxSktZMFBaSDRsQVRSSVNwR0tKQnB2bUVxaGdWLXBkZmEtaDNBYjEzdE1wcjhMUHlkQjhxb3FxSXZ1VDlZbmRQR3E3MGZMRXQyLVh1TUFhTHZxaF80S204dnJ5ZlFKbnp0QmExV3NkVzFKeWM3cjZWSVlwdExWbTNvejBVUVdXMGVySno0?oc=5)
-
----
-
-### [(+) Sopra Steria innrømmer KI-feil: Ga ansatte Claude-tilgang uten en plan](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYVNkZmNVenVTTHhObTlyaHVDejd0WVJFVG9XYkFSeGxEd0ZFZzdJZG5xMGpNWmxYRkhKMDJRNzg4dkF1UkJGTVZhLUk5ZkhZc3ZCSUtscFhpRTlZcEwyTUhoZm04ajRUc3FoNm43U0RESm8ybWhqQUhKUkZzb1l5QWJwaHFmb3V6MHVPclhwa1c3ZjZvS1VzckJVSl8tZFBpd2RmcFdtYTFLczAwR1NPU2pGTVhZZFNR?oc=5)
-
-2026-12-03 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Sammenheng: “PLAN” → predikert indikasjon «PLA2G6-assosiert nevrodegenerasjon (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Kilde: [digi.no](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYVNkZmNVenVTTHhObTlyaHVDejd0WVJFVG9XYkFSeGxEd0ZFZzdJZG5xMGpNWmxYRkhKMDJRNzg4dkF1UkJGTVZhLUk5ZkhZc3ZCSUtscFhpRTlZcEwyTUhoZm04ajRUc3FoNm43U0RESm8ybWhqQUhKUkZzb1l5QWJwaHFmb3V6MHVPclhwa1c3ZjZvS1VzckJVSl8tZFBpd2RmcFdtYTFLczAwR1NPU2pGTVhZZFNR?oc=5)
-
----
-
-### [Barnehage, Sunnfjord | Åtvarar mot ny plan: – Heilt uakseptabelt](https://news.google.com/rss/articles/CBMifkFVX3lxTE5xdXlIbVdWWTFRbU9lNzhGWHFsR1piREF6d3BvSkRVX1dWWmdiUExzdURTNWhyaXlLZERWc0hzSTlMY1hMaGk4Y0pVVzZWbE93OElzcXc2REJ5Z2pHdENyaUZKc0FwTVNTcVVmX2V6MWpjcUVRVlF6YU9EVkFfQQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Sammenheng: “PLAN” → predikert indikasjon «PLA2G6-assosiert nevrodegenerasjon (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Kilde: [Firda](https://news.google.com/rss/articles/CBMifkFVX3lxTE5xdXlIbVdWWTFRbU9lNzhGWHFsR1piREF6d3BvSkRVX1dWWmdiUExzdURTNWhyaXlLZERWc0hzSTlMY1hMaGk4Y0pVVzZWbE93OElzcXc2REJ5Z2pHdENyaUZKc0FwTVNTcVVmX2V6MWpjcUVRVlF6YU9EVkFfQQ?oc=5)
 
 ---
 

@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Clopidogrel?">
-<strong>Clopidogrel</strong> har for tiden <strong>17 nyhetssaker</strong> og 7 predikerte indikasjoner.
+<strong>Clopidogrel</strong> har for tiden <strong>14 nyhetssaker</strong> og 7 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -39,7 +39,7 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Clopidogrel med de sis
 <p><a href="{{ '/drugs/clopidogrel/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (17)
+## Relaterte nyheter (14)
 
 ### [Ledelsen ved Bach Mai sykehus er bekymret for «synderne» som forårsaker kreft og hjerte- og karsykdommer.](https://news.google.com/rss/articles/CBMimwFBVV95cUxQWFcwd2w0d0ZKZkZyQ0dFa3N0ZnhJTkVYLUpUeVNrZjBGM3BJV21xcXc3T0pBZDkwQ01LLUVCcXRyZ1phNWFBelFnX3I2OTVDLUQ2TUhOZ3VLc25XNE5NendVU0NvWTZXZmNoQ1pFUWx3Zl9lWkF2dk96WFZxc1pFanZSOVAxN1N2V1J2T0xrYjF4SVhzYlZ6Z3A0Yw?oc=5)
 
@@ -178,36 +178,6 @@ Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNd3VVelN
 <span class="news-basis">Sammenheng: “karsykdommer” → opprinnelig indikasjon</span>
 
 Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMisgFBVV95cUxQNzZxRjBCLVBjS1RBbG1OTGx5RWNWVlFTNDBpaUlRLV9jcHl1NWlneWpqYnotLXFIU1FMWXlkMDZmOXI1cFlCRVk2ZEg0RUhrblNKUVJoV1JpSEUta29Fdng1U1h5ejVFaS1QbUsyWjNPUHp1UGhRMGg4M1JFVDNZam5ZS3dUSTlMUlc1dWtTV0trWkIyYWJwNnU3eHdoR1ZGS2JyYTZPQnpta0hpZlQ0NFJR?oc=5)
-
----
-
-### [Vanskeligheter med å gå, urinveisdysfunksjon: Farlig karsykdom i ryggmargen påvist.](https://news.google.com/rss/articles/CBMipgFBVV95cUxPb2E4TGRxZGNlOUlDMW1tTVNyZ1RiVFNXTElRVjRoUzViZktpamlPVUhrUkRLTTluMUE2d0pjbnJuVG1DNENOQjBPbmlJbmdpTVpwTThTbU9VREVCbWtEWm12amZzcmFtN3o0LTc4WDJ3dUFCREU4Yi1TcW9DRFFfOUhnWGxXaWdBYktJRmFTSHptR3lDSGo0RmZhc1BLT2I5YUl6ZTlR?oc=5)
-
-2026-12-03 <span class="news-indication-tag">karsykdom</span>
-
-<span class="news-basis">Sammenheng: “karsykdom” → opprinnelig indikasjon</span>
-
-Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxPb2E4TGRxZGNlOUlDMW1tTVNyZ1RiVFNXTElRVjRoUzViZktpamlPVUhrUkRLTTluMUE2d0pjbnJuVG1DNENOQjBPbmlJbmdpTVpwTThTbU9VREVCbWtEWm12amZzcmFtN3o0LTc4WDJ3dUFCREU4Yi1TcW9DRFFfOUhnWGxXaWdBYktJRmFTSHptR3lDSGo0RmZhc1BLT2I5YUl6ZTlR?oc=5)
-
----
-
-### [Migrene: Færre dårlige dager og mindre smerter med ny app](https://news.google.com/rss/articles/CBMijgFBVV95cUxNUkVEakNkbVhkZFpYMF9FTHpHemJlNFBYTFlCMWoxeDVvOE1sSXVZU2RjZGFFV0RMdlc0S1hmRktmQ0dCOFJISExkWk9oajJmLTktZGxnUWxrbUFCeV9qM3pFNXFvVlp2b0Mxdlp2aDQ4ZUR5SG9ZOHNPOHUzcTYwTElpaEdhYkhVdzZUc01n?oc=5)
-
-2026-12-03 <span class="news-indication-tag">migrene</span>
-
-<span class="news-basis">Sammenheng: “migrene” → predikert indikasjon «migrene (migraine disorder)» (L5)</span>
-
-Kilde: [Gemini.no](https://news.google.com/rss/articles/CBMijgFBVV95cUxNUkVEakNkbVhkZFpYMF9FTHpHemJlNFBYTFlCMWoxeDVvOE1sSXVZU2RjZGFFV0RMdlc0S1hmRktmQ0dCOFJISExkWk9oajJmLTktZGxnUWxrbUFCeV9qM3pFNXFvVlp2b0Mxdlp2aDQ4ZUR5SG9ZOHNPOHUzcTYwTElpaEdhYkhVdzZUc01n?oc=5)
-
----
-
-### [An Giang-provinsen gjennomfører opplæring i forebygging av hjerte- og karsykdommer hos eldre.](https://news.google.com/rss/articles/CBMikgFBVV95cUxOcHEtRWxjNjhWc2RhcHFRS3plTV9ta0ZhQXl0V1BLNHdkMkdhb2lMYkt4WFo2TkdQdW9aX25DOEdPU2xidzl1OElHR1ZYN0dBYlZqUTloUW5UY21Tc1NPMWoxSkRTSmdQZk9aN190OE1DQk55aVFISjVMOG53Ymg3N2dDc1Z6N055My1ueE05WFdjQQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">karsykdommer</span>
-
-<span class="news-basis">Sammenheng: “karsykdommer” → opprinnelig indikasjon</span>
-
-Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxOcHEtRWxjNjhWc2RhcHFRS3plTV9ta0ZhQXl0V1BLNHdkMkdhb2lMYkt4WFo2TkdQdW9aX25DOEdPU2xidzl1OElHR1ZYN0dBYlZqUTloUW5UY21Tc1NPMWoxSkRTSmdQZk9aN190OE1DQk55aVFISjVMOG53Ymg3N2dDc1Z6N055My1ueE05WFdjQQ?oc=5)
 
 ---
 

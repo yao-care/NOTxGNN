@@ -15,7 +15,7 @@ last_modified_at: 2027-01-02
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Atosiban?">
-<strong>Atosiban</strong> har for tiden <strong>19 nyhetssaker</strong> og 10 predikerte indikasjoner.
+<strong>Atosiban</strong> har for tiden <strong>17 nyhetssaker</strong> og 10 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Atosiban med de siste 
 <p><a href="{{ '/drugs/atosiban/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (19)
+## Relaterte nyheter (17)
 
 ### [Når håret forandrer seg: Du er ikke alene om hårtap](https://news.google.com/rss/articles/CBMihwFBVV95cUxQMFNwZkFEWkdKbnA0NTMtZnY5SE1MUE1YdXhfNFY4NHpybFdONEh6aVI0b0FNYVBzRlRYZGQ3T0RQcEFmc0ZLeEZQSmp4Zk93YnFwOVoxS2ZBNVk3ZnNkaWVISnNBRkNQX0xMTVVqT0EzTnhYOElmbi00NmtpemlvT05FRlptV2M?oc=5)
 
@@ -211,26 +211,6 @@ Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMinwFBVV95cUxNd3VVelN
 <span class="news-basis">Sammenheng: “karsykdommer” → predikert indikasjon «vascular disease» (L5)</span>
 
 Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMisgFBVV95cUxQNzZxRjBCLVBjS1RBbG1OTGx5RWNWVlFTNDBpaUlRLV9jcHl1NWlneWpqYnotLXFIU1FMWXlkMDZmOXI1cFlCRVk2ZEg0RUhrblNKUVJoV1JpSEUta29Fdng1U1h5ejVFaS1QbUsyWjNPUHp1UGhRMGg4M1JFVDNZam5ZS3dUSTlMUlc1dWtTV0trWkIyYWJwNnU3eHdoR1ZGS2JyYTZPQnpta0hpZlQ0NFJR?oc=5)
-
----
-
-### [Vanskeligheter med å gå, urinveisdysfunksjon: Farlig karsykdom i ryggmargen påvist.](https://news.google.com/rss/articles/CBMipgFBVV95cUxPb2E4TGRxZGNlOUlDMW1tTVNyZ1RiVFNXTElRVjRoUzViZktpamlPVUhrUkRLTTluMUE2d0pjbnJuVG1DNENOQjBPbmlJbmdpTVpwTThTbU9VREVCbWtEWm12amZzcmFtN3o0LTc4WDJ3dUFCREU4Yi1TcW9DRFFfOUhnWGxXaWdBYktJRmFTSHptR3lDSGo0RmZhc1BLT2I5YUl6ZTlR?oc=5)
-
-2026-12-03 <span class="news-indication-tag">karsykdom</span>
-
-<span class="news-basis">Sammenheng: “karsykdom” → predikert indikasjon «vascular disease» (L5)</span>
-
-Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMipgFBVV95cUxPb2E4TGRxZGNlOUlDMW1tTVNyZ1RiVFNXTElRVjRoUzViZktpamlPVUhrUkRLTTluMUE2d0pjbnJuVG1DNENOQjBPbmlJbmdpTVpwTThTbU9VREVCbWtEWm12amZzcmFtN3o0LTc4WDJ3dUFCREU4Yi1TcW9DRFFfOUhnWGxXaWdBYktJRmFTSHptR3lDSGo0RmZhc1BLT2I5YUl6ZTlR?oc=5)
-
----
-
-### [An Giang-provinsen gjennomfører opplæring i forebygging av hjerte- og karsykdommer hos eldre.](https://news.google.com/rss/articles/CBMikgFBVV95cUxOcHEtRWxjNjhWc2RhcHFRS3plTV9ta0ZhQXl0V1BLNHdkMkdhb2lMYkt4WFo2TkdQdW9aX25DOEdPU2xidzl1OElHR1ZYN0dBYlZqUTloUW5UY21Tc1NPMWoxSkRTSmdQZk9aN190OE1DQk55aVFISjVMOG53Ymg3N2dDc1Z6N055My1ueE05WFdjQQ?oc=5)
-
-2026-12-03 <span class="news-indication-tag">karsykdommer</span>
-
-<span class="news-basis">Sammenheng: “karsykdommer” → predikert indikasjon «vascular disease» (L5)</span>
-
-Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMikgFBVV95cUxOcHEtRWxjNjhWc2RhcHFRS3plTV9ta0ZhQXl0V1BLNHdkMkdhb2lMYkt4WFo2TkdQdW9aX25DOEdPU2xidzl1OElHR1ZYN0dBYlZqUTloUW5UY21Tc1NPMWoxSkRTSmdQZk9aN190OE1DQk55aVFISjVMOG53Ymg3N2dDc1Z6N055My1ueE05WFdjQQ?oc=5)
 
 ---
 

@@ -3,9 +3,9 @@ layout: default
 title: "Nyheter om migrene (migraine disorder)"
 parent: Helsenyheter
 nav_exclude: true
-description: "Helsenyheter om migrene (migraine disorder). 6 saker, 20 relaterte legemidler."
+description: "Helsenyheter om migrene (migraine disorder). 5 saker, 20 relaterte legemidler."
 permalink: /news/migraine-disorder/
-last_modified_at: 2026-12-31
+last_modified_at: 2027-01-02
 ---
 
 # Nyheter om migrene (migraine disorder)
@@ -15,7 +15,7 @@ last_modified_at: 2026-12-31
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om migrene (migraine disorder)?">
-<strong>migrene (migraine disorder)</strong> har for tiden <strong>6 nyhetssaker</strong> og 20 relaterte legemidler.
+<strong>migrene (migraine disorder)</strong> har for tiden <strong>5 nyhetssaker</strong> og 20 relaterte legemidler.
 </p>
 
 <div class="key-takeaway">
@@ -49,7 +49,7 @@ Denne siden samler de siste helsenyhetene om «migrene» og viser separat legemi
 </ul>
 </div>
 
-## Relaterte nyheter (6)
+## Relaterte nyheter (5)
 
 ### [Annonsørinnhold: Barndom med migrene ble starten på veksteventyr](https://news.google.com/rss/articles/CBMigwFBVV95cUxOWVFWTUpEMEcycjB1NlM5SmJNSm9CRUFZMWNNM2UzNndXYlh1U0N2eDRueXVWMzdaTU9yV3ZwaXRfMEJYQlB2OHFDclo2Q2lNbmhaR2JpMVk4UkVYZ2tOVmtncE1iQm43VG1MZDNIdTBGX1FfOUI0XzBzRmxXNXpTeXhjNA?oc=5)
 
@@ -88,14 +88,6 @@ Kilde: [Firda](https://news.google.com/rss/articles/CBMigwFBVV95cUxPN0tOWnBBYUdE
 2026-12-11
 
 Kilde: [HealthTalk](https://news.google.com/rss/articles/CBMixAFBVV95cUxQV2VtV3IxY0E1bFhoa0toYTV2c2NWU0hTYkNpM1pXMHo3blNRMXgzcGlseEIwaWh0VkN5Z0RubHVvcElQeUREUXRwMldMWUh1TjVncDBsYTRlUXl2b2R0UFFjRHNJcXZFNloyR2U0RlotanZBVVp1TmZtazlNLWprMFFidGtfbW54S3NoVnNOTGtkMFBFdjB5dzRlcmF5SGt5R2gycUJiQjdRMWFxRkRBck5QUzBVYjdkVC0zbjVVX0FyZ2Y5?oc=5)
-
----
-
-### [Migrene: Færre dårlige dager og mindre smerter med ny app](https://news.google.com/rss/articles/CBMijgFBVV95cUxNUkVEakNkbVhkZFpYMF9FTHpHemJlNFBYTFlCMWoxeDVvOE1sSXVZU2RjZGFFV0RMdlc0S1hmRktmQ0dCOFJISExkWk9oajJmLTktZGxnUWxrbUFCeV9qM3pFNXFvVlp2b0Mxdlp2aDQ4ZUR5SG9ZOHNPOHUzcTYwTElpaEdhYkhVdzZUc01n?oc=5)
-
-2026-12-03
-
-Kilde: [Gemini.no](https://news.google.com/rss/articles/CBMijgFBVV95cUxNUkVEakNkbVhkZFpYMF9FTHpHemJlNFBYTFlCMWoxeDVvOE1sSXVZU2RjZGFFV0RMdlc0S1hmRktmQ0dCOFJISExkWk9oajJmLTktZGxnUWxrbUFCeV9qM3pFNXFvVlp2b0Mxdlp2aDQ4ZUR5SG9ZOHNPOHUzcTYwTElpaEdhYkhVdzZUc01n?oc=5)
 
 ---
 

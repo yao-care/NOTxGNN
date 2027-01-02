@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Bupropion. 10 predikerte indikasjoner."
 permalink: /news/bupropion/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Nyheter om Bupropion
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Bupropion?">
-<strong>Bupropion</strong> har for tiden <strong>27 nyhetssaker</strong> og 10 predikerte indikasjoner.
+<strong>Bupropion</strong> har for tiden <strong>25 nyhetssaker</strong> og 10 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -42,7 +42,7 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Bupropion med de siste
 <p><a href="{{ '/drugs/bupropion/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (27)
+## Relaterte nyheter (25)
 
 ### [ADHD er ikke lenger en barnetilstand - Dagens Medisin](https://news.google.com/rss/articles/CBMilgFBVV95cUxPZnBzaWpkMTZRZlFoVzBSSmJmMHBNYjYtZ29HTmNlZ3RGR0MwOHdoVFA0Rmc1cy1GYjZOZ3IwTjd3eDNxd1NsOGNVZlRoUmNrbzRrdjgxMFM1T1B3NVZpeGJXcVFfbzRYUTlLZWkwNEtvb2Q5TVZPSl94TlBzZnc1eUhNVTJ0TGNFcEZIdWZaaERpQ0FjS0E?oc=5)
 
@@ -291,26 +291,6 @@ Kilde: [adressa.no](https://news.google.com/rss/articles/CBMinAFBVV95cUxNRjE1aWF
 <span class="news-basis">Sammenheng: “ADHD” → predikert indikasjon «ADHD (attention deficit-hyperactivity disorder)» (L1)</span>
 
 Kilde: [Khrono](https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZ2wyaWxIa19tTmdTd2JYSU5RbnJoSWlIdDJ3YVRmR2JUTW5KdVlPTWN3c244UjBSRXJXeG1fWkRXYnZ1SjFYbmFtSnllckZxNWl2VjdIejhvd3o2aTRidWRUZXlQb1RReThRLUR5NElKVm1yMWd4a1lpR0dTWFhDR2pjZTlfNElD?oc=5)
-
----
-
-### [Jenter med et annet morsmål hjemme fikk ADHD-diagnose langt senere](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5PV0NWRGVOWHhLSlpaUFl0NGpLRXY2aElpYzZCbXZMdndKdXRmYlhIOXctOEVDRE5fV2xhQzU5RGQxVTc0bVN0NW1ueU1ZV3ZzNDZN?oc=5)
-
-2026-12-03 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Sammenheng: “ADHD” → predikert indikasjon «ADHD (attention deficit-hyperactivity disorder)» (L1)</span>
-
-Kilde: [Utrop](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5PV0NWRGVOWHhLSlpaUFl0NGpLRXY2aElpYzZCbXZMdndKdXRmYlhIOXctOEVDRE5fV2xhQzU5RGQxVTc0bVN0NW1ueU1ZV3ZzNDZN?oc=5)
-
----
-
-### [Verdien av ansatte med ADHD og autisme - Dagens Perspektiv](https://news.google.com/rss/articles/CBMijwFBVV95cUxNOHJoakl6bk1ianphWTZNLV9PRDIzdmRsaFFaRElieUt5RjhoejNNMURlZkk2eXdxckJJOFZ2eE53N2x1SG5pbUlYWEVpY0ZkQ2VHc3FSQ3RTNzRHT0pFSWpPVmhZc1RwMVY3UVNRbUJ1amlFMVRkSUpPRzRuOEhlRE1tdHZNNDhZSXNnRmNhcw?oc=5)
-
-2026-12-03 <span class="news-indication-tag">ADHD</span>
-
-<span class="news-basis">Sammenheng: “ADHD” → predikert indikasjon «ADHD (attention deficit-hyperactivity disorder)» (L1)</span>
-
-Kilde: [Dagens Perspektiv](https://news.google.com/rss/articles/CBMijwFBVV95cUxNOHJoakl6bk1ianphWTZNLV9PRDIzdmRsaFFaRElieUt5RjhoejNNMURlZkk2eXdxckJJOFZ2eE53N2x1SG5pbUlYWEVpY0ZkQ2VHc3FSQ3RTNzRHT0pFSWpPVmhZc1RwMVY3UVNRbUJ1amlFMVRkSUpPRzRuOEhlRE1tdHZNNDhZSXNnRmNhcw?oc=5)
 
 ---
 

@@ -82,6 +82,14 @@ Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMimwFBVV95cUxQWFcwd2w
 
 ---
 
+### [Avdelingslederen for onkologisk avdeling ved Bach Mai sykehus advarer om at kreft i skjoldbruskkjertelen i økende grad rammer yngre mennesker.](https://news.google.com/rss/articles/CBMiowFBVV95cUxOdzJ5TW1MNkRad0g2bXc2YnFNellZemw0UVBsQTRjTXlSMmhOY1ZSWEFsMlRHblN0OFBJRWVmekRWNHRUeWZyNWlTN1lHVHhJRW9IS1gxTUNQZDE5anE1ajZFM2VsN3VrWkJFNjk1UmdPR3U0ZTd2REdMaWVCcldsMWJMWEFRUXZieE5jNzA3Q2FRZ2pma0o1TEFHT0FMb253ZHpv?oc=5)
+
+2026-12-30
+
+Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxOdzJ5TW1MNkRad0g2bXc2YnFNellZemw0UVBsQTRjTXlSMmhOY1ZSWEFsMlRHblN0OFBJRWVmekRWNHRUeWZyNWlTN1lHVHhJRW9IS1gxTUNQZDE5anE1ajZFM2VsN3VrWkJFNjk1UmdPR3U0ZTd2REdMaWVCcldsMWJMWEFRUXZieE5jNzA3Q2FRZ2pma0o1TEFHT0FMb253ZHpv?oc=5)
+
+---
+
 ### [Det første landet som lisensierer alfastrålingsteknologi for behandling av kreft i bukspyttkjertelen.](https://news.google.com/rss/articles/CBMinAFBVV95cUxOZS1hV0ZycG1SQlZwSHh1M0FrWTRYQzE1QUlFTVE0T0RnX3VKaUhERmJBWGVoR3p6cEV1WFFzTlphNDFSYUZhWFdKQ0d5a2gxdFFhWUpsRWE3clU1Zl9IbmNaRVEyN0FyZk9FX2hXN2k2bnAtdW8zMjhmQ2p4RlNvSC1ZWFJNNmFSWWFIMThrbi0ydEd0WVRUUTVtQ08?oc=5)
 
 2026-12-29
@@ -439,14 +447,6 @@ Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMiowFBVV95cUxQUTZnZ1B
 2026-12-07
 
 Kilde: [Vietnam.vn](https://news.google.com/rss/articles/CBMilAFBVV95cUxPZFA2STJ6eF9fOGRsMkJBWkUyclBjVHlzWFdKVVJLbTljaVg3MVk2bnJjSGRqbEFMMVdCZkJoU1lJcDNJczMxdEtSbXV4WktBMmFaZVN6aUlyVm85bFdpUWlSdUxsWHg3ZzF3VjhEWHZvdmkxTjJQV0U2eXZHTVdOQm5HMldZQk5PcEQ0NnBhM3RyM3cy?oc=5)
-
----
-
-### [Nye funn om kreft hos offshorearbeidere](https://news.google.com/rss/articles/CBMiigFBVV95cUxQcjlobFVNMjU0OWZHV0luOWRneV83alh6TFpIdXJEd3Y1QndvUDVHRmVkaGd3UW02ckNsTm8tcER2d3A2dEt1MHJHRXFoQ0ZsNnBVV2NtcjNmY2VHcklHQi02M3B6dFU2Z05pcFAyTVBrbVp5X2hQNGFpTnJkQVVXdFRDTlNuVTdTdFE?oc=5)
-
-2026-12-07
-
-Kilde: [Dagsavisen](https://news.google.com/rss/articles/CBMiigFBVV95cUxQcjlobFVNMjU0OWZHV0luOWRneV83alh6TFpIdXJEd3Y1QndvUDVHRmVkaGd3UW02ckNsTm8tcER2d3A2dEt1MHJHRXFoQ0ZsNnBVV2NtcjNmY2VHcklHQi02M3B6dFU2Z05pcFAyTVBrbVp5X2hQNGFpTnJkQVVXdFRDTlNuVTdTdFE?oc=5)
 
 ---
 
