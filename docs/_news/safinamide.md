@@ -5,7 +5,7 @@ parent: Helsenyheter
 nav_exclude: true
 description: "Helsenyheter om Safinamide. 3 predikerte indikasjoner."
 permalink: /news/safinamide/
-last_modified_at: 2027-01-01
+last_modified_at: 2027-01-02
 ---
 
 # Nyheter om Safinamide
@@ -15,7 +15,7 @@ last_modified_at: 2027-01-01
 ---
 
 <p class="key-answer" data-question="Hvilke nyheter finnes om Safinamide?">
-<strong>Safinamide</strong> har for tiden <strong>38 nyhetssaker</strong> og 3 predikerte indikasjoner.
+<strong>Safinamide</strong> har for tiden <strong>37 nyhetssaker</strong> og 3 predikerte indikasjoner.
 </p>
 
 <div class="key-takeaway">
@@ -35,7 +35,7 @@ Denne siden kombinerer de AI-predikerte indikasjonene for Safinamide med de sist
 <p><a href="{{ '/drugs/safinamide/' | relative_url }}">Se hele legemiddelrapporten →</a></p>
 </div>
 
-## Relaterte nyheter (38)
+## Relaterte nyheter (37)
 
 ### [Jul, Juletresalg | Har solgt juletrær på Møhlenpris i 14 år: – Morfar hadde en plan](https://news.google.com/rss/articles/CBMimAFBVV95cUxPZERfWmJuYkM0MzFRbk14N1hxa3lBYTRxS1RCeHl1T1hTNVBSc2NIa0JFdGF2Qm5zWGVKUldRTHJ5YXBWdV9SU1dSODhoTlBBdTh2andUeWxrQlZlLV9LZ1RlUWwzZGZpSldDR2JGZVZzVTBRTWZiV3E4QmxRTGVBWGl0TUR1b09VMlNwcDdhT2ZnbzRiSFc4Mg?oc=5)
 
@@ -404,16 +404,6 @@ Kilde: [digi.no](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYVNkZmNVen
 <span class="news-basis">Sammenheng: “PLAN” → predikert indikasjon «PLA2G6-assosiert nevrodegenerasjon (PLA2G6-associated neurodegeneration)» (L5)</span>
 
 Kilde: [Firda](https://news.google.com/rss/articles/CBMifkFVX3lxTE5xdXlIbVdWWTFRbU9lNzhGWHFsR1piREF6d3BvSkRVX1dWWmdiUExzdURTNWhyaXlLZERWc0hzSTlMY1hMaGk4Y0pVVzZWbE93OElzcXc2REJ5Z2pHdENyaUZKc0FwTVNTcVVmX2V6MWpjcUVRVlF6YU9EVkFfQQ?oc=5)
-
----
-
-### [Joikens hjem – En plan for handling- vårt høringssvar…](https://news.google.com/rss/articles/CBMihwFBVV95cUxOc1pSQm85VE5yTVFMSzBLWkVUM0Z1a1lOU2IxWDdXYnJfTHg0c0ZPMVVXeS00QTloblk0R2R6Y29nOGZnc05HU0hEWXBXTExnS0hfZ3U3UEFVOGVaRkhzdXA1eGlCa19QQm5KOHluc0RBV0lxc1c4aG1mOUdHNlJ4LTdvWVQ1V0U?oc=5)
-
-2026-12-03 <span class="news-indication-tag">PLAN</span>
-
-<span class="news-basis">Sammenheng: “PLAN” → predikert indikasjon «PLA2G6-assosiert nevrodegenerasjon (PLA2G6-associated neurodegeneration)» (L5)</span>
-
-Kilde: [Ságat](https://news.google.com/rss/articles/CBMihwFBVV95cUxOc1pSQm85VE5yTVFMSzBLWkVUM0Z1a1lOU2IxWDdXYnJfTHg0c0ZPMVVXeS00QTloblk0R2R6Y29nOGZnc05HU0hEWXBXTExnS0hfZ3U3UEFVOGVaRkhzdXA1eGlCa19QQm5KOHluc0RBV0lxc1c4aG1mOUdHNlJ4LTdvWVQ1V0U?oc=5)
 
 ---
 

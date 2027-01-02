@@ -1,7 +1,32 @@
 {
-  "generated": "2027-01-02T01:57:19.701665+00:00",
-  "count": 291,
+  "generated": "2027-01-02T09:01:11.753208+00:00",
+  "count": 289,
   "news": [
+    {
+      "id": "7099c3f415c1",
+      "title": "Vi behandler urinveisinfeksjon hver dag. Vi kan ikke forebygge at den blir alvorlig - Dagens Medisin",
+      "published": "2026-12-28T05:32:00+00:00",
+      "sources": [
+        {
+          "name": "Dagens Medisin",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOQ1VtcklUanU3MHlNLXdYNWQ2N2RvTy12RVNJWHlDMm1oek5rZmYtOGZEUS1KbDFwSU9hQmw1eFhfRmVjZlVJZVg2VFROT0ZXcTVGN2xBazNfWDYtRE5YWkRyODZkUC03NEtwUGs3MnRsdV9FQzhIZkpQXzZWREItcUNaVjJ5cVhBalR2T1JaR080Ny1aNkRHc09ZRXl4QnFoRC1NOGozaTNLdFFvZHhZdkVweGlvQzI4bG1DbU9Ma25HZDFhUmhJRXhqY1Mxb254WFhJbHZJNjJsUVQ0WTRHR0o4NVdPNjlWeDE2bjBkcGoySXV3?oc=5"
+        }
+      ],
+      "keywords": [
+        {
+          "type": "indication",
+          "name": "urinary tract infection",
+          "keyword": "Urinveisinfeksjon",
+          "related_drugs": [
+            {
+              "slug": "micafungin",
+              "name": "Micafungin",
+              "url": "/drugs/micafungin/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "id": "632abdb05930",
       "title": "Oppturer, nedturer, konkurser og kreft: Denne mannen satser alt på å gjenreise Roalds Kro - Åsane Tidende",
@@ -1560,31 +1585,6 @@
               "slug": "ziconotide",
               "name": "Ziconotide",
               "url": "/drugs/ziconotide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "7099c3f415c1",
-      "title": "Vi behandler urinveisinfeksjon hver dag. Vi kan ikke forebygge at den blir alvorlig - Dagens Medisin",
-      "published": "2026-12-28T05:32:00+00:00",
-      "sources": [
-        {
-          "name": "Dagens Medisin",
-          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOQ1VtcklUanU3MHlNLXdYNWQ2N2RvTy12RVNJWHlDMm1oek5rZmYtOGZEUS1KbDFwSU9hQmw1eFhfRmVjZlVJZVg2VFROT0ZXcTVGN2xBazNfWDYtRE5YWkRyODZkUC03NEtwUGs3MnRsdV9FQzhIZkpQXzZWREItcUNaVjJ5cVhBalR2T1JaR080Ny1aNkRHc09ZRXl4QnFoRC1NOGozaTNLdFFvZHhZdkVweGlvQzI4bG1DbU9Ma25HZDFhUmhJRXhqY1Mxb254WFhJbHZJNjJsUVQ0WTRHR0o4NVdPNjlWeDE2bjBkcGoySXV3?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "urinary tract infection",
-          "keyword": "Urinveisinfeksjon",
-          "related_drugs": [
-            {
-              "slug": "micafungin",
-              "name": "Micafungin",
-              "url": "/drugs/micafungin/"
             }
           ]
         }
@@ -12273,31 +12273,6 @@
       ]
     },
     {
-      "id": "5739d74a47f4",
-      "title": "Dette bør du vite om svangerskapsforgiftning",
-      "published": "2026-12-03T08:00:00+00:00",
-      "sources": [
-        {
-          "name": "Babyverden.no",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYmwyRC1xSkxKT1hWQnV3TUkyTWd5MEVfN3ZHRk9YQ3JvU2tXVGhiT2xidEI5WmNDSGtoYTFSM2YxLWtOVm04NlhfdjM2WnBUbXVIV3VJMzlnRFdCM1cyY1g1cERkbkdBVnQzeV92bTBSaGIwdXY2MUQyUDgxZGV4V0tqVUV3MnkxRzBfOTNUNWdXYXN2aFhoN1hfU2wwemNDRXNZaTB2NmFjM3A5aGc?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "preeclampsia",
-          "keyword": "svangerskapsforgiftning",
-          "related_drugs": [
-            {
-              "slug": "ziconotide",
-              "name": "Ziconotide",
-              "url": "/drugs/ziconotide/"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "5161fba49c44",
       "title": "Spedalskhet har ikke «forsvunnet» helt og forveksles lett med dermatitt.",
       "published": "2026-12-03T09:43:15+00:00",
@@ -14287,46 +14262,6 @@
         {
           "name": "Firda",
           "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5xdXlIbVdWWTFRbU9lNzhGWHFsR1piREF6d3BvSkRVX1dWWmdiUExzdURTNWhyaXlLZERWc0hzSTlMY1hMaGk4Y0pVVzZWbE93OElzcXc2REJ5Z2pHdENyaUZKc0FwTVNTcVVmX2V6MWpjcUVRVlF6YU9EVkFfQQ?oc=5"
-        }
-      ],
-      "keywords": [
-        {
-          "type": "indication",
-          "name": "pla2g6-associated neurodegeneration",
-          "keyword": "PLAN",
-          "related_drugs": [
-            {
-              "slug": "entacapone",
-              "name": "Entacapone",
-              "url": "/drugs/entacapone/"
-            },
-            {
-              "slug": "rasagiline",
-              "name": "Rasagiline",
-              "url": "/drugs/rasagiline/"
-            },
-            {
-              "slug": "safinamide",
-              "name": "Safinamide",
-              "url": "/drugs/safinamide/"
-            },
-            {
-              "slug": "tolcapone",
-              "name": "Tolcapone",
-              "url": "/drugs/tolcapone/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "90cdaeade915",
-      "title": "Joikens hjem – En plan for handling- vårt høringssvar…",
-      "published": "2026-12-03T07:15:43+00:00",
-      "sources": [
-        {
-          "name": "Ságat",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOc1pSQm85VE5yTVFMSzBLWkVUM0Z1a1lOU2IxWDdXYnJfTHg0c0ZPMVVXeS00QTloblk0R2R6Y29nOGZnc05HU0hEWXBXTExnS0hfZ3U3UEFVOGVaRkhzdXA1eGlCa19QQm5KOHluc0RBV0lxc1c4aG1mOUdHNlJ4LTdvWVQ1V0U?oc=5"
         }
       ],
       "keywords": [

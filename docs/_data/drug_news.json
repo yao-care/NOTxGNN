@@ -514,12 +514,12 @@
     {
       "url": "/news/entacapone/",
       "title": "Nyheter om Entacapone",
-      "count": 38
+      "count": 37
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Nyheter om PLAN (pla2g6-associated neurodegeneration)",
-      "count": 38
+      "count": 37
     }
   ],
   "/drugs/entecavir/": [
@@ -1451,12 +1451,12 @@
     {
       "url": "/news/rasagiline/",
       "title": "Nyheter om Rasagiline",
-      "count": 38
+      "count": 37
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Nyheter om PLAN (pla2g6-associated neurodegeneration)",
-      "count": 38
+      "count": 37
     }
   ],
   "/drugs/regadenoson/": [
@@ -1552,12 +1552,12 @@
     {
       "url": "/news/safinamide/",
       "title": "Nyheter om Safinamide",
-      "count": 38
+      "count": 37
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Nyheter om PLAN (pla2g6-associated neurodegeneration)",
-      "count": 38
+      "count": 37
     }
   ],
   "/drugs/selpercatinib/": [
@@ -1752,12 +1752,12 @@
     {
       "url": "/news/tolcapone/",
       "title": "Nyheter om Tolcapone",
-      "count": 38
+      "count": 37
     },
     {
       "url": "/news/pla2g6-associated-neurodegeneration/",
       "title": "Nyheter om PLAN (pla2g6-associated neurodegeneration)",
-      "count": 38
+      "count": 37
     }
   ],
   "/drugs/topotecan/": [
@@ -1950,17 +1950,12 @@
     {
       "url": "/news/ziconotide/",
       "title": "Nyheter om Ziconotide",
-      "count": 7
+      "count": 6
     },
     {
       "url": "/news/migraine-disorder/",
       "title": "Nyheter om migrene (migraine disorder)",
       "count": 6
-    },
-    {
-      "url": "/news/preeclampsia/",
-      "title": "Nyheter om svangerskapsforgiftning (preeclampsia)",
-      "count": 1
     }
   ],
   "/drugs/zonisamide/": [
